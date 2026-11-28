@@ -37,6 +37,9 @@ capture_lanes:
 - Regulatory Capture
 - Corporate Capture
 - Media Capture and Control
+coverage:
+  - url: https://theramm.transparencycascade.org/p/fdr-wrote-the-affordability-agenda
+    title: "FDR Wrote the Affordability Agenda in 1944"
 status: confirmed
 ---
 

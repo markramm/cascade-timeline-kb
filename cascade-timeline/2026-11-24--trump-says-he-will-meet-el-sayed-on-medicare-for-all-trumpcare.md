@@ -107,6 +107,9 @@ actors:
   - Donald Trump
   - Abdul El-Sayed
   - JD Vance
+coverage:
+  - url: https://theramm.transparencycascade.org/p/fdr-wrote-the-affordability-agenda
+    title: "FDR Wrote the Affordability Agenda in 1944"
 sources:
   - title: "Trump says he plans to meet with El-Sayed over 'Medicare for All' proposal"
     url: https://www.scrippsnews.com/politics/trump-says-he-plans-to-meet-with-el-sayed-over-medicare-for-all-proposal

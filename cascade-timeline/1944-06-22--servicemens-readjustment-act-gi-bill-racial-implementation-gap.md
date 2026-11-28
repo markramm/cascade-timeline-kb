@@ -54,6 +54,9 @@ sources:
   outlet: National WWII Museum
   tier: 2
 status: confirmed
+coverage:
+  - url: https://theramm.transparencycascade.org/p/fdr-wrote-the-affordability-agenda
+    title: "FDR Wrote the Affordability Agenda in 1944"
 capture_lanes:
 - Civil Rights Suppression
 ---
