@@ -230,6 +230,51 @@ claims:
   id: u9
   outcome: verified
   checked: '2026-11-27'
+- type: date
+  value: November 27, 2026
+  span: November 27, 2026 at 6:55 pm PST
+  url: https://www.kiro7.com/news/local/port-seattle-reverses-story-admits-advance-warning-was-given-ice-operation-sea/OQOI6QJEUNGWDBMHI5JNQL7DUA/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-11-28'
+- type: attribution
+  value: say they did receive advance notice
+  span: The Port of Seattle and Seattle-Tacoma International Airport say they did receive advance notice before federal immigration authorities arrested a passenger on an airplane jetway last Saturday, reversing earlier claims by airport officials that they had no warning.
+  url: https://www.kiro7.com/news/local/port-seattle-reverses-story-admits-advance-warning-was-given-ice-operation-sea/OQOI6QJEUNGWDBMHI5JNQL7DUA/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-11-28'
+- type: quote
+  value: We confirmed that Transportation Security Administration (TSA) officials provided limited notice of enforcement operations to federal and Port personnel
+  span: We confirmed that Transportation Security Administration (TSA) officials provided limited notice of enforcement operations to federal and Port personnel,
+  url: https://www.kiro7.com/news/local/port-seattle-reverses-story-admits-advance-warning-was-given-ice-operation-sea/OQOI6QJEUNGWDBMHI5JNQL7DUA/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-11-28'
+- type: attribution
+  value: Rep. Pramila Jayapal questioned the Department of Homeland Security and the Port of Seattle
+  span: The disclosure emerged after U.S. Rep. Pramila Jayapal questioned the Department of Homeland Security and the Port of Seattle about the arrest
+  url: https://www.kiro7.com/news/local/port-seattle-reverses-story-admits-advance-warning-was-given-ice-operation-sea/OQOI6QJEUNGWDBMHI5JNQL7DUA/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-11-28'
+- type: attribution
+  value: an independent investigation into employee actions during the incident is underway
+  span: The Port of Seattle confirmed that an independent investigation into employee actions during the incident is underway
+  url: https://www.kiro7.com/news/local/port-seattle-reverses-story-admits-advance-warning-was-given-ice-operation-sea/OQOI6QJEUNGWDBMHI5JNQL7DUA/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-11-28'
 tags:
 - detention
 - ice-enforcement
@@ -266,6 +311,11 @@ sources:
   publisher: OPB / KUOW (Northwest News Network)
   date: '2026-11-25'
   tier: 2
+- title: Port of Seattle reverses story, admits advance warning was given on ICE operation at SEA
+  url: https://www.kiro7.com/news/local/port-seattle-reverses-story-admits-advance-warning-was-given-ice-operation-sea/OQOI6QJEUNGWDBMHI5JNQL7DUA/
+  publisher: KIRO 7 News
+  date: '2026-11-27'
+  tier: 2
 coverage:
   - url: https://theramm.transparencycascade.org/p/the-mask-law-washington-already-has
     title: "The Mask Law Washington Already Has"
@@ -288,6 +338,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-at-polls
+- date: '2026-11-27'
+  date_kind: publication date
+  heading: Port of Seattle reverses its account and says it had advance notice of the jet-bridge arrest
+  claims:
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  event_date_claim: u10
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 
@@ -302,3 +365,7 @@ Related events: [[2026-10-28--trans-woman-reports-ice-arrest-rochester-airport-b
 At a Port Commission meeting on Monday, Port of Seattle officials said they are preparing a "comprehensive review of the incident" and will examine whether federal agents violated airport safety protocols. Under current agreements, agents at the airport have agreed not to wear face coverings and to identify themselves; video of the arrests shows agents in surgical masks and plain clothes without any badge or uniform identifying them as ICE.
 
 The Port Commission said in a statement that airport immigration enforcement "is new, disruptive, and needs to stop" and called on the state's federal delegation to stop ICE from making such arrests at U.S. airports. Commissioner Hamdi Mohamed proposed deactivating any Port-issued badges ICE holds. Commissioner Ryan Calkins, speaking as a citizen, said: "I don’t believe this particular institution can be reformed."
+
+## Update (2026-11-27, publication date): Port of Seattle reverses its account and says it had advance notice of the jet-bridge arrest
+
+The Port of Seattle and Seattle-Tacoma International Airport now say they did receive advance notice before the arrest, reversing earlier claims by airport officials, the Seattle station KIRO reported on November 27, 2026. The Port said in a statement: "We confirmed that Transportation Security Administration (TSA) officials provided limited notice of enforcement operations to federal and Port personnel." The disclosure followed questions from Rep. Pramila Jayapal to DHS and the Port. The Port confirmed that an independent investigation into employee actions during the incident is underway.
