@@ -13,7 +13,6 @@ actors:
 - Anaconda Copper Mining Company
 - Montana Legislature
 status: confirmed
-verification: disputed
 event_date_claim: c1
 date_kind: election date (day from Ballotpedia and Wiltse's 1912 election context, not carried by any span read; month from the MCA history line)
 capture_lanes:
