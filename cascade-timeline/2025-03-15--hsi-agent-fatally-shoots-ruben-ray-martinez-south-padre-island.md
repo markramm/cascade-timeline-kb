@@ -81,7 +81,7 @@ Federal immigration agents' involvement in the killing was not publicly disclose
 
 **What the body-camera footage shows.** Video released in March 2026 shows Martinez's car approaching the intersection slowly, appearing to continue straight where vehicles were being directed to turn left. The car slows to a crawl — nearly a full stop — for pedestrians in the crosswalk. Martinez is seen driving slowly past officers, at times interacting with them, brake lights illuminated. Then gunshots.
 
-**The claim the footage does not support.** DHS asserted that Martinez intentionally rammed an agent with his vehicle immediately before he was shot. The body-camera videos, recorded from behind Martinez's car, do not clearly show the vehicle striking anyone. Reporting across CBS News, Scripps News, Texas Public Radio, and Straight Arrow News converged on the same conclusion: the footage does not corroborate the government's account.
+**The claim the footage does not support.** DHS said in a statement that an ICE agent fired "defensive shots" after Martinez "intentionally ran over" another agent; ICE's internal report says he "accelerated forward" and struck an agent (CBS News). The body-camera videos, recorded from behind Martinez's car, do not clearly show the vehicle striking anyone. Reporting across CBS News, Scripps News, Texas Public Radio, and Straight Arrow News converged on the same conclusion: the footage does not corroborate the government's account.
 
 **The eleven-month concealment.** Local Texas outlets reported the shooting when it happened in March 2025 — as a shooting. The involvement of federal immigration agents was first revealed in February 2026 by Newsweek, which connected the death to an internal ICE report obtained by **American Oversight**, a nonprofit ethics watchdog, through public-records litigation. The internal ICE report redacts Martinez's name. Texas state Rep. Ray Lopez said the family learned of the federal agent's role **through news reports** (CBS News). A Cameron County grand jury later declined to indict the agent ([[2026-02-25--cameron-county-grand-jury-no-bill-ruben-ray-martinez-ice-shooting]]); the Texas Rangers report cites a whiskey bottle, and the passenger said they had been drinking (CBS). Those facts travel with the bodycam finding.
 
@@ -112,3 +112,5 @@ Finally, the scene matters. HSI agents assigned to maritime border security had 
 - Whether the Texas House Homeland Security Committee hearing was ever scheduled
 - Whether DOJ opened any civil-rights review
 - The full American Oversight document set and what else it contains
+
+**Correction (2026-11-29):** an earlier version paraphrased DHS as saying Martinez "intentionally rammed" an agent. DHS's words, per CBS News, were "intentionally ran over"; ICE's internal report says "accelerated forward".
