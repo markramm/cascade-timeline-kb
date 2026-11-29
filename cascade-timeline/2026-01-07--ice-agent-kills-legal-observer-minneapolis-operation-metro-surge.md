@@ -136,6 +136,8 @@ coverage:
     title: "The ICE Transformation: Four Thresholds America Has Already Crossed"
   - url: "https://theramm.transparencycascade.org/p/the-architect-stephen-miller-now"
     title: "The Architect: Stephen Miller Now Decides Who Reaches Trump"
+  - url: https://theramm.transparencycascade.org/p/thirty-three-subpoenas-no-crime-named
+    title: "Thirty-Three Subpoenas, No Crime Named"
 approved_names:
 - Renee Nicole
 - Renee Nicole Good

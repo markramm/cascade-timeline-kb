@@ -82,7 +82,9 @@ capture_lanes:
   - Civil Rights Suppression
   - Surveillance State
   - Enforcement Impunity
-coverage: []
+coverage:
+  - url: https://theramm.transparencycascade.org/p/thirty-three-subpoenas-no-crime-named
+    title: "Thirty-Three Subpoenas, No Crime Named"
 corrections:
 - date: '2026-10-08'
   was: "DHS separately confirmed to reporters it was still investigating Gonyea's speech five months after the fact (complaint ¶104)."

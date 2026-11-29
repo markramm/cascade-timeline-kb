@@ -61,6 +61,9 @@ sources:
   publisher: CourtListener / RECAP
   date: '2026-10-13'
   tier: 1
+coverage:
+  - url: https://theramm.transparencycascade.org/p/thirty-three-subpoenas-no-crime-named
+    title: "Thirty-Three Subpoenas, No Crime Named"
 related_events:
 - 2026-08-27--ny-287g-compliance-deadline-passes-state-sues-rensselaer-corrected-roster
 ---

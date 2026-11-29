@@ -36,6 +36,9 @@ sources:
     outlet: NPR
     date: "2026-01-31"
     tier: 1
+coverage:
+  - url: https://theramm.transparencycascade.org/p/thirty-three-subpoenas-no-crime-named
+    title: "Thirty-Three Subpoenas, No Crime Named"
 capture_lanes:
   - Democratic Erosion
 ---

@@ -51,6 +51,8 @@ coverage:
     title: "HSI Watched a Church Meeting in March. Its Report Was Entered in August."
   - url: https://www.wired.com/story/ice-is-running-one-of-the-largest-anti-left-surveillance-operations-in-us-history/
     title: "ICE Is Running One of the Largest Anti-Left Surveillance Operations in US History (WIRED, Oct 28, 2026)"
+  - url: https://theramm.transparencycascade.org/p/thirty-three-subpoenas-no-crime-named
+    title: "Thirty-Three Subpoenas, No Crime Named"
 corrections:
 - date: '2026-10-08'
   was: "that brief adds no new documentary fact about Keyhole beyond ... already stated."

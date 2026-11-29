@@ -38,6 +38,8 @@ sources:
 coverage:
 - url: https://www.wired.com/story/ice-is-running-one-of-the-largest-anti-left-surveillance-operations-in-us-history/
   title: ICE Is Running One of the Largest Anti-Left Surveillance Operations in US History (WIRED, Oct 28, 2026)
+- url: https://theramm.transparencycascade.org/p/thirty-three-subpoenas-no-crime-named
+  title: "Thirty-Three Subpoenas, No Crime Named"
 ---
 
 In United States v. Sant, the Whipple Shield incident report on the arrest of defendant Sant (document number MS02PR26MS0004-IN102, approved June 15, 2026, printed June 17; Doc. 231-12, defense Exhibit 48, filed August 25) lists ten "Program Code" entries for the case. They include "6BN - CUC OP KEYHOLE (MS)", "AN4 - ANTIFA", "DOX - Doxing", "DT1 - DOMESTIC TERRORISM", "IE1 - ICE Employee Threats" and "NS7 - NSPM-7".

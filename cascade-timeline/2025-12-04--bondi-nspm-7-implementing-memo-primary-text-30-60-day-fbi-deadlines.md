@@ -31,6 +31,9 @@ sources:
   date: '2025-12-04'
   tier: 2
 event_date_claim: c1
+coverage:
+  - url: https://theramm.transparencycascade.org/p/thirty-three-subpoenas-no-crime-named
+    title: "Thirty-Three Subpoenas, No Crime Named"
 claims:
 - id: c1
   type: date
