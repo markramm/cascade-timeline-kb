@@ -2,7 +2,7 @@
 type: timeline_event
 id: 1912-11-05--montana-corrupt-practices-act-bans-corporate-election-spending
 date: 1912-11-05
-title: Montana Voters Pass Corrupt Practices Act Banning Corporate Political Spending
+title: Montana Voters Pass Corrupt Practices Act Barring Listed Industries' Corporations From Election Spending
 importance: 7
 location: Helena, Montana
 actors:
@@ -13,6 +13,9 @@ actors:
 - Anaconda Copper Mining Company
 - Montana Legislature
 status: confirmed
+verification: disputed
+event_date_claim: c1
+date_kind: election date (day from Ballotpedia and Wiltse's 1912 election context, not carried by any span read; month from the MCA history line)
 capture_lanes:
 - Systematic Corruption
 - Corporate Capture
@@ -40,16 +43,65 @@ sources:
   outlet: Montana Law Review
   date: '2012'
   tier: 1
+correction_note: "2026-11-28: corrected against the text of the Act in the Laws of Montana 1913 (sec. 25, p. 604; sec. 50, p. 614; scanned PDF read by OCR, so the gate cannot re-fetch those spans). The earlier version said the initiative banned all corporate contributions and expenditures; the printed section covers corporations in listed industries and payments and contributions. Removed the quotations attributed to Clark ('openly bribing all of the legislators in Montana') and to an observer ('all-pervading and unrelenting'): neither appears in the Montana Supreme Court's 2011 opinion, the U.S. Senate case page or Wiltse, and a web search for the Clark phrase found nothing. Removed the claim that the Act preceded the Tillman Act (1907), which is chronologically wrong, and uncited statements on enforcement, newspaper control and effect. The vote count is kept (Wiltse, citing the Atlas of Montana Elections). The Copper Kings framing was narrowed per Wiltse, 73 Mont. L. Rev. 299, 301 (2012). Note: /Users/markr/tcp-kb-internal/cascade-research/research-notes/montana-corporate-power-fights-copper-kings-to-i-194-primary-source-record.md"
+claims:
+- id: c1
+  type: date
+  value: 'En. Sec. 25, Init. Act, Nov. 1912; re-en. Sec. 10790, R.C.M. 1921'
+  span: 'En. Sec. 25, Init. Act, Nov. 1912; re-en. Sec. 10790, R.C.M. 1921'
+  url: https://leg.mt.gov/bills/mca/title_0130/chapter_0350/part_0020/section_0270/0130-0350-0020-0270.html
+  read: fetched
+  source_kind: primary
+- id: c2
+  type: figure
+  value: 'over 76 percent of the vote (44,337 to 13,645)'
+  span: 'the Corrupt Practices Act passed with over 76 percent of the vote (44,337 to 13,645)'
+  url: https://web.archive.org/web/2023id_/https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=2377&context=mlr
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: quote
+  value: 'Section 25. No corporation, and no person, trustee, or trus- tees owning or holding the majority of the stock of a cor- poration carrying on the business of a bank, savings bank, co-operative bank, trust, trustees, surety, indemnity, safe deposit, insurance, railroad, street railway, telegraph, telephone, gas, electric light, heat, power, canal, aqueduct, water, cemetery, or crematory company'
+  span: 'Section 25. No corporation, and no person, trustee, or trus- tees owning or holding the majority of the stock of a cor- poration carrying on the business of a bank, savings bank, co- operative bank, trust, trustees, surety, indemnity, safe deposit, insurance, railroad, street railway, telegraph, telephone, gas, electric light, heat, power, canal, aqueduct, water, cemetery, or crematory company'
+  url: https://archive.legmt.gov/content/Committees/Interim/2013-2014/State-Administration-and-Veterans-Affairs/Meetings/August-2013/Corrupt%20Practices%20Act%20Passed%20by%20Initiative%201912.pdf
+  read: fetched
+  source_kind: primary
+- id: c4
+  type: quote
+  value: 'not more than ten thousand dollars, or may declare a forfeiture of the charter and franchises of the corporation'
+  span: 'may impose a fine of. not more than ten thousand dollars, or may declare a forfeiture of the charter and franchises of the corporation if organized under the laws of this state, or if it be a foreign corporation may enjoin said corporation from further transacting business in this state'
+  url: https://archive.legmt.gov/content/Committees/Interim/2013-2014/State-Administration-and-Veterans-Affairs/Meetings/August-2013/Corrupt%20Practices%20Act%20Passed%20by%20Initiative%201912.pdf
+  read: fetched
+  source_kind: primary
+- id: c5
+  type: quote
+  value: 'a standardized bill borrowed verbatim from Oregon'
+  span: 'Rather, it was a standardized bill borrowed verbatim from Oregon.'
+  url: https://web.archive.org/web/2023id_/https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=2377&context=mlr
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: quote
+  value: 'that occurred between 1891 and 1903, many years before the law was enacted in 1912'
+  span: 'The copper kings—Marcus Daly, William A. Clark, and F. Augustus Heinze—did indeed corrupt Montana politics, but that occurred between 1891 and 1903, many years before the law was enacted in 1912.'
+  url: https://web.archive.org/web/2023id_/https://scholarworks.umt.edu/cgi/viewcontent.cgi?article=2377&context=mlr
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: quote
+  value: 'There can be no serious doubt that it does.'
+  span: 'There can be no serious doubt that it does.'
+  url: https://tile.loc.gov/storage-services/service/ll/usrep/usrep567/usrep567516/usrep567516.pdf
+  read: fetched
+  source_kind: primary
 ---
 
-Montana voters approved the Corrupt Practices Act by ballot initiative with 76% support, establishing one of the nation's strongest bans on corporate money in elections. The law responded directly to decades of systematic corruption by the "Copper Kings" - mining barons William A. Clark, F. Augustus Heinze, and Marcus Daly - who had openly purchased judges, controlled newspapers, and bribed legislators. This citizen-led reform represented a rare successful pushback against corporate capture of democratic institutions, though it would be overturned exactly 100 years later by the U.S. Supreme Court.
+Montana voters approved the Corrupt Practices Act by ballot initiative in the November 1912 general election. According to Montana Law Review author Jeff Wiltse, the Corrupt Practices Act passed with over 76 percent of the vote (44,337 to 13,645).
 
-CORRUPTION CONTEXT: The Copper Kings' political dominance had reached cartoonish proportions by the early 1900s. William A. Clark famously declared he would reach the U.S. Senate "by openly bribing all of the legislators in Montana" - and did exactly that in 1899, though he was forced to resign amid scandal. The Anaconda Copper Company controlled most major newspapers statewide, used economic coercion against political opponents (including the 1903 shutdown), and maintained what one observer called an "all-pervading and unrelenting" grip on state politics where "the struggle admits of no neutrals."
+The Act's election-spending section did not bar all corporations. Its text reached any corporation carrying on the business of a bank, savings bank, co-operative bank, trust, trustees, surety, indemnity, safe deposit, insurance, railroad, street railway, telegraph, telephone, gas, electric light, heat, power, canal, aqueduct, water, cemetery, or crematory company. It prohibited those corporations from paying or contributing to aid or prevent a nomination or election. Montana's code history line for the present section reads En. Sec. 25, Init. Act, Nov. 1912; re-en. Sec. 10790, R.C.M. 1921.
 
-REFORM PROVISIONS: The initiative prohibited all corporate contributions to political campaigns and banned corporate expenditures to influence elections. Reformers recognized that "direct corporate contributions to candidates' political campaigns was actually a major corrupting force in elections" and designed the law to break the Copper Trust's stranglehold on Montana democracy. The 76% approval margin represented a massive repudiation of corporate political power and demonstrated that when citizens could bypass captured legislatures through direct democracy, they overwhelmingly chose to limit plutocratic influence.
+The Act's penalty section let a court impose a fine of not more than ten thousand dollars, or declare a forfeiture of the charter and franchises of the corporation. For a foreign corporation, the court could enjoin it from further transacting business in the state.
 
-IMPLEMENTATION AND ENFORCEMENT: The Corrupt Practices Act immediately reshaped Montana politics by forcing political activity to occur through individual contributions rather than corporate treasuries. While the Anaconda Company maintained significant informal influence through its economic power and newspaper control, it could no longer directly deploy corporate funds to buy elections. The law included enforcement mechanisms and penalties for violations, creating genuine accountability for corporate political spending for the first time in Montana history.
+Wiltse wrote that the Copper Kings did indeed corrupt Montana politics, but that occurred between 1891 and 1903, many years before the law was enacted in 1912. Wiltse also wrote that the Act was a standardized bill borrowed verbatim from Oregon.
 
-NATIONAL SIGNIFICANCE: Montana's 1912 ban on corporate election spending preceded the federal Tillman Act (1907) restrictions and became a model for progressive reforms nationwide during the era. The initiative demonstrated that direct democracy mechanisms could overcome legislative capture when representatives were too compromised to regulate their corporate patrons. Montana's experience provided concrete evidence that corporate money corrupted elections and that legal restrictions were both feasible and effective.
-
-CENTURY-LONG VINDICATION THEN REVERSAL: The Corrupt Practices Act remained Montana law for nearly 100 years, vindicated by absence of the spectacular corruption that preceded it. However, in American Tradition Partnership v. Bullock (2012), the U.S. Supreme Court struck down Montana's corporate spending ban as inconsistent with Citizens United, explicitly rejecting Montana's century of proof that corporate money corrupts elections. Justice Breyer's dissent noted that "Montana's experience, like considerable experience elsewhere since the Court's decision in Citizens United, casts grave doubt on the Court's supposition that independent expenditures do not corrupt or appear to do so." The ruling demonstrated that corporate capture had simply moved from state legislatures to the federal judiciary, with the Supreme Court invalidating the democratic will of Montana voters to protect plutocratic power.
+The ban later in force in Montana was reversed by the U.S. Supreme Court in American Tradition Partnership v. Bullock (2012). The per curiam opinion answered whether Citizens United applies to the Montana law: There can be no serious doubt that it does.
