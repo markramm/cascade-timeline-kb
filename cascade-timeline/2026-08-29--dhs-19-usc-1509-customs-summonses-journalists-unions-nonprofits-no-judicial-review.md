@@ -117,7 +117,7 @@ could rule.**
 - **2017**: Twitter sued over a summons seeking to unmask **@alt_uscis**, an account critical of DHS.
   **DHS withdrew.**
 - **2025**: DHS served **Meta** to unmask the user behind an account monitoring **ICE agent activity
-  in the Philadelphia suburbs**. Arguments were heard **January 15**; **DHS withdrew the next day.**
+  in the Philadelphia suburbs**. Arguments were heard **January 14, 2026**; **DHS withdrew two days later**, emailing Meta on January 16.
 
 **Lauren Regan**, Civil Liberties Defense Center: *"They don't want a judge to take away this scary
 tool because they are getting stuff out of it. Once a court ruling says 'thou shalt not use this
@@ -268,3 +268,5 @@ Levine has the national frame; we have the form, the notice mechanism, the union
 - [[2026-01-30--don-lemon-arrested-federal-charges]]
 - [[2026-08-27--minnesota-15-discovery-hearing-vindictive-prosecution-presumption-of-regularity]]
 - [[2026-08-13--operation-puppet-master-hsi-infiltrates-minnesota-anti-ice-community]]
+
+**Correction (2026-11-29):** an earlier version said arguments were heard January 15 and DHS withdrew the next day. The N.D. Cal. docket (3:25-mc-80325, minute entry: "Motion Hearing held on 1/14/2026") and the government's notice (ECF 34: "on January 16, 2026, Defendant emailed Meta, Inc. and withdrew summonses") put the hearing on January 14 and the withdrawal on January 16.
