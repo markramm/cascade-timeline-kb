@@ -18,7 +18,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c2
   type: figure
   value: Four social media users
@@ -27,7 +27,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c3
   type: quote
   value: Investigation 18
@@ -36,7 +36,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c4
   type: attribution
   value: Bluesky, X (formerly known as Twitter), and Meta
@@ -45,7 +45,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c5
   type: figure
   value: 35 subpoenas
@@ -54,7 +54,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c6
   type: date
   value: Wednesday
@@ -64,7 +64,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c7
   type: attribution
   value: Pirro, Attorney General Todd Blanche and DHS Secretary Markwayne Mullin are named as defendants
@@ -73,7 +73,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c8
   type: attribution
   value: Pirro’s office has used the term “Investigation 18”
@@ -82,7 +82,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c9
   type: quote
   value: is a bad-faith fishing expedition initiated to gather intrusive intelligence and facilitate retaliation against dissenters
@@ -91,7 +91,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c10
   type: attribution
   value: violates the First and Fourth Amendments
@@ -100,7 +100,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c11
   type: attribution
   value: seeking a preliminary injunction to halt the investigation
@@ -109,7 +109,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c12
   type: attribution
   value: hundreds of administrative subpoenas
@@ -118,7 +118,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c13
   type: attribution
   value: the government began shifting to grand jury subpoenas
@@ -127,7 +127,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c14
   type: attribution
   value: didn’t immediately respond to requests for comment
@@ -136,7 +136,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c15
   type: date
   value: today
@@ -146,7 +146,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
 - id: c16
   type: date
   value: November 27, 2026
@@ -155,7 +155,27 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-28'
+  checked: '2026-11-29'
+- id: c17
+  type: date
+  value: January 6
+  qualifier: hearing
+  span: Boasberg scheduled a January 6 hearing for arguments on the ACLU’s request for a preliminary injunction against the government.
+  url: https://aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-11-29'
+- id: c18
+  type: date
+  value: December 14
+  qualifier: respond in writing
+  span: The administration has until December 14 to respond in writing to the ACLU’s allegations.
+  url: https://aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-11-29'
 captured_by: capture-watch
 cluster: enforcement-funnel
 lane: Democratic Erosion
@@ -193,5 +213,7 @@ Four pseudonymous social media users filed a class action in the U.S. District C
 According to AP, ACLU lawyers say U.S. Attorney Jeanine Pirro's office has used the term "Investigation 18," and Pirro, Attorney General Todd Blanche and DHS Secretary Markwayne Mullin are named as defendants. The suit argues the investigation violates the First and Fourth Amendments, and the ACLU says the investigation "is a bad-faith fishing expedition initiated to gather intrusive intelligence and facilitate retaliation against dissenters." The plaintiffs are seeking a preliminary injunction to halt the investigation. The ACLU says DHS sent hundreds of administrative subpoenas to tech companies in the last year seeking information about ICE critics, and that, facing pushback from users and tech companies, the government began shifting to grand jury subpoenas, which are subject to secrecy rules. AP reports that spokespeople for DHS and Pirro's office didn't immediately respond to requests for comment.
 
 The suit follows an earlier amicus push in the D.C. Circuit over a grand jury subpoena used to unmask a Reddit critic after DHS withdrew its own administrative subpoena, and HSI's own estimate, in EFF's FOIA suit, of how many administrative subpoenas it has issued. The shift from administrative to grand jury process moves the same unmasking effort behind grand jury secrecy.
+
+Later reporting: Chief Judge Boasberg scheduled a January 6 hearing on the preliminary-injunction request, according to the Associated Press. The AP reports the administration has until December 14 to respond in writing.
 
 Related events: [[2026-10-28--eff-aclu-dc-netchoice-amicus-dc-circuit-grand-jury-subpoena-unmask-reddit-user-after-dhs-withdrew-own]], [[2026-11-09--hsi-estimates-185000-administrative-subpoenas-since-trump-took-office-eff-foia-filing-wired]], [[2026-08-29--dhs-19-usc-1509-customs-summonses-journalists-unions-nonprofits-no-judicial-review]]
