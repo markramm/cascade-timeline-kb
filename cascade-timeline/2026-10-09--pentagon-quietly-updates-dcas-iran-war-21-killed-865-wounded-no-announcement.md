@@ -207,6 +207,86 @@ claims:
   id: u8
   outcome: verified
   checked: '2026-11-16'
+- type: date
+  value: November 23, 2026
+  qualifier: extractionDate
+  span: '"total":"419","casualty_CATEGORIES":"WOUNDED IN ACTION (WIA)","valid":true}],"extractionDate":"November 23, 2026"'
+  url: https://web.archive.org/web/20261128000221id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totWIA/oefu
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: unreachable
+  checked: '2026-11-30'
+- type: figure
+  value: '419'
+  qualifier: wounded
+  span: '"total":"419","casualty_CATEGORIES":"WOUNDED IN ACTION (WIA)"'
+  url: https://web.archive.org/web/20261128000221id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totWIA/oefu
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: unreachable
+  checked: '2026-11-30'
+- type: figure
+  value: '452'
+  qualifier: wounded
+  span: '"total":"452","casualty_CATEGORIES":"WOUNDED IN ACTION (WIA)"'
+  url: https://web.archive.org/web/20261128000222id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totWIA/oo
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-11-30'
+- type: figure
+  value: '15'
+  qualifier: deaths
+  span: '"total":"15","casualty_CATEGORIES":"TOTAL DEATHS"'
+  url: https://web.archive.org/web/20261128000220id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totDeath/oefu
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: unreachable
+  checked: '2026-11-30'
+- type: figure
+  value: '8'
+  qualifier: deaths
+  span: '"total":"8","casualty_CATEGORIES":"TOTAL DEATHS"'
+  url: https://web.archive.org/web/20261128000221id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totDeath/oo
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: unreachable
+  checked: '2026-11-30'
+- type: date
+  value: November 13, 2026
+  qualifier: extractionDate
+  span: '"total":"418","casualty_CATEGORIES":"WOUNDED IN ACTION (WIA)","valid":true}],"extractionDate":"November 13, 2026"'
+  url: https://web.archive.org/web/20261115000310id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totWIA/oefu
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: unreachable
+  checked: '2026-11-30'
+- type: figure
+  value: '418'
+  qualifier: wounded
+  span: '"total":"418","casualty_CATEGORIES":"WOUNDED IN ACTION (WIA)"'
+  url: https://web.archive.org/web/20261115000310id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totWIA/oefu
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: unreachable
+  checked: '2026-11-30'
+- type: figure
+  value: '450'
+  qualifier: wounded
+  span: '"total":"450","casualty_CATEGORIES":"WOUNDED IN ACTION (WIA)"'
+  url: https://web.archive.org/web/20261115000310id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totWIA/oo
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-11-30'
 sources:
 - title: Pentagon Quietly Raises Count of U.S. Troops Killed in Iran War (headline, Oct. 12 broadcast)
   url: https://www.democracynow.org/2026/10/12/headlines/pentagon_quietly_raises_count_of_us_troops_killed_in_iran_war
@@ -233,6 +313,36 @@ sources:
   publisher: Stars and Stripes
   date: '2026-10-29'
   tier: 2
+- title: DCAS casualty summary, wounded in action, Epic Fury category (Wayback snapshot of DoD API)
+  url: https://web.archive.org/web/20261128000221id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totWIA/oefu
+  publisher: U.S. Department of Defense, Defense Casualty Analysis System
+  date: '2026-11-23'
+  tier: 1
+- title: DCAS casualty summary, wounded in action, overseas operations (Wayback snapshot of DoD API)
+  url: https://web.archive.org/web/20261128000222id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totWIA/oo
+  publisher: U.S. Department of Defense, Defense Casualty Analysis System
+  date: '2026-11-23'
+  tier: 1
+- title: DCAS casualty summary, total deaths, overseas operations (Wayback snapshot of DoD API)
+  url: https://web.archive.org/web/20261128000221id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totDeath/oo
+  publisher: U.S. Department of Defense, Defense Casualty Analysis System
+  date: '2026-11-23'
+  tier: 1
+- title: DCAS casualty summary, total deaths, Epic Fury category (Wayback snapshot of DoD API)
+  url: https://web.archive.org/web/20261128000220id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totDeath/oefu
+  publisher: U.S. Department of Defense, Defense Casualty Analysis System
+  date: '2026-11-23'
+  tier: 1
+- title: DCAS casualty summary, wounded in action, Epic Fury category, Nov. 13 extraction
+  url: https://web.archive.org/web/20261115000310id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totWIA/oefu
+  publisher: U.S. Department of Defense, Defense Casualty Analysis System
+  date: '2026-11-13'
+  tier: 1
+- title: DCAS casualty summary, wounded in action, overseas operations, Nov. 13 extraction
+  url: https://web.archive.org/web/20261115000310id_/https://dcas.dmdc.osd.mil/dcas/api/report/wia/casualtySummary/category/totWIA/oo
+  publisher: U.S. Department of Defense, Defense Casualty Analysis System
+  date: '2026-11-13'
+  tier: 1
 tags:
 - iran-war
 - pentagon
@@ -263,6 +373,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: iran-war-us-casualties
+- date: '2026-11-23'
+  date_kind: extraction date
+  heading: 'DCAS data at the Nov. 23 extraction: 419 and 452 wounded, 15 and 8 deaths'
+  claims:
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  event_date_claim: u9
+  verification: captured
+  captured_by: capture-watch
+  cluster: iran-war-us-casualties
 approved_names:
 - Sorffly Davius
 ---
@@ -280,3 +406,9 @@ Terms such as "cover-up" belong to the sources that use them, not to this entry.
 ## Update (2026-10-29, publication date): DCAS count rises to 23 deaths; wounded stays at 865
 
 Stars and Stripes reported on October 29, 2026 that the Pentagon had revised the number of U.S. troops who died during operations related to the war against Iran to 23. Its report says the total in the Defense Casualty Analysis System includes additional noncombat deaths recorded in updates Wednesday and Thursday, and that 865 service members have been wounded. The department reports the count in separate categories: Operation Epic Fury, which began Feb. 28, counts 15 deaths and 417 wounded, and "overseas operations," covering casualties since July 7, lists eight deaths and 448 wounded.
+
+## Update (2026-11-23, extraction date): DCAS data at the Nov. 23 extraction: 419 and 452 wounded, 15 and 8 deaths
+
+The archived DCAS data carry an extractionDate of November 23, 2026. In the oefu category, the data list 15 deaths and 419 wounded. In the oo category, the data list 8 deaths and 452 wounded.
+
+The data carry an extractionDate of November 13, 2026 for 418 wounded in the oefu category and 450 in the oo category.
