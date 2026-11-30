@@ -47,7 +47,7 @@ claims:
   source_kind: primary
 - id: c6
   type: figure
-  value: more than $700,000 for eight deportees to South Sudan via Djibouti; $32 million to African countries
+  value: more than $700,000 for eight deportees to South Sudan via Djibouti
   span: These deportations are expensive, with the transfer of eight immigrants to South Sudan, via Djibouti, costing more than $700,000, according to Democrats on the Senate Foreign Relations Committee.
   url: https://www.nytimes.com/2026/11/18/opinion/trump-deportation-south-sudan.html
   read: "pasted text (site refuses automated fetch), read 2026-11-29"
@@ -73,4 +73,4 @@ sources:
 
 Reporting from Juba, New York Times columnist Nicholas Kristof found five of the men the United States deported to South Sudan in 2025 held in what the South Sudanese government calls a "safe house": behind a locked gate, under guard, without phones, and, they said, short of food and water. Most of the time, each man gets three liters of water every two days, for drinking, bathing and flushing, they told him. One said he had lost 30 pounds, another 50. Two are from Cuba, which has refused to take them back, and two are Karen men from Myanmar; the fifth could not say where he was from. South Sudan said the men are provided food and clean water, and that "the United States government made no financial provision toward these expenses." A DHS spokesperson told Kristof the deportees "were so heinous even their own countries would not take them back."
 
-Kristof cites Senate Foreign Relations Committee Democrats: the transfer of eight men to South Sudan by way of Djibouti cost more than $700,000, and the United States effectively paid African countries $32 million to accept deportees. The Supreme Court, which allowed the removals in 2025 ([[2025-06-23--scotus-enables-third-country-deportations-dvd]]) and took up the question this fall ([[2026-09-29--scotus-stays-dvd-judgment-grants-cert-third-country-removals]]), has fast-track hearings set for December.
+Kristof cites Senate Foreign Relations Committee Democrats: the transfer of eight men to South Sudan by way of Djibouti cost more than $700,000, and the United States paid $32 million to accept deportees. (Correction, Nov. 30, 2026: Kristof described the $32 million as going to African countries; the committee's report names five countries, not all African and not including South Sudan: Equatorial Guinea, Rwanda, El Salvador, Eswatini and Palau. See [[2026-02-13--sfrc-minority-report-third-country-deals-32-million-to-five-countries-south-sudan-flights]].) The Supreme Court, which allowed the removals in 2025 ([[2025-06-23--scotus-enables-third-country-deportations-dvd]]) and took up the question this fall ([[2026-09-29--scotus-stays-dvd-judgment-grants-cert-third-country-removals]]), has fast-track hearings set for December.
