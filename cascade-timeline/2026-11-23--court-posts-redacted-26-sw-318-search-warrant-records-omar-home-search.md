@@ -208,6 +208,51 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-11-25'
+- type: date
+  value: 11/30/26
+  span: Case 1:26-mc-00144-JEB Document 37 Filed 11/30/26 Page 1 of 9
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.37.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-11-30'
+- type: posture
+  value: should reject the Government’s proposed redactions
+  span: This Court should reject the Government’s proposed redactions because they contradict the public’s right of access and this Court’s admonition that most filings in this case should be unsealed.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.37.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-11-30'
+- type: figure
+  value: 103 out of the 169 pages
+  span: It has taken the position that 103 out of the 169 pages should remain completely redacted and withheld from public view.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.37.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-11-30'
+- type: posture
+  value: rife with redactions
+  span: The remainder is rife with redactions concealing information that the Court indicated that the Government should disclose, including the instructions governing the search warrant, multiple docket sheet entries and legal briefing on the Speech or Debate Clause.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.37.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-11-30'
+- type: posture
+  value: redacted the statutes it cited
+  span: And the government redacted the statutes it cited as grounds for the search
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.37.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-11-30'
 tags:
 - omar
 - hsi
@@ -257,6 +302,11 @@ sources:
   publisher: D.D.C. via CourtListener RECAP
   date: '2026-11-23'
   tier: 1
+- title: Supplemental Memorandum in Further Support of The New York Times Company's Motion to Intervene and for Access to Judicial Records (Doc. 37), In re Application of Fourteen Press Organizations, 1:26-mc-00144 (D.D.C.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.37.0.pdf
+  publisher: U.S. District Court for the District of Columbia (via RECAP)
+  date: '2026-11-30'
+  tier: 1
 updates:
 - date: '2026-11-24'
   date_kind: filing date
@@ -277,6 +327,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-election-program
+- date: '2026-11-30'
+  date_kind: filing date
+  heading: The New York Times asks the court to reject the government’s proposed redactions
+  claims:
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  event_date_claim: u12
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-election-program
 ---
 
 On November 23, 2026, Chief Judge James E. Boasberg issued a minute order directing the Clerk's Office to place all documents from the 26-sw-318 docket on the court's public website in redacted form. That is the sealed docket for the search warrant HSI agents executed at Rep. Ilhan Omar's residence on October 12.
@@ -292,3 +355,7 @@ On November 23, 2026, Chief Judge James E. Boasberg issued a minute order direct
 On November 24, 2026, the United States filed an errata in the unsealing case about a statement it had made in various filings. The government had said that the House General Counsel "refused to be involved in the search" and explained that Speech or Debate Clause protections do not extend to a Member's private residence. The errata says that last sentence requires correction: the General Counsel drew a distinction between a Member's office and private residence, based only on House equities regarding the place of a search, and took no position on the scope of Speech or Debate Clause protections. The filing says government counsel misunderstood him and apologizes for an inadvertent misunderstanding. It adds that the General Counsel was not informed which Member's residence was at issue.
 
 A day earlier, in a second notice regarding unsealing, the government argued that a separate sealed docket, 26-mc-159, should remain sealed for now and that the press applicants should be required to file papers showing why they are entitled to it. Judicial Watch then filed a motion to intervene and unseal that docket.
+
+## Update (2026-11-30, filing date): The New York Times asks the court to reject the government’s proposed redactions
+
+The New York Times Company filed a supplemental memorandum arguing that the court should reject the government’s proposed redactions to the posted search-warrant records. The Times says the government has taken the position that 103 out of the 169 pages should remain completely redacted. It says the remainder is rife with redactions concealing information the court indicated should be disclosed, including the instructions governing the search warrant, multiple docket sheet entries and legal briefing on the Speech or Debate Clause. It also says the government redacted the statutes it cited as grounds for the search.
