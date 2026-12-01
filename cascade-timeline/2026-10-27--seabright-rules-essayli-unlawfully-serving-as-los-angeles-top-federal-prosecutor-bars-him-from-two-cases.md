@@ -153,6 +153,87 @@ claims:
   id: u3
   outcome: verified
   checked: '2026-11-09'
+- type: date
+  value: November 16, 2026
+  span: 'IT IS SO ORDERED. DATED: November 16, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.983893/gov.uscourts.cacd.983893.96.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-01'
+- type: quote
+  value: the government's motion to stay pending appeal is DENIED
+  span: the government’s motion to stay pending appeal is DENIED. In accordance with the stipulated Order Regarding Government Motion for Stay Pending Appeal, ECF No.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.983893/gov.uscourts.cacd.983893.96.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-01'
+- type: quote
+  value: will go into effect one week from today, subject to any further orders of this court or an appellate court
+  span: ECF No. 86, Ramirez III will go into effect one week from today, subject to any further orders of this court or an appellate court.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.983893/gov.uscourts.cacd.983893.96.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-01'
+- type: date
+  value: 11/20/26
+  span: Case 5:25-cr-00264-SSS Document 98 Filed 11/20/26 Page 1 of 2
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.983893/gov.uscourts.cacd.983893.98.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-01'
+- type: attribution
+  value: Tallman, Johnstone and Tung
+  span: 'Before: TALLMAN, JOHNSTONE, and TUNG, Circuit Judges.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.983893/gov.uscourts.cacd.983893.98.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-01'
+- type: quote
+  value: for an administrative stay of the district court's October 27, 2026, order disqualifying Bilal A. Essayli
+  span: The motion (Docket Entry No. 5) for an administrative stay of the district court’s October 27, 2026, order disqualifying Bilal A. Essayli is granted.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.983893/gov.uscourts.cacd.983893.98.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-01'
+- type: quote
+  value: pending disposition of appellant's
+  span: The district court’s order is temporarily stayed pending disposition of appellant’s
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.983893/gov.uscourts.cacd.983893.98.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-01'
+- type: date
+  value: November 23, 2026
+  span: Appellees’ responses to the motion to stay the disqualification order pending appeal are due by 12:00 PM Pacific Time on Monday, November 23, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.983893/gov.uscourts.cacd.983893.98.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-01'
+- type: attribution
+  value: Nos. 26-7369 and 26-7372
+  span: Appeal Nos. 26-7369 and 26-7372 are consolidated.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.983893/gov.uscourts.cacd.983893.98.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-01'
 tags:
 - us-attorneys
 - essayli
@@ -199,6 +280,31 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: unlawfully-serving-us-attorneys
+- date: '2026-11-16'
+  date_kind: order date
+  heading: Seabright denies the government's motion to stay his order pending appeal
+  claims:
+  - u4
+  - u5
+  - u6
+  event_date_claim: u4
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: voter-roll-suits
+- date: '2026-11-20'
+  date_kind: order date
+  heading: Ninth Circuit temporarily stays the disqualification order
+  claims:
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  event_date_claim: u7
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: voter-roll-suits
 ---
 
 A federal judge ruled on Tuesday (the ruling date) that Bill Essayli is unlawfully serving as Los Angeles' top federal prosecutor and ordered him disqualified from overseeing two criminal cases, the Los Angeles Times reported. Senior U.S. District Judge J. Michael Seabright wrote: "In sum, Essayli is unlawfully serving as a 'de facto' United States Attorney," and the Times reports that he delayed the disqualifications from taking effect while he considers an anticipated government request for a stay pending appeal. Essayli told the Times the case "will be decided by the Supreme Court" and "I look forward to serving in my current role until then."
@@ -210,3 +316,11 @@ Essayli is the face of the Justice Department's California noncitizen-voter push
 ## Update (2026-10-27, order date): The order's own conclusion: disqualified even in his Special Attorney and FAUSA roles, indictments stand
 
 The conclusion of the order, dated October 27, 2026 (order date), reads: “Bilal A. Essayli—even in his designated roles as a Special Attorney and FAUSA—is unlawfully serving as a “de facto” United States Attorney, and he is disqualified from (1) participating in or supervising these cases, or (2) otherwise supervising any attorneys in the handling of these cases. The court, however, DENIES the requests to dismiss Defendants’ indictments.” The order adds that the disqualifications do not become effective until the court rules on the government's motion for a stay pending appeal.
+
+## Update (2026-11-16, order date): Seabright denies the government's motion to stay his order pending appeal
+
+On November 16, 2026, Judge Seabright ruled that "the government's motion to stay pending appeal is DENIED," and wrote that under the parties' stipulated order his ruling "will go into effect one week from today, subject to any further orders of this court or an appellate court".
+
+## Update (2026-11-20, order date): Ninth Circuit temporarily stays the disqualification order
+
+In an order filed 11/20/26, a Ninth Circuit panel (Tallman, Johnstone and Tung) consolidated the government's appeals in Nos. 26-7369 and 26-7372 and granted its motion "for an administrative stay of the district court's October 27, 2026, order disqualifying Bilal A. Essayli." The order is stayed "pending disposition of appellant's" motion to stay it pending appeal; responses to that motion were due November 23, 2026.
