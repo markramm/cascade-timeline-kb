@@ -146,6 +146,60 @@ claims:
   id: u4
   outcome: verified
   checked: '2026-11-16'
+- type: date
+  value: November 23, 2026
+  span: PLEASE TAKE NOTICE that on November 23, 2026, Plaintiffs shall move this Court to enforce its May 12, 2026 Order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-11-30'
+- type: posture
+  value: approve interior construction and reconfiguration of office space
+  span: approve interior construction and reconfiguration of office space for a detention center before environmental reviews are completed.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-11-30'
+- type: figure
+  value: $31 million
+  span: Second, the contract preemptively commits $31 million to “Transition In” activities that include renovations to the facility and the delivery of detention beds.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-11-30'
+- type: posture
+  value: enjoin Defendants from performing, or agreeing to perform, any work at the site
+  span: enjoin Defendants from performing, or agreeing to perform, any work at the site for purposes of detention center conversion
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-11-30'
+- type: posture
+  value: de-obligate any funds committed
+  span: The Court should also direct Defendants to de-obligate any funds committed for work other than the preparation of facility designs, environmental review of those designs, and the narrow set of maintenance and site security tasks allowed by the May 12 Order.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-11-30'
+- type: posture
+  value: permit Plaintiffs to inspect the warehouse site
+  span: the Court should permit Plaintiffs to inspect the warehouse site to ensure compliance with the May 12 Order.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-11-30'
 sources:
 - title: Plaintiffs' Status Report, New Jersey v. ICE, D.N.J. 2:26-cv-02884, ECF 51 (Nov. 6, 2026)
   url: https://www.projectsaltbox.com/api/v1/file/3d3ae24b-5248-4184-9b79-b61537a6fd27.pdf
@@ -161,6 +215,16 @@ sources:
   url: https://www.courtlistener.com/docket/72520349/new-jersey-v-united-states-immigration-and-customs-enforcement/
   publisher: CourtListener
   date: '2026-11-10'
+  tier: 1
+- title: Notice of Motion to Enforce the Court's May 12 Order (ECF 62), New Jersey v. ICE, 2:26-cv-02884 (D.N.J.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.0.pdf
+  publisher: U.S. District Court for the District of New Jersey (via RECAP)
+  date: '2026-11-23'
+  tier: 1
+- title: Brief in Support of Motion to Enforce (ECF 62-1), New Jersey v. ICE, 2:26-cv-02884 (D.N.J.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.1.pdf
+  publisher: U.S. District Court for the District of New Jersey (via RECAP)
+  date: '2026-11-23'
   tier: 1
 tags:
 - ice-warehouses
@@ -194,6 +258,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: detention-expansion
+- date: '2026-11-23'
+  date_kind: filing date
+  heading: New Jersey and Roxbury move to enforce the May 12 order
+  claims:
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  event_date_claim: u5
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-expansion
 ---
 
 In a status report filed Friday in their suit against ICE, New Jersey and Roxbury Township told the court that counsel for DHS had advised them "for the first time" that DHS had decided to proceed with pursuing a detention facility at its Roxbury warehouse (filed 11/06/26). The plaintiffs said they contacted DHS after public reporting that DHS had entered a $31.8 million contract to convert the site. DHS counsel could not confirm the report but said "money has been obligated for maintenance, design of ICE’s preferred alternative, and the NEPA analysis of that design." A stipulated order the court entered on May 12, 2026 bars converting the site into a detention center; the plaintiffs wrote that a conversion contract would raise "significant concerns" about DHS's compliance with it. They also cited DHS's admission that on two occasions in September, Immigration and Customs Enforcement (ICE) used the parking lot of the Roxbury warehouse to process individuals whom ICE had apprehended.
@@ -205,3 +283,7 @@ Earlier turns in the Roxbury fight: [[2026-03-20--nj-roxbury-sue-ice-dhs-detenti
 ## Update (2026-11-10, order date): Judge Semper orders a joint status report on a schedule for an amended complaint and renewed injunction motion
 
 After receiving the plaintiffs' status report, Judge Semper ordered the parties to submit a joint status report on or before Tuesday, November 17, 2026. The report is to propose a schedule for future proceedings, including the filing of any amended complaint and renewed motion for preliminary injunction. The order cites the May 12 order.
+
+## Update (2026-11-23, filing date): New Jersey and Roxbury move to enforce the May 12 order
+
+On November 23, 2026, the State of New Jersey and the Township of Roxbury moved to enforce the court’s May 12, 2026 order. Their brief argues that the contract approves interior construction and reconfiguration of office space before environmental reviews are completed, and that it preemptively commits $31 million to “Transition In” activities that include renovations to the facility and the delivery of detention beds. They ask the court to enjoin Defendants from performing, or agreeing to perform, any work at the site for purposes of detention center conversion, to direct Defendants to de-obligate any funds committed for work other than the preparation of facility designs, environmental review and allowed maintenance and security, and to permit Plaintiffs to inspect the warehouse site. The motion is pending.
