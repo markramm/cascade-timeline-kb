@@ -108,7 +108,6 @@ tags:
 - retribution
 actors:
 - Zia Faruqui
-- Nicole Floris
 - Bradley Benavides
 - Kash Patel
 - Donald Trump
