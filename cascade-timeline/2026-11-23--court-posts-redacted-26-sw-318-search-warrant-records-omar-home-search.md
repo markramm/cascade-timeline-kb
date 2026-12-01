@@ -253,6 +253,69 @@ claims:
   id: u16
   outcome: verified
   checked: '2026-11-30'
+- type: date
+  value: 11/30/26
+  span: Case 1:26-mc-00144-JEB Document 36 Filed 11/30/26 Page 1 of 5
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.36.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-01'
+- type: posture
+  value: More than half of the pages that the Government produced were completely black
+  span: More than half of the pages that the Government produced were completely black or contained no substantive information below a header or margin.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.36.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-01'
+- type: posture
+  value: file a public index justifying each remaining redaction
+  span: Judicial Watch respectfully requests that the Court order the Government, within seven days, to (1) file a public index justifying each remaining redaction;
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.36.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-01'
+- type: posture
+  value: Judicial Watch does not seek the affidavit
+  span: Judicial Watch does not seek the affidavit or the Government’s discussion of probable cause at this time and expects those records to be made public at a later date.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.36.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u20
+  outcome: verified
+  checked: '2026-12-01'
+- type: posture
+  value: the government filed an errata disclosing that the government had misstated the position of the House Counsel
+  span: the government filed an errata disclosing that the government had misstated the position of the House Counsel on whether the protections of the Speech or Debate Clause extended to a Member of Congress’s private residence.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.35.0_2.pdf
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2026-12-01'
+- type: posture
+  value: unseal the Search Warrant Records to the maximum extent possible
+  span: unseal the Search Warrant Records to the maximum extent possible.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.35.0_2.pdf
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2026-12-01'
+- type: quote
+  value: “Special Speech or Debate Clause Search Procedures”
+  span: Attachment C to the search warrant, titled “Special Speech or Debate Clause Search Procedures.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.35.0_2.pdf
+  read: fetched
+  source_kind: primary
+  id: u23
+  outcome: verified
+  checked: '2026-12-01'
 tags:
 - omar
 - hsi
@@ -307,6 +370,16 @@ sources:
   publisher: U.S. District Court for the District of Columbia (via RECAP)
   date: '2026-11-30'
   tier: 1
+- title: Judicial Watch's response to the redacted search warrant records, Dkt 36, 1:26-mc-144
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.36.0_1.pdf
+  publisher: U.S. District Court, D.D.C. (RECAP)
+  date: '2026-11-30'
+  tier: 1
+- title: Press Applicants' response to the government's proposed redactions, Dkt 35, 1:26-mc-144
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.35.0_2.pdf
+  publisher: U.S. District Court, D.D.C. (RECAP)
+  date: '2026-11-30'
+  tier: 1
 updates:
 - date: '2026-11-24'
   date_kind: filing date
@@ -340,6 +413,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-election-program
+- date: '2026-11-30'
+  date_kind: filing date
+  heading: Judicial Watch and the press applicants respond to the government's proposed redactions
+  claims:
+  - u17
+  - u18
+  - u19
+  - u20
+  - u21
+  - u22
+  - u23
+  event_date_claim: u17
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-election-program
 ---
 
 On November 23, 2026, Chief Judge James E. Boasberg issued a minute order directing the Clerk's Office to place all documents from the 26-sw-318 docket on the court's public website in redacted form. That is the sealed docket for the search warrant HSI agents executed at Rep. Ilhan Omar's residence on October 12.
@@ -359,3 +447,7 @@ A day earlier, in a second notice regarding unsealing, the government argued tha
 ## Update (2026-11-30, filing date): The New York Times asks the court to reject the government’s proposed redactions
 
 The New York Times Company filed a supplemental memorandum arguing that the court should reject the government’s proposed redactions to the posted search-warrant records. The Times says the government has taken the position that 103 out of the 169 pages should remain completely redacted. It says the remainder is rife with redactions concealing information the court indicated should be disclosed, including the instructions governing the search warrant, multiple docket sheet entries and legal briefing on the Speech or Debate Clause. It also says the government redacted the statutes it cited as grounds for the search.
+
+## Update (2026-11-30, filing date): Judicial Watch and the press applicants respond to the government's proposed redactions
+
+Judicial Watch and the press applicants responded in the unsealing case to the government's proposed redactions to the posted search-warrant records. Judicial Watch wrote that more than half of the pages the government produced were completely black or contained no substantive information below a header or margin. Judicial Watch asked the court to order the government to file a public index justifying each remaining redaction. Judicial Watch also wrote that it does not seek the affidavit or the government's discussion of probable cause at this time. The press applicants asked the court to unseal the Search Warrant Records to the maximum extent possible. The press applicants wrote that the government filed an errata disclosing that the government had misstated the position of the House Counsel on whether the protections of the Speech or Debate Clause extended to a Member of Congress's private residence. They also wrote that Attachment C to the search warrant remains partially sealed. These are the applicants' positions, not findings.
