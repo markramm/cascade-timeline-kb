@@ -20,22 +20,22 @@ sources:
   outlet: The New York Times
   date: '2025-07-02'
   tier: 1
-- title: Trump family's net worth has increased by 2.9 billion thanks to crypto investments
+- title: Trump family's net worth has increased by $2.9 billion thanks to crypto investments
   url: https://www.cbsnews.com/news/trump-family-net-worth-crypto-investments/
   outlet: CBS News
   date: '2025-05-02'
   tier: 1
-- title: 'Donald Trump Net Worth: 620 Million of Crypto Wealth Reshapes Fortune'
+- title: 'Donald Trump Net Worth: $620 Million of Crypto Wealth Reshapes Fortune'
   url: https://www.bloomberg.com/news/features/2025-07-02/donald-trump-net-worth-620-million-of-crypto-wealth-reshapes-fortune
   outlet: Bloomberg
   date: '2025-07-02'
   tier: 1
-- title: 'Day 5: Crypto Has Made Trump 1.2 BILLION Richer – and Counting'
+- title: 'Day 5: Crypto Has Made Trump $1.2 BILLION Richer – and Counting'
   url: https://democrats-financialservices.house.gov/news/documentsingle.aspx?DocumentID=413677
   outlet: House Financial Services Democrats
   date: '2025-01-25'
   tier: 1
-- title: Trump Media builds 2 billion bitcoin hoard, as cryptocurrency swells president's net worth
+- title: Trump Media builds $2 billion bitcoin hoard, as cryptocurrency swells president's net worth
   url: https://www.cnbc.com/2025/07/21/trump-djt-bitcoin-net-worth.html
   outlet: CNBC
   date: '2025-07-21'
@@ -52,3 +52,7 @@ capture_lanes:
 ---
 
 Trump has increased his net worth by billions of dollars through business deals he made since returning to office—though his financials were in dire straits just last year under the weight of massive civil penalties and liabilities
+
+## Correction
+
+*Corrected 2026-12-01.* Four source titles had lost their dollar signs in publication. Restored from the pages: CBS News ("Trump family's net worth has increased by $2.9 billion"), House Financial Services Democrats ("Crypto Has Made Trump $1.2 BILLION Richer") and CNBC ("Trump Media builds $2 billion bitcoin hoard") were fetched. The Bloomberg page returned 403; its "$620 Million" is confirmed by the same story's Bloomberg Law headline, "Trump's $620 Million of Quick Crypto Riches Reshapes His Fortune", which carries it only in the headline. The House Democrats page is dated July 17, 2025, not the January 25 date in the source record; that date is not changed here.

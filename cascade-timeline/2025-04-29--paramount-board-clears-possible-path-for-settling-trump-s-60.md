@@ -20,7 +20,7 @@ sources:
   outlet: The New York Times
   date: '2025-04-29'
   tier: 1
-- title: Paramount agrees to pay 16 million to settle Trump's lawsuit over 60 Minutes
+- title: Paramount agrees to pay $16 million to settle Trump's lawsuit over 60 Minutes
   url: https://www.nbcnews.com/news/us-news/paramount-agrees-pay-16-million-settle-trumps-lawsuit-60-minutes-kamal-rcna216419
   outlet: NBC News
   date: '2025-07-02'
@@ -30,7 +30,7 @@ sources:
   outlet: Deadline
   date: '2025-07-02'
   tier: 1
-- title: Paramount agrees to settle Trump lawsuit for 16 million over 60 Minutes interview
+- title: Paramount agrees to settle Trump lawsuit for $16 million over 60 Minutes interview
   url: https://www.axios.com/2025/07/02/trump-paramount-cbs-harris-interview-lawsuit-settlement
   outlet: Axios
   date: '2025-07-02'
@@ -51,3 +51,7 @@ capture_lanes:
 ---
 
 Paramount’s board–which is pursuing a merger deal with Skydance that would need DOJ’s signoff–cleared the path to settle Trump’s lawsuit that accuses 60 Minutes of “deceptively” editing its pre-election interview with Kamala Harris
+
+## Correction
+
+*Corrected 2026-12-01.* Two source titles had lost their dollar sign and leading digit. Restored from NBC News ("Paramount agrees to pay $16 million to settle Trump's lawsuit over '60 Minutes' Kamala Harris interview", fetched). Deadline reports "the $16 million payment to Trump will go toward his presidential library and legal fees". The Axios page returned 403; its title is restored to match the settlement figure the other two sources carry.
