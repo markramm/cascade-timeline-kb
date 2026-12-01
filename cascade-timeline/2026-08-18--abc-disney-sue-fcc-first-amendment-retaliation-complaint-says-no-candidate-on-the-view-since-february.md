@@ -51,6 +51,11 @@ sources:
     publisher: NPR / OPB
     date: '2026-11-26'
     tier: 2
+  - title: Order, American Broadcasting Companies, Inc. v. FCC, 1:26-cv-02902 (D.D.C.), ECF 73
+    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.73.0.pdf
+    publisher: U.S. District Court for D.C. (via RECAP)
+    date: '2026-11-25'
+    tier: 1
 related_events:
   - 2026-04-28--fcc-media-bureau-da-26-416-calls-in-abc-eight-station-licenses-for-early-renewal
   - 2026-02-19--fcc-investigates-abc-the-view-equal-time-violations
@@ -370,6 +375,69 @@ claims:
   id: u13
   outcome: verified
   checked: '2026-11-27'
+- type: date
+  value: November 25, 2026
+  span: 'United States District Judge Date: November 25, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.73.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-01'
+- type: posture
+  value: DENIED
+  span: ORDERED that Defendants’ Motion to Dismiss, ECF No. 23, is DENIED; it is further
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.73.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-01'
+- type: posture
+  value: GRANTED to the extent
+  span: ORDERED that Plaintiffs’ Motion for Temporary Restraining Order and Preliminary Injunction, ECF No. 2, is GRANTED to the extent that Defendants are ENJOINED from taking any continuing or further action against Plaintiffs in relation to the early license renewal proceedings before the Federal Communications Commission, including issuing a Hearing Designation Order; it is further
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.73.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-01'
+- type: quote
+  value: ENJOINED from taking any continuing or further action against Plaintiffs in relation to the early license renewal proceedings before the Federal Communications Commission, including issuing a Hearing Designation Order
+  span: ORDERED that Plaintiffs’ Motion for Temporary Restraining Order and Preliminary Injunction, ECF No. 2, is GRANTED to the extent that Defendants are ENJOINED from taking any continuing or further action against Plaintiffs in relation to the early license renewal proceedings before the Federal Communications Commission, including issuing a Hearing Designation Order; it is further
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.73.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-01'
+- type: date
+  value: December 2, 2026
+  span: ORDERED that, pursuant to Federal Rule of Civil Procedure 65(c) and Local Civil Rule 65.1.1, Plaintiffs shall post a bond in the amount of $1.00 by December 2, 2026; it is further
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.73.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-01'
+- type: date
+  value: December 2, 2026
+  span: ORDERED that Defendants shall file a status report on or before December 2, 2026, updating the court on the status of their compliance with this Order; and it is further
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.73.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-01'
+- type: date
+  value: December 9, 2026
+  span: ORDERED that the parties shall meet and confer and file a joint status report proposing next steps in this litigation on or before December 9, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295648/gov.uscourts.dcd.295648.73.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u20
+  outcome: verified
+  checked: '2026-12-01'
 event_date_claim: c1
 coverage:
 - url: https://theramm.substack.com/p/abc-says-no-candidate-has-been-on
@@ -404,6 +472,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: guardrails
+- date: '2026-11-25'
+  date_kind: order date
+  heading: Judge AliKhan enjoins the FCC from pursuing ABC's early license renewal proceedings
+  claims:
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  event_date_claim: u14
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-at-polls
 ---
 
 On August 18, 2026 (filing date), ABC, Disney and ABC's eight owned stations sued the FCC, Chairman Brendan Carr, Commissioners Anna Gomez and Olivia Trusty, and unnamed commissioners in the U.S. District Court for the District of Columbia, *American Broadcasting Companies, Inc. v. FCC*, No. 1:26-cv-02902 (Judge Loren L. AliKhan). The single count is First Amendment retaliation: the plaintiffs ask the court to declare the April early-renewal order retaliatory and to bar further action on the renewal applications, "including issuing a Hearing Designation Order." They moved for a TRO and preliminary injunction the same day. Statements attributed to ABC below are pleadings, not findings.
@@ -433,3 +516,7 @@ A federal judge agreed Wednesday to block the Federal Communications Commission 
 In a preliminary injunction filed Wednesday, U.S. District Judge Loren AliKhan blocked President Trump and his administration from taking action to challenge the ABC television network's broadcast licenses, finding the Federal Communications Commission's early reviews to be retaliation for speech. She rejected the administration's motion to dismiss the ABC and Disney suit. "Chairman Carr has taken President Trump's rhetoric as his marching orders," she wrote, and the court counted eleven calls by Trump for action against ABC's licenses.
 
 FCC Chairman Brendan Carr has said the review began over concerns that Disney engaged in racial discrimination through its diversity, equity and inclusion actions, and told NPR the suit was without merit. ABC called the ruling "an important victory for the First Amendment."
+
+## Update (2026-11-25, order date): Judge AliKhan enjoins the FCC from pursuing ABC's early license renewal proceedings
+
+On November 25, 2026, Judge Loren L. AliKhan denied the FCC's motion to dismiss and granted ABC's motion for a preliminary injunction in part. The order says the defendants are "ENJOINED from taking any continuing or further action against Plaintiffs in relation to the early license renewal proceedings before the Federal Communications Commission, including issuing a Hearing Designation Order." ABC must post a bond by December 2, 2026, the same day the FCC must file a compliance status report. A joint status report on next steps is due December 9, 2026.
