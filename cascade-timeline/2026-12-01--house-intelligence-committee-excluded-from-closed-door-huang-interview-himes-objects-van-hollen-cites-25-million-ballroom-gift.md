@@ -95,6 +95,60 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-01'
+- type: date
+  value: Tuesday
+  span: Huang arrived at the Capitol shortly before 8:30 a.m. ET on Tuesday to answer questions from several House committees under the threat of a subpoena.
+  url: https://www.cbsnews.com/sanfrancisco/news/nvidia-jensen-huang-alice-huang-congress-hearing/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-01'
+- type: attribution
+  value: under the threat of a subpoena
+  span: Huang arrived at the Capitol shortly before 8:30 a.m. ET on Tuesday to answer questions from several House committees under the threat of a subpoena.
+  url: https://www.cbsnews.com/sanfrancisco/news/nvidia-jensen-huang-alice-huang-congress-hearing/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-01'
+- type: attribution
+  value: never provided confidential or sensitive information
+  span: Nvidia CEO Jensen Huang told a congressional panel on Tuesday that he never provided confidential or sensitive information to Alice Huang, the former Megaspeed executive who is suspected of being a Chinese spy.
+  url: https://www.cbsnews.com/sanfrancisco/news/nvidia-jensen-huang-alice-huang-congress-hearing/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-01'
+- type: attribution
+  value: suspected of being a Chinese spy
+  span: Nvidia CEO Jensen Huang told a congressional panel on Tuesday that he never provided confidential or sensitive information to Alice Huang, the former Megaspeed executive who is suspected of being a Chinese spy.
+  url: https://www.cbsnews.com/sanfrancisco/news/nvidia-jensen-huang-alice-huang-congress-hearing/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-01'
+- type: quote
+  value: has not sold restricted chips to any customer it believed was diverting or would divert chips to China,
+  span: In an opening statement, Jensen Huang also said Nvidia "has not sold restricted chips to any customer it believed was diverting or would divert chips to China." He said that, to his knowledge, Singapore-based Megaspeed "did not divert chips to China."
+  url: https://www.cbsnews.com/sanfrancisco/news/nvidia-jensen-huang-alice-huang-congress-hearing/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-01'
+- type: quote
+  value: did not divert chips to China.
+  span: In an opening statement, Jensen Huang also said Nvidia "has not sold restricted chips to any customer it believed was diverting or would divert chips to China." He said that, to his knowledge, Singapore-based Megaspeed "did not divert chips to China."
+  url: https://www.cbsnews.com/sanfrancisco/news/nvidia-jensen-huang-alice-huang-congress-hearing/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-01'
 tags:
 - nvidia
 - congressional-oversight
@@ -120,6 +174,26 @@ sources:
   publisher: NBC News
   date: '2026-11-29'
   tier: 2
+- title: 'CBS News: Read Jensen Huang''s opening statement from his closed-door congressional hearing'
+  url: https://www.cbsnews.com/sanfrancisco/news/nvidia-jensen-huang-alice-huang-congress-hearing/
+  publisher: CBS News
+  date: '2026-12-01'
+  tier: 2
+updates:
+- date: '2026-12-01'
+  date_kind: interview date
+  heading: 'Huang''s opening statement: Nvidia did not knowingly sell restricted chips for diversion to China'
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: michigan-senate-influence
 ---
 
 The House Intelligence Committee has been excluded from the closed-door interview of Nvidia CEO Jensen Huang, which NBC reported was set for Dec. 1 before the House Foreign Affairs Committee, with Senate Banking Committee testimony on Dec. 3. Ranking Member Jim Himes said the committee is uniquely positioned to ask "how export controls on chips may have been evaded and why Nvidia's most advanced chips ended up in China". ABC reports that committee staff said Chairman Rick Crawford planned to focus on questions that could only be addressed in a classified setting.
@@ -127,3 +201,7 @@ The House Intelligence Committee has been excluded from the closed-door intervie
 ABC reports Alice Huang allegedly helped divert chips to China through Singapore-based Megaspeed, an allegation, and NBC reports Huang was reinstated after President Trump urged Nvidia's board to bring him back. In Sunday interviews, Sen. Chris Van Hollen pointed to Nvidia's $25 million contribution to the ballroom renovation and asked whether this is "a case where corruption is undermining our national security", and Rep. Michael McCaul called the reinstatement "a national security risk".
 
 Earlier developments are in [[2026-11-23--nvidia-board-reinstates-jensen-huang-ceo-after-trump-says-he-convinced-board]] and [[2026-11-25--reuters-doj-did-not-formally-investigate-huang-before-reinstatement]].
+
+## Update (2026-12-01, interview date): Huang's opening statement: Nvidia did not knowingly sell restricted chips for diversion to China
+
+CBS News published Jensen Huang's opening statement to the closed-door interview. Huang arrived at the Capitol on Tuesday to answer questions from several House committees under the threat of a subpoena. CBS reports he told the panel he never provided confidential or sensitive information to a former Megaspeed executive suspected of being a Chinese spy. In the statement he said Nvidia "has not sold restricted chips to any customer it believed was diverting or would divert chips to China," and that, to his knowledge, Singapore-based Megaspeed "did not divert chips to China."
