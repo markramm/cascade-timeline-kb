@@ -164,6 +164,9 @@ related_events:
 - 2026-07-02--dhs-buys-corecivic-otay-mesa-california-city-1-5b-oversight-shield
 capture_lanes:
 - Democratic Erosion
+coverage:
+  - url: https://www.murray.senate.gov/senator-murray-calls-for-immediate-inspector-general-investigation-into-dhs-453-million-acquisition-of-northwest-ice-processing-center/
+    title: "Senator Murray calls for immediate Inspector General investigation into DHS $453 million acquisition of Northwest ICE Processing Center"
 updates:
 - date: '2026-11-18'
   date_kind: release date
