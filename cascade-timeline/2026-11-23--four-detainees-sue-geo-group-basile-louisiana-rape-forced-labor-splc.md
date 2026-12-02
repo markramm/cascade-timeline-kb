@@ -158,7 +158,7 @@ claims:
   id: u9
   outcome: verified
   checked: '2026-11-25'
-approved_names: [David Courvelle]
+approved_names: [David Courvelle, Luis Renteria-Gonzalez, Mario Garcia-Valenzuela, Kenia Campos-Flores]  # plaintiffs: named by their counsel (SPLC); Mark approved 2026-12-02
 tags:
 - detention
 - geo-group
