@@ -36,6 +36,16 @@ sources:
   outlet: Office of the Clerk, U.S. House of Representatives
   date: '2026-11-11'
   tier: 1
+- title: House overwhelmingly passes bill to compel the release of more Epstein records
+  url: https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records
+  publisher: PBS News (AP)
+  date: '2026-12-01'
+  tier: 1
+- title: House overwhelmingly passes new Epstein files bill, but four Republicans oppose it
+  url: https://www.yahoo.com/news/politics/articles/house-passes-bill-aimed-forcing-230829601.html
+  publisher: Yahoo News
+  date: '2026-12-01'
+  tier: 2
 claims:
 - id: c1
   type: date
@@ -117,6 +127,59 @@ claims:
   url: https://www.goodmorningamerica.com/news/story/discharge-petition-2nd-epstein-files-bill-secures-218-138057235
   read: fetched
   source_kind: secondary
+- type: figure
+  value: 419-4
+  qualifier: passed
+  span: The bill passed by a 419-4 vote.
+  url: https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-02'
+- type: quote
+  value: 'Four GOP lawmakers voted against it: Reps. Pete Sessions, Tom McClintock, Clay Higgins and John Rutherford.'
+  qualifier: voted against it
+  span: 'Four GOP lawmakers voted against it: Reps. Pete Sessions, Tom McClintock, Clay Higgins and John Rutherford.'
+  url: https://www.yahoo.com/news/politics/articles/house-passes-bill-aimed-forcing-230829601.html
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-02'
+- type: date
+  value: Dec 1, 2026
+  qualifier: Dec 1, 2026
+  span: Dec 1, 2026 6:23 PM EST
+  url: https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-02'
+- type: quote
+  value: The Senate would also have to pass the Epstein bill
+  qualifier: would also have to pass
+  span: The Senate would also have to pass the Epstein bill
+  url: https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-02'
+updates:
+- date: '2026-12-01'
+  date_kind: House floor vote
+  heading: House passes Epstein Files Transparency Act II 419-4
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u3
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: none
 ---
 
 On Wednesday, the Epstein Files Transparency Act II discharge petition reached 218 signatures, according to ABC News. ABC reported that all 214 Democrats and four Republicans signed. The four Republicans were Thomas Massie, Nancy Mace, Ralph Norman and Brian Fitzpatrick.
@@ -127,3 +190,6 @@ The bill would let state attorneys general, victims and members of Congress sue 
 
 Under House Rule XV, clause 2(c), a motion to discharge that has been on the calendar at least seven legislative days becomes privileged at a time the Speaker designates, within two legislative days after a signer announces an intention to offer it. ABC reported that any floor action would come after the Thanksgiving recess, potentially as early as Dec. 2 or 3.
 
+## Update (2026-12-01, House floor vote): House passes Epstein Files Transparency Act II 419-4
+
+The bill passed by a 419-4 vote, according to the Associated Press report carried by PBS News. Four Republicans voted against it: Pete Sessions, Tom McClintock, Clay Higgins and John Rutherford, according to Yahoo News. The Senate would also have to pass the bill before it goes to the president, according to PBS News.
