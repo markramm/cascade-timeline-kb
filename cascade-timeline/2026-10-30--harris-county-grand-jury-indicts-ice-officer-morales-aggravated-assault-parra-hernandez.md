@@ -237,6 +237,70 @@ claims:
   id: u18
   outcome: verified
   checked: '2026-11-19'
+- type: date
+  value: December 1, 2026
+  span: Published December 1, 2026 at 9:06 PM CST
+  url: https://www.tpr.org/news/2026-12-02/ice-agent-indicted-for-running-over-houston-man-files-notice-of-removal-to-push-case-to-federal-court
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2026-12-02'
+- type: posture
+  value: filed to move his case from Harris County District Court to federal court
+  span: Lawyers for the Immigration and Customs Enforcement (ICE) agent who is accused of intentionally striking an undocumented immigrant in North Houston in early October have filed to move his case from Harris County District Court to federal court.
+  url: https://www.tpr.org/news/2026-12-02/ice-agent-indicted-for-running-over-houston-man-files-notice-of-removal-to-push-case-to-federal-court
+  read: fetched
+  source_kind: secondary
+  id: u20
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: federal officer removal statute
+  span: argued the case should be moved under the federal officer removal statute that protects federal officers when states prosecute them for acts within the scope of their federal duties.
+  url: https://www.tpr.org/news/2026-12-02/ice-agent-indicted-for-running-over-houston-man-files-notice-of-removal-to-push-case-to-federal-court
+  read: fetched
+  source_kind: secondary
+  id: u21
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: will object
+  span: Harris County District Attorney Sean Teare said his team will object to the defense citing the removal statute.
+  url: https://www.tpr.org/news/2026-12-02/ice-agent-indicted-for-running-over-houston-man-files-notice-of-removal-to-push-case-to-federal-court
+  read: fetched
+  source_kind: secondary
+  id: u22
+  outcome: verified
+  checked: '2026-12-02'
+- type: date
+  value: early January
+  span: While the federal courts weigh absorbing the case into their system, the judge set the next hearing for early January.
+  url: https://www.tpr.org/news/2026-12-02/ice-agent-indicted-for-running-over-houston-man-files-notice-of-removal-to-push-case-to-federal-court
+  read: fetched
+  source_kind: secondary
+  id: u23
+  outcome: verified
+  checked: '2026-12-02'
+- type: figure
+  value: $30,000
+  span: Morales is currently out on a $30,000 bond after he surrendered himself to the court on Nov. 2.
+  url: https://www.tpr.org/news/2026-12-02/ice-agent-indicted-for-running-over-houston-man-files-notice-of-removal-to-push-case-to-federal-court
+  read: fetched
+  source_kind: secondary
+  qualifier: bond
+  id: u24
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: paid administrative leave
+  span: According to the ICE field office director present at today’s hearing Morales remains on paid administrative leave with the agency.
+  url: https://www.tpr.org/news/2026-12-02/ice-agent-indicted-for-running-over-houston-man-files-notice-of-removal-to-push-case-to-federal-court
+  read: fetched
+  source_kind: secondary
+  id: u25
+  outcome: verified
+  checked: '2026-12-02'
 sources:
 - title: ICE agent indicted for striking, injuring immigrant with vehicle in Houston (NBC News)
   url: https://www.nbcnews.com/news/us-news/ice-agent-indicted-striking-injuring-immigrant-vehicle-houston-rcna606370
@@ -263,6 +327,11 @@ sources:
   publisher: The Texas Tribune
   date: '2026-10-30'
   tier: 1
+- title: ICE agent indicted for running over Houston man files notice of removal to push case to federal court
+  url: https://www.tpr.org/news/2026-12-02/ice-agent-indicted-for-running-over-houston-man-files-notice-of-removal-to-push-case-to-federal-court
+  publisher: Houston Public Media (via Texas Public Radio)
+  date: '2026-12-01'
+  tier: 2
 tags:
 - ice
 - use-of-force
@@ -311,6 +380,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-dhs-detention
+- date: '2026-12-01'
+  date_kind: publication date
+  heading: The indicted officer's lawyers file to move the case to federal court; the district attorney will object
+  claims:
+  - u19
+  - u20
+  - u21
+  - u22
+  - u23
+  - u24
+  - u25
+  event_date_claim: u19
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 A Texas grand jury indicted ICE officer Mario Alberto Morales on a charge of aggravated assault with a deadly weapon, alleging he drove his vehicle into Miguel Parra Hernandez, who was on foot, earlier in October in Houston. The indictment was returned by a Harris County grand jury Friday morning, District Attorney Sean Teare said ([NBC News](https://www.nbcnews.com/news/us-news/ice-agent-indicted-striking-injuring-immigrant-vehicle-houston-rcna606370)). An indictment is an accusation.
@@ -330,3 +414,7 @@ A Houston television station reported on Nov. 18 that Morales was disciplined tw
 At a news conference on Oct. 30, the Harris County District Attorney's office released public media assets in the case: a video and a 911 call ([DA's office](https://dao.harriscountytx.gov/Newsroom/News-Releases/media-assets-grand-jury-returns-indictment-in-ice-related-crash-in-west-houston)). Surveillance footage from a nearby business, the Texas Tribune reported, showed a black SUV driven by Morales pursuing one of the men from behind. The District Attorney's office also shared ICE body camera footage that showed Morales swerve toward Parra-Hernandez at the moment of impact ([Texas Tribune](https://www.texastribune.org/2026/10/30/ice-agent-indictment-criminal-charges-texas/)).
 
 In the 911 call the office released, Morales said, "I tried to get around him, and he hit my car." Morales told another ICE agent nearby, "I was coming and I hit him with the car." Teare said Morales was one of the surge hires in 2025. ICE said agents were searching for a man; that man's daughter later told the New York Times that her father died nearly a decade ago. Teare said Parra-Hernandez is in a rehabilitation facility and still faces deportation. An indictment is an accusation.
+
+## Update (2026-12-01, publication date): The indicted officer's lawyers file to move the case to federal court; the district attorney will object
+
+Houston Public Media reported on December 1, 2026 that lawyers for the indicted officer filed to move his case from Harris County District Court to federal court under the federal officer removal statute. Harris County District Attorney Sean Teare said his office will object. While the federal courts weigh the request, the state judge set the next hearing for early January. The officer is out on a $30,000 bond and remains on paid administrative leave, according to the ICE field office director at the hearing.

@@ -75,6 +75,87 @@ claims:
   id: u4
   outcome: verified
   checked: '2026-10-31'
+- type: date
+  value: 12/01/26
+  span: Case 1:26-cv-02928-CKK Document 21 Filed 12/01/26 Page 1 of 4
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-02'
+- type: date
+  value: November 20, 2026
+  span: By letter dated November 20, 2026, the FBI advised Plaintiff that no responsive records were located.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: voter fraud
+  span: using the search terms “vote,” “ballot,” “seized,” “voter fraud,” and “voting machines.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: does not possess records responsive to the request
+  span: 'CRM: CRM has issued its final response to Plaintiff and concluded it does not possess records responsive to the request.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: does not possess records responsive to the request
+  span: 'CRT: CRT has issued its final response to Plaintiff and concluded it does not possess records responsive to the request.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: identified records potentially responsive
+  span: OIP has now completed its initial review of these search results, and has identified records potentially responsive to Plaintiff’s request.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: not yet possible to estimate
+  span: Accordingly, it is not yet possible to estimate the anticipated number of records responsive to Plaintiff’s FOIA request to OIP, or the anticipated date(s) for release of any responsive records.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-02'
+- type: date
+  value: December 9
+  span: The DNC expects to discuss these search terms during the parties’ planned meet and confer currently scheduled for December 9, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-02'
+- type: date
+  value: December 15, 2026
+  span: the parties will file another Joint Status Report on or before December 15, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-02'
 sources:
 - title: "DNC v. U.S. Department of Justice, No. 1:26-cv-02928 (D.D.C.), docket entries 16 and Oct. 16 minute order (CourtListener/RECAP; Dkt. 16 itself is not in RECAP)"
   url: https://www.courtlistener.com/docket/74675703/democratic-national-committee-v-us-department-of-justice/
@@ -90,6 +171,11 @@ sources:
   url: https://www.democracydocket.com/wp-content/uploads/2026/08/2026-10-30-Joint-status-report-.pdf
   publisher: Democracy Docket (court filing PDF)
   date: '2026-10-30'
+  tier: 1
+- title: DNC v. U.S. Department of Justice, D.D.C. 1:26-cv-02928, ECF 21 (joint status report)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
+  publisher: U.S. District Court, D.D.C. (via RECAP)
+  date: '2026-12-01'
   tier: 1
 tags:
 - election-capture
@@ -119,6 +205,23 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: dnc-foia-ballot-seizure
+- date: '2026-12-01'
+  date_kind: filing date
+  heading: 'Third joint status report: FBI reports no records; DOJ''s Office of Information Policy has found potentially responsive records'
+  claims:
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  event_date_claim: u5
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: fulton-records-ladder
 ---
 
 Democracy Docket reports that the DNC's side of the joint status report in its FOIA suit over ballot-seizure plans called the acting Deputy Attorney General's California letter "a plausible threat that DOJ will attempt to engage in warrant-based ballot seizure," and that the Criminal Division's final response letter said "no responsive records." That is the DNC's inference as relayed by Democracy Docket; DOJ has not said it plans any seizure. I could not read the report itself, which is not on RECAP.
@@ -128,3 +231,7 @@ Context: [[2026-09-23--democracy-docket-reports-kollar-kotelly-rejects-doj-delay
 ## Update (2026-10-30, filing date): Second joint status report filed
 
 In the second joint status report (filed October 30, 2026), the Justice Department said the Criminal Division and the Civil Rights Division had each issued a final response and "concluded it does not possess records responsive to the request"; the FBI is still searching and "anticipates being able to provide an update within the next 30 days." The DNC's section says the Civil Rights Division's result deepens its concern that the search was not reasonable, and that it has asked to meet and confer. The next report is due on or before November 13, 2026.
+
+## Update (2026-12-01, filing date): Third joint status report: FBI reports no records; DOJ's Office of Information Policy has found potentially responsive records
+
+In a joint status report filed 12/01/26, the Justice Department said the FBI advised the DNC by letter dated November 20, 2026 that no responsive records were located, after searching with terms including voter fraud and voting machines. The Criminal Division and the Civil Rights Division both gave final responses that they do not possess responsive records. The Office of Information Policy has identified records potentially responsive to the request and begun processing them, and said it is not yet possible to estimate how many will be released or when. The DNC is reviewing the components' search terms ahead of a December 9 meet and confer, and the next joint status report is due by December 15, 2026.
