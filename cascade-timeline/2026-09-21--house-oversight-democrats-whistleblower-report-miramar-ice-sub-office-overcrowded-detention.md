@@ -258,6 +258,81 @@ claims:
   id: u6
   outcome: unreachable
   checked: '2026-10-27'
+- type: date
+  value: November 30, 2026
+  span: DONE AND ORDERED in Chambers at Miami, Florida, on November 30, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.54.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-02'
+- type: posture
+  value: granted in part
+  span: 'Accordingly, it is ORDERED AND ADJUDGED that Plaintiffs’ Motion for Expedited Discovery, ECF No. [32], is GRANTED IN PART and DENIED IN PART as follows:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.54.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-02'
+- type: figure
+  value: fourteen (14)
+  span: Defendants shall serve responses and objections and produce nonprivileged responsive documents within fourteen (14) days after service of the authorized requests and shall provide weekly updates to population data through the preliminary-injunction hearing.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.54.0.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: days
+  id: u9
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: weekly updates to population data
+  span: Defendants shall serve responses and objections and produce nonprivileged responsive documents within fourteen (14) days after service of the authorized requests and shall provide weekly updates to population data through the preliminary-injunction hearing.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.54.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-02'
+- type: figure
+  value: one
+  span: Plaintiffs are permitted to an inspection under Rule 34(a)(2) on the terms set forth in ECF No. [32-1], except that Plaintiffs are limited to one inspection, and on no less than 7 days’ written notice to Defendants’ counsel.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.54.0.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: inspection
+  id: u11
+  outcome: verified
+  checked: '2026-12-02'
+- type: figure
+  value: '7'
+  span: Plaintiffs are permitted to an inspection under Rule 34(a)(2) on the terms set forth in ECF No. [32-1], except that Plaintiffs are limited to one inspection, and on no less than 7 days’ written notice to Defendants’ counsel.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.54.0.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: days
+  id: u12
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: suspend routine overwriting of footage from cameras covering hold rooms
+  span: Defendants shall also suspend routine overwriting of footage from cameras covering hold rooms and other
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.54.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: conflicting declarations
+  span: The parties filed conflicting declarations in support of their position on the Motion for Preliminary Injunction, and the requested discovery will allow the Court to assess the actual conditions of confinement, evaluate the parties’ declarations, resolve factual disputes, and properly adjudicate the pending
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.54.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-02'
 tags:
 - ice-detention
 - overcrowding
@@ -308,6 +383,11 @@ sources:
   publisher: CourtListener/RECAP
   date: '2026-10-27'
   tier: 1
+- title: Salmeron v. Noem, S.D. Fla. 1:26-cv-26911, ECF 54 (order on expedited discovery)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.54.0.pdf
+  publisher: U.S. District Court, S.D. Fla. (via RECAP)
+  date: '2026-11-30'
+  tier: 1
 corrections:
 - date: '2026-10-13'
   was: 'Title: "House Oversight Democrats Release Whistleblower Report: Miramar ICE Check-In Office Held 342 People, Capacity 50"; "the building, with its maximum capacity of 50 people, at one point held 342 people"'
@@ -344,6 +424,22 @@ updates:
   verification: captured
   captured_by: capture-watch
   cluster: ice-detention-miramar
+- date: '2026-11-30'
+  date_kind: order date
+  heading: Judge Bloom orders expedited discovery and a halt to overwriting Miramar hold-room camera footage
+  claims:
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  event_date_claim: u7
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 Reps. Robert Garcia, Bennie G. Thompson and Maxwell Frost, the Ranking Members of the House Oversight and Homeland Security committees and an Oversight subcommittee, wrote to the Acting ICE Director and the DHS Inspector General on September 21, 2026, citing confidential whistleblower disclosures about the Miramar, Florida ICE office. The letters say the whistleblowers are ICE employees. They say the facility, with "a rated capacity of 56 people," is "allegedly routinely detaining hundreds, including up to 342 people during one day in August." The 342 is what the employees alleged to the lawmakers, not a count. The letters say Democrats on the Oversight and Homeland Security committees "are investigating," and describe brutal conditions that put "staff, detainees, and the public at imminent risk of serious harm or death." The facility is intended as a check-in and processing center where people are held for less than 12 hours.
@@ -353,3 +449,7 @@ ICE has denied overcrowding allegations: in July, NBC6 reported that ICE called 
 ## Update (2026-10-16, order entered): Judge Bloom denies a TRO in the Miramar class action and holds the preliminary injunction in abeyance
 
 In Salmeron v. Secretary of the U.S. Department of Homeland Security in the Southern District of Florida, a paperless order entered 10/16/2026 denied the plaintiffs' request for a temporary restraining order "as the Expedited Motion seeks relief that extends beyond preserving the status quo." The order held the request for a preliminary injunction "in abeyance until Plaintiffs file a notice with the Court verifying that Defendants have been served with the Expedited Motion," and said that after verification the Court "will set a hearing" on it. The plaintiffs filed that notice on 10/21/2026. On the same day a second paperless order set the government's response to the class-certification motion for "November 20, 2026." In the docket copy read for this update, no preliminary-injunction hearing date appears among the entries.
+
+## Update (2026-11-30, order date): Judge Bloom orders expedited discovery and a halt to overwriting Miramar hold-room camera footage
+
+In the detainees' proposed class action, Judge Beth Bloom on November 30, 2026 granted in part the detainee plaintiffs' motion for expedited discovery. Defendants must respond to the authorized requests within fourteen (14) days and give weekly updates to population data through the preliminary-injunction hearing; plaintiffs are limited to one inspection, on 7 days' notice. Defendants must also suspend routine overwriting of footage from cameras covering hold rooms. The court noted that the parties filed conflicting declarations on the preliminary-injunction motion.
