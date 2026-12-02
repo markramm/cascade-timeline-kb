@@ -56,6 +56,11 @@ sources:
     publisher: U.S. District Court for D.C. (via RECAP)
     date: '2026-11-25'
     tier: 1
+  - title: Judge blocks FCC from early license review for ABC, which network says has had a chilling effect
+    url: https://apnews.com/article/fcc-abc-ruling-editorial-content-f04f6b2b1a17fc10f2da11e4fd83a9df
+    publisher: Associated Press
+    date: '2026-12-02'
+    tier: 2
 related_events:
   - 2026-04-28--fcc-media-bureau-da-26-416-calls-in-abc-eight-station-licenses-for-early-renewal
   - 2026-02-19--fcc-investigates-abc-the-view-equal-time-violations
@@ -438,6 +443,42 @@ claims:
   id: u20
   outcome: verified
   checked: '2026-12-01'
+- type: date
+  value: on Wednesday
+  span: WASHINGTON (AP) — A federal judge on Wednesday blocked the Federal Communications Commission from conducting an early review of ABC’s broadcast licenses , agreeing with the network that the Trump administration was chilling the network’s free speech rights.
+  url: https://apnews.com/article/fcc-abc-ruling-editorial-content-f04f6b2b1a17fc10f2da11e4fd83a9df
+  read: fetched
+  source_kind: secondary
+  id: u21
+  outcome: verified
+  checked: '2026-12-02'
+- type: posture
+  value: likely to succeed on its First Amendment claim
+  span: AliKhan noted in her ruling that the network was likely to succeed on its First Amendment claim.
+  url: https://apnews.com/article/fcc-abc-ruling-editorial-content-f04f6b2b1a17fc10f2da11e4fd83a9df
+  read: fetched
+  source_kind: secondary
+  id: u22
+  outcome: verified
+  checked: '2026-12-02'
+- type: posture
+  value: had not specified what those future threats might be beyond the early license renewal proceedings
+  span: AliKhan said the network had not specified what those future threats might be beyond the early license renewal proceedings.
+  url: https://apnews.com/article/fcc-abc-ruling-editorial-content-f04f6b2b1a17fc10f2da11e4fd83a9df
+  read: fetched
+  source_kind: secondary
+  id: u23
+  outcome: verified
+  checked: '2026-12-02'
+- type: posture
+  value: granted ABC’s request for a temporary restraining order and a preliminary injunction on First Amendment grounds
+  span: U.S. District Judge Loren AliKhan in Washington, D.C., granted ABC’s request for a temporary restraining order and a preliminary injunction on First Amendment grounds.
+  url: https://apnews.com/article/fcc-abc-ruling-editorial-content-f04f6b2b1a17fc10f2da11e4fd83a9df
+  read: fetched
+  source_kind: secondary
+  id: u24
+  outcome: verified
+  checked: '2026-12-02'
 event_date_claim: c1
 coverage:
 - url: https://theramm.substack.com/p/abc-says-no-candidate-has-been-on
@@ -487,6 +528,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-at-polls
+- date: '2026-12-02'
+  date_kind: order date
+  heading: Judge AliKhan blocks the FCC's early review of ABC's licenses
+  claims:
+  - u21
+  - u22
+  - u23
+  - u24
+  event_date_claim: u21
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: platform-power-2026
 ---
 
 On August 18, 2026 (filing date), ABC, Disney and ABC's eight owned stations sued the FCC, Chairman Brendan Carr, Commissioners Anna Gomez and Olivia Trusty, and unnamed commissioners in the U.S. District Court for the District of Columbia, *American Broadcasting Companies, Inc. v. FCC*, No. 1:26-cv-02902 (Judge Loren L. AliKhan). The single count is First Amendment retaliation: the plaintiffs ask the court to declare the April early-renewal order retaliatory and to bar further action on the renewal applications, "including issuing a Hearing Designation Order." They moved for a TRO and preliminary injunction the same day. Statements attributed to ABC below are pleadings, not findings.
@@ -520,3 +573,7 @@ FCC Chairman Brendan Carr has said the review began over concerns that Disney en
 ## Update (2026-11-25, order date): Judge AliKhan enjoins the FCC from pursuing ABC's early license renewal proceedings
 
 On November 25, 2026, Judge Loren L. AliKhan denied the FCC's motion to dismiss and granted ABC's motion for a preliminary injunction in part. The order says the defendants are "ENJOINED from taking any continuing or further action against Plaintiffs in relation to the early license renewal proceedings before the Federal Communications Commission, including issuing a Hearing Designation Order." ABC must post a bond by December 2, 2026, the same day the FCC must file a compliance status report. A joint status report on next steps is due December 9, 2026.
+
+## Update (2026-12-02, order date): Judge AliKhan blocks the FCC's early review of ABC's licenses
+
+On Wednesday, U.S. District Judge Loren AliKhan granted ABC's request for a temporary restraining order and a preliminary injunction on First Amendment grounds, blocking the FCC's early review of ABC's broadcast licenses, AP reported. AliKhan wrote that the network was likely to succeed on its First Amendment claim. She rejected ABC's broader request to bar the FCC from any formal or informal action to coerce it, saying the network had not specified what those future threats might be beyond the early license renewal proceedings.
