@@ -182,6 +182,88 @@ claims:
   id: u10
   outcome: verified
   checked: '2026-10-28'
+- type: date
+  value: November 13, 2026
+  span: November 13, 2026 Markwayne Mullin Secretary of Homeland Security Department of Homeland Security
+  url: https://jayapal.house.gov/wp-content/uploads/2026/12/11-13-2026-Comment-Letter-on-DHS-Shortening-Refugee-Termination-Notice-Response-Period.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: leading lawmakers in a comment to the Department of Homeland Security
+  span: U.S. Representative Pramila Jayapal (WA-07) and Senator Chris Van Hollen (D-MD) are leading lawmakers in a comment to the Department of Homeland Security (DHS) to oppose the interim final rule
+  url: https://jayapal.house.gov/2026/12/01/jayapal-van-hollen-lead-lawmakers-to-oppose-dhs-rule-stripping-refugees-of-status/
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-02'
+- type: figure
+  value: 186,000
+  qualifier: could affect up to
+  span: By DHS’ own estimates, this new rule could affect up to 186,000 refugees.
+  url: https://jayapal.house.gov/wp-content/uploads/2026/12/11-13-2026-Comment-Letter-on-DHS-Shortening-Refugee-Termination-Notice-Response-Period.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-02'
+- type: quote
+  value: prior to a notice and comment period
+  span: This rule change—which went into effect prior to a notice and comment period—effectively denies refugees a meaningful opportunity to respond
+  url: https://jayapal.house.gov/wp-content/uploads/2026/12/11-13-2026-Comment-Letter-on-DHS-Shortening-Refugee-Termination-Notice-Response-Period.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-02'
+- type: quote
+  value: may be terminated only if the government determines that the individual did not meet the statutory definition of a refugee at the time of admission
+  span: The Immigration and Nationality Act makes clear that refugee status may be terminated only if the government determines that the individual did not meet the statutory definition of a refugee at the time of admission
+  url: https://jayapal.house.gov/wp-content/uploads/2026/12/11-13-2026-Comment-Letter-on-DHS-Shortening-Refugee-Termination-Notice-Response-Period.pdf
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-02'
+- type: quote
+  value: an extraordinarily short and wholly inadequate window
+  span: 10 days to contest the termination of their status is an extraordinarily short and wholly inadequate window to make a case for their continued refuge.
+  url: https://jayapal.house.gov/wp-content/uploads/2026/12/11-13-2026-Comment-Letter-on-DHS-Shortening-Refugee-Termination-Notice-Response-Period.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: reverse this decision
+  span: We urge you to reverse this decision and continue the American tradition of serving as a land of refuge for the most at-risk and vulnerable.
+  url: https://jayapal.house.gov/wp-content/uploads/2026/12/11-13-2026-Comment-Letter-on-DHS-Shortening-Refugee-Termination-Notice-Response-Period.pdf
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: Secretary of Homeland Security
+  span: Markwayne Mullin Secretary of Homeland Security
+  url: https://jayapal.house.gov/wp-content/uploads/2026/12/11-13-2026-Comment-Letter-on-DHS-Shortening-Refugee-Termination-Notice-Response-Period.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-02'
+- type: attribution
+  value: also signed by Senators
+  span: The letter was also signed by Senators Angela D. Alsobrooks (MD)
+  url: https://jayapal.house.gov/2026/12/01/jayapal-van-hollen-lead-lawmakers-to-oppose-dhs-rule-stripping-refugees-of-status/
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-02'
 tags:
 - immigration-enforcement
 - refugee-status-termination
@@ -212,6 +294,16 @@ sources:
   publisher: CourtListener
   date: '2026-10-28'
   tier: 1
+- title: Van Hollen and Jayapal comment letter to Secretary Mullin and Director Edlow
+  url: https://jayapal.house.gov/wp-content/uploads/2026/12/11-13-2026-Comment-Letter-on-DHS-Shortening-Refugee-Termination-Notice-Response-Period.pdf
+  publisher: Office of Rep. Pramila Jayapal
+  date: '2026-11-13'
+  tier: 1
+- title: Jayapal, Van Hollen Lead Lawmakers to Oppose DHS Rule Stripping Refugees of Status
+  url: https://jayapal.house.gov/2026/12/01/jayapal-van-hollen-lead-lawmakers-to-oppose-dhs-rule-stripping-refugees-of-status/
+  publisher: Office of Rep. Pramila Jayapal
+  date: '2026-12-01'
+  tier: 1
 updates:
 - date: '2026-10-27'
   date_kind: order date
@@ -231,6 +323,23 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-election-program
+- date: '2026-11-13'
+  date_kind: letter date
+  heading: Sen. Van Hollen and Rep. Jayapal lead a congressional comment letter opposing the rule
+  claims:
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  event_date_claim: u11
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: refugee-termination
 ---
 
 On October 14, 2026 (publication and effective date) the Department of Homeland Security published an interim final rule on refugee termination in the Federal Register. It revises the termination section of the refugee regulations so that a person given a Notice of Intent to Terminate refugee status has ten days, not thirty, from service of the notice to present written or oral evidence. The comment deadline is November 13, 2026. The docket number, RIN and printed citation are in the source entry.
@@ -240,3 +349,7 @@ DHS invokes the APA good-cause exception to skip prior notice and comment and th
 ## Update (2026-10-27, order date): Federal judge administratively stays the rule through November 6
 
 On October 27, 2026, Judge Julia E. Kobick of the U.S. District Court for the District of Massachusetts granted an administrative stay in Partnership for the Advancement of New Americans v. Edlow (Civil Action No. 26-14817-MJJ). It enjoins DHS and USCIS "for ten days, up to and including November 6, 2026," from implementing or enforcing the interim final rule. It also bars them from enforcing any notices of intent to terminate issued since October 14 "that required a response in less than 30 days," and says those refugees "shall not be required to respond to the NOIT." The court docket sets a hearing on the plaintiffs' motion for a stay under 5 U.S.C. § 705 for 11/3/2026 at 2:30 PM, before Judge Myong J. Joun.
+
+## Update (2026-11-13, letter date): Sen. Van Hollen and Rep. Jayapal lead a congressional comment letter opposing the rule
+
+A comment letter dated November 13, 2026, led by Sen. Chris Van Hollen (D-MD) and Rep. Pramila Jayapal (D-Wash.) and addressed to Secretary Markwayne Mullin and USCIS Director Joseph B. Edlow, opposes the interim final rule. The letter says that by DHS' own estimates the rule could affect up to 186,000 refugees, that it went into effect "prior to a notice and comment period," and that refugee status "may be terminated only if the government determines that the individual did not meet the statutory definition of a refugee at the time of admission." It calls the shortened period "an extraordinarily short and wholly inadequate window" and asks DHS to reverse the decision. Jayapal's office released the letter with a list of the senators and representatives who also signed.
