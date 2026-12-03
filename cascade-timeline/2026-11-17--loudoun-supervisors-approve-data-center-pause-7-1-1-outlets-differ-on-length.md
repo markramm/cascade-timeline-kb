@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-11-17--loudoun-supervisors-approve-data-center-pause-7-1-1-outlets-differ-on-length
 date: '2026-11-17'
-title: "Loudoun Supervisors Approve a Pause on Data Center and Substation Applications, 7-1-1; Outlets Report Different Lengths"
+title: "Loudoun Supervisors Approve a Pause of Up to 12 Months on Data Center and Substation Applications, 7-1-1"
 importance: 6
 status: confirmed
 event_date_claim: c1
