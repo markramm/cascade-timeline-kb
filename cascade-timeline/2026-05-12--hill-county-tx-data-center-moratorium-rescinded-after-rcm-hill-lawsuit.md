@@ -62,7 +62,7 @@ sources:
     tier: 2
 related_events:
   - 2026-08-13--fort-worth-louisville-consecutive-datacenter-moratorium-votes
-  - 2026-08-17--bell-county-tx-tables-data-center-abatement-repeal-blackburn-leverage-sept-8-vote
+  - 2026-06-15--bell-county-tx-tables-data-center-abatement-changes-blackburn-warns-no-regulatory-power
   - 2026-06-22--archer-county-tx-denies-project-raptor-google-abatement-2800-acres
   - 2026-08-18--brazos-county-tx-transfers-rellis-abatement-thisway-global-half-back-on-tax-rolls
 coverage: []
@@ -96,7 +96,7 @@ The county's own minutes trace the sequence precisely:
 
 **Tom Green County**, watching the outcome, dropped its own planned moratorium (per K&L Gates and the corpus's prior research pass `research-texas-datacenter-state-vs-municipal-levers-2026-08-27.md`); this timeline entry's own direct search for Tom Green's independent record was blocked by a sustained general-web search-engine outage (Brave, DuckDuckGo, Google CSE, and Startpage all unresponsive across every query run in this session — a tooling-limited negative, not content exhaustion) and by the site's own lack of a working search function; it is carried here as **not independently re-verified in this pass**, resting on the prior worker's secondary sourcing.
 
-**Why this is the mechanism, not Abbott's directives.** Texas counties are Dillon's Rule entities with no inherent zoning power; Hill County's categorical ban was maximally exposed to exactly this challenge, while home-rule cities (Fort Worth, Dallas) retain broader zoning authority. This is very likely why Bell County is proceeding by **amendment** to its abatement policy rather than an outright repeal ([[2026-08-17--bell-county-tx-tables-data-center-abatement-repeal-blackburn-leverage-sept-8-vote]]), and why Fort Worth structured its own moratorium as a delayed-effect process with a February 16, 2027 effective date and mandatory written findings rather than an immediate ban ([[2026-08-13--fort-worth-louisville-consecutive-datacenter-moratorium-votes]]) — both postures read as litigation-hardening in light of Hill County's outcome. The national moratorium-wave narrative this timeline has assembled county-by-county needs this case as a structural counterweight: the wave's real constraint in at least one state is a chilling effect from a single $100,000-plus lawsuit settlement, not gubernatorial preemption.
+**Why this is the mechanism, not Abbott's directives.** Texas counties are Dillon's Rule entities with no inherent zoning power; Hill County's categorical ban was maximally exposed to exactly this challenge, while home-rule cities (Fort Worth, Dallas) retain broader zoning authority. This is very likely why Bell County is proceeding by **amendment** to its abatement policy rather than an outright repeal ([[2026-06-15--bell-county-tx-tables-data-center-abatement-changes-blackburn-warns-no-regulatory-power]]), and why Fort Worth structured its own moratorium as a delayed-effect process with a February 16, 2027 effective date and mandatory written findings rather than an immediate ban ([[2026-08-13--fort-worth-louisville-consecutive-datacenter-moratorium-votes]]) — both postures read as litigation-hardening in light of Hill County's outcome. The national moratorium-wave narrative this timeline has assembled county-by-county needs this case as a structural counterweight: the wave's real constraint in at least one state is a chilling effect from a single $100,000-plus lawsuit settlement, not gubernatorial preemption.
 
 ## Note on sourcing and figure types
 

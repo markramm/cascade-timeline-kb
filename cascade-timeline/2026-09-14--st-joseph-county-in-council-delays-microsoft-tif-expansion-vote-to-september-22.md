@@ -34,7 +34,7 @@ sources:
     tier: 2
 related_events:
   - 2026-08-09--fulton-county-ga-votes-5-0-oppose-data-center-abatements-microsoft-unwinds
-  - 2026-08-17--bell-county-tx-tables-data-center-abatement-repeal-blackburn-leverage-sept-8-vote
+  - 2026-06-15--bell-county-tx-tables-data-center-abatement-changes-blackburn-warns-no-regulatory-power
   - 2026-08-18--brazos-county-tx-transfers-rellis-abatement-thisway-global-half-back-on-tax-rolls
 coverage:
   - daily-capture-reports/datacenter/2026-09-14--st-joseph-county-in-microsoft-tif-expansion-delayed.md

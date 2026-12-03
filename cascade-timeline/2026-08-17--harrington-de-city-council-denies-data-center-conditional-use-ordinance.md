@@ -96,6 +96,6 @@ Harrington is a genuine counter-example to the corpus's build-anywhere pattern: 
 - [[2026-07-21--kent-county-de-first-data-center-ordinance]]
 - [[2026-08-11--dover-de-committee-advances-18-month-datacenter-moratorium]]
 - [[2026-08-17--alamance-county-nc-enacts-one-year-10mw-data-center-moratorium]]
-- [[2026-08-17--bell-county-tx-tables-data-center-abatement-repeal-blackburn-leverage-sept-8-vote]]
+- [[2026-06-15--bell-county-tx-tables-data-center-abatement-changes-blackburn-warns-no-regulatory-power]]
 - [[2026-08-18--memphis-greensboro-datacenter-moratoria-advance-nc-tn-spread]]
 - [[synthesis-august-datacenter-moratorium-wave-2026-08-27]]
