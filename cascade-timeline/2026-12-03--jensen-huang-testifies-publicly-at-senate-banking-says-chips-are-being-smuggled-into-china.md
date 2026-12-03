@@ -150,6 +150,43 @@ claims:
   id: u5
   outcome: verified
   checked: '2026-12-03'
+- type: date
+  value: Thursday
+  span: Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company.
+  url: https://www.axios.com/2026/12/03/jensen-huang-hearing
+  read: fetched
+  source_kind: secondary
+  qualifier: told Congress
+  id: u6
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: I did not believe she was a Chinese intelligence asset or a spy, and I never received a defensive intelligence briefing about her from the U.S. government,
+  span: that "I did not believe she was a Chinese intelligence asset or a spy, and I never received a defensive intelligence briefing about her from the U.S. government."
+  url: https://www.axios.com/2026/12/03/jensen-huang-hearing
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-03'
+- type: attribution
+  value: proposed subpoenaing the board members to testify
+  span: After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they would consider issuing the subpoenas, a sign that Congress plans to continue investigating Nvidia.
+  url: https://www.axios.com/2026/12/03/jensen-huang-hearing
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-03'
+- type: attribution
+  value: said they would consider issuing the subpoenas
+  span: After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they would consider issuing the subpoenas, a sign that Congress plans to continue investigating Nvidia.
+  url: https://www.axios.com/2026/12/03/jensen-huang-hearing
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-03'
 tags:
 - ai-industry
 - nvidia
@@ -184,6 +221,11 @@ sources:
   publisher: The Hill
   date: '2026-12-03'
   tier: 2
+- title: Jensen Huang gives details on affair; subpoenas of board members being weighed
+  url: https://www.axios.com/2026/12/03/jensen-huang-hearing
+  publisher: Axios
+  date: '2026-12-03'
+  tier: 2
 related_events:
 - 2026-12-01--house-intelligence-committee-excluded-from-closed-door-huang-interview-himes-objects-van-hollen-cites-25-million-ballroom-gift
 - 2026-12-02--nvidia-general-counsel-teter-house-foreign-affairs-interview-megaspeed-blocks-october-2025-committee-majority-summary
@@ -203,6 +245,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ai-industry-policy
+- date: '2026-12-03'
+  date_kind: hearing date
+  heading: Huang denies receiving a defensive briefing; senators weigh subpoenas for Nvidia's board
+  claims:
+  - u6
+  - u7
+  - u8
+  - u9
+  event_date_claim: u6
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 Nvidia CEO Jensen Huang was the witness at the Senate Banking Committee's open hearing "Protecting America’s AI Advantage: Oversight of U.S. Export Controls" on Thursday, his first public testimony after closed-door interviews with House committees that week ([[2026-12-01--house-intelligence-committee-excluded-from-closed-door-huang-interview-himes-objects-van-hollen-cites-25-million-ballroom-gift]]). Asked whether chip smuggling is taking place, Huang said, "Regretfully, I do believe that computers are being smuggled with our chips in it." He also said, "I do not believe MegaSpeed diverted chips to China."
@@ -214,3 +268,7 @@ Huang told senators he believes he was first made aware of the Commerce Departme
 Ranking member Elizabeth Warren told Huang, "You seem to have lied about it to the public, to the federal government and to your investors," and later, "If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law," The Hill reports. That is a statement at the hearing, not a referral.
 
 NBC reports Huang admitted he had a sexual affair with a senior Nvidia employee, in addition to Alice Huang, under questioning from Sen. John Kennedy. Sen. Raphael Warnock said, "There seems to be this assumption that just being a billionaire is an indication of some kind of inherent virtue that is beyond impunity."
+
+## Update (2026-12-03, hearing date): Huang denies receiving a defensive briefing; senators weigh subpoenas for Nvidia's board
+
+In his statement Huang said, "I did not believe she was a Chinese intelligence asset or a spy, and I never received a defensive intelligence briefing about her from the U.S. government," Axios reports. Sen. Pete Ricketts proposed subpoenaing the board members to testify, and the committee's chairman and its ranking Democrat said they would consider issuing the subpoenas.
