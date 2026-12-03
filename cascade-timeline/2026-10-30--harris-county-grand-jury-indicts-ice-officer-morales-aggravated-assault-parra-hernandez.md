@@ -301,6 +301,78 @@ claims:
   id: u25
   outcome: verified
   checked: '2026-12-02'
+- type: date
+  value: December 1, 2026
+  span: I certify that on December 1, 2026, I electronically filed this Notice of Removal
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u26
+  outcome: verified
+  checked: '2026-12-03'
+- type: figure
+  value: 4:26-cv-10399
+  span: Case 4:26-cv-10399 Document 1 Filed 12/01/26 in TXSD Page 1 of 15
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u27
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: has not arraigned him or set the case for trial
+  span: The State court has not arraigned him or set the case for trial; the case is next set for a pretrial conference on December 2, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u28
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: Officer Morales will assert immunity under the Supremacy Clause.
+  span: Officer Morales will assert immunity under the Supremacy Clause.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u29
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: Morales denies that he intended to strike Mr. Parra-Hernandez.
+  span: Morales denies that he intended to strike Mr. Parra-Hernandez.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u30
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: the State’s Application to Take Deposition of Material Witness
+  span: (L) the State’s Application to Take Deposition of Material Witness and Officer Morales’s Response
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u31
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: set a prompt evidentiary hearing
+  span: Officer Morales therefore asks the Court to accept jurisdiction and to set a prompt evidentiary hearing under 28 U.S.C. § 1455(b)(5).
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u32
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: some witnesses could be deported before the matter is resolved
+  span: Adding to the legal battle, there’s an ongoing fight over witness depositions in the case, with prosecutors concerned that some witnesses could be deported before the matter is resolved.
+  url: https://www.click2houston.com/news/local/2026/12/02/indicted-ice-officer-seeks-to-move-harris-county-aggravated-assault-case-to-federal-court/
+  read: fetched
+  source_kind: secondary
+  id: u33
+  outcome: verified
+  checked: '2026-12-03'
 sources:
 - title: ICE agent indicted for striking, injuring immigrant with vehicle in Houston (NBC News)
   url: https://www.nbcnews.com/news/us-news/ice-agent-indicted-striking-injuring-immigrant-vehicle-houston-rcna606370
@@ -331,6 +403,16 @@ sources:
   url: https://www.tpr.org/news/2026-12-02/ice-agent-indicted-for-running-over-houston-man-files-notice-of-removal-to-push-case-to-federal-court
   publisher: Houston Public Media (via Texas Public Radio)
   date: '2026-12-01'
+  tier: 2
+- title: Notice of Removal, State of Texas v. Morales, No. 4:26-cv-10399 (S.D. Tex.), ECF 1
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.1.0.pdf
+  publisher: U.S. District Court, S.D. Tex. (RECAP)
+  date: '2026-12-01'
+  tier: 1
+- title: Morales case removal and witness-deposition fight
+  url: https://www.click2houston.com/news/local/2026/12/02/indicted-ice-officer-seeks-to-move-harris-county-aggravated-assault-case-to-federal-court/
+  publisher: KPRC
+  date: '2026-12-02'
   tier: 2
 tags:
 - ice
@@ -395,6 +477,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-01'
+  date_kind: filing date
+  heading: 'The removal notice itself: State of Texas v. Morales, S.D. Tex. 4:26-cv-10399'
+  claims:
+  - u26
+  - u27
+  - u28
+  - u29
+  - u30
+  - u31
+  - u32
+  - u33
+  event_date_claim: u26
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-detention
 ---
 
 A Texas grand jury indicted ICE officer Mario Alberto Morales on a charge of aggravated assault with a deadly weapon, alleging he drove his vehicle into Miguel Parra Hernandez, who was on foot, earlier in October in Houston. The indictment was returned by a Harris County grand jury Friday morning, District Attorney Sean Teare said ([NBC News](https://www.nbcnews.com/news/us-news/ice-agent-indicted-striking-injuring-immigrant-vehicle-houston-rcna606370)). An indictment is an accusation.
@@ -418,3 +516,9 @@ In the 911 call the office released, Morales said, "I tried to get around him, a
 ## Update (2026-12-01, publication date): The indicted officer's lawyers file to move the case to federal court; the district attorney will object
 
 Houston Public Media reported on December 1, 2026 that lawyers for the indicted officer filed to move his case from Harris County District Court to federal court under the federal officer removal statute. Harris County District Attorney Sean Teare said his office will object. While the federal courts weigh the request, the state judge set the next hearing for early January. The officer is out on a $30,000 bond and remains on paid administrative leave, according to the ICE field office director at the hearing.
+
+## Update (2026-12-01, filing date): The removal notice itself: State of Texas v. Morales, S.D. Tex. 4:26-cv-10399
+
+The notice of removal, filed December 1, 2026 in the Southern District of Texas as case 4:26-cv-10399, says the state court "has not arraigned him or set the case for trial", and that the case was next set for a pretrial conference on December 2. It says "Officer Morales will assert immunity under the Supremacy Clause." That is a statement of intent, not a filed immunity motion. It says "Morales denies that he intended to strike Mr. Parra-Hernandez." It asks the federal court to "set a prompt evidentiary hearing".
+
+Among the state-court papers attached as exhibits is "the State's Application to Take Deposition of Material Witness". KPRC reports prosecutors are concerned "some witnesses could be deported before the matter is resolved".
