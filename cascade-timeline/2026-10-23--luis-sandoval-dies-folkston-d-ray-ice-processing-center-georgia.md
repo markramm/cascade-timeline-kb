@@ -26,6 +26,11 @@ sources:
   title: Common Dreams, Oct 25, 2026 (source of the "60th death" count; not an ICE figure)
 - url: https://www.ice.gov/detain/detainee-death-reporting
   title: ICE detainee death notification (Folkston, Georgia), Oct 24, 2026
+- title: Immigrant dies at Georgia's largest ICE detention center after Louisiana transfer (The Current, via Georgia Recorder)
+  url: https://georgiarecorder.com/2026/12/02/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/
+  publisher: Georgia Recorder / The Current
+  date: '2026-12-02'
+  tier: 2
 claims:
 - id: c1
   type: date
@@ -98,11 +103,80 @@ claims:
   url: https://www.ice.gov/detain/detainee-death-reporting
   read: fetched
   source_kind: primary
+- type: date
+  value: December 2, 2026
+  span: December 2, 2026 6:55 pm
+  url: https://georgiarecorder.com/2026/12/02/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: was initially placed at the Winn Correctional Center in Winnfield, Louisiana
+  span: He was initially placed at the Winn Correctional Center in Winnfield, Louisiana, but two days later he was transferred to the Folkston D. Ray ICE Processing Center, where he later died on Oct. 23, 2026.
+  url: https://georgiarecorder.com/2026/12/02/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-03'
+- type: date
+  value: Oct. 2, 2026
+  span: Sandoval was detained on Oct. 2, 2026, during a targeted action in Newark, New Jersey.
+  url: https://georgiarecorder.com/2026/12/02/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: Custody staff found Mr. Sandoval with a bedsheet tied around his neck and attached to the bunk bed and declared a medical emergency.
+  span: “Custody staff found Mr. Sandoval with a bedsheet tied around his neck and attached to the bunk bed and declared a medical emergency,” its incident report said.
+  url: https://georgiarecorder.com/2026/12/02/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-03'
+- type: posture
+  value: a behavioral health provider completed a suicide risk assessment
+  span: But, a week prior, a behavioral health provider completed a suicide risk assessment after it was reported he made suicidal statements, the report said.
+  url: https://georgiarecorder.com/2026/12/02/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-03'
+- type: posture
+  value: placed in protective custody after requesting it
+  span: Following the assessment, he was placed in protective custody after requesting it, according to ICE.
+  url: https://georgiarecorder.com/2026/12/02/immigrant-dies-at-georgias-largest-ice-detention-center-after-louisiana-transfer/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-03'
 event_date_claim: c1
 approved_names:
 - Luis Sandoval
 - Jaspal Singh
 name_approval: 'Mark 2026-10-27: custody deaths named as ICE names them; do not repeat ICE criminal-history framing'
+updates:
+- date: '2026-12-02'
+  date_kind: publication date
+  heading: Winn Correctional Center in Winnfield, Louisiana, before Folkston
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-expansion
 ---
 
 Luis Sandoval, a Salvadoran national, died in ICE custody at the Folkston D. Ray ICE Processing Center in Georgia on Friday, October 23, 2026. ICE's detainee death notification, posted the next day, says staff found him unresponsive in the early morning and that he was pronounced dead at approximately 2:28 a.m. ICE says the death is under investigation and that an autopsy will determine the official cause and manner of death.
@@ -114,3 +188,7 @@ The death came the day after Georgia Sens. Jon Ossoff and Raphael Warnock sent a
 **The count.** The 60th is Common Dreams' figure. The newest FY 2026 entry on ICE's Detainee Death Reporting page is dated August 23, 2026, so the ordinal is not checked against ICE's list here.
 
 **Not established:** the cause and manner of death, whether Sandoval took part in the hunger strike, and what medical or mental-health screening he received between his arrival and his death.
+
+## Update (2026-12-02, publication date): Winn Correctional Center in Winnfield, Louisiana, before Folkston
+
+The Current, republished by the Georgia Recorder on December 2, 2026, reports that after his October 2 arrest in Newark, Sandoval "was initially placed at the Winn Correctional Center in Winnfield, Louisiana" before his transfer to Folkston. It quotes ICE's incident report: "Custody staff found Mr. Sandoval with a bedsheet tied around his neck and attached to the bunk bed and declared a medical emergency." The report also says a behavioral health provider had completed a suicide risk assessment a week earlier and placed him in protective custody at his request. The cause and manner of death remain for the autopsy.

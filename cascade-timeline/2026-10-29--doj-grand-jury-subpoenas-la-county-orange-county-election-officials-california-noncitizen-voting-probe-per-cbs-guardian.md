@@ -165,6 +165,43 @@ claims:
   id: u5
   outcome: verified
   checked: '2026-11-04'
+- type: date
+  value: Wednesday
+  span: Federal prosecutors withdrew subpoenas on Wednesday meant to force two L.A. County election officials to testify before a grand jury investigating election fraud.
+  url: https://www.latimes.com/california/story/2026-12-03/trump-administration-doj-la-election-grand-jury-subpoenas
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: Federal prosecutors withdrew subpoenas on Wednesday meant to force two L.A. County election officials to testify before a grand jury investigating election fraud.
+  span: Federal prosecutors withdrew subpoenas on Wednesday meant to force two L.A. County election officials to testify before a grand jury investigating election fraud.
+  url: https://www.latimes.com/california/story/2026-12-03/trump-administration-doj-la-election-grand-jury-subpoenas
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: received notice yesterday that the U.S. Department of Justice has withdrawn the subpoenas issued related to the pre-election litigation that was also withdrawn.
+  span: “We received notice yesterday that the U.S. Department of Justice has withdrawn the subpoenas issued related to the pre-election litigation that was also withdrawn.
+  url: https://www.latimes.com/california/story/2026-12-03/trump-administration-doj-la-election-grand-jury-subpoenas
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: been issued in connection with an official criminal investigation
+  qualifier: Oct. 24
+  span: In a letter, prosecutors said another subpoena, dated Oct. 24, had “been issued in connection with an official criminal investigation” being conducted by Homeland Security Investigations.
+  url: https://www.latimes.com/california/story/2026-12-03/trump-administration-doj-la-election-grand-jury-subpoenas
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-03'
 tags:
 - election-capture
 - grand-jury
@@ -199,6 +236,11 @@ sources:
   publisher: CBS News
   date: '2026-11-04'
   tier: 2
+- title: DOJ withdraws grand jury subpoenas to L.A. County election officials
+  url: https://www.latimes.com/california/story/2026-12-03/trump-administration-doj-la-election-grand-jury-subpoenas
+  publisher: Los Angeles Times
+  date: '2026-12-03'
+  tier: 1
 updates:
 - date: '2026-11-04'
   date_kind: publication date
@@ -213,6 +255,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: fulton-records-ladder
+- date: '2026-12-02'
+  date_kind: withdrawal date (reported)
+  heading: Prosecutors withdraw the L.A. County grand jury subpoenas
+  claims:
+  - u6
+  - u7
+  - u8
+  - u9
+  event_date_claim: u6
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ca-voter-list
 ---
 
 CBS News reported on Oct. 29 that the Justice Department has issued grand jury subpoenas to state and local officials in California, according to sources with direct knowledge and copies CBS saw. The subpoenas were sent between Oct. 21 and Oct. 24. Three of the subpoenas CBS saw were directed to officials at the Los Angeles Registrar-Recorder/County Clerk's office and ask for documents concerning the county's correspondence with Homeland Security Secretary Markwayne Mullin and acting Deputy Attorney General Trent McCotter in connection with discussions about non-citizen voting, and for records about the agency's methods for "screening for unlawful voting by aliens." The Guardian reported that the Orange county registrar of voters confirmed it received a subpoena this week, in addition to three in September, and that the federal grand jury subpoenas seek "unredacted voter registration information" for 77 possible registrants, the office said.
@@ -222,3 +276,7 @@ A Justice Department spokesperson said the agency does not comment on leaks abou
 ## Update (2026-11-04, publication date): Two more Northern California counties report fresh grand jury subpoenas
 
 CBS News reported on November 4, 2026 that Sonoma County and a second Northern California county each received a grand jury subpoena issued at the behest of federal prosecutors in the Northern District of California. A Sonoma County spokesperson said its subpoena, received on Saturday, requests information about an individual the Justice Department alleges may have voted in prior elections, along with records on how the county responded to the department's demands that it segregate ballots. According to two sources, senior Justice Department leaders in Washington ordered California's four U.S. attorneys to issue the subpoenas to county officials or else face termination.
+
+## Update (2026-12-02, withdrawal date (reported)): Prosecutors withdraw the L.A. County grand jury subpoenas
+
+The Los Angeles Times reports that "Federal prosecutors withdrew subpoenas on Wednesday meant to force two L.A. County election officials to testify before a grand jury investigating election fraud." The county's statement said it "received notice yesterday that the U.S. Department of Justice has withdrawn the subpoenas issued related to the pre-election litigation that was also withdrawn." The Times reports that, in a letter, prosecutors said another subpoena, dated Oct. 24, had "been issued in connection with an official criminal investigation" being conducted by Homeland Security Investigations.
