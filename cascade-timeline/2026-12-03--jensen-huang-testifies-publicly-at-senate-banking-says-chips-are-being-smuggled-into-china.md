@@ -101,6 +101,55 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-03'
+- type: date
+  value: Thursday
+  qualifier: grilled Nvidia CEO Jensen Huang on
+  span: Sen. Elizabeth Warren (D-Mass.) grilled Nvidia CEO Jensen Huang on Thursday over the smuggling of his company’s chips to China, accusing him of not being forthcoming with lawmakers and the public.
+  url: https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: You seem to have lied about it to the public, to the federal government and to your investors,
+  span: “You seem to have lied about it to the public, to the federal government and to your investors, which, by the way, would violate a double handful of export control, criminal fraud, and securities laws,” she said.
+  url: https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/
+  read: fetched
+  source_kind: secondary
+  speaker: Sen. Elizabeth Warren
+  id: u2
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law.
+  span: Warren later added, “If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law.”
+  url: https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/
+  read: fetched
+  source_kind: secondary
+  speaker: Sen. Elizabeth Warren
+  id: u3
+  outcome: verified
+  checked: '2026-12-03'
+- type: attribution
+  value: Huang admits he had a sexual affair with senior Nvidia employee
+  span: Huang admits he had a sexual affair with senior Nvidia employee
+  url: https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: There seems to be this assumption that just being a billionaire is an indication of some kind of inherent virtue that is beyond impunity
+  span: Warnock responded, "There seems to be this assumption that just being a billionaire is an indication of some kind of inherent virtue that is beyond impunity so that even when you sleep with a spy, even when you endanger our national security and our national economy, we have to have you back."
+  url: https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436
+  read: fetched
+  source_kind: secondary
+  speaker: Sen. Raphael Warnock
+  id: u5
+  outcome: verified
+  checked: '2026-12-03'
 tags:
 - ai-industry
 - nvidia
@@ -130,13 +179,38 @@ sources:
   publisher: NBC News
   date: '2026-12-03'
   tier: 2
+- title: 'Warren grills Huang over chips smuggled to China: ''You lied to the public'''
+  url: https://thehill.com/homenews/senate/6257006-warren-grills-nvidia-ceo-huang/
+  publisher: The Hill
+  date: '2026-12-03'
+  tier: 2
 related_events:
 - 2026-12-01--house-intelligence-committee-excluded-from-closed-door-huang-interview-himes-objects-van-hollen-cites-25-million-ballroom-gift
 - 2026-12-02--nvidia-general-counsel-teter-house-foreign-affairs-interview-megaspeed-blocks-october-2025-committee-majority-summary
 - 2026-11-23--nvidia-board-reinstates-jensen-huang-ceo-after-trump-says-he-convinced-board
 date_is_publication_date: true
+updates:
+- date: '2026-12-03'
+  date_kind: hearing date
+  heading: Warren says Huang should be prosecuted if crimes are found; Huang admits a second affair
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 Nvidia CEO Jensen Huang was the witness at the Senate Banking Committee's open hearing "Protecting America’s AI Advantage: Oversight of U.S. Export Controls" on Thursday, his first public testimony after closed-door interviews with House committees that week ([[2026-12-01--house-intelligence-committee-excluded-from-closed-door-huang-interview-himes-objects-van-hollen-cites-25-million-ballroom-gift]]). Asked whether chip smuggling is taking place, Huang said, "Regretfully, I do believe that computers are being smuggled with our chips in it." He also said, "I do not believe MegaSpeed diverted chips to China."
 
 Huang told senators he believes he was first made aware of the Commerce Department's Megaspeed probe in 2024, and put his own first awareness of possible diversion "around 2025 time frame during all of those investigations." NBC reports he said his relationship with Alice Huang, the former Megaspeed executive suspected of ties to Chinese intelligence, started in late 2024, and that he "never provided sensitive or confidential information" to her. Ranking member Elizabeth Warren told him his "credibility is on the line here." The committee's page lists his written testimony; these quotes are from CBS and NBC live coverage, not a transcript.
+
+## Update (2026-12-03, hearing date): Warren says Huang should be prosecuted if crimes are found; Huang admits a second affair
+
+Ranking member Elizabeth Warren told Huang, "You seem to have lied about it to the public, to the federal government and to your investors," and later, "If it turns out that you have committed one or more crimes, including based on the testimony today, you should be prosecuted to the full extent of the law," The Hill reports. That is a statement at the hearing, not a referral.
+
+NBC reports Huang admitted he had a sexual affair with a senior Nvidia employee, in addition to Alice Huang, under questioning from Sen. John Kennedy. Sen. Raphael Warnock said, "There seems to be this assumption that just being a billionaire is an indication of some kind of inherent virtue that is beyond impunity."
