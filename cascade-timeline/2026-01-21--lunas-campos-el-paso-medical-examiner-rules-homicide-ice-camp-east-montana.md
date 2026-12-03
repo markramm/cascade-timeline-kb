@@ -53,13 +53,78 @@ sources:
     publisher: Texas Tribune
     date: '2026-01-29'
     tier: 1
+  - title: Escobar requests briefing from FBI, DHS on Camp East Montana inmate's death
+    url: https://kvia.com/news/border/2026/12/02/escobar-requests-briefing-from-fbi-dhs-on-camp-east-montana-inmates-death/
+    publisher: KVIA
+    date: '2026-12-02'
+    tier: 2
+  - title: Escobar seeks urgent FBI, DHS briefing on ICE detainee death ruled homicide
+    url: https://cbs4local.com/news/local/escobar-seeks-urgent-fbi-dhs-briefing-on-ice-detainee-death-ruled-homicide
+    publisher: KFOX14/CBS4
+    date: '2026-12-03'
+    tier: 2
 coverage:
   - url: https://theramm.substack.com/p/surprise
     title: "Surprise"
     date: '2026-05-07'
     publication: theramm
+claims:
+- type: date
+  value: Wednesday
+  qualifier: In a letter sent on
+  span: In a letter sent on Wednesday to FBI Director Kash Patel and Homeland Security Secretary Markwayne Mullin, Escobar, a Democrat who represents El Paso, asked for an urgent joint briefing on the investigation into the death of Geraldo Lunas Campos, a Cuban man and a convicted felon, who died on Jan. 3 while detained at Camp East Montana.
+  url: https://cbs4local.com/news/local/escobar-seeks-urgent-fbi-dhs-briefing-on-ice-detainee-death-ruled-homicide
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: urgent joint briefing
+  span: EL PASO, Texas (KVIA) -- U.S. Representative Veronica Escobar sent a letter to the FBI and Department of Homeland Security asking for an "urgent joint briefing" on the investigation into an El Paso immigration detention center inmate's death.
+  url: https://kvia.com/news/border/2026/12/02/escobar-requests-briefing-from-fbi-dhs-on-camp-east-montana-inmates-death/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-03'
+- type: attribution
+  value: Kash Patel and DHS Secretary Markwayne Mullin
+  span: Escobar addressed the letter to FBI Director Kash Patel and DHS Secretary Markwayne Mullin. She questioned ICE's use-of-force policies and why medical personnel administered certain medications.
+  url: https://kvia.com/news/border/2026/12/02/escobar-requests-briefing-from-fbi-dhs-on-camp-east-montana-inmates-death/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-03'
+- type: attribution
+  value: whether federal authorities are investigating Lunas-Campos' death, whether the officers involved face criminal charges
+  span: Rep. Escobar alleged that ICE failed in recordkeeping and surveillance that hindered accountability. She's asking whether federal authorities are investigating Lunas-Campos' death, whether the officers involved face criminal charges and what steps are being taken to ensure justice for his family.
+  url: https://kvia.com/news/border/2026/12/02/escobar-requests-briefing-from-fbi-dhs-on-camp-east-montana-inmates-death/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-03'
+updates:
+- date: '2026-12-02'
+  date_kind: letter date
+  heading: Rep. Escobar asks the FBI and DHS for an urgent joint briefing on the investigation
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-custody-deaths
 ---
 
 The El Paso County Medical Examiner ruled that the January 3, 2026 death of Geraldo Lunas Campos, a 55-year-old Cuban national in ICE custody at Camp East Montana (Fort Bliss, Texas), was a **homicide** caused by asphyxia from neck and torso compression. The autopsy documented hemorrhage in muscles and connective tissues on the neck, scattered superficial abrasions, and signs of smaller hemorrhaging on the eyelids and skin of the neck. ICE had initially told the public Lunas Campos had died "during a suicide attempt" while staff "tried to save him." A Salvadoran detainee, **Santos Jesús Flores**, witnessed the incident from his cell window and told the Associated Press that guards handcuffed Lunas Campos, tackled him, and placed him in a chokehold until he was unconscious. Per Flores: *"After he stopped breathing, they removed the handcuffs."* At least five guards held him down. Lunas Campos had been in the United States since 1996.
 
 Lunas Campos was the **third person to die at Camp East Montana in the facility's first six months of operation**. The Washington Post reported on January 15 that the medical examiner was "likely to classify" the death as a homicide — a leak that preceded the formal January 21 ruling. ICE's narrative shifted in real time as reporting progressed: from "medical distress" to "suicide attempt requiring staff intervention" to, post-leak, an admission that the medical examiner had ruled the death a homicide. The federal government has brought no charges against the guards. DHS subsequently moved to deport two detainees who witnessed the incident, including Flores. The case is part of the [[2025-08-01--ice-detention-deaths-increase|2025 in-custody death cluster]] (33 deaths in 2025, the highest in ICE history) and a key reference point in the May 2026 mortality-frame constitutional litigation in Washington, Florida, California, New York, Hawaii, and West Virginia.
+
+## Update (2026-12-02, letter date): Rep. Escobar asks the FBI and DHS for an urgent joint briefing on the investigation
+
+Rep. Veronica Escobar sent a letter to FBI Director Kash Patel and DHS Secretary Markwayne Mullin asking for an "urgent joint briefing" on the investigation into Lunas-Campos's death, KVIA reported. She asked whether federal authorities are investigating the death and whether the officers involved face criminal charges.
