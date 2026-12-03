@@ -147,6 +147,9 @@ sources:
 - title: Lawsuit seeks to block ICE from hiding locations of detainees with final removal orders
   url: https://www.wbur.org/news/2026/10/29/boston-lawsuit-ice-online-detainee-locator-system-hidden-detainees
   tier: 2
+coverage:
+  - url: https://theramm.transparencycascade.org/p/a-lawsuit-says-ices-locator-changed
+    title: "A Lawsuit Says ICE's Locator Changed. Its Help Page Didn't Say So."
 related_events:
 - 2026-09-15--ice-removes-final-order-detainees-from-public-locator-including-guantanamo-eight
 ---

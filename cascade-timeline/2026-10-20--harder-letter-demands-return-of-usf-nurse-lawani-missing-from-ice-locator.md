@@ -64,6 +64,9 @@ actors:
   - Josh Harder
   - ICE
   - University of San Francisco
+coverage:
+  - url: https://theramm.transparencycascade.org/p/a-lawsuit-says-ices-locator-changed
+    title: "A Lawsuit Says ICE's Locator Changed. Its Help Page Didn't Say So."
 sources:
   - title: California Lawmaker Calls for Release of USF Nursing Professor Detained by ICE
     url: https://www.kqed.org/news/12109044/california-lawmaker-calls-for-release-of-usf-nursing-professor-detained-by-ice

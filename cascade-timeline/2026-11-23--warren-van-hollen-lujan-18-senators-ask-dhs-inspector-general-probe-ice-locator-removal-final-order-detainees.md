@@ -67,6 +67,9 @@ related_events:
 - 2026-10-28--legal-groups-sue-dhs-boston-ice-locator-final-removal-orders
 capture_lanes:
 - Democratic Erosion
+coverage:
+  - url: https://theramm.transparencycascade.org/p/a-lawsuit-says-ices-locator-changed
+    title: "A Lawsuit Says ICE's Locator Changed. Its Help Page Didn't Say So."
 captured_by: daily-capture
 ---
 
