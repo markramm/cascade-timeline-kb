@@ -1,0 +1,136 @@
+---
+type: timeline_event
+id: 2026-12-02--sg-invited-brief-rnc-v-eakin-25-962-urges-grant-rational-basis-for-nondiscriminatory-election-laws
+date: '2026-12-02'
+title: Solicitor General's Invited Brief in RNC v. Eakin Urges the Supreme Court to Take the Pennsylvania Mail-Ballot Date Case and Confine Anderson-Burdick
+summary: On December 2, 2026, the Solicitor General filed the brief the Supreme Court invited in the Pennsylvania mail-ballot date case, telling the Court to grant review and arguing that nondiscriminatory election laws get rational-basis review rather than Anderson-Burdick balancing.
+importance: 7
+status: confirmed
+event_date_claim: c1
+source_published_date: '2026-12-02'
+verification: source-verified
+claims:
+- id: c1
+  type: quote
+  value: Brief amicus curiae of United States filed
+  span: 'Dec 02 2026 Brief amicus curiae of United States filed.'
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
+  read: fetched
+  source_kind: primary
+- id: c2
+  type: quote
+  value: The Solicitor General is invited to file a brief in this case expressing the views of the United States.
+  span: The Solicitor General is invited to file a brief in this case expressing the views of the United States.
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
+  read: fetched
+  source_kind: primary
+- id: c3
+  type: date
+  value: Jun 29 2026
+  span: 'Jun 29 2026 The Solicitor General is invited to file a brief in this case expressing the views of the United States.'
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
+  read: fetched
+  source_kind: primary
+- id: c5
+  type: quote
+  value: this Court should grant the petitions for writs of certiorari, but reformulate the questions presented as set forth in this brief
+  span: This Court should grant the petitions for writs of certiorari, but reformulate the questions presented as set forth in this brief.
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  read: fetched
+  source_kind: primary
+- id: c6
+  type: quote
+  value: Because the Constitution protects the right to vote only against discriminatory laws, a court should review nondiscriminatory election laws
+  span: Because the Constitution protects the right to vote only against discriminatory laws, a court should review nondiscriminatory election laws under the rational-basis standard.
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  read: fetched
+  source_kind: primary
+- id: c7
+  type: quote
+  value: the voter is not denied ‘the right to vote.’
+  span: "the voter is not denied ‘the right to vote.’ Rather, that individual’s vote is not counted because he or she did not follow the rules for casting a ballot."
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  read: fetched
+  source_kind: primary
+- id: c8
+  type: quote
+  value: ballot-access context
+  span: This Court should grant review and cabin Anderson-Burdick to the ballot-access context—or at least clarify that it requires only minimal scrutiny of nondiscriminatory laws that do not impose severe burdens.
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  read: fetched
+  source_kind: primary
+- id: c9
+  type: quote
+  value: could hear and resolve the case before the end of the October 2026 Term
+  span: this Court could hear and resolve the case before the end of the October 2026 Term—after the 2026 elections but well before the 2028 elections.
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  read: fetched
+  source_kind: primary
+- id: c10
+  type: quote
+  value: Crawford should not be read as silently overruling earlier cases
+  span: Crawford should not be read as silently overruling earlier cases that reviewed evenhanded vote-casting election laws only for rationality.
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  read: fetched
+  source_kind: primary
+- id: c11
+  type: figure
+  value: 7-6
+  span: By a 7-6 vote, the Third Circuit denied petitions for rehearing by Pennsylvania and the RNC.
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  read: fetched
+  source_kind: primary
+- id: c12
+  type: figure
+  value: 25-962
+  span: Nos. 25-962 and 25-967 In the Supreme Court of the United States REPUBLICAN NATIONAL COMMITTEE, ET AL., PETITIONERS
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  read: fetched
+  source_kind: primary
+- id: c13
+  type: figure
+  value: 25-967
+  span: Nos. 25-962 and 25-967 In the Supreme Court of the United States REPUBLICAN NATIONAL COMMITTEE, ET AL., PETITIONERS
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  read: fetched
+  source_kind: primary
+- id: c14
+  type: quote
+  value: The Third Circuit should have reviewed the date requirement under the rational-basis test, not the Anderson-Burdick framework.
+  span: The Third Circuit should have reviewed the date requirement under the rational-basis test, not the Anderson-Burdick framework.
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  read: fetched
+  source_kind: primary
+tags:
+- election-capture
+- midterms-2026
+- mail-ballots
+- supreme-court
+- anderson-burdick
+actors:
+- D. John Sauer
+- Department of Justice
+- Republican National Committee
+- Supreme Court of the United States
+sources:
+- title: Docket, Nos. 25-962 and 25-967 (RNC v. Eakin)
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
+  publisher: Supreme Court of the United States
+  date: '2026-12-02'
+  tier: 1
+- title: Brief for the United States as Amicus Curiae, Nos. 25-962 and 25-967
+  url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
+  publisher: Office of the Solicitor General
+  date: '2026-12-02'
+  tier: 1
+---
+
+The Supreme Court's docket shows "Brief amicus curiae of United States filed" on December 2, 2026 in No. 25-962, Republican National Committee v. Eakin, which is linked with Pennsylvania's own petition, No. 25-967. It is an invited brief: the docket records that on June 29, 2026, "The Solicitor General is invited to file a brief in this case expressing the views of the United States."
+
+The brief tells the Court that "this Court should grant the petitions for writs of certiorari, but reformulate the questions presented as set forth in this brief." The questions it proposes ask whether Anderson-Burdick applies to nondiscriminatory laws regulating the time, place or manner of casting ballots, and, if it does, what scrutiny applies where the burden is not severe.
+
+The brief's central argument is stated in its own words: "Because the Constitution protects the right to vote only against discriminatory laws, a court should review nondiscriminatory election laws" under the rational-basis standard. It also says "The Third Circuit should have reviewed the date requirement under the rational-basis test, not the Anderson-Burdick framework." It asks the Court to cabin Anderson-Burdick to the "ballot-access context," and says Crawford v. Marion County Election Board "should not be read as silently overruling earlier cases" that reviewed evenhanded vote-casting laws only for rationality.
+
+The brief's argument that a voter whose mail ballot goes uncounted over a mistake keeps the right to vote is, in its own words, a quotation from Justice Alito's dissent from the denial of a stay in Ritter v. Migliori (2022). The brief cites it as such, so the line is Alito's, not the Solicitor General's.
+
+On timing, the brief says the Court "could hear and resolve the case before the end of the October 2026 Term," so a ruling would come after the 2026 elections and ahead of 2028. The Third Circuit opinion itself was not read for this entry; the brief describes the rehearing denial as a 7-6 vote.
