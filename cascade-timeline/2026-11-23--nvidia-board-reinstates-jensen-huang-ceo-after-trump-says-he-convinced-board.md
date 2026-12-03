@@ -143,6 +143,16 @@ claims:
   id: u7
   outcome: verified
   checked: '2026-11-25'
+- type: figure
+  value: $13 million and $58 million
+  qualifier: end of 2025
+  span: Trump held between $13 million and $58 million in Nvidia stock in his investment accounts as of the end of 2025, according to financial disclosures filed with the Office of Government Ethics.
+  url: https://www.cbsnews.com/news/trump-nvidia-stock-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-03'
 tags:
 - nvidia
 - corporate-capture
@@ -188,6 +198,11 @@ sources:
   publisher: Axios
   date: '2026-11-23'
   tier: 2
+- title: 'CBS News: Trump''s Nvidia stock and Huang''s reinstatement'
+  url: https://www.cbsnews.com/news/trump-nvidia-stock-jensen-huang/
+  publisher: CBS News
+  date: '2026-11-25'
+  tier: 1
 source_published_date: '2026-11-23'
 updates:
 - date: '2026-11-23'
@@ -205,6 +220,16 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ai-industry-policy
+- date: '2025-01-01'
+  date_kind: holding as-of date (end of 2025)
+  heading: Trump's Nvidia holding as of the end of 2025, per his ethics disclosure
+  claims:
+  - u8
+  event_date_claim: u8
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: nvidia-china
+  date_precision: year
 ---
 
 On November 23, 2026, Nvidia announced that its board had voted unanimously to reinstate Jensen Huang as president and chief executive, saying the board received input from senior levels of the United States government and was confident his reinstatement poses no national security risk. Speaking to CNBC that day, President Trump said of the board, "I spoke to them and I convinced them," and, of Huang, "We gave him assurance, at least with everything we know, and we know a lot." Nvidia shares closed up 31.48 per cent on November 23, according to the International Business Times. The Independent reported that the president holds between $13 million and $62 million in Nvidia stock, according to financial records.
@@ -216,3 +241,7 @@ Related events: [[2026-11-12--nvidia-announces-ceo-jensen-huang-resigns-cfo-cole
 CNN Business reported that Nvidia shares ended the day up 31.48%, their best day since 2003. CNBC reported that more than 11 million options contracts traded on Nvidia stock Monday, the most active single day of trading for the stock's options in history. The founder of the options-analytics firm Volland told CNBC that traders "were all repricing, which created record volume, but did not create any obvious one-sidedness."
 
 Senator Chuck Schumer wrote on X, as Axios reported, that "Trump is putting his own financial interests and the needs of his billionaire buddies before our national security."
+
+## Update (2025, holding as-of date (end of 2025)): Trump's Nvidia holding as of the end of 2025, per his ethics disclosure
+
+CBS News reports, from Trump's Office of Government Ethics disclosures, that he held between $13 million and $58 million in Nvidia stock as of the end of 2025. The Independent's figure in this entry is undated and is not the year-end 2025 disclosure.
