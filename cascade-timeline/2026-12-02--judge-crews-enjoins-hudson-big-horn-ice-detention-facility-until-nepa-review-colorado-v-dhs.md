@@ -1,0 +1,159 @@
+---
+type: timeline_event
+id: 2026-12-02--judge-crews-enjoins-hudson-big-horn-ice-detention-facility-until-nepa-review-colorado-v-dhs
+date: '2026-12-02'
+date_kind: order date
+title: "Judge Crews enjoins work on and operation of ICE's Big Horn detention facility in Hudson, Colorado, until DHS completes an environmental assessment or impact statement"
+importance: 8
+status: confirmed
+tags:
+  - detention-industrial-complex
+  - nepa
+  - geo-group
+  - state-resistance
+  - courts
+actors:
+  - S. Kato Crews
+  - State of Colorado
+  - U.S. Department of Homeland Security
+  - U.S. Immigration and Customs Enforcement
+  - GEO Group
+captured_by: investigation-conductor
+event_date_claim: c2
+verification: source-verified
+claims:
+- id: c1
+  type: quote
+  value: enjoined from further renovating, constructing, retrofitting, or operating the Big Horn Facility until the completion of an EA or EIS
+  span: IT IS ORDERED Defendants shall be immediately enjoined from further renovating, constructing, retrofitting, or operating the Big Horn Facility until the completion of an EA or EIS.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c2
+  type: date
+  value: December 2, 2026
+  span: 'and to file a copy of the notice with the Court within 7 days of this Order. DATED: December 2, 2026.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c3
+  type: quote
+  value: an unequivocal violation of NEPA
+  span: As discussed below, a post-hoc invocation of a categorical exclusion is an unequivocal violation of NEPA.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c4
+  type: quote
+  value: reviewed the contract prior to its execution
+  span: But he admits that neither he nor his office “reviewed the contract prior to its execution.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c5
+  type: posture
+  value: need not determine whether the claimed categorical exclusions apply
+  span: Because the Court has found Defendants' invocation of the categorical exclusions was done post-hoc, the Court need not determine whether the claimed categorical exclusions apply.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c6
+  type: figure
+  value: five-year contract valued at over $500 million
+  qualifier: July 9, 2026
+  span: On July 9, 2026, DHS and ICE entered a five-year contract valued at over $500 million with GEO Group, Inc. (“GEO Group”), to renovate and operate the Big Horn Facility.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c7
+  type: quote
+  value: No hearing is necessary
+  span: Defendants filed a Response to the Motion (Dkt. 12), and Plaintiff filed a Reply (Dkt. 15). No hearing is necessary.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c8
+  type: quote
+  value: no bond is necessary
+  span: The Court finds that no bond is necessary.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c9
+  type: posture
+  value: within 7 days
+  qualifier: GEO Group
+  span: all other persons who are in active concert or participation with the Defendants to renovate, construct, retrofit, or operate the Big Horn Facility, including GEO Group and any other contractors or subcontractors responsible for conducting work at the site, and to file a copy of the notice with the Court within 7 days of this Order.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c10
+  type: date
+  value: September 29, 2026
+  qualifier: Complaint
+  span: On September 29, 2026, the State of Colorado filed its Complaint for Declaratory and Injunctive Relief alleging violations of the National Environmental Policy Act (“NEPA”), the Administrative Procedure Act (“APA”), and the Immigration and Nationality Act (“INA”).
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c11
+  type: posture
+  value: Markwayne Mullin, U.S. Department of Homeland Security, U.S. Immigration and Customs Enforcement, David J. Venturella
+  span: ANSWER to 1 Complaint,, by Markwayne Mullin, U.S. Department of Homeland Security, U.S. Immigration and Customs Enforcement, David J. Venturella.
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: c12
+  type: figure
+  value: roughly four months
+  qualifier: median
+  span: According to the Clean Air Task Force, the median review timeline for an environmental assessment, which is less involved, is roughly four months — while environmental impact statements have a median time span of nearly three years.
+  url: https://hanfordsentinel.com/news/national/federal-judge-orders-temporary-halt-to-new-ice-detention-center-northeast-of-denver/article_effdb959-d11f-5d15-bc70-7eebb00a9780.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-03'
+sources:
+  - title: "Order granting preliminary injunction, State of Colorado v. U.S. Department of Homeland Security, No. 1:26-cv-04832-SKC (D. Colo.), ECF 21"
+    url: "https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf"
+    publisher: "U.S. District Court for the District of Colorado (via RECAP)"
+    date: '2026-12-02'
+    tier: 1
+  - title: "Docket, State of Colorado v. U.S. Department of Homeland Security (CourtListener 74866244)"
+    url: "https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/"
+    publisher: "CourtListener"
+    date: '2026-12-03'
+    tier: 1
+  - title: "Federal judge orders temporary halt to new ICE detention center northeast of Denver (The Denver Post, syndicated)"
+    url: "https://hanfordsentinel.com/news/national/federal-judge-orders-temporary-halt-to-new-ice-detention-center-northeast-of-denver/article_effdb959-d11f-5d15-bc70-7eebb00a9780.html"
+    publisher: "The Denver Post via Hanford Sentinel"
+    date: '2026-12-03'
+    tier: 2
+---
+
+On December 2, 2026, U.S. District Judge S. Kato Crews granted Colorado's motion for a preliminary injunction and ordered that the defendants be "enjoined from further renovating, constructing, retrofitting, or operating the Big Horn Facility until the completion of an EA or EIS". The court ruled on the papers ("No hearing is necessary") and found that "no bond is necessary". Colorado filed the suit on September 29, 2026, under NEPA, the Administrative Procedure Act and the Immigration and Nationality Act; the order rules on the NEPA claim. The defendants answering the complaint are Markwayne Mullin, U.S. Department of Homeland Security, U.S. Immigration and Customs Enforcement, David J. Venturella. GEO Group is not among them, but the order requires notice to persons working on the site, "including GEO Group," filed with the court within 7 days.
+
+The ground is timing. The order describes a five-year contract valued at over $500 million with GEO Group, signed July 9, 2026, and finds that ICE claimed categorical exclusions from environmental review only after that. In a footnote the court calls a post-hoc invocation of a categorical exclusion "an unequivocal violation of NEPA," and it notes that ICE's declarant admits that neither he nor his office "reviewed the contract prior to its execution." The court said it need not determine whether the claimed categorical exclusions apply. The order sets no end date: the injunction lasts until an assessment or impact statement is done. The Denver Post, citing the Clean Air Task Force, puts the median environmental assessment at roughly four months.
+
+Context: the contract is [[2026-07-09--geo-group-529m-hudson-colorado-big-horn-detention-contract]]; the separate Weld County zoning suit is [[2026-07-23--weld-hudson-county-co-geo-big-horn-zoning-lawsuit]]. Courts have paused other conversions on NEPA grounds at Williamsport, Maryland ([[2026-04-15--judge-halts-williamsport-ice-construction-nepa]]) and Gilroy, California ([[2026-09-12--judge-lee-preliminary-injunction-gilroy-ice-facility-nepa]]).
