@@ -126,6 +126,9 @@ sources:
   tier: 1
   publisher: ProPublica
   date: '2026-11-20'
+coverage:
+  - url: https://theramm.transparencycascade.org/p/ices-task-force-model-grew-from-522
+    title: "ICE's Task Force Model Grew From 522 to 2,067 Agencies in 14 Months"
 date_is_publication_date: true
 ---
 

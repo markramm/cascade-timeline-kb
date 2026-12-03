@@ -108,6 +108,9 @@ claims:
   url: https://www.npr.org/2026/06/19/nx-s1-5863058/homeland-security-local-police-facial-recognition-identify-immigrants
   read: fetched
   source_kind: secondary
+coverage:
+  - url: https://theramm.transparencycascade.org/p/ices-task-force-model-grew-from-522
+    title: "ICE's Task Force Model Grew From 522 to 2,067 Agencies in 14 Months"
 corrections:
 - date: '2026-11-17'
   was: "Id slug 'dhs-mobile-fortify-facial-recognition-1300-local-police'"

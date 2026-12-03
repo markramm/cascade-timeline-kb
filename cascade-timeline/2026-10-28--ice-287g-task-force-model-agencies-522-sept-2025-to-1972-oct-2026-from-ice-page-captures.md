@@ -94,6 +94,9 @@ sources:
   publisher: FWD.us
   date: '2026-10-28'
   tier: 3
+coverage:
+  - url: https://theramm.transparencycascade.org/p/ices-task-force-model-grew-from-522
+    title: "ICE's Task Force Model Grew From 522 to 2,067 Agencies in 14 Months"
 lane: Immigration Enforcement
 ---
 
