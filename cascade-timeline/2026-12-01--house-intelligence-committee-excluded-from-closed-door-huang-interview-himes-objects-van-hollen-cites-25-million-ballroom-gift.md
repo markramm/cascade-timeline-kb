@@ -149,6 +149,82 @@ claims:
   id: u6
   outcome: verified
   checked: '2026-12-01'
+- type: date
+  value: Tuesday
+  span: Huang was sworn in early Tuesday to testify under oath.
+  url: https://www.kristv.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks
+  read: fetched
+  source_kind: secondary
+  qualifier: sworn in early
+  id: u7
+  outcome: verified
+  checked: '2026-12-03'
+- type: figure
+  value: 12-hour
+  span: Nvidia's reinstated CEO Jensen Huang testified Tuesday during a marathon 12-hour, closed-door interview on Capitol Hill, saying he did not believe the Chinese woman with whom he had a relationship was a spy, but displaying what one lawmaker called a “willful blindness” to the potential national security threats.
+  url: https://www.kristv.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks
+  read: fetched
+  source_kind: secondary
+  qualifier: closed-door interview
+  id: u8
+  outcome: verified
+  checked: '2026-12-03'
+- type: attribution
+  value: did not believe the Chinese woman with whom he had a relationship was a spy
+  span: Nvidia's reinstated CEO Jensen Huang testified Tuesday during a marathon 12-hour, closed-door interview on Capitol Hill, saying he did not believe the Chinese woman with whom he had a relationship was a spy, but displaying what one lawmaker called a “willful blindness” to the potential national security threats.
+  url: https://www.kristv.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: His national security credibility has taken a serious hit,
+  span: “His national security credibility has taken a serious hit,” said Rep. John Moolenaar, the Republican chairman of the House Select Committee on China.
+  url: https://www.kristv.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks
+  read: fetched
+  source_kind: secondary
+  speaker: Rep. John Moolenaar
+  id: u10
+  outcome: verified
+  checked: '2026-12-03'
+- type: attribution
+  value: the first of Huang’s back-to-back appearances before Congress
+  span: The visit was the first of Huang’s back-to-back appearances before Congress after a tumultuous month for the chipmaking giant’s co-founder.
+  url: https://www.kristv.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-03'
+- type: attribution
+  value: threatened late Tuesday to subpoena Commerce Secretary Howard Lutnick
+  span: The Senate Banking Committee had threatened late Tuesday to subpoena Commerce Secretary Howard Lutnick to testify as it probes the department’s approvals for Nvidia’s chip sales, but the White House said later that Lutnick can appear.
+  url: https://www.kristv.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-03'
+- type: attribution
+  value: the White House said later that Lutnick can appear
+  span: The Senate Banking Committee had threatened late Tuesday to subpoena Commerce Secretary Howard Lutnick to testify as it probes the department’s approvals for Nvidia’s chip sales, but the White House said later that Lutnick can appear.
+  url: https://www.kristv.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-03'
+- type: attribution
+  value: showed a “willful blindness” to the risks
+  speaker: Rep. Brian Mast
+  span: Rep. Brian Mast, the chairman of the House Foreign Affairs Committee, said Huang showed a “willful blindness” to the risks involved with the intersection of chip technology and national security.
+  url: https://www.kristv.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-03'
 tags:
 - nvidia
 - congressional-oversight
@@ -179,6 +255,11 @@ sources:
   publisher: CBS News
   date: '2026-12-01'
   tier: 2
+- title: Lawmakers accuse Nvidia CEO of 'willful blindness' to national security risks (AP)
+  url: https://www.kristv.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks
+  publisher: KRIS / AP via Scripps
+  date: '2026-12-02'
+  tier: 1
 updates:
 - date: '2026-12-01'
   date_kind: interview date
@@ -194,6 +275,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: michigan-senate-influence
+- date: '2026-12-01'
+  date_kind: interview date
+  heading: After 12 hours under oath, committee chairs say Huang showed willful blindness
+  claims:
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  event_date_claim: u7
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 The House Intelligence Committee has been excluded from the closed-door interview of Nvidia CEO Jensen Huang, which NBC reported was set for Dec. 1 before the House Foreign Affairs Committee, with Senate Banking Committee testimony on Dec. 3. Ranking Member Jim Himes said the committee is uniquely positioned to ask "how export controls on chips may have been evaded and why Nvidia's most advanced chips ended up in China". ABC reports that committee staff said Chairman Rick Crawford planned to focus on questions that could only be addressed in a classified setting.
@@ -205,3 +302,9 @@ Earlier developments are in [[2026-11-23--nvidia-board-reinstates-jensen-huang-c
 ## Update (2026-12-01, interview date): Huang's opening statement: Nvidia did not knowingly sell restricted chips for diversion to China
 
 CBS News published Jensen Huang's opening statement to the closed-door interview. Huang arrived at the Capitol on Tuesday to answer questions from several House committees under the threat of a subpoena. CBS reports he told the panel he never provided confidential or sensitive information to a former Megaspeed executive suspected of being a Chinese spy. In the statement he said Nvidia "has not sold restricted chips to any customer it believed was diverting or would divert chips to China," and that, to his knowledge, Singapore-based Megaspeed "did not divert chips to China."
+
+## Update (2026-12-01, interview date): After 12 hours under oath, committee chairs say Huang showed willful blindness
+
+Huang was sworn in early Tuesday to testify under oath and sat for a marathon 12-hour, closed-door interview, the AP reports. He said he did not believe the Chinese woman with whom he had a relationship was a spy. Rep. Brian Mast, the chairman of the House Foreign Affairs Committee, said Huang showed a willful blindness to the risks, and that the most frequent answers were that he did not recall or did not know. Rep. John Moolenaar, the Republican chairman of the House Select Committee on China, said, "His national security credibility has taken a serious hit."
+
+The interview was the first of Huang's back-to-back appearances before Congress. The Senate Banking Committee had threatened late Tuesday to subpoena Commerce Secretary Howard Lutnick over the department's approvals for Nvidia's chip sales; the White House later said Lutnick can appear.
