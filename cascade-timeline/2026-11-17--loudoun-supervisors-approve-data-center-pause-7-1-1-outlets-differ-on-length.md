@@ -36,7 +36,7 @@ claims:
   type: figure
   value: 10-month
   qualifier: pause
-  span: Loudoun County's Board of Supervisors voted Tuesday night to put the breaks on future data center development with a 10-month pause on data center applications.
+  span: Loudoun County's Board of Supervisors voted Tuesday night to put the brakes on future data center development with a 10-month pause on data center applications.
   url: https://www.fox5dc.com/news/loudoun-county-leaders-approve-10-month-pause-data-center-applications
   read: fetched
   source_kind: secondary
@@ -104,6 +104,30 @@ claims:
   url: https://www.fox5dc.com/news/loudoun-county-leaders-approve-10-month-pause-data-center-applications
   read: fetched
   source_kind: secondary
+- id: c13
+  type: figure
+  value: up to 12 months
+  qualifier: maximum
+  span: During the November 17, 2026, Board of Supervisors meeting, the majority of the Board voted to pause action on legislative data center and electrical substation applications for up to 12 months, the maximum allowed by Virginia law.
+  url: https://www.loudoun.gov/m/newsflash/home/detail/10993
+  read: fetched
+  source_kind: primary
+- id: c14
+  type: figure
+  value: '33'
+  qualifier: active applications
+  span: The Board’s action has the potential to impact 33 legislative applications that are currently active.
+  url: https://www.loudoun.gov/m/newsflash/home/detail/10993
+  read: fetched
+  source_kind: primary
+- id: c15
+  type: date
+  value: September 15
+  qualifier: retroactively
+  span: The Board made the pause retroactively effective as of September 15.
+  url: https://www.loudoun.gov/m/newsflash/home/detail/10993
+  read: fetched
+  source_kind: primary
 lane: datacenter-buildout
 tags:
   - datacenter-buildout
@@ -117,6 +141,11 @@ actors:
   - Caleb Kershner
   - Leo Rogers
 sources:
+  - title: "Loudoun Board Pauses Legislative Data Center & Substation Applications"
+    url: https://www.loudoun.gov/m/newsflash/home/detail/10993
+    publisher: Loudoun County (county news release)
+    date: '2026-11-18'
+    tier: 1
   - title: "Loudoun Supervisors Approve 12-Month Data Center Pause"
     url: https://www.loudounnow.com/news/loudoun-supervisors-approve-12-month-data-center-pause/article_595ee60a-6c09-427e-ac37-af7bde569964.html
     publisher: Loudoun Now
@@ -141,6 +170,6 @@ Loudoun Now reported that the resolution says the board "will not act on any dat
 
 Umstattd said the board was poised to "deprive an industry and different entities within that industry of their constitutional rights." County Attorney Leo Rogers told the board, "There's a real threat of litigation here." Briskman, the motion's sponsor, said residents "they really have been screaming about the data centers impacting their quality of life."
 
-The Board voted, after the earlier deferral. The pause's length and effect on applications since September need the adopted resolution.
+The county's own news release, says the majority of the Board voted to pause action on legislative data center and electrical substation applications for up to 12 months, the maximum allowed by Virginia law. That settles the length conflict in favor of Loudoun Now's 12 months. The release says the Board made the pause retroactively effective as of September 15. It says the action has the potential to impact 33 legislative applications that are currently active.
 
-Not read: the signed resolution and the county's own release.
+The signed resolution text itself was not read: the county's meeting portal refused plain requests and a fresh Chrome session.
