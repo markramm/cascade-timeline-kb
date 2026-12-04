@@ -78,6 +78,42 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-01'
+- type: date
+  value: Thursday
+  span: In a ruling issued on Thursday, the Texas Supreme Court says the Texas State Secretary has the authority to block a convicted felon from being certified as a state representative.
+  url: https://www.fox4news.com/news/democrat-who-won-texas-house-district-93-can-be-blocked-from-serving-over-past-felony-conviction-court-rules
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-04'
+- type: posture
+  value: has the authority to block
+  span: The Texas Supreme Court ruled the Texas Secretary of State has the authority to block Democrat Ericka Lomick from being certified as a Texas State Representative.
+  url: https://www.fox4news.com/news/democrat-who-won-texas-house-district-93-can-be-blocked-from-serving-over-past-felony-conviction-court-rules
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-04'
+- type: posture
+  value: did not issue any orders
+  span: Though the Texas Supreme Court issued an opinion on Thursday, it did not issue any orders related to Lomick's eligibility.
+  url: https://www.fox4news.com/news/democrat-who-won-texas-house-district-93-can-be-blocked-from-serving-over-past-felony-conviction-court-rules
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-04'
+- type: posture
+  value: past felony convictions
+  span: The Texas Supreme Court says the Texas Secretary of State has the authority to block Ericka Lomick, a Democrat who won a Texas House election in North Texas, from being certified over her past felony convictions.
+  url: https://www.fox4news.com/news/democrat-who-won-texas-house-district-93-can-be-blocked-from-serving-over-past-felony-conviction-court-rules
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-04'
 tags:
 - election-watch
 - texas
@@ -95,11 +131,33 @@ sources:
   publisher: The Texan
   date: '2026-11-17'
   tier: 2
+- title: Democrat who won Texas House District 93 can be blocked from serving over past felony conviction, court rules
+  url: https://www.fox4news.com/news/democrat-who-won-texas-house-district-93-can-be-blocked-from-serving-over-past-felony-conviction-court-rules
+  publisher: FOX 4 (KDFW)
+  date: '2026-12-03'
+  tier: 2
 capture_lanes:
 - Electoral Manipulation
 captured_by: daily-capture
+updates:
+- date: '2026-12-03'
+  date_kind: ruling date
+  heading: Texas Supreme Court rules the Secretary of State can block Lomick's certification
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 On Tuesday, Gov. Greg Abbott announced that his office would not be certifying the results of the HD 93 special election, The Texan reports. Given the uncertainty surrounding Democrat Ericka Lomick's eligibility, Abbott will await guidance from courts about whether she is legally qualified to serve and whether she may be issued a certificate of election. The Secretary of State and Abbott were due to certify the results by November 17, but on Monday afternoon, Republican Alan Blaylock's attorneys filed an emergency motion asking the Supreme Court of Texas to temporarily block certification. As of publication, the court had not yet issued a decision.
 
 Lomick, who suspended her campaign, remained on the ballot and, per the reporting, secured 810 more votes than Blaylock. She has said, "Although I was convicted of a felony in North Carolina many years ago, I was fully released from the resulting disabilities." Her eligibility is contested; those statements are the parties' claims, not findings, and the state-law question is for the court. The motion and a docket number were not located, and the account of the governor's decision rests on one outlet.
+
+## Update (2026-12-03, ruling date): Texas Supreme Court rules the Secretary of State can block Lomick's certification
+
+In a ruling issued on Thursday, the Texas Supreme Court said the Texas Secretary of State has the authority to block Democrat Ericka Lomick from being certified as a Texas State Representative over her past felony conviction. The court issued an opinion but did not issue any orders related to Lomick's eligibility, so the ruling settles who may decide, not the decision itself.
