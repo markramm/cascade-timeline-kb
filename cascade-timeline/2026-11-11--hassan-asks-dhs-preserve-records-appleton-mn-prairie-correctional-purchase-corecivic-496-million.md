@@ -124,6 +124,61 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-11-21'
+- id: u5
+  type: date
+  value: November 11, 2026
+  span: 'November 11, 2026
+
+    Lucibeth N. Mayberry'
+  url: https://www.hassan.senate.gov/imo/media/doc/mwh_letter_to_corecivic.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: u6
+  type: quote
+  value: preserve all records and
+  span: 'preserve all records and
+
+    communications related to Prairie Correctional Facility in Appleton, Minnesota, from January 1,
+
+    2025'
+  url: https://www.hassan.senate.gov/imo/media/doc/mwh_letter_to_corecivic.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: u7
+  type: quote
+  value: improper influence, corruption, or other violations of federal law
+  span: improper influence, corruption, or other violations of federal law
+  url: https://www.hassan.senate.gov/imo/media/doc/mwh_letter_to_corecivic.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: u8
+  type: date
+  value: November 30, 2026
+  qualifier: confirm in writing
+  span: Please confirm in writing by November 30, 2026, that CoreCivic has implemented this
+  url: https://www.hassan.senate.gov/imo/media/doc/mwh_letter_to_corecivic.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: u9
+  type: posture
+  value: Lucibeth N. Mayberry
+  qualifier: Chief Executive Officer
+  span: 'Lucibeth N. Mayberry
+
+    President and Chief Executive Officer'
+  url: https://www.hassan.senate.gov/imo/media/doc/mwh_letter_to_corecivic.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
 tags:
 - detention-expansion
 - corecivic
@@ -151,6 +206,11 @@ sources:
   date: '2026-11-20'
   url: https://mccollum.house.gov/media/press-releases/congresswoman-mccollum-and-ranking-member-thompson-seek-answers-outrageous
   tier: 1
+- title: Letter from Sen. Maggie Hassan to CoreCivic CEO Lucibeth N. Mayberry, Nov. 11, 2026
+  url: https://www.hassan.senate.gov/imo/media/doc/mwh_letter_to_corecivic.pdf
+  publisher: Office of Sen. Maggie Hassan
+  date: '2026-11-11'
+  tier: 1
 related_events:
 - 2026-08-04--corecivic-536m-contract-reopen-appleton-mn-prairie-correctional
 - 2026-08-04--corecivic-sells-prairie-appleton-and-midwest-leavenworth-to-dhs-734m-sec-filings
@@ -173,6 +233,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: detention-expansion
+- date: '2026-11-11'
+  date_kind: letter date
+  heading: Hassan's same-day preservation letter to CoreCivic
+  claims:
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  event_date_claim: u5
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-purchases
 ---
 
 Sen. Maggie Hassan, D-N.H., a member of the Senate Committee on Homeland Security and Governmental Affairs, wrote in a letter to Homeland Security Secretary Markwayne Mullin on Wednesday, according to Minnesota Reformer. She asked the Trump administration to preserve all records related to the federal government’s recent purchase of the Prairie Correctional Facility in Appleton.
@@ -188,3 +261,7 @@ Corrected entry. Research note: [[2026-11-16-tgie-lock-appleton-opening-binger-h
 ## Update (2026-11-20, publication): McCollum and Thompson ask Mullin to explain the Appleton price
 
 Rep. Betty McCollum and Rep. Bennie G. Thompson, ranking member of the House Homeland Security Committee, sent a letter to DHS Secretary Markwayne Mullin "demanding answers about the egregious $420 million overpayment" for the Appleton prison, which they said "was hastily re-opened last week after sitting empty for the last 16 years." McCollum said CoreCivic had offered the facility to Minnesota for $75 million the year before.
+
+## Update (2026-11-11, letter date): Hassan's same-day preservation letter to CoreCivic
+
+The same day, Hassan also wrote to CoreCivic's chief executive, Lucibeth N. Mayberry, asking the company to preserve all records and communications related to Prairie Correctional Facility in Appleton, Minnesota, from January 1, 2025. The letter says the committee is examining whether the purchase was subject to improper influence, corruption, or other violations of federal law, and asks CoreCivic to confirm in writing by November 30, 2026.
