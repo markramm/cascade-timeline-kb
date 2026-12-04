@@ -101,6 +101,42 @@ claims:
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+- type: date
+  value: June 22, 2026
+  span: 'Washington, D.C. 20044-4403 771-333-0027 Date: June 22, 2026'
+  url: https://www.justice.gov/crt/media/1450271/dl
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: Anderson-Burdick balancing test
+  span: When “reviewing constitutional challenges to state electoral regulations” under the Fourteenth Amendment, courts must apply the “Anderson-Burdick balancing test.”
+  url: https://www.justice.gov/crt/media/1450271/dl
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: reviewing constitutional challenges to state electoral regulations
+  span: When “reviewing constitutional challenges to state electoral regulations” under the Fourteenth Amendment, courts must apply the “Anderson-Burdick balancing test.”
+  url: https://www.justice.gov/crt/media/1450271/dl
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-03'
+- type: figure
+  value: 26-1783
+  span: No. 26-1783 IN THE UNITED STATES COURT OF APPEALS FOR THE SEVENTH CIRCUIT
+  url: https://www.justice.gov/crt/media/1450271/dl
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-03'
 tags:
 - election-capture
 - midterms-2026
@@ -123,6 +159,24 @@ sources:
   publisher: Office of the Solicitor General
   date: '2026-12-02'
   tier: 1
+- title: Brief for the United States, Count US IN v. Morales, 7th Cir. No. 26-1783
+  url: https://www.justice.gov/crt/media/1450271/dl
+  publisher: U.S. Department of Justice, Civil Rights Division
+  date: '2026-06-22'
+  tier: 1
+updates:
+- date: '2026-06-22'
+  date_kind: brief filing date
+  heading: Earlier, DOJ told the Seventh Circuit courts must apply Anderson-Burdick
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: eakin
 ---
 
 The Supreme Court's docket shows "Brief amicus curiae of United States filed" on December 2, 2026 in No. 25-962, Republican National Committee v. Eakin, which is linked with Pennsylvania's own petition, No. 25-967. It is an invited brief: the docket records that on June 29, 2026, "The Solicitor General is invited to file a brief in this case expressing the views of the United States."
@@ -134,3 +188,7 @@ The brief's central argument is stated in its own words: "Because the Constituti
 The brief's argument that a voter whose mail ballot goes uncounted over a mistake keeps the right to vote is, in its own words, a quotation from Justice Alito's dissent from the denial of a stay in Ritter v. Migliori (2022). The brief cites it as such, so the line is Alito's, not the Solicitor General's.
 
 On timing, the brief says the Court "could hear and resolve the case before the end of the October 2026 Term," so a ruling would come after the 2026 elections and ahead of 2028. The Third Circuit opinion itself was not read for this entry; the brief describes the rehearing denial as a 7-6 vote.
+
+## Update (2026-06-22, brief filing date): Earlier, DOJ told the Seventh Circuit courts must apply Anderson-Burdick
+
+In a brief dated June 22, 2026 in Count US IN v. Morales (Seventh Circuit No. 26-1783), the Justice Department's Civil Rights Division wrote that when "reviewing constitutional challenges to state electoral regulations" under the Fourteenth Amendment, courts must apply the "Anderson-Burdick balancing test." That brief applied the framework to Indiana's law; the Solicitor General's brief in this case asks the Supreme Court to confine it to ballot access.
