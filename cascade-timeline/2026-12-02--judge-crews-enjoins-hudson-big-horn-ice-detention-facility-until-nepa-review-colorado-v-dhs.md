@@ -134,6 +134,59 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-03'
+- id: u1
+  type: date
+  value: October 30, 2026
+  span: 'SO ORDERED.
+
+    DATED: October 30, 2026.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259351/gov.uscourts.cod.259351.26.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: u2
+  type: posture
+  value: STAYED pending the outcome in Colorado v. Dep
+  span: 'Consequently, Defendants’ Motion (Dkt. 18) is GRANTED, and this Case
+
+    is STAYED pending the outcome in Colorado v. Dep’t of Homeland Sec.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259351/gov.uscourts.cod.259351.26.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: u3
+  type: posture
+  value: STRICKEN
+  qualifier: Preliminary Injunction
+  span: Consequently, Plaintiff's Motion (Dkt. 15) is DENIED, and the Motion for a Preliminary Injunction (Dkt. 12) is STRICKEN.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259351/gov.uscourts.cod.259351.26.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: u4
+  type: posture
+  value: amended motion for preliminary injunction
+  qualifier: deny the Motion
+  span: Should the Court deny the Motion in that case, Plaintiffs here will be permitted to file an amended motion for preliminary injunction
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259351/gov.uscourts.cod.259351.26.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
+- id: u5
+  type: quote
+  value: consolidation under advisement pending the outcome of the preliminary injunction requests
+  span: 'Finally, the Court will take the matter of consolidation under advisement
+
+    pending the outcome of the preliminary injunction requests.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259351/gov.uscourts.cod.259351.26.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-03'
 sources:
   - title: "Order granting preliminary injunction, State of Colorado v. U.S. Department of Homeland Security, No. 1:26-cv-04832-SKC (D. Colo.), ECF 21"
     url: "https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf"
@@ -150,6 +203,25 @@ sources:
     publisher: "The Denver Post via Hanford Sentinel"
     date: '2026-12-03'
     tier: 2
+  - title: Minute order, GreenLatinos v. Mullin, No. 1:26-cv-04629-SKC-KAS (D. Colo.), ECF 26
+    url: https://storage.courtlistener.com/recap/gov.uscourts.cod.259351/gov.uscourts.cod.259351.26.0.pdf
+    publisher: U.S. District Court for the District of Colorado (via RECAP)
+    date: '2026-10-30'
+    tier: 1
+updates:
+- date: '2026-10-30'
+  date_kind: order date
+  heading: The environmental groups' parallel suit is stayed behind Colorado's
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-purchases
 ---
 
 On December 2, 2026, U.S. District Judge S. Kato Crews granted Colorado's motion for a preliminary injunction and ordered that the defendants be "enjoined from further renovating, constructing, retrofitting, or operating the Big Horn Facility until the completion of an EA or EIS". The court ruled on the papers ("No hearing is necessary") and found that "no bond is necessary". Colorado filed the suit on September 29, 2026, under NEPA, the Administrative Procedure Act and the Immigration and Nationality Act; the order rules on the NEPA claim. The defendants answering the complaint are Markwayne Mullin, U.S. Department of Homeland Security, U.S. Immigration and Customs Enforcement, David J. Venturella. GEO Group is not among them, but the order requires notice to persons working on the site, "including GEO Group," filed with the court within 7 days.
@@ -157,3 +229,7 @@ On December 2, 2026, U.S. District Judge S. Kato Crews granted Colorado's motion
 The ground is timing. The order describes a five-year contract valued at over $500 million with GEO Group, signed July 9, 2026, and finds that ICE claimed categorical exclusions from environmental review only after that. In a footnote the court calls a post-hoc invocation of a categorical exclusion "an unequivocal violation of NEPA," and it notes that ICE's declarant admits that neither he nor his office "reviewed the contract prior to its execution." The court said it need not determine whether the claimed categorical exclusions apply. The order sets no end date: the injunction lasts until an assessment or impact statement is done. The Denver Post, citing the Clean Air Task Force, puts the median environmental assessment at roughly four months.
 
 Context: the contract is [[2026-07-09--geo-group-529m-hudson-colorado-big-horn-detention-contract]]; the separate Weld County zoning suit is [[2026-07-23--weld-hudson-county-co-geo-big-horn-zoning-lawsuit]]. Courts have paused other conversions on NEPA grounds at Williamsport, Maryland ([[2026-04-15--judge-halts-williamsport-ice-construction-nepa]]) and Gilroy, California ([[2026-09-12--judge-lee-preliminary-injunction-gilroy-ice-facility-nepa]]).
+
+## Update (2026-10-30, order date): The environmental groups' parallel suit is stayed behind Colorado's
+
+A parallel suit by environmental groups, GreenLatinos v. Mullin, was stayed on October 30, 2026 pending the outcome in Colorado v. DHS. The same order struck the groups' preliminary-injunction motion and said that, should the court deny Colorado's motion, the plaintiffs could file an amended motion. The court took the matter of consolidation under advisement pending the outcome of the preliminary injunction requests.
