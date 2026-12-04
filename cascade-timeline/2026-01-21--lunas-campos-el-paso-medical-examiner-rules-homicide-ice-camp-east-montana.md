@@ -63,6 +63,11 @@ sources:
     publisher: KFOX14/CBS4
     date: '2026-12-03'
     tier: 2
+  - title: Escobar seeks urgent FBI, DHS briefing on ICE detainee death ruled homicide
+    url: https://cbs4local.com/newsletter-daily/escobar-seeks-urgent-fbi-dhs-briefing-on-ice-detainee-death-ruled-homicide
+    publisher: KFOX14/CBS4
+    date: '2026-12-03'
+    tier: 2
 coverage:
   - url: https://theramm.substack.com/p/surprise
     title: "Surprise"
@@ -106,6 +111,69 @@ claims:
   id: u4
   outcome: verified
   checked: '2026-12-03'
+- url: https://cbs4local.com/newsletter-daily/escobar-seeks-urgent-fbi-dhs-briefing-on-ice-detainee-death-ruled-homicide
+  read: fetched
+  source_kind: secondary
+  type: date
+  value: Wednesday
+  span: In a letter sent on Wednesday to FBI Director Kash Patel and Homeland Security Secretary Markwayne Mullin, Escobar, a Democrat who represents El Paso, asked for an urgent joint briefing on the investigation into the death of Geraldo Lunas Campos, a Cuban man and a convicted felon, who died on Jan. 3 while detained at Camp East Montana.
+  id: u5
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://cbs4local.com/newsletter-daily/escobar-seeks-urgent-fbi-dhs-briefing-on-ice-detainee-death-ruled-homicide
+  read: fetched
+  source_kind: secondary
+  type: date
+  value: Jan. 3
+  span: In a letter sent on Wednesday to FBI Director Kash Patel and Homeland Security Secretary Markwayne Mullin, Escobar, a Democrat who represents El Paso, asked for an urgent joint briefing on the investigation into the death of Geraldo Lunas Campos, a Cuban man and a convicted felon, who died on Jan. 3 while detained at Camp East Montana.
+  id: u6
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://cbs4local.com/newsletter-daily/escobar-seeks-urgent-fbi-dhs-briefing-on-ice-detainee-death-ruled-homicide
+  read: fetched
+  source_kind: secondary
+  type: posture
+  value: whether the FBI is investigating the homicide
+  span: Escobar said she is now asking for a joint briefing to address a series of questions, including whether the FBI is investigating the homicide and, if not, why and what other federal agency is investigating.
+  id: u7
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://cbs4local.com/newsletter-daily/escobar-seeks-urgent-fbi-dhs-briefing-on-ice-detainee-death-ruled-homicide
+  read: fetched
+  source_kind: secondary
+  type: posture
+  value: whether criminal charges have been filed
+  span: Among other questions, Escobar asked what steps have been taken to ensure logbooks are securely stored and procedures are followed if records are damaged, whether the contract officers involved are still employed at Camp East Montana or elsewhere in the ICE detention system, and whether criminal charges have been filed.
+  id: u8
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://cbs4local.com/newsletter-daily/escobar-seeks-urgent-fbi-dhs-briefing-on-ice-detainee-death-ruled-homicide
+  read: fetched
+  source_kind: secondary
+  type: quote
+  value: ERO supervisory staff found that the logbook was damaged and missing pages.
+  span: Escobar wrote that ICE’s Detainee Death Review panel required access to a dorm logbook as part of its investigation, but “ERO supervisory staff found that the logbook was damaged and missing pages.”
+  id: u9
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://cbs4local.com/newsletter-daily/escobar-seeks-urgent-fbi-dhs-briefing-on-ice-detainee-death-ruled-homicide
+  read: fetched
+  source_kind: secondary
+  type: date
+  value: Feb. 13
+  span: Escobar also cited a Feb. 13 ICE “Show Cause Notice” to the contractor operating the facility at the time, Acquisition Logistics Company.
+  id: u10
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://cbs4local.com/newsletter-daily/escobar-seeks-urgent-fbi-dhs-briefing-on-ice-detainee-death-ruled-homicide
+  read: fetched
+  source_kind: secondary
+  type: quote
+  value: Show Cause Notice
+  span: Escobar also cited a Feb. 13 ICE “Show Cause Notice” to the contractor operating the facility at the time, Acquisition Logistics Company.
+  id: u11
+  outcome: verified
+  checked: '2026-12-04'
 updates:
 - date: '2026-12-02'
   date_kind: letter date
@@ -119,6 +187,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-custody-deaths
+- date: '2026-12-02'
+  date_kind: letter date (reported)
+  heading: Rep. Escobar asks the FBI and DHS for an urgent joint briefing on the homicide investigation
+  claims:
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  event_date_claim: u5
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-custody-deaths
 ---
 
 The El Paso County Medical Examiner ruled that the January 3, 2026 death of Geraldo Lunas Campos, a 55-year-old Cuban national in ICE custody at Camp East Montana (Fort Bliss, Texas), was a **homicide** caused by asphyxia from neck and torso compression. The autopsy documented hemorrhage in muscles and connective tissues on the neck, scattered superficial abrasions, and signs of smaller hemorrhaging on the eyelids and skin of the neck. ICE had initially told the public Lunas Campos had died "during a suicide attempt" while staff "tried to save him." A Salvadoran detainee, **Santos Jesús Flores**, witnessed the incident from his cell window and told the Associated Press that guards handcuffed Lunas Campos, tackled him, and placed him in a chokehold until he was unconscious. Per Flores: *"After he stopped breathing, they removed the handcuffs."* At least five guards held him down. Lunas Campos had been in the United States since 1996.
@@ -128,3 +211,9 @@ Lunas Campos was the **third person to die at Camp East Montana in the facility'
 ## Update (2026-12-02, letter date): Rep. Escobar asks the FBI and DHS for an urgent joint briefing on the investigation
 
 Rep. Veronica Escobar sent a letter to FBI Director Kash Patel and DHS Secretary Markwayne Mullin asking for an "urgent joint briefing" on the investigation into Lunas-Campos's death, KVIA reported. She asked whether federal authorities are investigating the death and whether the officers involved face criminal charges.
+
+## Update (2026-12-02, letter date (reported)): Rep. Escobar asks the FBI and DHS for an urgent joint briefing on the homicide investigation
+
+In a letter sent on Wednesday to FBI Director Kash Patel and Homeland Security Secretary Markwayne Mullin, Rep. Veronica Escobar asked for an urgent joint briefing on the investigation into the death of Geraldo Lunas Campos, who died on Jan. 3 while detained at Camp East Montana. Her questions include whether the FBI is investigating the homicide and whether criminal charges have been filed.
+
+Escobar wrote that ICE's Detainee Death Review panel needed a dorm logbook, but "ERO supervisory staff found that the logbook was damaged and missing pages." She also cited a Feb. 13 ICE "Show Cause Notice" to Acquisition Logistics Company, the contractor operating the facility at the time.
