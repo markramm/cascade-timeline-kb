@@ -58,6 +58,11 @@ sources:
   date: '2025-09-24'
   date_kind: publication
   tier: 3
+- title: Fort Hood shooter asks Supreme Court to put his execution on hold
+  url: https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
+  publisher: SCOTUSblog
+  date: '2026-12-03'
+  tier: 1
 verification: source-verified
 claims:
 - id: c1
@@ -160,6 +165,66 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-10-26'
+- type: date
+  value: Wednesday
+  span: Nidal Hasan, the former Army major who was sentenced to death for the 2009 mass shooting at Fort Hood, Texas, came to the Supreme Court on Wednesday night, asking the justices to put his execution, which is currently scheduled for Saturday, on hold.
+  url: https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: was later pushed back until Saturday, December 5, to allow witnesses to travel to Texas to attend.
+  span: (It was later pushed back until Saturday, December 5, to allow witnesses to travel to Texas to attend.)
+  url: https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-03'
+- type: date
+  value: June 1, 2027
+  span: On Monday, U.S. District Judge Anthony Mattivi held a hearing on that request and granted it, instructing Hasan to file his petition for post-conviction relief by June 1, 2027.
+  url: https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-03'
+- type: posture
+  value: granted that request
+  qualifier: Wednesday
+  span: The court of appeals granted that request on Wednesday, calling Mattivi’s ruling “legal error.
+  url: https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-03'
+- type: quote
+  value: abuse of the judicial process
+  span: He argued, among other things, that Hasan’s attempt to delay his execution now constitutes an “abuse of the judicial process” that comes far too late.
+  url: https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-03'
+updates:
+- date: '2026-12-02'
+  date_kind: application date (Supreme Court)
+  heading: Execution moved to Dec. 5; Kansas stay lifted; Supreme Court application pending
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hasan-execution
 ---
 
 Chief Pentagon spokesperson Sean Parnell announced the decision Monday on social media: Pentagon spokesman Parnell wrote that "Secretary of War Pete Hegseth has recommended — and President Donald J. Trump has approved — death by U.S. Army firing squad for convicted terrorist Nidal Malik Hasan" (X post, posted Monday 23:31 UTC). Hasan is the Army psychiatrist convicted over the Fort Hood shooting. Parnell's post says "The Secretary of the Army will set the time and place of the execution." It gives no signing date. Hegseth marked the news with a one-word reply post, "Justice."
@@ -171,3 +236,7 @@ Background: Hegseth told Fox News Digital before the approval that Hasan "deserv
 Site choice: a U.S. official told NBC News that Army officials had spent months planning a lethal injection at a federal facility; after Hegseth began discussing a firing squad they planned for Fort Leavenworth, and were "surprised again by the decision for Fort Hood." The base was renamed from Fort Cavazos in 2025 (see [[2025-06-10--army-announces-seven-base-name-reversals-fort-cavazos-becomes-fort-hood-honoring-col-robert-b-hood]]).
 
 Sequel entries: the livestream plan, then the reversal.
+
+## Update (2026-12-02, application date (Supreme Court)): Execution moved to Dec. 5; Kansas stay lifted; Supreme Court application pending
+
+SCOTUSblog reports that Hasan asked the Supreme Court on Wednesday night to put his execution on hold. The execution "was later pushed back until Saturday, December 5, to allow witnesses to travel to Texas to attend." On Monday, U.S. District Judge Anthony Mattivi granted a stay and told Hasan to file a petition for post-conviction relief by June 1, 2027; the court of appeals granted the government's request to lift the stay on Wednesday. The Solicitor General argued that Hasan's attempt to delay his execution constitutes an "abuse of the judicial process".
