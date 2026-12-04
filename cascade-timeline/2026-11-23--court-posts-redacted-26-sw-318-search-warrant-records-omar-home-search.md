@@ -316,6 +316,63 @@ claims:
   id: u23
   outcome: verified
   checked: '2026-12-01'
+- type: date
+  value: December 3, 2026
+  span: 'Dated: December 3, 2026 Respectfully submitted, JEANINE FERRIS PIRRO United States Attorney'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.38.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u24
+  outcome: verified
+  checked: '2026-12-04'
+- type: quote
+  value: The Court should not order further unsealing right now.
+  speaker: United States (sur-reply)
+  span: THE UNITED STATES OF AMERICA’S SUR-REPLY REGARDING UNSEALING The Court should not order further unsealing right now.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.38.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u25
+  outcome: verified
+  checked: '2026-12-04'
+- type: quote
+  value: a charging decision hasn’t even been reached
+  speaker: United States (sur-reply)
+  span: 'Here, by contrast, the unsealing process has been altered and accelerated: the ongoing investigation is at its zenith of activity; a charging decision hasn’t even been reached (much less announced);'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.38.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u26
+  outcome: verified
+  checked: '2026-12-04'
+- type: posture
+  value: at its zenith of activity
+  span: 'Here, by contrast, the unsealing process has been altered and accelerated: the ongoing investigation is at its zenith of activity; a charging decision hasn’t even been reached (much less announced);'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.38.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u27
+  outcome: verified
+  checked: '2026-12-04'
+- type: posture
+  value: could therefore identify the scope and direction of the investigation
+  span: Unsealing the specific statutes the United States is investigating with this search warrant could therefore identify the scope and direction of the investigation.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.38.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u28
+  outcome: verified
+  checked: '2026-12-04'
+- type: quote
+  value: anticipates no objection to unsealing Attachment C in its entirety once the parties finish the process
+  speaker: United States (sur-reply)
+  span: The United States anticipates no objection to unsealing Attachment C in its entirety once the parties finish the process.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.38.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u29
+  outcome: verified
+  checked: '2026-12-04'
 tags:
 - omar
 - hsi
@@ -380,6 +437,11 @@ sources:
   publisher: U.S. District Court, D.D.C. (RECAP)
   date: '2026-11-30'
   tier: 1
+- title: United States' Sur-Reply Regarding Unsealing, Dkt 38, In re 26-sw-318, D.D.C. 1:26-mc-00144-JEB
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.38.0.pdf
+  publisher: U.S. District Court for the District of Columbia (via RECAP)
+  date: '2026-12-03'
+  tier: 1
 updates:
 - date: '2026-11-24'
   date_kind: filing date
@@ -428,6 +490,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-election-program
+- date: '2026-12-03'
+  date_kind: filing date
+  heading: Government sur-reply asks the court to hold further unsealing until a charging decision
+  claims:
+  - u24
+  - u25
+  - u26
+  - u27
+  - u28
+  - u29
+  event_date_claim: u24
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-subpoenas
 ---
 
 On November 23, 2026, Chief Judge James E. Boasberg issued a minute order directing the Clerk's Office to place all documents from the 26-sw-318 docket on the court's public website in redacted form. That is the sealed docket for the search warrant HSI agents executed at Rep. Ilhan Omar's residence on October 12.
@@ -451,3 +527,7 @@ The New York Times Company filed a supplemental memorandum arguing that the cour
 ## Update (2026-11-30, filing date): Judicial Watch and the press applicants respond to the government's proposed redactions
 
 Judicial Watch and the press applicants responded in the unsealing case to the government's proposed redactions to the posted search-warrant records. Judicial Watch wrote that more than half of the pages the government produced were completely black or contained no substantive information below a header or margin. Judicial Watch asked the court to order the government to file a public index justifying each remaining redaction. Judicial Watch also wrote that it does not seek the affidavit or the government's discussion of probable cause at this time. The press applicants asked the court to unseal the Search Warrant Records to the maximum extent possible. The press applicants wrote that the government filed an errata disclosing that the government had misstated the position of the House Counsel on whether the protections of the Speech or Debate Clause extended to a Member of Congress's private residence. They also wrote that Attachment C to the search warrant remains partially sealed. These are the applicants' positions, not findings.
+
+## Update (2026-12-03, filing date): Government sur-reply asks the court to hold further unsealing until a charging decision
+
+On December 3, 2026, the United States filed a public sur-reply arguing that the Court should not order further unsealing right now. It told the court that a charging decision hasn’t even been reached and that the investigation is at its zenith of activity, and it argued that unsealing the statutes under investigation could identify the scope and direction of the investigation. It said it anticipates no objection to unsealing Attachment C in its entirety once the parties finish the process. These are the government's positions; the court had not ruled on the redactions as of the filing.
