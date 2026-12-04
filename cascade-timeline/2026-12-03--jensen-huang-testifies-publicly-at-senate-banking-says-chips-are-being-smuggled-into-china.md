@@ -329,6 +329,78 @@ claims:
   id: u22
   outcome: verified
   checked: '2026-12-04'
+- url: https://www.politico.com/news/2026/12/04/trump-says-its-insulting-senate-panel-voted-to-authorize-subpoena-for-lutnick-01193215
+  read: fetched
+  source_kind: secondary
+  type: date
+  value: Thursday
+  span: Thursday’s bipartisan vote by members of the Banking Committee would allow the panel to subpoena Lutnick if he does not appear voluntarily for a hearing scheduled for Dec. 17.
+  id: u23
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://www.politico.com/news/2026/12/04/trump-says-its-insulting-senate-panel-voted-to-authorize-subpoena-for-lutnick-01193215
+  read: fetched
+  source_kind: secondary
+  type: date
+  value: Dec. 17
+  span: Thursday’s bipartisan vote by members of the Banking Committee would allow the panel to subpoena Lutnick if he does not appear voluntarily for a hearing scheduled for Dec. 17.
+  id: u24
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://www.politico.com/news/2026/12/04/trump-says-its-insulting-senate-panel-voted-to-authorize-subpoena-for-lutnick-01193215
+  read: fetched
+  source_kind: secondary
+  type: posture
+  value: subpoena Lutnick if he does not appear voluntarily
+  span: Thursday’s bipartisan vote by members of the Banking Committee would allow the panel to subpoena Lutnick if he does not appear voluntarily for a hearing scheduled for Dec. 17.
+  id: u25
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang
+  read: fetched
+  source_kind: secondary
+  type: posture
+  value: approved by voice vote without audible opposition
+  span: The motion, approved by voice vote without audible opposition, authorizes Scott to issue a subpoena if Lutnick fails to appear, without needing further committee approval.
+  id: u26
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang
+  read: fetched
+  source_kind: secondary
+  type: posture
+  value: without needing further committee approval
+  span: The motion, approved by voice vote without audible opposition, authorizes Scott to issue a subpoena if Lutnick fails to appear, without needing further committee approval.
+  id: u27
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang
+  read: fetched
+  source_kind: secondary
+  type: attribution
+  value: Sen. Thom Tillis (R-N.C.) pushed for the subpoena
+  span: Sen. Thom Tillis (R-N.C.) pushed for the subpoena during Thursday's public hearing with Nvidia CEO Jensen Huang and cited Lutnick's rescheduled hearing as the reason to ensure he keeps his commitment to testify.
+  id: u28
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://www.politico.com/news/2026/12/04/trump-says-its-insulting-senate-panel-voted-to-authorize-subpoena-for-lutnick-01193215
+  read: fetched
+  source_kind: secondary
+  type: quote
+  value: I think it’s somewhat insulting
+  span: “I don’t know why they had to issue a subpoena because he said he was going to be there. I think it’s somewhat insulting,” Trump told reporters on Friday before leaving for Arizona where he will participate in a TSMC groundbreaking ceremony.
+  id: u29
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://www.politico.com/news/2026/12/04/trump-says-its-insulting-senate-panel-voted-to-authorize-subpoena-for-lutnick-01193215
+  read: fetched
+  source_kind: secondary
+  type: quote
+  value: But, let them issue the subpoena. I spoke with him. He looks forward to going, and he said he has nothing to hide.
+  span: “But, let them issue the subpoena. I spoke with him. He looks forward to going, and he said he has nothing to hide.”
+  id: u30
+  outcome: verified
+  checked: '2026-12-04'
 tags:
 - ai-industry
 - nvidia
@@ -393,6 +465,16 @@ sources:
   publisher: CBS News
   date: '2026-12-02'
   tier: 2
+- title: Senate panel authorizes Lutnick subpoena if he skips hearing
+  url: https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang
+  publisher: Axios
+  date: '2026-12-03'
+  tier: 2
+- title: Trump says it's ‘insulting’ that Senate panel voted to authorize subpoena for Lutnick
+  url: https://www.politico.com/news/2026/12/04/trump-says-its-insulting-senate-panel-voted-to-authorize-subpoena-for-lutnick-01193215
+  publisher: Politico
+  date: '2026-12-04'
+  tier: 2
 related_events:
 - 2026-12-01--house-intelligence-committee-excluded-from-closed-door-huang-interview-himes-objects-van-hollen-cites-25-million-ballroom-gift
 - 2026-12-02--nvidia-general-counsel-teter-house-foreign-affairs-interview-megaspeed-blocks-october-2025-committee-majority-summary
@@ -445,6 +527,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ai-industry-policy
+- date: '2026-12-03'
+  date_kind: committee vote date
+  heading: Banking Committee authorizes a subpoena for Commerce Secretary Lutnick if he skips his Dec. 17 hearing
+  claims:
+  - u23
+  - u24
+  - u25
+  - u26
+  - u27
+  - u28
+  - u29
+  - u30
+  event_date_claim: u23
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 Nvidia CEO Jensen Huang was the witness at the Senate Banking Committee's open hearing "Protecting America’s AI Advantage: Oversight of U.S. Export Controls" on Thursday, his first public testimony after closed-door interviews with House committees that week ([[2026-12-01--house-intelligence-committee-excluded-from-closed-door-huang-interview-himes-objects-van-hollen-cites-25-million-ballroom-gift]]). Asked whether chip smuggling is taking place, Huang said, "Regretfully, I do believe that computers are being smuggled with our chips in it." He also said, "I do not believe MegaSpeed diverted chips to China."
@@ -474,3 +572,9 @@ The Commerce and Justice departments' joint statement says the Department of Jus
 NBC News reported, citing people familiar with the matter, that the Justice Department has served Nvidia subpoenas. A second source told NBC that Nvidia received the subpoenas as a witness and is not the subject of the probe. CNN reported, citing people familiar with the matter, that the investigation into Alice Huang is still in its early stages. CNN also reported that charges against other individuals could come in the weeks ahead.
 
 Rep. Gregory Meeks said Huang never invoked the Fifth Amendment or executive privilege in the House interview, according to CBS News. Huang answered the Senate Banking questions above on the record.
+
+## Update (2026-12-03, committee vote date): Banking Committee authorizes a subpoena for Commerce Secretary Lutnick if he skips his Dec. 17 hearing
+
+At the close of the hearing on Thursday, the Banking Committee voted to authorize a subpoena for Commerce Secretary Howard Lutnick if he does not appear voluntarily for a hearing scheduled for Dec. 17. Sen. Thom Tillis (R-N.C.) pushed for the subpoena, Axios reported; the motion, approved by voice vote without audible opposition, lets Chairman Tim Scott issue it without needing further committee approval.
+
+The next day President Trump told reporters, "I think it’s somewhat insulting," adding: "But, let them issue the subpoena. I spoke with him. He looks forward to going, and he said he has nothing to hide."

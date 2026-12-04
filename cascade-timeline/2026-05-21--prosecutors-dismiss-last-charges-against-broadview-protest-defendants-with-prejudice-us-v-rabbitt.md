@@ -434,6 +434,96 @@ claims:
   id: u24
   outcome: verified
   checked: '2026-11-09'
+- url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488597/gov.uscourts.ilnd.488597.335.0.pdf
+  read: fetched
+  source_kind: primary
+  type: date
+  value: 12/2/2026
+  span: The Court grants U.S. Attorney Andrew Boutros's motion to intervene for the purposes of the evidentiary hearing scheduled for 12/2/2026 and related proceedings [333].
+  id: u25
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488597/gov.uscourts.ilnd.488597.330.0.pdf
+  read: fetched
+  source_kind: primary
+  type: quote
+  value: the Court does not believe it to be in the interests of justice for any privilege to be applied
+  span: the Court does not believe it to be in the interests of justice for any privilege to be applied.
+  id: u26
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488597/gov.uscourts.ilnd.488597.330.0.pdf
+  read: fetched
+  source_kind: primary
+  type: posture
+  value: much of the testimony that the Government challenges is not relevant
+  span: That said, as a practical matter, much of the testimony that the Government challenges is not relevant for the purposes of the Court’s inquiry, and therefore will be excluded as outlined in this opinion.
+  id: u27
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488597/gov.uscourts.ilnd.488597.330.0.pdf
+  read: fetched
+  source_kind: primary
+  type: quote
+  value: Significant issues remain unresolved, including the potential appointment of a special prosecutor.
+  span: Significant issues remain unresolved, including the potential appointment of a special prosecutor.
+  id: u28
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://abc7chicago.com/post/explaining-nspm-7-obscure-order-president-donald-trump-referenced-broadview-testimony/20115682/
+  read: fetched
+  source_kind: secondary
+  type: figure
+  value: more than two hours
+  span: Judge Perry questioned Boutros for more than two hours on Wednesday, asking key questions about the timeline leading up to his decision to charge the "Broadview Six" defendants.
+  id: u29
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://abc7chicago.com/post/explaining-nspm-7-obscure-order-president-donald-trump-referenced-broadview-testimony/20115682/
+  read: fetched
+  source_kind: secondary
+  type: date
+  value: Sept. 26
+  span: While NSPM-7 was ordered by President Trump on Sept. 25, 2025, Boutros said the "Broadview Six" investigation started on Sept. 26 after the U.S. attorney saw video of a protest at the Broadview U.S. Immigration and Customs Enforcement facility on the evening news.
+  id: u30
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://abc7chicago.com/post/explaining-nspm-7-obscure-order-president-donald-trump-referenced-broadview-testimony/20115682/
+  read: fetched
+  source_kind: secondary
+  type: date
+  value: Sept. 25, 2025
+  span: While NSPM-7 was ordered by President Trump on Sept. 25, 2025, Boutros said the "Broadview Six" investigation started on Sept. 26 after the U.S. attorney saw video of a protest at the Broadview U.S. Immigration and Customs Enforcement facility on the evening news.
+  id: u31
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://abc7chicago.com/post/explaining-nspm-7-obscure-order-president-donald-trump-referenced-broadview-testimony/20115682/
+  read: fetched
+  source_kind: secondary
+  type: quote
+  value: 'NSPM-7: Do you remember that?'
+  span: '"NSPM-7: Do you remember that?" Judge Perry asked Boutros.'
+  id: u32
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://abc7chicago.com/post/explaining-nspm-7-obscure-order-president-donald-trump-referenced-broadview-testimony/20115682/
+  read: fetched
+  source_kind: secondary
+  type: date
+  value: Sept. 27, 2025
+  span: During Wednesday's testimony, Boutros explained in detail an emergency Teams meeting that was called by Deputy Attorney General Todd Blanche on Sept. 27, 2025, the day after the "Broadview Six" protest.
+  id: u33
+  outcome: verified
+  checked: '2026-12-04'
+- url: https://abc7chicago.com/post/explaining-nspm-7-obscure-order-president-donald-trump-referenced-broadview-testimony/20115682/
+  read: fetched
+  source_kind: secondary
+  type: quote
+  value: I didn't walk away from that meeting with any sense of who or what to charge
+  span: '"I didn''t walk away from that meeting with any sense of who or what to charge," Boutros testified on Wednesday.'
+  id: u34
+  outcome: verified
+  checked: '2026-12-04'
 sources:
 - title: Response to the Court's October 9 Request for Evidence and Memorandum Addressing Fed. R. Crim. P. 42 (ECF 285), U.S. v. Rabbitt, No. 1:25-cr-00693 (N.D. Ill.)
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.285.0.pdf
@@ -504,6 +594,24 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: us-v-rabbitt-broadview
+- date: '2026-12-02'
+  date_kind: hearing date
+  heading: Perry refuses the government's privilege claims; Boutros testifies under oath and is asked about NSPM-7
+  claims:
+  - u25
+  - u26
+  - u27
+  - u28
+  - u29
+  - u30
+  - u31
+  - u32
+  - u33
+  - u34
+  event_date_claim: u25
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: emergency-powers
 coverage:
 - url: https://theramm.substack.com/p/meet-kat-abughazaleh-she-ran-on-a
   title: "Meet Kat Abughazaleh: She ran on a similar Platform to El-Sayed, but in Illinois, Outside Money and a Federal Case Shaped Her Race."
@@ -543,3 +651,9 @@ The order cites a suit filed the same day, in which the former head of the FBI's
 ## Update (2026-11-06, order date): Government asks for more time instead of producing; Perry lets Hogan intervene and keeps the hearing date
 
 On November 4, 2026 (filing date) the government moved for an extension until November 9, 2026 to comply with the court's request for evidence, saying additional attorneys needed to complete their review of documents for responsiveness and applicable privileges. On November 6, 2026 (order date) Judge Perry granted AUSA William Hogan's request to intervene, kept the hearing scheduled for 11/16/2026, said she would move it to 11/19/2026 at 9:00 a.m. if all four named witnesses agreed, and barred cross-examination.
+
+## Update (2026-12-02, hearing date): Perry refuses the government's privilege claims; Boutros testifies under oath and is asked about NSPM-7
+
+In an opinion filed the day before the hearing, Judge Perry wrote that "the Court does not believe it to be in the interests of justice for any privilege to be applied," while finding that much of the testimony that the Government challenges is not relevant to her inquiry and excluding it. A footnote adds: "Significant issues remain unresolved, including the potential appointment of a special prosecutor." The next day she granted Boutros's own motion to intervene for the evidentiary hearing set for 12/2/2026.
+
+At that hearing, ABC7 Chicago reported, Perry questioned Boutros for more than two hours. Boutros said the investigation started on Sept. 26, after he saw video of the protest on the evening news; President Trump had signed NSPM-7 on Sept. 25, 2025, and Perry asked him, "NSPM-7: Do you remember that?" He described an emergency Teams meeting called by then-Deputy Attorney General Todd Blanche on Sept. 27, 2025, and testified, "I didn't walk away from that meeting with any sense of who or what to charge." That is his sworn account; the court has made no finding on it.

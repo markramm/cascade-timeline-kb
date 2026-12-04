@@ -43,6 +43,11 @@ sources:
     publisher: Biometric Update
     date: '2026-08-15'
     tier: 2
+  - title: ICE commits more than $21M to Thomson Reuters intelligence and surveillance services
+    url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+    publisher: Biometric Update
+    date: '2026-12-01'
+    tier: 2
 related_events:
   - 2026-08-26--hsi-solicits-private-contractor-voter-registration-files-fraud-detection
   - 2026-08-20--maryland-ag-complaint-penlink-thomson-reuters-geolocation-ice
@@ -177,9 +182,134 @@ claims:
   url: https://stateofsurveillance.org/news/ice-thomson-reuters-clear-125-million-voter-fraud-2026/
   read: fetched
   source_kind: secondary
+- type: figure
+  value: $21.6 million
+  span: U.S. Immigration and Customs Enforcement (ICE) issued four awards to Thomson Reuters Special Services (TRSS) worth up to $21.6 million over eight days in November
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  qualifier: worth up to
+  id: u1
+  outcome: verified
+  checked: '2026-12-04'
+- type: figure
+  value: four
+  span: U.S. Immigration and Customs Enforcement (ICE) issued four awards to Thomson Reuters Special Services (TRSS) worth up to $21.6 million over eight days in November
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  qualifier: awards
+  id: u2
+  outcome: verified
+  checked: '2026-12-04'
+- type: figure
+  value: $19.65 million
+  span: The largest of those orders was awarded November 27. ICE obligated the entire $19.65 million at award
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  qualifier: obligated
+  id: u3
+  outcome: verified
+  checked: '2026-12-04'
+- type: date
+  value: November 27
+  span: The largest of those orders was awarded November 27.
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-04'
+- type: operator
+  value: Office of Intelligence
+  span: Federal procurement records identify ICE’s Office of Intelligence as the funding organization
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-04'
+- type: figure
+  value: $125 million
+  span: The three analytical services orders provide the clearest financial indication to date of how ICE is implementing a $125 million data and analytical services agreement established in September
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  qualifier: agreement
+  id: u6
+  outcome: verified
+  checked: '2026-12-04'
+- type: figure
+  value: $1.2 million
+  span: ICE separately awarded TRSS a $1.2 million sole-source contract November 30 to maintain nationwide access to commercial license plate reader (LPR) data
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  qualifier: sole-source
+  id: u7
+  outcome: verified
+  checked: '2026-12-04'
+- type: date
+  value: November 30
+  span: ICE separately awarded TRSS a $1.2 million sole-source contract November 30
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-04'
+- type: figure
+  value: $25.2 million
+  span: under a roughly $25.2 million contract with TRSS that expired November 30
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  qualifier: contract
+  id: u9
+  outcome: verified
+  checked: '2026-12-04'
+- type: posture
+  value: vehicle location histories, advertising data, social media activity, financial information, communications records
+  span: ICE sought vehicle location histories, advertising data, social media activity, financial information, communications records, and information on international travel and trade.
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-04'
+- type: figure
+  value: eight days
+  span: U.S. Immigration and Customs Enforcement (ICE) issued four awards to Thomson Reuters Special Services (TRSS) worth up to $21.6 million over eight days in November
+  url: https://www.biometricupdate.com/202612/ice-commits-more-than-21m-to-thomson-reuters-intelligence-and-surveillance-services
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-04'
 coverage:
 - url: https://theramm.transparencycascade.org/p/a-nice-little-database-what-ices
   title: "'A Nice Little Database': What ICE's Own Filings Show"
+updates:
+- date: '2026-11-27'
+  date_kind: award date (reported)
+  heading: ICE places four TRSS orders worth up to $21.6 million, the largest a $19.65 million Office of Intelligence order
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  event_date_claim: u4
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-subpoenas
 ---
 
 ICE posted a notice on SAM.gov in July that it intended to sole-source its Data Analytic Support Services effort to Thomson Reuters Special Services, the Thomson Reuters unit that sells the CLEAR people-search database, "in accordance with the approved Justification and Approval which is attached to this announcement." The planned deal was a five-year, $125 million agreement. The justification, as quoted by Democracy Docket from the order that 404 Media first made public, said the data was needed "to support the presidential mandate of the identification of Voters Fraud, Immigration Fraud and National Security." Those are ICE's words, attributed to ICE and not adopted here.
@@ -191,3 +321,9 @@ ICE posted a notice on SAM.gov in July that it intended to sole-source its Data 
 **What the ceiling is.** The $125 million is a ceiling, and the agreement itself carries $0 in obligations; orders placed under it carry the money, and their totals are in the working notes.
 
 **Context.** Thomson Reuters told 404 Media that "Immigration status is not a search field in CLEAR," which answers a different question from whether cross-checking voter records is a use. The same agency's Homeland Security Investigations arm separately asked a contractor for voter registration files ([[2026-08-26--hsi-solicits-private-contractor-voter-registration-files-fraud-detection]]), and the geolocation purchases from Thomson Reuters are the subject of a Maryland complaint ([[2026-08-20--maryland-ag-complaint-penlink-thomson-reuters-geolocation-ice]]).
+
+## Update (2026-11-27, award date (reported)): ICE places four TRSS orders worth up to $21.6 million, the largest a $19.65 million Office of Intelligence order
+
+ICE issued four awards to Thomson Reuters Special Services (TRSS) worth up to $21.6 million over eight days in November, Biometric Update reported from federal procurement records. The largest order was awarded November 27, and ICE obligated the entire $19.65 million at award; the records identify ICE's Office of Intelligence as the funding organization. The outlet calls the analytical services orders the clearest financial indication yet of how ICE is implementing the $125 million data and analytical services agreement.
+
+ICE separately awarded TRSS a $1.2 million sole-source contract on November 30 to keep nationwide access to commercial license plate reader data, after a roughly $25.2 million contract with TRSS expired that day. The acquisition documents say ICE sought vehicle location histories, advertising data, social media activity, financial information, communications records, and information on international travel and trade.
