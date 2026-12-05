@@ -59,6 +59,42 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-03'
+- type: date
+  value: Friday
+  span: TOLEDO, Ohio — A county election board in Ohio voted unanimously Friday to certify results in a closely watched state legislative race after it was forced into a recount when more than 2,500 ballots were found to be omitted from the initial vote tally.
+  url: https://www.nbcnews.com/politics/2026-election/lucas-county-ohio-missing-votes-certifies-results-fournier-schimmel-rcna612943
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-05'
+- type: posture
+  value: put the Democrat in front
+  span: Lucas County previously certified its results, showing the Republican candidate in the lead. But a recount has found missing ballots that put the Democrat in front.
+  url: https://www.nbcnews.com/politics/2026-election/lucas-county-ohio-missing-votes-certifies-results-fournier-schimmel-rcna612943
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-05'
+- type: figure
+  value: 2,567
+  span: The misplaced results from 2,567 legally cast ballots were discovered as election workers were preparing for that recount, the board has said.
+  url: https://www.nbcnews.com/politics/2026-election/lucas-county-ohio-missing-votes-certifies-results-fournier-schimmel-rcna612943
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-05'
+- type: posture
+  value: the audit by the Ohio Secretary of State
+  span: “I will await the results of the recount, the audit by the Ohio Secretary of State, and a review of the documents that we have requested, before commenting on any further action,” he said.
+  url: https://www.nbcnews.com/politics/2026-election/lucas-county-ohio-missing-votes-certifies-results-fournier-schimmel-rcna612943
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-05'
 tags:
 - election-administration
 - certification
@@ -71,6 +107,11 @@ sources:
 - title: 'AP via KSAT: Ohio county discovers results from over 2,500 ballots that went uncounted, flipping legislative seat'
   url: https://www.ksat.com/news/politics/2026/12/02/ohio-county-discovers-results-from-over-2500-ballots-that-went-uncounted-flipping-legislative-seat/
   tier: 1
+- title: Election board in Ohio county with missing votes certifies updated results in state legislative race (AP via NBC News)
+  url: https://www.nbcnews.com/politics/2026-election/lucas-county-ohio-missing-votes-certifies-results-fournier-schimmel-rcna612943
+  publisher: NBC News / Associated Press
+  date: '2026-12-05'
+  tier: 1
 related_events:
 - 2026-11-24--fulton-judge-orders-unredacted-2020-election-records-to-georgia-state-election-board-county-appeals
 - 2026-10-20--oversight-board-statement-recurring-enforcement-failures-meta-election-integrity-no-kings-brazil
@@ -78,8 +119,25 @@ related_events:
 - 2026-07-21--livingston-county-mi-sheriff-signs-287g-agreement
 - 2026-11-11--propublica-forsyth-county-ga-elly-data-flagged-four-dead-voters-all-alive-board-rejects-challenge
 - 2026-11-03--chicago-polling-places-run-out-of-paper-ballots-board-investigates-split-precincts
+updates:
+- date: '2026-12-04'
+  date_kind: certification vote
+  heading: Board certifies recount results that put the Democrat ahead in the state House race
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 The Lucas County, Ohio, Board of Elections announced on Tuesday that results from 2,567 ballots cast in the first two days of early in-person voting were never counted, and said it was amending the general election results it had already certified, the Associated Press reports. When the county rebuilt its election database, results from those two days were saved to external storage devices but never imported after the system was restored. The mistake appears to have changed the winner of a state House seat from the Republican candidate to the Democrat.
 
 Secretary of State Frank LaRose, who can remove or suspend election directors and board members for cause, suggested that restoring accountability "will start with new leadership."
+
+## Update (2026-12-04, certification vote): Board certifies recount results that put the Democrat ahead in the state House race
+
+The Lucas County Board of Elections voted unanimously Friday to certify results in the state legislative race after the recount, the Associated Press reported. The county had previously certified results showing the Republican candidate in the lead; the recount found missing ballots that put the Democrat in front. The 2,567 omitted ballots were found as workers prepared for the automatic recount. The Republican candidate said he would await the recount, an audit by the Ohio Secretary of State and a review of documents he requested before deciding on any further action.
