@@ -63,6 +63,11 @@ sources:
   publisher: SCOTUSblog
   date: '2026-12-03'
   tier: 1
+- title: US supreme court clears way for firing squad execution of Fort Hood shooter
+  url: https://www.theguardian.com/us-news/2026/dec/04/supreme-court-firing-squad-execution-fort-hood
+  publisher: The Guardian
+  date: '2026-12-04'
+  tier: 2
 verification: source-verified
 claims:
 - id: c1
@@ -211,6 +216,60 @@ claims:
   id: u5
   outcome: verified
   checked: '2026-12-03'
+- type: date
+  value: Friday afternoon
+  span: The US supreme court on Friday afternoon declined to put on hold the execution of Nidal Hasan
+  url: https://www.theguardian.com/us-news/2026/dec/04/supreme-court-firing-squad-execution-fort-hood
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-05'
+- type: posture
+  value: no noted dissents
+  span: The court handed down the decision in a brief order without detailing its reasoning, as is common in emergency applications. There were no noted dissents.
+  url: https://www.theguardian.com/us-news/2026/dec/04/supreme-court-firing-squad-execution-fort-hood
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-05'
+- type: posture
+  value: brief order
+  span: The court handed down the decision in a brief order without detailing its reasoning
+  url: https://www.theguardian.com/us-news/2026/dec/04/supreme-court-firing-squad-execution-fort-hood
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-05'
+- type: date
+  value: December 3
+  span: scheduled Hasan’s execution, which is to be by firing squad, for December 3. (It was later pushed back until Saturday, December 5, to allow witnesses to travel to Texas to attend.)
+  url: https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-05'
+- type: date
+  value: Saturday, December 5
+  span: scheduled Hasan’s execution, which is to be by firing squad, for December 3. (It was later pushed back until Saturday, December 5, to allow witnesses to travel to Texas to attend.)
+  url: https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-05'
+- type: date
+  value: 1pm local time
+  span: The execution is set for 1pm local time on Saturday at an undisclosed location within the military base in Killeen, Texas.
+  url: https://www.theguardian.com/us-news/2026/dec/04/supreme-court-firing-squad-execution-fort-hood
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-05'
 updates:
 - date: '2026-12-02'
   date_kind: application date (Supreme Court)
@@ -225,6 +284,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hasan-execution
+- date: '2026-12-04'
+  date_kind: order date (Supreme Court denial of stay)
+  heading: Supreme Court denies Hasan's application to stay his firing-squad execution
+  claims:
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  event_date_claim: u6
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: none
 ---
 
 Chief Pentagon spokesperson Sean Parnell announced the decision Monday on social media: Pentagon spokesman Parnell wrote that "Secretary of War Pete Hegseth has recommended — and President Donald J. Trump has approved — death by U.S. Army firing squad for convicted terrorist Nidal Malik Hasan" (X post, posted Monday 23:31 UTC). Hasan is the Army psychiatrist convicted over the Fort Hood shooting. Parnell's post says "The Secretary of the Army will set the time and place of the execution." It gives no signing date. Hegseth marked the news with a one-word reply post, "Justice."
@@ -240,3 +313,7 @@ Sequel entries: the livestream plan, then the reversal.
 ## Update (2026-12-02, application date (Supreme Court)): Execution moved to Dec. 5; Kansas stay lifted; Supreme Court application pending
 
 SCOTUSblog reports that Hasan asked the Supreme Court on Wednesday night to put his execution on hold. The execution "was later pushed back until Saturday, December 5, to allow witnesses to travel to Texas to attend." On Monday, U.S. District Judge Anthony Mattivi granted a stay and told Hasan to file a petition for post-conviction relief by June 1, 2027; the court of appeals granted the government's request to lift the stay on Wednesday. The Solicitor General argued that Hasan's attempt to delay his execution constitutes an "abuse of the judicial process".
+
+## Update (2026-12-04, order date (Supreme Court denial of stay)): Supreme Court denies Hasan's application to stay his firing-squad execution
+
+The Supreme Court on Friday afternoon declined to put Hasan's execution on hold, in a brief order with no noted dissents. The execution, originally scheduled for December 3, was pushed back until Saturday, December 5, and was set for 1pm local time at Fort Hood.

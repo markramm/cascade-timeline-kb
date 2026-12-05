@@ -238,6 +238,43 @@ claims:
   id: u13
   outcome: verified
   checked: '2026-12-04'
+- type: date
+  value: Thursday
+  span: Los Angeles elections officials no longer have to testify as part of a federal criminal investigation the U.S. Department of Justice launched on the eve of the November midterms, the county's registrar said Thursday.
+  url: https://abcnews.com/Politics/wireStory/justice-department-withdraws-subpoenas-los-angeles-county-election-138646228
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-05'
+- type: date
+  value: Nov. 4
+  span: The federal government initially sent the subpoenas in late October to compel Los Angeles County election workers to appear before a criminal grand jury on Nov. 4, the day after the election.
+  url: https://abcnews.com/Politics/wireStory/justice-department-withdraws-subpoenas-los-angeles-county-election-138646228
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-05'
+- type: date
+  value: mid-December
+  span: The grand jury date was pushed back to mid-December before the request was withdrawn altogether.
+  url: https://abcnews.com/Politics/wireStory/justice-department-withdraws-subpoenas-los-angeles-county-election-138646228
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-05'
+- type: attribution
+  value: investigation is still active
+  qualifier: Bill Essayli
+  span: A spokesperson for Los Angeles’ top federal prosecutor Bill Essayli said in a statement that the investigation is still active
+  url: https://abcnews.com/Politics/wireStory/justice-department-withdraws-subpoenas-los-angeles-county-election-138646228
+  read: fetched
+  source_kind: secondary
+  id: u17
+  outcome: verified
+  checked: '2026-12-05'
 tags:
 - election-capture
 - grand-jury
@@ -280,6 +317,11 @@ sources:
 - title: Trump’s DOJ drops pre-midterms subpoenas of election officials in California (Nebraska Examiner / States Newsroom)
   url: https://nebraskaexaminer.com/2026/12/04/repub/trumps-doj-drops-pre-midterms-subpoenas-of-election-officials-in-california/
   tier: 2
+- title: Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe
+  url: https://abcnews.com/Politics/wireStory/justice-department-withdraws-subpoenas-los-angeles-county-election-138646228
+  publisher: Associated Press (via ABC News)
+  date: '2026-12-03'
+  tier: 1
 updates:
 - date: '2026-11-04'
   date_kind: publication date
@@ -318,6 +360,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ca-voter-list
+- date: '2026-12-03'
+  date_kind: announcement date (county registrar's statement)
+  heading: DOJ withdraws grand jury subpoenas to Los Angeles County election officials; prosecutor's office says the probe is still active
+  claims:
+  - u14
+  - u15
+  - u16
+  - u17
+  event_date_claim: u14
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ca-voter-list
 ---
 
 CBS News reported on Oct. 29 that the Justice Department has issued grand jury subpoenas to state and local officials in California, according to sources with direct knowledge and copies CBS saw. The subpoenas were sent between Oct. 21 and Oct. 24. Three of the subpoenas CBS saw were directed to officials at the Los Angeles Registrar-Recorder/County Clerk's office and ask for documents concerning the county's correspondence with Homeland Security Secretary Markwayne Mullin and acting Deputy Attorney General Trent McCotter in connection with discussions about non-citizen voting, and for records about the agency's methods for "screening for unlawful voting by aliens." The Guardian reported that the Orange county registrar of voters confirmed it received a subpoena this week, in addition to three in September, and that the federal grand jury subpoenas seek "unredacted voter registration information" for 77 possible registrants, the office said.
@@ -335,3 +389,7 @@ The Los Angeles Times reports that "Federal prosecutors withdrew subpoenas on We
 ## Update (2026-12-04, confirmation date (reported)): DOJ withdraws the grand jury subpoenas to Los Angeles County election officials
 
 The Justice Department has withdrawn the federal grand jury subpoenas sent this fall to Los Angeles County election officials, States Newsroom reported. The county's top election official, Dean Logan, confirmed the withdrawal on Friday. The U.S. Attorney's Office for the Central District of California said in an unsigned statement that "this remains an active investigation."
+
+## Update (2026-12-03, announcement date (county registrar's statement)): DOJ withdraws grand jury subpoenas to Los Angeles County election officials; prosecutor's office says the probe is still active
+
+Los Angeles County's registrar said Thursday that county election officials no longer have to testify before the federal grand jury. The subpoenas had initially called them to appear on Nov. 4, the day after the election; that date was pushed back to mid-December before the request was withdrawn. A spokesperson for U.S. Attorney Bill Essayli said the investigation is still active.
