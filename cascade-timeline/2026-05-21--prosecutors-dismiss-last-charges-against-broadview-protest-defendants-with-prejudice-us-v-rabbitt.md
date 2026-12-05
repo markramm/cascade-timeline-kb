@@ -524,6 +524,51 @@ claims:
   id: u34
   outcome: verified
   checked: '2026-12-04'
+- type: date
+  value: December 2, 2026
+  span: 'This docket entry was made by the Clerk on Wednesday, December 2, 2026: MINUTE entry before the Honorable April M. Perry: Hearing held 12/2/2026.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.336.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u35
+  outcome: verified
+  checked: '2026-12-05'
+- type: date
+  value: 12/10/2026
+  span: The Government is asked to submit by 12/10/2026 any written explanation for why the metadata provided to the Court indicates
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.336.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u36
+  outcome: verified
+  checked: '2026-12-05'
+- type: date
+  value: 12/17/2026
+  span: Intervenors may file written position papers including any mitigating factors by 12/17/2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.336.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u37
+  outcome: verified
+  checked: '2026-12-05'
+- type: date
+  value: November 13, 2026
+  span: 'Dated: November 13, 2026 Respectfully submitted, /s/ Stanley E. Woodward, Jr. Stanley E. Woodward, Jr. Associate Attorney General'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.314.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u38
+  outcome: verified
+  checked: '2026-12-05'
+- type: quote
+  value: with any evidence during the pendency of this case that a special prosecutor would not be able to consider
+  span: “with any evidence during the pendency of this case that a special prosecutor would not be able to consider when contemplating whether or not to file charges.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.314.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u39
+  outcome: verified
+  checked: '2026-12-05'
 sources:
 - title: Response to the Court's October 9 Request for Evidence and Memorandum Addressing Fed. R. Crim. P. 42 (ECF 285), U.S. v. Rabbitt, No. 1:25-cr-00693 (N.D. Ill.)
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.285.0.pdf
@@ -544,6 +589,16 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.297.0.pdf
   publisher: U.S. District Court, N.D. Ill. (via RECAP)
   date: '2026-11-06'
+  tier: 1
+- title: Minute entry, ECF 336, U.S. v. Rabbitt, No. 1:25-cr-00693 (N.D. Ill.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.336.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-02'
+  tier: 1
+- title: Certification Pursuant to ECF No. 287 (ECF 314), U.S. v. Rabbitt, No. 1:25-cr-00693 (N.D. Ill.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.314.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-11-13'
   tier: 1
 updates:
 - date: '2026-10-30'
@@ -612,6 +667,27 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: emergency-powers
+- date: '2026-12-02'
+  date_kind: order date
+  heading: After the hearing, Perry asks the government for a metadata explanation by 12/10/2026 and allows mitigation papers by 12/17/2026
+  claims:
+  - u35
+  - u36
+  - u37
+  event_date_claim: u35
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: us-v-rabbitt-broadview
+- date: '2026-11-13'
+  date_kind: filing date
+  heading: Associate Attorney General certifies he gave the Attorney General no evidence a special prosecutor could not consider
+  claims:
+  - u38
+  - u39
+  event_date_claim: u38
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: us-v-rabbitt-broadview
 coverage:
 - url: https://theramm.substack.com/p/meet-kat-abughazaleh-she-ran-on-a
   title: "Meet Kat Abughazaleh: She ran on a similar Platform to El-Sayed, but in Illinois, Outside Money and a Federal Case Shaped Her Race."
@@ -657,3 +733,11 @@ On November 4, 2026 (filing date) the government moved for an extension until No
 In an opinion filed the day before the hearing, Judge Perry wrote that "the Court does not believe it to be in the interests of justice for any privilege to be applied," while finding that much of the testimony that the Government challenges is not relevant to her inquiry and excluding it. A footnote adds: "Significant issues remain unresolved, including the potential appointment of a special prosecutor." The next day she granted Boutros's own motion to intervene for the evidentiary hearing set for 12/2/2026.
 
 At that hearing, ABC7 Chicago reported, Perry questioned Boutros for more than two hours. Boutros said the investigation started on Sept. 26, after he saw video of the protest on the evening news; President Trump had signed NSPM-7 on Sept. 25, 2025, and Perry asked him, "NSPM-7: Do you remember that?" He described an emergency Teams meeting called by then-Deputy Attorney General Todd Blanche on Sept. 27, 2025, and testified, "I didn't walk away from that meeting with any sense of who or what to charge." That is his sworn account; the court has made no finding on it.
+
+## Update (2026-12-02, order date): After the hearing, Perry asks the government for a metadata explanation by 12/10/2026 and allows mitigation papers by 12/17/2026
+
+A minute entry dated December 2, 2026 (order date) records that the hearing was held and that U.S. Attorney Andrew Boutros, AUSA Matthew Skiba, AUSA Andres Almendarez and AUSA William Hogan all testified. The court asked the government to submit by 12/10/2026 any written explanation for why the metadata indicates the grand jury transcript email to Boutros was marked unread. The intervenors may file written position papers including mitigating factors by 12/17/2026. The entry records no finding, sanction or contempt ruling.
+
+## Update (2026-11-13, filing date): Associate Attorney General certifies he gave the Attorney General no evidence a special prosecutor could not consider
+
+On November 13, 2026 (filing date) the Associate Attorney General filed a one-page certification. It states that his office has not provided the Attorney General, the Acting Deputy Attorney General or the Solicitor General "with any evidence during the pendency of this case that a special prosecutor would not be able to consider". It is the government's own statement, and the court has not ruled on it in the record read.
