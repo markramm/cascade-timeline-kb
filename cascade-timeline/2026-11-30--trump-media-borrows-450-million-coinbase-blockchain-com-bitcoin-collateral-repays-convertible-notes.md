@@ -173,6 +173,33 @@ claims:
   source_kind: news
   outcome: verified
   checked: '2026-12-05'
+- type: figure
+  value: $25 million
+  span: Trump Media and Technology Group (DJT) transferred $25 million to cover a margin call from Blockchain.com after bitcoin's sharp decline this week reduced the value of collateral backing its loan, Reuters reported Friday, citing a source familiar with the matter.
+  url: https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-05'
+- type: figure
+  value: $44,300
+  span: Bitcoin was down approximately 8% to $44,300 over the past 24 hours, falling below $49,000 for the first time in nearly three years.
+  url: https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-05'
+- type: figure
+  value: $3.94
+  span: DJT shares fell 9% to close at $3.94, and fell another 2.5% after hours.
+  url: https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-05'
 sources:
 - title: Trump Media & Technology Group Corp., Form 8-K (items 1.01, 2.03, 8.01, 9.01), filed 2026-12-02
   url: https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm
@@ -182,7 +209,24 @@ sources:
   url: https://www.upi.com/Top_News/US/2026/12/03/trump-trump-media-truth-social/7451796345506/
   tier: 2
   source_published_date: '2026-12-03'
+- title: 'Bitcoin''s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters (The Block)'
+  url: https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761
+  publisher: The Block
+  date: '2026-12-04'
+  tier: 2
 verification: source-verified
+updates:
+- date: '2026-12-04'
+  date_kind: report (margin call)
+  heading: Trump Media covers a $25 million margin call on the Blockchain.com loan
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: trump-family-crypto
 ---
 
 On November 30, 2026, Trump Media & Technology Group borrowed $450,000,000 in cash against its bitcoin: $250,000,000 from Coinbase Credit and $200,000,000 from Blockchain.com's British Virgin Islands lending arm, according to the company's filing with the SEC. The loans, with cash on hand, paid for the repurchase of all of its 0.00% Convertible Senior Secured Notes due 2028. The company deposited $883,505,000 with the trustee and says no Notes remain outstanding. The Coinbase loan carries the federal funds target rate plus 1.50% per annum and matures on September 27, 2027; the Blockchain.com loan carries 8.15% per annum and has no fixed maturity date. The filing adds that some of the lenders or their affiliates provide services for the custody and keeping of the Company’s bitcoin, and that the company intends to convert unencumbered bitcoin to cash to fund business operations.
@@ -190,3 +234,7 @@ On November 30, 2026, Trump Media & Technology Group borrowed $450,000,000 in ca
 UPI reported that the Coinbase loan came nearly a month after the administration granted Coinbase final conditional approval for a national trust bank. Coinbase told reporters its institutional loans are fully collateralized. Trump holds a 41% stake in the company through a trust managed by Donald Trump Jr., UPI reported.
 
 Related entries: [[2025-07-21--trump-media-buys-2-billion-in-bitcoin-for-crypto-treasury-pl]]; [[2025-05-27--donald-trumps-media-conglomerate-is-becoming-a-bit]]; [[2025-04-22--trump-media-enters-deal-with-crypto-trading-platform]]; [[2025-04-21--circle-bitgo-and-other-crypto-firms-plan-to-apply-for-bank-c]].
+
+## Update (2026-12-04, report (margin call)): Trump Media covers a $25 million margin call on the Blockchain.com loan
+
+Trump Media transferred $25 million to cover a margin call from Blockchain.com after bitcoin's decline reduced the value of the collateral behind its loan, Reuters reported Friday, citing a source familiar with the matter (as reported by The Block). Bitcoin had fallen to about $44,300, and Trump Media shares closed at $3.94 that day.

@@ -34,6 +34,11 @@ sources:
     publisher: U.S. Department of Justice (via RECAP)
     date: '2026-10-26'
     tier: 1
+  - title: Order denying rehearing en banc, Michigan v. DOE, No. 25-1159 (D.C. Cir. Dec. 4, 2026)
+    url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.42247/gov.uscourts.cadc.42247.01208914927.0.pdf
+    publisher: U.S. Court of Appeals for the D.C. Circuit (via RECAP)
+    date: '2026-12-04'
+    tier: 1
 verification: captured
 event_date_claim: c1
 claims:
@@ -77,6 +82,45 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.42247/gov.uscourts.cadc.42247.01208902368.0.pdf
   read: fetched
   source_kind: primary
+- type: posture
+  value: denied
+  span: FURTHER ORDERED that the petition for rehearing en banc be denied.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.42247/gov.uscourts.cadc.42247.01208914927.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-05'
+- type: date
+  value: December 4, 2026
+  span: 'No. 25-1159 September Term, 2026 DOE-202-25-3 Filed On: December 4, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.42247/gov.uscourts.cadc.42247.01208914927.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-05'
+- type: posture
+  value: the absence of a request by any member of the court for a vote
+  span: Upon consideration of respondents’ petition for rehearing en banc, the response thereto, and the absence of a request by any member of the court for a vote; and the motion for invitation to file a brief of amici curiae in support of the petition, and the lodged brief, it is
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.42247/gov.uscourts.cadc.42247.01208914927.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-05'
+updates:
+- date: '2026-12-04'
+  date_kind: order
+  heading: D.C. Circuit denies DOE's petition for rehearing en banc
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u2
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: data-center-buildout
 ---
 
 ## Opening
@@ -102,3 +146,7 @@ DOE and the Justice Department filed a petition for rehearing en banc or panel r
 - [[2026-05-01--doe-202c-emergency-order-log-through-may-2026]]
 - [[2026-10-12--doe-202c-order-log-june-through-october-2026-extension]]
 - [[datacenter-permitting-deregulation-2025]]
+
+## Update (2026-12-04, order): D.C. Circuit denies DOE's petition for rehearing en banc
+
+The D.C. Circuit denied the Energy Department's petition for rehearing en banc in Michigan v. DOE on Dec. 4, 2026; the order notes that no member of the court requested a vote. It granted a motion to file an amicus brief supporting the petition.
