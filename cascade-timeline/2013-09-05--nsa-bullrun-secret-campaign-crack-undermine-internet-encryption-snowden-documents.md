@@ -130,16 +130,94 @@ claims:
   source_kind: news
   outcome: verified
   checked: '2026-12-05'
+- id: c13
+  type: figure
+  value: $254.9m
+  span: Funding for the program – $254.9m for this year – dwarfs that of the Prism program, which operates at a cost of $20m a year, according to previous NSA documents.
+  url: https://www.theguardian.com/world/2013/sep/05/nsa-gchq-encryption-codes-security
+  read: fetched
+  source_kind: news
+  outcome: verified
+  checked: '2026-12-05'
+- id: c14
+  type: posture
+  value: Edgehill
+  span: Its British counterpart, Edgehill, is named after the first major engagement of the English civil war, more than 200 years earlier.
+  url: https://www.theguardian.com/world/2013/sep/05/nsa-gchq-encryption-codes-security
+  read: fetched
+  source_kind: news
+  outcome: verified
+  checked: '2026-12-05'
+- id: c15
+  type: posture
+  value: '"big four"'
+  span: A GCHQ team has been working to develop ways into encrypted traffic on the "big four" service providers, named as Hotmail, Google, Yahoo and Facebook.
+  url: https://www.theguardian.com/world/2013/sep/05/nsa-gchq-encryption-codes-security
+  read: fetched
+  source_kind: news
+  outcome: verified
+  checked: '2026-12-05'
+- id: c16
+  type: posture
+  value: Those not already briefed were gobsmacked!
+  span: 'An internal agency memo noted that among British analysts shown a presentation on the NSA''s progress: "Those not already briefed were gobsmacked!"'
+  url: https://www.theguardian.com/world/2013/sep/05/nsa-gchq-encryption-codes-security
+  read: fetched
+  source_kind: news
+  outcome: verified
+  checked: '2026-12-05'
+- id: c17
+  type: quote
+  value: covertly influence and/or overtly leverage
+  span: The SIGINT Enabling Project actively engages the US and foreign IT industries to covertly influence and/or overtly leverage their commercial products' designs.
+  url: https://archive.org/download/784285-sigint-enabling-project/784285-sigint-enabling-project_djvu.txt
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
+- id: c18
+  type: quote
+  value: continued partnerships with major telecommunications carriers
+  span: Provide for continued partnerships with major telecommunications carriers to shape the global network to benefit other collection accesses
+  url: https://archive.org/download/784285-sigint-enabling-project/784285-sigint-enabling-project_djvu.txt
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
+- id: c19
+  type: posture
+  value: NO "need-to-know"
+  span: Access to BULLRUN does NOT imply any "need-to-know" the details of sources and methods used to achieve exploitation and, in general, there will be NO "need-to-know".
+  url: https://www.aclu.org/sites/default/files/field_document/GCHQ%20Briefing%20on%20the%20BULLRUN%20Program.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 sources:
 - title: 'Revealed: The NSA’s Secret Campaign to Crack, Undermine Internet Security (ProPublica, with The New York Times and the Guardian)'
   url: https://www.propublica.org/article/the-nsas-secret-campaign-to-crack-undermine-internet-encryption
   tier: 1
   source_published_date: '2013-09-05'
+- title: 'Revealed: how US and UK spy agencies defeat internet privacy and security (the Guardian)'
+  url: https://www.theguardian.com/world/2013/sep/05/nsa-gchq-encryption-codes-security
+  tier: 1
+  source_published_date: '2013-09-05'
+- title: 'SIGINT Enabling Project, FY2013 budget exhibit, as published by ProPublica (Internet Archive mirror of the DocumentCloud copy)'
+  url: https://archive.org/download/784285-sigint-enabling-project/784285-sigint-enabling-project_djvu.txt
+  tier: 1
+  source_published_date: '2013-09-05'
+- title: 'BULLRUN CoI Briefing Sheet, GCHQ (ACLU-hosted copy of the document published by the Guardian and its partners)'
+  url: https://www.aclu.org/sites/default/files/field_document/GCHQ%20Briefing%20on%20the%20BULLRUN%20Program.pdf
+  tier: 1
 verification: source-verified
 ---
 
 On September 5, 2013, The New York Times, the Guardian and ProPublica published documents provided by Edward Snowden showing that the NSA had circumvented or cracked much of the encryption that guards commerce, banking and everyday email, web searches, chats and phone calls, under a highly classified program code-named Bullrun. The story was reported in partnership between The New York Times, the Guardian and ProPublica. Beginning in 2000, the agency invested billions of dollars in the campaign, after losing the 1990s public fight over a government back door.
 
 The documents describe the agency spending more than $250 million a year on its Sigint Enabling Project to influence commercial product designs, including working with chipmakers to insert back doors, and a 2013 budget request citing partnerships with major telecommunications carriers to shape the global network. The documents do not identify which companies took part. Classified memos appear to confirm that the NSA engineered the weakness in a standard adopted in 2006 by the National Institute of Standards and Technology. Intelligence officials asked The Times and ProPublica not to publish the article.
+
+In the Guardian's account, GCHQ's counterpart program was named Edgehill. The Guardian reported that a GCHQ team was developing ways into encrypted traffic on the "big four" providers. An internal memo recorded that British analysts shown the NSA's progress were "gobsmacked". The Guardian put the program's funding for the year at $254.9 million.
+
+The budget exhibit itself, as ProPublica published it, says the Sigint Enabling Project aims to "covertly influence and/or overtly leverage" commercial products' designs. The same exhibit lists "continued partnerships with major telecommunications carriers" as a use of the project's funds. The GCHQ briefing sheet says access to Bullrun does not imply any "need-to-know" the sources and methods. Both documents were read as OCR text of scans.
 
 Related entries: [[2013-08-08--lavabit-shuts-down-rather-than-give-nsa-access-snowden-email]]; [[2013-09-17--brazil-rousseff-cancels-us-state-visit-nsa-spying]]; [[2016-03-01--cellebrite-fbi-san-bernardino-iphone]].
