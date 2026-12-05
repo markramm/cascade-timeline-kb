@@ -14,6 +14,8 @@ claims:
   url: https://www.challengergray.com/wp-content/uploads/2026/06/Challenger-Report-May-2026.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c2
   type: figure
   value: 38,579
@@ -22,6 +24,8 @@ claims:
   url: https://www.challengergray.com/wp-content/uploads/2026/06/Challenger-Report-May-2026.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c3
   type: figure
   value: 87,714
@@ -30,6 +34,8 @@ claims:
   url: https://www.challengergray.com/wp-content/uploads/2026/06/Challenger-Report-May-2026.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 tags:
 - ai-layoffs
 - challenger-gray-christmas
@@ -41,6 +47,7 @@ sources:
   publisher: Challenger, Gray & Christmas
   date: '2026-06-04'
   tier: 2
+verification: source-verified
 ---
 
 According to its report released June 4, 2026, AI led all reasons for job cuts in May for the third month in a row, with 38,579 announced cuts.

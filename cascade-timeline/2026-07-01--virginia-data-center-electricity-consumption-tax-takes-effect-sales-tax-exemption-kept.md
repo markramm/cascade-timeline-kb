@@ -4,7 +4,7 @@ id: 2026-07-01--virginia-data-center-electricity-consumption-tax-takes-effect-sa
 date: '2026-07-01'
 title: Virginia's Data Center Electricity Consumption Tax Takes Effect at $0.011 per kWh, Capped at $600 Million a Year
 importance: 7
-status: reported
+status: confirmed
 event_date_claim: c1
 date_kind: effective date
 tags:
@@ -40,6 +40,8 @@ claims:
   url: https://www.tax.virginia.gov/sites/default/files/inline-files/2026-legislative-summary.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c2
   type: figure
   value: $0.011/kWh
@@ -48,6 +50,8 @@ claims:
   url: https://www.tax.virginia.gov/sites/default/files/inline-files/2026-legislative-summary.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c3
   type: figure
   value: $600 million
@@ -56,6 +60,8 @@ claims:
   url: https://www.tax.virginia.gov/sites/default/files/inline-files/2026-legislative-summary.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c4
   type: attribution
   value: issue refunds to data center operators
@@ -64,6 +70,8 @@ claims:
   url: https://www.tax.virginia.gov/sites/default/files/inline-files/2026-legislative-summary.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c5
   type: attribution
   value: preserves the existing sales and use tax exemption
@@ -72,6 +80,8 @@ claims:
   url: https://www.hklaw.com/en/insights/publications/2026/08/virginia-preserves-data-center-tax-incentive
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c6
   type: figure
   value: Item 3-5.24
@@ -80,6 +90,9 @@ claims:
   url: https://www.tax.virginia.gov/sites/default/files/inline-files/2026-legislative-summary.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
+verification: source-verified
 ---
 
 Virginia's data center electricity consumption tax took effect on July 1, 2026. The 2026 Appropriation Act sets it at $0.011/kWh. It applies on and after July 1, 2026, but before July 1, 2028.

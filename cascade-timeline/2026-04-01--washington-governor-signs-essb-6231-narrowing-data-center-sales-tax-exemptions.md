@@ -4,7 +4,7 @@ id: 2026-04-01--washington-governor-signs-essb-6231-narrowing-data-center-sales-
 date: '2026-04-01'
 title: Washington Governor Signs ESSB 6231, Ending Data Center Refurbishment and Replacement-Server Sales Tax Exemptions
 importance: 6
-status: reported
+status: confirmed
 event_date_claim: c1
 date_kind: signing date
 tags:
@@ -38,6 +38,8 @@ claims:
   url: https://leg.wa.gov/jlarc/taxReports/2026/data/1/report.html
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c2
   type: attribution
   value: Expires certain sales tax exemption certificates issued to rural data centers as of July 1, 2026
@@ -46,6 +48,8 @@ claims:
   url: https://leg.wa.gov/media/irtd0mtn/summary-of-legislation-2026.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c3
   type: attribution
   value: replacement server equipment does not qualify as eligible server equipment for the rural and urban data center sales tax exemptions
@@ -54,6 +58,8 @@ claims:
   url: https://leg.wa.gov/media/irtd0mtn/summary-of-legislation-2026.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c4
   type: attribution
   value: used only for refurbishment projects, not new construction
@@ -62,6 +68,8 @@ claims:
   url: https://leg.wa.gov/jlarc/taxReports/2026/data/1/report.html
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c5
   type: figure
   value: '6231'
@@ -70,6 +78,9 @@ claims:
   url: https://leg.wa.gov/jlarc/taxReports/2026/data/1/report.html
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
+verification: source-verified
 ---
 
 Washington's governor signed ESSB 6231 on April 1, 2026. The Legislature's 2026 summary says it expires certain sales tax exemption certificates issued to rural data centers as of July 1, 2026, and prohibits the issue of certificates after that date.

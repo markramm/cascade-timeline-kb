@@ -5,7 +5,7 @@ date: '2026-11-09'
 title: Texas Senate Finance Chair Huffman Files SB 293 to Repeal the Data Center Sales Tax Exemptions
 importance: 7
 event_date_claim: c1
-status: reported
+status: confirmed
 date_kind: bill filing date
 tags:
 - data-center
@@ -34,6 +34,8 @@ claims:
   url: https://senate.texas.gov/members/d17/press/en/p20261109a.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c2
   type: attribution
   value: Senate Bill 293
@@ -42,6 +44,8 @@ claims:
   url: https://senate.texas.gov/members/d17/press/en/p20261109a.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c3
   type: attribution
   value: A majority of senators joined Senator Huffman as joint authors
@@ -50,6 +54,8 @@ claims:
   url: https://senate.texas.gov/members/d17/press/en/p20261109a.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c4
   type: figure
   value: Tax Code Sections 151.359 and 151.3595
@@ -58,6 +64,8 @@ claims:
   url: https://senate.texas.gov/members/d17/press/en/p20261109a.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c5
   type: attribution
   value: applications pending with the Comptroller on that date would be denied
@@ -66,6 +74,8 @@ claims:
   url: https://senate.texas.gov/members/d17/press/en/p20261109a.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c6
   type: figure
   value: $3.3 billion
@@ -74,6 +84,8 @@ claims:
   url: https://senate.texas.gov/members/d17/press/en/p20261109a.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c7
   type: figure
   value: $14.6 million
@@ -82,6 +94,9 @@ claims:
   url: https://senate.texas.gov/members/d17/press/en/p20261109a.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-05'
+verification: source-verified
 ---
 
 Texas Sen. Joan Huffman filed Senate Bill 293 on November 9, 2026. Huffman chairs the Senate Committee on Finance. SB 293 would repeal the sales and use tax exemptions for qualifying data centers and large data center projects.

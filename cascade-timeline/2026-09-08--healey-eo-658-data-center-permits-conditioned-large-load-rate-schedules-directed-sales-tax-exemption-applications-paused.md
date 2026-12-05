@@ -20,7 +20,7 @@ capture_lanes:
 - Regulatory Capture
 coverage: []
 sources:
-- title: "Executive Order No. 658: Establishing Requirements for Responsible Data Center Development and Operations in Massachusetts"
+- title: 'Executive Order No. 658: Establishing Requirements for Responsible Data Center Development and Operations in Massachusetts'
   url: https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment
   publisher: Office of the Governor of Massachusetts
   date: '2026-09-08'
@@ -28,7 +28,7 @@ sources:
 - title: Governor Healey Issues Executive Order Establishing New Requirements for Data Centers in Massachusetts
   url: https://natlawreview.com/article/governor-healey-issues-executive-order-establishing-new-requirements-data-centers
   publisher: National Law Review
-  date: '2026-09'
+  date: 2026-09
   tier: 2
 claims:
 - id: c1
@@ -39,6 +39,8 @@ claims:
   url: https://natlawreview.com/article/governor-healey-issues-executive-order-establishing-new-requirements-data-centers
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c2
   type: figure
   value: 25 megawatts (MW)
@@ -47,6 +49,8 @@ claims:
   url: https://natlawreview.com/article/governor-healey-issues-executive-order-establishing-new-requirements-data-centers
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-05'
 - id: c3
   type: attribution
   value: should continue to prioritize completion of its work to develop large load rate schedules
@@ -55,6 +59,8 @@ claims:
   url: https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment
   read: fetched
   source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-05'
 - id: c4
   type: attribution
   value: paused the acceptance of applications for data center sales and use tax exemptions
@@ -63,6 +69,8 @@ claims:
   url: https://www.mass.gov/executive-orders/no-658-establishing-requirements-for-responsible-data-center-development-and-operations-in-massachusetts-to-protect-and-support-ratepayers-communities-and-the-environment
   read: fetched
   source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-05'
 - id: c5
   type: figure
   value: '658'
@@ -71,6 +79,9 @@ claims:
   url: https://natlawreview.com/article/governor-healey-issues-executive-order-establishing-new-requirements-data-centers
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-05'
+verification: captured
 ---
 
 Massachusetts Gov. Maura Healey signed Executive Order No. 658 on September 8, 2026. The order covers data centers that exceed 25 megawatts (MW) of peak electric demand.
