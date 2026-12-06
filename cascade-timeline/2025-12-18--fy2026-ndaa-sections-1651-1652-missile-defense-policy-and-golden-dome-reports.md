@@ -30,7 +30,7 @@ sources:
   outlet: Breaking Defense
   date: '2025-12-19'
   tier: 2
-- title: Missile Defense Agency issues 340 additional SHIELD awards under 151 billion contract vehicle
+- title: Missile Defense Agency issues 340 additional SHIELD awards under $151 billion contract vehicle
   url: https://defence-industry.eu/?p=66446
   outlet: Defence Industry Europe
   date: '2026-01-16'
