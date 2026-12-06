@@ -118,6 +118,69 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-04'
+- type: date
+  value: Tuesday
+  span: The House passed the bill by a wide margin of 249–176 on Tuesday, with eight members not voting.
+  url: https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-05'
+- type: figure
+  value: 249–176
+  span: The House passed the bill by a wide margin of 249–176 on Tuesday, with eight members not voting.
+  url: https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-05'
+- type: figure
+  value: eight
+  span: The House passed the bill by a wide margin of 249–176 on Tuesday, with eight members not voting.
+  url: https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-05'
+- type: figure
+  value: '46'
+  span: On Tuesday evening, 46 Democrats broke from their party to vote for the permitting reform bill.
+  url: https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-05'
+- type: posture
+  value: could imperil the anti-detention center lawsuits and future efforts to prevent detention center development
+  span: Progressives argue that the new bill to speed up the permitting process for infrastructure and energy projects, known as BAAJA, would let the oil and gas industry run roughshod over the environment — and could imperil the anti-detention center lawsuits and future efforts to prevent detention center development.
+  url: https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-05'
+- type: figure
+  value: four
+  span: Currently, four lawsuits are in federal court in Williamsport, Maryland; Roxbury, New Jersey; Surprise, Arizona; and San Antonio, Texas, blocking the development of detention facilities that rely on NEPA.
+  url: https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-05'
+- type: quote
+  value: threatens our community's ability to disrupt DHS's warehouse and detention for-profit scheme
+  span: The bill "threatens our community's ability to disrupt DHS's warehouse and detention for-profit scheme," said Rep. Delia Ramirez, D-Ill., at a press conference ahead of the a procedural vote on Tuesday.
+  url: https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-05'
 tags:
 - permitting
 - nepa
@@ -140,10 +203,31 @@ sources:
   publisher: U.S. Government Publishing Office
   date: '2026-12-01'
   tier: 1
+- title: The House Passed BAAJA. Progressives Warn It Will Get Harder to Stop ICE Detention Centers.
+  url: https://theintercept.com/2026/12/01/baaja-house-vote-ice-detention-centers
+  publisher: The Intercept
+  date: '2026-12-01'
+  tier: 2
 capture_lanes:
 - Environmental Capture
 - Regulatory Capture
 coverage: []
+updates:
+- date: '2026-12-01'
+  date_kind: House floor vote (reported same day)
+  heading: House passes BAAJA 249-176 as progressives warn it could imperil four NEPA detention-center suits
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: nepa-permitting-detention
 ---
 
 President Donald Trump signed the Bipartisan American Affordability and Jobs Act of 2026 on Thursday, December 3, 2026. The White House statement lists the enacted bill as H.R. 2347.
@@ -153,3 +237,9 @@ President Donald Trump signed the Bipartisan American Affordability and Jobs Act
 The enrolled text adds a new judicial-review section to NEPA. It defines a covered claim as one filed on or after the date of enactment. A covered claim must be filed within 150 days of the authorization. Where a comment period occurred after enactment, the claimant must have submitted a substantive comment. The court of appeals for the circuit where the project sits has exclusive original jurisdiction. The only remedy for a violation is remand, without vacatur or an injunction. The agency's remand deadline may not exceed 180 days.
 
 The enrolled text also sets lead-agency deadlines of 1 year for an environmental assessment and 2 years for an environmental impact statement. Each federal agency must conform its NEPA procedures within 180 days of enactment.
+
+## Update (2026-12-01, House floor vote (reported same day)): House passes BAAJA 249-176 as progressives warn it could imperil four NEPA detention-center suits
+
+The Intercept reported that the House passed the bill on Tuesday, 249-176, with eight members not voting, and that 46 Democrats broke from their party to vote for it. Progressives argue the bill could imperil the anti-detention center lawsuits and future efforts to prevent detention center development.
+
+The Intercept counts four lawsuits in federal court, in Williamsport, Maryland; Roxbury, New Jersey; Surprise, Arizona; and San Antonio, Texas, blocking detention facilities that rely on NEPA. Rep. Delia Ramirez, D-Ill., said the bill "threatens our community's ability to disrupt DHS's warehouse and detention for-profit scheme." Whether the enacted limits reach those pending suits turns on the enrolled text's filing-date provision, summarized in the entry above.
