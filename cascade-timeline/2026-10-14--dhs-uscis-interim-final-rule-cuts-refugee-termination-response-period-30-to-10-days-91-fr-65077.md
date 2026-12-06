@@ -264,6 +264,69 @@ claims:
   id: u19
   outcome: verified
   checked: '2026-12-02'
+- type: date
+  value: 11/30/2026
+  span: 'Judge Myong J. Joun: ELECTRONIC ORDER entered. To afford the Court additional time to resolve the pending motions taken under advisement, the administrative stay entered on October 27, 2026, Doc. No. 24, and subsequently extended on November 2, 2026, Doc. No. 43, is hereby EXTENDED for an additional 30 days, through and including January 4, 2027. All terms and prohibitions set forth in the October 27 Order shall remain in full force and effect during the extended stay, unless otherwise ordered by the Court. (SP) (Entered: 11/30/2026)'
+  url: https://www.courtlistener.com/docket/75017742/partnership-for-the-advancement-of-new-americans-v-edlow/
+  read: fetched
+  source_kind: primary
+  id: u20
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: for an additional 30 days, through and including January 4, 2027
+  span: 'Judge Myong J. Joun: ELECTRONIC ORDER entered. To afford the Court additional time to resolve the pending motions taken under advisement, the administrative stay entered on October 27, 2026, Doc. No. 24, and subsequently extended on November 2, 2026, Doc. No. 43, is hereby EXTENDED for an additional 30 days, through and including January 4, 2027. All terms and prohibitions set forth in the October 27 Order shall remain in full force and effect during the extended stay, unless otherwise ordered by the Court. (SP) (Entered: 11/30/2026)'
+  url: https://www.courtlistener.com/docket/75017742/partnership-for-the-advancement-of-new-americans-v-edlow/
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2026-12-06'
+- type: date
+  value: January 4, 2027
+  span: 'Judge Myong J. Joun: ELECTRONIC ORDER entered. To afford the Court additional time to resolve the pending motions taken under advisement, the administrative stay entered on October 27, 2026, Doc. No. 24, and subsequently extended on November 2, 2026, Doc. No. 43, is hereby EXTENDED for an additional 30 days, through and including January 4, 2027. All terms and prohibitions set forth in the October 27 Order shall remain in full force and effect during the extended stay, unless otherwise ordered by the Court. (SP) (Entered: 11/30/2026)'
+  url: https://www.courtlistener.com/docket/75017742/partnership-for-the-advancement-of-new-americans-v-edlow/
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2026-12-06'
+- type: date
+  value: October 27, 2026
+  span: 'Judge Myong J. Joun: ELECTRONIC ORDER entered. To afford the Court additional time to resolve the pending motions taken under advisement, the administrative stay entered on October 27, 2026, Doc. No. 24, and subsequently extended on November 2, 2026, Doc. No. 43, is hereby EXTENDED for an additional 30 days, through and including January 4, 2027. All terms and prohibitions set forth in the October 27 Order shall remain in full force and effect during the extended stay, unless otherwise ordered by the Court. (SP) (Entered: 11/30/2026)'
+  url: https://www.courtlistener.com/docket/75017742/partnership-for-the-advancement-of-new-americans-v-edlow/
+  read: fetched
+  source_kind: primary
+  id: u23
+  outcome: verified
+  checked: '2026-12-06'
+- type: date
+  value: November 2, 2026
+  span: 'Judge Myong J. Joun: ELECTRONIC ORDER entered. To afford the Court additional time to resolve the pending motions taken under advisement, the administrative stay entered on October 27, 2026, Doc. No. 24, and subsequently extended on November 2, 2026, Doc. No. 43, is hereby EXTENDED for an additional 30 days, through and including January 4, 2027. All terms and prohibitions set forth in the October 27 Order shall remain in full force and effect during the extended stay, unless otherwise ordered by the Court. (SP) (Entered: 11/30/2026)'
+  url: https://www.courtlistener.com/docket/75017742/partnership-for-the-advancement-of-new-americans-v-edlow/
+  read: fetched
+  source_kind: primary
+  id: u24
+  outcome: verified
+  checked: '2026-12-06'
+- type: figure
+  value: '30'
+  span: 'Judge Myong J. Joun: ELECTRONIC ORDER entered. To afford the Court additional time to resolve the pending motions taken under advisement, the administrative stay entered on October 27, 2026, Doc. No. 24, and subsequently extended on November 2, 2026, Doc. No. 43, is hereby EXTENDED for an additional 30 days, through and including January 4, 2027. All terms and prohibitions set forth in the October 27 Order shall remain in full force and effect during the extended stay, unless otherwise ordered by the Court. (SP) (Entered: 11/30/2026)'
+  url: https://www.courtlistener.com/docket/75017742/partnership-for-the-advancement-of-new-americans-v-edlow/
+  read: fetched
+  source_kind: primary
+  id: u25
+  outcome: verified
+  checked: '2026-12-06'
+- type: posture
+  value: pending motions taken under advisement
+  span: 'Judge Myong J. Joun: ELECTRONIC ORDER entered. To afford the Court additional time to resolve the pending motions taken under advisement, the administrative stay entered on October 27, 2026, Doc. No. 24, and subsequently extended on November 2, 2026, Doc. No. 43, is hereby EXTENDED for an additional 30 days, through and including January 4, 2027. All terms and prohibitions set forth in the October 27 Order shall remain in full force and effect during the extended stay, unless otherwise ordered by the Court. (SP) (Entered: 11/30/2026)'
+  url: https://www.courtlistener.com/docket/75017742/partnership-for-the-advancement-of-new-americans-v-edlow/
+  read: fetched
+  source_kind: primary
+  id: u26
+  outcome: verified
+  checked: '2026-12-06'
 tags:
 - immigration-enforcement
 - refugee-status-termination
@@ -340,6 +403,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: refugee-termination
+- date: '2026-11-30'
+  date_kind: order date
+  heading: Judge Joun extends the administrative stay of the rule through January 4, 2027
+  claims:
+  - u20
+  - u21
+  - u22
+  - u23
+  - u24
+  - u25
+  - u26
+  event_date_claim: u20
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: refugee-termination
 ---
 
 On October 14, 2026 (publication and effective date) the Department of Homeland Security published an interim final rule on refugee termination in the Federal Register. It revises the termination section of the refugee regulations so that a person given a Notice of Intent to Terminate refugee status has ten days, not thirty, from service of the notice to present written or oral evidence. The comment deadline is November 13, 2026. The docket number, RIN and printed citation are in the source entry.
@@ -353,3 +431,7 @@ On October 27, 2026, Judge Julia E. Kobick of the U.S. District Court for the Di
 ## Update (2026-11-13, letter date): Sen. Van Hollen and Rep. Jayapal lead a congressional comment letter opposing the rule
 
 A comment letter dated November 13, 2026, led by Sen. Chris Van Hollen (D-MD) and Rep. Pramila Jayapal (D-Wash.) and addressed to Secretary Markwayne Mullin and USCIS Director Joseph B. Edlow, opposes the interim final rule. The letter says that by DHS' own estimates the rule could affect up to 186,000 refugees, that it went into effect "prior to a notice and comment period," and that refugee status "may be terminated only if the government determines that the individual did not meet the statutory definition of a refugee at the time of admission." It calls the shortened period "an extraordinarily short and wholly inadequate window" and asks DHS to reverse the decision. Jayapal's office released the letter with a list of the senators and representatives who also signed.
+
+## Update (2026-11-30, order date): Judge Joun extends the administrative stay of the rule through January 4, 2027
+
+In Partnership for the Advancement of New Americans v. Edlow (D. Mass.), Judge Myong J. Joun entered an order on 11/30/2026 extending the administrative stay of the rule "for an additional 30 days, through and including January 4, 2027," to give the court more time to decide the motions it has under advisement. The stay was entered on October 27, 2026, and extended once on November 2, 2026.

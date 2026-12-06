@@ -68,6 +68,11 @@ sources:
   publisher: The Guardian
   date: '2026-12-04'
   tier: 2
+- title: Nidal Hasan executed by firing squad at Fort Hood
+  url: https://www.militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/
+  publisher: Military Times
+  date: '2026-12-05'
+  tier: 2
 verification: source-verified
 claims:
 - id: c1
@@ -270,6 +275,44 @@ claims:
   id: u11
   outcome: verified
   checked: '2026-12-05'
+- type: date
+  value: Dec. 5
+  span: Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was executed by a firing squad made up of 14 U.S. soldiers at 1:17 p.m. CST on Dec. 5.
+  url: https://www.militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-06'
+- type: figure
+  value: '14'
+  qualifier: U.S. soldiers
+  span: Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was executed by a firing squad made up of 14 U.S. soldiers at 1:17 p.m. CST on Dec. 5.
+  url: https://www.militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-06'
+- type: figure
+  value: 1:17 p.m.
+  qualifier: CST
+  span: Nidal Hasan, a former U.S. Army major who killed 13 people and injured 32 others during a mass shooting at Fort Hood, Texas, in 2009, was executed by a firing squad made up of 14 U.S. soldiers at 1:17 p.m. CST on Dec. 5.
+  url: https://www.militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-06'
+- type: attribution
+  value: acting Army Secretary Adam Telle announced
+  span: Hasan, 56, was executed by a firing squad made up of 14 U.S. soldiers at 1:17 p.m. CST, acting Army Secretary Adam Telle announced. The execution was carried out at the same Texas installation as the attack, which Hasan characterized as retaliation for U.S. wars in the Muslim world.
+  url: https://www.militarytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-06'
 updates:
 - date: '2026-12-02'
   date_kind: application date (Supreme Court)
@@ -298,6 +341,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: none
+- date: '2026-12-05'
+  date_kind: execution date
+  heading: Hasan executed by Army firing squad at Fort Hood
+  claims:
+  - u12
+  - u13
+  - u14
+  - u15
+  event_date_claim: u12
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: none
 ---
 
 Chief Pentagon spokesperson Sean Parnell announced the decision Monday on social media: Pentagon spokesman Parnell wrote that "Secretary of War Pete Hegseth has recommended — and President Donald J. Trump has approved — death by U.S. Army firing squad for convicted terrorist Nidal Malik Hasan" (X post, posted Monday 23:31 UTC). Hasan is the Army psychiatrist convicted over the Fort Hood shooting. Parnell's post says "The Secretary of the Army will set the time and place of the execution." It gives no signing date. Hegseth marked the news with a one-word reply post, "Justice."
@@ -317,3 +372,7 @@ SCOTUSblog reports that Hasan asked the Supreme Court on Wednesday night to put 
 ## Update (2026-12-04, order date (Supreme Court denial of stay)): Supreme Court denies Hasan's application to stay his firing-squad execution
 
 The Supreme Court on Friday afternoon declined to put Hasan's execution on hold, in a brief order with no noted dissents. The execution, originally scheduled for December 3, was pushed back until Saturday, December 5, and was set for 1pm local time at Fort Hood.
+
+## Update (2026-12-05, execution date): Hasan executed by Army firing squad at Fort Hood
+
+Nidal Hasan was executed by a firing squad made up of 14 U.S. soldiers at 1:17 p.m. CST on Dec. 5, Military Times reported, citing an announcement by acting Army Secretary Adam Telle.
