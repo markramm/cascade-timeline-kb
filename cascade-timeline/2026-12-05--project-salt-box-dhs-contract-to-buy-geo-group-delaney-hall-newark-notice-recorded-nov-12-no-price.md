@@ -111,6 +111,51 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-06'
+- type: date
+  value: Sunday
+  span: Neither DHS nor the GEO Group responded to requests for comment on Sunday.
+  url: https://gothamist.com/news/feds-look-to-buy-the-delaney-hall-detention-center-in-nj
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-06'
+- type: figure
+  value: 15-year, $1 billion contract
+  span: It’s unclear if the purchase would affect the 15-year, $1 billion contract that the GEO Group holds to operate the facility.
+  url: https://gothamist.com/news/feds-look-to-buy-the-delaney-hall-detention-center-in-nj
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: does not change the fact that Delaney Hall must be closed
+  span: This does not change the fact that Delaney Hall must be closed
+  url: https://gothamist.com/news/feds-look-to-buy-the-delaney-hall-detention-center-in-nj
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: A change in ownership would leave people detained at Delaney Hall facing the same unconscionable conditions
+  span: A change in ownership would leave people detained at Delaney Hall facing the same unconscionable conditions
+  url: https://gothamist.com/news/feds-look-to-buy-the-delaney-hall-detention-center-in-nj
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-06'
+- type: date
+  value: Nov. 10
+  span: A notice of settlement was filed with the county on Nov. 10
+  url: https://gothamist.com/news/feds-look-to-buy-the-delaney-hall-detention-center-in-nj
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-06'
 tags:
 - detention
 - ice-dhs
@@ -138,8 +183,31 @@ sources:
   publisher: SEC EDGAR
   date: '2026-11-19'
   tier: 1
+- title: Feds look to buy the Delaney Hall detention center in NJ
+  url: https://gothamist.com/news/feds-look-to-buy-the-delaney-hall-detention-center-in-nj
+  publisher: Gothamist
+  date: '2026-12-06'
+  tier: 1
+updates:
+- date: '2026-12-06'
+  date_kind: date of the officials' statements
+  heading: Governor's office and Rep. Menendez say Delaney Hall must close whoever owns it; Gothamist dates the notice to Nov. 10
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-expansion
 ---
 
 Project Salt Box reported that the Department of Homeland Security has agreed to buy Delaney Hall, the 1,000-bed immigration detention center in Newark that GEO Group owns and operates, according to a notice recorded with Essex County on Nov. 12. The notice names a GEO subsidiary, CPT Operating Partnership, as the seller and the federal government as the buyer; the recorded notice states that a contract exists between the parties, and Salt Box says it does not describe the contract's terms or list a price. Salt Box also reports that GEO listed Delaney Hall among four facilities it had classified as held for sale in a quarterly filing, and that GEO has a 15-year contract to operate Delaney Hall on behalf of ICE.
 
 This would be the next in GEO's run of sales to the federal government: Adelanto for $950 million in October and the Northwest ICE Processing Center in Tacoma for $453 million ([[2026-10-05--geo-group-completes-950m-sale-of-three-adelanto-ice-facilities-to-dhs-keeps-operating-them]], [[2026-11-18--geo-group-sells-tacoma-northwest-ice-processing-center-to-us-for-453m-keeps-operating-it]]). GEO's own SEC current report on the Tacoma sale said the company was negotiating the sale of up to three additional facilities to ICE before the end of 2026. Delaney Hall is also the subject of New Jersey's suit over unanswered subpoenas ([[2026-11-17--new-jersey-sues-dhs-administrative-procedure-act-unanswered-delaney-hall-civil-rights-subpoena]]) and the ACLU of New Jersey conditions class action ([[2026-12-01--aclu-nj-class-action-alleges-delaney-hall-conditions-kept-inhumane-as-policy-to-push-self-deportation]]).
+
+## Update (2026-12-06, date of the officials' statements): Governor's office and Rep. Menendez say Delaney Hall must close whoever owns it; Gothamist dates the notice to Nov. 10
+
+Gothamist reported Sunday that neither DHS nor GEO Group answered its questions about the purchase, and that it is unclear if the purchase would affect the 15-year, $1 billion contract GEO holds to run the facility. A spokesperson for Gov. Mikie Sherrill said the sale "does not change the fact that Delaney Hall must be closed." Rep. Rob Menendez wrote that "a change in ownership would leave people detained at Delaney Hall facing the same unconscionable conditions." Reading the same Essex County records, Gothamist dates the notice of settlement to Nov. 10, a different day from the one Project Salt Box gave.

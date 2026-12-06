@@ -212,6 +212,42 @@ claims:
   id: u13
   outcome: verified
   checked: '2026-11-28'
+- type: date
+  value: Sunday
+  span: U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes.
+  url: https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen
+  span: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen
+  url: https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-06'
+- type: posture
+  value: multiple investigations
+  span: He also said the Justice Department is conducting multiple investigations seeking to answer, “How are these companies getting these servers to China?”
+  url: https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-06'
+- type: posture
+  value: previously a defense lawyer
+  span: Blanche, who was previously a defense lawyer for Huang’s ally Donald Trump
+  url: https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+  read: fetched
+  source_kind: secondary
+  id: u17
+  outcome: verified
+  checked: '2026-12-06'
 tags:
 - nvidia
 - doj
@@ -238,6 +274,11 @@ sources:
   url: https://www.motherjones.com/?p=1264464
   publisher: Mother Jones
   date: '2026-11-24'
+  tier: 2
+- title: Attorney General Todd Blanche doesn't think Nvidia committed any crimes
+  url: https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
+  publisher: TechCrunch
+  date: '2026-12-06'
   tier: 2
 updates:
 - date: '2026-11-24'
@@ -269,6 +310,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: enforcement-funnel
+- date: '2026-12-06'
+  date_kind: date of the television interviews
+  heading: Blanche says on Sunday shows that DOJ has no evidence Nvidia broke criminal laws
+  claims:
+  - u14
+  - u15
+  - u16
+  - u17
+  event_date_claim: u14
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 Reuters reported on November 25 that the Justice Department did not conduct a formal investigation into Jensen Huang before President Trump pushed for his return as Nvidia chief executive, according to three people familiar with the matter. Reuters's sources said Attorney General Todd Blanche's conclusion that there was no evidence Huang had broken any laws rested on the department's ongoing investigations into two Nvidia clients. Reuters said that determination is "subject to change as the probes continue."
@@ -286,3 +339,7 @@ CBS reported that earlier that Tuesday, Attorney General Todd Blanche told repor
 ## Update (2026-11-24, press conference date): At the same press conference, Blanche calls Nvidia a good corporate citizen
 
 At the Tuesday press conference, asked whether Nvidia and Huang were cooperating with a Justice Department probe into whether they knew their chips were diverted to China despite US export restrictions, Blanche said "the president is free to talk about whatever he wants to talk about" and added: "What I will say is yes, Nvidia is a good corporate citizen." Mother Jones reports that Trump told CNBC his administration did a "very thorough investigation" and found that Huang "did nothing wrong."
+
+## Update (2026-12-06, date of the television interviews): Blanche says on Sunday shows that DOJ has no evidence Nvidia broke criminal laws
+
+Attorney General Todd Blanche appeared on multiple Sunday news shows and said he had seen no evidence that Nvidia committed any crimes. "We don't have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen," he said on Meet the Press. TechCrunch reports he said the Justice Department is conducting multiple investigations into how servers are reaching China. Blanche was previously a defense lawyer for Donald Trump.
