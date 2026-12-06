@@ -275,6 +275,60 @@ claims:
   id: u14
   outcome: verified
   checked: '2026-11-28'
+- type: attribution
+  value: filed challenges this week
+  span: The father and daughter arrested in a chaotic scene at Sea-Tac Airport both filed challenges this week to the legality of their arrest and detention by U.S. Immigration and Customs Enforcement.
+  url: https://www.opb.org/article/2026/12/04/sea-tac-airport-father-daughter-ice-arrest-sue-government-unlawful-detention/
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-06'
+- type: date
+  value: Dec. 4, 2026
+  span: Dec. 4, 2026 8:34 p.m.
+  url: https://www.opb.org/article/2026/12/04/sea-tac-airport-father-daughter-ice-arrest-sue-government-unlawful-detention/
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-06'
+- type: attribution
+  value: Hours after he was taken into custody, an administrative warrant was filed
+  span: Hours after he was taken into custody, an administrative warrant was filed — raising questions of the legality of his arrest, according to the petition.
+  url: https://www.opb.org/article/2026/12/04/sea-tac-airport-father-daughter-ice-arrest-sue-government-unlawful-detention/
+  read: fetched
+  source_kind: secondary
+  id: u17
+  outcome: verified
+  checked: '2026-12-06'
+- type: date
+  value: Dec. 16
+  span: Government attorneys have until Dec. 16 to respond to the father’s habeas petition and until Dec. 17 for the daughter’s petition.
+  url: https://www.opb.org/article/2026/12/04/sea-tac-airport-father-daughter-ice-arrest-sue-government-unlawful-detention/
+  read: fetched
+  source_kind: secondary
+  id: u18
+  outcome: verified
+  checked: '2026-12-06'
+- type: date
+  value: Dec. 17
+  span: Government attorneys have until Dec. 16 to respond to the father’s habeas petition and until Dec. 17 for the daughter’s petition.
+  url: https://www.opb.org/article/2026/12/04/sea-tac-airport-father-daughter-ice-arrest-sue-government-unlawful-detention/
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2026-12-06'
+- type: attribution
+  value: Northwest ICE Processing Center in Tacoma
+  span: The two are currently being detained at the Northwest ICE Processing Center in Tacoma.
+  url: https://www.opb.org/article/2026/12/04/sea-tac-airport-father-daughter-ice-arrest-sue-government-unlawful-detention/
+  read: fetched
+  source_kind: secondary
+  id: u20
+  outcome: verified
+  checked: '2026-12-06'
 tags:
 - detention
 - ice-enforcement
@@ -316,6 +370,11 @@ sources:
   publisher: KIRO 7 News
   date: '2026-11-27'
   tier: 2
+- title: Father and daughter arrested at Sea-Tac Airport sue government for unlawful ICE detention
+  url: https://www.opb.org/article/2026/12/04/sea-tac-airport-father-daughter-ice-arrest-sue-government-unlawful-detention/
+  publisher: OPB (KUOW)
+  date: '2026-12-04'
+  tier: 2
 coverage:
   - url: https://theramm.transparencycascade.org/p/the-mask-law-washington-already-has
     title: "The Mask Law Washington Already Has"
@@ -351,6 +410,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-04'
+  date_kind: publication date of the report on the filings
+  heading: Father and daughter file habeas petitions; warrant filed hours after the arrest
+  claims:
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  event_date_claim: u16
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 
@@ -369,3 +442,7 @@ The Port Commission said in a statement that airport immigration enforcement "is
 ## Update (2026-11-27, publication date): Port of Seattle reverses its account and says it had advance notice of the jet-bridge arrest
 
 The Port of Seattle and Seattle-Tacoma International Airport now say they did receive advance notice before the arrest, reversing earlier claims by airport officials, the Seattle station KIRO reported on November 27, 2026. The Port said in a statement: "We confirmed that Transportation Security Administration (TSA) officials provided limited notice of enforcement operations to federal and Port personnel." The disclosure followed questions from Rep. Pramila Jayapal to DHS and the Port. The Port confirmed that an independent investigation into employee actions during the incident is underway.
+
+## Update (2026-12-04, publication date of the report on the filings): Father and daughter file habeas petitions; warrant filed hours after the arrest
+
+The father and daughter detained on the Sea-Tac jet bridge each filed habeas corpus petitions in the U.S. District Court for the Western District of Washington, saying their detention is unlawful. According to the father's petition, an administrative warrant was filed hours after he was taken into custody. Both are held at the Northwest ICE Processing Center in Tacoma, and government attorneys have until Dec. 16 and Dec. 17 to respond.
