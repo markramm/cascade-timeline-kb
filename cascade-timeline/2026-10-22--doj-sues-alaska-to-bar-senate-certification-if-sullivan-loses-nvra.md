@@ -1894,6 +1894,16 @@ claims:
   id: u197
   outcome: verified
   checked: '2026-11-26'
+- type: date
+  value: November 24, 2026
+  qualifier: League of Women Voters of Alaska filed its reply brief in support of the motion for summary affirmance
+  span: 'Nov. 24, 2026: The League of Women Voters of Alaska filed its reply brief in support of the motion for summary affirmance.'
+  url: https://www.democracydocket.com/cases/alaska-u-s-senate-election-certification-challenge-doj/
+  read: fetched
+  source_kind: secondary
+  id: u198
+  outcome: verified
+  checked: '2026-12-05'
 tags:
   - election-2026
   - certification
@@ -2564,6 +2574,15 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: doj-v-alaska-certification
+- date: '2026-11-24'
+  date_kind: filing date
+  heading: League of Women Voters of Alaska files its reply brief on summary affirmance, leaving the Ninth Circuit motion fully briefed
+  claims:
+  - u198
+  event_date_claim: u198
+  verification: source-verified
+  captured_by: daily-capture
+  cluster: certification
 approved_names:
   - Daniel Sullivan
 ---
@@ -2691,3 +2710,7 @@ In a Thursday filing signed by Stanley Woodward, DOJ's third-ranked official, th
 ## Update (2026-11-19, filing): US tells Ninth Circuit the case is moot and asks for Munsingwear vacatur
 
 The United States wrote on November 19, 2026 that "the case is now moot." It asks the court to "vacate the underlying order, and remand for dismissal on that ground." It also asks the court to deny the appellees' requests for summary affirmance and sanctions.
+
+## Update (2026-11-24, filing date): League of Women Voters of Alaska files its reply brief on summary affirmance
+
+The League of Women Voters of Alaska filed its reply brief in support of the motion for summary affirmance on November 24, 2026, according to Democracy Docket's case tracker.
