@@ -248,6 +248,60 @@ claims:
   id: u17
   outcome: verified
   checked: '2026-12-06'
+- type: quote
+  value: Did you tell President Trump that Jensen Huang was cleared of wrongdoing?
+  span: Did you tell President Trump that Jensen Huang was cleared of wrongdoing?
+  url: https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: I'm not going to say exactly what I said to President Trump
+  span: So I’m not going to say exactly what I said to President Trump. I never do and I never will.
+  url: https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: is whether the Department of Justice has evidence that he's committed a crime
+  span: the question that the president was answering is whether the Department of Justice has evidence that he’s committed a crime
+  url: https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090
+  read: fetched
+  source_kind: primary
+  id: u20
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: We don't. No, we don't. And so if that changes tomorrow, like in any case, then we will have a different view.
+  span: We don’t. No, we don’t. And so if that changes tomorrow, like in any case, then we will have a different view and we’ll act accordingly.
+  url: https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: No.
+  span: 'Do you have any evidence that Jensen Huang poses a national security risk? ATTORNEY GENERAL TODD BLANCHE: No.'
+  url: https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2026-12-06'
+- type: date
+  value: Sunday
+  span: The attorney general said on Sunday that the Justice Department would “continue to make sure Nvidia is doing the right thing with respect to their compliance program”
+  url: https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080
+  read: fetched
+  source_kind: secondary
+  id: u23
+  outcome: verified
+  checked: '2026-12-06'
 tags:
 - nvidia
 - doj
@@ -280,6 +334,16 @@ sources:
   publisher: TechCrunch
   date: '2026-12-06'
   tier: 2
+- title: Meet the Press – December 6, 2026 (transcript)
+  url: https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-6-2026-rcna613090
+  publisher: NBC News
+  date: '2026-12-06'
+  tier: 1
+- title: Attorney general says he's seen no evidence Nvidia CEO Jensen Huang broke the law
+  url: https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080
+  publisher: NBC News
+  date: '2026-12-06'
+  tier: 1
 updates:
 - date: '2026-11-24'
   date_kind: publication
@@ -322,6 +386,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: enforcement-funnel
+- date: '2026-12-06'
+  date_kind: broadcast date (Meet the Press transcript)
+  heading: Asked on Meet the Press whether he told Trump that Huang was cleared, Blanche declined and said only that DOJ has no evidence of a crime
+  claims:
+  - u18
+  - u19
+  - u20
+  - u21
+  - u22
+  - u23
+  event_date_claim: u23
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 Reuters reported on November 25 that the Justice Department did not conduct a formal investigation into Jensen Huang before President Trump pushed for his return as Nvidia chief executive, according to three people familiar with the matter. Reuters's sources said Attorney General Todd Blanche's conclusion that there was no evidence Huang had broken any laws rested on the department's ongoing investigations into two Nvidia clients. Reuters said that determination is "subject to change as the probes continue."
@@ -343,3 +421,7 @@ At the Tuesday press conference, asked whether Nvidia and Huang were cooperating
 ## Update (2026-12-06, date of the television interviews): Blanche says on Sunday shows that DOJ has no evidence Nvidia broke criminal laws
 
 Attorney General Todd Blanche appeared on multiple Sunday news shows and said he had seen no evidence that Nvidia committed any crimes. "We don't have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen," he said on Meet the Press. TechCrunch reports he said the Justice Department is conducting multiple investigations into how servers are reaching China. Blanche was previously a defense lawyer for Donald Trump.
+
+## Update (2026-12-06, broadcast date (Meet the Press transcript)): Asked on Meet the Press whether he told Trump that Huang was cleared, Blanche declined and said only that DOJ has no evidence of a crime
+
+NBC's Kristen Welker asked Attorney General Todd Blanche: "Did you tell President Trump that Jensen Huang was cleared of wrongdoing?" Blanche answered, "I'm not going to say exactly what I said to President Trump," and said the question the president was answering "is whether the Department of Justice has evidence that he's committed a crime," adding, "We don't. No, we don't. And so if that changes tomorrow, like in any case, then we will have a different view." Blanche did not say the department had completed an investigation of Huang. Asked whether he had evidence that Huang poses a national security risk, he said, "No."
