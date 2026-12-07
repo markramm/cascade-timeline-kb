@@ -117,6 +117,8 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-07'
+approved_names:
+- Agri Stats   # Mark 2026-12-07 (conversation): approved the name
 ---
 
 Judge John R. Tunheim signed the final judgment in the civil antitrust suit by the United States against Agri Stats.
