@@ -84,8 +84,8 @@ On **April 21, 2026** (filing date), **Justin Sun** and two affiliated entities 
 - **Jury demand**: Plaintiff
 - **Named plaintiffs**: Yuchen "Justin" Sun; Blue Anthem Limited; Black Anthem Limited (the latter two appear to be Sun-affiliated investment vehicles — their precise relationship to Sun personally is not established in the sourcing gathered for this entry; treat as a research gap, not a confirmed fact)
 - **Named defendant**: World Liberty Financial LLC
-- **Plaintiffs' counsel**: Quinn Emanuel Urquhart & Sullivan LLP; Keker, Van Nest & Peters LLP
-- **Defendant's counsel of record on the docket**: Cahill Gordon & Reindel LLP
+- **Plaintiffs' counsel**: Cahill Gordon & Reindel LLP; Keker, Van Nest & Peters LLP
+- **Defendant's counsel of record on the docket**: Quinn Emanuel Urquhart & Sullivan LLP
 - CoinDesk (publication date April 22, 2026, reporting on a Tuesday filing — April 21, 2026 was a Tuesday) reported the suit was filed "Tuesday," consistent with the docket's April 21 filing date.
 
 This entry documents the **filing**, not the underlying dispute's merits and not the September 2025 blacklisting itself — that prior event is documented separately at [[2025-09-04--wlfi-blacklists-justin-sun-595m-tokens-107m-rupture-begins]]. This entry is the litigation-disclosure record: what Sun's complaint claims, and what the docket independently confirms.
@@ -156,3 +156,5 @@ Litigation between two parties who both benefited from the Trump-crypto alignmen
 **Note on the sibling event**: World Liberty Financial's May 5, 2026 defamation countersuit against Sun is a **separate filing with its own docket, its own allegations (short-selling, a "scorched-earth pressure campaign"), and its own claims** — genuinely severable from this entry. It is documented as its own timeline event, not folded into this one.
 
 **Case-number caution**: a case number is unique only within its district. `3:26-cv-03360` is also assigned to unrelated matters in other districts, so any citation to this docket should carry N.D. Cal.
+
+**Correction (2026-12-07):** an earlier version reversed counsel. The signature blocks show Cahill Gordon & Reindel and Keker, Van Nest & Peters as "Attorneys for Plaintiffs" (Sun's sanctions motion, Dkt. 70, Nov. 2, 2026) and Quinn Emanuel as "Attorneys for Defendant World Liberty Financial" (supplemental disclosure, Dkt. 66, Aug. 26, 2026), N.D. Cal. 3:26-cv-03360-JD.
