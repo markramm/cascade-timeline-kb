@@ -142,6 +142,102 @@ claims:
   id: u4
   outcome: verified
   checked: '2026-12-06'
+- type: date
+  value: Saturday
+  span: and by Saturday afternoon “has not been awake since,” Rep. Joaquin Castro, D-San Antonio, said in a news conference hosted by the League of United Latin American Citizens.
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-07'
+- type: quote
+  value: a completely unjustified shooting, another careless shooting by an ICE officer
+  speaker: Joaquin Castro
+  via: The Texas Tribune
+  span: this was a completely unjustified shooting, another careless shooting by an ICE officer
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-07'
+- type: posture
+  value: she hired the three men to paint her gym
+  span: she hired the three men to paint her gym
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-07'
+- type: quote
+  value: went over to him and kneeled on top of him, and didn't render any aid
+  via: The Texas Tribune
+  span: “And then that individual that just shot him went over to him and kneeled on top of him, and didn’t render any aid, left him on his back, and then hovered over him,” she said.
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-07'
+- type: figure
+  value: about 20 minutes
+  span: it took about 20 minutes before local police agents began providing medical assistance
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-07'
+- type: posture
+  value: disputes ICE's
+  span: But an eyewitness account disputes ICE’s.
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-07'
+- type: quote
+  value: physical altercation
+  speaker: David Venturella
+  via: The Texas Tribune
+  span: and got in a “physical altercation” with an agent
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-07'
+- type: quote
+  value: pose an imminent danger of death or serious bodily injury
+  via: The Texas Tribune
+  span: The directive, in effect since 2023, says deadly force is appropriate only if there is probable cause to believe the person’s escape would “pose an imminent danger of death or serious bodily injury” to officers or others.
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-07'
+- type: posture
+  value: did not immediately respond
+  span: Homeland Security did not immediately respond to a question about this policy.
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-07'
+- type: posture
+  value: improved to serious, one step up from critical
+  span: condition improved to serious, one step up from critical
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-07'
 sources:
 - title: Man shot in San Antonio after pursuit by ICE officers (The Texas Tribune)
   url: https://www.texastribune.org/2026/12/04/san-antonio-ice-immigration-shooting/
@@ -154,6 +250,11 @@ sources:
   publisher: Associated Press (via KOB)
   date: '2026-12-05'
   tier: 2
+- title: Man shot by ICE officer in San Antonio upgraded to serious condition (The Texas Tribune)
+  url: https://www.texastribune.org/2026/12/05/san-antonio-ice-shooting-condition/
+  publisher: The Texas Tribune
+  date: '2026-12-05'
+  tier: 1
 verification: source-verified
 updates:
 - date: '2026-12-05'
@@ -168,6 +269,24 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-05'
+  date_kind: date of the LULAC news conference
+  heading: Eyewitness disputes ICE's account; ICE policy bars deadly force to stop a fleeing person absent imminent danger
+  claims:
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  event_date_claim: u5
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 An ICE officer shot and critically wounded a man Friday afternoon after a foot pursuit in north San Antonio. ICE said its officers were targeting a man who had previously been deported, that he ran from a traffic stop and fought with one officer, and that a second officer shot him "in the shoulder." San Antonio's police chief said the bullet struck the man in the torso, and a witness told The Texas Tribune he was running with empty hands when "he shot him in the back." Rep. Joaquin Castro said relatives who were with the man were detained and are currently in ICE custody, and called for a thorough, independent investigation.
@@ -177,3 +296,9 @@ Homeland Security Investigations, part of the same department as ICE, leads the 
 ## Update (2026-12-05, date of the civil rights group's statement): Man is in critical but stable condition; body cameras and warrant unanswered
 
 LULAC said Saturday the man shot by an ICE officer is in critical but stable condition. Rep. Joaquin Castro said he was unconscious after undergoing surgery. The AP reported that questions remain about the encounter, including whether ICE officers had a warrant or wore body cameras.
+
+## Update (2026-12-05, date of the LULAC news conference): Eyewitness disputes ICE's account; ICE policy bars deadly force to stop a fleeing person absent imminent danger
+
+At a news conference Saturday hosted by LULAC, Rep. Joaquin Castro called it "a completely unjustified shooting, another careless shooting by an ICE officer." The gym owner who said she hired the three men to paint her gym told The Texas Tribune that the officer who shot the man as he ran "went over to him and kneeled on top of him, and didn't render any aid," and that it took about 20 minutes before local police began providing medical help. Her account disputes ICE's statement that the man got in a "physical altercation" with an agent.
+
+ICE's use-of-force directive, in effect since 2023, allows deadly force against a fleeing person only when there is probable cause to believe the escape would "pose an imminent danger of death or serious bodily injury" to officers or others. Homeland Security did not immediately respond to the Tribune's question about the policy. A hospital spokesperson later said his condition had improved to serious, one step up from critical.
