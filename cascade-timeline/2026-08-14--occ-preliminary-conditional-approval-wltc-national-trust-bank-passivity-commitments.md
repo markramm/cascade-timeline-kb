@@ -66,7 +66,7 @@ Each commits that its direct or indirect investments in WLTC NTB, WLTC Holdings,
 
 **The OCC's answer to the UAE-ownership objection is a party-status argument.** Commenters urged that CFIUS review World Liberty Financial's ownership and Emirati investment before approval. The OCC declined on jurisdictional-scope grounds, writing: "**World Liberty Financial, Inc., is not a party to this application, and investors in World Liberty Financial, Inc., would not have an investment in, or control over, the Bank.** Reporting on foreign purchases of the WLFI token and investments into World Liberty Financial, Inc., has been open and extensive, and CFIUS review is outside of the scope of the OCC's review of this application." Elsewhere the letter records that "four commenters expressed concerns about potential conflicts of interest involving the Bank, President Donald J. Trump and his family, Alexander and Zachary Witkoff, and United Arab Emirati investors in World Liberty Financial, Inc.," and that three suggested the Bank could receive preferential treatment because the Comptroller is a presidential appointee.
 
-**Named entities absent from prior canon.** The corpus held no file on **StringZ Holding RSC (DE) LLC**, on **Hamad Khlfan Ali Matar Alshamsi**, on **Bay Harbor Islands** as the proposed main office, or on the **passivity-commitment mechanism** itself. "RSC" is a Ras Al Khaimah corporate form; the entity's relationship to the previously tracked Aryam Investment 1 / G42 thread is **not established by this document and should not be assumed**. The applicant contact of record is **Brandi Reynolds of SC Financial Technologies, LLC, 4400 Biscayne Blvd, Miami** — not World Liberty Financial itself.
+**Named entities absent from prior canon.** The corpus held no file on **StringZ Holding RSC (DE) LLC**, on **Hamad Khlfan Ali Matar Alshamsi**, on **Bay Harbor Islands** as the proposed main office, or on the **passivity-commitment mechanism** itself. "RSC" matches the Abu Dhabi Global Market's Restricted Scope Company form (ADGM: "An RSC is a unique corporate vehicle offering a greater degree of confidentiality than other forms of corporate" entity), though no registry record has been read; the entity's relationship to the previously tracked Aryam Investment 1 / G42 thread is **not established by this document and should not be assumed**. The applicant contact of record is **Brandi Reynolds of SC Financial Technologies, LLC, 4400 Biscayne Blvd, Miami** — not World Liberty Financial itself.
 
 **Timing, stated as a type.** August 14, 2026 is the **date on the signed approval letter** (a primary-document date). The OCC's own 120-day target from the January 7, 2026 filing would have fallen near May 7, 2026; the actual decision came **219 days** after filing.
 
@@ -78,7 +78,7 @@ Function, not intent: whatever the OCC's supervisory rationale, the conversion t
 
 ## Research Gaps
 
-- [ ] **StringZ Holding RSC (DE) LLC** — beneficial ownership, Ras Al Khaimah registration, and whether it is related to the Aryam Investment 1 / G42 thread tracked since February 2026. Do not assume the connection; establish it from a registry.
+- [ ] **StringZ Holding RSC (DE) LLC** — beneficial ownership, ADGM or Delaware registration, and whether it is related to the Aryam Investment 1 / G42 thread tracked since February 2026. Do not assume the connection; establish it from a registry.
 - [ ] **AMGUS, LLC** — Delaware/Florida registration and its relationship to Zachary Folkman's other WLF-affiliated entities.
 - [ ] **The June 13, 2026 date** on the passivity commitments — two months before approval. What happened between June 13 and August 14?
 - [ ] **Federal Reserve stock application** under 12 USC 222 — filed? Docketed? This is the master-account path.
@@ -105,3 +105,5 @@ inconsistency in the OCC's own text, not a transcription error on either side, a
 by anything in the document.** Cite it as such — do not silently pick one.
 The document also spells the entity both "StringZ Holding RSC (DE) LLC" (3×) and "StringZ Holdings
 RSC (DE) LLC" (1×).
+
+**Correction (2026-12-07):** an earlier version called "RSC" a Ras Al Khaimah corporate form. The Restricted Scope Company is a form of the Abu Dhabi Global Market (ADGM), per ADGM's own page (https://www.adgm.com/operating-in-adgm/obligations-of-adgm-registered-entities). No registry record for StringZ has been read, so where it was formed remains unestablished. Separately, Cointelegraph (Aug. 28, 2026), citing The Wall Street Journal, reported that Sheikh Tahnoon bin Zayed Al Nahyan's group is behind StringZ Holding RSC, which owns 49% of WLTC Holdings; the OCC decision itself names no backer and no stake.
