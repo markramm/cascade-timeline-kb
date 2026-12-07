@@ -215,6 +215,9 @@ sources:
   date: '2026-12-04'
   tier: 2
 verification: source-verified
+coverage:
+  - url: https://theramm.transparencycascade.org/p/trump-medias-bitcoin-loan-hands-the
+    title: "Trump Media's Bitcoin “Loan” Hands the Coins to the Lender"
 updates:
 - date: '2026-12-04'
   date_kind: report (margin call)
