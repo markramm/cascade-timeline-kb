@@ -71,6 +71,9 @@ sources:
   url: https://finance.biggo.com/news/6c4f18cf-119a-469d-85a4-db2e6c5ff8a3
   publisher: BigGo Finance
   tier: 3
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 summary: Bessent said on CNBC that Treasury, War, USTR and State favored putting Megaspeed on the entity list.
 ---
 

@@ -70,6 +70,9 @@ tags:
 actors:
 - Jensen Huang
 - Nvidia
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 verification: source-verified
 ---
 

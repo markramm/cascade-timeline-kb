@@ -72,6 +72,9 @@ related_events:
 - 2026-12-03--jensen-huang-testifies-publicly-at-senate-banking-says-chips-are-being-smuggled-into-china
 - 2026-11-23--nvidia-board-reinstates-jensen-huang-ceo-after-trump-says-he-convinced-board
 - 2026-11-25--reuters-doj-did-not-formally-investigate-huang-before-reinstatement
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 date_is_publication_date: true
 ---
 

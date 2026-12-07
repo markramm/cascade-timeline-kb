@@ -47,6 +47,9 @@ sources:
   date: '2026-11-09'
   tier: 2
 summary: NBC News reported, citing one unnamed person, that the Justice Department asked Commerce to pause its part of a probe of a Nvidia cloud customer after a Nvidia representative contacted Commerce investigators.
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 previous_ids: ['2026-11-09--nbc-justice-dept-asked-commerce-pause-megaspeed-chip-probe-after-nvidia-outreach']
 ---
 

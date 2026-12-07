@@ -31,6 +31,9 @@ sources:
   date: '2026-10-15'
   date_kind: publication
   tier: 1
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 claims:
 - {id: c1, type: figure, value: "67 donations / $333 million", qualifier: "above $10,000, recorded as of late September 2026", span: "contains the source, date and amount of all 67 donations above $10,000 recorded as of late last month. It shows a total of $333 million from private donors", url: "https://www.detroitnews.com/story/news/nation/2026/10/15/secret-documents-reveal-donors-behind-330-million-trumps-ballroom/92262671007/", read: fetched, source_kind: secondary}
 - {id: c2, type: figure, value: "$77 million", qualifier: "at least, from donors who requested anonymity", span: "indicate that at least $77 million came from donors who requested anonymity", url: "https://www.detroitnews.com/story/news/nation/2026/10/15/secret-documents-reveal-donors-behind-330-million-trumps-ballroom/92262671007/", read: fetched, source_kind: secondary}

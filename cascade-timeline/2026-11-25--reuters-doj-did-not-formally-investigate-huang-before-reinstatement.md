@@ -344,6 +344,9 @@ sources:
   publisher: NBC News
   date: '2026-12-06'
   tier: 1
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 updates:
 - date: '2026-11-24'
   date_kind: publication

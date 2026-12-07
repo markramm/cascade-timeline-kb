@@ -48,6 +48,9 @@ sources:
     publisher: Tom's Hardware
     date: '2026-05-01'
     tier: 2
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 corrections:
 - date: '2026-12-03'
   kind: fact

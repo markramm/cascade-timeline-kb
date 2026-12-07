@@ -114,6 +114,9 @@ sources:
   publisher: NBC News
   date: '2026-12-01'
   tier: 2
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 related_events:
 - 2026-12-01--house-intelligence-committee-excluded-from-closed-door-huang-interview-himes-objects-van-hollen-cites-25-million-ballroom-gift
 - 2026-11-23--nvidia-board-reinstates-jensen-huang-ceo-after-trump-says-he-convinced-board

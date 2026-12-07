@@ -480,6 +480,9 @@ related_events:
 - 2026-12-02--nvidia-general-counsel-teter-house-foreign-affairs-interview-megaspeed-blocks-october-2025-committee-majority-summary
 - 2026-11-23--nvidia-board-reinstates-jensen-huang-ceo-after-trump-says-he-convinced-board
 date_is_publication_date: true
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 updates:
 - date: '2026-12-03'
   date_kind: hearing date

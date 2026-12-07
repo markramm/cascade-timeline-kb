@@ -116,6 +116,9 @@ actors:
 - Gregory Meeks
 - House Select Committee on the CCP
 - House Foreign Affairs Committee
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 sources:
 - title: Chairmen Moolenaar and Mast Release Complete Transcript of Jensen Huang Transcribed Interview
   url: https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview

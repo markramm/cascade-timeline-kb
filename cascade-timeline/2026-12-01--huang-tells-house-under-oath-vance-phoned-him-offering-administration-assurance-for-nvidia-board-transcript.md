@@ -82,7 +82,9 @@ sources:
   tier: 1
 capture_lanes:
 - AI industry capture
-coverage: []
+coverage:
+  - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
+    title: "Too Big to Fail: Who Decides Which Chips Go to China"
 ---
 
 Rep. Ro Khanna said after the interview that Vance phoned Nvidia's board ([[2026-12-01--khanna-says-huang-told-house-panels-vance-phoned-nvidia-board-to-urge-reinstatement]]). Khanna told CNN: "Vice President Vance actually made the phone call to Nvidia’s board".
