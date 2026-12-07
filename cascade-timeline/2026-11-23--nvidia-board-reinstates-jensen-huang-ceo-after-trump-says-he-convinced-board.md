@@ -153,6 +153,33 @@ claims:
   id: u8
   outcome: verified
   checked: '2026-12-03'
+- type: date
+  value: November 23, 2026
+  span: 'SANTA CLARA, Calif.—November 23, 2026—NVIDIA (NASDAQ: NVDA) today announced that effective immediately'
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: to oversee compliance across NVIDIA and report to the Nominating and Corporate Governance Committee
+  span: Chief Compliance Officer, to oversee compliance across NVIDIA and report to the Nominating and Corporate Governance Committee.
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-06'
+- type: posture
+  value: does not have a Chief Compliance Officer
+  span: While the Company does not have a Chief Compliance Officer, the ERM process and action plan are reviewed by the CEO, other NEOs reporting directly to the CEO, and senior management members.
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-06'
 tags:
 - nvidia
 - corporate-capture
@@ -203,6 +230,16 @@ sources:
   publisher: CBS News
   date: '2026-11-25'
   tier: 1
+- title: NVIDIA Board Reinstates Jensen Huang (8-K Exhibit 99.1)
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm
+  publisher: SEC EDGAR
+  date: '2026-11-23'
+  tier: 1
+- title: NVIDIA 2026 proxy statement (DEF 14A)
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm
+  publisher: SEC EDGAR
+  date: '2026-05-12'
+  tier: 1
 source_published_date: '2026-11-23'
 updates:
 - date: '2026-11-23'
@@ -230,6 +267,17 @@ updates:
   captured_by: capture-watch
   cluster: nvidia-china
   date_precision: year
+- date: '2026-11-23'
+  date_kind: date of the board's release
+  heading: Nvidia's new Chief Compliance Officer is to report to the board's governance committee, not to Huang
+  claims:
+  - u9
+  - u10
+  - u11
+  event_date_claim: u9
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 On November 23, 2026, Nvidia announced that its board had voted unanimously to reinstate Jensen Huang as president and chief executive, saying the board received input from senior levels of the United States government and was confident his reinstatement poses no national security risk. Speaking to CNBC that day, President Trump said of the board, "I spoke to them and I convinced them," and, of Huang, "We gave him assurance, at least with everything we know, and we know a lot." Nvidia shares closed up 31.48 per cent on November 23, according to the International Business Times. The Independent reported that the president holds between $13 million and $62 million in Nvidia stock, according to financial records.
@@ -245,3 +293,7 @@ Senator Chuck Schumer wrote on X, as Axios reported, that "Trump is putting his 
 ## Update (2025, holding as-of date (end of 2025)): Trump's Nvidia holding as of the end of 2025, per his ethics disclosure
 
 CBS News reports, from Trump's Office of Government Ethics disclosures, that he held between $13 million and $58 million in Nvidia stock as of the end of 2025. The Independent's figure in this entry is undated and is not the year-end 2025 disclosure.
+
+## Update (2026-11-23, date of the board's release): Nvidia's new Chief Compliance Officer is to report to the board's governance committee, not to Huang
+
+Nvidia's November 23, 2026 release, filed with the SEC, says the company is searching for a new Chief Compliance Officer "to oversee compliance across NVIDIA and report to the Nominating and Corporate Governance Committee." Nvidia's 2025 and 2026 proxy statements say the company does not have a Chief Compliance Officer.

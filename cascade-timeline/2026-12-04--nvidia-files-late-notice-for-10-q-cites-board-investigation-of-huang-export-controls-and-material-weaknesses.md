@@ -123,6 +123,42 @@ claims:
   url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm
   read: fetched
   source_kind: primary
+- type: date
+  value: February 25, 2026
+  span: /s/ PricewaterhouseCoopers LLP San Jose, California February 25, 2026
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/a2026auditorconsentletter.htm
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: We hereby consent to the incorporation by reference in the Registration Statements
+  span: We hereby consent to the incorporation by reference in the Registration Statements on Form S-3 (No. 333-287619) and Form S-8
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/a2026auditorconsentletter.htm
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: in reliance on the report of PricewaterhouseCoopers LLP
+  span: have been so incorporated in reliance on the report of PricewaterhouseCoopers LLP, an independent registered public accounting firm, given on the authority of said firm as experts in auditing and accounting.
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000119312526273139/d118718d424b5.htm
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-06'
+- type: quote
+  value: every accountant
+  span: (4) every accountant, engineer, or appraiser, or any person whose profession gives authority to a statement made by him, who has with his consent been named as having prepared or certified any part of the registration statement
+  url: https://www.law.cornell.edu/uscode/text/15/77k
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-06'
 sources:
 - title: NVIDIA Corporation Form 12b-25 (NT 10-Q) for the quarter ended October 25, 2026
   url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm
@@ -134,7 +170,33 @@ sources:
   publisher: TechCrunch
   date: '2026-12-04'
   tier: 2
+- title: PwC consent, Exhibit 23.1 to NVIDIA FY2026 Form 10-K
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/a2026auditorconsentletter.htm
+  publisher: SEC EDGAR
+  date: '2026-02-25'
+  tier: 1
+- title: NVIDIA prospectus supplement (424B5), June 2026 notes offering
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000119312526273139/d118718d424b5.htm
+  publisher: SEC EDGAR
+  tier: 1
+- title: 15 U.S.C. 77k (Securities Act Section 11)
+  url: https://www.law.cornell.edu/uscode/text/15/77k
+  publisher: Cornell LII
+  tier: 1
 verification: source-verified
+updates:
+- date: '2026-02-25'
+  date_kind: date of PwC's consent (background to the Dec. 4 notice)
+  heading: PwC gave its consent to incorporation by reference; a notes prospectus incorporated in reliance on the report of PwC
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 Nvidia filed a notice of late filing with the SEC on December 4, 2026, saying it was unable to file its Quarterly Report on Form 10-Q for the quarter ended October 25 by the due date. The notice says the board began an independent investigation on November 8, 2026, of chief executive Jensen Huang's relationship with a former Megaspeed executive and "whether such relationship resulted in any violation of U.S. law or its policies." The investigation also covers relationships between Huang and Nvidia employees, a former sales chief's relationship with a former Super Micro sales leader, and whether there have been violations of export control rules.
@@ -142,3 +204,7 @@ Nvidia filed a notice of late filing with the SEC on December 4, 2026, saying it
 Nvidia disclosed material weaknesses in its internal control over financial reporting: "senior management failed to set an appropriate tone at the top," senior managers did not report their relationships as company policy requires, and the outcomes of earlier hotline reports involving the former executive were not escalated to the appropriate personnel. On December 3, 2026, Nvidia determined that its own conclusion that those controls were effective at fiscal year-end, and the PricewaterhouseCoopers report on them, should no longer be relied upon. It says the weaknesses did not result in a misstatement of past financial statements. Nvidia is also "re-evaluating certain shipments of controlled products in Taiwan" and "re-evaluating and reviewing its disclosures following recent hearings" in Congress. It intends to file the 10-Q within the extension period, which for a quarterly report is on or before the fifth calendar day following the prescribed due date.
 
 Related: [[2026-11-08--nvidia-board-opens-investigation-after-reports-ceo-huang-targeted-by-chinese-intelligence-affair]], [[2026-11-23--nvidia-board-reinstates-jensen-huang-ceo-after-trump-says-he-convinced-board]], [[2026-12-03--jensen-huang-testifies-publicly-at-senate-banking-says-chips-are-being-smuggled-into-china]], [[2026-12-04--house-chairs-release-jensen-huang-december-1-interview-transcript]].
+
+## Update (2026-02-25, date of PwC's consent (background to the Dec. 4 notice)): PwC gave its consent to incorporation by reference; a notes prospectus incorporated in reliance on the report of PwC
+
+In a consent dated February 25, 2026, PwC wrote: "We hereby consent to the incorporation by reference in the Registration Statements" of its report. A later prospectus supplement for an Nvidia notes offering says the financial statements were incorporated "in reliance on the report of PricewaterhouseCoopers LLP" as experts in auditing and accounting. The Securities Act names "every accountant" who has with his consent been named as having certified any part of the registration statement among those who may be sued over it; whether any claim exists is not established.
