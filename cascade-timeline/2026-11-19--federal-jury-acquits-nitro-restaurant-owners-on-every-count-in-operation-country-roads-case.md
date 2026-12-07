@@ -95,12 +95,12 @@ claims:
   outcome: verified
   checked: '2026-12-06'
 sources:
-- title: Order closing the case, United States v. Aguirre, No. 2:26-cr-00010 (S.D. W. Va.), ECF No. 271
+- title: Order closing the case, No. 2:26-cr-00010 (S.D. W. Va.), ECF No. 271
   url: https://storage.courtlistener.com/recap/gov.uscourts.wvsd.242948/gov.uscourts.wvsd.242948.271.0.pdf
   publisher: U.S. District Court, Southern District of West Virginia (via CourtListener RECAP)
   date: '2026-11-20'
   tier: 1
-- title: Criminal complaint, United States v. Aguirre, No. 2:26-cr-00010 (S.D. W. Va.), ECF No. 1
+- title: Criminal complaint, No. 2:26-cr-00010 (S.D. W. Va.), ECF No. 1
   url: https://storage.courtlistener.com/recap/gov.uscourts.wvsd.242948/gov.uscourts.wvsd.242948.1.0.pdf
   publisher: U.S. District Court, Southern District of West Virginia (via CourtListener RECAP)
   date: '2026-01-20'
