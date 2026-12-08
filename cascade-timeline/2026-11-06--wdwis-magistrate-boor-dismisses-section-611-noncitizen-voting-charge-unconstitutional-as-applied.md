@@ -253,6 +253,60 @@ claims:
   id: u7
   outcome: verified
   checked: '2026-12-08'
+- type: date
+  value: Monday
+  span: A federal judge in Wisconsin dismissed three more criminal cases against alleged noncitizen voters Monday
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-08'
+- type: figure
+  value: three
+  span: dismissed three more criminal cases against alleged noncitizen voters Monday
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-08'
+- type: figure
+  value: five
+  span: has now dismissed a total of five cases against alleged noncitizen voters in Wisconsin
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-08'
+- type: figure
+  value: '1996'
+  span: The 1996 federal law prohibiting noncitizen voting in federal elections is unconstitutional because it sets a voter qualification
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-08'
+- type: quote
+  value: has the exclusive right to define its federal electorate
+  span: She wrote in the three rulings on Monday that each state “has the exclusive right to define its federal electorate.”
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-08'
+- type: posture
+  value: prior two cases
+  span: The Justice Department appealed the prior two cases Boor dismissed to district judges of the U.S. District Court for the Western District of Wisconsin.
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-08'
 sources:
 - title: Opinion and Order granting motion to dismiss, W.D. Wis. 3:25-mj-00148 ECF 42
   url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.55305/gov.uscourts.wiwd.55305.42.0.pdf
@@ -300,6 +354,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: enforcement-funnel
+- date: '2026-12-07'
+  date_kind: order date
+  heading: Boor dismisses three more noncitizen-voting cases, five in all
+  claims:
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  event_date_claim: u8
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 Magistrate Judge Anita Marie Boor granted a defendant's motion to dismiss an information charging one count of voting unlawfully in a presidential election as a noncitizen in violation of 18 U.S.C. § 611(a), in an order entered November 6, 2026 (3:25-mj-00148). The court said it had addressed and accepted the argument that the statute was unconstitutional as applied to the defendant in a second case, and because this defendant is also alleged to have voted unlawfully in the State of Wisconsin, it granted dismissal for the reasons stated in its November 6, 2026, order in that case (Case No. 26-mj-4-amb, Dkt. 45). The motion was GRANTED and the information DISMISSED.
@@ -313,3 +381,7 @@ The government may appeal this ruling to a district court judge under Federal Ru
 ## Update (2026-12-07, order date): Boor dismisses three more cases, five in all; DOJ appealed the earlier two
 
 On Monday, U.S. Magistrate Judge Anita Marie Boor of the Western District of Wisconsin dismissed three more criminal cases against alleged noncitizen voters, Votebeat reported, for a total of five. In all five she held the 1996 federal ban unconstitutional because it sets a voter qualification, which she said only states can determine; she wrote that each state "has the exclusive right to define its federal electorate." The Justice Department appealed the two earlier dismissals to district judges of the Western District of Wisconsin.
+
+## Update (2026-12-07, order date): Boor dismisses three more noncitizen-voting cases, five in all
+
+Magistrate Judge Anita Marie Boor dismissed three more criminal cases against alleged noncitizen voters on Monday, bringing her total to five, Votebeat reported. In all five, according to Votebeat, she held that the 1996 law barring noncitizen voting in federal elections is unconstitutional because it sets a voter qualification, writing that each state "has the exclusive right to define its federal electorate." The Justice Department appealed the prior two cases she dismissed to district judges of the Western District of Wisconsin.
