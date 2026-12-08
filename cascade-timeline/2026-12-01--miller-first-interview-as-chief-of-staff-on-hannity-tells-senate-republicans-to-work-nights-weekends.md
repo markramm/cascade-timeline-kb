@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-12-01--miller-first-interview-as-chief-of-staff-on-hannity-tells-senate-republicans-to-work-nights-weekends
 date: '2026-12-01'
-date_kind: broadcast date
+date_kind: publication date (Daily Caller report; the broadcast date is not stated in the source)
 title: 'Miller, in His First Interview as Chief of Staff, Tells Fox News Republicans Must Work Through Year-End'
 importance: 5
 status: reported
