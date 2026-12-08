@@ -2,6 +2,7 @@
 type: timeline_event
 id: 2026-02-19--us-sanctions-three-rsf-commanders-darfur-atrocities
 previous_ids: ["2026-02-20--us-sanctions-three-rsf-commanders-darfur-atrocities"]
+approved_names: ["Gedo Hamdan Ahmed Mohamed", "Tijani Ibrahim Moussa Mohamed"]  # Mark 2026-12-08: sanctioned RSF commanders named in Treasury sb0399
 date: '2026-02-19'
 title: 'Treasury Sanctioned Three RSF Commanders Over El-Fasher'
 title_corrected: '2026-12-08: earlier title said "Darfur Atrocities, Critics Call Response Performative"; Treasury names El-Fasher and the release carries no critics'
