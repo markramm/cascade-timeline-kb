@@ -39,6 +39,11 @@ sources:
   publisher: Anchorage Daily News
   date: '2026-11-24'
   tier: 2
+- title: Alaska's new Democratic governor sworn in, thwarting ploy to block Senate win
+  url: https://www.democracydocket.com/news-alerts/alaskas-new-democratic-governor-sworn-in-thwarting-ploy-to-block-senate-win/
+  publisher: Democracy Docket
+  date: '2026-12-07'
+  tier: 2
 coverage: []
 claims:
 - id: c1
@@ -202,6 +207,60 @@ claims:
   id: u6
   outcome: verified
   checked: '2026-11-28'
+- type: date
+  value: Monday
+  span: was held in Sitka on Monday.
+  url: https://www.democracydocket.com/news-alerts/alaskas-new-democratic-governor-sworn-in-thwarting-ploy-to-block-senate-win/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-08'
+- type: attribution
+  value: succeeds Republican Gov. Mike Dunleavy
+  span: Kreiss-Tomkins succeeds Republican Gov. Mike Dunleavy
+  url: https://www.democracydocket.com/news-alerts/alaskas-new-democratic-governor-sworn-in-thwarting-ploy-to-block-senate-win/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-08'
+- type: posture
+  value: the governor is responsible for signing the certificate of election needed under federal law
+  span: In Alaska, the governor is responsible for signing the certificate of election needed under federal law for Peltola to be seated in Washington, D.C., this January.
+  url: https://www.democracydocket.com/news-alerts/alaskas-new-democratic-governor-sworn-in-thwarting-ploy-to-block-senate-win/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-08'
+- type: date
+  value: Nov. 23
+  span: Alaska’s Division of Elections certified Peltola’s win over GOP incumbent Dan Sullivan on Nov. 23. Sullivan conceded the next day.
+  url: https://www.democracydocket.com/news-alerts/alaskas-new-democratic-governor-sworn-in-thwarting-ploy-to-block-senate-win/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-08'
+- type: attribution
+  value: launched an investigation into Peltola’s campaign
+  span: Dunleavy, in his final weeks as governor, launched an investigation into Peltola’s campaign
+  url: https://www.democracydocket.com/news-alerts/alaskas-new-democratic-governor-sworn-in-thwarting-ploy-to-block-senate-win/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-08'
+- type: attribution
+  value: Peltola’s campaign has denied any involvement
+  span: Peltola’s campaign has denied any involvement in his candidacy. Dunleavy had said the probes were aimed at shoring up a potential challenge to Peltola’s win.
+  url: https://www.democracydocket.com/news-alerts/alaskas-new-democratic-governor-sworn-in-thwarting-ploy-to-block-senate-win/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-08'
 summary: The Associated Press called the Alaska Senate race for the Democratic candidate, Peltola, on the night of Nov. 17, per Newsweek; Sullivan's campaign has not conceded, and the state has targeted Nov. 25 to certify.
 related_events:
 - 2026-11-09--peltola-leads-sullivan-by-2517-first-choice-votes-alaska-beacon-projection-says-lead-outweighs-ranked-choice-edge
@@ -223,6 +282,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: certification
+- date: '2026-12-07'
+  date_kind: swearing-in date
+  heading: New governor sworn in; the governor signs the certificate Peltola needs to be seated
+  claims:
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  event_date_claim: u7
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: certification
 ---
 
 The Associated Press called the Alaska Senate race for the Democratic candidate, Peltola, at 10:19 p.m. Eastern time on Tuesday, November 17, according to Newsweek. In the Alaska Division of Elections' unofficial Election Summary of November 17, Peltola has 144,302 votes. Sen. Dan Sullivan has 131,844 in the same summary. The summary counts 287,896 total votes in the contest. Peltola's share is 50.12% in the Division's summary. Newsweek attributes the 144,302 to 131,844 figures to the AP, and a 50.1 percent first-choice share. The Division's results page said ranked-choice results would not be available until November 18, 2026.
@@ -238,3 +311,7 @@ Related: [[2026-11-09--peltola-leads-sullivan-by-2517-first-choice-votes-alaska-
 ## Update (2026-11-24, statement date): Sullivan concedes, accepting the certified result while pointing to the open investigations
 
 Republican Sen. Dan Sullivan conceded the race to Mary Peltola on Tuesday in a statement from his campaign, a week after the AP call. "I accept the results certified by the Division of Elections," he said, adding that he trusts "the ongoing federal and state investigations will provide answers to the questions that remain." He had earlier accused the Peltola campaign of "the biggest election cheating scandal" in Alaska history; the Anchorage Daily News reports that the New York Times story behind that charge found no illegal activity.
+
+## Update (2026-12-07, swearing-in date): New governor sworn in; the governor signs the certificate Peltola needs to be seated
+
+Gov. Jonathan Kreiss-Tomkins, a Democrat, was sworn in on Monday in Sitka, succeeding Republican Gov. Mike Dunleavy, Democracy Docket reported. In Alaska the governor signs the certificate of election that federal law requires for Peltola to be seated in January. The Division of Elections certified Peltola's win on Nov. 23, and Sullivan conceded the next day. In his final weeks Dunleavy had opened an investigation into Peltola's campaign, which her campaign says it had no part in, and said the probes were aimed at shoring up a potential challenge to her win.

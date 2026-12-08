@@ -238,6 +238,78 @@ claims:
   id: u14
   outcome: verified
   checked: '2026-12-07'
+- type: date
+  value: Dec. 7
+  span: Bexar County District Attorney Joe D. Gonzales also released a statement Dec. 7 about the shooting
+  url: https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-08'
+- type: quote
+  value: assigned several veteran investigators to collaborate with the San Antonio Police Department on a separate investigation to determine whether the federal agent’s actions were justified and identify next steps
+  span: Gonzales said he has “assigned several veteran investigators to collaborate with the San Antonio Police Department on a separate investigation to determine whether the federal agent’s actions were justified and identify next steps.”
+  url: https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-08'
+- type: attribution
+  value: his term ends at the end of the year
+  span: He added that his term ends at the end of the year
+  url: https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting
+  read: fetched
+  source_kind: secondary
+  id: u17
+  outcome: verified
+  checked: '2026-12-08'
+- type: quote
+  value: will determine whether any ICE agents violated state criminal law during the incident
+  span: “The investigation, which is being conducted separately from and concurrent with the federal investigation, will determine whether any ICE agents violated state criminal law during the incident,” Salame said.
+  url: https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting
+  read: fetched
+  source_kind: secondary
+  id: u18
+  outcome: verified
+  checked: '2026-12-08'
+- type: attribution
+  value: Homeland Security Investigations is leading the federal investigation
+  span: Salame said Homeland Security Investigations is leading the federal investigation.
+  url: https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2026-12-08'
+- type: quote
+  value: fully transparent, independent investigation
+  span: U.S. Rep. Joaquin Castro said he sent a letter on Dec. 7 to Department of Homeland Security Secretary Markwayne Mullin and ICE Acting Director David Venturella calling for a “fully transparent, independent investigation”
+  url: https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting
+  read: fetched
+  source_kind: secondary
+  id: u20
+  outcome: verified
+  checked: '2026-12-08'
+- type: date
+  value: Dec. 15
+  span: Castro also is demanding answers by Dec. 15 about the purpose and legal basis of the operation
+  url: https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting
+  read: fetched
+  source_kind: secondary
+  id: u21
+  outcome: verified
+  checked: '2026-12-08'
+- type: attribution
+  value: San Antonio Police Chief Jesse Salame
+  span: In a statement released Monday, Dec. 7, San Antonio Police Chief Jesse Salame said the San Antonio Police Department “continues to conduct an independent investigation
+  url: https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting
+  read: fetched
+  source_kind: secondary
+  id: u22
+  outcome: verified
+  checked: '2026-12-08'
 sources:
 - title: Man shot in San Antonio after pursuit by ICE officers (The Texas Tribune)
   url: https://www.texastribune.org/2026/12/04/san-antonio-ice-immigration-shooting/
@@ -255,6 +327,11 @@ sources:
   publisher: The Texas Tribune
   date: '2026-12-05'
   tier: 1
+- title: Police, District Attorney launch investigations into ICE officer-involved shooting
+  url: https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting
+  publisher: News 4 San Antonio (WOAI)
+  date: '2026-12-07'
+  tier: 2
 verification: source-verified
 updates:
 - date: '2026-12-05'
@@ -287,6 +364,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-07'
+  date_kind: statement date
+  heading: Bexar County DA assigns investigators to a separate probe; Rep. Castro demands footage
+  claims:
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  - u21
+  - u22
+  event_date_claim: u15
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 An ICE officer shot and critically wounded a man Friday afternoon after a foot pursuit in north San Antonio. ICE said its officers were targeting a man who had previously been deported, that he ran from a traffic stop and fought with one officer, and that a second officer shot him "in the shoulder." San Antonio's police chief said the bullet struck the man in the torso, and a witness told The Texas Tribune he was running with empty hands when "he shot him in the back." Rep. Joaquin Castro said relatives who were with the man were detained and are currently in ICE custody, and called for a thorough, independent investigation.
@@ -302,3 +395,7 @@ LULAC said Saturday the man shot by an ICE officer is in critical but stable con
 At a news conference Saturday hosted by LULAC, Rep. Joaquin Castro called it "a completely unjustified shooting, another careless shooting by an ICE officer." The gym owner who said she hired the three men to paint her gym told The Texas Tribune that the officer who shot the man as he ran "went over to him and kneeled on top of him, and didn't render any aid," and that it took about 20 minutes before local police began providing medical help. Her account disputes ICE's statement that the man got in a "physical altercation" with an agent.
 
 ICE's use-of-force directive, in effect since 2023, allows deadly force against a fleeing person only when there is probable cause to believe the escape would "pose an imminent danger of death or serious bodily injury" to officers or others. Homeland Security did not immediately respond to the Tribune's question about the policy. A hospital spokesperson later said his condition had improved to serious, one step up from critical.
+
+## Update (2026-12-07, statement date): Bexar County DA assigns investigators to a separate probe; Rep. Castro demands footage
+
+Bexar County District Attorney Joe D. Gonzales said in a Dec. 7 statement that he has "assigned several veteran investigators to collaborate with the San Antonio Police Department on a separate investigation to determine whether the federal agent's actions were justified and identify next steps." Gonzales noted his term ends at the end of the year. The same day, San Antonio Police Chief Jesse Salame said the department's investigation, separate from the federal one led by HSI, "will determine whether any ICE agents violated state criminal law during the incident." U.S. Rep. Joaquin Castro wrote to DHS Secretary Markwayne Mullin and ICE Acting Director David Venturella asking for a "fully transparent, independent investigation" and release of body-camera footage, with answers by Dec. 15.
