@@ -50,7 +50,7 @@ sources:
     tier: 2
 related_events:
   - 2026-08-26--hsi-solicits-private-contractor-voter-registration-files-fraud-detection
-  - 2026-08-20--maryland-ag-complaint-penlink-thomson-reuters-geolocation-ice
+  - 2026-08-19--coalition-complaint-to-maryland-ag-penlink-thomson-reuters-geolocation-ice
 event_date_claim: c1
 verification: source-verified
 claims:
@@ -320,7 +320,7 @@ ICE posted a notice on SAM.gov in July that it intended to sole-source its Data 
 
 **What the ceiling is.** The $125 million is a ceiling, and the agreement itself carries $0 in obligations; orders placed under it carry the money, and their totals are in the working notes.
 
-**Context.** Thomson Reuters told 404 Media that "Immigration status is not a search field in CLEAR," which answers a different question from whether cross-checking voter records is a use. The same agency's Homeland Security Investigations arm separately asked a contractor for voter registration files ([[2026-08-26--hsi-solicits-private-contractor-voter-registration-files-fraud-detection]]), and the geolocation purchases from Thomson Reuters are the subject of a Maryland complaint ([[2026-08-20--maryland-ag-complaint-penlink-thomson-reuters-geolocation-ice]]).
+**Context.** Thomson Reuters told 404 Media that "Immigration status is not a search field in CLEAR," which answers a different question from whether cross-checking voter records is a use. The same agency's Homeland Security Investigations arm separately asked a contractor for voter registration files ([[2026-08-26--hsi-solicits-private-contractor-voter-registration-files-fraud-detection]]), and the geolocation purchases from Thomson Reuters are the subject of a Maryland complaint ([[2026-08-19--coalition-complaint-to-maryland-ag-penlink-thomson-reuters-geolocation-ice]]).
 
 ## Update (2026-11-27, award date (reported)): ICE places four TRSS orders worth up to $21.6 million, the largest a $19.65 million Office of Intelligence order
 
