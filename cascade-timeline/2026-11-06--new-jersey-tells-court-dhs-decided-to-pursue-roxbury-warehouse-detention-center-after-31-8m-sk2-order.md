@@ -84,14 +84,32 @@ claims:
   outcome: verified
   checked: '2026-11-09'
 - id: c11
-  type: quote
-  value: renovation of existing, ICE-owned permanent structure in San Antonio, TX
-  span: On SAM.gov, the award record dated Thursday describes the work as the “renovation of existing, ICE-owned permanent structure in San Antonio, TX.”
+  type: date
+  value: Nov. 5
+  span: The original record, posted Nov. 5, described the work as the renovation of a building in San Antonio.
   url: https://www.projectsaltbox.com/p/scoop-ice-to-pay-32-million-for-roxbury
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-08'
+- id: c11b
+  type: date
+  value: Nov. 14
+  span: ICE revised the award record on Friday, Nov. 14, to name Roxbury specifically.
+  url: https://www.projectsaltbox.com/p/scoop-ice-to-pay-32-million-for-roxbury
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-08'
+- id: c11c
+  type: quote
+  value: develop a design for renovation of the existing ICE-owned permanent structure in Roxbury, NJ to serve as a processing and detention facility
+  span: The new description says the order is for maintenance and to “develop a design for renovation of the existing ICE-owned permanent structure in Roxbury, NJ to serve as a processing and detention facility.”
+  url: https://www.projectsaltbox.com/p/scoop-ice-to-pay-32-million-for-roxbury
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-08'
 - id: c8
   type: posture
   value: received a $31.8 million order on Thursday to renovate the Roxbury warehouse into a processing and detention center
@@ -103,8 +121,8 @@ claims:
   checked: '2026-11-09'
 - id: c9
   type: date
-  value: Friday
-  span: The Department of Homeland Security has decided to move forward with a detention center at its warehouse in Roxbury, N.J., the state told a federal judge Friday, after Project Salt Box reported that the agency had hired a contractor to convert the site.
+  value: Nov. 6
+  span: The Department of Homeland Security has decided to move forward with a detention center at its warehouse in Roxbury, N.J., the state told a federal judge Nov. 6, after Project Salt Box reported that the agency had hired a contractor to convert the site.
   url: https://www.projectsaltbox.com/p/scoop-ice-to-pay-32-million-for-roxbury
   read: fetched
   source_kind: secondary
@@ -362,9 +380,9 @@ updates:
   cluster: detention-expansion
 ---
 
-In a status report filed Friday in their suit against ICE, New Jersey and Roxbury Township told the court that counsel for DHS had advised them "for the first time" that DHS had decided to proceed with pursuing a detention facility at its Roxbury warehouse (filed 11/06/26). The plaintiffs said they contacted DHS after public reporting that DHS had entered a $31.8 million contract to convert the site. DHS counsel could not confirm the report but said "money has been obligated for maintenance, design of ICE’s preferred alternative, and the NEPA analysis of that design." A stipulated order the court entered on May 12, 2026 bars converting the site into a detention center; the plaintiffs wrote that a conversion contract would raise "significant concerns" about DHS's compliance with it. They also cited DHS's admission that on two occasions in September, Immigration and Customs Enforcement (ICE) used the parking lot of the Roxbury warehouse to process individuals whom ICE had apprehended.
+In a status report filed Nov. 6 in their suit against ICE, New Jersey and Roxbury Township told the court that counsel for DHS had advised them "for the first time" that DHS had decided to proceed with pursuing a detention facility at its Roxbury warehouse (filed 11/06/26). The plaintiffs said they contacted DHS after public reporting that DHS had entered a $31.8 million contract to convert the site. DHS counsel could not confirm the report but said "money has been obligated for maintenance, design of ICE’s preferred alternative, and the NEPA analysis of that design." A stipulated order the court entered on May 12, 2026 bars converting the site into a detention center; the plaintiffs wrote that a conversion contract would raise "significant concerns" about DHS's compliance with it. They also cited DHS's admission that on two occasions in September, Immigration and Customs Enforcement (ICE) used the parking lot of the Roxbury warehouse to process individuals whom ICE had apprehended.
 
-Project Salt Box, which first reported the contract, said the contractor, SK2 LLC, is the Tennessee company that helped DHS buy warehouses for immigrant detention this year, and that it received a $31.8 million order on Thursday to renovate the Roxbury warehouse into a processing and detention center. On SAM.gov the award record describes the work as the "renovation of existing, ICE-owned permanent structure in San Antonio, TX."
+Project Salt Box, which first reported the contract, said the contractor, SK2 LLC, is the Tennessee company that helped DHS buy warehouses for immigrant detention this year, and that it received a $31.8 million order on Thursday to renovate the Roxbury warehouse into a processing and detention center. The original SAM.gov award record, posted Nov. 5, described the work as the renovation of a building in San Antonio. Project Salt Box reported that ICE revised the record on Nov. 14 to say the order is to "develop a design for renovation of the existing ICE-owned permanent structure in Roxbury, NJ to serve as a processing and detention facility."
 
 Earlier turns in the Roxbury fight: [[2026-03-20--nj-roxbury-sue-ice-dhs-detention-warehouse]], [[2026-06-29--dhs-abandons-roxbury-nj-warehouse-ice-detention-after-lawsuit]], [[2026-07-20--roxbury-nj-dhs-flip-flop-continuing-assess-status-report]], [[2026-10-13--dhs-confirms-ice-processed-14-detainees-roxbury-nj-warehouse-parking-lot]].
 
