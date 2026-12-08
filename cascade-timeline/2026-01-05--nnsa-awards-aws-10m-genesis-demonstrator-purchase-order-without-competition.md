@@ -27,6 +27,9 @@ sources:
   tier: 2
 status: reported
 event_date_claim: c1
+coverage:
+  - url: https://theramm.transparencycascade.org/p/genesis-at-one-the-report-you-dont
+    title: "Genesis at One: The Report You Don't Get to Read"
 claims:
 - id: c1
   type: date

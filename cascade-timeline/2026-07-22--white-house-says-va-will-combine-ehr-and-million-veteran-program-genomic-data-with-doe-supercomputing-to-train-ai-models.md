@@ -146,6 +146,9 @@ claims:
   id: u9
   outcome: verified
   checked: '2026-11-26'
+coverage:
+  - url: https://theramm.transparencycascade.org/p/genesis-at-one-the-report-you-dont
+    title: "Genesis at One: The Report You Don't Get to Read"
 updates:
 - date: '2026-07-22'
   date_kind: announcement date

@@ -109,6 +109,9 @@ actors:
 - Amazon.com Services, LLC
 - Perplexity AI, Inc.
 - Milan D. Smith, Jr.
+coverage:
+  - url: https://theramm.transparencycascade.org/p/genesis-at-one-the-report-you-dont
+    title: "Genesis at One: The Report You Don't Get to Read"
 sources:
 - title: "Amazon.com Services, LLC v. Perplexity AI, Inc., No. 26-1444 (9th Cir. Aug. 4, 2026) (opinion)"
   url: https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/04/26-1444.pdf

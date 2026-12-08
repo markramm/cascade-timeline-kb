@@ -106,6 +106,9 @@ tags:
 - reconciliation-law
 actors:
 - Department of Energy
+coverage:
+  - url: https://theramm.transparencycascade.org/p/genesis-at-one-the-report-you-dont
+    title: "Genesis at One: The Report You Don't Get to Read"
 sources:
 - title: "Public Law 119-21 (enrolled text of H.R. 1), section 50404"
   url: https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm

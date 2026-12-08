@@ -178,6 +178,9 @@ tags:
 actors:
 - Donald Trump
 - Office of Science and Technology Policy
+coverage:
+  - url: https://theramm.transparencycascade.org/p/genesis-at-one-the-report-you-dont
+    title: "Genesis at One: The Report You Don't Get to Read"
 sources:
 - title: Inaugurating the Era of Super Intelligence, Executive Order 14434 (White House)
   url: https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/
