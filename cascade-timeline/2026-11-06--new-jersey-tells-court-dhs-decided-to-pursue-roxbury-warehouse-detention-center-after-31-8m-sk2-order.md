@@ -200,6 +200,69 @@ claims:
   id: u10
   outcome: verified
   checked: '2026-11-30'
+- id: u11
+  type: quote
+  value: Defendants have not violated any order of this Court
+  span: "Defendants have not violated any order of this Court."
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-08'
+- id: u12
+  type: quote
+  value: no interior construction or reconfiguration of the Roxbury facility will proceed while the NEPA review process is ongoing
+  span: "To make this point clearer, ICE amended the contract to expressly state that “no interior construction or reconfiguration of the Roxbury facility will proceed while the NEPA review process is ongoing.”"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-08'
+- id: u13
+  type: date
+  value: 7th day of December 2026
+  span: "Respectfully submitted this 7th day of December 2026."
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-08'
+- id: u14
+  type: quote
+  value: used it four to five days per week
+  span: "The Training Unit has used the facility on an ad hoc basis since April 2026 and used it four to five days per week for such purposes between October 1, 2026, and December 1, 2026."
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.6.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-08'
+- id: u15
+  type: quote
+  value: has brought and stored vehicles inside the facility, and set up moveable walls within it
+  span: "To facilitate this training, ERO Newark has brought and stored vehicles inside the facility, and set up moveable walls within it."
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.6.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-08'
+- id: u17
+  type: date
+  value: 12/21/2026
+  span: Motion set for 12/21/2026 before Judge Jamel K. Semper.
+  url: https://www.courtlistener.com/docket/72520349/new-jersey-v-united-states-immigration-and-customs-enforcement/
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-08'
+- id: u18
+  type: date
+  value: December 14, 2026
+  span: "Plaintiffs' reply is due on or before December 14, 2026."
+  url: https://www.courtlistener.com/docket/72520349/new-jersey-v-united-states-immigration-and-customs-enforcement/
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-08'
 sources:
 - title: Plaintiffs' Status Report, New Jersey v. ICE, D.N.J. 2:26-cv-02884, ECF 51 (Nov. 6, 2026)
   url: https://www.projectsaltbox.com/api/v1/file/3d3ae24b-5248-4184-9b79-b61537a6fd27.pdf
@@ -225,6 +288,16 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.1.pdf
   publisher: U.S. District Court for the District of New Jersey (via RECAP)
   date: '2026-11-23'
+  tier: 1
+- title: Defendants' Response in Opposition to Motion to Enforce (ECF 65), New Jersey v. ICE, 2:26-cv-02884 (D.N.J.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.0.pdf
+  publisher: U.S. District Court for the District of New Jersey (via RECAP)
+  date: '2026-12-07'
+  tier: 1
+- title: Declaration of Roxana Valle-Hartwich (ECF 65-6), New Jersey v. ICE, 2:26-cv-02884 (D.N.J.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.6.pdf
+  publisher: U.S. District Court for the District of New Jersey (via RECAP)
+  date: '2026-12-07'
   tier: 1
 tags:
 - ice-warehouses
@@ -272,6 +345,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: detention-expansion
+- date: '2026-12-07'
+  date_kind: filing date
+  heading: Defendants oppose the motion to enforce and say ICE amended the contract
+  claims:
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  - u17
+  - u18
+  event_date_claim: u13
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-expansion
 ---
 
 In a status report filed Friday in their suit against ICE, New Jersey and Roxbury Township told the court that counsel for DHS had advised them "for the first time" that DHS had decided to proceed with pursuing a detention facility at its Roxbury warehouse (filed 11/06/26). The plaintiffs said they contacted DHS after public reporting that DHS had entered a $31.8 million contract to convert the site. DHS counsel could not confirm the report but said "money has been obligated for maintenance, design of ICE’s preferred alternative, and the NEPA analysis of that design." A stipulated order the court entered on May 12, 2026 bars converting the site into a detention center; the plaintiffs wrote that a conversion contract would raise "significant concerns" about DHS's compliance with it. They also cited DHS's admission that on two occasions in September, Immigration and Customs Enforcement (ICE) used the parking lot of the Roxbury warehouse to process individuals whom ICE had apprehended.
@@ -287,3 +375,11 @@ After receiving the plaintiffs' status report, Judge Semper ordered the parties 
 ## Update (2026-11-23, filing date): New Jersey and Roxbury move to enforce the May 12 order
 
 On November 23, 2026, the State of New Jersey and the Township of Roxbury moved to enforce the court’s May 12, 2026 order. Their brief argues that the contract approves interior construction and reconfiguration of office space before environmental reviews are completed, and that it preemptively commits $31 million to “Transition In” activities that include renovations to the facility and the delivery of detention beds. They ask the court to enjoin Defendants from performing, or agreeing to perform, any work at the site for purposes of detention center conversion, to direct Defendants to de-obligate any funds committed for work other than the preparation of facility designs, environmental review and allowed maintenance and security, and to permit Plaintiffs to inspect the warehouse site. The motion is pending.
+
+## Update (2026-12-07, filing date): Defendants oppose the motion to enforce and say ICE amended the contract
+
+Defendants opposed the motion to enforce in a brief signed the 7th day of December 2026. They wrote that "Defendants have not violated any order of this Court." Their brief says that, to make the point clearer, ICE amended the contract to expressly state that "no interior construction or reconfiguration of the Roxbury facility will proceed while the NEPA review process is ongoing." Defendants also ask the court to deny the requested witness testimony and site inspections.
+
+A declaration filed with the opposition says the Training Unit "used it four to five days per week" at the warehouse between October 1 and December 1, 2026. The declaration also says ERO Newark "has brought and stored vehicles inside the facility, and set up moveable walls within it." It describes this as training.
+
+The docket says the motion is set for 12/21/2026. Plaintiffs' reply is due on or before December 14, 2026.
