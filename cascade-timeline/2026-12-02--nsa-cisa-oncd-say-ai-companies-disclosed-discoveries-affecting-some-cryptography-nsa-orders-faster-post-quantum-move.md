@@ -208,12 +208,12 @@ claims:
 - type: quote
   value: slowing legitimate research will not prevent adversaries from making similar discoveries.
   span: slowing legitimate research will not prevent adversaries from making similar discoveries.
-  url: https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823
+  url: https://www.anthropic.com/news/joint-statement-cryptography
   read: fetched
-  source_kind: secondary
+  source_kind: primary
   id: u10
   outcome: verified
-  checked: '2026-12-06'
+  checked: '2026-12-08'
 sources:
 - title: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (ONCD, NSA, CISA)
   url: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
@@ -258,4 +258,4 @@ Disclosure: Claude, which drafted this entry, is made by Anthropic, one of the c
 
 Reuters reported Sunday, citing two people familiar with the matter, that the NSA is weighing sweeping restrictions on AI-powered cryptography research at AI companies, The Block reports. The rules under discussion include requiring government-issued security clearances for people in the AI industry doing sensitive cryptography work, and an NSA first look at any significant findings from AI-backed code-breaking work. Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the NSA's request, according to the report; one source said Anthropic has been in a holding pattern on such work since October, and Google effectively brought its cryptography research to a standstill in November. Reuters said it could not determine whether the proposals would become formal government requirements.
 
-The day before, OpenAI and Anthropic said in a joint statement that their researchers found weaknesses in some internet cryptography while testing unreleased models, adding that "slowing legitimate research will not prevent adversaries from making similar discoveries." Disclosure: Claude, which drafted this update, is made by Anthropic.
+The day before, OpenAI and Anthropic said in a joint statement that their researchers found weaknesses in some internet cryptography while testing unreleased models, adding, in a line it credited to a cryptographer's writing that week, that "slowing legitimate research will not prevent adversaries from making similar discoveries." Disclosure: Claude, which drafted this update, is made by Anthropic.

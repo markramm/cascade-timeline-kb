@@ -245,6 +245,60 @@ claims:
   id: u12
   outcome: verified
   checked: '2026-11-16'
+- type: date
+  value: 12/04/26
+  span: Case 2:26-cv-04223-JNW Document 26 Filed 12/04/26 Page 1 of 2
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-08'
+- type: date
+  value: December 4, 2026
+  span: 'Dated: December 4, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-08'
+- type: posture
+  value: voluntary dismissal of this action, without prejudice
+  span: voluntary dismissal of this action, without prejudice. None of the Defendants have filed an
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-08'
+- type: posture
+  value: answer or motion for summary judgment
+  span: answer or motion for summary judgment. Dismissal by notice pursuant to Federal Rule of
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-08'
+- type: figure
+  value: 41(a)(1)(A)(i)
+  span: Civil Procedure 41(a)(1)(A)(i) is therefore appropriate.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-08'
+- type: figure
+  value: '26'
+  span: Case 2:26-cv-04223-JNW Document 26 Filed 12/04/26 Page 1 of 2
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-08'
 sources:
 - title: Order Granting Temporary Restraining Order in Part, OneAmerica Votes v. Trump, W.D. Wash. 2:26-cv-04223 ECF 21
   url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.21.0.pdf
@@ -265,6 +319,11 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.24.0.pdf
   publisher: W.D. Wash. via CourtListener RECAP
   date: '2026-11-14'
+  tier: 1
+- title: Plaintiffs' Notice of Voluntary Dismissal, OneAmerica Votes v. Trump, No. 2:26-cv-04223-JNW (W.D. Wash.), ECF 26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf
+  publisher: U.S. District Court, W.D. Wash. (via RECAP)
+  date: '2026-12-04'
   tier: 1
 tags:
 - election
@@ -305,6 +364,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: voter-roll-suits
+- date: '2026-12-04'
+  date_kind: filing date
+  heading: Plaintiffs voluntarily dismiss the suit, without prejudice
+  claims:
+  - u13
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  event_date_claim: u13
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: voter-roll-suits
 coverage:
   - url: https://theramm.transparencycascade.org/p/doj-asked-a-judge-to-sanction-an
     title: "DOJ Asked a Judge to Sanction an Immigrant-Rights Group Over Its Analysis of the Voter List. He Said No."
@@ -321,3 +394,7 @@ In a response entered on the docket 11/12/2026, the defendants opposed the plain
 ## Update (2026-11-14, filing date): Plaintiffs withdraw their preliminary-injunction motion, without prejudice
 
 In a notice filed 11/14/26, the plaintiffs withdrew the portion of their motion that seeks a preliminary injunction. The notice says Defendants represent to the Court that they will not resume the restrained conduct before Washington certifies the election results on December 3, 2026, and states that the withdrawal is without prejudice.
+
+## Update (2026-12-04, filing date): Plaintiffs voluntarily dismiss the suit, without prejudice
+
+OneAmerica Votes, the Latino Community Fund of Washington State and the United Food and Commercial Workers International Union filed a notice of voluntary dismissal of this action, without prejudice, dated December 4, 2026 (ECF 26). They wrote that none of the defendants had filed an answer or a motion for summary judgment, so dismissal by notice under Federal Rule of Civil Procedure 41(a)(1)(A)(i) was appropriate.
