@@ -14,6 +14,9 @@ actors:
   - MGX
   - Donald Trump
   - Elizabeth Warren
+coverage:
+  - url: https://theramm.transparencycascade.org/p/what-washington-wont-say-about-the
+    title: "What Washington Won't Say About the Emirates and Sudan"
 sources:
   - title: "Trump Admin Eases UAE Export Controls; Warren Blasts Corrupt Provision"
     url: https://www.cnbc.com/2026/07/10/trump-uae-mgx-crypto-export-commerce-warren.html

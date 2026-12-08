@@ -32,6 +32,9 @@ tags:
 - human-rights
 - genocide
 - rsf
+coverage:
+  - url: https://theramm.transparencycascade.org/p/what-washington-wont-say-about-the
+    title: "What Washington Won't Say About the Emirates and Sudan"
 capture_lanes:
 - Military-Industrial Capture
 - Democratic Backsliding

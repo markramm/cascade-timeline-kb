@@ -121,6 +121,9 @@ capture_lanes:
 - Foreign State Payments to Trump Family
 - Crypto-Infrastructure Capture
 - Pre-Inauguration Payment Architecture
+coverage:
+  - url: https://theramm.transparencycascade.org/p/what-washington-wont-say-about-the
+    title: "What Washington Won't Say About the Emirates and Sudan"
 date_kind: signing date; the deal was reported on January 31 and February 1, 2026
 ---
 
