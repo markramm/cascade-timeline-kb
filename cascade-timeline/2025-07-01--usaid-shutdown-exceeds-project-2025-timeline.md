@@ -31,6 +31,9 @@ tags:
 status: confirmed
 id: 2025-07-01--usaid-shutdown-exceeds-project-2025-timeline
 priority_id: project-2025-implementation-1757456630
+coverage:
+  - url: https://theramm.transparencycascade.org/p/no-one-has-died-musk-said-what-the
+    title: "'No One Has Died' Musk Said: What the USAID Cuts Cost"
 capture_lanes:
 - Regulatory Capture
 - Democratic Erosion

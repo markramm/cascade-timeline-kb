@@ -32,6 +32,9 @@ capture_lanes:
 - Judicial Capture
 - Environmental Capture
 - Digital and Tech Capture
+coverage:
+  - url: https://theramm.transparencycascade.org/p/no-one-has-died-musk-said-what-the
+    title: "'No One Has Died' Musk Said: What the USAID Cuts Cost"
 status: reported
 ---
 

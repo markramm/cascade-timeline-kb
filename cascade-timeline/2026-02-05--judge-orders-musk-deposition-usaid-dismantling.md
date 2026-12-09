@@ -36,6 +36,9 @@ sources:
   outlet: PBS
   date: '2026-02-05'
   tier: 1
+coverage:
+  - url: https://theramm.transparencycascade.org/p/no-one-has-died-musk-said-what-the
+    title: "'No One Has Died' Musk Said: What the USAID Cuts Cost"
 capture_lanes:
 - Executive Power Expansion
 - Judicial Capture

@@ -90,6 +90,9 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-17'
+coverage:
+  - url: https://theramm.transparencycascade.org/p/no-one-has-died-musk-said-what-the
+    title: "'No One Has Died' Musk Said: What the USAID Cuts Cost"
 event_date_claim: c1
 ---
 
