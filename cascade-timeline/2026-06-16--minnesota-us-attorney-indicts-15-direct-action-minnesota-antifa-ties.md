@@ -63,6 +63,11 @@ sources:
   outlet: Unicorn Riot
   date: '2026-06-18'
   tier: 2
+- title: Undercover agent faked grief over Pretti killing to infiltrate protest group
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  publisher: MPR News
+  date: '2026-12-07'
+  tier: 2
 importance: 9
 date: '2026-06-16'
 location: Minneapolis-St. Paul, Minnesota (U.S. District Court, District of Minnesota)
@@ -88,6 +93,116 @@ coverage:
     title: "HSI Watched a Church Meeting in March. Its Report Was Entered in August."
 approved_names:
 - Isaac Auman Sant
+claims:
+- type: date
+  value: December 7, 2026
+  span: Minneapolis December 7, 2026 2:21 PM
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: pretended to mourn the death of Alex Pretti
+  span: An undercover federal Homeland Security Investigations agent pretended to mourn the death of Alex Pretti, a Veterans Affairs nurse whom Border Patrol agents killed in January, to infiltrate an activist organization.
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-09'
+- type: quote
+  value: My partner and I came out here after Alex died, and we’re just trying to get involved
+  span: “My partner and I came out here after Alex died, and we’re just trying to get involved,” said a woman who identified herself as “Sarah” in a voice memo she sent to Direct Action Minnesota, or DAMN, on March 16 as part of the group’s new member vetting process.
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-09'
+- type: date
+  value: March 16
+  span: “My partner and I came out here after Alex died, and we’re just trying to get involved,” said a woman who identified herself as “Sarah” in a voice memo she sent to Direct Action Minnesota, or DAMN, on March 16 as part of the group’s new member vetting process.
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: activists added the undercover agent to several of their Signal chats
+  span: The ruse worked, and activists added the undercover agent to several of their Signal chats.
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: gave the voice memo to defense attorneys as part of the discovery process
+  span: The Minnesota U.S. attorney’s office gave the voice memo to defense attorneys as part of the discovery process, in which prosecutors must share evidence with the accused.
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-09'
+- type: quote
+  value: A definite exercise of the First Amendment more than blowing whistles, more than just yelling
+  span: “A definite exercise of the First Amendment more than blowing whistles, more than just yelling,” the agent responded. “It’s a, like, a planned, coordinated effort of multiple people.”
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-09'
+- type: quote
+  value: I could use training myself on more, like, combative stuff
+  span: “I just feel like I could hop in and help with that,” the agent said. “I could use training myself on more, like, combative stuff.”
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: appears to parrot the exact elements of the conspiracy statute
+  span: Thomas Calhoun-Lopez, a defense attorney and former federal prosecutor who is not involved in the case, said after listening to the recording that the agent appears to parrot the exact elements of the conspiracy statute. He also noted that defense attorneys could use the audio to bolster their arguments that Homeland Security agents induced protesters to commit crimes, known as entrapment.
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: HSI does not comment on or discuss matters involving ongoing litigation
+  span: “HSI does not comment on or discuss matters involving ongoing litigation,” the Department of Homeland Security said in an response to a request for comment from MPR News.
+  url: https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-09'
+updates:
+- date: '2026-12-07'
+  date_kind: publication date (MPR News, Dec. 7; voice memo dated March 16, 2026, produced in discovery)
+  heading: 'Discovery: an undercover HSI agent''s vetting voice memo invoked Pretti''s killing to join Direct Action Minnesota'
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-subpoenas
 ---
 
 # Minnesota US Attorney Indicts 15 Members of Direct Action Minnesota, Alleging Antifa Ties, Invoking NSPM-7
@@ -141,3 +256,9 @@ Twelve defendants arrested June 16, 2026 (plus one already in custody); two rema
 - [[2026-01-29--cities-church-protest-federal-indictment-18-usc-241-face-act]] — the distinct Cities Church / Levy-Armstrong prosecution, same district
 - [[docket-record-united-states-v-levy-armstrong-0-26-cr-00025]] — docket record for the (separate) Cities Church case, useful as a template for a future docket-record note on this case
 - [[2026-07-07--nspm7-antifa-fusion-centers-fbi-informant-offer-texas]] — NSPM-7 operationalization pattern elsewhere
+
+## Update (2026-12-07, publication date (MPR News, Dec. 7; voice memo dated March 16, 2026, produced in discovery)): Discovery: an undercover HSI agent's vetting voice memo invoked Pretti's killing to join Direct Action Minnesota
+
+An undercover Homeland Security Investigations agent pretended to mourn the death of Alex Pretti to infiltrate Direct Action Minnesota, MPR News reported on Dec. 7, 2026. In a voice memo sent on March 16 as part of the group’s new member vetting process, a woman who identified herself as "Sarah" said, "My partner and I came out here after Alex died, and we’re just trying to get involved." The activists added the agent to several of their Signal chats.
+
+The U.S. attorney’s office gave the voice memo to defense attorneys as part of the discovery process, and it surfaced in a defense filing. In the recording, the agent defined direct action as "a definite exercise of the First Amendment more than blowing whistles, more than just yelling" and said, "I could use training myself on more, like, combative stuff." A former federal prosecutor not involved in the case told MPR the agent appears to parrot the exact elements of the conspiracy statute. HSI said it does not comment on ongoing litigation.
