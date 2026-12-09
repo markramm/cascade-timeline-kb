@@ -310,6 +310,42 @@ claims:
   id: u22
   outcome: verified
   checked: '2026-12-08'
+- type: date
+  value: December 8, 2026
+  span: Tue, December 8, 2026 at 9:06 PM
+  url: https://foxsanantonio.com/news/yami-investigates/neither-ice-officer-activated-body-camera-in-san-antonio-shooting
+  read: fetched
+  source_kind: secondary
+  id: u23
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: neither the senior officer involved in the shooting nor his partner, a rookie agent, had activated their body cameras
+  span: According to numerous federal and state sources, neither the senior officer involved in the shooting nor his partner, a rookie agent, had activated their body cameras.
+  url: https://foxsanantonio.com/news/yami-investigates/neither-ice-officer-activated-body-camera-in-san-antonio-shooting
+  read: fetched
+  source_kind: secondary
+  id: u24
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: intended to use his Taser but mistakenly pulled his gun
+  span: Those sources also told FOX SA that the senior officer, who has more than 10 years of experience, intended to use his Taser but mistakenly pulled his gun, shooting Izaguirre.
+  url: https://foxsanantonio.com/news/yami-investigates/neither-ice-officer-activated-body-camera-in-san-antonio-shooting
+  read: fetched
+  source_kind: secondary
+  id: u25
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: did not respond when asked about the cameras
+  span: Homeland Security Secretary Markwayne Mullin was in Houston today and did not respond when asked about the cameras being on, stating that this is an open investigation.
+  url: https://foxsanantonio.com/news/yami-investigates/neither-ice-officer-activated-body-camera-in-san-antonio-shooting
+  read: fetched
+  source_kind: secondary
+  id: u26
+  outcome: verified
+  checked: '2026-12-09'
 sources:
 - title: Man shot in San Antonio after pursuit by ICE officers (The Texas Tribune)
   url: https://www.texastribune.org/2026/12/04/san-antonio-ice-immigration-shooting/
@@ -331,6 +367,11 @@ sources:
   url: https://news4sanantonio.com/news/local/police-district-attorney-launch-investigations-into-ice-officer-involved-shooting
   publisher: News 4 San Antonio (WOAI)
   date: '2026-12-07'
+  tier: 2
+- title: Neither ICE officer activated body camera in San Antonio shooting
+  url: https://foxsanantonio.com/news/yami-investigates/neither-ice-officer-activated-body-camera-in-san-antonio-shooting
+  publisher: FOX San Antonio (KABB)
+  date: '2026-12-08'
   tier: 2
 verification: source-verified
 updates:
@@ -380,6 +421,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-08'
+  date_kind: publication date (FOX San Antonio, Dec. 8)
+  heading: FOX San Antonio, citing federal and state sources, reports neither officer had activated a body camera
+  claims:
+  - u23
+  - u24
+  - u25
+  - u26
+  event_date_claim: u23
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 An ICE officer shot and critically wounded a man Friday afternoon after a foot pursuit in north San Antonio. ICE said its officers were targeting a man who had previously been deported, that he ran from a traffic stop and fought with one officer, and that a second officer shot him "in the shoulder." San Antonio's police chief said the bullet struck the man in the torso, and a witness told The Texas Tribune he was running with empty hands when "he shot him in the back." Rep. Joaquin Castro said relatives who were with the man were detained and are currently in ICE custody, and called for a thorough, independent investigation.
@@ -399,3 +452,9 @@ ICE's use-of-force directive, in effect since 2023, allows deadly force against 
 ## Update (2026-12-07, statement date): Bexar County DA assigns investigators to a separate probe; Rep. Castro demands footage
 
 Bexar County District Attorney Joe D. Gonzales said in a Dec. 7 statement that he has "assigned several veteran investigators to collaborate with the San Antonio Police Department on a separate investigation to determine whether the federal agent's actions were justified and identify next steps." Gonzales noted his term ends at the end of the year. The same day, San Antonio Police Chief Jesse Salame said the department's investigation, separate from the federal one led by HSI, "will determine whether any ICE agents violated state criminal law during the incident." U.S. Rep. Joaquin Castro wrote to DHS Secretary Markwayne Mullin and ICE Acting Director David Venturella asking for a "fully transparent, independent investigation" and release of body-camera footage, with answers by Dec. 15.
+
+## Update (2026-12-08, publication date (FOX San Antonio, Dec. 8)): FOX San Antonio, citing federal and state sources, reports neither officer had activated a body camera
+
+According to numerous federal and state sources, neither the senior officer involved in the shooting nor his partner, a rookie agent, had activated their body cameras, FOX San Antonio reported on December 8, 2026. Those sources also told the station that the senior officer intended to use his Taser but mistakenly pulled his gun.
+
+Homeland Security Secretary Markwayne Mullin did not respond when asked about the cameras, stating that this is an open investigation, the station reported.

@@ -170,6 +170,69 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-15'
+- type: date
+  value: Dec. 2
+  span: Duffy on Dec. 2 asked the Transportation Department (DOT) Inspector General to investigate L3Harris Technologies’ management of the FAA Telecommunications Infrastructure (FTI) in the aftermath of the 4.5-hr. nationwide grounding of flights attributed to a malfunctioning router.
+  url: https://aviationweek.com/air-transport/safety-ops-regulation/l3harris-transportation-secretary-duffy-disagree-over-ground
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: asked the Transportation Department (DOT) Inspector General to investigate L3Harris Technologies’ management of the FAA Telecommunications Infrastructure
+  span: Duffy on Dec. 2 asked the Transportation Department (DOT) Inspector General to investigate L3Harris Technologies’ management of the FAA Telecommunications Infrastructure (FTI) in the aftermath of the 4.5-hr. nationwide grounding of flights attributed to a malfunctioning router.
+  url: https://aviationweek.com/air-transport/safety-ops-regulation/l3harris-transportation-secretary-duffy-disagree-over-ground
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-09'
+- type: quote
+  value: potential misrepresentations
+  span: In a letter addressed to DOT deputy inspector general (IG) Mitch Behm, Duffy said an internal investigation had identified “potential misrepresentations” related to pre-deployment testing and disclosure, installation execution and quality control, and network monitoring and incident response.
+  url: https://aviationweek.com/air-transport/safety-ops-regulation/l3harris-transportation-secretary-duffy-disagree-over-ground
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: requested an audit of the FAA’s oversight of L3Harris’ contract performance
+  span: He also requested an audit of the FAA’s oversight of L3Harris’ contract performance.
+  url: https://aviationweek.com/air-transport/safety-ops-regulation/l3harris-transportation-secretary-duffy-disagree-over-ground
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-09'
+- type: quote
+  value: they haven’t given them to us
+  span: “We’ve asked for the logs from this incident on the 13th [of November]—they haven’t given them to us,” Duffy said.
+  url: https://aviationweek.com/air-transport/safety-ops-regulation/l3harris-transportation-secretary-duffy-disagree-over-ground
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-09'
+- type: quote
+  value: providing full access to all logs, which they reviewed at our headquarters beginning on Nov. 14
+  span: Throughout the investigation, we have collaborated with the FAA, including providing full access to all logs, which they reviewed at our headquarters beginning on Nov. 14.
+  url: https://aviationweek.com/air-transport/safety-ops-regulation/l3harris-transportation-secretary-duffy-disagree-over-ground
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: Testifying before the Senate Aviation Subcommittee
+  span: Testifying before the Senate Aviation Subcommittee Dec. 2, Duffy alleged that L3Harris was not cooperating with the root-cause investigation of the router malfunction.
+  url: https://aviationweek.com/air-transport/safety-ops-regulation/l3harris-transportation-secretary-duffy-disagree-over-ground
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-09'
 tags:
   - infrastructure-crisis
   - aviation
@@ -205,6 +268,27 @@ sources:
     publisher: CBS News
     date: '2026-11-15'
     tier: 2
+  - title: L3Harris, Transportation Secretary Duffy Disagree Over Ground Stop
+    url: https://aviationweek.com/air-transport/safety-ops-regulation/l3harris-transportation-secretary-duffy-disagree-over-ground
+    publisher: Aviation Week
+    date: '2026-12-03'
+    tier: 2
+updates:
+- date: '2026-12-02'
+  date_kind: letter and testimony date (Aviation Week, Dec. 3)
+  heading: Duffy asks DOT inspector general to investigate L3Harris's management of the FAA network; Duffy and L3Harris differ on the logs
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: cyber-defense-capacity
 ---
 
 The FAA says that on November 13 it issued a nationwide ground stop, which ABC News describes as covering all airports and lasting more than four hours. The FAA says air traffic resumed as of 8:15 p.m. that day and that operators canceled approximately 12,462 flights on November 13. The FAA's account is that legacy equipment became unstable when data flooded its network at a rate of 1,000 connection attempts every 4 to 5 seconds, with instability at 17 of its 22 Air Route Traffic Control Centers. Its initial investigation points to possible origin sites, including a radio site in El Dorado, Arkansas, where L3 Harris, its network service provider, had deployed a new router. The FAA says it has no indication of a cyberattack, and Administrator Bryan Bedford said "zero evidence of anything nefarious, and zero evidence of anything AI-related", attributing the stop to faulty equipment.
@@ -212,3 +296,9 @@ The FAA says that on November 13 it issued a nationwide ground stop, which ABC N
 The cause is not settled, and each account comes from a party with a stake in it. Transportation Secretary Sean Duffy said a preliminary investigation found an L3Harris contractor was switching copper wire to fiber while replacing a router, and that the FAA is determining whether this was human error or a faulty router. ABC News reports that the routers believed central to the stop were made by Juniper, owned by Hewlett Packard Enterprise; an HPE spokesperson said the device "functioned as it was configured to by the installer". President Trump accused the Biden administration of making an "old and broken system worse than when they began". CBS News reports this was the first nationwide ground stop since January 2023.
 
 Earlier entries on FAA systems and contractors: [[2025-02-05--musk-says-doge-will-make-rapid-safety-upgrades-to-air-traffi]], [[2025-02-19--these-are-the-spacex-engineers-already-working-inside-the-fa]], [[2025-02-25--faa-starlink-terminals-approved]] and [[2025-03-11--faa-verizon-contract-review-starlink]]. They are listed for orientation only; this entry draws no connection between them and the outage.
+
+## Update (2026-12-02, letter and testimony date (Aviation Week, Dec. 3)): Duffy asks DOT inspector general to investigate L3Harris's management of the FAA network; Duffy and L3Harris differ on the logs
+
+Duffy on Dec. 2 asked the Transportation Department (DOT) Inspector General to investigate L3Harris Technologies’ management of the FAA Telecommunications Infrastructure, Aviation Week reported. In his letter, Duffy said an internal investigation had identified "potential misrepresentations," and he also requested an audit of the FAA's oversight of L3Harris’ contract performance.
+
+Testifying before the Senate Aviation Subcommittee the same day, Duffy said of the incident logs, "they haven’t given them to us." L3Harris said it had been "providing full access to all logs, which they reviewed at our headquarters beginning on Nov. 14."

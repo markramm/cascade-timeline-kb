@@ -68,6 +68,11 @@ sources:
     publisher: KFOX14/CBS4
     date: '2026-12-03'
     tier: 2
+  - title: Internal Records Detail ICE Detainee’s Fatal Encounter With Guards and Missing Evidence
+    url: https://www.motherjones.com/politics/2026/12/ice-internal-records-guards-killed-detainee-geraldo-lun
+    publisher: Mother Jones
+    date: '2026-12-07'
+    tier: 2
 coverage:
   - url: https://theramm.substack.com/p/surprise
     title: "Surprise"
@@ -174,6 +179,51 @@ claims:
   id: u11
   outcome: verified
   checked: '2026-12-04'
+- type: date
+  value: December 7, 2026
+  span: Immigration and Customs Enforcement December 7, 2026 Internal Records Detail ICE Detainee’s Fatal Encounter With Guards and Missing Evidence
+  url: https://www.motherjones.com/politics/2026/12/ice-internal-records-guards-killed-detainee-geraldo-lun
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: ICE blamed contractor Acquisition Logistics, citing the death as one of multiple reasons for prematurely terminating the company’s deal to run Camp East Montana
+  span: Crucially, the records show, ICE blamed contractor Acquisition Logistics, citing the death as one of multiple reasons for prematurely terminating the company’s deal to run Camp East Montana.
+  url: https://www.motherjones.com/politics/2026/12/ice-internal-records-guards-killed-detainee-geraldo-lun
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: key evidence about the killing had been destroyed
+  span: Agency officials also said key evidence about the killing had been destroyed, making it harder to determine whether officers used excessive force.
+  url: https://www.motherjones.com/politics/2026/12/ice-internal-records-guards-killed-detainee-geraldo-lun
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: records I obtained through a Freedom of Information Act request
+  span: But in private, ICE was looking into the incident, according to records I obtained through a Freedom of Information Act request.
+  url: https://www.motherjones.com/politics/2026/12/ice-internal-records-guards-killed-detainee-geraldo-lun
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-09'
+- type: quote
+  value: was found to be damaged and missing pages
+  span: But “upon review, the logbook was found to be damaged and missing pages,” an ICE report states.
+  url: https://www.motherjones.com/politics/2026/12/ice-internal-records-guards-killed-detainee-geraldo-lun
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-09'
 updates:
 - date: '2026-12-02'
   date_kind: letter date
@@ -202,6 +252,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-custody-deaths
+- date: '2026-12-07'
+  date_kind: publication date (Mother Jones, records obtained under FOIA)
+  heading: ICE records obtained by Mother Jones blame contractor Acquisition Logistics and say key evidence was destroyed
+  claims:
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  event_date_claim: u12
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-custody-deaths
 ---
 
 The El Paso County Medical Examiner ruled that the January 3, 2026 death of Geraldo Lunas Campos, a 55-year-old Cuban national in ICE custody at Camp East Montana (Fort Bliss, Texas), was a **homicide** caused by asphyxia from neck and torso compression. The autopsy documented hemorrhage in muscles and connective tissues on the neck, scattered superficial abrasions, and signs of smaller hemorrhaging on the eyelids and skin of the neck. ICE had initially told the public Lunas Campos had died "during a suicide attempt" while staff "tried to save him." A Salvadoran detainee, **Santos Jesús Flores**, witnessed the incident from his cell window and told the Associated Press that guards handcuffed Lunas Campos, tackled him, and placed him in a chokehold until he was unconscious. Per Flores: *"After he stopped breathing, they removed the handcuffs."* At least five guards held him down. Lunas Campos had been in the United States since 1996.
@@ -217,3 +280,9 @@ Rep. Veronica Escobar sent a letter to FBI Director Kash Patel and DHS Secretary
 In a letter sent on Wednesday to FBI Director Kash Patel and Homeland Security Secretary Markwayne Mullin, Rep. Veronica Escobar asked for an urgent joint briefing on the investigation into the death of Geraldo Lunas Campos, who died on Jan. 3 while detained at Camp East Montana. Her questions include whether the FBI is investigating the homicide and whether criminal charges have been filed.
 
 Escobar wrote that ICE's Detainee Death Review panel needed a dorm logbook, but "ERO supervisory staff found that the logbook was damaged and missing pages." She also cited a Feb. 13 ICE "Show Cause Notice" to Acquisition Logistics Company, the contractor operating the facility at the time.
+
+## Update (2026-12-07, publication date (Mother Jones, records obtained under FOIA)): ICE records obtained by Mother Jones blame contractor Acquisition Logistics and say key evidence was destroyed
+
+ICE records obtained by Mother Jones through a Freedom of Information Act request, reported on December 7, 2026, show that ICE blamed contractor Acquisition Logistics, citing the death as one of multiple reasons for prematurely terminating the company’s deal to run Camp East Montana. Agency officials also said key evidence about the killing had been destroyed.
+
+An ICE report quoted by Mother Jones says a guard logbook needed by the death review panel "was found to be damaged and missing pages."
