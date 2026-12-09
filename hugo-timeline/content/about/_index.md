@@ -15,6 +15,15 @@ The archive exists because patterns of institutional capture are easier to obscu
   </p>
 </div>
 
+<div style="margin-top:20px;padding:18px 22px;border:1px solid var(--paper-edge);">
+  <div class="eyebrow">Download the data</div>
+  <p style="margin:6px 0 0;font-size:1.05rem;line-height:1.5;">
+    Every event, with its sources, actors and tags, as one JSON file: <a href="/data/timeline.json" download><strong>timeline.json</strong></a> (about 8 MB, regenerated on every update).
+    The entries are also kept as Markdown files in the <a href="https://github.com/markramm/cascade-timeline-kb">public GitHub repository</a>.
+    Free to use and build on, with credit, under <a href="/about/license/">CC BY-SA 4.0</a>.
+  </p>
+</div>
+
 ## What's in this section
 
 The pages below document the editorial standards, sourcing, license, and contribution process behind the archive.
