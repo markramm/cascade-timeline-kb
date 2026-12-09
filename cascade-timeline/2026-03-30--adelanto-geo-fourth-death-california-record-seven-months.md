@@ -217,7 +217,7 @@ updates:
   cluster: ice-custody-deaths
 - date: '2026-12-01'
   date_kind: filing date
-  heading: GEO Group and the family of Ismael Ayala-Uribe file a notice of settlement in the wrongful-death suit
+  heading: Notice of settlement filed in the wrongful-death suit against GEO Group over Ismael Ayala-Uribe's death
   claims:
   - u6
   - u7
@@ -242,6 +242,6 @@ Between **September 22, 2025** and **March 30, 2026**, four ICE detainees died a
 
 A report published November 25, 2026 says experts who reviewed documents on the death of a man who showed alcohol-withdrawal symptoms after his detention at Adelanto concluded that his death might have been prevented had he received more timely care. The article says the internal ICE report shows a four-hour delay in care, and even then he was taken to the hospital in a custody vehicle rather than an emergency vehicle. It also says the Chronicle received documents from ICE through a public-records request. The article calls this the second known instance of ICE admitting medical care failings at Adelanto preceding a detained person's death under the second Trump administration.
 
-## Update (2026-12-01, filing date): GEO Group and the family of Ismael Ayala-Uribe file a notice of settlement in the wrongful-death suit
+## Update (2026-12-01, filing date): Notice of settlement filed in the wrongful-death suit against GEO Group over Ismael Ayala-Uribe's death
 
-A notice of settlement was filed on 12/01/26, by the court's stamp, in the wrongful-death suit over Ismael Ayala-Uribe's death at Adelanto (C.D. Cal., No. 8:25-cv-02893). The notice states that the parties "have reached a settlement resolving this Civil Action in its entirety." It adds that dismissal papers will be filed "within the next 35 days." The notice states no terms and no amount. The complaint named GEO Group and Wellpath, LLC as defendants.
+A notice of settlement, stamped filed 12/01/26, was entered in the wrongful-death suit over Ismael Ayala-Uribe's death at Adelanto (C.D. Cal., No. 8:25-cv-02893). The notice states that the parties "have reached a settlement resolving this Civil Action in its entirety." It adds that dismissal papers will be filed "within the next 35 days." The notice states no terms and no amount. The complaint named GEO Group and Wellpath, LLC as defendants.
