@@ -140,6 +140,133 @@ claims:
   id: u8
   outcome: verified
   checked: '2026-12-09'
+- type: date
+  value: December 4, 2026
+  span: December 4, 2026 Updated December 4, 2026
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: Medina and about 70 other men detained in River Correctional launched a hunger strike
+  span: In recent weeks, tensions have mounted among detainees like Medina who complained of their indefinite detention and wrongful asylum denials along with inhumane conditions inside the facility. On the Monday before Thanksgiving, Medina and about 70 other men detained in River Correctional launched a hunger strike. He is one of the lead organizers.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-09'
+- type: figure
+  value: about 70 other men
+  span: In recent weeks, tensions have mounted among detainees like Medina who complained of their indefinite detention and wrongful asylum denials along with inhumane conditions inside the facility. On the Monday before Thanksgiving, Medina and about 70 other men detained in River Correctional launched a hunger strike. He is one of the lead organizers.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: He is one of the lead organizers
+  span: In recent weeks, tensions have mounted among detainees like Medina who complained of their indefinite detention and wrongful asylum denials along with inhumane conditions inside the facility. On the Monday before Thanksgiving, Medina and about 70 other men detained in River Correctional launched a hunger strike. He is one of the lead organizers.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: Henry has no criminal record
+  span: Henry has no criminal record. He has all of the proper documentation required to stay in the country, including being married to a U.S. citizen. Since the first step toward citizenship is a green card, Jesabel had filed a petition to sponsor him so he could receive one. In response, the U.S. Citizenship and Immigration Services had issued him an official, credit-card sized photo ID card, a federal work permit that proved that he could work in the United States while he waited for a green card.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: being married to a U.S. citizen
+  span: Henry has no criminal record. He has all of the proper documentation required to stay in the country, including being married to a U.S. citizen. Since the first step toward citizenship is a green card, Jesabel had filed a petition to sponsor him so he could receive one. In response, the U.S. Citizenship and Immigration Services had issued him an official, credit-card sized photo ID card, a federal work permit that proved that he could work in the United States while he waited for a green card.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: a federal work permit
+  span: Henry has no criminal record. He has all of the proper documentation required to stay in the country, including being married to a U.S. citizen. Since the first step toward citizenship is a green card, Jesabel had filed a petition to sponsor him so he could receive one. In response, the U.S. Citizenship and Immigration Services had issued him an official, credit-card sized photo ID card, a federal work permit that proved that he could work in the United States while he waited for a green card.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: threatened to file criminal charges against Henry in Concordia Parish Court for his video
+  span: In response to the hunger strike, facility officials threatened to file criminal charges against Henry in Concordia Parish Court for his video reporting what was happening on the inside.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: Henry Medina was sent to Winn
+  span: Henry Medina was sent to Winn, about two hours northwest from Ferriday.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u17
+  outcome: verified
+  checked: '2026-12-09'
+- type: date
+  value: June 4
+  qualifier: pulled over in Mississippi
+  span: But on June 4, after working a job in California, he was pulled over in Mississippi, as he headed back to their home in Florida. He showed the officers his federal work permit, formally called an Employment Authorization Document, or EAD.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u18
+  outcome: verified
+  checked: '2026-12-09'
+- type: date
+  value: November 30
+  span: On November 30, ICE agents went into the strikers’ cells with fried chicken, while dressed in black masks and armed with pepper spray, Quigley said. River Correctional officers also separated just over a dozen of the strikers so they couldn’t communicate with one another, sending seven members of the select group to two different ICE facilities in Louisiana—Jackson Correctional and Winn Correctional in Winnfield. The strikers that remained at River Correctional, as well as the strikers placed in Jackson Correctional and Winn Correctional, were all placed in cells alone.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: ICE agents went into the strikers’ cells with fried chicken, while dressed in black masks and armed with pepper spray
+  span: On November 30, ICE agents went into the strikers’ cells with fried chicken, while dressed in black masks and armed with pepper spray, Quigley said. River Correctional officers also separated just over a dozen of the strikers so they couldn’t communicate with one another, sending seven members of the select group to two different ICE facilities in Louisiana—Jackson Correctional and Winn Correctional in Winnfield. The strikers that remained at River Correctional, as well as the strikers placed in Jackson Correctional and Winn Correctional, were all placed in cells alone.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u20
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: professor emeritus of law at Loyola University
+  span: Within Louisiana, detainees are also staging hunger strikes at Winn and Richwood, two of the five facilities within the state also operated by LaSalle Corrections, said Bill Quigley, professor emeritus of law at Loyola University, who has been working with immigrant advocates.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u21
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: detainees are also staging hunger strikes at Winn and Richwood
+  span: Within Louisiana, detainees are also staging hunger strikes at Winn and Richwood, two of the five facilities within the state also operated by LaSalle Corrections, said Bill Quigley, professor emeritus of law at Loyola University, who has been working with immigrant advocates.
+  url: https://thelensnola.org/2026/12/04/louisiana-ice-detention-hunger-strike/
+  read: fetched
+  source_kind: secondary
+  id: u22
+  outcome: verified
+  checked: '2026-12-09'
 tags:
 - detention
 - hunger-strike
@@ -183,6 +310,37 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: detention-expansion
+- date: '2026-12-04'
+  date_kind: publication date (The Lens, Dec. 4)
+  heading: The Lens names a lead organizer of the River Correctional strike; facility officials threatened charges over his video
+  claims:
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  event_date_claim: u9
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-expansion
+- date: '2026-11-30'
+  date_kind: event date as reported by The Lens (Dec. 4), attributed to Bill Quigley
+  heading: Advocate says masked ICE agents entered strikers' cells on Nov. 30
+  claims:
+  - u19
+  - u20
+  - u21
+  - u22
+  event_date_claim: u19
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-expansion
+approved_names: [Henry Medina, Jesabel Averhoff, Bill Quigley]
 ---
 
 The Guardian reports that immigrants detained in six facilities around the country have engaged in mass hunger strikes in the past week to protest prolonged detention and conditions, according to families and activists, with the actions likely to involve more than 200 people refusing food.
@@ -196,3 +354,13 @@ Related: [[2026-12-02--delaney-hall-detainees-launch-hunger-and-silence-strike-d
 The Lens reported on December 4, 2026 that River Correctional officers separated just over a dozen of the strikers so they couldn’t communicate with one another, sending seven of them to other ICE facilities in Louisiana, Jackson Correctional and Winn Correctional. Since the hunger strike started, detainees have described what they call an escalation of retaliation, and advocates say guards have restricted detainees’ water intake and denied them access to sunlight.
 
 ICE denied that any of its detainees were staging a hunger strike. "Any statement to the contrary is FALSE," a spokesperson told Telemundo. An ICE spokesperson told The Lens that "Being in detention is a choice."
+
+## Update (2026-12-04, publication date (The Lens, Dec. 4)): The Lens names a lead organizer of the River Correctional strike; facility officials threatened charges over his video
+
+The Lens reported on December 4, 2026 that on the Monday before Thanksgiving, Henry Medina and about 70 other men detained in River Correctional launched a hunger strike, and that he is one of the lead organizers. According to The Lens, Medina, a Cuban asylum seeker, has no criminal record and is married to a U.S. citizen, and U.S. Citizenship and Immigration Services had issued him a federal work permit; he was detained after a traffic stop in Mississippi on June 4.
+
+In response to the hunger strike, facility officials threatened to file criminal charges against Medina in Concordia Parish Court for his video reporting what was happening inside, The Lens reported. Medina was later sent to Winn Correctional.
+
+## Update (2026-11-30, event date as reported by The Lens (Dec. 4), attributed to Bill Quigley): Advocate says masked ICE agents entered strikers' cells on Nov. 30
+
+On November 30, ICE agents went into the strikers’ cells with fried chicken, while dressed in black masks and armed with pepper spray, Bill Quigley, professor emeritus of law at Loyola University, told The Lens. Quigley, who has been working with immigrant advocates, also said detainees were staging hunger strikes at Winn and Richwood.
