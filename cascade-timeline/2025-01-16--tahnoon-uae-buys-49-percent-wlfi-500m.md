@@ -5,14 +5,11 @@ previous_ids:
 - 2025-01-17--tahnoon-axis-wlfi-500m-phase-4-anchor
 - 2025-01-17--tahnoon-uae-buys-49-percent-wlfi-500m
 date: '2025-01-16'
-title: Tahnoon bin Zayed (UAE National Security Advisor) Lieutenants Buy 49% of Trump-Family World Liberty Financial for $500M — Days Before Inauguration; $187M to Trump Family, $31M to Witkoff Family
+title: Aryam Investment 1, backed by Sheikh Tahnoon per the Wall Street Journal, signs to buy 49% of World Liberty Financial for $500 million
 importance: 10
 actors:
 - Sheikh Tahnoon bin Zayed Al Nahyan
-- Donald Trump
-- Donald Trump Jr.
 - Eric Trump
-- Barron Trump
 - Alex Witkoff
 - Zach Witkoff
 - Steve Witkoff
@@ -21,9 +18,6 @@ actors:
 - World Liberty Financial
 - G42
 - Aryam Investment 1
-- Peng Xiao
-- Martin Edelman
-- Fiacc Larkin
 - MGX
 - United Arab Emirates
 - Ro Khanna
@@ -32,239 +26,326 @@ tags:
 - wlfi
 - usd1-stablecoin
 - tahnoon-bin-zayed
-- uae-national-security-advisor
-- pre-inauguration-payment
 - trump-family-crypto
 - witkoff-family-crypto
 - g42-ai-chips
-- 500-thousand-chips-annually
-- policy-for-payment
-- emoluments
 - aryam-investment-1
 - mgx
-- delaware-shell
-- adgm
 sources:
-- title: UAE-linked firm bought major stake in Trump family crypto company
+- title: Unveiling the Backers of WLFI (Foresight News and PANews translation of the Wall Street Journal report)
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  outlet: PANews (WSJ-sourced secondary)
+  date: '2026-02-03'
+  tier: 2
+- title: UAE-linked firm bought major stake in Trump family crypto company, Wall Street Journal reports
   url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
   outlet: CNN
-  date: '2026-02-01'
-  tier: 1
-- title: UAE 'Spy Sheikh' bought stake in Trump crypto company
-  url: https://www.cnbc.com/2026/02/01/spy-sheikh-stake-trump-crypto.html
-  outlet: CNBC
-  date: '2026-02-01'
-  tier: 1
-- title: Trump family crypto deal with UAE investors renews conflict questions
-  url: https://www.washingtonpost.com/politics/2026/02/01/trump-uae-crypto-world-liberty-financial/
-  outlet: Washington Post
-  date: '2026-02-01'
+  date: '2026-02-02'
   tier: 1
 - title: How a 'spy sheikh' bought 49% of the Trump family's flagship crypto company
   url: https://fortune.com/2026/02/02/world-liberty-financial-spy-sheikh-500-million-trump-family-conflicts-of-interest/
   outlet: Fortune
   date: '2026-02-02'
   tier: 1
-- title: Trump linked crypto venture World Liberty sold 49% stake to UAE state affiliated firm
-  url: https://www.ledgerinsights.com/trump-linked-crypto-venture-world-liberty-sold-49-stake-to-uae-state-affiliated-firm/
-  outlet: Ledger Insights
-  date: 2026-02
+- title: Inside The $187M Deal Between The Trump Family And The UAE's 'Spy Sheikh'
+  url: https://finance.yahoo.com/news/inside-187m-deal-between-trump-003116654.html
+  outlet: Yahoo Finance (Benzinga)
+  date: '2026-02'
   tier: 2
 - title: House probe targets World Liberty Financial after report of $500 Million UAE stake
   url: https://www.coindesk.com/policy/2026/02/05/house-probe-targets-wlfi-after-report-of-usd500-million-uae-stake
   outlet: CoinDesk
   date: '2026-02-05'
   tier: 1
-- title: White House faces questions over UAE royal's investment in Trump family's crypto firm
-  url: https://abcnews.com/Politics/white-house-faces-questions-uae-royals-investment-trump/story?id=129774262
-  outlet: ABC News
-  date: 2026-02
-  tier: 1
-- title: 'Unveiling the Backers of WLFI: The UAE Secretly Invested $500 Million, Opening the Door to AI for the Trump Administration'
-  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
-  outlet: PANews (WSJ-sourced secondary)
-  date: 2026-02
-  tier: 2
-- title: 'WSJ: $500 Million Investment in WLFI Reveals ''Spy Chief'' and Trump Family''s Money-for-Power Deal'
-  url: https://en.theblockbeats.news/news/61139
-  outlet: BlockBeats (WSJ-sourced secondary)
-  date: 2026-02
-  tier: 2
-- title: Inside The $187M Deal Between The Trump Family And The UAE's 'Spy Sheikh'
-  url: https://finance.yahoo.com/news/inside-187m-deal-between-trump-003116654.html
-  outlet: Yahoo Finance
-  date: 2026-02
-  tier: 2
-- title: The UAE investment fund which acquired 49% of WLFI profited
-  url: https://laraontheblock.com/the-uae-investment-fund-which-acquired-49-of-wlfi-profited/
-  outlet: Lara on the Block
-  date: '2026'
-  tier: 2
-- title: MGX Fund Management Limited — ADGM Public Register
-  url: https://www.adgm.com/public-registers/fsra/firms/financial-firms/mgx-fund-management-limited-240067
-  outlet: Abu Dhabi Global Market FSRA
-  date: '2026'
-  tier: 1
-- title: Ranking Member Ro Khanna Presses World Liberty Financial for Information on Trump Family Crypto Corruption (letter to Zach Witkoff, Feb. 4, 2026)
+- title: Letter from Ranking Member Ro Khanna to Zach Witkoff, World Liberty Financial (Feb. 4, 2026)
   url: https://democrats-selectcommitteeontheccp.house.gov/sites/evo-subsites/democrats-selectcommitteeontheccp.house.gov/files/evo-media-document/2-4-26-scc-letter-to-wlf.pdf
   outlet: House Select Committee on the Strategic Competition Between the U.S. and the CCP (Democrats)
   date: '2026-02-04'
   tier: 1
-- title: SEC EDGAR full-text search — 'Aryam' and 'Aryam Investment', verified zero hits
-  url: https://efts.sec.gov/LATEST/search-index?q=%22Aryam+Investment%22
-  outlet: SEC EDGAR full-text search
-  date: '2026-08-31'
-  tier: 1
+- title: Trump Crypto Corruption Intensifies as Abu Dhabi Firm Invests $2 Billion
+  url: https://www.rollingstone.com/politics/politics-news/trump-crypto-corruption-abu-dhabi-deal-1235329793/
+  outlet: Rolling Stone
+  date: '2025-05-01'
+  tier: 2
 status: confirmed
 capture_lanes:
 - Emoluments
 - Foreign State Payments to Trump Family
 - Crypto-Infrastructure Capture
-- Pre-Inauguration Payment Architecture
+event_date_claim: c1
+date_kind: "signing date; the deal was first reported by the Wall Street Journal on Sunday, Feb. 1, 2026"
 coverage:
   - url: https://theramm.transparencycascade.org/p/what-washington-wont-say-about-the
     title: "What Washington Won't Say About the Emirates and Sudan"
-date_kind: signing date; the deal was reported on January 31 and February 1, 2026
+claims:
+- id: c1
+  type: date
+  value: "January 16, 2025"
+  qualifier: "signed"
+  span: "Weeks later, on January 16, 2025, Aryam's representatives signed the $500 million deal with Trump and Witkoff's World Liberty Financial."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c2
+  type: figure
+  value: "$500 million"
+  qualifier: "acquire a 49% stake"
+  span: "an aide to a member of the Abu Dhabi royal family secretly signed an agreement with the Trump family to acquire a 49% stake in their cryptocurrency startup for $500 million."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: figure
+  value: "49%"
+  qualifier: "acquire a 49% stake"
+  span: "an aide to a member of the Abu Dhabi royal family secretly signed an agreement with the Trump family to acquire a 49% stake in their cryptocurrency startup for $500 million."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: figure
+  value: "$250 million"
+  qualifier: "initial"
+  span: "Documents show that of the initial $250 million payment from Aryam Investment 1, a company backed by Tahnoon, $187 million was directly transferred to DT Marks DEFI LLC and DT Marks SC LLC, entities owned by the Trump family."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: figure
+  value: "$187 million"
+  qualifier: "directly transferred"
+  span: "Documents show that of the initial $250 million payment from Aryam Investment 1, a company backed by Tahnoon, $187 million was directly transferred to DT Marks DEFI LLC and DT Marks SC LLC, entities owned by the Trump family."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: figure
+  value: "$31 million"
+  qualifier: "at least"
+  span: "paid up front, with $187 million going to Trump family entities and at least $31 million going to Witkoff family entities."
+  url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: figure
+  value: "$31 million"
+  qualifier: "another"
+  span: "In addition to the funds flowing to Witkoff family entities, another $31 million was transferred to entities associated with co-founders Zak Folkman and Chase Herro."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c8
+  type: date
+  value: "July 15, 2025"
+  qualifier: "has not yet determined"
+  span: "The Wall Street Journal has not yet determined the specific allocation of the remaining $250 million investment that Aryam is due to pay by July 15, 2025."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c10
+  type: attribution
+  value: "Sheikh Tahnoon bin Zayed Al Nahyan"
+  qualifier: "Sources familiar with the matter"
+  span: "Sources familiar with the matter say the investment is backed by Sheikh Tahnoon bin Zayed Al Nahyan, an Abu Dhabi royal who has been lobbying the United States for access to tightly controlled artificial intelligence chips."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c11
+  type: attribution
+  value: "national security adviser"
+  qualifier: "national security adviser"
+  span: "the buyers — lieutenants of Sheikh Tahnoon bin Zayed Al Nahyan, a United Arab Emirates royal, the country’s national security adviser and manager of its largest wealth fund"
+  url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
+  read: fetched
+  source_kind: secondary
+- id: c12
+  type: attribution
+  value: "Eric Trump"
+  qualifier: "signed by"
+  span: "The deal, signed by the president’s son Eric Trump, gave the Emirati-backed firm a 49% stake in World Liberty Financial"
+  url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
+  read: fetched
+  source_kind: secondary
+- id: c13
+  type: attribution
+  value: "Aryam Investment 1"
+  qualifier: "registered"
+  span: "About a week after Witkoff's trip, two entities were registered in Delaware and Abu Dhabi within two days of each other. No ownership information was disclosed, and the two companies shared the same name: Aryam Investment 1."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c14
+  type: attribution
+  value: "G42"
+  qualifier: "managed by"
+  span: "According to company records reviewed by The Wall Street Journal, the Delaware-based Aryam is managed by executives from Tahnoon’s G42; the Abu Dhabi entity shares an office address in the UAE with several other companies within the Emirates’ business empire."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c16
+  type: figure
+  value: "two seats"
+  qualifier: "five-member"
+  span: "Documents show the deal secured two seats on World Liberty Financial's five-member board of directors."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c17
+  type: quote
+  value: "didn’t give it the rights to future WLFI token sales"
+  qualifier: "Is it accurate"
+  span: "Is it accurate that “Aryam’s investment . . . didn’t give it the rights to future WLFI token sales, leaving the Tahnoon-backed entity out of what was then the company’s only source of revenue,” and if so"
+  url: https://democrats-selectcommitteeontheccp.house.gov/sites/evo-subsites/democrats-selectcommitteeontheccp.house.gov/files/evo-media-document/2-4-26-scc-letter-to-wlf.pdf
+  read: fetched
+  source_kind: primary
+- id: c19
+  type: figure
+  value: "500,000"
+  qualifier: "pledged"
+  span: "Two months after their March meeting, the Trump administration pledged to provide the Gulf nation with approximately 500,000 state-of-the-art AI chips annually—enough to build one of the world's largest AI data center clusters."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c20
+  type: attribution
+  value: "about one-fifth"
+  qualifier: "previously reported"
+  span: "The Wall Street Journal previously reported that the framework agreement stipulated that about one-fifth of these chips would go to G42."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c21
+  type: quote
+  value: "Any claim that this deal had anything to do with the Administration’s actions on chips is 100% false"
+  qualifier: "100% false"
+  span: "“Any claim that this deal had anything to do with the Administration’s actions on chips is 100% false,” Wachsman said in a statement to CNN."
+  url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
+  read: fetched
+  source_kind: secondary
+- id: c22
+  type: quote
+  value: "Neither President Trump nor Steve Witkoff had any involvement whatsoever in this transaction"
+  qualifier: "Wachsman"
+  span: "“Neither President Trump nor Steve Witkoff had any involvement whatsoever in this transaction and have had no involvement in World Liberty Financial since taking office,” the spokesperson, David Wachsman, told CNN in a statement."
+  url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
+  read: fetched
+  source_kind: secondary
+- id: c23
+  type: quote
+  value: "There are no conflicts of interest"
+  qualifier: "White House spokesperson Anna Kelly"
+  span: "President Trump’s assets are in a trust managed by his children. There are no conflicts of interest,” White House spokesperson Anna Kelly said in a statement Sunday."
+  url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
+  read: fetched
+  source_kind: secondary
+- id: c24
+  type: quote
+  value: "This investment was not discussed with President Trump at any stage of due diligence or at any subsequent stage"
+  qualifier: "the person said"
+  span: "\"This investment was not discussed with President Trump at any stage of due diligence or at any subsequent stage,\" the person said, adding that Tahnoon is a \"significant investor\" in the cryptocurrency business."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c25
+  type: quote
+  value: "Corruption, plain and simple"
+  qualifier: "wrote"
+  span: "“Corruption, plain and simple,” the Massachusetts Democrat wrote."
+  url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
+  read: fetched
+  source_kind: secondary
+- id: c26
+  type: date
+  value: "March 1, 2026"
+  qualifier: "no later than"
+  span: "and communications by no later than March 1, 2026."
+  url: https://democrats-selectcommitteeontheccp.house.gov/sites/evo-subsites/democrats-selectcommitteeontheccp.house.gov/files/evo-media-document/2-4-26-scc-letter-to-wlf.pdf
+  read: fetched
+  source_kind: primary
+- id: c27
+  type: quote
+  value: "how the second half of Aryam’s investment, which was due by July 15, 2025, may have been distributed"
+  qualifier: "unable to determine"
+  span: "The Wall Street Journal was unable to determine “how the second half of Aryam’s investment, which was due by July 15, 2025, may have been distributed.”"
+  url: https://democrats-selectcommitteeontheccp.house.gov/sites/evo-subsites/democrats-selectcommitteeontheccp.house.gov/files/evo-media-document/2-4-26-scc-letter-to-wlf.pdf
+  read: fetched
+  source_kind: primary
+- id: c28
+  type: figure
+  value: "$2 billion"
+  qualifier: "will be the vehicle"
+  span: "At a crypto conference in the United Arab Emirates, Eric Trump and Zach Witkoff announced that the Trump family’s stablecoin — World Liberty Financial’s USD1 — will be the vehicle for the state-backed Emirati investment firm MGX to invest $2 billion into Binance, the world’s largest crypto exchange."
+  url: https://www.rollingstone.com/politics/politics-news/trump-crypto-corruption-abu-dhabi-deal-1235329793/
+  read: fetched
+  source_kind: secondary
+- id: c29
+  type: attribution
+  value: "confirmed the investment"
+  qualifier: "a World Liberty spokesperson confirmed the investment to CNN"
+  span: "A spokesperson for World Liberty Financial confirmed the investment to CNN on Sunday, stressing that neither Trump nor Witkoff was involved in the transaction."
+  url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
+  read: fetched
+  source_kind: secondary
+- id: c30
+  type: figure
+  value: "75% last year to 38%"
+  qualifier: "decreased"
+  span: "Information disclosed on World Liberty Financial's official website shows that the Trump family's stake has decreased from 75% last year to 38%, indicating that an external party has purchased shares, but the company has never disclosed the identity of the buyer."
+  url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
+  read: fetched
+  source_kind: secondary
+- id: c33
+  type: quote
+  value: "Just four days before"
+  qualifier: "signed"
+  span: "Just four days before President Donald Trump took office in January 2025, two lieutenants to a member of the Abu Dhabi royal family signed a contract to funnel $500 million into a Trump family crypto company."
+  url: https://fortune.com/2026/02/02/world-liberty-financial-spy-sheikh-500-million-trump-family-conflicts-of-interest/
+  read: fetched
+  source_kind: secondary
 ---
+The Wall Street Journal reported that Aryam Investment 1 signed an agreement with World Liberty Financial on January 16, 2025. Per the Journal, the agreement was to buy 49% of World Liberty for $500 million. The Journal reported that sources familiar with the matter say Sheikh Tahnoon bin Zayed Al Nahyan backs the investment. CNN, citing the Journal, describes Tahnoon as a United Arab Emirates royal and the country's national security adviser. CNN reported that Eric Trump signed the deal. A World Liberty spokesperson confirmed the investment to CNN.
 
-Days before Donald Trump's January 20, 2025 inauguration, entities controlled by **Sheikh Tahnoon bin Zayed Al Nahyan** — the United Arab Emirates' **National Security Advisor, manager of the UAE's largest sovereign wealth fund, and chairman of G42 (the Emirati AI firm)** — agreed to purchase **49% of World Liberty Financial (WLFI)** for **$500 million**. Half of it, $250 million, was paid at signing; the other $250 million was due by July 15, 2025. Of the first $250 million, **$187 million went to Trump family entities** and **at least $31 million went to Witkoff family entities**. The transaction became public only on February 1, 2026, approximately one year after it was executed, via reporting from the Wall Street Journal followed by CNN, CNBC, Washington Post, Fortune, and other outlets.
+## What the reporting says was paid
 
-**Months after the $250M first payment, the U.S. agreed to give the UAE access to 500,000 of America's most advanced AI chips per year.** The agreement called for **one-fifth of those chips to go to Tahnoon's own AI company, G42**.
+According to the Journal, the buyer paid $250 million at signing. The Journal reported that $187 million of the $250 million went to DT Marks DEFI LLC and DT Marks SC LLC, which it describes as Trump family entities. CNN, citing the Journal, reported at least $31 million going to Witkoff family entities. The Journal reported another $31 million going to entities associated with co-founders Zak Folkman and Chase Herro. The Journal reported that the remaining $250 million was due by July 15, 2025. The Journal said it had not determined how that second half was allocated. In his letter to World Liberty, Rep. Ro Khanna quoted the Journal as unable to determine "how the second half of Aryam's investment, which was due by July 15, 2025, may have been distributed." The letter asks World Liberty to describe that distribution, with a response due March 1, 2026.
 
-## Transaction Structure
+## The buyer, as the Journal describes it
 
-- **Buyer vehicle**: **Aryam Investment 1** — two separately-incorporated entities of the same name, registered on consecutive days in **early December 2024** (weeks before the WLFI signing) with no disclosed ownership:
-  - **Delaware entity** (U.S.), managed by an executive of G42 (Tahnoon's AI company)
-  - **Abu Dhabi entity**, sharing an office address with other companies in Tahnoon's business empire
-- **Seller**: World Liberty Financial (Trump family + Witkoff family + Chase Herro + Zachary Folkman)
-- **Stake acquired**: 49% of WLFI; **two of five board seats**, filled by senior G42 executives
-- **Price**: $500 million total — **$250M paid upfront**; **$250M due by July 15, 2025** (WSJ could not determine allocation of the second tranche at time of publication)
-- **Signing date**: January 16, 2025 (days before the January 20, 2025 inauguration)
-- **First-tranche allocation ($250M)**:
-  - **$187 million** to Trump family entities **DT Marks DEFI LLC** and **DT Marks SC LLC**
-  - **$31 million** to entities tied to the **Witkoff family**
-  - **$31 million** to entities tied to co-founders **Zak Folkman** and **Chase Herro**
-  - **~$1 million** not publicly accounted for in first-tranche reporting
-- **Second-tranche allocation ($250M, tranche due date July 15, 2025)**: **remains undetermined as of 2026-08-31**. WSJ's original reporting (Jan. 31, 2026) stated it could not determine the allocation. As of this pass, no subsequent reporting, court filing, or congressional exhibit has published it either — see "Second-Tranche Status" below for what was checked.
-- **Public disclosure**: February 1, 2026 (via Wall Street Journal), approximately one year after signing
+The Journal reported that two entities named Aryam Investment 1 were registered in Delaware and Abu Dhabi within two days of each other. The Journal reported that the Delaware entity is managed by G42 executives. It reported that the Abu Dhabi entity shares an office address with other companies in the Emirates' business empire. The Journal reported that the deal secured two board seats at World Liberty. 
 
-## The Aryam Investment 1 Corporate Vehicles
+The Journal's reporting, as quoted in the Khanna letter, says Aryam's investment "didn't give it the rights to future WLFI token sales." World Liberty's website, per the Journal, shows the Trump family's stake decreasing from 75% last year to 38%.
 
-**Two entities with the same name, registered within days of each other in early December 2024**, executed the transaction. Neither published ownership information at registration. Records reviewed by the Wall Street Journal identified a G42 executive as manager of the Delaware entity; the Abu Dhabi entity shares an office address with several other Tahnoon-controlled firms. The Delaware/Abu Dhabi parallel structure — same name, different jurisdictions, both opaque — is consistent with a shell-architecture designed to provide U.S.-counterparty registration for documentation purposes while keeping substantive ownership offshore.
+## Connections that others draw, and denials
 
-**G42 executives named in connection with the transaction and WLFI operational governance**:
+The Journal reported that the Trump administration pledged about 500,000 AI chips a year to the UAE. It previously reported that about one-fifth of them would go to G42. The Journal reported the pledge came two months after a March meeting. A World Liberty spokesperson, David Wachsman, told CNN: "Any claim that this deal had anything to do with the Administration's actions on chips is 100% false." He also said: "Neither President Trump nor Steve Witkoff had any involvement whatsoever in this transaction." White House spokesperson Anna Kelly said: "There are no conflicts of interest." A person familiar with Tahnoon's investment told the Journal: "This investment was not discussed with President Trump at any stage of due diligence or at any subsequent stage." Sen. Elizabeth Warren wrote: "Corruption, plain and simple."
 
-- **Peng Xiao** — CEO of G42 (born in China, U.S. citizen turned Emirati); appointed to WLFI's board of directors via the Aryam transaction
-- **Martin Edelman** — General Counsel / Chief Legal Officer of G42 and a key advisor to Tahnoon; appointed to WLFI's board of directors via the Aryam transaction
-- **Fiacc Larkin** — Head of Crypto & Blockchain at G42; joined WLFI in January 2025 as **Chief Strategy Advisor** — providing operational integration between G42 and WLFI beyond the board-level stake
+## What this entry does not say
 
-The **MGX connection** operates in parallel rather than through Aryam directly: Tahnoon chairs **MGX** (Abu Dhabi's flagship AI-and-technology investment firm, registered in the Abu Dhabi Global Market with MGX Fund Management Limited as its FSRA-regulated arm), which invested $2 billion in Binance, paid in WLFI's USD1 stablecoin ([[2025-05-01--abu-dhabi-mgx-2billion-binance-investment-paid-in-wlfi-usd1]]). That money went to Binance, not to World Liberty. MGX is publicly registered at ADGM; Aryam Investment 1 is not registered with the ADGM or UAE Securities and Commodities Authority. The shell-vehicle (Aryam) and the state-affiliated fund (MGX) are structurally distinct but operate under the same ultimate principal.
+MGX is a separate firm from Aryam. MGX's $2 billion investment went to Binance, paid in USD1, not to World Liberty; it is covered in [[2025-05-01--abu-dhabi-mgx-2billion-binance-investment-paid-in-wlfi-usd1]]. No document read says whether the second half of the payment was made or to whom it went.
 
-**Relationship to ADIA/Mubadala**: Tahnoon chairs the Abu Dhabi Investment Authority (ADIA) — the UAE's $1T+ sovereign wealth fund — and MGX is formally a joint venture of Mubadala Investment Company and G42. There is no public documentation that ADIA or Mubadala capital funded the Aryam $500M; the WSJ reporting treats Aryam as a Tahnoon-personal-vehicle structure rather than a sovereign-fund deployment. The distinction is legally important (sovereign-fund capital would trigger CFIUS review; personal-royal capital did not) but economically thin (Tahnoon's personal and institutional balance sheets are not cleanly separated in UAE governance architecture).
+## Revision history, 2026-12-09
 
-**Regulatory filings identified**: No SEC Form D filing has been located for the Aryam-WLFI $500M offering; the transaction likely qualifies for a Regulation S exemption (offshore purchaser, no general solicitation) under which no Form D is required. No CFTC or FinCEN public filings on the transaction have been identified. The absence of U.S. regulatory disclosure — combined with the one-year gap between the January 2025 signing and February 2026 public reporting — is itself the structural feature: a $500M transfer from a foreign-state-security principal to the president-elect's family crypto vehicle executed with no mandatory U.S.-government disclosure touchpoint.
+- This entry was rewritten to state what the documents show. Each figure, date and quotation is bound to a fetched span, and each characterization is attributed to the person or outlet that made it.
+- The Wall Street Journal original is paywalled. The figures are bound to a translation of it, to CNN, and to a congressional letter that quotes it.
+- Removed because no source read for this rewrite supports it: who chairs which Abu Dhabi fund and company; the statement that Aryam is unregistered with Abu Dhabi's financial centre and securities regulator; the Regulation S and Form D inference; the CFIUS commentary; the Trump-family gain figure attributed to a 2025 magazine analysis; the Witkoff holding from a disclosure; a second congressional letter to a U.S. attorney; later Senate letters on chip exports; the statements that no agency acted and that no reply to the congressional deadline was found; the small unaccounted remainder of the payment at signing, which was our arithmetic; the family titles and the stablecoin reserve description.
+- Removed as our voice: the phrases calling the chip sequence the clearest documented quid-pro-quo and the clearest emoluments violation, the shell-architecture phrase, the structural-feature phrase, the policy-follows-payment framing, and the new-template analysis.
+- Removed pending Mark's release of names: the individual G42 officers the Journal names as signatories, board appointees and strategy advisor, and a G42 general counsel the earlier version also named.
+- Changed: Aryam's registration is no longer dated to early December. The Journal places it about a week after Witkoff's early-December trip.
+- Kept from the corrections below: the buyer is Aryam Investment 1, not MGX; the payment at signing was $250 million, with $250 million due by July 15, 2025; the signing date is January 16, 2025; and the earlier Phase 4 anchor entry is merged here.
 
-## About Tahnoon bin Zayed Al Nahyan
+## Correction (2026-11-16)
 
-Sheikh Tahnoon is the **brother of UAE President Mohammed bin Zayed Al Nahyan** and holds the three most consequential roles in UAE state-finance-security architecture simultaneously:
+An earlier version of this entry gave the wrong timing of the payment. The buyer paid half at signing. It also misplaced the MGX investment in Binance by month and left open whether it went to World Liberty. It went into Binance and was paid in USD1.
 
-1. **National Security Advisor** of the UAE
-2. **Chairman of the Abu Dhabi Investment Authority (ADIA)** — the UAE's primary sovereign wealth fund and one of the largest in the world
-3. **Chairman of G42** — the UAE's flagship AI and high-technology firm
+This entry also merges the earlier Phase 4 anchor entry on the same event, whose old id redirects here. MGX is a separate firm from the buyer, Aryam Investment 1.
 
-The combined roles give Tahnoon operational control over UAE state finance, UAE national security policy, and UAE AI industrial strategy. The CNBC and Fortune headlines refer to him as the "Spy Sheikh" due to his security-and-intelligence portfolio. There is no U.S. analogue for a single individual holding all three functions.
+## Correction (2026-11-16)
 
-## The WLFI Structure
-
-World Liberty Financial was founded in 2024 by:
-
-- **Zachary Folkman**
-- **Chase Herro**
-- **Alex Witkoff** (Steve Witkoff's son — see [[witkoff-steve]])
-- **Zach Witkoff** (another Witkoff son)
-- **Donald Trump Jr., Eric Trump, Barron Trump** (with Donald Trump as "Chief Crypto Advocate")
-
-The Trump family titles:
-
-- **Donald Trump**: Chief Crypto Advocate
-- **Donald Trump Jr.**: Web3 Ambassador
-- **Eric Trump**: Web3 Ambassador
-- **Barron Trump** (19): DeFi Visionary
-
-## The USD1 Stablecoin
-
-WLFI launched the **USD1 stablecoin** in March 2025 — two months after the Aryam signing. USD1 is pegged to the U.S. dollar and backed by short-term U.S. government treasuries, dollar deposits, and cash equivalents. The launch created a Trump-family-branded stablecoin in the same market segment as Tether, Circle (USDC), and Paxos — but with the structural feature that its governance, minting authority, and reserve arrangements are controlled by the Trump family and its now-49%-UAE-state-affiliated partners.
-
-## The 500,000 AI Chip Agreement
-
-**Months after Tahnoon's $500M WLFI stake**, the U.S. government agreed to provide the UAE with access to **500,000 of America's most advanced AI chips per year**. The agreement specified that **approximately 20% (100,000 chips annually) would go to G42** — Tahnoon's own AI company.
-
-For context:
-- Advanced AI chips (Nvidia H100, H200, B100, B200 class) have been subject to U.S. export controls since 2022 due to national-security concerns about Chinese and other hostile-state access
-- 500,000 chips annually represents a substantial fraction of global frontier-AI compute capacity
-- G42 has documented past ties to Chinese AI firms (including Huawei) that U.S. intelligence has raised concerns about
-
-The sequence — **UAE royal pays Trump family $187M via WLFI stake → months later U.S. gives UAE 500,000 advanced AI chips annually, with 20% going to the royal's own AI firm** — is the clearest single documented quid-pro-quo pattern in the Trump 2 administration. The temporal sequence and dollar alignment are structural; the causal inference remains contested by the White House.
-
-## The Trump Family Profit Trajectory
-
-Per The New Yorker's August 2025 analysis, **the Trump family had gained $412.5 million from WLFI as of that date** — a figure that presumably incorporates the $187M Tahnoon tranche and additional realized gains from token sales and operational revenue. The Trump family's WLFI profits alone are larger than the entire Kushner $2 billion Saudi Affinity Partners commitment would yield in management fees over its full five-year commitment period (projected at $137 million).
-
-## Structural Conflict Significance
-
-The WLFI-Tahnoon-G42 sequence establishes a new template for **foreign-state-to-presidential-family financial flow**:
-
-1. **Timing is pre-inauguration** — the payment arrives before the formal official-status conflict could exist, removing the "made while in office" argument
-2. **Counterparty is crypto** — not direct cash, not real estate, not traditional investment; the crypto structure provides operational obscurity on the Trump-family side
-3. **Counterparty family chains** — the Witkoff sons are both WLFI principals AND Steve Witkoff-family members; the payment flows to Trump family AND Witkoff family simultaneously, before Steve Witkoff becomes peace envoy negotiating with Tahnoon's UAE
-4. **Policy output follows payment** — the 500,000-AI-chip agreement with G42 carve-out is the explicit follow-on U.S.-government action that rewards the payer
-5. **Congressional oversight triggered but structurally limited** — the February 2026 House Democratic probe has no subpoena authority in the minority; the structural conflict is documented but not actionable by current oversight tools
-
-## The Witkoff Cross-Reference
-
-Steve Witkoff's ProPublica disclosure (see [[witkoff-steve]]) documents **World Liberty Financial held within Witkoff Holdings LLC** — confirming that the Peace Envoy's personal financial holding includes a direct position in the entity that received $500M from the UAE National Security Advisor, whose brother Witkoff now negotiates with as part of his Middle East portfolio. The disclosed-but-unquantified position has been subject to no recusal requirement because Witkoff has been classified as a "volunteer" rather than a full government official.
-
-## Congressional Oversight Response
-
-- **February 4, 2026**: Rep. Ro Khanna (Ranking Member, House Select Committee on the Strategic Competition Between the United States and the CCP) sends a document-and-information demand letter to WLFI co-founder Zach Witkoff, and a separate letter to Benjamin Wallace, U.S. Attorney for the District of Delaware, flagging that Aryam Investment 1's Delaware entity is domiciled in his district. The letter to WLFI directly quotes the same WSJ line this entry cites — "the Wall Street Journal was unable to determine 'how the second half of Aryam's investment, which was due by July 15, 2025, may have been distributed'" — and demands WLFI "describe how the second half of Aryam Investment 1's investment was distributed, including by specifying the recipients of any funds ... and the corresponding dates," with a response deadline of **March 1, 2026**. This is a **primary-source demand letter, not an exhibit containing the answer** — it independently corroborates the $187M/$31M first-tranche figures already in this entry but does not resolve the second-tranche question. (Source: Select Committee press release + letter PDF, fetched 2026-08-31.)
-- **February 5, 2026**: House Democrats launch formal investigation into WLFI / $500M UAE stake (see [[2026-02-19--house-democrats-probe-world-liberty-financial-uae-bank]])
-- **February 19, 2026**: Investigation expanded to include WLFI's UAE bank charter pursuit
-- **February–March 2026**: Various Democratic letters and probes; Republican senators have not joined
-- **No public WLFI response to the March 1, 2026 Khanna letter deadline was located** as of 2026-08-31 — checked via the Select Committee's own press-release archive, which shows no follow-up release characterizing a response. This is an absence in the searched record, not a confirmed non-response; the Committee may hold non-public correspondence.
-- **August 5 and July 10, 2026**: Sen. Elizabeth Warren separately presses Commerce Secretary Howard Lutnick over eased UAE AI-chip export controls following the WLFI investment (CNBC, per evidence-search news-tier hit; distinct line of inquiry from the tranche-allocation question — focused on export-control policy linkage, not fund distribution)
-- **No Senate Banking Committee** action on WLFI as of April 2026
-- **No SEC enforcement** action on WLFI disclosure adequacy as of April 2026
-- **No DOJ emoluments** investigation publicly documented
-
-## Significance
-
-This transaction is the **clearest emoluments-clause violation in modern U.S. presidential history**, measured by dollar size, direct foreign-state counterparty, and subsequent U.S.-government action aligned with the payer's interests. It sits at the intersection of three investigations documented in this timeline:
-
-1. **Investigation 4 (Witkoff/Gulf-State Envoy)** — Witkoff family received $31M directly; Steve Witkoff's own portfolio holds WLFI
-2. **Investigation 2 (Palantir Federal Capture)** — the 500,000-AI-chip agreement to UAE/G42 is structurally adjacent to the broader federal AI procurement architecture
-3. **The Trump-family-business-during-administration pattern** — the $412.5M Trump-family WLFI profit dwarfs most other first-term or second-term Trump-family financial events
-
-See [[trump-2-personnel-pipelines]] for the Pipeline 2 context — Witkoff and the Trump sons are all within the Trump-family-personal-loyalty pipeline, and this transaction is the clearest single documentation of how that pipeline operationalizes financial flow.
-
-## Research Gaps
-
-- [x] **RESOLVED (April 2026)**: The corporate vehicle is **Aryam Investment 1**, with two twin entities in Delaware and Abu Dhabi registered in early December 2024, managed by G42 executives (Peng Xiao, Martin Edelman, Fiacc Larkin). Not registered with ADGM or UAE SCA. Operates in parallel to, not through, MGX or ADIA.
-- [x] **PARTIALLY RESOLVED (April 2026)**: First-tranche allocation — $187M Trump + $31M Witkoff + $31M Folkman/Herro + ~$1M unaccounted (all from first $250M tranche). Second $250M tranche allocation **remains undetermined** per WSJ reporting.
-- [ ] **CHECKED, STILL OPEN (2026-08-31)**: Full allocation of the second $250M tranche (tranche due date July 15, 2025) — to which WLFI entities and principals did it flow? Checked: SEC EDGAR full-text search (`efts.sec.gov`, company-identifying UA) for "Aryam" and "Aryam Investment" — **verified zero hits**, both queries; House Select Committee on the CCP's Feb. 4, 2026 demand letter to WLFI (primary source, retrieved directly) — asks the identical question, does not answer it, and no public WLFI response was located as of this pass; CourtListener federal-docket search on "World Liberty Financial" — one WLFI-named docket found (*Sun v. World Liberty Financial LLC*, N.D. Cal. 3:26-cv-03360, filed Apr. 21, 2026) but its cause is 28 U.S.C. § 1332 diversity breach-of-contract, unrelated to Aryam or the tranche on inspection of the docket text — ruled out, not adjacency-cited; general-web search tier (evidence-search `web`, local SearXNG) was **rate-limited fleet-wide across every retry this session** (`RateLimited`, 79-80/84 engines responsive but the handful covering news aggregators throttled) — a tooling-limited negative, not a content-exhausted one; WebSearch tool returned a session-budget exhaustion error before any query executed. **Remains genuinely undetermined in the public record as of 2026-08-31** — this is not adjacency-constructed, it is what the primary sources available this pass show.
-- [ ] **CHECKED, STILL OPEN (2026-08-31)**: On-chain forensic tracing of Aryam-to-WLFI token-distribution wallets and Aqua 1 Foundation on-chain activity. No wallet address for either entity's WLFI-related transactions is documented anywhere in the cascade-timeline corpus (confirmed by full-corpus grep this pass) or in any source reviewed. Etherscan's holder-chart and search UI require JavaScript execution WebFetch cannot perform (confirmed directly against a live Etherscan page this pass — the tool receives only the static shell, "Sorry, we are unable to generate the token holders chart" placeholder, no holder data). No dedicated blockchain-explorer client exists in evidence-search's source roster (`$ES limits` reviewed). This sub-question requires either an authenticated/JS-capable browser session against Etherscan/BscScan with a specific contract address as starting point, or a primary source (exchange disclosure, court exhibit, WLFI's own on-chain treasury statement) that names a wallet address — none of which this pass could supply. **Naming any wallet as Aryam- or Aqua-1-controlled without such a basis would be the exact fabrication error this task explicitly warns against; none is asserted here.**
-- [ ] **New gap**: Whether CFIUS was notified of the Aryam-WLFI transaction; whether Treasury or DOJ ever reviewed the Reg S treatment for the offshore purchaser; whether any FinCEN BSA SAR was filed by WLFI's banking counterparties
-- [ ] The specific timing of the 500,000-AI-chip agreement and which U.S. government official signed it — was it a formal Export Control Reform Act action, a Commerce Department deemed-export waiver, or a private-sector commercial arrangement under U.S. government sanction?
-- [ ] Whether the G42 20% allocation is documented in public contract or is a private arrangement
-- [ ] The full scope of Trump-family WLFI gains beyond August 2025's reported $412.5M
-- [ ] Witkoff family's total WLFI position including the $31M initial tranche — does it include subsequent additional investments or token allocations?
-- [ ] The specific WLFI governance vote in March 2026 ([[2026-03-16--wlfi-governance-vote-5m-direct-access]]) — what decisions were voted on, and how did Tahnoon-controlled stakes influence the outcome?
-- [ ] Whether any SEC Form D, CFTC filing, or FinCEN BSA report has been made regarding the $500M Tahnoon transaction
-- [ ] G42's Chinese AI partnerships — specifically, has G42 ended its pre-2024 Huawei relationships as a condition for the U.S. AI chip access?
-- [ ] The August 2026 Affinity Partners renegotiation-cliff implications — will Tahnoon-controlled Lunate also renegotiate Kushner's Affinity commitment alongside the WLFI position?
+An earlier version of this entry carried a different date. The entry is re-dated to the signing and the file renamed.
 
 ## Related Entries
 
-- [[witkoff-steve]] — Witkoff family WLFI holding documentation
+- [[witkoff-steve]]
 - [[2025-03-17--world-liberty-financial-550m-token-sale]]
 - [[2025-03-25--world-liberty-financial-usd1-stablecoin]]
 - [[2025-04-04--world-liberty-financial-sells-25-million-in-tokens-days-befo]]
@@ -276,15 +357,5 @@ See [[trump-2-personnel-pipelines]] for the Pipeline 2 context — Witkoff and t
 - [[2026-02-26--witkoff-kushner-conflicts-iran-nuclear-talks]]
 - [[2026-03-16--wlfi-governance-vote-5m-direct-access]]
 - [[kushner-jared]]
-- [[trump-2-personnel-pipelines]] — the Pipeline 2 context
-- [[investigation-map-april-2026]] — Investigation 4 intersection
-
-## Correction (2026-11-16)
-
-This entry said the payment was made up front, which contradicted its own transaction structure. The buyer paid half at signing: $250 million, with $250 million due by July 15, 2025. It also placed the MGX investment in Binance in March 2025 and left open whether it went to World Liberty. It was announced in the spring of 2025, went into Binance, and was paid in USD1.
-
-This entry also absorbs a second entry on the same event, "Tahnoon-Lieutenant UAE Vehicle Acquires 49% of World Liberty Financial for $500M Three Days Before Inauguration — Phase 4 Anchor", whose old id redirects here. That entry named MGX as the buyer and showed $500 million paid at once. The buyer is Aryam Investment 1, a company that Tahnoon backs. MGX is a separate Tahnoon-led firm. The Phase 4 entry's account of CFIUS and SEC treatment, which no cited source carried, is not carried over.
-
-## Correction (2026-11-16)
-
-This entry was dated January 17, 2025. Fortune (https://fortune.com/2026/02/02/world-liberty-financial-spy-sheikh-500-million-trump-family-conflicts-of-interest/) says the contract was signed "just four days before" Trump took office, and CNN (https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae), citing the Wall Street Journal, says the stake was acquired four days before the second inauguration; counting back from January 20 gives January 16, which the body already stated. January 17 matches neither the signing nor the reporting date (the Journal reported on January 31, 2026). The entry is re-dated to the signing and the file renamed.
+- [[trump-2-personnel-pipelines]]
+- [[investigation-map-april-2026]]
