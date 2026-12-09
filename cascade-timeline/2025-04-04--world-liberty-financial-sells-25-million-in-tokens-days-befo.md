@@ -2,9 +2,10 @@
 type: timeline_event
 id: 2025-04-04--world-liberty-financial-sells-25-million-in-tokens-days-befo
 date: 2025-04-04
+date_kind: transaction date
 title: World Liberty Financial Sells $25 Million in Tokens Days Before DOJ Crypto Unit Disbanded
-description: 'Accountable.US research revealed the $25 million transaction between World Liberty Financial and DWF Labs, a firm previously suspected of fraud. The timing raised concerns about quid pro quo arrangements, with the crypto purchase occurring immediately before DOJ dismantled its crypto fraud investigation unit. DT Marks DEFI LLC, linked to the Trump family, has rights to 75% of revenues from token sales. The transaction is part of pattern where crypto firms make large investments then receive favorable regulatory treatment.'
-status: confirmed
+description: 'Rolling Stone, citing an Accountable.US analysis, reports that World Liberty Financial sold $25 million worth of tokens to DWF Labs on April 4, 2025, three days before the Justice Department announced it was disbanding a team that had investigated crypto fraud cases.'
+status: reported
 importance: 9
 location: 'Washington, D.C.'
 actors:
@@ -18,44 +19,62 @@ tags:
 - world-liberty-financial
 - dwf-labs
 - doj
-- quid-pro-quo
 - token-sale
 capture_type: monetizing_position
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: April 4
+  qualifier: sold
+  span: More recently, on April 4, according to an exclusive analysis by the corporate watchdog Accountable.US, which was shared with Rolling Stone, World Liberty Financial sold another $25 million worth of tokens to Dubai-based DWF Labs.
+  url: https://www.rollingstone.com/culture/culture-features/trump-family-crypto-dwf-1235318209/
+  read: fetched
+  source_kind: secondary
+- id: c2
+  type: figure
+  value: $25 million
+  qualifier: tokens
+  span: More recently, on April 4, according to an exclusive analysis by the corporate watchdog Accountable.US, which was shared with Rolling Stone, World Liberty Financial sold another $25 million worth of tokens to Dubai-based DWF Labs.
+  url: https://www.rollingstone.com/culture/culture-features/trump-family-crypto-dwf-1235318209/
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: figure
+  value: 250 million
+  qualifier: $WLFI
+  span: Their buy-in of 250 million $WLFI for $25 million worth of USD Coin, a digital currency pegged to the U.S. dollar, came three days before Trump’s Justice Department announced that it was disbanding a team that had previously investigated cases of crypto fraud
+  url: https://www.rollingstone.com/culture/culture-features/trump-family-crypto-dwf-1235318209/
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: figure
+  value: three days
+  qualifier: before
+  span: Their buy-in of 250 million $WLFI for $25 million worth of USD Coin, a digital currency pegged to the U.S. dollar, came three days before Trump’s Justice Department announced that it was disbanding a team that had previously investigated cases of crypto fraud
+  url: https://www.rollingstone.com/culture/culture-features/trump-family-crypto-dwf-1235318209/
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: figure
+  value: 75 percent
+  qualifier: revenues
+  span: DT Marks DEFI LLC, a company linked to the family, has the right to 75 percent of revenues from token sales.
+  url: https://www.rollingstone.com/culture/culture-features/trump-family-crypto-dwf-1235318209/
+  read: fetched
+  source_kind: secondary
 sources:
-- title: 'Bloomberg: World Liberty Financial Sells $25 Million in Token'
-  url: 'https://bloomberg.com/source'
-  outlet: Bloomberg
-  date: '2025-04-04'
-  tier: 1
-- title: 'CNN: World Liberty Financial Sells $25 Million in Token'
-  url: 'https://cnn.com/source'
-  outlet: CNN
-  date: '2025-04-04'
-  tier: 1
-- title: 'Trump''s World Liberty Signs Crypto Deal With DWF Labs'
-  url: 'https://news.bloomberglaw.com/securities-law/trumps-world-liberty-signs-crypto-deal-with-dwf-labs'
-  outlet: Bloomberg Law
-  date: '2025-04-16'
-  tier: 2
-- title: 'Trump Family''s Crypto Venture Nets $25 Million Investment From Firm Suspected'
-  tier: 2
+- title: 'Trump Family’s Crypto Venture Nets $25 Million Investment From Firm Suspected of Fraud'
   url: 'https://www.rollingstone.com/culture/culture-features/trump-family-crypto-dwf-1235318209/'
-  outlet: Rolling Stone
-  date: '2025-04-16'
-- title: 'Trump Family''s Crypto Ventures Raise Ethical and Legal Concerns Amid Controversial Investments'
-  url: 'https://hgbr.org/trump-familys-crypto-ventures-raise-ethical-and-legal-concerns-amid-controversial-investments/'
-  outlet: Hampton Global Business Review
+  publisher: Rolling Stone
   date: '2025-04-16'
   tier: 2
-connections: []
-patterns:
-- pay-to-play
-- regulatory-capture
-- crypto-corruption
-notes: This event represents significant kleptocratic capture and institutional destruction.
-capture_lanes:
-- Regulatory Capture
-- Financial Capture
-- Intelligence Penetration
+corrections:
+- date: '2026-12-09'
+  was: 'The body said "The Trump family holds 60% stake in World Liberty Financial and has earned approximately $500 million from the crypto platform," with no date or source for either figure. The body also said DWF Labs was "previously accused of market manipulation" and "provided liquidity for World Liberty''s upcoming USD1 stablecoin."'
+  now: 'Neither the 60% stake nor the $500 million figure is in the cited reporting, and the two are cut. What Rolling Stone reports is that DT Marks DEFI LLC, a company linked to the family, has the right to 75 percent of revenues from token sales. For the stake as the Trump disclosures state it, see the 2026 OGE report (38.25% of WLF Holdco for 2025). The two DWF sentences are cut because the cited reporting does not carry them in those words.'
+  found_by: task fix-the-remaining-world-liberty-canon-flags-and-draft-its-timeline-candidates (2026-12-09); read against the Rolling Stone article
 ---
-Trump's World Liberty Financial sold $25 million worth of tokens to Dubai-based DWF Labs on April 4, 2025, just three days before Trump's Justice Department announced disbanding of team that previously investigated crypto fraud cases. The Trump family holds 60% stake in World Liberty Financial and has earned approximately $500 million from the crypto platform. DWF Labs, previously accused of market manipulation, provided liquidity for World Liberty's upcoming USD1 stablecoin.
+World Liberty Financial sold $25 million worth of tokens to Dubai-based DWF Labs on April 4, according to Rolling Stone's report of an Accountable.US analysis. The buy-in was 250 million $WLFI for $25 million worth of USD Coin. Rolling Stone reports that it came three days before the Justice Department announced it was disbanding a team that had previously investigated cases of crypto fraud.
+
+Rolling Stone also reports that DT Marks DEFI LLC, a company linked to the Trump family, has the right to 75 percent of revenues from token sales.
