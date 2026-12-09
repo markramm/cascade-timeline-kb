@@ -54,6 +54,16 @@ sources:
     publisher: Orange County Register (SCNG)
     date: '2026-11-25'
     tier: 2
+  - title: Notice of Settlement, Doc. 43, 8:25-cv-02893 (C.D. Cal.)
+    url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1001845/gov.uscourts.cacd.1001845.43.0.pdf
+    publisher: U.S. District Court, C.D. Cal. via CourtListener/RECAP
+    date: '2026-12-01'
+    tier: 1
+  - title: Complaint, Doc. 1, 8:25-cv-02893 (C.D. Cal.)
+    url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1001845/gov.uscourts.cacd.1001845.1.0.pdf
+    publisher: U.S. District Court, C.D. Cal. via CourtListener/RECAP
+    date: '2025-12-31'
+    tier: 1
 related:
   - 2026-05-27--ap-investigation-ice-detention-suicides-record-fy-pace-corecivic-geo-facilities
   - 2026-05-07--ice-custody-deaths-reach-17-152-new-detention-facilities-39-states-2026-record-pace
@@ -89,6 +99,8 @@ claims:
   url: https://calmatters.org/justice/2026/05/ice-detention-centers-state-inspections/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-08'
 - id: c1
   type: figure
   value: "48 people"
@@ -97,6 +109,8 @@ claims:
   url: https://calmatters.org/justice/2026/05/ice-detention-centers-state-inspections/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-08'
 - id: u1
   type: date
   value: November 25, 2026
@@ -142,6 +156,51 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-25'
+- type: date
+  value: 12/01/26
+  span: Filed 12/01/26 Page 1 of 2 Page ID
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1001845/gov.uscourts.cacd.1001845.43.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-08'
+- type: figure
+  value: 8:25-cv-02893
+  span: Case No. 8:25-cv-02893-DOC-KES
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1001845/gov.uscourts.cacd.1001845.43.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-08'
+- type: quote
+  value: have reached a settlement resolving this Civil Action in its entirety
+  span: PLEASE TAKE NOTICE that the Parties in this matter have reached a settlement resolving this Civil Action in its entirety.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1001845/gov.uscourts.cacd.1001845.43.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-08'
+- type: quote
+  value: within the next 35 days
+  span: will be filed as promptly as possible- within the next 35 days.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1001845/gov.uscourts.cacd.1001845.43.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-08'
+- type: attribution
+  value: WELLPATH, LLC
+  span: bring their Complaint for wrongful Death and survival claim damages against the Defendants; THE GEO GROUP, INC; WELLPATH, LLC, and against DOES 1 through 100 inclusive.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1001845/gov.uscourts.cacd.1001845.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-08'
 updates:
 - date: '2026-11-25'
   date_kind: publication date
@@ -153,6 +212,19 @@ updates:
   - u4
   - u5
   event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-custody-deaths
+- date: '2026-12-01'
+  date_kind: filing date
+  heading: GEO Group and the family of Ismael Ayala-Uribe file a notice of settlement in the wrongful-death suit
+  claims:
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  event_date_claim: u6
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-custody-deaths
@@ -169,3 +241,7 @@ Between **September 22, 2025** and **March 30, 2026**, four ICE detainees died a
 ## Update (2026-11-25, publication date): Experts say an Adelanto detainee's death might have been prevented, citing ICE's own mortality report
 
 A report published November 25, 2026 says experts who reviewed documents on the death of a man who showed alcohol-withdrawal symptoms after his detention at Adelanto concluded that his death might have been prevented had he received more timely care. The article says the internal ICE report shows a four-hour delay in care, and even then he was taken to the hospital in a custody vehicle rather than an emergency vehicle. It also says the Chronicle received documents from ICE through a public-records request. The article calls this the second known instance of ICE admitting medical care failings at Adelanto preceding a detained person's death under the second Trump administration.
+
+## Update (2026-12-01, filing date): GEO Group and the family of Ismael Ayala-Uribe file a notice of settlement in the wrongful-death suit
+
+A notice of settlement was filed on 12/01/26, by the court's stamp, in the wrongful-death suit over Ismael Ayala-Uribe's death at Adelanto (C.D. Cal., No. 8:25-cv-02893). The notice states that the parties "have reached a settlement resolving this Civil Action in its entirety." It adds that dismissal papers will be filed "within the next 35 days." The notice states no terms and no amount. The complaint named GEO Group and Wellpath, LLC as defendants.
