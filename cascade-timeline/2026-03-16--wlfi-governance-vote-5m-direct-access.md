@@ -98,7 +98,7 @@ Over 76% of voting tokens came from just ten wallets. No public source has ident
 
 **Governance concentration**: The 180-day staking requirement transfers effective voting power from retail holders (who cannot afford the illiquidity) to institutional and whale holders, including the Tahnoon/Aryam position and the Trump family's 15.75 billion tokens held through DTTM Operations LLC. The mechanism disenfranchises the retail base that purchased tokens expecting protocol governance rights while concentrating control among parties with the largest financial and political stake in WLFI's direction.
 
-**Monetized access architecture**: The Super Node tier converts a $5 million token lockup into a formally protocol-ratified right to solicit business development discussions with the team of a company 75%-owned by the Trump family. This operates outside existing U.S. campaign finance, FECA lobbying disclosure, and emoluments enforcement frameworks. Government ethics experts quoted in Reuters coverage noted the arrangement creates pay-for-access economics embedded in the protocol layer — structurally distinct from a political donation or registered lobbying fee.
+**Monetized access architecture**: The Super Node tier converts a $5 million token lockup into a formally protocol-ratified right to solicit business development discussions with the team of World Liberty Financial, in which a Trump family entity, DT Marks DEFI LLC, held 75% of the holding company's equity in 2024 and 38.25% in 2025, according to Trump's OGE financial disclosures. This operates outside existing U.S. campaign finance, FECA lobbying disclosure, and emoluments enforcement frameworks. Government ethics experts quoted in Reuters coverage noted the arrangement creates pay-for-access economics embedded in the protocol layer — structurally distinct from a political donation or registered lobbying fee.
 
 **USD1 distribution mechanics**: The Node tier's OTC conversion right redirects USD1 arbitrage margins from institutional market makers to large stakers, creating protocol-level economic incentives for entities to hold large WLFI positions while simultaneously advancing USD1 adoption. At the time of the vote, USD1's market cap was $4.6 billion (40% Ethereum, 40% BNB Chain, 18% Solana), ranking fifth among stablecoin issuers by daily active addresses (approximately 2,900).
 
@@ -120,3 +120,7 @@ The vote occurred during the same two-week window as Senate debate over the GENI
 - [[2026-01-07--world-liberty-financial-occ-bank-charter-application]]
 - [[2026-03-10--senators-stablecoin-genius-act-trump-crypto-conflicts]]
 - [[2026-03-03--senate-republicans-block-trump-emoluments-crypto-resolutions]]
+
+## Correction (2026-12-09)
+
+An earlier version called World Liberty "75%-owned by the Trump family." Trump's 2025 OGE Form 278e (covering 2024) lists DT Marks DEFI LLC with 75% of WLF Holdco; his 2026 report (covering 2025) lists 38.25%. A separate 75% figure in World Liberty's materials is a share of token-sale revenue, not ownership.

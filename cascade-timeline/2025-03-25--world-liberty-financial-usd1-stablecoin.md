@@ -3,7 +3,7 @@ type: timeline_event
 id: 2025-03-25--world-liberty-financial-usd1-stablecoin
 date: 2025-03-25
 title: 'Trump''s World Liberty Financial Announces USD1 Stablecoin with Binance Backing'
-description: 'World Liberty Financial, a cryptocurrency venture Trump co-found last year, announced Tuesday that it plans to launch USD1, a stablecoin pegged at a 1-to-1 ratio to the dollar, backed by a $75 million investment from tech entrepreneur Justin Sun and forming a strategic partnership with cryptocurrency exchange Binance.'
+description: 'World Liberty Financial, a cryptocurrency venture Trump co-found last year, announced Tuesday that it plans to launch USD1, a stablecoin pegged at a 1-to-1 ratio to the dollar, with coverage noting a partnership with cryptocurrency exchange Binance.'
 importance: 8
 location: 'Washington, D.C.'
 actors:
@@ -59,4 +59,8 @@ coverage:
     title: "Why I'm Digging Into Data Colonialism"
     publication: theramm
 ---
-World Liberty Financial, a cryptocurrency venture co-founded by Trump's associates, announced the launch of USD1, a stablecoin pegged 1-to-1 to the U.S. dollar. The launch involves a strategic partnership with Binance and a $75 million investment from Justin Sun, raising significant concerns about potential conflicts of interest and regulatory compliance.
+World Liberty Financial, a cryptocurrency venture co-founded by Trump's associates, announced the launch of USD1, a stablecoin pegged 1-to-1 to the U.S. dollar. Some coverage tied the launch to a partnership with Binance and to Justin Sun's $75 million; Sun's money bought WLFI tokens, not USD1 ($45 million by his own sworn complaint; $75 million by his January 2025 posts).
+
+## Correction (2026-12-09)
+
+An earlier version said the USD1 launch was backed by a $75 million investment from Justin Sun. Sun's purchases were of WLFI tokens, not USD1. His sworn complaint in Sun v. World Liberty puts what he paid at $45 million; $75 million is the total he announced in January 2025 posts.

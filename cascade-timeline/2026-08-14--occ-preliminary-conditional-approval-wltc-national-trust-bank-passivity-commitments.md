@@ -44,7 +44,7 @@ capture_lanes:
 
 ## Opening paragraph
 
-On **August 14, 2026**, the Office of the Comptroller of the Currency granted **preliminary conditional approval** to charter **World Liberty Trust Company, National Association** (Bay Harbor Islands, Florida), a wholly owned subsidiary of WLTC Holdings LLC. The approval letter — Corporate Decision #1385, signed by Senior Deputy Comptroller for Chartering, Organization & Structure **Stephen A. Lybarger** — resolves the conflict-of-interest and foreign-ownership objections raised in the public comment record not by divestiture and not by examining the ownership of World Liberty Financial, but through three **executed passivity commitments dated June 13, 2026**, one of them signed by **Eric F. Trump** and one by an Emirati manager, in which each investor promises not to exercise control over the bank. This closes the decision window documented in [[2026-05-06--wltc-occ-charter-pre-decision-baseline]] — 219 days after the January 7, 2026 filing, not the 120-day target.
+On **August 14, 2026**, the Office of the Comptroller of the Currency granted **preliminary conditional approval** to charter **World Liberty Trust Company, National Association** (Bay Harbor Islands, Florida), a wholly owned subsidiary of WLTC Holdings LLC. The approval letter — Corporate Decision #1385, signed by Senior Deputy Comptroller for Chartering, Organization & Structure **Stephen A. Lybarger** — resolves the conflict-of-interest and foreign-ownership objections raised in the public comment record not by divestiture and not by examining the ownership of World Liberty Financial, but through three **executed passivity commitments**, which the letter dates June 13, 2026 in one place and July 13, 2026 in another, one of them signed by **Eric F. Trump** for DT Marks SC LLC and one by a signatory for StringZ Holding RSC (DE) LLC, in which each investor promises not to exercise control over the bank. This closes the decision window documented in [[2026-05-06--wltc-occ-charter-pre-decision-baseline]] — 219 days after the January 7, 2026 filing, not the 120-day target.
 
 ## What Happened / Key Facts
 
@@ -107,3 +107,7 @@ The document also spells the entity both "StringZ Holding RSC (DE) LLC" (3×) an
 RSC (DE) LLC" (1×).
 
 **Correction (2026-12-07):** an earlier version called "RSC" a Ras Al Khaimah corporate form. The Restricted Scope Company is a form of the Abu Dhabi Global Market (ADGM), per ADGM's own page (https://www.adgm.com/operating-in-adgm/obligations-of-adgm-registered-entities). No registry record for StringZ has been read, so where it was formed remains unestablished. Separately, Cointelegraph (Aug. 28, 2026), citing The Wall Street Journal, reported that Sheikh Tahnoon bin Zayed Al Nahyan's group is behind StringZ Holding RSC, which owns 49% of WLTC Holdings; the OCC decision itself names no backer and no stake.
+
+## Correction (2026-12-09)
+
+An earlier version described the StringZ signatory as "an Emirati manager" and gave only the June 13 date. OCC Corporate Decision #1385 does not describe the signatory's nationality; the Wall Street Journal reported, as relayed by Cointelegraph, that the group of Sheikh Tahnoon bin Zayed Al Nahyan is behind StringZ Holding RSC. The letter dates the commitments both June 13 and July 13, 2026.
