@@ -30,6 +30,11 @@ actors:
   - Australia
   - United Kingdom
 sources:
+  - title: "Public Law 119-60, National Defense Authorization Act for Fiscal Year 2026, Sec. 1085 (AUKUS Improvement Act of 2025)"
+    url: https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm
+    publisher: U.S. Government Publishing Office (govinfo)
+    tier: 1
+    note: "Sec. 1085(b)(1) adds to AECA 38(l)(2): 'The congressional notification requirements of subsections (c) and (d) of section 36 shall not apply with respect to the export or transfer of defense articles or defense services subject to the exemption described in this paragraph.' Read at source 2026-12-09."
   - title: "Federal Register: International Traffic in Arms Regulations: Exemption for Defense Trade and Cooperation Among Australia, the United Kingdom, and the United States"
     url: https://www.federalregister.gov/documents/2025/12/30/2025-23998/international-traffic-in-arms-regulations-exemption-for-defense-trade-and-cooperation-among
     publisher: Federal Register
