@@ -56,10 +56,125 @@ claims:
   url: https://www.courtlistener.com/docket/74708766/tohono-oodham-nation-v-markwayne-mullin/
   read: fetched
   source_kind: primary
+- type: date
+  value: Dec. 9
+  span: On Wednesday, Dec. 9, the court ruled that Homeland Security can go ahead with building a border wall on the tribe’s Roosevelt Reservation.
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: can go ahead with building a border wall on the tribe’s Roosevelt Reservation
+  span: On Wednesday, Dec. 9, the court ruled that Homeland Security can go ahead with building a border wall on the tribe’s Roosevelt Reservation.
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: The one-line order did not explain the decision.
+  span: The one-line order did not explain the decision. Judge Cornelia Pillard, appointed by President Barack Obama, said she would have granted the motion.
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: said she would have granted the motion
+  span: The one-line order did not explain the decision. Judge Cornelia Pillard, appointed by President Barack Obama, said she would have granted the motion.
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: all work on the project, called Tucson 5, will stay inside the Roosevelt Reservation
+  span: Judge Patricia Millett, also appointed by Obama, agreed with the denial because the Trump administration has repeatedly told the court and the Nation that all work on the project, called Tucson 5, will stay inside the Roosevelt Reservation, a 60-foot-wide strip of federal land along the U.S. side of the border in California, Arizona and New Mexico.
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: can’t cross the Nation’s land without its permission unless an existing right-of-way allows it
+  span: Millett said government contractors can’t cross the Nation’s land without its permission unless an existing right-of-way allows it.
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: the tribe can ask the court to step in
+  span: However, if construction workers stray out of the strip of federal land or illegally use the Nation’s private roads, the tribe can ask the court to step in.
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-10'
+- type: figure
+  value: 62-mile
+  span: DHS was scheduled to begin construction of a 62-mile border wall on the land this past Monday, but nothing started.
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: but nothing started
+  span: DHS was scheduled to begin construction of a 62-mile border wall on the land this past Monday, but nothing started.
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-10'
+- type: attribution
+  value: Judge Cornelia Pillard
+  span: The one-line order did not explain the decision. Judge Cornelia Pillard, appointed by President Barack Obama, said she would have granted the motion.
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-10'
 tags:
 - border-wall
 - tohono-oodham
 - judicial-ruling
+sources:
+- title: Appeals court denies Tohono O’odham Nation request for emergency injunction on border wall
+  url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
+  publisher: KOLD 13 News (Tucson)
+  date: '2026-12-10'
+  tier: 2
+updates:
+- date: '2026-12-09'
+  date_kind: order date
+  heading: Appeals court denies the Nation's emergency injunction motion; Pillard would have granted it
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-observer-surveillance
 ---
 
 The Tohono O'odham Nation appealed Judge Leon's denial of its preliminary injunction to the D.C. Circuit. The docket carries the appeal as No. 26-5306.
@@ -77,3 +192,9 @@ Judge Leon's separate order on the same relief says "plaintiff's motion for an i
 The D.C. Circuit then scheduled oral argument. Its order says "this case be scheduled for oral argument on December 1, 2026, at 9:30 A.M."
 
 Related: [[2026-08-14--judge-leon-denies-tohono-oodham-nation-preliminary-injunction-against-border-wall]], [[2026-08-25--bortac-escorted-wall-contractors-enter-tohono-oodham-nation-propublica]].
+
+## Update (2026-12-09, order date): Appeals court denies the Nation's emergency injunction motion; Pillard would have granted it
+
+On Wednesday, Dec. 9, the appeals court denied the Tohono O'odham Nation's emergency request and ruled that Homeland Security can go ahead with building a border wall on the tribe’s Roosevelt Reservation, KOLD reported. The one-line order did not explain the decision. Judge Cornelia Pillard said she would have granted the motion. Judge Patricia Millett agreed with the denial because the administration has told the court that all work on the project, called Tucson 5, will stay inside the Roosevelt Reservation; she wrote that contractors can’t cross the Nation’s land without its permission unless an existing right-of-way allows it, and that if work strays, the tribe can ask the court to step in.
+
+DHS had been scheduled to begin construction of a 62-mile border wall on the land that Monday, but nothing started, according to the report.
