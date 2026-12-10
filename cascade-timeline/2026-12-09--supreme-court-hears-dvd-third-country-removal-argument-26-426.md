@@ -274,7 +274,7 @@ claims:
 corrections:
 - date: '2026-12-10'
   was: "Roll Call reported that Justice Kavanaugh asked, \"The delay between 24 and 72 hours is a huge problem?\""
-  now: "According to the official transcript, Justice Kavanaugh's sentence ran \"mean, the delay between 24 and 72 hours is a\" \"huge problem that --\", ending in a dash rather than as a complete question. Roll Call's rendering was accurate to Roll Call."
+  now: "In the official transcript, Justice Kavanaugh's sentence about \"the delay between 24 and 72 hours\" ends in a dash, unfinished; it was not a complete question. Roll Call's rendering was accurate to Roll Call."
   found_by: "investigation-research worker agent:claude-sonnet-5-5-parallel-tick1210b-b, checking the entry against the official transcript"
 updates:
 - date: '2026-12-09'
@@ -293,7 +293,7 @@ updates:
 
 The Supreme Court heard argument in Department of Homeland Security v. D.V.D., No. 26-426, on Dec 09 2026. Fox News reported about 100 minutes of oral arguments.
 
-Justices asked about the 24-hour notice window. Fox News reported that at least seven justices asked about the Department of Homeland Security rule giving many immigrants 24 hours to object before they are put on flights to third countries. According to the official transcript, Justice Kavanaugh's sentence ran "mean, the delay between 24 and 72 hours is a" "huge problem that --", ending in a dash rather than as a complete question. Fox News reported that Justice Kagan asked Sauer whether the notice period was required by law or provided voluntarily. Sauer answered, “It is given by -- by grace,” according to Fox News. When Justice Jackson pressed the same question, Sauer said, “We -- our good graces is the answer,” according to Fox News.
+Justices asked about the 24-hour notice window. Fox News reported that at least seven justices asked about the Department of Homeland Security rule giving many immigrants 24 hours to object before they are put on flights to third countries. In the official transcript, Justice Kavanaugh's sentence about "the delay between 24 and 72 hours" ends in a dash, unfinished; it was not a complete question. Fox News reported that Justice Kagan asked Sauer whether the notice period was required by law or provided voluntarily. Sauer answered, “It is given by -- by grace,” according to Fox News. When Justice Jackson pressed the same question, Sauer said, “We -- our good graces is the answer,” according to Fox News.
 
 Asked about material on deportees ending up in places they were not supposed to be, Sauer replied that those are "untested allegations", the Guardian's live blog reported. CBS News reported that Sotomayor said, "The vast majority have not been hardened criminals." The Guardian reported that Sauer answered, "It does include some seriously hardened criminals."
 
@@ -315,4 +315,4 @@ The Associated Press reported the Court "seemed unlikely to block" the administr
 
 ## Update (2026-12-09, argument date): Transcript: Alito and Sauer on the case returning as an emergency application
 
-On December 9, 2026, Justice Alito asked General Sauer whether "we would get" the case back, "this back perhaps very quickly as an emergency" application. Sauer answered, "That seems not unlikely."
+On December 9, 2026, Justice Alito asked General Sauer whether the Court would get the case back "perhaps very quickly as an emergency" application. Sauer answered, "That seems not unlikely."
