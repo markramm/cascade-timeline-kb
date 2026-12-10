@@ -23,74 +23,237 @@ sources:
   publisher: Reuters (via KFGO)
   date: '2026-12-09'
   tier: 2
+- title: Outages hit multiple state unemployment websites
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  publisher: CBS News
+  date: '2026-12-10'
+  tier: 2
+- title: AI attacks targeted at least 17 US states' unemployment systems
+  url: https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems
+  publisher: The Guardian (AP, Washington Post)
+  date: '2026-12-10'
+  tier: 2
 verification: source-verified
 claims:
 - id: r1
   type: date
-  value: 'Dec 9'
-  span: 'NEW YORK, Dec 9 (Reuters) – Unemployment insurance websites in several US states were down on Wednesday, with one of the affected states saying the disruption ​was caused by a cybersecurity incident.'
+  value: Dec 9
+  span: NEW YORK, Dec 9 (Reuters) – Unemployment insurance websites in several US states were down on Wednesday, with one of the affected states saying the disruption ​was caused by a cybersecurity incident.
   url: https://kfgo.com/2026/12/09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-10'
 - id: r2
   type: posture
-  value: 'caused by a cybersecurity incident'
-  span: 'NEW YORK, Dec 9 (Reuters) – Unemployment insurance websites in several US states were down on Wednesday, with one of the affected states saying the disruption ​was caused by a cybersecurity incident.'
+  value: caused by a cybersecurity incident
+  span: NEW YORK, Dec 9 (Reuters) – Unemployment insurance websites in several US states were down on Wednesday, with one of the affected states saying the disruption ​was caused by a cybersecurity incident.
   url: https://kfgo.com/2026/12/09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-10'
 - id: r3
   type: figure
-  value: '​eight'
+  value: ​eight
   span: 'As of Wednesday night, labor department systems supporting unemployment benefits were unavailable in at ‌least ​eight states: Texas, Maryland, New Jersey, Wisconsin, ⁠Kansas, Pennsylvania, South Carolina and ⁠South Dakota. Notifications on the websites cited emergency maintenance and technical incidents.'
   url: https://kfgo.com/2026/12/09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-10'
 - id: r4
   type: attribution
-  value: 'Pennsylvania, South Carolina and'
+  value: Pennsylvania, South Carolina and
   span: 'As of Wednesday night, labor department systems supporting unemployment benefits were unavailable in at ‌least ​eight states: Texas, Maryland, New Jersey, Wisconsin, ⁠Kansas, Pennsylvania, South Carolina and ⁠South Dakota. Notifications on the websites cited emergency maintenance and technical incidents.'
   url: https://kfgo.com/2026/12/09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-10'
 - id: r5
   type: quote
-  value: 'temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system'
-  span: 'Dinah Winnick, the director of communications for the Maryland Department of Labor, said in an email that the state’s unemployment insurance ​system, known as BEACON, is “temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system.”'
+  value: temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system
+  span: Dinah Winnick, the director of communications for the Maryland Department of Labor, said in an email that the state’s unemployment insurance ​system, known as BEACON, is “temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system.”
   url: https://kfgo.com/2026/12/09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-10'
 - id: r6
   type: figure
   value: '17'
-  span: 'The total number of states whose systems were ‌hit by the attacks was at least 17, and 7 of those states took their systems offline, the Washington Post reported, citing a Wednesday call the federal Labor Department held with state officials.'
+  span: The total number of states whose systems were ‌hit by the attacks was at least 17, and 7 of those states took their systems offline, the Washington Post reported, citing a Wednesday call the federal Labor Department held with state officials.
   url: https://kfgo.com/2026/12/09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-10'
 - id: r7
   type: figure
   value: '7'
-  span: 'The total number of states whose systems were ‌hit by the attacks was at least 17, and 7 of those states took their systems offline, the Washington Post reported, citing a Wednesday call the federal Labor Department held with state officials.'
+  span: The total number of states whose systems were ‌hit by the attacks was at least 17, and 7 of those states took their systems offline, the Washington Post reported, citing a Wednesday call the federal Labor Department held with state officials.
   url: https://kfgo.com/2026/12/09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-10'
 - id: r8
   type: date
-  value: 'November 30'
-  span: 'The Cybersecurity ⁠and Infrastructure Security Agency warned in a November 30 alert of a rise in hackers using agentic offensive frameworks (AOFs) to increase the speed and scale of intrusions ⁠relative to traditional hacking ‌campaigns. AOFs are large language model-driven frameworks that ⁠use AI to automate stages of offensive cyber ​activities, CISA ‌said.'
+  value: November 30
+  span: The Cybersecurity ⁠and Infrastructure Security Agency warned in a November 30 alert of a rise in hackers using agentic offensive frameworks (AOFs) to increase the speed and scale of intrusions ⁠relative to traditional hacking ‌campaigns. AOFs are large language model-driven frameworks that ⁠use AI to automate stages of offensive cyber ​activities, CISA ‌said.
   url: https://kfgo.com/2026/12/09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-10'
 - id: r9
   type: posture
-  value: 'did not immediately respond to requests for comment'
-  span: 'CISA, the FBI and the federal Department of Labor did not immediately respond to requests for comment.'
+  value: did not immediately respond to requests for comment
+  span: CISA, the FBI and the federal Department of Labor did not immediately respond to requests for comment.
   url: https://kfgo.com/2026/12/09/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-10'
+- type: date
+  value: Wednesday
+  span: Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported on Wednesday.
+  url: https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-10'
+- type: figure
+  value: at least 17
+  span: A government official told The Associated Press on Wednesday that AI attacks had hit the unemployment systems of at least 17 states over the last six days, causing at least seven to take their portals offline.
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-10'
+- type: attribution
+  value: A government official told The Associated Press
+  span: A government official told The Associated Press on Wednesday that AI attacks had hit the unemployment systems of at least 17 states over the last six days, causing at least seven to take their portals offline.
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-10'
+- type: date
+  value: Dec. 4
+  span: The official in an affected state, who was not authorized to speak publicly about the situation, told the AP the U.S. Labor Department was informed in a meeting with states on Wednesday about the attacks, which began Dec. 4.
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-10'
+- type: attribution
+  value: an affected state, who was not authorized to speak publicly
+  span: The official in an affected state, who was not authorized to speak publicly about the situation, told the AP the U.S. Labor Department was informed in a meeting with states on Wednesday about the attacks, which began Dec. 4.
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-10'
+- type: figure
+  value: spikes in unemployment insurance claims from deceased people
+  span: The official told the AP there have been spikes in unemployment insurance claims from deceased people and an unusual number of changes to claimants' email and banking information.
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-10'
+- type: figure
+  value: an unusual number of changes to claimants' email and banking information
+  span: The official told the AP there have been spikes in unemployment insurance claims from deceased people and an unusual number of changes to claimants' email and banking information.
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-10'
+- type: attribution
+  value: Britt Cudaback, a spokesperson for Gov. Tony Evers
+  span: In Wisconsin, Britt Cudaback, a spokesperson for Gov. Tony Evers, said officials “temporarily took the state's unemployment insurance portal offline to protect claimants' information while addressing security concerns raised by reports of bad actors attempting to infiltrate states' unemployment insurance system programs.”
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: temporarily took the state's unemployment insurance portal offline to protect claimants' information
+  span: In Wisconsin, Britt Cudaback, a spokesperson for Gov. Tony Evers, said officials “temporarily took the state's unemployment insurance portal offline to protect claimants' information while addressing security concerns raised by reports of bad actors attempting to infiltrate states' unemployment insurance system programs.”
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: technical incident
+  span: The Kansas Department of Labor wrote that its unemployment portal was dealing with a "technical incident," while Wisconsin's Department of Workforce Development said its site was "currently down due to maintenance."
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: It remained unclear on Thursday morning who might be behind the suspected cyberattacks or whether they have been coordinated
+  span: It remained unclear on Thursday morning who might be behind the suspected cyberattacks or whether they have been coordinated, but the Labor Department said a criminal investigation was underway.
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-10'
+- type: attribution
+  value: the Labor Department said a criminal investigation was underway
+  span: It remained unclear on Thursday morning who might be behind the suspected cyberattacks or whether they have been coordinated, but the Labor Department said a criminal investigation was underway.
+  url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-10'
 summary: State unemployment insurance systems were offline in at least eight states on Dec 9, Reuters reported, with Maryland citing a cybersecurity incident. The Washington Post reported at least 17 states were hit, according to a Labor Department call with state officials.
+updates:
+- date: '2026-12-09'
+  date_kind: reporting date (AP and the Washington Post reported on Wednesday, Dec. 9)
+  heading: AP account says the attacks began Dec. 4; Wisconsin and Kansas statements; Labor Department criminal investigation
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: guardrails
 ---
 
 Labor department systems supporting unemployment benefits were unavailable on Wednesday, Dec 9, in at least eight states, Reuters reported: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. One of the affected states said the disruption was caused by a cybersecurity incident. Maryland's labor department said its system was "temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system."
 
 The Washington Post reported, citing a Labor Department call with state officials, that at least 17 states were hit and 7 took their systems offline, according to Reuters. Reuters noted that CISA had warned in a November 30 alert of hackers using AI-driven offensive frameworks. CISA, the FBI and the federal Department of Labor did not immediately respond to requests for comment.
+
+## Update (2026-12-09, reporting date (AP and the Washington Post reported on Wednesday, Dec. 9)): AP account says the attacks began Dec. 4; Wisconsin and Kansas statements; Labor Department criminal investigation
+
+CBS reported that a government official told the AP that AI attacks had hit the unemployment systems of at least 17 states. CBS reported that an official in an affected state, who was not authorized to speak publicly, said the attacks began Dec. 4. The official described spikes in unemployment insurance claims from deceased people. The official also described an unusual number of changes to claimants' email and banking information.
+
+In Wisconsin, Gov. Tony Evers's spokesperson, Britt Cudaback, said officials took the portal offline to protect claimants' information. The Kansas Department of Labor wrote that its portal was dealing with a "technical incident". CBS reported that it remained unclear who might be behind the suspected attacks or whether they were coordinated. CBS reported that the Labor Department said a criminal investigation was underway.
