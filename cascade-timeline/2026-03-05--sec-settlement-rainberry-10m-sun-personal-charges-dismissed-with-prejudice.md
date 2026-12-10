@@ -2,9 +2,9 @@
 type: timeline_event
 id: 2026-03-05--sec-settlement-rainberry-10m-sun-personal-charges-dismissed-with-prejudice
 date: '2026-03-05'
-title: SEC Settles Tron Fraud Case — Rainberry Pays $10M, Justin Sun Personal Charges Dismissed With Prejudice
+title: SEC Settles Tron Case With Rainberry for $10 Million, Claims Against Justin Sun Dismissed With Prejudice
 importance: 8
-status: confirmed
+status: reported
 location: Southern District of New York
 actors:
 - Securities and Exchange Commission
@@ -27,60 +27,182 @@ tags:
 - bittorrent
 - rainberry
 - sec-settlement
-- dismissed-with-prejudice
 - wlfi
-- foreign-influence
-- quid-pro-quo
 - captured-x
-- wash-trading
-- unregistered-securities
 sources:
-- title: "Tron's Rainberry to pay $10 million to settle SEC, Justin Sun lawsuit"
+- title: "SEC Files Proposed Settlement with Respect to Wash Trading Claims Against Rainberry, Inc.; Dismisses All Remaining Claims (LR-26496)"
+  url: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496
+  outlet: SEC.gov
+  date: '2026-03-05'
+  tier: 1
+- title: "SEC v. Sun, S.D.N.Y. 1:23-cv-02433, ECF 95 (SEC letter, March 5, 2026)"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.596044/gov.uscourts.nysd.596044.95.0.pdf
+  outlet: CourtListener (RECAP)
+  date: '2026-03-05'
+  tier: 1
+- title: "SEC v. Sun, S.D.N.Y. 1:23-cv-02433, ECF 98 (final judgment, filed March 9, 2026)"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.596044/gov.uscourts.nysd.596044.98.0.pdf
+  outlet: CourtListener (RECAP)
+  date: '2026-03-09'
+  tier: 1
+- title: "SEC, Justin Sun reach settlement over Tron lawsuit"
   url: https://www.coindesk.com/policy/2026/03/05/sec-justin-sun-reach-settlement-over-tron-lawsuit
   outlet: CoinDesk
   date: '2026-03-05'
-  tier: 1
+  tier: 2
 - title: "SEC Moves to Settle Justin Sun Case With $10M Penalty for BitTorrent Owner"
   url: https://decrypt.co/360201/sec-settle-justin-sun-case-10m-penalty-bittorrent-owner
   outlet: Decrypt
   date: '2026-03-05'
   tier: 2
-- title: "SEC Permanently Dismisses Claims Against Justin Sun And Tron Foundation, BitTorrent Dev Rainberry To Pay $10M Fine"
-  url: https://www.crowdfundinsider.com/2026/03/265302-sec-permanently-dismisses-claims-against-justin-sun-and-tron-foundation-bittorrent-dev-rainberry-to-pay-10m-fine/
-  outlet: Crowdfund Insider
-  date: '2026-03-05'
-  tier: 2
-- title: "SEC.gov — Justin Sun, Tron Foundation Limited, BitTorrent Foundation Ltd., Rainberry, Inc., and DeAndre Cortez Way (LR-26496)"
-  url: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496
-  outlet: SEC.gov
-  date: '2026-03-05'
+- title: "Trump hosts crypto contest winners at Mar-a-Lago as his coin languishes"
+  url: https://www.cnbc.com/2026/04/25/trump-hosts-crypto-contest-winners-at-mar-a-lago-as-his-coin-languishes.html
+  outlet: CNBC
+  date: '2026-04-25'
   tier: 1
 connections:
 - id: 2025-01-19--justin-sun-75-million-investment
-  relationship: "Sun's $75M WLFI investment preceded regulatory relief — investment-for-influence pattern"
+  relationship: "earlier entry on Sun's World Liberty Financial investment"
 - id: 2025-02-28--justin-sun-sec-investigation-paused
-  relationship: "SEC paused case in Feb 2025 after Sun's WLFI investment; this settlement closes the arc"
+  relationship: "earlier entry: SEC investigation paused"
 - id: 2025-02-27--sec-justin-sun-fraud-case-paused
-  relationship: "SEC-Sun resolution signaled Feb 2025; March 2026 settlement finalizes"
+  relationship: "earlier entry: SEC case paused"
 - id: 2026-05-04--wlfi-token-new-all-time-lows-bloomberg-reports-undisclosed-private-sale
-  relationship: "Sun named in WLFI ecosystem; later sued WLFI April 2026 over $45M investment dispute"
-notes: |
-  Case number: 1:23-cv-02433 (SDNY). Original complaint filed March 22, 2023 by SEC under then-Chair Gary
-  Gensler. Settlement proposed March 5, 2026; subject to final federal court approval. Neither Sun nor
-  entities admitted wrongdoing. Rainberry permanently enjoined from future securities violations.
-  The "captured-X" beat: this settlement closes the regulatory-capture arc in which Sun's $75M investment
-  in Trump-affiliated WLFI (Jan 2025) was followed by the SEC pausing enforcement (Feb 2025) and ultimately
-  settling for a fraction of potential liability (March 2026) — a textbook investment-for-influence sequence.
+  relationship: "later entry on the World Liberty Financial token"
+corrections:
+- date: '2026-12-09'
+  was: "Title and body: Justin Sun's 'personal charges' were 'dismissed with prejudice' on March 5, as part of the proposed settlement."
+  now: "On March 5 the SEC's letter (ECF 95) attached 'with prejudice' only to the remaining claims against Rainberry and said the judgment would also dismiss all claims against Sun, Tron Foundation and BitTorrent Foundation. The final judgment filed March 9 (ECF 98) dismisses the claims against Sun and the two foundations with prejudice. Title now says 'Claims Against Justin Sun Dismissed With Prejudice' and the body gives the two documents separately."
+  why: "ECF 95 (fetched 2026-12-09): 'The remaining claims against Rainberry would be dismissed with prejudice. The Final Judgment would also dismiss all claims against Justin Sun...'. ECF 98 (read through CourtListener, 2026-12-09, page text cannot be re-fetched by span_check): 'all of its claims against Sun, Tron Foundation, and BitTorrent Foundation are DISMISSED WITH PREJUDICE'. The word 'personal' appears in neither."
+  found_by: "payer-map-named-trump-meme-coin-buyers-re-read-at-source (worker tick1209k-b); corrected by worker tick1209k-a"
+- date: '2026-12-09'
+  was: "Body: 'settling for a fraction of potential liability'; 'a textbook investment-for-influence sequence'; Sun's WLFI investment 'beginning January 2025'; SEC paused enforcement 'weeks after Sun was named a WLFI adviser'; Sun sued WLFI over a '$45 million investment'; over 600,000 fabricated trades; celebrity promoters; tags quid-pro-quo and dismissed-with-prejudice."
+  now: "Removed. The body now states the SEC's terms and two attributed facts from CoinDesk and CNBC about Sun and World Liberty Financial."
+  why: "None of these appears in the SEC release, ECF 95, CoinDesk, Decrypt or CNBC as read on 2026-12-09. CNBC says Sun sued World Liberty 'alleging that it froze his holdings', not over a $45 million investment."
+  found_by: "worker tick1209k-a"
+event_date_claim: c1
+verification: captured
+claims:
+- id: c1
+  type: date
+  value: March 5, 2026
+  qualifier: Litigation Release No. 26496
+  span: Litigation Release No. 26496 / March 5, 2026
+  url: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-09'
+- id: c2
+  type: attribution
+  value: No. 1:23-cv-02433
+  qualifier: S.D.N.Y.
+  span: Securities and Exchange Commission v. Justin Sun, et al., No. 1:23-cv-02433 (S.D.N.Y. filed Mar. 22, 2023)
+  url: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-09'
+- id: c3
+  type: figure
+  value: $10 million
+  qualifier: civil penalty
+  span: order Rainberry to pay a civil penalty in the amount of $10 million.
+  url: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-09'
+- id: c4
+  type: attribution
+  value: Section 17(a)(3)
+  qualifier: wash trading
+  span: If approved by the court, the proposed final judgment would settle the Commission’s claim against Rainberry related to wash trading in violation of Section 17(a)(3) of the Securities Act of 1933, and dismiss, with prejudice, the Commission’s remaining claims against Rainberry and all claims against the other Tron Defendants.
+  url: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-09'
+- id: c5
+  type: attribution
+  value: without admitting or denying
+  qualifier: as to Rainberry
+  span: Without admitting or denying the Commission’s allegations as to Rainberry with respect to the settled claim, the Tron Defendants consented to the entry of a final judgment, subject to court approval, that would permanently enjoin Rainberry from violating Section 17(a)(3) of the Securities Act and order Rainberry to pay a civil penalty in the amount of $10 million.
+  url: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-09'
+- id: c6
+  type: attribution
+  value: dismissed with prejudice
+  qualifier: remaining claims against Rainberry
+  span: The remaining claims against Rainberry would be dismissed with prejudice. The Final Judgment would also dismiss all claims against Justin Sun, Tron Foundation, and BitTorrent Foundation.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.596044/gov.uscourts.nysd.596044.95.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-09'
+- id: c7
+  type: attribution
+  value: DISMISSED WITH PREJUDICE
+  qualifier: claims against Sun, Tron Foundation, and BitTorrent Foundation
+  span: and all of its claims against Sun, Tron Foundation, and BitTorrent Foundation are DISMISSED WITH PREJUDICE, without costs or fees.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.596044/gov.uscourts.nysd.596044.98.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-09'
+- id: c8
+  type: quote
+  value: I am very pleased to confirm that the SEC has moved to dismiss all claims against me, Tron Foundation, and BitTorrent Foundation
+  qualifier: Sun wrote
+  span: '"I am very pleased to confirm that the SEC has moved to dismiss all claims against me, Tron Foundation, and BitTorrent Foundation," Sun wrote Thursday.'
+  url: https://decrypt.co/360201/sec-settle-justin-sun-case-10m-penalty-bittorrent-owner
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
+- id: c9
+  type: figure
+  value: about $75 million
+  qualifier: World Liberty Financial tokens bought
+  span: Sun bought about $75 million worth of World Liberty Financial tokens
+  url: https://www.coindesk.com/policy/2026/03/05/sec-justin-sun-reach-settlement-over-tron-lawsuit
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
+- id: c10
+  type: attribution
+  value: paused last year
+  qualifier: SEC's case against Sun
+  span: The SEC’s case against Sun was paused last year, alongside numerous other cases the agency brought against crypto firms.
+  url: https://www.coindesk.com/policy/2026/03/05/sec-justin-sun-reach-settlement-over-tron-lawsuit
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
+- id: c11
+  type: attribution
+  value: sued the company
+  qualifier: alleging that it froze his holdings
+  span: Sun, one of the largest publicly known investors in World Liberty, sued the company on Tuesday, alleging that it froze his holdings.
+  url: https://www.cnbc.com/2026/04/25/trump-hosts-crypto-contest-winners-at-mar-a-lago-as-his-coin-languishes.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 ---
 
-The SEC filed a proposed settlement on March 5, 2026, ending its three-year civil fraud case against Tron founder Justin Sun and affiliated entities. Under the terms, Rainberry Inc. (the company behind the BitTorrent protocol, formerly BitTorrent Inc., operating within the Tron ecosystem) agreed to pay a **$10 million civil penalty**. In exchange, all charges against Justin Sun personally, the Tron Foundation, and the BitTorrent Foundation were **dismissed with prejudice** — meaning the SEC cannot refile the same claims against them in the future.
+On March 5, 2026, the SEC filed a proposed final judgment to settle its civil case against Justin Sun, Tron Foundation, BitTorrent Foundation and Rainberry, Inc. The case is SEC v. Sun, No. 1:23-cv-02433, in the Southern District of New York. If the court approved it, the SEC said, the judgment would order Rainberry to pay a $10 million civil penalty and permanently enjoin it from violating Section 17(a)(3) of the Securities Act.
 
-**Original charges (filed March 22, 2023, SDNY, case 1:23-cv-02433):** The SEC alleged defendants sold TRX and BTT tokens as unregistered securities, conducted an extensive wash-trading scheme (over 600,000 fabricated trades between Sun-controlled accounts to artificially inflate TRX trading volume), and made undisclosed payments to celebrity promoters. The original complaint also named celebrities including DeAndre Cortez Way (Soulja Boy) and Austin Mahone for their promotional roles.
+The SEC's litigation release says the judgment would dismiss, with prejudice, the remaining claims against Rainberry and all claims against the other Tron defendants. The SEC's letter to the court words it differently. It says the remaining claims against Rainberry would be dismissed with prejudice, and that the judgment would also dismiss all claims against Sun, Tron Foundation and BitTorrent Foundation.
 
-**Capture-cascade context:** This settlement closes the regulatory-capture arc constructed through Sun's investment-for-influence sequence. Sun invested $75 million in World Liberty Financial — a Trump-affiliated crypto venture — beginning January 2025. The SEC paused enforcement proceedings in February 2025, weeks after Sun was named a WLFI adviser. The March 2026 settlement, settling for $10M against what could have been substantially larger penalties plus an injunction against Sun personally, fits the pattern documented across this timeline of regulatory relief flowing to actors who made large financial bets on Trump-adjacent vehicles.
+A final judgment followed. It states that all of the SEC's claims against Sun, Tron Foundation and BitTorrent Foundation are dismissed with prejudice.
 
-**Neither side admitted wrongdoing.** Sun stated he was "very pleased to confirm that the SEC has moved to dismiss all claims against me" and pledged to "continue to focus on accelerating innovation." Settlement subject to final federal court approval in SDNY at time of filing.
+According to the SEC, the defendants consented to the judgment without admitting or denying the allegations as to Rainberry. Sun wrote on X, as Decrypt quoted him: "I am very pleased to confirm that the SEC has moved to dismiss all claims against me, Tron Foundation, and BitTorrent Foundation."
 
-**Post-settlement note:** Sun subsequently sued World Liberty Financial in April 2026, alleging his $45 million investment was mishandled — suggesting the WLFI relationship deteriorated even as the regulatory benefit was delivered (see the WLFI collapse entry below).
+CoinDesk reported that Sun bought about $75 million worth of World Liberty Financial tokens, and that the SEC's case against him was paused last year. CNBC later reported that Sun sued World Liberty Financial, alleging that it froze his holdings.
 
-**Related entries (the investment-for-influence arc):** [[2025-01-19--justin-sun-75-million-investment]] · [[2025-02-27--sec-justin-sun-fraud-case-paused]] · [[2025-02-28--justin-sun-sec-investigation-paused]] · [[2026-05-04--wlfi-token-new-all-time-lows-bloomberg-reports-undisclosed-private-sale]]
+Related entries: [[2025-01-19--justin-sun-75-million-investment]] · [[2025-02-27--sec-justin-sun-fraud-case-paused]] · [[2025-02-28--justin-sun-sec-investigation-paused]] · [[2026-04-21--sun-sues-wlfi-frozen-assets-sworn-litigation-disclosure]] · [[2026-05-04--wlfi-token-new-all-time-lows-bloomberg-reports-undisclosed-private-sale]]

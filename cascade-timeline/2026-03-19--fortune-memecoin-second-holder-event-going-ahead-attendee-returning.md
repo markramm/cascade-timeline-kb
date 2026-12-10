@@ -44,120 +44,151 @@ corrections:
   why: "Neither Fortune page says 'only'. The March 20 page says the coin 'has an actual benefit: a chance to get closer to power'."
   found_by: "worker tick1209k-a"
 event_date_claim: c1
+verification: source-verified
 claims:
 - id: c1
   type: date
-  value: "2026-03-19"
-  span: "Published: 2026-03-19 (jsonld:datePublished)"
+  value: '2026-03-19'
+  span: 'Published: 2026-03-19 (jsonld:datePublished)'
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c2
   type: attribution
-  value: "inviting top holders out to a meal"
-  span: "President Donald Trump’s memecoin team is inviting top holders out to a meal—again."
+  value: inviting top holders out to a meal
+  span: President Donald Trump’s memecoin team is inviting top holders out to a meal—again.
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c3
   type: date
-  value: "May 2025"
-  qualifier: "dinner held at the Trump family’s Virginia golf club"
-  span: "In May 2025, the top 220 holders of Trump’s memecoin—launched just days before his inauguration in January 2025—attended a dinner held at the Trump family’s Virginia golf club."
+  value: May 2025
+  qualifier: dinner held at the Trump family’s Virginia golf club
+  span: In May 2025, the top 220 holders of Trump’s memecoin—launched just days before his inauguration in January 2025—attended a dinner held at the Trump family’s Virginia golf club.
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c4
   type: figure
-  value: "220"
-  qualifier: "top 220 holders"
-  span: "In May 2025, the top 220 holders of Trump’s memecoin—launched just days before his inauguration in January 2025—attended a dinner held at the Trump family’s Virginia golf club."
+  value: '220'
+  qualifier: top 220 holders
+  span: In May 2025, the top 220 holders of Trump’s memecoin—launched just days before his inauguration in January 2025—attended a dinner held at the Trump family’s Virginia golf club.
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c5
   type: quote
-  value: "Walmart steak, man."
-  qualifier: "texted Fortune while he was at the banquet"
-  span: "texted Fortune while he was at the banquet. “Walmart steak, man.”"
+  value: Walmart steak, man.
+  qualifier: texted Fortune while he was at the banquet
+  span: texted Fortune while he was at the banquet. “Walmart steak, man.”
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c6
   type: figure
-  value: "about $40,000"
-  qualifier: "still owns"
-  span: "While he sold a portion of his holdings, he still owns about $40,000 in the cryptocurrency."
+  value: about $40,000
+  qualifier: still owns
+  span: While he sold a portion of his holdings, he still owns about $40,000 in the cryptocurrency.
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c7
   type: attribution
-  value: "plans to attend again"
-  span: "plans to attend again, despite his previous complaints about the food, and other attendees from the last dinner are also considering going this year, he told Fortune."
+  value: plans to attend again
+  span: plans to attend again, despite his previous complaints about the food, and other attendees from the last dinner are also considering going this year, he told Fortune.
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c8
   type: attribution
-  value: "a White House official told Fortune"
-  qualifier: "Trump’s attendance isn’t yet confirmed"
-  span: "While the website advertising the conference in all capital letters says the President will be in attendance, a White House official told Fortune that Trump’s attendance isn’t yet confirmed."
+  value: a White House official told Fortune
+  qualifier: Trump’s attendance isn’t yet confirmed
+  span: While the website advertising the conference in all capital letters says the President will be in attendance, a White House official told Fortune that Trump’s attendance isn’t yet confirmed.
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c9
   type: figure
-  value: "297"
-  qualifier: "top 297 holders"
-  span: "This time, the attendee list has expanded to include the top 297 holders of $TRUMP."
+  value: '297'
+  qualifier: top 297 holders
+  span: This time, the attendee list has expanded to include the top 297 holders of $TRUMP.
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c10
   type: attribution
-  value: "Bill Zanker"
-  qualifier: "organizing another event"
-  span: "In spite of the media circus and crowd of protesters that the last dinner attracted, Bill Zanker, a longtime Trump business partner who’s behind the memecoin, is organizing another event."
+  value: Bill Zanker
+  qualifier: organizing another event
+  span: In spite of the media circus and crowd of protesters that the last dinner attracted, Bill Zanker, a longtime Trump business partner who’s behind the memecoin, is organizing another event.
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c11
   type: attribution
-  value: "Critics, including Democratic lawmakers, called the dinner a blatant pay-for–access scheme"
-  span: "Critics, including Democratic lawmakers, called the dinner a blatant pay-for–access scheme."
+  value: Critics, including Democratic lawmakers, called the dinner a blatant pay-for–access scheme
+  span: Critics, including Democratic lawmakers, called the dinner a blatant pay-for–access scheme.
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c12
   type: attribution
-  value: "an actual benefit"
-  qualifier: "a chance to get closer to power"
-  span: "Unlike other such coins, such as PEPE or Dogecoin, $TRUMP coins have an actual benefit: a chance to get closer to power and perhaps even meet the president himself."
+  value: an actual benefit
+  qualifier: a chance to get closer to power
+  span: 'Unlike other such coins, such as PEPE or Dogecoin, $TRUMP coins have an actual benefit: a chance to get closer to power and perhaps even meet the president himself.'
   url: https://fortune.com/2026/03/20/trump-memecoin-gala-white-house-crypto-playbook/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c13
   type: date
-  value: "2026-03-20"
-  span: "Published: 2026-03-20 (jsonld:datePublished)"
+  value: '2026-03-20'
+  span: 'Published: 2026-03-20 (jsonld:datePublished)'
   url: https://fortune.com/2026/03/20/trump-memecoin-gala-white-house-crypto-playbook/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c14
   type: date
-  value: "March 19, 2026"
-  span: "March 19, 2026, 10:29 AM ET"
+  value: March 19, 2026
+  span: March 19, 2026, 10:29 AM ET
   url: https://fortune.com/2026/03/19/trump-memecoin-dinner-nicholas-pinto-bill-zanker/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 - id: c15
   type: date
-  value: "March 20, 2026"
-  span: "March 20, 2026, 2:15 PM ET"
+  value: March 20, 2026
+  span: March 20, 2026, 2:15 PM ET
   url: https://fortune.com/2026/03/20/trump-memecoin-gala-white-house-crypto-playbook/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-09'
 ---
 
 Fortune reported on March 19, 2026 that the $TRUMP memecoin team is inviting its top holders out to a meal again. The attendee list has expanded to the top 297 holders. Fortune names Bill Zanker, a longtime Trump business partner, as organizing the event.
