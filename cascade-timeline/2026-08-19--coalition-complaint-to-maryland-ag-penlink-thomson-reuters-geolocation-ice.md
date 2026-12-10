@@ -35,6 +35,9 @@ sources:
     date: '2026-08-20'
     tier: 1
 verification: source-verified
+coverage:
+  - url: https://theramm.transparencycascade.org/p/ice-backed-off-thomson-reuters-then
+    title: "ICE 'Backed Off' Thomson Reuters. Then It Committed $19.65 Million."
 claims:
 - id: c1
   type: date

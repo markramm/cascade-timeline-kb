@@ -290,6 +290,8 @@ claims:
 coverage:
 - url: https://theramm.transparencycascade.org/p/a-nice-little-database-what-ices
   title: "'A Nice Little Database': What ICE's Own Filings Show"
+- url: https://theramm.transparencycascade.org/p/ice-backed-off-thomson-reuters-then
+  title: "ICE 'Backed Off' Thomson Reuters. Then It Committed $19.65 Million."
 updates:
 - date: '2026-11-27'
   date_kind: award date (reported)

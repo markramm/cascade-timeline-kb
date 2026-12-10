@@ -34,6 +34,9 @@ related_events:
   - 2026-07-14--ice-sole-source-notice-125m-thomson-reuters-special-services-clear-data-withdrawn-then-awarded-one-offer
 event_date_claim: c1
 verification: source-verified
+coverage:
+  - url: https://theramm.transparencycascade.org/p/ice-backed-off-thomson-reuters-then
+    title: "ICE 'Backed Off' Thomson Reuters. Then It Committed $19.65 Million."
 claims:
 - id: c1
   type: date

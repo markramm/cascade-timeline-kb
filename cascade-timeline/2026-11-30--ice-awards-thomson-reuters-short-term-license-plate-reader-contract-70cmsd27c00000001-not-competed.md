@@ -34,6 +34,9 @@ related_events:
   - 2026-11-27--ice-places-19-65m-thomson-reuters-order-under-bpa-fully-obligated-office-of-intelligence
 event_date_claim: c1
 verification: source-verified
+coverage:
+  - url: https://theramm.transparencycascade.org/p/ice-backed-off-thomson-reuters-then
+    title: "ICE 'Backed Off' Thomson Reuters. Then It Committed $19.65 Million."
 claims:
 - id: c1
   type: date
