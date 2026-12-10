@@ -170,12 +170,22 @@ claims:
   outcome: verified
   checked: '2026-12-02'
 - type: figure
-  value: $16,703,366.80 (two-year cost
+  value: $16,703,366.80
+  qualifier: two-year cost
   span: 'Total Contract Action Value: $16,703,366.80 (two-year cost; includes $SM for contingencies)'
   url: https://kennedy.house.gov/UploadedFiles/Kennedy_S1_SIGNED_Response_and_Enclosures_9.29.26.pdf
   read: fetched
   source_kind: primary
   id: u11
+  outcome: verified
+  checked: '2026-12-02'
+- type: figure
+  value: two-year cost
+  span: 'Total Contract Action Value: $16,703,366.80 (two-year cost; includes $SM for contingencies)'
+  url: https://kennedy.house.gov/UploadedFiles/Kennedy_S1_SIGNED_Response_and_Enclosures_9.29.26.pdf
+  read: fetched
+  source_kind: primary
+  id: u11b
   outcome: verified
   checked: '2026-12-02'
 - type: quote
@@ -283,7 +293,7 @@ updates:
 ---
 
 
-New York Governor Kathy Hochul confronted ICE and contractor Akima Infrastructure Protection LLC over a soft-sided tent structure already built at the Buffalo Federal Detention Facility in Batavia, NY, designed to house 100 women. The NY Department of Environmental Conservation and Department of Health sent formal letters to ICE and Akima stating they received no prior information or outreach about the project. Hochul demanded permits and answers on health conditions, saying "There's no reason for ICE to expand any facility in New York State, full stop." Federal records show Akima holds an indefinite-delivery contract for Batavia detention with a ceiling of roughly $545.6 million through 2029; on September 29, 2026, ICE obligated $7.18 million for the soft-sided tent.
+New York Governor Kathy Hochul confronted ICE and contractor Akima Infrastructure Protection LLC over a soft-sided tent structure, which Eyes on ICE described as already standing, at the Buffalo Federal Detention Facility in Batavia, NY, designed to house 100 women. The NY Department of Environmental Conservation and Department of Health sent formal letters to ICE and Akima stating they received no prior information or outreach about the project. Hochul demanded permits and answers on health conditions, saying "There's no reason for ICE to expand any facility in New York State, full stop." Federal records show Akima holds an indefinite-delivery contract for Batavia detention with a ceiling of roughly $545.6 million through 2029; on September 29, 2026, ICE obligated $7.18 million for the soft-sided tent by modification P00002 to an existing Akima order.
 
 Related events: [[2026-08-28--ice-solicits-no-bid-batavia-detention-expansion-10-25m-bypassing-local-review]], [[2026-09-29--ice-batavia-soft-sided-expansion-17m-mullin-letter-kennedy]], [[2026-07-09--ice-batavia-hard-sided-expansion-after-new-york-jail-ban]]
 
