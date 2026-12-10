@@ -281,6 +281,87 @@ claims:
   source_kind: primary
   outcome: unreachable
   checked: '2026-12-08'
+- type: date
+  value: November 20, 2026
+  span: 'So Ordered: /s/ Jamel K. Semper Hon. Jamel K. Semper U.S. District Judge Dated: November 20, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.58.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-09'
+- type: posture
+  value: So Ordered
+  span: 'So Ordered: /s/ Jamel K. Semper Hon. Jamel K. Semper U.S. District Judge Dated: November 20, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.58.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-09'
+- type: posture
+  value: they intend to file a motion to enforce this Court’s May 12, 2026 Order
+  span: Plaintiffs write to advise the Court that they intend to file a motion to enforce this Court’s May 12, 2026 Order.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.58.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u20
+  outcome: verified
+  checked: '2026-12-09'
+- type: posture
+  value: Plaintiffs seek expedited consideration of their forthcoming motion to enforce
+  span: Because the text of the contract itself makes clear that work pursuant to the contract would begin immediately upon its execution, Plaintiffs seek expedited consideration of their forthcoming motion to enforce.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.58.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2026-12-09'
+- type: date
+  value: Due November 23
+  span: 'To that end, Plaintiffs respectfully request that the Court enter the following briefing schedule on their forthcoming motion: • Plaintiffs’ motion: Due November 23 • Defendants’ opposition: Due December 2 • Plaintiffs’ reply: Due December 7'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.58.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2026-12-09'
+- type: date
+  value: Due December 2
+  span: 'To that end, Plaintiffs respectfully request that the Court enter the following briefing schedule on their forthcoming motion: • Plaintiffs’ motion: Due November 23 • Defendants’ opposition: Due December 2 • Plaintiffs’ reply: Due December 7'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.58.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u23
+  outcome: verified
+  checked: '2026-12-09'
+- type: date
+  value: Due December 7
+  span: 'To that end, Plaintiffs respectfully request that the Court enter the following briefing schedule on their forthcoming motion: • Plaintiffs’ motion: Due November 23 • Defendants’ opposition: Due December 2 • Plaintiffs’ reply: Due December 7'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.58.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u24
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: Judge Jamel Semper agreed to expedite the case deadlines
+  span: On November 20, Judge Jamel Semper agreed to expedite the case deadlines.
+  url: https://www.projectsaltbox.com/p/follow-the-money-october-and-november
+  read: fetched
+  source_kind: secondary
+  id: u25
+  outcome: verified
+  checked: '2026-12-09'
+- type: posture
+  value: Defendants do not consent to the above proposed schedule
+  span: Plaintiffs have conferred with counsel for Defendants, who has advised that Defendants do not consent to the above proposed schedule.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.58.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u26
+  outcome: verified
+  checked: '2026-12-09'
 sources:
 - title: Plaintiffs' Status Report, New Jersey v. ICE, D.N.J. 2:26-cv-02884, ECF 51 (Nov. 6, 2026)
   url: https://www.projectsaltbox.com/api/v1/file/3d3ae24b-5248-4184-9b79-b61537a6fd27.pdf
@@ -317,6 +398,16 @@ sources:
   publisher: U.S. District Court for the District of New Jersey (via RECAP)
   date: '2026-12-07'
   tier: 1
+- title: Letter order, New Jersey v. ICE, 2:26-cv-02884 (D.N.J.), ECF 58 (Nov. 20, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.58.0_1.pdf
+  publisher: U.S. District Court for the District of New Jersey (via RECAP)
+  date: '2026-11-20'
+  tier: 1
+- title: Follow the Money - October and November 2026
+  url: https://www.projectsaltbox.com/p/follow-the-money-october-and-november
+  publisher: Project Salt Box
+  date: '2026-12-09'
+  tier: 2
 tags:
 - ice-warehouses
 - detention-expansion
@@ -378,6 +469,23 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: detention-expansion
+- date: '2026-11-20'
+  date_kind: order date
+  heading: Judge Semper endorses New Jersey's letter asking for an expedited briefing schedule on its motion to enforce
+  claims:
+  - u16
+  - u19
+  - u20
+  - u21
+  - u22
+  - u23
+  - u24
+  - u25
+  - u26
+  event_date_claim: u16
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-expansion
 ---
 
 In a status report filed Nov. 6 in their suit against ICE, New Jersey and Roxbury Township told the court that counsel for DHS had advised them "for the first time" that DHS had decided to proceed with pursuing a detention facility at its Roxbury warehouse (filed 11/06/26). The plaintiffs said they contacted DHS after public reporting that DHS had entered a $31.8 million contract to convert the site. DHS counsel could not confirm the report but said "money has been obligated for maintenance, design of ICE’s preferred alternative, and the NEPA analysis of that design." A stipulated order the court entered on May 12, 2026 bars converting the site into a detention center; the plaintiffs wrote that a conversion contract would raise "significant concerns" about DHS's compliance with it. They also cited DHS's admission that on two occasions in September, Immigration and Customs Enforcement (ICE) used the parking lot of the Roxbury warehouse to process individuals whom ICE had apprehended.
@@ -401,3 +509,9 @@ Defendants opposed the motion to enforce in a brief signed the 7th day of Decemb
 A declaration filed with the opposition says the Training Unit "used it four to five days per week" at the warehouse between October 1 and December 1, 2026. The declaration also says ERO Newark "has brought and stored vehicles inside the facility, and set up moveable walls within it." It describes this as training.
 
 The docket says the motion is set for 12/21/2026. Plaintiffs' reply is due on or before December 14, 2026.
+
+## Update (2026-11-20, order date): Judge Semper endorses New Jersey's letter asking for an expedited briefing schedule on its motion to enforce
+
+On November 20, 2026, Judge Jamel K. Semper endorsed a letter from the State of New Jersey. The endorsement reads So Ordered above the judge's signature block. In the letter, Plaintiffs said they intend to file a motion to enforce the Court's May 12, 2026 Order and that they seek expedited consideration of the forthcoming motion. The letter proposed that the motion be due November 23, the opposition December 2 and the reply December 7, and said Defendants do not consent to the proposed schedule.
+
+Project Salt Box's December report says that on November 20, Judge Jamel Semper agreed to expedite the case deadlines; the order text above is the primary record.
