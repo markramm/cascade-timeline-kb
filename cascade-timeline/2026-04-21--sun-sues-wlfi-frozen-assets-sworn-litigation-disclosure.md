@@ -31,6 +31,26 @@ sources:
   outlet: CourtListener / PACER (docket record)
   date: '2026-04-21'
   tier: 1
+- title: Civil Minutes, Aug. 20, 2026 hearing, Dkt. 64
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.64.0.pdf
+  publisher: U.S. District Court, N.D. Cal. (via CourtListener RECAP)
+  date: '2026-08-21'
+  tier: 1
+- title: Transcript of Aug. 20, 2026 hearing, Dkt. 65
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.65.0.pdf
+  publisher: U.S. District Court, N.D. Cal. (via CourtListener RECAP)
+  date: '2026-08-25'
+  tier: 1
+- title: Defendant's Opposition to Motion for Sanctions, Dkt. 74
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.74.0.pdf
+  publisher: U.S. District Court, N.D. Cal. (via CourtListener RECAP)
+  date: '2026-11-16'
+  tier: 1
+- title: Stipulation and Proposed Order, Dkt. 67
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.67.0.pdf
+  publisher: U.S. District Court, N.D. Cal. (via CourtListener RECAP)
+  date: '2026-08-27'
+  tier: 1
 status: reported
 capture_lanes:
 - Financial Capture
@@ -67,6 +87,55 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf
   read: fetched
   source_kind: primary
+- type: date
+  value: August 20, 2026
+  span: Pursuant to the Court’s direction at the August 20, 2026, hearing on the Motion to Compel
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.67.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: maybe a majority
+  span: that at least some -- maybe a majority of the claims -- are
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.65.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: a statement listing the claims to be sent to arbitration
+  span: The parties will jointly file by August 27, 2026, a statement listing the claims to be sent to arbitration.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.64.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: remains pending
+  span: request that remains pending). See ECF No. 40 at Relief Requested.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.74.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-09'
+updates:
+- date: '2026-08-20'
+  date_kind: hearing date
+  heading: Judge Donato hears World Liberty's motion to compel arbitration and orders a joint chart; no ruling entered
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: sun-v-world-liberty
 ---
 
 On **April 21, 2026** (filing date), **Justin Sun** and two affiliated entities — **Blue Anthem Limited** and **Black Anthem Limited** — filed a civil complaint against **World Liberty Financial LLC** in the **U.S. District Court for the Northern District of California**, case **3:26-cv-03360**, assigned to **Judge James Donato**. The complaint alleges breach of contract, fraudulent misrepresentation, and related claims arising from WLFI's freeze of Sun's WLFI-token holdings. **Everything below attributed to "the complaint" or "Sun alleges" is one party's allegation in an unverified civil complaint, not an adjudicated fact** — WLFI had not filed a public response as of this entry, and no court has ruled on the merits of these allegations.
@@ -158,3 +227,7 @@ Litigation between two parties who both benefited from the Trump-crypto alignmen
 **Case-number caution**: a case number is unique only within its district. `3:26-cv-03360` is also assigned to unrelated matters in other districts, so any citation to this docket should carry N.D. Cal.
 
 **Correction (2026-12-07):** an earlier version reversed counsel. The signature blocks show Cahill Gordon & Reindel and Keker, Van Nest & Peters as "Attorneys for Plaintiffs" (Sun's sanctions motion, Dkt. 70, Nov. 2, 2026) and Quinn Emanuel as "Attorneys for Defendant World Liberty Financial" (supplemental disclosure, Dkt. 66, Aug. 26, 2026), N.D. Cal. 3:26-cv-03360-JD.
+
+## Update (2026-08-20, hearing date): Judge Donato hears World Liberty's motion to compel arbitration and orders a joint chart; no ruling entered
+
+At the August 20, 2026 hearing on World Liberty's motion to compel arbitration, Judge Donato said at least some, and maybe a majority, of the claims appear subject to arbitration clauses. The court's minutes direct the parties to jointly file a statement listing the claims to be sent to arbitration. World Liberty's opposition to Sun's sanctions motion says its request remains pending, so the docket shows no ruling on the motion.

@@ -31,6 +31,11 @@ sources:
   outlet: Protos
   date: '2026-05-04'
   tier: 2
+- title: World Liberty's Notice of Pendency of Other Action, Dkt. 35
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.35.0.pdf
+  publisher: U.S. District Court, N.D. Cal. (via CourtListener RECAP)
+  date: '2026-05-05'
+  tier: 1
 status: reported
 capture_lanes:
 - Financial Capture
@@ -39,6 +44,10 @@ capture_lanes:
 - Regulatory Capture
 coverage: []
 corrections:
+- date: '2026-12-09'
+  was: "Said a judge in the federal Sun v. World Liberty case denied World Liberty's motion to compel arbitration on Aug. 20-21, 2026."
+  now: "The Aug. 20, 2026 hearing produced no ruling; the minute entry orders a joint chart of claims, and World Liberty's Nov. 16, 2026 opposition (ECF No. 74) calls its arbitration request one \"that remains pending.\""
+  found_by: "task payer-map-sun-v-world-liberty-what-the-record-says-sun-paid-and-was-promised (2026-12-09); read against ECF 64, 65 and 74"
 - date: '2026-10-08'
   was: "This entry's canonical date field follows the   task's originating framing of May 5; **the filing itself occurred May 4, 2026**"
   now: "This entry's date field has been corrected to the filing date (the file id was corrected from May 5 to May 4 on 2026-10-17; old id kept in `previous_ids`); **the filing itself occurred May 4, 2026**"
@@ -59,6 +68,45 @@ claims:
   url: https://www.coindesk.com/policy/2026/05/04/trump-affiliated-world-liberty-sues-justin-sun-for-defamation-after-tron-creator-s-lawsuit
   read: fetched
   source_kind: secondary
+- type: date
+  value: 05/05/26
+  span: Document 35 Filed 05/05/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.35.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: 26TC-247349201
+  span: Case No. 26TC-247349201, pending in the State of Florida, Circuit Court of the Eleventh Judicial
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.35.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-09'
+- type: attribution
+  value: the court has not issued the summons
+  span: As of the time of this filing, the court has not issued the summons, and no further
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.35.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-09'
+updates:
+- date: '2026-05-05'
+  date_kind: filing date
+  heading: World Liberty's federal notice gives the Florida case number as 26TC-247349201
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: sun-v-world-liberty
 ---
 
 **A note on the "inadvertent public record" framing**: nothing in the sourcing for this entry — CoinDesk's and Protos's direct reporting on the filing — supports an "inadvertent disclosure" or "accidental publication" fact pattern. Both outlets report that portions of the complaint are redacted (neither says who made the redactions or why), and neither reports anything being disclosed by mistake. See the Premise Correction section below. If a distinct inadvertent-disclosure event exists in this dispute, it has not been located and is flagged as a research gap.
@@ -145,14 +193,7 @@ characterization in the sourcing gathered for this pass. **Research gap.**
 ## Premise Correction
 
 Framing this event as an "inadvertent public record" would imply some document or fact was disclosed by accident. **Direct extraction of both tier-1/tier-2 sources
-found no such fact pattern.** CoinDesk and Protos both describe redaction of portions of the complaint, without saying who redacted them or why, and neither describes inadvertent exposure. A August 20-21, 2026 development in the *separate* Sun v. WLFI
-N.D. Cal. federal case — a judge denying WLFI's bid to compel arbitration, thereby keeping that
-case in open court rather than confidential arbitration — surfaced in searches and
-is superficially adjacent to "kept public" language, but it (a) postdates this entry's May 2026
-scope by three-and-a-half months, (b) concerns the N.D. Cal. federal suit, not this Florida state
-defamation countersuit, and (c) is a procedural ruling about venue/forum (arbitration vs. open
-court), not a document-disclosure event. It is **not** folded into this entry; if it warrants its
-own timeline entry, it is a distinct event.
+found no such fact pattern.** CoinDesk and Protos both describe redaction of portions of the complaint, without saying who redacted them or why, and neither describes inadvertent exposure. The August 20, 2026 arbitration hearing in the *separate* Sun v. WLFI N.D. Cal. federal case produced no ruling on World Liberty's motion to compel arbitration; World Liberty's November 16, 2026 brief describes that request as one "that remains pending" (ECF No. 74). That federal procedure is not folded into this entry.
 
 ## Why This Event Matters
 
@@ -184,9 +225,7 @@ into sworn pleadings exposed to Rule-11-equivalent sanctions risk under Florida 
 - [ ] **Full text of Sun's response** beyond the "meritless PR stunt" characterization.
 - [ ] **Whether any redacted material in either the Sun or WLFI filings has since become public**
   (by court order, clerical error, or otherwise) — the "inadvertent public record" framing was not corroborated; if a specific inadvertent-disclosure incident exists, it requires separate sourcing.
-- [ ] **The August 20-21, 2026 arbitration ruling** in the separate N.D. Cal. Sun v. WLFI case
-  (judge reportedly denies WLFI's motion to compel arbitration, keeping that case in open court) —
-  a distinct, later procedural event, out of scope here.
+- [ ] **The arbitration motion** in the separate N.D. Cal. Sun v. WLFI case (ECF No. 40): pending as of World Liberty's Nov. 16, 2026 brief.
 
 ## Related Entries
 
@@ -201,3 +240,7 @@ into sworn pleadings exposed to Rule-11-equivalent sanctions risk under Florida 
   personal-leverage captured-X register
 - [[world-liberty-financial]] — *needs organization profile*
 - [[investigation-map-april-2026]]
+
+## Update (2026-05-05, filing date): World Liberty's federal notice gives the Florida case number as 26TC-247349201
+
+World Liberty's notice of the Florida action, filed in the federal docket, names the case as World Liberty Financial LLC v. Yuchen (Justin) Sun, Case No. 26TC-247349201, in the Eleventh Judicial Circuit, Miami-Dade County. The notice says the court had not issued the summons.
