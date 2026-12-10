@@ -1,0 +1,139 @@
+---
+type: timeline_event
+id: 2026-12-09--michigan-senate-passes-sb-1199-30-3-requiring-disclosure-of-paid-political-influencers
+date: '2026-12-09'
+date_kind: vote date (Senate passage)
+title: Michigan Senate Passes SB 1199, 30-3, Requiring Disclosure of Paid Political Influencers
+importance: 5
+status: reported
+captured_by: capture-watch
+cluster: michigan-senate-influence
+event_date_claim: n1
+tags:
+- michigan
+- campaign-finance
+- influencers
+- disclosure
+- paid-creators
+actors:
+- Jeremy Moss
+- Thomas Albert
+- Michigan Senate
+sources:
+- title: Social media influencers must disclose payments from political groups under senate-passed bill
+  url: https://www.fox2detroit.com/news/social-media-influencers-michigan-senate-campaign-finance
+  publisher: FOX 2 Detroit
+  date: '2026-12-09'
+  tier: 2
+- title: Michigan Senate votes for transparency in election content from influencers
+  url: https://www.michiganpublic.org/politics-government/2026-12-09/michigan-senate-votes-for-transparency-in-election-content-from-influencers
+  publisher: Michigan Public (Michigan Public Radio Network)
+  date: '2026-12-09'
+  tier: 2
+verification: source-verified
+claims:
+- id: n1
+  type: date
+  value: 'Dec. 9'
+  qualifier: 'read to the full chamber on'
+  span: 'It cleared the Elections and Ethics committee before being read to the full chamber on Dec. 9.'
+  url: https://www.fox2detroit.com/news/social-media-influencers-michigan-senate-campaign-finance
+  read: fetched
+  source_kind: secondary
+- id: n2
+  type: figure
+  value: '30-3'
+  qualifier: 'SB 1199 passed the Michigan state Senate'
+  span: 'By a 30-3 vote, SB 1199 passed the Michigan state Senate on Wednesday.'
+  url: https://www.fox2detroit.com/news/social-media-influencers-michigan-senate-campaign-finance
+  read: fetched
+  source_kind: secondary
+- id: n3
+  type: attribution
+  value: 'State Sen. Jeremy Moss (D-Bloomfield) sponsored the bill'
+  span: 'State Sen. Jeremy Moss (D-Bloomfield) sponsored the bill.'
+  url: https://www.michiganpublic.org/politics-government/2026-12-09/michigan-senate-votes-for-transparency-in-election-content-from-influencers
+  read: fetched
+  source_kind: secondary
+- id: n13
+  type: attribution
+  value: 'SB 1199'
+  span: 'By a 30-3 vote, SB 1199 passed the Michigan state Senate on Wednesday.'
+  url: https://www.fox2detroit.com/news/social-media-influencers-michigan-senate-campaign-finance
+  read: fetched
+  source_kind: secondary
+- id: n4
+  type: posture
+  value: 'disclose the name and street address of the committee'
+  qualifier: 'someone who was paid to support or oppose a candidate or ballot question on social media'
+  span: 'Require someone who was paid to support or oppose a candidate or ballot question on social media to disclose the name and street address of the committee.'
+  url: https://www.fox2detroit.com/news/social-media-influencers-michigan-senate-campaign-finance
+  read: fetched
+  source_kind: secondary
+- id: n5
+  type: posture
+  value: 'includes the payment made to the individual who posted on social media'
+  span: 'Require an election committee to file a campaign statement that includes the payment made to the individual who posted on social media.'
+  url: https://www.fox2detroit.com/news/social-media-influencers-michigan-senate-campaign-finance
+  read: fetched
+  source_kind: secondary
+- id: n6
+  type: posture
+  value: 'do not have to disclose such payments'
+  qualifier: 'Currently, content creators located in Michigan'
+  span: 'Currently, content creators located in Michigan do not have to disclose such payments.'
+  url: https://www.fox2detroit.com/news/social-media-influencers-michigan-senate-campaign-finance
+  read: fetched
+  source_kind: secondary
+- id: n7
+  type: quote
+  value: 'The problem is the deception.'
+  qualifier: 'Moss said'
+  span: '“The problem is the deception. The idea that they would promote something that seems like organic content, opinion, something out of the goodness of their own heart but they’re really being propped up by a campaign or a candidate to do so,” Moss said.'
+  url: https://www.michiganpublic.org/politics-government/2026-12-09/michigan-senate-votes-for-transparency-in-election-content-from-influencers
+  read: fetched
+  source_kind: secondary
+- id: n8
+  type: quote
+  value: 'I feel there has not been enough time to properly vet this bill in this short lame duck period'
+  qualifier: 'Albert said'
+  span: '“I feel there has not been enough time to properly vet this bill in this short lame duck period,” Albert said.'
+  url: https://www.michiganpublic.org/politics-government/2026-12-09/michigan-senate-votes-for-transparency-in-election-content-from-influencers
+  read: fetched
+  source_kind: secondary
+- id: n9
+  type: attribution
+  value: 'State Sen. Thomas Albert (R-Lowell)'
+  span: 'State Sen. Thomas Albert (R-Lowell) said he appreciated the effort, though he felt it had been rushed.'
+  url: https://www.michiganpublic.org/politics-government/2026-12-09/michigan-senate-votes-for-transparency-in-election-content-from-influencers
+  read: fetched
+  source_kind: secondary
+- id: n10
+  type: posture
+  value: 'Republican-led Michigan House of Representatives'
+  span: 'The bill now goes to the Republican-led Michigan House of Representatives.'
+  url: https://www.michiganpublic.org/politics-government/2026-12-09/michigan-senate-votes-for-transparency-in-election-content-from-influencers
+  read: fetched
+  source_kind: secondary
+- id: n11
+  type: posture
+  value: 'builds upon Proposal 2'
+  span: 'He said the bill builds upon Proposal 2, a ballot measure Michigan voters approved this year.'
+  url: https://www.michiganpublic.org/politics-government/2026-12-09/michigan-senate-votes-for-transparency-in-election-content-from-influencers
+  read: fetched
+  source_kind: secondary
+- id: n12
+  type: posture
+  value: 'Next week will likely be its last chance to pass this legislative term.'
+  span: 'Next week will likely be its last chance to pass this legislative term.'
+  url: https://www.michiganpublic.org/politics-government/2026-12-09/michigan-senate-votes-for-transparency-in-election-content-from-influencers
+  read: fetched
+  source_kind: secondary
+summary: The Michigan Senate voted 30-3 on Dec. 9 to pass SB 1199, which would require people paid to post about candidates or ballot questions on social media to disclose the paying committee, and committees to report those payments. It goes to the Republican-led House in the lame-duck session.
+---
+
+The Michigan Senate passed SB 1199 by a 30-3 vote after it was read to the full chamber on Dec. 9, FOX 2 Detroit reported. The bill, sponsored by state Sen. Jeremy Moss (D-Bloomfield), would require someone who was paid to support or oppose a candidate or ballot question on social media to disclose the name and street address of the committee, and would require an election committee to file a campaign statement that includes the payment made to the individual who posted on social media. Currently, content creators located in Michigan do not have to disclose such payments, according to FOX 2.
+
+Moss said the bill builds upon Proposal 2, a ballot measure Michigan voters approved this year, Michigan Public reported. "The problem is the deception," he said, describing paid posts presented as organic opinion. State Sen. Thomas Albert (R-Lowell) said, "I feel there has not been enough time to properly vet this bill in this short lame duck period." The bill now goes to the Republican-led Michigan House of Representatives; Michigan Public reported that next week will likely be its last chance to pass this legislative term.
+
+Related events: [[2026-11-07--wapo-loomer-paid-60000-undisclosed-political-posts-x-bruesewitz]]

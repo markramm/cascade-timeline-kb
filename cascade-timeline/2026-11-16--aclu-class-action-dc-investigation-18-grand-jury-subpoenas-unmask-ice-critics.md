@@ -176,6 +176,132 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-29'
+- type: date
+  value: December 9, 2026
+  span: December 9, 2026 Respectfully submitted, /s/ Laura Moraff Laura Moraff (NY Bar No. 5929690)*
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-10'
+- type: date
+  value: December 16
+  span: December 16 with grand jury subpoenas that issued as part of Investigation 18
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: compelling Bluesky, Meta, X, and other electronic communication service providers
+  span: compelling Bluesky, Meta, X, and other electronic communication service providers to comply by
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-10'
+- type: date
+  value: December 8, 2026
+  span: On the evening of December 8, 2026, Defendant Jeanine Pirro, via a Special Assistant U.S.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-10'
+- type: date
+  value: December 11, 2026
+  span: members of the putative class—by December 11, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: failure to comply with that criminal process is a crime
+  span: failure to comply with that criminal process is a crime
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-10'
+- type: attribution
+  value: Computer Crime & Intellectual Property Section
+  span: is sending a copy of this letter to the Computer Crime & Intellectual Property Section in the
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-10'
+- type: date
+  value: December 18, 2026
+  span: extended to December 18, 2026, with the understanding that Bluesky would begin its rolling
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-10'
+- type: figure
+  value: '36'
+  span: then the anonymity of Bluesky Poster 1, Bluesky Poster 2, and 36 other putative class members
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: will not initiate any new court actions to compel compliance
+  span: will not initiate any new court actions to compel compliance
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: between now and 12/15
+  span: with subpoenas related to this investigation between now and 12/15.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-10'
+- type: date
+  value: December 14, 2026
+  span: the end of Monday, December 14, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-10'
+- type: date
+  value: December 10 at 2:00 PM
+  span: Defendants be ordered to respond by December 10 at 2:00 PM
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-10'
+- type: attribution
+  value: Bluesky Poster 1
+  span: jury subpoenas—including those issued to unmask Bluesky Poster 1, Bluesky Poster 2, and other
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-10'
 captured_by: capture-watch
 cluster: enforcement-funnel
 lane: Democratic Erosion
@@ -209,6 +335,34 @@ sources:
   publisher: Associated Press (via Boston.com)
   date: '2026-11-27'
   tier: 2
+- title: Application for a Temporary Restraining Order and Provisional Class Certification (ECF 23), Bluesky Poster 1 v. Pirro, No. 1:26-cv-4054 (D.D.C.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.23.0.pdf
+  publisher: U.S. District Court for the District of Columbia (via CourtListener RECAP)
+  date: '2026-12-09'
+  tier: 1
+updates:
+- date: '2026-12-09'
+  date_kind: filing date
+  heading: Plaintiffs seek a TRO after Pirro's office tells Bluesky to comply with Investigation 18 subpoenas
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-subpoenas
 ---
 
 Four pseudonymous social media users filed a class action in the U.S. District Court for the District of Columbia on Monday, November 16 (filing date), challenging grand jury subpoenas that the ACLU says belong to an investigation called "Investigation 18," which targets people who anonymously criticize the Trump administration's immigration enforcement online. The ACLU says the subpoenas for the four users went to Bluesky, X (formerly known as Twitter), and Meta, and that the plaintiffs' initial filings point to 35 subpoenas related to Investigation 18. The case was filed under seal. AP reports that Chief Judge James Boasberg ordered it unsealed on Wednesday, and the ACLU said in a November 27, 2026 release that the unsealed filings were placed on the public docket that day.
@@ -220,3 +374,9 @@ The suit follows an earlier amicus push in the D.C. Circuit over a grand jury su
 Later reporting: Chief Judge Boasberg scheduled a January 6 hearing on the preliminary-injunction request, according to the Associated Press. The AP reports the administration has until December 14 to respond in writing.
 
 Related events: [[2026-10-28--eff-aclu-dc-netchoice-amicus-dc-circuit-grand-jury-subpoena-unmask-reddit-user-after-dhs-withdrew-own]], [[2026-11-09--hsi-estimates-185000-administrative-subpoenas-since-trump-took-office-eff-foia-filing-wired]], [[2026-08-29--dhs-19-usc-1509-customs-summonses-journalists-unions-nonprofits-no-judicial-review]]
+
+## Update (2026-12-09, filing date): Plaintiffs seek a TRO after Pirro's office tells Bluesky to comply with Investigation 18 subpoenas
+
+On December 9, 2026 (filing date), the plaintiffs applied for a temporary restraining order to stop the defendants from compelling Bluesky, Meta, X and other electronic communication service providers to comply by December 16 with Investigation 18 grand jury subpoenas. The application says that on the evening of December 8, 2026, U.S. Attorney Jeanine Pirro's office, through a Special Assistant U.S. Attorney, sent Bluesky a letter saying it must comply with outstanding subpoenas, including those issued to unmask Bluesky Poster 1 and Bluesky Poster 2, by December 11, 2026. According to the filing, the letter said "failure to comply with that criminal process is a crime" and that a copy was going to the Computer Crime & Intellectual Property Section of the Justice Department's Criminal Division.
+
+The plaintiffs say government counsel later told them Bluesky's deadline had been extended to December 18, 2026, with rolling productions starting by December 16, and that full compliance would strip the anonymity of Bluesky Poster 1, Bluesky Poster 2 and 36 other putative class members. The filing quotes government counsel as saying the government "will not initiate any new court actions to compel compliance" with Investigation 18 subpoenas "between now and 12/15." The government asked to answer the TRO with its preliminary-injunction response, due by the end of Monday, December 14, 2026; the plaintiffs asked the court to order a response by December 10 at 2:00 PM.
