@@ -26,7 +26,7 @@ sources:
   url: https://en.wikipedia.org/wiki/Scandals_of_the_Reagan_administration
   tier: 3
   verified: true
-- title: HUD Mismanagement to the Tune of 2.6 Billion
+- title: HUD Mismanagement to the Tune of $2.6 Billion
   outlet: Daily Press
   url: https://www.dailypress.com/1989/07/30/hud-mismanagement-to-the-tune-of-26-billion/
   tier: 2

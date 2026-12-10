@@ -41,7 +41,7 @@ sources:
   outlet: CoinDesk
   date: '2025-05-01'
   tier: 2
-- title: Trump family crypto venture tapped as part of 2B Emirati-backed investment deal
+- title: Trump family crypto venture tapped as part of $2B Emirati-backed investment deal
   url: https://abcnews.go.com/US/trump-family-crypto-venture-tapped-part-2b-emirati/story?id=121415842
   outlet: ABC News
   date: '2025-05-01'
