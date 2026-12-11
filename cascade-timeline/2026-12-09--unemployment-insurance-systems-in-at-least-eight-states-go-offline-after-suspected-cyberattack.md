@@ -33,6 +33,11 @@ sources:
   publisher: The Guardian (AP, Washington Post)
   date: '2026-12-10'
   tier: 2
+- title: US Labor Department says it's investigating AI-assisted attacks that hit state unemployment systems
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  publisher: The Associated Press (via ABC7 News)
+  date: '2026-12-10'
+  tier: 2
 verification: source-verified
 claims:
 - id: r1
@@ -224,6 +229,96 @@ claims:
   id: u12
   outcome: verified
   checked: '2026-12-10'
+- type: date
+  value: late Wednesday
+  span: In a statement late Wednesday, Inspector General Anthony D'Esposito said federal and state agencies are working together. “We remain committed to safeguarding the integrity of these critical programs, protecting American workers and taxpayers, and holding those responsible accountable,” he said.
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-10'
+- type: attribution
+  value: Inspector General Anthony D'Esposito
+  span: In a statement late Wednesday, Inspector General Anthony D'Esposito said federal and state agencies are working together. “We remain committed to safeguarding the integrity of these critical programs, protecting American workers and taxpayers, and holding those responsible accountable,” he said.
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: is being investigated
+  span: An artificial intelligence -assisted cyberattack that hit unemployment insurance websites in at least 17 states over the past week is being investigated, the U.S. Department of Labor's Office of the Inspector General said.
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-10'
+- type: figure
+  value: at least 17 states
+  span: An artificial intelligence -assisted cyberattack that hit unemployment insurance websites in at least 17 states over the past week is being investigated, the U.S. Department of Labor's Office of the Inspector General said.
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: has taken down websites to protect information amid attacks
+  span: Officials in Illinois and Iowa announced this week that the technology vendor CGI, which provides payment services in several states, has taken down websites to protect information amid attacks. Officials in Arizona say they’re re-running the payroll from two weeks ago because of the same issue, meaning some workers may get the wrong amounts.
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  read: fetched
+  source_kind: secondary
+  id: u17
+  outcome: verified
+  checked: '2026-12-10'
+- type: attribution
+  value: Officials in Illinois and Iowa
+  span: Officials in Illinois and Iowa announced this week that the technology vendor CGI, which provides payment services in several states, has taken down websites to protect information amid attacks. Officials in Arizona say they’re re-running the payroll from two weeks ago because of the same issue, meaning some workers may get the wrong amounts.
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  read: fetched
+  source_kind: secondary
+  id: u18
+  outcome: verified
+  checked: '2026-12-10'
+- type: date
+  value: Thursday afternoon
+  span: South Carolina officials confirmed Thursday afternoon that their unemployment insurance tax system — which employers use to report wages and pay taxes — had been affected by a “cyber incident” in which an unauthorized user was able to access the full name, partial Social Security number and wage information for about 2,400 workers.
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: cyber incident
+  span: South Carolina officials confirmed Thursday afternoon that their unemployment insurance tax system — which employers use to report wages and pay taxes — had been affected by a “cyber incident” in which an unauthorized user was able to access the full name, partial Social Security number and wage information for about 2,400 workers.
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  read: fetched
+  source_kind: secondary
+  id: u20
+  outcome: verified
+  checked: '2026-12-10'
+- type: figure
+  value: about 2,400 workers
+  span: South Carolina officials confirmed Thursday afternoon that their unemployment insurance tax system — which employers use to report wages and pay taxes — had been affected by a “cyber incident” in which an unauthorized user was able to access the full name, partial Social Security number and wage information for about 2,400 workers.
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  read: fetched
+  source_kind: secondary
+  id: u21
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: full name, partial Social Security number and wage information
+  span: South Carolina officials confirmed Thursday afternoon that their unemployment insurance tax system — which employers use to report wages and pay taxes — had been affected by a “cyber incident” in which an unauthorized user was able to access the full name, partial Social Security number and wage information for about 2,400 workers.
+  url: https://abc7news.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/
+  read: fetched
+  source_kind: secondary
+  id: u22
+  outcome: verified
+  checked: '2026-12-10'
 summary: State unemployment insurance systems were offline in at least eight states on Dec 9, Reuters reported, with Maryland citing a cybersecurity incident. The Washington Post reported at least 17 states were hit, according to a Labor Department call with state officials.
 updates:
 - date: '2026-12-09'
@@ -246,6 +341,24 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: guardrails
+- date: '2026-12-09'
+  date_kind: statement date (Labor Department inspector general, late Wednesday)
+  heading: Labor Department inspector general investigating AI-assisted attack; vendor CGI takes down payment sites; South Carolina reports wage data accessed
+  claims:
+  - u13
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  - u21
+  - u22
+  event_date_claim: u13
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: cyber-defense-capacity
 ---
 
 Labor department systems supporting unemployment benefits were unavailable on Wednesday, Dec 9, in at least eight states, Reuters reported: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. One of the affected states said the disruption was caused by a cybersecurity incident. Maryland's labor department said its system was "temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system."
@@ -257,3 +370,9 @@ The Washington Post reported, citing a Labor Department call with state official
 CBS reported that a government official told the AP that AI attacks had hit the unemployment systems of at least 17 states. CBS reported that an official in an affected state, who was not authorized to speak publicly, said the attacks began Dec. 4. The official described spikes in unemployment insurance claims from deceased people. The official also described an unusual number of changes to claimants' email and banking information.
 
 In Wisconsin, Gov. Tony Evers's spokesperson, Britt Cudaback, said officials took the portal offline to protect claimants' information. The Kansas Department of Labor wrote that its portal was dealing with a "technical incident". CBS reported that it remained unclear who might be behind the suspected attacks or whether they were coordinated. CBS reported that the Labor Department said a criminal investigation was underway.
+
+## Update (2026-12-09, statement date (Labor Department inspector general, late Wednesday)): Labor Department inspector general investigating AI-assisted attack; vendor CGI takes down payment sites; South Carolina reports wage data accessed
+
+In a statement late Wednesday, Labor Department Inspector General Anthony D'Esposito said his office is investigating an artificial intelligence-assisted cyberattack that hit unemployment insurance websites in at least 17 states over the past week, the Associated Press reported. Officials in Illinois and Iowa said the technology vendor CGI, which provides payment services in several states, has taken down websites to protect information amid attacks.
+
+South Carolina officials confirmed Thursday afternoon that the state's unemployment insurance tax system had been affected by a “cyber incident” in which an unauthorized user was able to access the full name, partial Social Security number and wage information for about 2,400 workers, the AP reported.

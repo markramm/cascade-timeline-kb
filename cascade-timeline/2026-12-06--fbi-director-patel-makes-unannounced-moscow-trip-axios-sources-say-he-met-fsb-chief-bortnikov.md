@@ -57,6 +57,11 @@ sources:
   publisher: Kyiv Post
   date: '2026-12-09'
   tier: 2
+- title: FBI Director Kash Patel made unannounced visit to Russia, US attorney general confirms
+  url: https://www.kob.com/ap-top-news/fbi-director-kash-patel-made-unannounced-visit-to-russia-us-attorney-general-confirms/
+  publisher: The Associated Press (via KOB)
+  date: '2026-12-09'
+  tier: 2
 verification: captured
 claims:
 - id: m1
@@ -379,6 +384,51 @@ claims:
   id: u11
   outcome: verified
   checked: '2026-12-10'
+- type: date
+  value: Wednesday
+  span: WASHINGTON (AP) — FBI Director Kash Patel made an unannounced visit to Russia in recent days for what Attorney General Todd Blanche described Wednesday as discussions with his law enforcement counterparts in that country.
+  url: https://www.kob.com/ap-top-news/fbi-director-kash-patel-made-unannounced-visit-to-russia-us-attorney-general-confirms/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: coordination and work and discussions
+  span: It was not immediately clear with whom Patel met, but Blanche, asked at an unrelated news conference about the visit, said the trip was about “coordination and work and discussions” with Russian officials.
+  url: https://www.kob.com/ap-top-news/fbi-director-kash-patel-made-unannounced-visit-to-russia-us-attorney-general-confirms/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: This has to do with cybersecurity, it has to do with anti-terrorism and other issues where we don’t necessarily agree
+  span: “This has to do with cybersecurity, it has to do with anti-terrorism and other issues where we don’t necessarily agree — and sometimes we’re even at odds — but as Secretary Rubio talks about a lot, it would be foolish for us not to engage our counterparts at every level,” he added, referring to Secretary of State Marco Rubio. “That’s what Director Patel was doing.”
+  url: https://www.kob.com/ap-top-news/fbi-director-kash-patel-made-unannounced-visit-to-russia-us-attorney-general-confirms/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: did not confirm that Patel had been in Russia
+  span: 'The FBI did not confirm that Patel had been in Russia but instead issued a statement that said: “Director Patel just returned from a series of counterpart engagements to advance the mission of U.S. national security and defending the homeland. We have no further comment.”'
+  url: https://www.kob.com/ap-top-news/fbi-director-kash-patel-made-unannounced-visit-to-russia-us-attorney-general-confirms/
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: Director Patel just returned from a series of counterpart engagements to advance the mission of U.S. national security and defending the homeland.
+  span: 'The FBI did not confirm that Patel had been in Russia but instead issued a statement that said: “Director Patel just returned from a series of counterpart engagements to advance the mission of U.S. national security and defending the homeland. We have no further comment.”'
+  url: https://www.kob.com/ap-top-news/fbi-director-kash-patel-made-unannounced-visit-to-russia-us-attorney-general-confirms/
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-10'
 verification_note: Axios broke the story but blocks scripts; its account is bound through Meduza (which attributes each fact to Axios's sources) and CBS (separate sourcing and flight data). The Bortnikov meeting rests on two unnamed sources; no U.S. or Russian official has confirmed it. The trip's purpose is undisclosed; Attorney General Blanche's description is his. Russian-media speculation about the trip's purpose (surfaced by Olga Lautman, Dec. 9) is not recorded here.
 previous_ids:
 - 2026-12-09--fbi-director-patel-made-unannounced-trip-to-russia-blanche-confirms-official-talks
@@ -411,6 +461,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: enforcement-funnel
+- date: '2026-12-09'
+  date_kind: statement date
+  heading: Attorney General Blanche confirms Patel's Russia visit; FBI statement does not name Russia
+  claims:
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  event_date_claim: u12
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: guardrails
 ---
 
 FBI Director Kash Patel flew to Moscow on December 6 and met with Russian officials, four sources told Axios, as Meduza reported. Two of those sources said that while in Moscow, Patel met with Alexander Bortnikov, director of Russia’s Federal Security Service, known as the FSB. According to Axios’ sources, Patel flew back on Tuesday, December 8; one source said the United States had asked Ukraine not to strike Moscow during the visit. The purpose of the trip is unknown.
@@ -430,3 +493,7 @@ SVR Director Sergey Naryshkin said on Wednesday that a meeting took place in Mos
 ## Update (2026-12-08, date of the plane's second Russia trip (Tuesday), per Kyiv Post citing Reuters): Flight detail: Justice Department plane's Tuesday stop included St. Petersburg
 
 Kyiv Post, citing Reuters, reports that on Tuesday the Justice Department plane spent about an hour in Moscow and three hours in St. Petersburg before returning to London. Meduza reports that on December 6 the plane flew from Riga to Moscow, spent about an hour at Vnukovo Airport, returned to Riga and later flew to London, and that it flew to Moscow again on December 8.
+
+## Update (2026-12-09, statement date): Attorney General Blanche confirms Patel's Russia visit; FBI statement does not name Russia
+
+Attorney General Todd Blanche, asked about the trip at an unrelated news conference on Wednesday, said it was about “coordination and work and discussions” with Russian officials, the Associated Press reported. “This has to do with cybersecurity, it has to do with anti-terrorism and other issues where we don’t necessarily agree,” Blanche said. The FBI did not confirm that Patel had been in Russia. Its statement said: “Director Patel just returned from a series of counterpart engagements to advance the mission of U.S. national security and defending the homeland.”

@@ -61,6 +61,51 @@ claims:
   url: https://abcnews.com/Politics/suspect-arrested-fbi-hack-exposed-employee-information/story?id=137134928
   read: fetched
   source_kind: secondary
+- type: date
+  value: Wednesday
+  span: “It is hard to overstate the damage this hack has wrought to national security and public safety,” Raskin wrote in the letter dated Wednesday.
+  url: https://www.ksat.com/news/politics/2026/12/10/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-10'
+- type: figure
+  value: at least 100,000
+  span: Rep. Jamie Raskin of Maryland, who is poised to lead the House Judiciary Committee in the next Congress, said the breach in September by a hacking group that calls itself ShinyHunters has “potentially catastrophic” consequences. He said the FBI had disclosed in a report to Congress that the hack had affected the personal information of at least 100,000 people and that the total number “will likely be significantly higher.”
+  url: https://www.ksat.com/news/politics/2026/12/10/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: will likely be significantly higher
+  span: Rep. Jamie Raskin of Maryland, who is poised to lead the House Judiciary Committee in the next Congress, said the breach in September by a hacking group that calls itself ShinyHunters has “potentially catastrophic” consequences. He said the FBI had disclosed in a report to Congress that the hack had affected the personal information of at least 100,000 people and that the total number “will likely be significantly higher.”
+  url: https://www.ksat.com/news/politics/2026/12/10/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-10'
+- type: quote
+  value: extreme negligence
+  span: He described the breach as the product of “extreme negligence,” saying the hackers who compromised the FBIJobs.gov portal exploited a software vulnerability that the FBI had been aware of but did not adequately address.
+  url: https://www.ksat.com/news/politics/2026/12/10/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-10'
+- type: posture
+  value: demanding that FBI Director Kash Patel testify
+  span: WASHINGTON – A hack this fall of the FBI's recruitment portal compromised the personal information of at least 100,000 people, including White House personnel, federal judges and congressional staff, and was the result of “extreme negligence,” a top House Democrat said in demanding that FBI Director Kash Patel testify before Congress about a series of recent digital breaches targeting the bureau.
+  url: https://www.ksat.com/news/politics/2026/12/10/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-10'
 tags:
 - fbi
 - data-breach
@@ -77,10 +122,33 @@ sources:
   date: '2026-10-09'
   url: https://abcnews.com/Politics/suspect-arrested-fbi-hack-exposed-employee-information/story?id=137134928
   tier: 2
+- title: Hack of FBI jobs portal compromised personal information on at least 100,000 people, lawmaker says
+  url: https://www.ksat.com/news/politics/2026/12/10/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  publisher: The Associated Press (via KSAT)
+  date: '2026-12-10'
+  tier: 2
 capture_lanes:
 - Democratic Erosion
+updates:
+- date: '2026-12-09'
+  date_kind: letter date
+  heading: 'Raskin letter: FBI told Congress the FBIJobs hack exposed at least 100,000 people'
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: cyber-defense-capacity
 ---
 
 FBI Director Kash Patel announced the arrest of another suspected co-conspirator of the ShinyHunters hacking group, which the bureau holds responsible for the breach of its FBIJobs.gov site. The breach, first discovered in late September, obtained thousands of personnel records. According to sources who spoke to ABC News, a late-September notice told employees the group had obtained names, addresses, contact information, Social Security numbers, dates of birth and emergency contacts, and the bureau is operating as if every FBI employee's personal information was compromised.
 
 The FBI's cyber assistant director said its review found the incident happened "after a contractor failed to implement a security patch explicitly issued to secure the platform," and that the bureau removed the contractor.
+
+## Update (2026-12-09, letter date): Raskin letter: FBI told Congress the FBIJobs hack exposed at least 100,000 people
+
+In a letter dated Wednesday, Rep. Jamie Raskin said the FBI had disclosed in a report to Congress that the hack had affected the personal information of at least 100,000 people and that the total “will likely be significantly higher,” the Associated Press reported. He described the breach as the product of “extreme negligence” and demanded that FBI Director Kash Patel testify.
