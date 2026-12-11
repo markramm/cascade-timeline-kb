@@ -1,8 +1,9 @@
 ---
 type: timeline_event
 id: 2013-11-01--cantor-fitzgerald-urramoor-referral-agreement
-date: 2013-11-01
-title: Cantor Fitzgerald Signs Referral Agreement with Prince Andrew's Urramoor Limited
+date: '2013-11-01'
+date_precision: month
+title: Cantor Fitzgerald Discusses Referral Agreement with Prince Andrew's Urramoor Limited
 importance: 8
 tags:
 - epstein
@@ -15,13 +16,77 @@ actors:
 - Prince Andrew
 - Jeffrey Epstein
 - Urramoor Limited
-sources: []
-status: confirmed
+sources:
+- title: How US commerce secretary's Epstein links were uncovered by British whistleblower
+  url: https://www.bbc.com/news/articles/c9q28dlyxrzo
+  publisher: BBC News
+  date: '2026-07-14'
+  tier: 1
+status: reported
+event_date_claim: c1
 capture_lanes:
 - intelligence-penetration
 - financial-capture
+claims:
+- id: c1
+  type: date
+  value: November 2013
+  qualifier: discussed the deal for four months, from August
+  span: The files indicate that advisers to both Lutnick and the former prince discussed the deal for four months, from August to November 2013, but it came to nothing.
+  url: https://www.bbc.com/news/articles/c9q28dlyxrzo
+  read: fetched
+  source_kind: secondary
+  event_date: true
+- id: c2
+  type: figure
+  value: four months
+  qualifier: discussed
+  span: The files indicate that advisers to both Lutnick and the former prince discussed the deal for four months, from August to November 2013, but it came to nothing.
+  url: https://www.bbc.com/news/articles/c9q28dlyxrzo
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: attribution
+  value: it came to nothing
+  qualifier: the files indicate
+  span: The files indicate that advisers to both Lutnick and the former prince discussed the deal for four months, from August to November 2013, but it came to nothing.
+  url: https://www.bbc.com/news/articles/c9q28dlyxrzo
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: figure
+  value: £1m
+  qualifier: would be loaned
+  span: Under the proposed terms of the deal, £1m would be loaned to a firm controlled by the prince, which would then be bound to do business exclusively with Cantor Fitzgerald.
+  url: https://www.bbc.com/news/articles/c9q28dlyxrzo
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: attribution
+  value: Epstein warned the prince's business aide
+  qualifier: the files reveal
+  span: Epstein warned the prince's business aide, David Stern, against the deal, the files reveal.
+  url: https://www.bbc.com/news/articles/c9q28dlyxrzo
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: attribution
+  value: told the BBC it did not go into business with the former prince
+  qualifier: told the BBC
+  span: Asked about the deal, Cantor Fitzgerald did not deny the talks took place but told the BBC it did not go into business with the former prince.
+  url: https://www.bbc.com/news/articles/c9q28dlyxrzo
+  read: fetched
+  source_kind: secondary
 ---
 
-Cantor Opportunities LLC signs sovereign wealth fund referral agreement with Urramoor Limited, a company controlled by Prince Andrew, Duke of York. The agreement established a 50/50 fee split for introducing sovereign wealth fund contacts to U.S. real estate deals brokered by Cantor Fitzgerald.
+The BBC reported that the Epstein files indicate advisers to Howard Lutnick and to the former prince discussed a deal between Cantor Fitzgerald and the prince's side for four months, through November 2013, but it came to nothing.
 
-Jeffrey Epstein dictated the final terms of the agreement; documents reached his inbox within hours of completion, indicating his central role in facilitating the arrangement between Prince Andrew and Howard Lutnick's firm. The deal formalized the intersection of royal access to Gulf sovereign wealth funds with Cantor Fitzgerald's financial infrastructure, creating a channel through which Epstein could leverage both relationships simultaneously.
+Under the proposed terms of the deal, £1m would be loaned to a firm controlled by the prince, which would then be bound to do business exclusively with Cantor Fitzgerald, the BBC reported.
+
+The BBC reported that the files show Epstein warned the prince's business aide against the deal.
+
+Cantor Fitzgerald did not deny the talks took place but told the BBC it did not go into business with the former prince.
+
+## Corrections (2026-12-11)
+
+The earlier version had an empty source list. Removed from the earlier text: the statement that Cantor signed the agreement (the title's verb is changed to match), the fee-split terms and the description of Epstein as dictating them, the claim that documents reached his inbox within hours, and a closing sentence describing the deal as a channel for Epstein. See [[lutnick-howard]].
