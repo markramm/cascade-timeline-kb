@@ -253,6 +253,78 @@ claims:
   id: u20
   outcome: verified
   checked: '2026-12-09'
+- type: date
+  value: Monday
+  span: A federal judge in Wisconsin dismissed three more criminal cases against alleged noncitizen voters Monday
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: has now dismissed a total of five cases against alleged noncitizen voters in Wisconsin
+  span: U.S. Magistrate Judge Anita Marie Boor of the Western District of Wisconsin has now dismissed a total of five cases against alleged noncitizen voters in Wisconsin.
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: is unconstitutional because it sets a voter qualification
+  span: The 1996 federal law prohibiting noncitizen voting in federal elections is unconstitutional because it sets a voter qualification
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: has the exclusive right to define its federal electorate.
+  span: She wrote in the three rulings on Monday that each state “has the exclusive right to define its federal electorate.”
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-11'
+- type: posture
+  value: appealed the prior two cases Boor dismissed
+  span: The Justice Department appealed the prior two cases Boor dismissed to district judges of the U.S. District Court for the Western District of Wisconsin.
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-11'
+- type: figure
+  value: three
+  span: dismissed three more criminal cases against alleged noncitizen voters Monday
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-11'
+- type: date
+  value: December 7, 2026
+  span: December 7, 2026, 9:53pm UTC
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-11'
+- type: date
+  value: '1996'
+  span: The 1996 federal law prohibiting noncitizen voting in federal elections
+  url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-11'
 sources:
 - title: Opinion and Order granting motion to dismiss, W.D. Wis. 3:25-mj-00148 ECF 42
   url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.55305/gov.uscourts.wiwd.55305.42.0.pdf
@@ -300,6 +372,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-election-program
+- date: '2026-12-07'
+  date_kind: order date (as reported by Votebeat)
+  heading: Boor dismisses three more noncitizen-voting cases, five in all; DOJ appealed the prior two
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-election-program
 ---
 
 Magistrate Judge Anita Marie Boor granted a defendant's motion to dismiss an information charging one count of voting unlawfully in a presidential election as a noncitizen in violation of 18 U.S.C. § 611(a), in an order entered November 6, 2026 (3:25-mj-00148). The court said it had addressed and accepted the argument that the statute was unconstitutional as applied to the defendant in a second case, and because this defendant is also alleged to have voted unlawfully in the State of Wisconsin, it granted dismissal for the reasons stated in its November 6, 2026, order in that case (Case No. 26-mj-4-amb, Dkt. 45). The motion was GRANTED and the information DISMISSED.
@@ -315,3 +403,7 @@ The government may appeal this ruling to a district court judge under Federal Ru
 Magistrate Judge Anita Marie Boor dismissed three more noncitizen-voting prosecutions in the Western District of Wisconsin on Dec. 7, Votebeat reported, bringing her total to five. In all five, Votebeat reported, she applied the same reasoning: the 1996 federal law "is unconstitutional because it sets a voter qualification." She wrote that each state "has the exclusive right to define its federal electorate."
 
 The Justice Department had argued the statute was "rather a regulation over specified behavior of noncitizens within the country’s borders." Votebeat reported that DOJ has appealed both of Boor's November dismissals to district judges of the Western District of Wisconsin. The three Dec. 7 orders appear on the dockets as orders on motions to dismiss; their text was not yet in RECAP when this update was written.
+
+## Update (2026-12-07, order date (as reported by Votebeat)): Boor dismisses three more noncitizen-voting cases, five in all; DOJ appealed the prior two
+
+On Monday, Magistrate Judge Anita Marie Boor dismissed three more Western District of Wisconsin prosecutions of alleged noncitizen voters, Votebeat reported on December 7, 2026. She "has now dismissed a total of five cases against alleged noncitizen voters in Wisconsin", each on the reasoning that the 1996 federal law "is unconstitutional because it sets a voter qualification". In the new rulings she wrote that each state "has the exclusive right to define its federal electorate." Votebeat reported that the Justice Department appealed the prior two dismissals to district judges of the Western District of Wisconsin.
