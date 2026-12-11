@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-08-20--propublica-doj-pressured-us-attorneys-voter-fraud-lutnick-24000-claim
 date: '2026-08-20'
-title: "ProPublica Reports DOJ Pressed U.S. Attorneys for Voter-Fraud Cases as Lutnick Claims 24,000 Noncitizens Voted"
+title: "ProPublica Reports DOJ Pressed U.S. Attorneys for Voter-Fraud Cases; Lutnick Posted Two Days Earlier That 24,000 Noncitizens Voted"
 importance: 9
 status: confirmed
 tags:

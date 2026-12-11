@@ -3,7 +3,7 @@ type: timeline_event
 id: 2026-07-10--commerce-eases-uae-mgx-export-controls-after-trump-wlf-stake
 date: '2026-07-10'
 date_kind: announcement and effective date (Federal Register publication July 14, 2026)
-title: "Commerce Eases UAE MGX Export Controls Months After Tahnoon's $500M World Liberty Financial Stake Disclosed"
+title: "BIS Moves the UAE to Country Group A:5, Lets G42 Receive Advanced Chips License-Free and Says It Will 'Favorably Review' MGX Applications"
 importance: 9
 status: confirmed
 event_date_claim: c1

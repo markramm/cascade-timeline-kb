@@ -3,7 +3,7 @@ type: timeline_event
 id: 2013-11-01--cantor-fitzgerald-urramoor-referral-agreement
 date: '2013-11-01'
 date_precision: month
-title: Cantor Fitzgerald Discusses Referral Agreement with Prince Andrew's Urramoor Limited
+title: "Cantor and Prince Andrew Advisers Discussed an Urramoor Referral Deal, Aug.–Nov. 2013; BBC Reports Talks Came to Nothing"
 importance: 8
 tags:
 - epstein
