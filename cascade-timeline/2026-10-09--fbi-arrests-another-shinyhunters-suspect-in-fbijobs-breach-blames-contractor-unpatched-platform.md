@@ -106,6 +106,96 @@ claims:
   id: u5
   outcome: verified
   checked: '2026-12-10'
+- type: date
+  value: Wednesday
+  span: “It is hard to overstate the damage this hack has wrought to national security and public safety,” Raskin wrote in the letter dated Wednesday.
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-11'
+- type: figure
+  value: at least 100,000
+  span: He said the FBI had disclosed in a report to Congress that the hack had affected the personal information of at least 100,000 people and that the total number “will likely be significantly higher.”
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: will likely be significantly higher
+  span: He said the FBI had disclosed in a report to Congress that the hack had affected the personal information of at least 100,000 people and that the total number “will likely be significantly higher.”
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-11'
+- type: attribution
+  value: security clearance investigation materials of White House personnel, federal judges and congressional staff
+  span: The hack compromised personal information of at least 100,000 people, including not only agents and other federal, state and local law enforcement officers but also security clearance investigation materials of White House personnel, federal judges and congressional staff.
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: extreme negligence
+  span: He described the breach as the product of “extreme negligence,” saying the hackers who compromised the FBIJobs.gov portal exploited a software vulnerability that the FBI had been aware of but did not adequately address.
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-11'
+- type: attribution
+  value: appear for a hearing
+  span: “I write to demand that you appear for a hearing to explain to Congress why these failures occurred and what you are doing to ensure that they never happen again.”
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-11'
+- type: attribution
+  value: poised to lead the House Judiciary Committee
+  span: Rep. Jamie Raskin of Maryland, who is poised to lead the House Judiciary Committee in the next Congress, said the breach in September by a hacking group that calls itself ShinyHunters has “potentially catastrophic” consequences.
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-11'
+- type: attribution
+  value: in September
+  span: Rep. Jamie Raskin of Maryland, who is poised to lead the House Judiciary Committee in the next Congress, said the breach in September by a hacking group that calls itself ShinyHunters has “potentially catastrophic” consequences.
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-11'
+- type: attribution
+  value: disputing one of his claims
+  span: The FBI referred a request for comment on Raskin’s letter to statements on its “Rapid Response” account on X disputing one of his claims — that it had engaged in a “cover up” of a separate hack.
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-11'
+- type: attribution
+  value: National Crime Information Center
+  span: The bureau has also been investigating a recent hack of the National Crime Information Center, a computerized database of criminal justice information that is available to local, state and federal law enforcement agencies and includes records on fugitives, missing persons, criminal history data, stolen property and other topics.
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-11'
 tags:
 - fbi
 - data-breach
@@ -127,6 +217,11 @@ sources:
   publisher: The Associated Press (via KSAT)
   date: '2026-12-10'
   tier: 2
+- title: Hack of FBI jobs portal compromised personal information on at least 100,000 people, lawmaker says
+  url: https://www.kob.com/ap-top-news/hack-of-fbi-jobs-portal-compromised-personal-information-on-more-than-100000-people-lawmaker-says/
+  publisher: Associated Press (via KOB)
+  date: '2026-12-10'
+  tier: 2
 capture_lanes:
 - Democratic Erosion
 updates:
@@ -143,6 +238,24 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: cyber-defense-capacity
+- date: '2026-12-09'
+  date_kind: letter date (Raskin letter dated Wednesday, per AP's Dec. 10 report)
+  heading: Raskin says the FBI told Congress the FBIJobs breach exposed at least 100,000 people and demands Patel testify
+  claims:
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  event_date_claim: u6
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: cyber-defense-capacity
 ---
 
 FBI Director Kash Patel announced the arrest of another suspected co-conspirator of the ShinyHunters hacking group, which the bureau holds responsible for the breach of its FBIJobs.gov site. The breach, first discovered in late September, obtained thousands of personnel records. According to sources who spoke to ABC News, a late-September notice told employees the group had obtained names, addresses, contact information, Social Security numbers, dates of birth and emergency contacts, and the bureau is operating as if every FBI employee's personal information was compromised.
@@ -152,3 +265,7 @@ The FBI's cyber assistant director said its review found the incident happened "
 ## Update (2026-12-09, letter date): Raskin letter: FBI told Congress the FBIJobs hack exposed at least 100,000 people
 
 In a letter dated Wednesday, Rep. Jamie Raskin said the FBI had disclosed in a report to Congress that the hack had affected the personal information of at least 100,000 people and that the total “will likely be significantly higher,” the Associated Press reported. He described the breach as the product of “extreme negligence” and demanded that FBI Director Kash Patel testify.
+
+## Update (2026-12-09, letter date (Raskin letter dated Wednesday, per AP's Dec. 10 report)): Raskin says the FBI told Congress the FBIJobs breach exposed at least 100,000 people and demands Patel testify
+
+In a letter dated Wednesday, Rep. Jamie Raskin, who is poised to lead the House Judiciary Committee, said the FBI had disclosed in a report to Congress that the September breach of the FBIJobs.gov portal affected the personal information of at least 100,000 people, and that the total "will likely be significantly higher," AP reported. Per AP, the compromised data included security clearance investigation materials of White House personnel, federal judges and congressional staff. Raskin called the breach the product of "extreme negligence" and demanded that FBI Director Kash Patel appear for a hearing. The FBI, on its Rapid Response account, disputed his separate claim of a cover-up of a hack of the National Crime Information Center.
