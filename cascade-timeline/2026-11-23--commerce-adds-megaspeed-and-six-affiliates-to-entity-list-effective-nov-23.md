@@ -109,6 +109,42 @@ claims:
   id: u4
   outcome: verified
   checked: '2026-12-07'
+- type: date
+  value: Monday
+  span: The Trump administration on Monday added the company at the heart of the Nvidia scandal, Megaspeed, to a trade blacklist designed to prevent it from obtaining US-made semiconductors.
+  url: https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: It is also now unlawful to export advanced SI chips to Megaspeed, even if the chips are produced outside the United States. Commerce will continue to vigorously enforce export controls, including these new Entity Listings.
+  span: “The Commerce Department placed Megaspeed on the Entity List. This makes it unlawful to export any US-origin goods, software, or technology to Megaspeed,” BIS spokesman Thomas Wackman told Semafor. “It is also now unlawful to export advanced SI chips to Megaspeed, even if the chips are produced outside the United States. Commerce will continue to vigorously enforce export controls, including these new Entity Listings.”
+  url: https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: The ERC makes all decisions to add an entry to the Entity List by majority vote and makes all decisions to remove or modify an entry by unanimous vote.
+  span: The End-User Review Committee (ERC), composed of representatives of the Departments of Commerce (Chair), State, Defense, Energy and, where appropriate, the Treasury, makes all decisions regarding additions to, removals from, or other modifications to the Entity List. The ERC makes all decisions to add an entry to the Entity List by majority vote and makes all decisions to remove or modify an entry by unanimous vote.
+  url: https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-11'
+- type: attribution
+  value: composed of representatives of the Departments of Commerce (Chair), State, Defense, Energy and, where appropriate, the Treasury
+  span: The End-User Review Committee (ERC), composed of representatives of the Departments of Commerce (Chair), State, Defense, Energy and, where appropriate, the Treasury, makes all decisions regarding additions to, removals from, or other modifications to the Entity List. The ERC makes all decisions to add an entry to the Entity List by majority vote and makes all decisions to remove or modify an entry by unanimous vote.
+  url: https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-11'
 tags:
 - nvidia
 - export-controls
@@ -136,6 +172,11 @@ sources:
   publisher: Federal Register
   date: '2025-10-09'
   tier: 1
+- title: Commerce adds Megaspeed to trade blacklist
+  url: https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist
+  publisher: Semafor
+  date: '2026-11-23'
+  tier: 2
 source_published_date: '2026-11-25'
 coverage:
   - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
@@ -153,6 +194,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: nvidia-china-chips
+- date: '2026-11-23'
+  date_kind: statement date (spokesman to Semafor)
+  heading: BIS spokesman says Commerce will enforce the listings; the rule says additions are decided by majority vote of an interagency committee that Commerce chairs
+  claims:
+  - u5
+  - u6
+  - u7
+  - u8
+  event_date_claim: u5
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 The Commerce Department's Bureau of Industry and Security added 7 entities linked to Megaspeed to the Entity List. The rule is effective November 23, 2026. The Federal Register published it on 11/25/2026 as 91 FR 76148.
@@ -164,3 +217,9 @@ Related events: [[2026-11-23--nvidia-board-reinstates-jensen-huang-ceo-after-tru
 ## Update (2026-11-25, publication date (law-firm analysis)): Faegre Drinker: the listings are the first Entity List additions since October 2025
 
 In an analysis dated November 25, 2026, the law firm Faegre Drinker wrote that the Megaspeed listings "are the first Entity List additions since October 2025." The previous additions rule in the Federal Register is BIS's rule of 10/09/2025, which added "29 entries (26 entities and 3 addresses)" under China, Turkey and the United Arab Emirates.
+
+## Update (2026-11-23, statement date (spokesman to Semafor)): BIS spokesman says Commerce will enforce the listings; the rule says additions are decided by majority vote of an interagency committee that Commerce chairs
+
+BIS spokesman Thomas Wackman told Semafor: "It is also now unlawful to export advanced SI chips to Megaspeed, even if the chips are produced outside the United States. Commerce will continue to vigorously enforce export controls, including these new Entity Listings."
+
+The rule describes how listings are decided. The End-User Review Committee is composed of representatives of the Departments of Commerce (Chair), State, Defense, Energy and, where appropriate, the Treasury, and the rule says: "The ERC makes all decisions to add an entry to the Entity List by majority vote and makes all decisions to remove or modify an entry by unanimous vote." Treasury Secretary Bessent's earlier remark on Commerce's role is in [[2026-11-13--bessent-commerce-holds-pen-on-megaspeed-entity-list-listing]].

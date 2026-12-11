@@ -102,6 +102,51 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-06'
+- type: date
+  value: Dec. 5, 2026
+  span: Dec. 5, 2026 5:44 p.m. Nvidia CEO Jensen Huang leaves Capitol Hill after being interviewed by the House Foreign Affairs and China Select Committees on Dec. 1, 2026 in Washington, DC.
+  url: https://www.opb.org/article/2026/12/05/u-s-house-releases-more-details-of-jensen-huangs-testimony/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-11'
+- type: figure
+  value: 138 times
+  span: 'According to the House Foreign Affairs Committee’s press release that accompanied the transcript, Huang said “I do not recall” 138 times, and “I don’t know” 122 times during his testimony. (At one point in the transcript, one unidentified questioner asked: “Mr. Huang, do you have a memory disorder?”)'
+  url: https://www.opb.org/article/2026/12/05/u-s-house-releases-more-details-of-jensen-huangs-testimony/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-11'
+- type: figure
+  value: 122 times
+  span: 'According to the House Foreign Affairs Committee’s press release that accompanied the transcript, Huang said “I do not recall” 138 times, and “I don’t know” 122 times during his testimony. (At one point in the transcript, one unidentified questioner asked: “Mr. Huang, do you have a memory disorder?”)'
+  url: https://www.opb.org/article/2026/12/05/u-s-house-releases-more-details-of-jensen-huangs-testimony/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-11'
+- type: figure
+  value: 260 times
+  span: Moolenaar, who questioned Jensen Huang during a closed-door briefing on Tuesday, told Stephanopoulos that Huang “only opened himself up to more questions” after the 11-hour briefing, in which the Nvidia CEO answered “I don’t know” or “I don't recall” 260 times, according to an interview transcript.
+  url: https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-11'
+- type: date
+  value: 8:59 a.m.
+  span: 22 The interview in the above ma er was held in room 2172, Rayburn House Oﬃce Building, 23 commencing at 8:59 a.m.
+  url: https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-11'
 tags:
 - ai-industry
 - congressional-oversight
@@ -135,8 +180,31 @@ sources:
   publisher: OPB / NPR
   date: '2026-12-05'
   tier: 2
+- title: Nvidia CEO Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says
+  url: https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448
+  publisher: ABC News
+  date: '2026-12-06'
+  tier: 2
+updates:
+- date: '2026-12-05'
+  date_kind: publication date (news report)
+  heading: Committee press release counts I do not recall 138 times and I don't know 122 times, per NPR
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 The chairs of the House Select Committee on the CCP and the House Foreign Affairs Committee released the transcript of the December 1 interview with Nvidia CEO Jensen Huang, conducted under oath. The release says the transcript shows Huang "had a willful blindness to his role in our national security." CBS reports the chairs counted more than 250 answers of not recalling or not knowing. CBS reports that when Mast pressed Huang on whether Nvidia chips are being smuggled, Huang replied "I see reports of it. And I'm not denying it," and that he said there was "no relationship" between Nvidia's $25 million donation to the White House ballroom project and the decision to let Nvidia sell chips to approved customers in China. NPR reports he said he routinely deleted his messages, and that the offer of assurances for Nvidia's board came from a phone call with Vice President JD Vance. CBS adds that a staffer asked Huang whether he had a "memory disorder," drawing a rebuke from an Nvidia attorney.
 
 This is the full record behind the lawmakers' own accounts the evening of the interview ([[2026-12-01--meeks-says-huang-admitted-chip-diversion-described-ballroom-donation-before-h200-license-and-deleting-messages]], [[2026-12-01--khanna-says-huang-told-house-panels-vance-phoned-nvidia-board-to-urge-reinstatement]]), and it followed the public Senate Banking hearing ([[2026-12-03--jensen-huang-testifies-publicly-at-senate-banking-says-chips-are-being-smuggled-into-china]]). The committees' selected excerpts are the majority's framing; the transcript itself is the primary document.
+
+## Update (2026-12-05, publication date (news report)): Committee press release counts I do not recall 138 times and I don't know 122 times, per NPR
+
+NPR, in a report carried by OPB on Dec. 5, 2026, writes that according to the House Foreign Affairs Committee's press release, Huang said I do not recall 138 times and I don't know 122 times. ABC News reports that, according to an interview transcript, Huang answered I don't know or I don't recall 260 times. The transcript records that the interview began at 8:59 a.m.

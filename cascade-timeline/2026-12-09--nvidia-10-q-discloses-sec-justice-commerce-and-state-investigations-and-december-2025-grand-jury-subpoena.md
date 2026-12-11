@@ -109,12 +109,61 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-10'
+- type: date
+  value: December 9, 2026
+  span: 'Date: December 9, 2026 NVIDIA Corporation By:'
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations.
+  span: We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations. If we have violated applicable export control rules and regulations with respect to these deliveries, we will self-report and could be subject to fines and penalties. We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material. We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties.
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.
+  span: We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations. If we have violated applicable export control rules and regulations with respect to these deliveries, we will self-report and could be subject to fines and penalties. We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material. We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties.
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: the other directors breached their fiduciary duties by reinstating Mr. Huang
+  span: The complaint alleges that Mr. Huang breached his fiduciary duties in connection with his interactions relating to Megaspeed and one of its former executives, and that the other directors breached their fiduciary duties by reinstating Mr. Huang.
+  url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-11'
 sources:
 - title: NVIDIA Corporation Form 10-Q for the quarter ended October 25, 2026
   url: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
   publisher: U.S. Securities and Exchange Commission (EDGAR)
   date: '2026-12-09'
   tier: 1
+updates:
+- date: '2026-12-09'
+  date_kind: filing date
+  heading: The report discloses a review of Taiwan deliveries to one customer that could bring material penalties
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 Nvidia's quarterly report, dated December 9, 2026, says government entities "including the SEC, the U.S. Departments of Justice and Commerce, and multiple state authorities" are investigating matters that include Megaspeed, export control compliance, Huang's relationships, Nvidia's internal controls, the board's decisions about Huang, and Nvidia's public disclosures.
@@ -132,3 +181,9 @@ Nvidia says it is "conducting a review of current and historical compliance" wit
 One of the lawsuits the report lists, a putative class action in California state court, asserts claims under "Section 11 of the Securities Act of 1933", according to the report. The report says Huang was scheduled to testify before the House intelligence committee on December 10, 2026.
 
 Related: [[2026-12-04--nvidia-files-late-notice-for-10-q-cites-board-investigation-of-huang-export-controls-and-material-weaknesses]], [[2026-11-23--nvidia-board-reinstates-jensen-huang-ceo-after-trump-says-he-convinced-board]], [[2026-12-07--nvidia-compensation-committee-cuts-huang-salary-to-1-dollar-after-reinstatement-8-k]]
+
+## Update (2026-12-09, filing date): The report discloses a review of Taiwan deliveries to one customer that could bring material penalties
+
+The report also says: "We continue to review certain Taiwan deliveries of controlled products involving one customer to ensure compliance with U.S. export rules and regulations." Nvidia says it will self-report if it finds violations, and: "We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material."
+
+Describing the Delaware derivative suit ([[2026-12-04--investor-rob-jennis-files-delaware-derivative-suit-against-nvidia-board-over-huang-reinstatement-jennis-v-huang]]), the report says the complaint alleges that Huang breached his duties in his interactions relating to Megaspeed and one of its former executives, and that "the other directors breached their fiduciary duties by reinstating Mr. Huang."

@@ -401,6 +401,96 @@ claims:
   id: u30
   outcome: verified
   checked: '2026-12-04'
+- type: date
+  value: Thursday
+  span: Lutnick followed up with another social media Thursday while Huang's hearing was ongoing, writing, "See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then!"
+  url: https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/
+  read: fetched
+  source_kind: secondary
+  id: u31
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then!
+  span: Lutnick followed up with another social media Thursday while Huang's hearing was ongoing, writing, "See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then!"
+  url: https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/
+  read: fetched
+  source_kind: secondary
+  id: u32
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: authorize the chairman to issue a subpoena for Secretary Lutnick to testify before the committee in the event he does not appear on the 17th
+  span: Senator Tillis, I'll read the motion. Senator Tillis is offering a motion to authorize the chairman to issue a subpoena for Secretary Lutnick to testify before the committee in the event he does not appear on the 17th.
+  url: https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/
+  read: fetched
+  source_kind: secondary
+  id: u33
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: All in favor of the motions say aye.
+  span: We have updated the version since you got it. That's the difference. All right. Anyone else? All in favor of the motions say aye.
+  url: https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/
+  read: fetched
+  source_kind: secondary
+  id: u34
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: Anyone opposed. All right. Good enough.
+  span: Anyone opposed. All right. Good enough. Thank you all for attending today. I will simply say senators have, for all follow on questions for the record, must be submitted by Thursday at noon, December 10th. Mr. Huang will respond in writing within 30 days. With that, the hearing is adjourned.
+  url: https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/
+  read: fetched
+  source_kind: secondary
+  id: u35
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: Mr. Huang will respond in writing within 30 days.
+  span: Anyone opposed. All right. Good enough. Thank you all for attending today. I will simply say senators have, for all follow on questions for the record, must be submitted by Thursday at noon, December 10th. Mr. Huang will respond in writing within 30 days. With that, the hearing is adjourned.
+  url: https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/
+  read: fetched
+  source_kind: secondary
+  id: u36
+  outcome: verified
+  checked: '2026-12-11'
+- type: date
+  value: December 10th
+  span: Anyone opposed. All right. Good enough. Thank you all for attending today. I will simply say senators have, for all follow on questions for the record, must be submitted by Thursday at noon, December 10th. Mr. Huang will respond in writing within 30 days. With that, the hearing is adjourned.
+  url: https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/
+  read: fetched
+  source_kind: secondary
+  id: u37
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: Mr. Lutnick needs to show this body some respect
+  span: '"Mr. Lutnick needs to show this body some respect," said GOP Sen. Thom Tillis of North Carolina, who made the motion to subpoena Lutnick. The subpoena was authored by Democratic Sen. Ruben Gallego of Arizona.'
+  url: https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/
+  read: fetched
+  source_kind: secondary
+  id: u38
+  outcome: verified
+  checked: '2026-12-11'
+- type: attribution
+  value: The subpoena was authored by Democratic Sen. Ruben Gallego of Arizona.
+  span: '"Mr. Lutnick needs to show this body some respect," said GOP Sen. Thom Tillis of North Carolina, who made the motion to subpoena Lutnick. The subpoena was authored by Democratic Sen. Ruben Gallego of Arizona.'
+  url: https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/
+  read: fetched
+  source_kind: secondary
+  id: u39
+  outcome: verified
+  checked: '2026-12-11'
+- type: attribution
+  value: a heated exchange between Sens. Thom Tillis (R-N.C.) and Bernie Moreno (R-Ohio) over the move
+  span: The motion appeared to go through unanimously at the close of the panel’s hearing with Nvidia CEO Jensen Huang, despite a heated exchange between Sens. Thom Tillis (R-N.C.) and Bernie Moreno (R-Ohio) over the move.
+  url: https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/
+  read: fetched
+  source_kind: secondary
+  id: u40
+  outcome: verified
+  checked: '2026-12-11'
 tags:
 - ai-industry
 - nvidia
@@ -475,6 +565,21 @@ sources:
   publisher: Politico
   date: '2026-12-04'
   tier: 2
+- title: Senate Banking Committee authorizes subpoena to Commerce Secretary Howard Lutnick
+  url: https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/
+  publisher: CBS News
+  date: '2026-12-03'
+  tier: 2
+- title: Transcript of Nvidia CEO Jensen Huang's Testimony Before the Senate Banking Committee
+  url: https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/
+  publisher: Tech Policy Press
+  date: '2026-12-03'
+  tier: 2
+- title: Senate Banking panel moves to subpoena Lutnick if he doesn't appear for hearing
+  url: https://thehill.com/homenews/senate/6257476-senate-banking-subpoena-howard-lutnick/
+  publisher: The Hill
+  date: '2026-12-03'
+  tier: 2
 related_events:
 - 2026-12-01--house-intelligence-committee-excluded-from-closed-door-huang-interview-himes-objects-van-hollen-cites-25-million-ballroom-gift
 - 2026-12-02--nvidia-general-counsel-teter-house-foreign-affairs-interview-megaspeed-blocks-october-2025-committee-majority-summary
@@ -546,6 +651,24 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ai-industry-policy
+- date: '2026-12-03'
+  date_kind: hearing date
+  heading: Transcript of the subpoena motion and voice vote; Lutnick posts during the hearing that he will attend the public hearing
+  claims:
+  - u31
+  - u32
+  - u33
+  - u34
+  - u35
+  - u36
+  - u37
+  - u38
+  - u39
+  - u40
+  event_date_claim: u31
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 Nvidia CEO Jensen Huang was the witness at the Senate Banking Committee's open hearing "Protecting America’s AI Advantage: Oversight of U.S. Export Controls" on Thursday, his first public testimony after closed-door interviews with House committees that week ([[2026-12-01--house-intelligence-committee-excluded-from-closed-door-huang-interview-himes-objects-van-hollen-cites-25-million-ballroom-gift]]). Asked whether chip smuggling is taking place, Huang said, "Regretfully, I do believe that computers are being smuggled with our chips in it." He also said, "I do not believe MegaSpeed diverted chips to China."
@@ -581,3 +704,9 @@ Rep. Gregory Meeks said Huang never invoked the Fifth Amendment or executive pri
 At the close of the hearing on Thursday, the Banking Committee voted to authorize a subpoena for Commerce Secretary Howard Lutnick if he does not appear voluntarily for a hearing scheduled for Dec. 17. Sen. Thom Tillis (R-N.C.) pushed for the subpoena, Axios reported; the motion, approved by voice vote without audible opposition, lets Chairman Tim Scott issue it without needing further committee approval.
 
 The next day President Trump told reporters, "I think it’s somewhat insulting," adding: "But, let them issue the subpoena. I spoke with him. He looks forward to going, and he said he has nothing to hide."
+
+## Update (2026-12-03, hearing date): Transcript of the subpoena motion and voice vote; Lutnick posts during the hearing that he will attend the public hearing
+
+While the hearing was under way on Thursday, Lutnick posted, according to CBS News: "See you on the 17th means I will be at the public hearing on the 17th. I WILL see you then!" CBS quotes Sen. Thom Tillis, who made the motion: "Mr. Lutnick needs to show this body some respect." CBS reports that the subpoena was authored by Democratic Sen. Ruben Gallego of Arizona. The Hill reports a heated exchange between Sens. Thom Tillis (R-N.C.) and Bernie Moreno (R-Ohio) over the move.
+
+In Tech Policy Press's transcript, an auto-generated record rather than an official one, Chairman Tim Scott reads the motion as one to "authorize the chairman to issue a subpoena for Secretary Lutnick to testify before the committee in the event he does not appear on the 17th." He then calls the vote: "All in favor of the motions say aye." The transcript records Sens. Warren and Kennedy saying aye, and Scott then saying: "Anyone opposed. All right. Good enough." No roll call was taken. Scott closed by saying questions for the record were due December 10th and that "Mr. Huang will respond in writing within 30 days."

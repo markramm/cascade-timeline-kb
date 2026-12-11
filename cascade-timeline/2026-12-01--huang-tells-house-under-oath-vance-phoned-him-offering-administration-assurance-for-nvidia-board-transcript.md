@@ -58,6 +58,51 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-06'
+- type: date
+  value: Tuesday, December 1, 2026
+  span: '14 INTERVIEW OF: JENSEN HUANG 15 16 17 Tuesday, December 1, 2026'
+  url: https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: Phone call.
+  span: 17 Q By what means? Text? Call? 18 A Phone call.
+  url: https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: Minutes.
+  span: 12 Q How long was the call, approximately? 13 A Minutes.
+  url: https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: I did not.
+  span: 14 Q Did you take any notes or make any memorializa on of this call? 15 A I did not.
+  url: https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-11'
+- type: quote
+  value: That was largely it, aside from his ini al gree ngs and asking if my family's well.
+  span: 10 Q What else did you discuss with Vice President Vance on that call? 11 A That was largely it, aside from his ini al gree ngs and asking if my family's well.
+  url: https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-11'
 tags:
 - nvidia
 - vance
@@ -85,6 +130,20 @@ capture_lanes:
 coverage:
   - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
     title: "Too Big to Fail: Who Decides Which Chips Go to China"
+updates:
+- date: '2026-12-01'
+  date_kind: interview date (transcript)
+  heading: Asked how long the Vance call lasted, Huang answered minutes
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-industry-policy
 ---
 
 Rep. Ro Khanna said after the interview that Vance phoned Nvidia's board ([[2026-12-01--khanna-says-huang-told-house-panels-vance-phoned-nvidia-board-to-urge-reinstatement]]). Khanna told CNN: "Vice President Vance actually made the phone call to Nvidia’s board".
@@ -96,3 +155,7 @@ Huang said he "had a phone call with Vice President Pence" and, in the same sent
 In Huang's telling, the offer reached the board through him. The transcript does not show Vance calling the board.
 
 This entry covers the committees' transcript only. Related events: [[2026-12-04--house-chairs-release-jensen-huang-december-1-interview-transcript]], [[2026-11-23--nvidia-board-reinstates-jensen-huang-ceo-after-trump-says-he-convinced-board]]
+
+## Update (2026-12-01, interview date (transcript)): Asked how long the Vance call lasted, Huang answered minutes
+
+In the interview on Tuesday, December 1, 2026, Huang was asked by what means Vance reached out to him. He answered that it was a phone call. Asked how long the call was, approximately, he answered: minutes. Asked whether he did take any notes of this call, he answered that he did not. Asked what else they discussed on that call, Huang said that was largely it, aside from Vance's initial greetings and asking if his family was well.
