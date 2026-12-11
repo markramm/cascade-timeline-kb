@@ -12,8 +12,13 @@ capture_lanes:
 capture_type: regulatory_capture
 connections: []
 date: 2025-02-27
-description: 'The SEC moved to drop a civil fraud case against Justin Sun, a key adviser to Trump''s World Liberty Financial, who spent at least $75 million on its coin'
+description: 'The SEC and Justin Sun jointly asked the court to stay the SEC''s civil fraud case against him, a key adviser to Trump''s World Liberty Financial, who spent at least $75 million on its coin'
 id: 2025-02-27--sec-justin-sun-fraud-case-paused
+corrections:
+- date: '2026-12-11'
+  was: The SEC moved to drop the case.
+  now: 'The SEC and the defendants filed a joint letter motion to stay (S.D.N.Y. 1:23-cv-02433 ECF 82, Feb. 26, 2025), granted Feb. 27, 2025 (ECF 83). The case was stayed, not dropped; it ended in a consent judgment on Mar. 9, 2026 (ECF 98).'
+  found_by: investigation-conductor tick1211n (worker d), docket read via CourtListener
 importance: 8
 location: 'Washington, D.C.'
 notes: Comprehensive tracking of regulatory interactions in cryptocurrency space
