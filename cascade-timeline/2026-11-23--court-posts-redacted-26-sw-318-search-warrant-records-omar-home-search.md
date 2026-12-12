@@ -373,6 +373,69 @@ claims:
   id: u29
   outcome: verified
   checked: '2026-12-04'
+- id: u30
+  type: date
+  value: December 11, 2026
+  span: MEMORANDUM OPINION re 40 Order on Applications. Signed by Chief Judge James E. Boasberg on December 11, 2026.
+  url: https://www.courtlistener.com/docket/74969880/in-re-application-of-fourteen-press-organizations-for-access-to-sealed/?order_by=desc
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-12'
+- id: u31
+  type: posture
+  value: grant in part and deny in part the Applications
+  span: For these reasons, the Court will grant in part and deny in part the Applications for
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.41.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-12'
+- id: u32
+  type: posture
+  value: further disclosure is not warranted
+  span: As to the materials involving the substance of the investigation, the Court concludes that further disclosure is not warranted and will deny the Applications.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.41.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-12'
+- id: u33
+  type: posture
+  value: Attachment C be unsealed
+  span: disclosure, and the Court will order that Attachment C be unsealed.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.41.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-12'
+- id: u34
+  type: attribution
+  value: the Speech or Debate protocols
+  span: In considering the Hubbard factors as to Attachment C (the Speech or Debate protocols),
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.41.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-12'
+- id: u35
+  type: posture
+  value: not overcome the common-law presumption in favor of access to judicial records
+  span: not overcome the common-law presumption in favor of access to judicial records and will order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.41.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-12'
+- id: u36
+  type: posture
+  value: has not resulted in an indictment
+  span: As yet, the investigation has not resulted in an indictment.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.41.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-12'
 tags:
 - omar
 - hsi
@@ -442,6 +505,9 @@ sources:
   publisher: U.S. District Court for the District of Columbia (via RECAP)
   date: '2026-12-03'
   tier: 1
+- title: Memorandum Opinion, In re Application of Fourteen Press Organizations, No. 26-mc-144 (D.D.C. Dec. 11, 2026), ECF 41
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.41.0.pdf
+  tier: 1
 updates:
 - date: '2026-11-24'
   date_kind: filing date
@@ -504,6 +570,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-subpoenas
+- date: '2026-12-11'
+  date_kind: order date
+  heading: Boasberg keeps the investigative warrant records sealed but orders the Speech or Debate protocol unsealed
+  claims:
+  - u30
+  - u31
+  - u32
+  - u33
+  - u34
+  - u35
+  - u36
+  event_date_claim: u30
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-election-program
 ---
 
 On November 23, 2026, Chief Judge James E. Boasberg issued a minute order directing the Clerk's Office to place all documents from the 26-sw-318 docket on the court's public website in redacted form. That is the sealed docket for the search warrant HSI agents executed at Rep. Ilhan Omar's residence on October 12.
@@ -531,3 +612,7 @@ Judicial Watch and the press applicants responded in the unsealing case to the g
 ## Update (2026-12-03, filing date): Government sur-reply asks the court to hold further unsealing until a charging decision
 
 On December 3, 2026, the United States filed a public sur-reply arguing that the Court should not order further unsealing right now. It told the court that a charging decision hasn’t even been reached and that the investigation is at its zenith of activity, and it argued that unsealing the statutes under investigation could identify the scope and direction of the investigation. It said it anticipates no objection to unsealing Attachment C in its entirety once the parties finish the process. These are the government's positions; the court had not ruled on the redactions as of the filing.
+
+## Update (2026-12-11, order date): Boasberg keeps the investigative warrant records sealed but orders the Speech or Debate protocol unsealed
+
+In a memorandum opinion, Chief Judge James E. Boasberg wrote that the Court will grant in part and deny in part the Applications from the press organizations, the New York Times and Judicial Watch. He concluded that further disclosure of the materials on the substance of the investigation is not warranted. He ordered that Attachment C, the Speech or Debate protocols, be unsealed, finding the Government had not overcome the common-law presumption in favor of access to judicial records. The opinion says the investigation has not resulted in an indictment.
