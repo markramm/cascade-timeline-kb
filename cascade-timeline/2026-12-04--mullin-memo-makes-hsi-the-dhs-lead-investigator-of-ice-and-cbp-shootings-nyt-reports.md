@@ -1,0 +1,91 @@
+---
+type: timeline_event
+id: 2026-12-04--mullin-memo-makes-hsi-the-dhs-lead-investigator-of-ice-and-cbp-shootings-nyt-reports
+date: '2026-12-04'
+title: Mullin issues memo making HSI the DHS lead investigator of shootings by its own officers, The New York Times reports
+importance: 7
+status: reported
+event_date_claim: c1
+captured_by: capture-watch
+cluster: ice-use-of-force
+actors:
+- Markwayne Mullin
+- Department of Homeland Security
+- Homeland Security Investigations
+- U.S. Immigration and Customs Enforcement
+- Federal Bureau of Investigation
+tags:
+- ice-use-of-force
+- accountability-elimination
+- dhs
+capture_lanes:
+- Accountability Elimination
+claims:
+- id: c1
+  type: date
+  value: Dec. 4
+  span: in a Dec. 4 memo, Mullin announced that shootings and other critical incidents “shall be investigated within the department.”
+  url: https://www.seattletimes.com/nation-world/nation-politics/ice-claims-authority-to-investigate-its-own-shootings/
+  read: fetched
+  source_kind: secondary
+  event_date: true
+  outcome: verified
+  checked: '2026-12-13'
+- id: c2
+  type: quote
+  value: shall be investigated within the department
+  span: in a Dec. 4 memo, Mullin announced that shootings and other critical incidents “shall be investigated within the department.”
+  url: https://www.seattletimes.com/nation-world/nation-politics/ice-claims-authority-to-investigate-its-own-shootings/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-13'
+- id: c3
+  type: quote
+  value: shall serve as the designated DHS criminal investigative lead for such shootings and critical incidents
+  span: Homeland Security Investigations, an arm of ICE, “shall serve as the designated DHS criminal investigative lead for such shootings and critical incidents.”
+  url: https://www.seattletimes.com/nation-world/nation-politics/ice-claims-authority-to-investigate-its-own-shootings/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-13'
+- id: c4
+  type: quote
+  value: first refusal to assume responsibility for the investigation
+  span: Mullin’s memo makes clear to department leaders that DHS has the right of “first refusal to assume responsibility for the investigation for matters that fall within its criminal investigative jurisdiction.”
+  url: https://www.seattletimes.com/nation-world/nation-politics/ice-claims-authority-to-investigate-its-own-shootings/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-13'
+- id: c5
+  type: posture
+  value: excludes two investigative agencies within DHS, the Secret Service and the Coast Guard
+  span: Mullin’s memo excludes two investigative agencies within DHS, the Secret Service and the Coast Guard, from the guidance.
+  url: https://www.seattletimes.com/nation-world/nation-politics/ice-claims-authority-to-investigate-its-own-shootings/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-13'
+- id: c6
+  type: quote
+  value: This memo does not alter the Justice Department’s investigative or prosecutorial authorities
+  span: “This memo does not alter the Justice Department’s investigative or prosecutorial authorities,” she said.
+  url: https://www.seattletimes.com/nation-world/nation-politics/ice-claims-authority-to-investigate-its-own-shootings/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-13'
+sources:
+- title: "ICE Claims Authority to Investigate Its Own Shootings (The New York Times, via The Seattle Times, Dec. 12, 2026)"
+  url: https://www.seattletimes.com/nation-world/nation-politics/ice-claims-authority-to-investigate-its-own-shootings/
+  tier: 2
+  source_published_date: '2026-12-12'
+verification: source-verified
+---
+
+On December 4, 2026, Homeland Security Secretary Markwayne Mullin issued a memo saying that shootings and other critical incidents involving DHS personnel "shall be investigated within the department," The New York Times reported. According to the Times, the memo names Homeland Security Investigations, an arm of ICE, as the department's lead investigator: it "shall serve as the designated DHS criminal investigative lead for such shootings and critical incidents." The memo also says DHS has the right of "first refusal to assume responsibility for the investigation" in matters within its criminal jurisdiction. It excludes the Secret Service and the Coast Guard.
+
+A Justice Department spokesperson told the Times: "This memo does not alter the Justice Department's investigative or prosecutorial authorities." The memo itself has not been published; its terms here come from the Times's account.
+
+Related entries: [[2026-12-04--ice-officer-shoots-critically-wounds-man-foot-pursuit-san-antonio-hsi-leads-probe-city-concurrent]]
