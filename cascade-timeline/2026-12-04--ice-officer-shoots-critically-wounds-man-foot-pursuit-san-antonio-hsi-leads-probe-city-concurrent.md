@@ -346,6 +346,132 @@ claims:
   id: u26
   outcome: verified
   checked: '2026-12-09'
+- type: date
+  value: December 10, 2026
+  span: 'Case No. 5:26-cv-07561 Date: December 10, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u27
+  outcome: verified
+  checked: '2026-12-13'
+- type: attribution
+  value: Case No. 5:26-cv-07561
+  span: Case No. 5:26-cv-07561
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u28
+  outcome: verified
+  checked: '2026-12-13'
+- type: attribution
+  value: Western District of Texas
+  span: FOR THE WESTERN DISTRICT OF TEXAS
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u29
+  outcome: verified
+  checked: '2026-12-13'
+- type: posture
+  value: Defendant DHS
+  span: Defendant DHS is a cabinet-level department of the U.S. federal government.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u30
+  outcome: verified
+  checked: '2026-12-13'
+- type: posture
+  value: Defendant ICE
+  span: Defendant ICE is a sub-agency of DHS responsible for enforcing immigration laws.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u31
+  outcome: verified
+  checked: '2026-12-13'
+- type: posture
+  value: official capacity
+  span: He has legal custody of the Plaintiff and is sued in his official capacity.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u32
+  outcome: verified
+  checked: '2026-12-13'
+- type: quote
+  value: his constitutional First Amendment right to freedom of speech, First Amendment right to freedom of association, and Fifth Amendment right to due process, as well as his statutory right to counsel
+  span: violation of his constitutional First Amendment right to freedom of speech, First Amendment right to freedom of association, and Fifth Amendment right to due process, as well as his statutory right to counsel under sections 1229a(b)(4) and 1362 of Title 8 of the United States Code
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u33
+  outcome: verified
+  checked: '2026-12-13'
+- type: posture
+  value: Administrative Procedures Act (“APA”) and the Accardi doctrine
+  span: Plaintiff further contends that Defendants are violating the Administrative Procedures Act (“APA”) and the Accardi doctrine
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u34
+  outcome: verified
+  checked: '2026-12-13'
+- type: posture
+  value: ICE agents refused to allow her to see Plaintiff
+  span: ICE agents refused to allow her to see Plaintiff.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u35
+  outcome: verified
+  checked: '2026-12-13'
+- type: posture
+  value: refuses to provide Plaintiff’s counsel with the necessary information
+  span: Defendant ICE refuses to provide Plaintiff’s counsel with the necessary information to independently verify this claim
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u36
+  outcome: verified
+  checked: '2026-12-13'
+- type: posture
+  value: final administrative order of removal
+  span: Defendant ICE claims that Plaintiff is subject to a final administrative order of removal that legally permits the agency to deport him from the United States.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u37
+  outcome: verified
+  checked: '2026-12-13'
+- type: posture
+  value: declaring that the policy directive violates
+  span: Issue a declaratory judgment on behalf of Plaintiff, declaring that the policy directive violates Plaintiffs’ rights under the First and Fifth Amendments of the United States Constitution
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u38
+  outcome: verified
+  checked: '2026-12-13'
+- type: posture
+  value: permanently enjoining Defendants
+  span: Issue an order permanently enjoining Defendants and all those acting in concert with them from interfering with Plaintiff’s rights as detailed in this complaint;
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u39
+  outcome: verified
+  checked: '2026-12-13'
+- type: posture
+  value: Equal Access to Justice Act
+  span: pursuant to the Equal Access to Justice Act, and any other applicable statute or regulation;
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u40
+  outcome: verified
+  checked: '2026-12-13'
 sources:
 - title: Man shot in San Antonio after pursuit by ICE officers (The Texas Tribune)
   url: https://www.texastribune.org/2026/12/04/san-antonio-ice-immigration-shooting/
@@ -373,6 +499,11 @@ sources:
   publisher: FOX San Antonio (KABB)
   date: '2026-12-08'
   tier: 2
+- title: Complaint, Izaguirre Cardoza v. U.S. Department of Homeland Security, No. 5:26-cv-07561 (W.D. Tex. filed Dec. 10, 2026), Doc. 1
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172951249/gov.uscourts.txwd.1172951249.1.0.pdf
+  publisher: CourtListener RECAP (W.D. Tex.)
+  date: '2026-12-10'
+  tier: 1
 verification: source-verified
 updates:
 - date: '2026-12-05'
@@ -433,6 +564,28 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-10'
+  date_kind: filing date
+  heading: The man files a federal suit against DHS and ICE over access to his lawyer and his immigration file
+  claims:
+  - u27
+  - u28
+  - u29
+  - u30
+  - u31
+  - u32
+  - u33
+  - u34
+  - u35
+  - u36
+  - u37
+  - u38
+  - u39
+  - u40
+  event_date_claim: u27
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 An ICE officer shot and critically wounded a man Friday afternoon after a foot pursuit in north San Antonio. ICE said its officers were targeting a man who had previously been deported, that he ran from a traffic stop and fought with one officer, and that a second officer shot him "in the shoulder." San Antonio's police chief said the bullet struck the man in the torso, and a witness told The Texas Tribune he was running with empty hands when "he shot him in the back." Rep. Joaquin Castro said relatives who were with the man were detained and are currently in ICE custody, and called for a thorough, independent investigation.
@@ -458,3 +611,9 @@ Bexar County District Attorney Joe D. Gonzales said in a Dec. 7 statement that h
 According to numerous federal and state sources, neither the senior officer involved in the shooting nor his partner, a rookie agent, had activated their body cameras, FOX San Antonio reported on December 8, 2026. Those sources also told the station that the senior officer intended to use his Taser but mistakenly pulled his gun.
 
 Homeland Security Secretary Markwayne Mullin did not respond when asked about the cameras, stating that this is an open investigation, the station reported.
+
+## Update (2026-12-10, filing date): The man files a federal suit against DHS and ICE over access to his lawyer and his immigration file
+
+A complaint filed in the Western District of Texas on December 10, 2026, Izaguirre Cardoza v. U.S. Department of Homeland Security, No. 5:26-cv-07561, names DHS, ICE and the San Antonio ICE field office director as defendants. It brings the case for violation of "his constitutional First Amendment right to freedom of speech, First Amendment right to freedom of association, and Fifth Amendment right to due process, as well as his statutory right to counsel," and adds that the defendants are violating the Administrative Procedures Act and the Accardi doctrine. The complaint alleges that ICE agents refused to allow his lawyer to see him at the hospital and that ICE has refused to give his counsel the information needed to verify its claim that he is subject to a final removal order. All of this is the plaintiff's allegation.
+
+The plaintiff asks the court to declare the policy directive unlawful and to issue an order permanently enjoining the defendants from interfering with his rights as detailed in the complaint, and he seeks attorney's fees under the Equal Access to Justice Act.
