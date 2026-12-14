@@ -302,6 +302,61 @@ claims:
   id: u14
   outcome: verified
   checked: '2026-12-10'
+- type: date
+  value: December 10, 2026
+  span: So ORDERED by Chief Judge James E. Boasberg on December 10, 2026. (lcjeb4)
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-14'
+- type: date
+  value: December 14, 2026
+  span: The Government shall file its Opposition to the PI and TRO Motions by December 14, 2026
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-14'
+- type: date
+  value: 10:00 a.m. on December 16, 2026
+  span: Plaintiffs shall file any Reply on their TRO Motion by 10:00 a.m. on December 16, 2026
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-14'
+- type: date
+  value: December 17, 2026, at 3:00 p.m.
+  span: the parties shall appear for a hearing in person on December 17, 2026, at 3:00 p.m.
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-14'
+- type: figure
+  value: 47 subpoenas
+  qualifier: July 9 to December 9
+  span: From July 9 to December 9, Reeder said, a grand jury seated in D.C. identified as 26-1 issued 47 subpoenas to Bluesky.
+  url: https://talkingpointsmemo.com/news/how-a-doj-effort-to-unmask-social-media-critics-turned-into-a-threat-to-prosecute-bluesky
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2026-12-14'
+- type: attribution
+  value: threatened to prosecute the social network
+  span: Per court filings, the prosecutor threatened to prosecute the social network if it didn’t comply with grand jury subpoenas demanding information about the identities of individual platform users.
+  url: https://talkingpointsmemo.com/news/how-a-doj-effort-to-unmask-social-media-critics-turned-into-a-threat-to-prosecute-bluesky
+  read: fetched
+  source_kind: secondary
+  id: u20
+  outcome: verified
+  checked: '2026-12-14'
 captured_by: capture-watch
 cluster: enforcement-funnel
 lane: Democratic Erosion
@@ -340,6 +395,16 @@ sources:
   publisher: U.S. District Court for the District of Columbia (via CourtListener RECAP)
   date: '2026-12-09'
   tier: 1
+- title: Docket, Bluesky Poster 1 v. Pirro, No. 1:26-cv-04054 (D.D.C.)
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  publisher: CourtListener (RECAP docket)
+  date: '2026-12-14'
+  tier: 1
+- title: How a DOJ Effort To Unmask Social Media Critics Turned Into a Threat to Prosecute Bluesky
+  url: https://talkingpointsmemo.com/news/how-a-doj-effort-to-unmask-social-media-critics-turned-into-a-threat-to-prosecute-bluesky
+  publisher: Talking Points Memo
+  date: '2026-12-11'
+  tier: 2
 updates:
 - date: '2026-12-09'
   date_kind: filing date
@@ -363,6 +428,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-subpoenas
+- date: '2026-12-10'
+  date_kind: order date
+  heading: Boasberg sets the government's opposition for Dec. 14 and an in-person hearing for Dec. 17
+  claims:
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  event_date_claim: u15
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-subpoenas
 ---
 
 Four pseudonymous social media users filed a class action in the U.S. District Court for the District of Columbia on Monday, November 16 (filing date), challenging grand jury subpoenas that the ACLU says belong to an investigation called "Investigation 18," which targets people who anonymously criticize the Trump administration's immigration enforcement online. The ACLU says the subpoenas for the four users went to Bluesky, X (formerly known as Twitter), and Meta, and that the plaintiffs' initial filings point to 35 subpoenas related to Investigation 18. The case was filed under seal. AP reports that Chief Judge James Boasberg ordered it unsealed on Wednesday, and the ACLU said in a November 27, 2026 release that the unsealed filings were placed on the public docket that day.
@@ -380,3 +459,9 @@ Related events: [[2026-10-28--eff-aclu-dc-netchoice-amicus-dc-circuit-grand-jury
 On December 9, 2026 (filing date), the plaintiffs applied for a temporary restraining order to stop the defendants from compelling Bluesky, Meta, X and other electronic communication service providers to comply by December 16 with Investigation 18 grand jury subpoenas. The application says that on the evening of December 8, 2026, U.S. Attorney Jeanine Pirro's office, through a Special Assistant U.S. Attorney, sent Bluesky a letter saying it must comply with outstanding subpoenas, including those issued to unmask Bluesky Poster 1 and Bluesky Poster 2, by December 11, 2026. According to the filing, the letter said "failure to comply with that criminal process is a crime" and that a copy was going to the Computer Crime & Intellectual Property Section of the Justice Department's Criminal Division.
 
 The plaintiffs say government counsel later told them Bluesky's deadline had been extended to December 18, 2026, with rolling productions starting by December 16, and that full compliance would strip the anonymity of Bluesky Poster 1, Bluesky Poster 2 and 36 other putative class members. The filing quotes government counsel as saying the government "will not initiate any new court actions to compel compliance" with Investigation 18 subpoenas "between now and 12/15." The government asked to answer the TRO with its preliminary-injunction response, due by the end of Monday, December 14, 2026; the plaintiffs asked the court to order a response by December 10 at 2:00 PM.
+
+## Update (2026-12-10, order date): Boasberg sets the government's opposition for Dec. 14 and an in-person hearing for Dec. 17
+
+On December 10, 2026 (order date), Chief Judge James Boasberg held a scheduling conference by Zoom and ordered the government to file its opposition to the preliminary-injunction and TRO motions by December 14, 2026. The docket says plaintiffs may file a reply on their TRO motion by 10:00 a.m. on December 16, 2026. The docket sets an in-person hearing for December 17, 2026, at 3:00 p.m.
+
+Talking Points Memo reports that Bluesky's legal chief said in a declaration that a D.C. grand jury issued 47 subpoenas to Bluesky from July 9 to December 9. TPM reports that, per court filings, a prosecutor in Pirro's office threatened to prosecute Bluesky if it did not comply with the grand jury subpoenas.
