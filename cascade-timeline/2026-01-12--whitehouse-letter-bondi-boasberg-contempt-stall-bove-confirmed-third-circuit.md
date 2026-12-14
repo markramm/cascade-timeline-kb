@@ -37,7 +37,7 @@ sources:
   tier: 1
 related_events:
 - "[[2025-12-08--boasberg-orders-doj-testimony-alien-enemies-act]]"
-- "[[2025-11-26--doj-reveals-noem-approved-deportations-defying-court-order]]"
+- "[[2025-11-25--doj-filing-says-noem-directed-aea-custody-transfer-and-calls-it-lawful]]"
 - "[[2025-07-29--bove-confirmed-third-circuit-court-of-appeals]]"
 status: confirmed
 claims:

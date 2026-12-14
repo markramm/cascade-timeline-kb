@@ -126,7 +126,7 @@ sources:
 related_events:
 - 2026-04-14--dc-circuit-mandamus-kills-boasberg-contempt-inquiry-blanche-bove
 - 2026-01-12--whitehouse-letter-bondi-boasberg-contempt-stall-bove-confirmed-third-circuit
-- 2025-11-26--doj-reveals-noem-approved-deportations-defying-court-order
+- 2025-11-25--doj-filing-says-noem-directed-aea-custody-transfer-and-calls-it-lawful
 capture_lanes:
 - Constitutional Crisis
 ---
