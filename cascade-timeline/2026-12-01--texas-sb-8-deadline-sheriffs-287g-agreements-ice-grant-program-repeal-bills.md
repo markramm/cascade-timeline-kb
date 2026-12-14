@@ -186,6 +186,8 @@ sources:
   tier: 2
 captured_by: capture-watch
 coverage:
+  - url: https://www.fox4news.com/news/dallas-county-sheriff-signs-ice-immigration-enforcement-agreement
+    title: "Fox 4: Dallas County sheriff signs ICE agreement; commissioners table grant application (ledger: daily-capture-reports/detention/2026-12-01--texas-ice-jail-enforcement-deadline-dallas-county-sheriff-brown-signed-commissioners-tabled.md)"
   - url: https://theramm.transparencycascade.org/p/ices-task-force-model-grew-from-522
     title: "ICE's Task Force Model Grew From 522 to 2,067 Agencies in 14 Months"
 cluster: wide-pass

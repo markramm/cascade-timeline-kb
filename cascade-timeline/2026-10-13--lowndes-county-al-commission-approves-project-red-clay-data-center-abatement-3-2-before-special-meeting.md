@@ -307,6 +307,7 @@ related_events:
 - 2026-09-16--indianapolis-approves-240m-sabey-abatement-weeks-after-moratorium-exempted-it
 coverage:
 - daily-capture-reports/datacenter/2026-10-13--lowndes-county-al-project-red-clay-abatement-surprise-vote-oct2026.md
+- daily-capture-reports/datacenter/2026-10-13--lowndes-county-al-project-red-clay-data-center-commission-vote-open-meetings-lawsuit-dec2026.md
 sources:
 - title: Verified Complaint and Petition, Circuit Court of Lowndes County, Case No. 45-CV-2026-900061.00 (cites the earlier suit as No. 45-26-900060)
   url: https://www.selc.org/wp-content/uploads/2026/11/Doc.-2-2026-11-03-Complaint.pdf
