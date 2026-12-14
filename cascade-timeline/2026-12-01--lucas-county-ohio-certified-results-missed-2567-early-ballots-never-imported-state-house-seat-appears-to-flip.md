@@ -95,6 +95,71 @@ claims:
   id: u4
   outcome: verified
   checked: '2026-12-05'
+- type: date
+  value: Friday
+  span: The Lucas County BOE voted to accept the resignation of Director LaVera Scott in a 3-1 vote on Friday, just days after Deputy Director Tim Monaco quit.
+  url: https://www.13abc.com/2026/12/11/lucas-county-election-board-accepts-directors-resignation-chairman-admits-board-also-failed/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-14'
+- type: figure
+  value: 3-1
+  span: The Lucas County BOE voted to accept the resignation of Director LaVera Scott in a 3-1 vote on Friday, just days after Deputy Director Tim Monaco quit.
+  url: https://www.13abc.com/2026/12/11/lucas-county-election-board-accepts-directors-resignation-chairman-admits-board-also-failed/
+  read: fetched
+  source_kind: secondary
+  qualifier: vote
+  id: u6
+  outcome: verified
+  checked: '2026-12-14'
+- type: date
+  value: Dec. 16
+  span: Scott will stay until Dec. 16 when the post-election audit is completed.
+  url: https://www.13abc.com/2026/12/11/lucas-county-election-board-accepts-directors-resignation-chairman-admits-board-also-failed/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: third-party independent audit
+  span: The board is seeking proposals for a third-party independent audit of the office's operation and processes.
+  url: https://www.13abc.com/2026/12/11/lucas-county-election-board-accepts-directors-resignation-chairman-admits-board-also-failed/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-14'
+- type: figure
+  value: four-member
+  span: The four-member board could be replaced. That decision rests with the Ohio secretary of state's office, whether outgoing Secretary LaRose or incoming Secretary Russo.
+  url: https://www.13abc.com/2026/12/11/lucas-county-election-board-accepts-directors-resignation-chairman-admits-board-also-failed/
+  read: fetched
+  source_kind: secondary
+  qualifier: board
+  id: u9
+  outcome: verified
+  checked: '2026-12-14'
+- type: attribution
+  value: That decision rests with the Ohio secretary of state's office
+  span: The four-member board could be replaced. That decision rests with the Ohio secretary of state's office, whether outgoing Secretary LaRose or incoming Secretary Russo.
+  url: https://www.13abc.com/2026/12/11/lucas-county-election-board-accepts-directors-resignation-chairman-admits-board-also-failed/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-14'
+- type: attribution
+  value: saying the board also failed
+  span: Board Chairman Fritz Schoen voted against accepting Scott's resignation, saying the board also failed.
+  url: https://www.13abc.com/2026/12/11/lucas-county-election-board-accepts-directors-resignation-chairman-admits-board-also-failed/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-14'
 tags:
 - election-administration
 - certification
@@ -112,6 +177,11 @@ sources:
   publisher: NBC News / Associated Press
   date: '2026-12-05'
   tier: 1
+- title: Lucas County election board accepts director's resignation, chairman admits board also failed (13abc/WTVG)
+  url: https://www.13abc.com/2026/12/11/lucas-county-election-board-accepts-directors-resignation-chairman-admits-board-also-failed/
+  publisher: 13abc (WTVG)
+  date: '2026-12-11'
+  tier: 2
 related_events:
 - 2026-11-24--fulton-judge-orders-unredacted-2020-election-records-to-georgia-state-election-board-county-appeals
 - 2026-10-20--oversight-board-statement-recurring-enforcement-failures-meta-election-integrity-no-kings-brazil
@@ -132,6 +202,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: enforcement-funnel
+- date: '2026-12-11'
+  date_kind: board vote
+  heading: Lucas County board accepts its elections director's resignation, 3-1; whether the board itself is replaced is the Ohio secretary of state's call
+  claims:
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  event_date_claim: u5
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 The Lucas County, Ohio, Board of Elections announced on Tuesday that results from 2,567 ballots cast in the first two days of early in-person voting were never counted, and said it was amending the general election results it had already certified, the Associated Press reports. When the county rebuilt its election database, results from those two days were saved to external storage devices but never imported after the system was restored. The mistake appears to have changed the winner of a state House seat from the Republican candidate to the Democrat.
@@ -141,3 +226,9 @@ Secretary of State Frank LaRose, who can remove or suspend election directors an
 ## Update (2026-12-04, certification vote): Board certifies recount results that put the Democrat ahead in the state House race
 
 The Lucas County Board of Elections voted unanimously Friday to certify results in the state legislative race after the recount, the Associated Press reported. The county had previously certified results showing the Republican candidate in the lead; the recount found missing ballots that put the Democrat in front. The 2,567 omitted ballots were found as workers prepared for the automatic recount. The Republican candidate said he would await the recount, an audit by the Ohio Secretary of State and a review of documents he requested before deciding on any further action.
+
+## Update (2026-12-11, board vote): Lucas County board accepts its elections director's resignation, 3-1; whether the board itself is replaced is the Ohio secretary of state's call
+
+The Lucas County Board of Elections voted 3-1 on Friday to accept the resignation of Director LaVera Scott, who will stay until Dec. 16, when the post-election audit is completed, WTVG reported. The board's chairman voted against, saying the board also failed. The board is seeking proposals for a third-party independent audit of the office's operation and processes.
+
+The four-member board itself could be replaced, the station reported, and that decision rests with the Ohio secretary of state's office, whether outgoing Secretary LaRose or incoming Secretary Russo.

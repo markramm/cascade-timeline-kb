@@ -73,6 +73,113 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf
   read: fetched
   source_kind: primary
+- type: date
+  value: 12/04/26
+  span: Case 1:26-cv-03579-BAH Document 66 Filed 12/04/26 Page 1 of 59
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-14'
+- type: figure
+  value: '59'
+  span: Case 1:26-cv-03579-BAH Document 66 Filed 12/04/26 Page 1 of 59
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: pages
+  id: u2
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: finds that Plaintiffs have established a high likelihood of success
+  span: The Court finds that Plaintiffs have established a high likelihood of success in establishing
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: sorely lacking in critical detail and legally indefensible
+  span: The Court finds this explanation sorely lacking in critical detail and legally indefensible.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: was unable to provide basic information
+  span: counsel for Defendants was unable to provide basic information such as how many of the 6,999 non-custodial arrests analyzed by Plaintiffs
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-14'
+- type: figure
+  value: 6,999
+  span: counsel for Defendants was unable to provide basic information such as how many of the 6,999 non-custodial arrests analyzed by Plaintiffs
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: non-custodial
+  id: u6
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: inability to provide more detail about ICE ERO arrests occurring in Maryland
+  span: counsels' inability to provide more detail about ICE ERO arrests occurring in Maryland leads the Court to conclude that records of the kind described in the reporting requirement are not being
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: appear nowhere in the Stafford opinion
+  span: the quotes Defendants attribute to Stafford appear nowhere in the Stafford opinion.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-14'
+- type: attribution
+  value: the same false
+  span: Defendants previously presented the same false
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-14'
+sources:
+- title: Memorandum Opinion, Guzman v. DHS, No. 1:26-cv-03579-BAH, ECF 66 (D. Md. Dec. 4, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  publisher: U.S. District Court for the District of Maryland (via CourtListener RECAP)
+  date: '2026-12-04'
+  tier: 1
+updates:
+- date: '2026-12-04'
+  date_kind: filing date
+  heading: Hurson's memorandum opinion finds a high likelihood of success and faults the government's briefing
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 Judge Brendan A. Hurson of the U.S. District Court for the District of Maryland ruled in Guzman v. DHS on 12/02/26. The order says it rests on "For the reasons stated on the open record today". The case is Guzman v. DHS.
@@ -95,10 +202,16 @@ The docket records a motion hearing held on 12/02/26, and the order was entered 
 
 ## Research Gaps
 
-- [ ] The memorandum opinion the order promises, not yet on the docket when read.
+- [x] The memorandum opinion the order promises: entered 12/04/26 as ECF 66 (see the update below).
 - [ ] Whether defendants seek a stay or appeal to the Fourth Circuit.
 
 ## Related Entries
 
 - [[2026-09-09--we-are-casa-and-four-maryland-residents-file-guzman-v-dhs-class-action-over-warrantless-ice-arrests-d-md]]
 - [[2026-11-25--d-mont-morris-enjoins-warrantless-immigration-arrests-without-flight-risk-finding-hernandez-v-dhs]]
+
+## Update (2026-12-04, filing date): Hurson's memorandum opinion finds a high likelihood of success and faults the government's briefing
+
+Judge Hurson's memorandum opinion, 59 pages long, was filed 12/04/26. It says the court "finds that Plaintiffs have established a high likelihood of success" on the claim that the individual plaintiffs' warrantless arrests were contrary to the statute and regulations. Of the explanation in an ICE deputy field office director's declaration for detaining plaintiff Samuel Guzman, the court wrote that it was "sorely lacking in critical detail and legally indefensible."
+
+The opinion also records what the government could not answer. Defense counsel, it says, "was unable to provide basic information" about the 6,999 non-custodial arrests plaintiffs analyzed. A footnote says that counsel's "inability to provide more detail about ICE ERO arrests occurring in Maryland" led the court to conclude that records of the kind the reporting requirement describes are not otherwise kept. The court also wrote that the quotes the government attributed to a Fourth Circuit opinion "appear nowhere in the Stafford opinion," and that the government had presented the same false quote to the court in a prior case.
