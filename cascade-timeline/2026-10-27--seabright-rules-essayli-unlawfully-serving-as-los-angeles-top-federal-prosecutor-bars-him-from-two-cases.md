@@ -306,6 +306,24 @@ claims:
   id: u20
   outcome: verified
   checked: '2026-12-08'
+- type: date
+  value: December 11, 2026
+  span: Dec 11 2026 Petition GRANTED. The petition for a writ of certiorari in No. 26-348 is GRANTED.
+  url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-304.html
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: The cases are consolidated, and a total of one hour is allotted for oral argument.
+  span: The cases are consolidated, and a total of one hour is allotted for oral argument.
+  url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-304.html
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2026-12-14'
 tags:
 - us-attorneys
 - essayli
@@ -403,6 +421,16 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: doj-capture
+- date: '2026-12-11'
+  date_kind: grant date
+  heading: Supreme Court grants certiorari and consolidates the cases for one hour of argument
+  claims:
+  - u21
+  - u22
+  event_date_claim: u21
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: doj-capture
 ---
 
 A federal judge ruled on Tuesday (the ruling date) that Bill Essayli is unlawfully serving as Los Angeles' top federal prosecutor and ordered him disqualified from overseeing two criminal cases, the Los Angeles Times reported. Senior U.S. District Judge J. Michael Seabright wrote: "In sum, Essayli is unlawfully serving as a 'de facto' United States Attorney," and the Times reports that he delayed the disqualifications from taking effect while he considers an anticipated government request for a stay pending appeal. Essayli told the Times the case "will be decided by the Supreme Court" and "I look forward to serving in my current role until then."
@@ -426,3 +454,7 @@ In an order filed 11/20/26, a Ninth Circuit panel (Tallman, Johnstone and Tung) 
 ## Update (2026-11-25, order date): Ninth Circuit stays the disqualification until the Jackson mandate; one judge would stay it through the appeal
 
 A Ninth Circuit panel (Judges Tallman and Johnstone, with Judge Tung partly dissenting) granted in part the government's motion to stay the order disqualifying Bilal A. Essayli, in a published order filed November 25, 2026 in United States v. Ramirez and a companion appeal. The disqualification and the briefing schedule "are stayed until 14 days after the issuance of the mandate in United States v. Jackson", or further order. Judge Tung, concurring in part and dissenting in part, would have stayed the order fully, reading Jackson to hold only that an "unlimited" delegation is impermissible. On the Supreme Court's Jackson docket, the entry of Dec. 7 reads "DISTRIBUTED for Conference of 12/11/2026."
+
+## Update (2026-12-11, grant date): Supreme Court grants certiorari and consolidates the cases for one hour of argument
+
+The Supreme Court granted review on December 11, 2026. The docket entry adds: "The cases are consolidated, and a total of one hour is allotted for oral argument."
