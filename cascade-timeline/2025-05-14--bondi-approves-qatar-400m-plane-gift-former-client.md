@@ -1,12 +1,13 @@
 ---
 type: timeline_event
 id: 2025-05-14--bondi-approves-qatar-400m-plane-gift-former-client
-date: 2025-05-14
-title: Former Qatar Lobbyist Bondi Approves $400M Qatari Plane Gift to Trump
+date: '2025-05-14'
+date_kind: report date (CNN, and Durbin's letter, the same day); the memo's own date is not public
+title: 'Reports: AG Bondi Signed a DOJ Memo Backing the Legality of Qatar''s Jet Gift to Trump; She Had Lobbied for Qatar'
 importance: 8
-actors:
-- Pam Bondi
-- Donald Trump
+status: confirmed
+event_date_claim: r1
+source_published_date: '2025-05-14'
 tags:
 - corruption
 - qatar
@@ -14,35 +15,145 @@ tags:
 - emoluments
 - doj
 - lobbying
-- kleptocracy
-sources:
-- title: 'DOJ lawyers cleared Bondi memo backing legality of Trump accepting Qatari 747'
-  url: https://www.cnn.com/2025/05/14/politics/bondi-justice-department-trump-qatar-747
-  outlet: CNN
-  date: '2025-05-14'
-  tier: 1
-- title: "Unwrapping Qatar's $400 Million Winged Gift to Trump"
-  url: https://www.factcheck.org/2025/05/unwrapping-qatars-400-million-winged-gift-to-trump/
-  outlet: FactCheck.org
-  date: '2025-05-15'
-  tier: 1
-- title: 'Former Qatar Lobbyist Pam Bondi Approves Jet Deal'
-  url: https://readsludge.com/2025/05/12/former-qatar-lobbyist-pam-bondi-approves-jet-deal/
-  outlet: Read Sludge
-  date: '2025-05-12'
-  tier: 2
-status: confirmed
+- oversight-2027
+- bondi
+actors:
+- Pam Bondi
+- Donald Trump
+- Dick Durbin
 capture_lanes:
 - Kleptocratic Capture
 - Institutional Capture
+sources:
+- title: DOJ lawyers cleared Pam Bondi's memo backing the legality of Trump accepting Qatari 747
+  url: https://www.cnn.com/2025/05/14/politics/bondi-justice-department-trump-qatar-747
+  publisher: CNN
+  date: '2025-05-14'
+  tier: 2
+- title: Unwrapping Qatar's $400 Million Winged Gift to Trump (quoting the New York Times)
+  url: https://www.factcheck.org/2025/05/unwrapping-qatars-400-million-winged-gift-to-trump/
+  publisher: FactCheck.org
+  date: '2025-05-16'
+  tier: 2
+- title: Durbin to Bondi re Qatari plane gift
+  url: https://www.judiciary.senate.gov/imo/media/doc/2025-05-14%20Letter%20to%20DOJ%20Qatari%20Plane%20Gift.pdf
+  publisher: Senate Judiciary Committee Democrats
+  date: '2025-05-14'
+  tier: 1
+summary: The memo has not been published; its existence and Bondi's signature rest on anonymous accounts relayed by CNN and the New York Times, and Sen. Durbin asked DOJ for it.
+claims:
+- id: r1
+  type: date
+  value: Wednesday
+  span: The Justice Department’s internal legal advisers cleared a memo signed by Attorney General Pam Bondi endorsing the legality of President Donald Trump accepting a 747-8 luxury jet from Qatar, a DOJ official said Wednesday.
+  url: https://www.cnn.com/2025/05/14/politics/bondi-justice-department-trump-qatar-747
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r2
+  type: attribution
+  value: a Justice Department official told CNN
+  span: The Office of Legal Counsel approved the memo before Bondi signed it and sent it to the White House, a Justice Department official told CNN.
+  url: https://www.cnn.com/2025/05/14/politics/bondi-justice-department-trump-qatar-747
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r3
+  type: quote
+  value: there was no conflict that would require her recusal
+  span: Bondi, who previously lobbied on behalf of the Qatari government, also consulted with career ethics officials, the official said, who determined there was no conflict that would require her recusal.
+  url: https://www.cnn.com/2025/05/14/politics/bondi-justice-department-trump-qatar-747
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r4
+  type: quote
+  value: A person familiar with the matter said that Ms. Bondi had personally signed a Justice Department memo blessing the plan as lawful
+  span: “A person familiar with the matter said that Ms. Bondi had personally signed a Justice Department memo blessing the plan as lawful, although the person added that it had been drafted and cleared by lawyers in the department’s Office of Legal Counsel,” the Times reported.
+  url: https://www.factcheck.org/2025/05/unwrapping-qatars-400-million-winged-gift-to-trump/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r5
+  type: quote
+  value: drafted and cleared by lawyers in the department’s Office of Legal Counsel
+  span: “A person familiar with the matter said that Ms. Bondi had personally signed a Justice Department memo blessing the plan as lawful, although the person added that it had been drafted and cleared by lawyers in the department’s Office of Legal Counsel,” the Times reported.
+  url: https://www.factcheck.org/2025/05/unwrapping-qatars-400-million-winged-gift-to-trump/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r6
+  type: attribution
+  value: who served as a paid lobbyist to Qatar in 2019 and 2020
+  span: Attorney General Pam Bondi, who served as a paid lobbyist to Qatar in 2019 and 2020, has not publicly explained the legal path in accepting the gift from Qatar, according to the New York Times.
+  url: https://www.factcheck.org/2025/05/unwrapping-qatars-400-million-winged-gift-to-trump/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r7
+  type: quote
+  value: Public reporting indicates that you provided a legal memorandum to the White House Counsel’s Office
+  span: Public reporting indicates that you provided a legal memorandum to the White House Counsel’s Office (WHCO) concluding that it would be “legally permissible” for this luxury jet to be gifted to the U.S. Department of Defense prior to ownership being transferred to the Trump Presidential Library Foundation.
+  url: https://www.judiciary.senate.gov/imo/media/doc/2025-05-14%20Letter%20to%20DOJ%20Qatari%20Plane%20Gift.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r8
+  type: quote
+  value: The memorandum you produced to WHCO concluding that the acceptance of this gift is “legally permissible.”
+  span: The memorandum you produced to WHCO concluding that the acceptance of this gift is “legally permissible.”
+  url: https://www.judiciary.senate.gov/imo/media/doc/2025-05-14%20Letter%20to%20DOJ%20Qatari%20Plane%20Gift.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r10
+  type: figure
+  value: 747-8
+  span: The Justice Department’s internal legal advisers cleared a memo signed by Attorney General Pam Bondi endorsing the legality of President Donald Trump accepting a 747-8 luxury jet from Qatar, a DOJ official said Wednesday.
+  url: https://www.cnn.com/2025/05/14/politics/bondi-justice-department-trump-qatar-747
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r9
+  type: date
+  value: May 28, 2025
+  span: I ask that you provide the following information and materials no later than May 28, 2025.
+  url: https://www.judiciary.senate.gov/imo/media/doc/2025-05-14%20Letter%20to%20DOJ%20Qatari%20Plane%20Gift.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+verification: source-verified
 ---
 
-On May 14, 2025, Attorney General Pam Bondi personally signed a DOJ Office of Legal Counsel memo concluding it was legally permissible for President Trump to accept a Boeing 747-8 aircraft valued at approximately $400 million as a gift from the government of Qatar, ruling it did not violate the Constitution's Emoluments Clause.
 
-Before becoming AG, Bondi had worked as a lobbyist at Ballard Partners, where the government of Qatar was among her clients. Ballard Partners received $115,000 per month for Qatar lobbying, with Bondi personally earning a portion.
+CNN reported, citing a Justice Department official, that the Justice Department's internal legal advisers cleared a memo signed by Attorney General Pam Bondi endorsing the legality of President Trump accepting a 747-8 luxury jet from Qatar.
 
-The conflict of interest was stark: the nation's top law enforcement official—whose job included interpreting constitutional restrictions on foreign gifts to the president—was ruling in favor of a gift from her own former client to her boss.
+The Justice Department official told CNN that the Office of Legal Counsel approved the memo before Bondi signed it and sent it to the White House.
 
-Industry experts estimated the plane's actual market value at closer to $200 million, though the $400 million figure was widely reported. Regardless of valuation, it represented the largest known foreign gift to a sitting U.S. president.
+On that account, the memo was Bondi's, cleared by the Office of Legal Counsel, and not an Office of Legal Counsel opinion.
 
-The approval demonstrated how the revolving door between lobbying and government service could be weaponized: a former foreign government lobbyist, installed as Attorney General through personal loyalty to the president, used her legal authority to approve a massive gift from that same foreign government to the president who appointed her.
+The New York Times reported, in FactCheck.org's account, that "A person familiar with the matter said that Ms. Bondi had personally signed a Justice Department memo blessing the plan as lawful."
+
+According to FactCheck.org's account of the Times report, the same person added that the memo had been "drafted and cleared by lawyers in the department’s Office of Legal Counsel."
+
+The memo has not been published. Its existence and Bondi's signature rest on anonymous accounts in the Times and in CNN, and on no document the public can read.
+
+The Justice Department official also told CNN that Bondi consulted career ethics officials, who found "there was no conflict that would require her recusal."
+
+FactCheck.org, relaying the Times, wrote that Bondi, who served as a paid lobbyist to Qatar in 2019 and 2020, had not publicly explained the legal path in accepting the gift.
+
+Sen. Dick Durbin, the ranking member of the Senate Judiciary Committee, wrote to Bondi that "Public reporting indicates that you provided a legal memorandum to the White House Counsel’s Office."
+
+Durbin's letter asked for "The memorandum you produced to WHCO concluding that the acceptance of this gift is “legally permissible.”"
+
+Durbin asked for it no later than May 28, 2025.
