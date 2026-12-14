@@ -15,6 +15,9 @@ actors:
   - Joaquin Castro
   - CoreCivic
   - South Texas Family Residential Center
+coverage:
+  - url: https://theramm.transparencycascade.org/p/the-rooms-where-ice-put-children
+    title: "The Rooms Where ICE Put Children"
 sources:
   - title: "Migrant kids are often being held in a South Texas detention center five times longer than a court order allows"
     url: "https://www.texastribune.org/2026/08/12/texas-immigration-ice-detention-children-dilley/"

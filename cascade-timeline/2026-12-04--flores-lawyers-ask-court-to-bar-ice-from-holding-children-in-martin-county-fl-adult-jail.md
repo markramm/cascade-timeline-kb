@@ -129,7 +129,9 @@ sources:
 capture_lanes:
 - Civil Rights Suppression
 cluster: ice-detention-287g
-coverage: []
+coverage:
+  - url: https://theramm.transparencycascade.org/p/the-rooms-where-ice-put-children
+    title: "The Rooms Where ICE Put Children"
 ---
 
 Lawyers in the Flores class action filed documents in federal court on Friday asking the judge to prohibit ICE from placing children in the Martin County Jail in Stuart, Florida. According to The Marshall Project, ICE has sent children, some as young as 14, to the adult jail, and since ICE began the practice in June, children have been detained there as long as five months. The Flores lawyers know of 10 teenagers sent there, almost all arrested outside Florida. The filings describe confinement to a pod for at least 23 hours a day. A National Center for Youth Law attorney in the case said it is the first time ICE used an adult jail to hold minors since the 1997 Flores settlement.
