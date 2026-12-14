@@ -67,6 +67,11 @@ sources:
   tier: 2
 capture_lanes:
 - AI industry capture
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 According to people familiar with the matter who spoke to CNN, Treasury Secretary Scott Bessent challenged Commerce Secretary Howard Lutnick over his department's reluctance to label Megaspeed a possible national security threat in a Situation Room confrontation last week.

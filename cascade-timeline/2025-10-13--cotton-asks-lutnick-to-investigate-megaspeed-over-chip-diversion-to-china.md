@@ -152,6 +152,11 @@ related_events:
 - 2026-11-13--bessent-commerce-holds-pen-on-megaspeed-entity-list-listing
 - 2026-11-23--commerce-adds-megaspeed-and-six-affiliates-to-entity-list-effective-nov-23
 - 2026-12-03--jensen-huang-testifies-publicly-at-senate-banking-says-chips-are-being-smuggled-into-china
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 updates:
 - date: '2026-03-20'
   date_kind: letter date

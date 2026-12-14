@@ -63,6 +63,11 @@ status: confirmed
 capture_lanes:
 - Fiscal Capture
 - Regulatory Capture
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 On April 9, 2025, President Trump abruptly reversed course on his Liberation Day tariffs, announcing a 90-day pause on the country-specific "reciprocal" tariff rates for all countries except China. The reversal came after the bond market — not the stock market — forced the administration's hand, with 10-year Treasury yields spiking to 4.5% as foreign investors dumped U.S. government debt.

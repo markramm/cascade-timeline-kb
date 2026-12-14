@@ -188,6 +188,11 @@ tags:
 - regulatory-capture
 - elizabeth-warren
 title: Warren Presses Commerce Nominee Lutnick on Tether Ties; Release Says Cantor Fitzgerald Reportedly Holds 5 Percent Stake
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 On January 28, 2025, Sen. Elizabeth Warren wrote to Howard Lutnick, President Trump's nominee for Commerce Secretary, ahead of his confirmation hearing, about his ties to Tether. Her release says Cantor Fitzgerald, the firm he led, "reportedly holds a 5 percent stake" in Tether. In the letter she wrote that Tether's use "has been the subject of over 150 investigations across four continents, including here with the Department of Justice and the Department of the Treasury." At the hearing Lutnick testified that Cantor has "a convertible bond but not a direct equity stake," according to CoinDesk. Sludge reported on February 4, 2025 that he "declined to say whether he would recuse himself from the president’s Working Group on Digital Asset Markets."
 

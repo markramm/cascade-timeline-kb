@@ -98,6 +98,11 @@ sources:
 capture_lanes:
 - AI industry capture
 coverage: []
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 Senator Maria Cantwell, the ranking Democrat on the Senate Commerce Committee, sent Commerce Secretary Howard Lutnick a letter dated November 15, 2026. According to the release, Cantwell sent the letter demanding that he use the Department’s authority to stop advanced AI chips flowing to companies with ties to the People’s Republic of China.

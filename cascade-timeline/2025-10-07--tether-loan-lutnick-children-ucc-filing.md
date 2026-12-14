@@ -152,6 +152,11 @@ claims:
   outcome: verified
   checked: '2026-12-11'
 previous_ids: ['2025-10-06--tether-loan-lutnick-children-ucc-filing']
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 updates:
 - date: '2025-10-06'
   date_kind: closing date (transaction)

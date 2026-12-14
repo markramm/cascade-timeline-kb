@@ -43,6 +43,11 @@ sources:
     publisher: U.S. Census Bureau
     date: '2026-08-18'
     tier: 1
+links:
+  - target: lutnick-howard
+    relation: involves
+    note: Lutnick named in actors; linked to entity hub 2026-12-10
+    kb: cascade-research
 claims:
 - id: u2
   type: quote

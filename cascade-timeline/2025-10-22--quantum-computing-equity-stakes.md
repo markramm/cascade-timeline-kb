@@ -40,6 +40,11 @@ status: confirmed
 capture_lanes:
 - Systematic Corruption
 - International Kleptocracy
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 claims:
 - id: u2
   type: figure

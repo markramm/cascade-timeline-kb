@@ -175,6 +175,11 @@ claims:
   id: u3
   outcome: verified
   checked: '2026-12-11'
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 updates:
 - date: '2026-06-30'
   date_kind: announcement date (company statement)

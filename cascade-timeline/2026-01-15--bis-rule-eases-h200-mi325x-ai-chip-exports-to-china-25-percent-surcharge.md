@@ -69,6 +69,11 @@ corrections:
   now: "House Foreign Affairs Chairman Mast's Nov 19, 2026 release: 3.4 million requested, more than 879,000 approved by BIS; none shipped as of May 11, 2026 per eWeek"
   why: "Committee release read at source (foreignaffairs.house.gov) after the earlier correction the same day"
   found_by: "bind-the-just-security-nvidia-timeline-items-canon-lacks-to-their-own-sources (tick1203h)"
+links:
+  - target: lutnick-howard
+    relation: involves
+    note: Lutnick named in actors; linked to entity hub 2026-12-10
+    kb: cascade-research
 claims:
 - type: date
   value: December 9, 2026

@@ -58,6 +58,11 @@ claims:
 event_date_claim: c3
 date_is_publication_date: true
 status: confirmed
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 The New York Times counted 106 different corporate entities in matters involving which Howard Lutnick, then the nominee for Commerce Secretary, would have to recuse himself, at least initially, if confirmed, as Salon relayed it on February 6, 2025. Salon, citing the Times, called it the largest number of recusal requirements imposed on a member of Trump's cabinet.
 

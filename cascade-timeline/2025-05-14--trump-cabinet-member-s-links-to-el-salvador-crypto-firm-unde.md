@@ -54,5 +54,10 @@ tags:
 - trump-administration
 - el-salvador
 title: 'Trump Commerce Secretary''s Crypto Firm Ties to El Salvador Reveal Complex Business Networks'
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 Commerce Secretary Howard Lutnick's Cantor Fitzgerald has significant business interests in cryptocurrency, including a 5% stake in Tether and a $775 million investment in Rumble. These investments reveal complex connections between the Trump administration, cryptocurrency firms, and El Salvador's government, highlighting potential regulatory capture and conflict of interest.

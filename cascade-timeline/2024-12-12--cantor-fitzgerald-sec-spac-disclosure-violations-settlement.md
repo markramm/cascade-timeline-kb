@@ -95,6 +95,11 @@ capture_lanes:
 - Regulatory Capture
 - Corporate Capture
 - Financial Capture
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 On Dec. 12, 2024, the Securities and Exchange Commission announced that Cantor Fitzgerald, L.P. had agreed to pay a $6.75 million civil penalty to settle charges that it caused special purpose acquisition companies it controlled to make misleading statements to investors before their IPOs. The SPACs were CF Finance Acquisition Corp. II and CF Acquisition Corp. V, which raised $750 million and later merged with View, Inc. and Satellogic Inc.

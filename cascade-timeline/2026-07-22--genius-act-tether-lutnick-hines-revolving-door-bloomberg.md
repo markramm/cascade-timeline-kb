@@ -49,6 +49,11 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-15'
+links:
+  - target: lutnick-howard
+    relation: involves
+    note: Lutnick named in actors; linked to entity hub 2026-12-10
+    kb: cascade-research
 ---
 
 A Bloomberg investigation published July 22, 2026 documents a revolving-door sequence around the GENIUS Act, the first federal stablecoin law. Before taking office as Commerce Secretary, Howard Lutnick worked to kill earlier stablecoin legislation that was unfavorable to Tether, the stablecoin issuer in which Cantor Fitzgerald, the firm he led, "reportedly holds a 5 percent stake," according to a January 2025 release from Sen. Elizabeth Warren; Lutnick testified that Cantor holds "a convertible bond but not a direct equity stake," according to CoinDesk ([[2025-01-28--warren-probes-lutnick-tether-ties-cantor-reported-5-percent-stake]]). During GENIUS Act drafting, White House crypto aide Bo Hines personally defended provisions preferred by Tether. Within one month of the Act's signing, Tether hired Hines — later promoting him to CEO of its new U.S. stablecoin, USAT — completing the loop from regulatory advocacy to direct employment by the company that benefited.

@@ -33,6 +33,11 @@ sources:
 capture_lanes:
 - Digital and Tech Capture
 - Systematic Corruption
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 Commerce Secretary Howard Lutnick announced the U.S. government would take a 10% equity stake in Intel worth $8.9 billion, converting previously committed CHIPS Act grants into government ownership. SoftBank simultaneously invested $2 billion, purchasing 2% of Intel. The equity-for-funding model represents a fundamental policy shift from the Biden administration's grant approach.

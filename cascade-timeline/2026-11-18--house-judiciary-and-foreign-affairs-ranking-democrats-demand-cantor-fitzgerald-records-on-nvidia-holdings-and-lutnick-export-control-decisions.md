@@ -88,6 +88,11 @@ sources:
 capture_lanes:
 - AI industry capture
 coverage: []
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 CNBC reported that the ranking Democrats on the House Judiciary and Foreign Affairs Committees, with a Foreign Affairs subcommittee ranking member, opened a probe, unveiled Wednesday, into Cantor Fitzgerald, the firm Commerce Secretary Howard Lutnick's sons took over from him.

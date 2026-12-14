@@ -75,6 +75,11 @@ coverage:
   - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
     title: "Too Big to Fail: Who Decides Which Chips Go to China"
 summary: Bessent said on CNBC that Treasury, War, USTR and State favored putting Megaspeed on the entity list.
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 Treasury Secretary Scott Bessent said on CNBC's Squawk Box, per Newsweek, that "Treasury, War, USTR, and State, they were in favor of putting Megaspeed on the entity list for months," and that "Commerce has the pen, Commerce BIS has the pen, and you will have to ask them about their internal processes" ([Newsweek](https://www.newsweek.com/scott-bessent-howard-lutnick-nvidia-scandal-12712195)).

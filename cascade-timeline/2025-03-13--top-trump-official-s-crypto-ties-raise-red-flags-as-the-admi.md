@@ -50,6 +50,11 @@ notes: Comprehensive documentation of potential regulatory capture through crypt
 capture_lanes:
 - Regulatory Capture
 - Financial Capture
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 Commerce Secretary Howard Lutnick's deep ties to the cryptocurrency industry have raised concerns about potential regulatory capture. Through his firm Cantor Fitzgerald and personal investments, Lutnick has significant financial interests in crypto firms while leading the Trump administration's push for lighter cryptocurrency regulation. Senator Elizabeth Warren has initiated an investigation into Lutnick's connections, particularly his ties to crypto firms with questionable financial histories.

@@ -94,6 +94,15 @@ claims:
   source_kind: "primary"
 event_date_claim: c1
 status: confirmed
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
+- target: newmark-group
+  relation: involves
+  note: Newmark named in actors; linked 2026-12-10
+  kb: cascade-research
 ---
 Newmark Group's current report says the Board appointed Kyle Lutnick to serve as a member of the Board, effective February 18, 2025.
 Newmark's current report says Howard Lutnick stepped down as Chairman of the Board and Executive Chairman of the Company, effective February 18, 2025, on his confirmation as Commerce Secretary.

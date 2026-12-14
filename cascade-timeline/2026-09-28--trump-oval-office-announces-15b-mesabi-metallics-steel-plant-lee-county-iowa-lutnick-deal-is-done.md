@@ -151,6 +151,11 @@ actors:
 capture_lanes:
   - Election Administration Capture
 coverage: []
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 At an Oval Office event on the day of the announcement (event date), Iowa Public Radio reported that President Donald Trump "announced an $18 billion investment in a fully integrated American steel system, including a major steel plant coming to southeast Iowa's Lee County." The plant "will be built by Mesabi Metallics, a Minnesota-based company belonging to the Indian conglomerate Essar Group." Iowa Public Radio also reported that "A slate of Iowa Republicans, including Gov. Kim Reynolds, Sen. Joni Ernst, Rep. Ashley Hinson and Rep. Mariannette Miller-Meeks joined Trump at the White House."

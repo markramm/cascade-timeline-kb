@@ -64,6 +64,11 @@ sources:
 capture_lanes:
 - AI industry capture
 coverage: []
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 The New York Post reported that President Trump said Monday that Commerce Secretary Howard Lutnick held off on blacklisting a suspected Nvidia chip smuggler to keep good relations with Beijing. Trump told reporters on the South Lawn: "He might have delayed it, but he was doing that because if you didn’t delay it, if you didn’t do something, you could have had a blowup with China."
