@@ -436,6 +436,96 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-12'
+- type: date
+  value: Dec 14, 2026
+  span: '43 Dec 14, 2026 NOTICE of Compliance with Court''s 12/11/26 Order by UNITED STATES OF AMERICA (Attachments: # 1 Exhibit Revised redactions)(Serano, Alessandra) (Entered: 12/14/2026)'
+  url: https://www.courtlistener.com/docket/74969880/in-re-application-of-fourteen-press-organizations-for-access-to-sealed/?order_by=desc
+  read: fetched
+  source_kind: primary
+  qualifier: NOTICE of Compliance
+  id: u37
+  outcome: verified
+  checked: '2026-12-14'
+- type: posture
+  value: final redacted documents
+  span: This Second Notice accompanies the attached filing of those final redacted documents.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.43.0_2.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: attached filing
+  id: u38
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: one more minor redaction
+  span: Court’s chambers contacted the United States this morning to indicate that it reviewed those documents again and requested the removal of one more minor redaction, with no objection from the United States.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.43.0_2.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: requested the removal
+  id: u39
+  outcome: verified
+  checked: '2026-12-14'
+- type: date
+  value: December 11, 2026
+  span: 2) The Government shall file on the docket today the docket entries in the underlying case, In re the Search of One Residence in Washington, D.C. Under Rule 41, No. 26-sw-318, including the docket sheet, subject to the redactions approved by the Court. Signed by Chief Judge James E. Boasberg on December 11, 2026.
+  url: https://www.courtlistener.com/docket/74969880/in-re-application-of-fourteen-press-organizations-for-access-to-sealed/?order_by=desc
+  read: fetched
+  source_kind: primary
+  qualifier: Signed
+  id: u40
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: 26-sw-318
+  span: 2) The Government shall file on the docket today the docket entries in the underlying case, In re the Search of One Residence in Washington, D.C. Under Rule 41, No. 26-sw-318, including the docket sheet, subject to the redactions approved by the Court.
+  url: https://www.courtlistener.com/docket/74969880/in-re-application-of-fourteen-press-organizations-for-access-to-sealed/?order_by=desc
+  read: fetched
+  source_kind: primary
+  qualifier: docket sheet
+  id: u41
+  outcome: verified
+  checked: '2026-12-14'
+- type: figure
+  value: four ex parte hearings
+  span: After four ex parte hearings, the Court approved the search warrant application and signed it on October 9, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.43.1_1.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: approved
+  id: u42
+  outcome: verified
+  checked: '2026-12-14'
+- type: date
+  value: October 9, 2026
+  span: After four ex parte hearings, the Court approved the search warrant application and signed it on October 9, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.43.1_1.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: signed
+  id: u43
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: complied with the special search protocols outlined in Attachment C
+  span: Throughout its search, the United States complied with the special search protocols outlined in Attachment C.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.43.1_1.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: Throughout its search
+  id: u44
+  outcome: verified
+  checked: '2026-12-14'
+- type: attribution
+  value: Matthew Berry
+  span: U.S. House of Representatives General Counsel, Matthew Berry, notified the United States on Sunday,
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.43.1_1.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: General Counsel
+  id: u45
+  outcome: verified
+  checked: '2026-12-14'
 tags:
 - omar
 - hsi
@@ -507,6 +597,16 @@ sources:
   tier: 1
 - title: Memorandum Opinion, In re Application of Fourteen Press Organizations, No. 26-mc-144 (D.D.C. Dec. 11, 2026), ECF 41
   url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.41.0.pdf
+  tier: 1
+- title: Second Notice Regarding Compliance with the Court's December 11, 2026 Unsealing Order (ECF 43), D.D.C. 1:26-mc-00144-JEB
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.43.0_2.pdf
+  publisher: U.S. District Court for the District of Columbia (RECAP)
+  date: '2026-12-14'
+  tier: 1
+- title: 'Exhibit: revised redactions, 26-sw-318 docket entries and records (ECF 43-1, 170 pages), D.D.C. 1:26-mc-00144-JEB'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.43.1_1.pdf
+  publisher: U.S. District Court for the District of Columbia (RECAP)
+  date: '2026-12-14'
   tier: 1
 updates:
 - date: '2026-11-24'
@@ -585,6 +685,23 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-election-program
+- date: '2026-12-14'
+  date_kind: filing date
+  heading: Government files the final redacted search-warrant records on the docket
+  claims:
+  - u37
+  - u38
+  - u39
+  - u40
+  - u41
+  - u42
+  - u43
+  - u44
+  - u45
+  event_date_claim: u37
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: omar-search-warrant-unsealing
 ---
 
 On November 23, 2026, Chief Judge James E. Boasberg issued a minute order directing the Clerk's Office to place all documents from the 26-sw-318 docket on the court's public website in redacted form. That is the sealed docket for the search warrant HSI agents executed at Rep. Ilhan Omar's residence on October 12.
@@ -616,3 +733,7 @@ On December 3, 2026, the United States filed a public sur-reply arguing that the
 ## Update (2026-12-11, order date): Boasberg keeps the investigative warrant records sealed but orders the Speech or Debate protocol unsealed
 
 In a memorandum opinion, Chief Judge James E. Boasberg wrote that the Court will grant in part and deny in part the Applications from the press organizations, the New York Times and Judicial Watch. He concluded that further disclosure of the materials on the substance of the investigation is not warranted. He ordered that Attachment C, the Speech or Debate protocols, be unsealed, finding the Government had not overcome the common-law presumption in favor of access to judicial records. The opinion says the investigation has not resulted in an indictment.
+
+## Update (2026-12-14, filing date): Government files the final redacted search-warrant records on the docket
+
+On December 14, 2026, the United States filed a notice of compliance with an exhibit of revised redactions. The notice says it accompanies the attached filing of the final redacted documents. It says the Court’s chambers requested the removal of one more minor redaction, with no objection from the United States. The Court’s December 11, 2026 order had directed the government to file the docket entries in No. 26-sw-318, including the docket sheet. In a government filing in the set, the United States says that after four ex parte hearings, the Court approved the search warrant application and signed it on October 9, 2026. A government brief in the set says that throughout its search, the United States complied with the special search protocols outlined in Attachment C. A government status report in the set names the House General Counsel who notified the United States before the search as Matthew Berry.
