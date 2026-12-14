@@ -53,6 +53,103 @@ sources:
     publisher: Guadalupe Appraisal District
     date: '2026-09-17'
     tier: 1
+  - title: Residents and coalition ask Texas environmental agency to reverse gas plant permit for CloudBurst data center
+    url: https://hyperlocalloop.com/residents-and-coalition-ask-texas-environmental-agency-to-reverse-gas-plant-permit-for-cloudburst-data-center/
+    publisher: HyperLocalLoop (summarizing Community Impact)
+    date: '2026-12-10'
+    tier: 3
+  - title: Residents ask TCEQ to void CloudBurst's 42-unit gas plant permit
+    url: https://theamericandeveloper.com/news/cloudburst-data-center-gas-plant-tceq-motion/
+    publisher: The American Developer (citing Community Impact)
+    date: '2026-12-12'
+    tier: 3
+claims:
+- type: date
+  value: Dec. 7
+  qualifier: filed
+  span: The motion, filed on Dec. 7, argues that the project should have undergone the major‑source permitting process, which would have given nearby residents a chance to comment and request a public hearing.
+  url: https://hyperlocalloop.com/residents-and-coalition-ask-texas-environmental-agency-to-reverse-gas-plant-permit-for-cloudburst-data-center/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-14'
+- type: figure
+  value: 1,605
+  qualifier: megawatt
+  span: have asked the Texas Commission on Environmental Quality (TCEQ) to rescind its November 16 approval of a 1,605‑megawatt natural‑gas power plant.
+  url: https://hyperlocalloop.com/residents-and-coalition-ask-texas-environmental-agency-to-reverse-gas-plant-permit-for-cloudburst-data-center/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-14'
+- type: date
+  value: November 16
+  qualifier: approval
+  span: have asked the Texas Commission on Environmental Quality (TCEQ) to rescind its November 16 approval of a 1,605‑megawatt natural‑gas power plant.
+  url: https://hyperlocalloop.com/residents-and-coalition-ask-texas-environmental-agency-to-reverse-gas-plant-permit-for-cloudburst-data-center/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-14'
+- type: figure
+  value: five
+  qualifier: residents
+  span: The Data Center Action Coalition (DCAC) and five residents of Hays and Guadalupe counties have asked the Texas Commission on Environmental Quality (TCEQ)
+  url: https://hyperlocalloop.com/residents-and-coalition-ask-texas-environmental-agency-to-reverse-gas-plant-permit-for-cloudburst-data-center/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-14'
+- type: attribution
+  value: separating the data center and power plant into two permits
+  speaker: Data Center Action Coalition
+  span: DCAC also contends that CloudBurst is separating the data center and power plant into two permits to stay below major‑source thresholds for nitrogen‑oxide emissions, effectively avoiding required public input.
+  url: https://hyperlocalloop.com/residents-and-coalition-ask-texas-environmental-agency-to-reverse-gas-plant-permit-for-cloudburst-data-center/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-14'
+- type: attribution
+  value: the agency has not ruled
+  speaker: The American Developer
+  span: These are the filers’ claims, and the agency has not ruled on them.
+  url: https://theamericandeveloper.com/news/cloudburst-data-center-gas-plant-tceq-motion/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-14'
+- type: date
+  value: July 20
+  qualifier: sued
+  span: Earlier, on July 20, DCAC and local residents sued the Guadalupe County Commissioners Court to halt development of the CloudBurst data center and another planned data center, Palomino Alpha, in the county.
+  url: https://hyperlocalloop.com/residents-and-coalition-ask-texas-environmental-agency-to-reverse-gas-plant-permit-for-cloudburst-data-center/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-14'
+updates:
+- date: '2026-12-07'
+  date_kind: motion filing date
+  heading: Coalition and five residents ask TCEQ to overturn the CloudBurst gas plant air permit
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: datacenter
 ---
 
 A resident group — the Data Center Action Coalition, joined by Guadalupe County residents Kara
@@ -168,3 +265,9 @@ Palomino Alpha's development agreement, by contrast, has not yet passed as of th
 - [[cloudburst-texas-palomino-alpha-guadalupe-county]]
 - [[synthesis-august-datacenter-moratorium-wave-2026-08-27]]
 - [[texas-comptroller-chapter-312-380-abatement-registries]]
+
+## Update (2026-12-07, motion filing date): Coalition and five residents ask TCEQ to overturn the CloudBurst gas plant air permit
+
+The Data Center Action Coalition and five residents of Hays and Guadalupe counties filed a motion on Dec. 7 asking the Texas Commission on Environmental Quality to overturn its November 16 approval of a 1,605 megawatt natural gas power plant meant to supply the CloudBurst data center campus in New Braunfels. The motion argues the project should have gone through major source permitting, which would have let nearby residents comment and request a public hearing, and it contends that CloudBurst is splitting the data center and the power plant into two permits to stay below major source thresholds for nitrogen oxide emissions. These are the filers' claims; the agency has not ruled on them.
+
+This is a second front beside the July 20 suit over the county's tax abatement, aimed at the state air permit rather than the county's tax deal.
