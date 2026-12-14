@@ -165,4 +165,4 @@ The clerk issued an order the same day directing the Clerk to withhold issuance 
 
 Kelly sits on the Senate Armed Services Committee, which oversees the Department of Defense. The wider record of Hegseth's dealings with Congress is in the research note [[decision-ledger-hegseth-relations-with-congress-2026-12]].
 
-Related: [[2026-01-05--hegseth-threatens-senator-kelly-military-rank-retirement]], [[2026-02-25--hegseth-appeals-kelly-military-rank-protection-ruling]], [[2026-05-10--hegseth-second-investigation-senator-mark-kelly-pentagon-briefing]]
+Related: [[2026-01-05--hegseth-threatens-senator-kelly-military-rank-retirement]], [[2026-02-24--hegseth-appeals-kelly-military-rank-protection-ruling]], [[2026-05-10--hegseth-second-investigation-senator-mark-kelly-pentagon-briefing]]
