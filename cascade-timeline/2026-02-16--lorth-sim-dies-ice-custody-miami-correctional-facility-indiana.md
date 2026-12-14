@@ -4,6 +4,8 @@ id: 2026-02-16--lorth-sim-dies-ice-custody-miami-correctional-facility-indiana
 date: '2026-02-16'
 title: Lorth Sim, 59, Dies in ICE Custody at Indiana's Miami Correctional Facility, the First ICE Detainee Death There
 importance: 8
+approved_names:
+- Lorth Sim
 status: confirmed
 event_date_claim: c1
 tags:
