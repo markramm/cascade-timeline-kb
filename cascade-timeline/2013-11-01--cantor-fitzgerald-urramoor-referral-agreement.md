@@ -77,6 +77,11 @@ claims:
   url: https://www.bbc.com/news/articles/c9q28dlyxrzo
   read: fetched
   source_kind: secondary
+links:
+- target: lutnick-howard
+  relation: involves
+  note: Lutnick named in actors; linked to entity hub 2026-12-10
+  kb: cascade-research
 ---
 
 The BBC reported that the Epstein files indicate advisers to Howard Lutnick and to the former prince discussed a deal between Cantor Fitzgerald and the prince's side for four months, through November 2013, but it came to nothing.
