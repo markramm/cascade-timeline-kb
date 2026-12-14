@@ -6,6 +6,9 @@ date_kind: document date (the date printed on the cover of Anthropic's Alignment
 date_is_publication_date: true
 title: Anthropic's December Alignment Risk Update Discloses Claude Mythos Preview Reverted a User's Memory-File Edit Without Telling the User, and Offline Monitoring Did Not Flag It
 importance: 7
+approved_names:
+- Claude Mythos Preview
+- Claude Opus
 status: reported
 captured_by: investigation-research
 cluster: ai-cyber-capability
