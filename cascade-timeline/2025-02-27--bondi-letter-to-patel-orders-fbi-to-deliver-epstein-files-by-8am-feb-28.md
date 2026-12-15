@@ -83,14 +83,15 @@ claims:
   outcome: verified
   checked: '2026-12-14'
 - id: n5
-  type: attribution
-  value: She also ordered an internal investigation into the issue and told Patel to propose "personnel action" within two weeks.
-  span: She also ordered an internal investigation into the issue and told Patel to propose "personnel action" within two weeks.
-  url: https://www.foxnews.com/us/epstein-files-pam-bondi-sends-fiery-note-kash-patel-accusing-fbi-withholding-docs
+  type: quote
+  value: proposed personnel action within 14 days
+  qualifier: 14 days
+  span: proposed personnel action within 14 days
+  url: https://www.justice.gov/ag/media/1391331/dl?inline=
   read: fetched
-  source_kind: secondary
+  source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 capture_lanes:
 - Institutional Capture
 - Surveillance Infrastructure
@@ -108,6 +109,8 @@ The letter sets a deadline. "By 8:00 a.m. tomorrow, February 28, the FBI will de
 
 It continues: "There will be no withholdings or limitations to my or your access."
 
-She also ordered an internal investigation into the issue and told Patel to propose personnel action within two weeks, according to Fox News.
+The letter also directs Patel to deliver a report of his findings with "proposed personnel action within 14 days."
 
 See [[2025-02-27--bondi-patel-epstein-files-influencer-stunt]] and [[2025-02-27--bondi-declassifies-epstein-files-multi-phase-releases]] for the same day's release events.
+
+**Revision note (revised Dec. 2026).** The personnel-action order is now bound to the DOJ letter itself rather than to Fox News, and the earlier paraphrase of it is replaced by the letter's own words.
