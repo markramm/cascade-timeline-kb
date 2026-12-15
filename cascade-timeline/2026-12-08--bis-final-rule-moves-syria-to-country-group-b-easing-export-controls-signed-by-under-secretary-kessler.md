@@ -109,4 +109,4 @@ According to the rule, it removes Syria from Country Groups E and D:5 and adds S
 
 The rule says it builds on the September 2, 2025 final rule. It also recites State Department actions, including a waiver of certain arms-related statutory restrictions on August 24, 2026.
 
-The rule is signed by Jeffrey I. Kessler, Under Secretary for Industry and Security.
+The rule is signed by Under Secretary for Industry and Security Jeffrey I. Kessler.
