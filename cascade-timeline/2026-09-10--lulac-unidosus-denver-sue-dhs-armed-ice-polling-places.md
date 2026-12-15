@@ -48,7 +48,7 @@ sources:
     date: '2026-09-14'
     tier: 1
 related_events:
-  - 2026-07-15--dag-blanche-endorses-ice-agents-polling-places-2026-midterms
+  - 2026-07-15--blanche-tells-klobuchar-he-will-follow-the-law-on-ice-agents-at-polling-places
   - 2026-08-22--howell-orders-ice-1000-pages-monthly-dnc-foia-polling-place-records
   - 2026-09-01--dhs-hsi-voter-fraud-surge-nine-states-midterms
   - 2026-09-10--doj-preservation-letters-29-states-dc-spoliation-warning

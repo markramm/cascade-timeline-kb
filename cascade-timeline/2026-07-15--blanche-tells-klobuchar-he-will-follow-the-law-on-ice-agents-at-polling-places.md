@@ -1,6 +1,8 @@
 ---
 type: timeline_event
-id: 2026-07-15--dag-blanche-endorses-ice-agents-polling-places-2026-midterms
+id: 2026-07-15--blanche-tells-klobuchar-he-will-follow-the-law-on-ice-agents-at-polling-places
+previous_ids:
+  - 2026-07-15--dag-blanche-endorses-ice-agents-polling-places-2026-midterms
 date: '2026-07-15'
 title: "Blanche Endorses ICE at 2026 Polling Places (CPAC, March 26); at His July 15 Hearing as Acting AG, Tells Klobuchar He Will 'Follow the Law' on Federal Agents at Polls"
 importance: 9

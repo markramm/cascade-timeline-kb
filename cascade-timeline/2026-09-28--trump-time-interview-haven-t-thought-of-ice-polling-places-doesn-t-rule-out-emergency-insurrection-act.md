@@ -22,7 +22,7 @@ sources:
     date: '2026-10-01'
     tier: 1
 related_events:
-  - 2026-07-15--dag-blanche-endorses-ice-agents-polling-places-2026-midterms
+  - 2026-07-15--blanche-tells-klobuchar-he-will-follow-the-law-on-ice-agents-at-polling-places
   - 2026-09-15--patel-refuses-under-oath-rule-out-fbi-agents-polling-places-midterms
   - 2026-01-15--trump-threatens-insurrection-act-minneapolis
 verification: source-verified

@@ -35,7 +35,7 @@ sources:
 related_events:
   - 2026-09-15--patel-refuses-under-oath-rule-out-fbi-agents-polling-places-midterms
   - 2026-09-10--lulac-unidosus-denver-sue-dhs-armed-ice-polling-places
-  - 2026-07-15--dag-blanche-endorses-ice-agents-polling-places-2026-midterms
+  - 2026-07-15--blanche-tells-klobuchar-he-will-follow-the-law-on-ice-agents-at-polling-places
 coverage:
   - daily-capture-reports/headline/2026-09-14--new-battlefield-project-poll-monitors-midterms-2026.md
 ---

@@ -141,7 +141,7 @@ sources:
     tier: 1
 related_events:
   - 2026-08-22--howell-orders-ice-1000-pages-monthly-dnc-foia-polling-place-records
-  - 2026-07-15--dag-blanche-endorses-ice-agents-polling-places-2026-midterms
+  - 2026-07-15--blanche-tells-klobuchar-he-will-follow-the-law-on-ice-agents-at-polling-places
 ---
 
 In the DNC's Freedom of Information Act suit over federal agents at polling places, ICE told the DNC on June 10, 2026 that its search had found no records. On July 13, 2026, Judge Beryl A. Howell wrote that ICE "has now reversed its position only after plaintiff pointed out" enforcement actions by ICE agents outside polling places in Texas and California, a New York polling-place encounter, and Secretary Mullin's testimony. ICE now reported 11,103 potentially responsive pages. She ordered processing at a rate of at least 1,000 pages per month, including the month of July, and said ICE and CBP "appear to be noncompliant" with her earlier order.

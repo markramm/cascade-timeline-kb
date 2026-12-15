@@ -54,7 +54,7 @@ sources:
 event_date_claim: c1
 related_events:
   - 2026-09-10--lulac-unidosus-denver-sue-dhs-armed-ice-polling-places
-  - 2026-07-15--dag-blanche-endorses-ice-agents-polling-places-2026-midterms
+  - 2026-07-15--blanche-tells-klobuchar-he-will-follow-the-law-on-ice-agents-at-polling-places
   - 2026-09-01--dhs-hsi-voter-fraud-surge-nine-states-midterms
 verification: source-verified
 claims:
@@ -305,7 +305,7 @@ In the transcript, Patel's answers to Klobuchar and Blumenthal are conditional: 
 
 Rep. **Raja Krishnamoorthi** (D-Ill.) issued a press release on September 17, 2026, saying he had demanded answers from Attorney General Todd Blanche. He asked for a response by September 24, 2026. The release uses the words "repeatedly refused to rule out" about Patel's testimony. Those words are the release's, not Patel's.
 
-Related entries on the same question: [[2026-07-15--dag-blanche-endorses-ice-agents-polling-places-2026-midterms]], [[2026-09-10--lulac-unidosus-denver-sue-dhs-armed-ice-polling-places]] and [[2026-09-01--dhs-hsi-voter-fraud-surge-nine-states-midterms]].
+Related entries on the same question: [[2026-07-15--blanche-tells-klobuchar-he-will-follow-the-law-on-ice-agents-at-polling-places]], [[2026-09-10--lulac-unidosus-denver-sue-dhs-armed-ice-polling-places]] and [[2026-09-01--dhs-hsi-voter-fraud-surge-nine-states-midterms]].
 
 *Revised against the transcript in December 2026. The earlier title said Patel "refuses" to rule agents out; that was the characterization in headlines and in a House member's release, and his recorded answers were conditional. Also removed: a sentence on ICE and CBP leadership telling Congress they had no plans for polling places, which was not checked in this revision, and a paragraph of interpretation. The Krishnamoorthi release is dated September 17, not the day after the hearing.*
 
