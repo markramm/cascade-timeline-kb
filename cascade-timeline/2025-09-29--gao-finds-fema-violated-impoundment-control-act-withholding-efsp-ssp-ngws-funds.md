@@ -17,7 +17,7 @@ claims:
   source_kind: primary
   note: gao.gov returns 403 to curl and to the gate's re-fetch; read 2026-12-14 in local Chrome driven by Playwright (fresh profile). c7 carries the same finding from a page the gate can reach.
   outcome: unreachable
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c2
   type: figure
   value: B-337204.2
@@ -27,7 +27,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: unreachable
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c3
   type: quote
   value: DHS has not responded to GAO's multiple requests for information
@@ -37,7 +37,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: unreachable
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c4
   type: quote
   value: Direction on Grants to Non-Governmental Organizations
@@ -48,7 +48,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: unreachable
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c5
   type: quote
   value: additional guidance from Secretary Noem
@@ -59,7 +59,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: unreachable
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c6
   type: quote
   speaker: Government Accountability Office
@@ -70,7 +70,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: unreachable
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c7
   type: quote
   value: Currently available evidence indicates that FEMA violated the ICA
@@ -81,7 +81,39 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
+- id: c8
+  type: quote
+  value: Specifically, we find that FEMA violated the ICA with regard to the Emergency Food and Shelter Program (EFSP) and Shelter and Services Program (SSP).
+  speaker: Government Accountability Office
+  qualifier: Specifically
+  span: Specifically, we find that FEMA violated the ICA with regard to the Emergency Food and Shelter Program (EFSP) and Shelter and Services Program (SSP).
+  url: https://www.gao.gov/products/b-337204.1
+  read: fetched
+  source_kind: primary
+  note: B-337204.1 (Sept. 15, 2025), fiscal year 2025 funds. gao.gov returns 403 to curl; read 2026-12-15 in local Chrome driven by Playwright (fresh profile).
+  outcome: unreachable
+  checked: '2026-12-15'
+- id: c9
+  type: date
+  value: September 15, 2025
+  qualifier: Date
+  span: 'File: B-337204.1 Date: September 15, 2025'
+  url: https://www.gao.gov/products/b-337204.1
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-15'
+- id: c10
+  type: figure
+  value: B-337204.1
+  qualifier: File
+  span: 'File: B-337204.1 Date: September 15, 2025'
+  url: https://www.gao.gov/products/b-337204.1
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-15'
 event_date_claim: c1
 source_published_date: '2025-09-29'
 captured_by: investigation-research
@@ -97,6 +129,11 @@ actors:
 - Federal Emergency Management Agency
 - Kristi Noem
 sources:
+- title: "Department of Homeland Security–Application of the Impoundment Control Act to Federal Emergency Management Agency Fiscal Year 2025 Federal Assistance Appropriations, B-337204.1"
+  url: https://www.gao.gov/products/b-337204.1
+  publisher: U.S. Government Accountability Office
+  date: '2025-09-15'
+  tier: 1
 - title: "Department of Homeland Security–Application of the Impoundment Control Act to Federal Emergency Management Agency Prior Year Federal Assistance Appropriations, B-337204.2"
   url: https://www.gao.gov/products/b-337204.2
   publisher: U.S. Government Accountability Office
@@ -109,7 +146,7 @@ sources:
   tier: 2
 related_events:
 - 2025-09-15--fema-cancels-11-billion-disaster-payments-to-states
-- 2025-09-15--fema-paralyzed-noem-approval-requirement
+- 2025-06-11--noem-memo-requires-secretary-approval-for-dhs-spending-over-100000
 - 2026-01-14--house-democrats-introduce-noem-impeachment-articles
 coverage: []
 ---
@@ -125,3 +162,5 @@ According to GAO, the Secretary of Homeland Security issued a "Direction on Gran
 GAO quotes FEMA's February 14, 2025 grant guidance as holding Shelter and Services Program funds pending "additional guidance from Secretary Noem."
 
 GAO wrote that if a court makes relevant findings of fact, "we will update this decision as necessary."
+
+An earlier GAO decision, B-337204.1, dated September 15, 2025, covered fiscal year 2025 funds. GAO wrote: "Specifically, we find that FEMA violated the ICA with regard to the Emergency Food and Shelter Program (EFSP) and Shelter and Services Program (SSP)." Decision B-337204.2 covers prior-year funds.
