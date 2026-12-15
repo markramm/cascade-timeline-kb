@@ -34,6 +34,11 @@ sources:
   publisher: U.S. District Court, N.D. Ga. (via CourtListener RECAP)
   date: '2026-05-06'
   tier: 1
+- title: 'Doc. 101, United States'' Notice in response to order (N.D. Ga. 1:26-cv-00809)'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.gand.355452/gov.uscourts.gand.355452.101.0.pdf
+  publisher: U.S. District Court, N.D. Ga. (via CourtListener RECAP)
+  date: '2026-05-01'
+  tier: 1
 related_events:
 - 2026-10-15--padilla-durbin-whitehouse-letter-ag-blanche-reaffirm-no-seizure-of-ballots-before-certification-answers-by-oct-29
 event_date_claim: c1
@@ -48,7 +53,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c2
   type: figure
   value: over 600 boxes
@@ -58,7 +63,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c3
   type: date
   value: January 28, 2026
@@ -68,7 +73,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c4
   type: date
   value: January 27, 2026
@@ -78,7 +83,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c5
   type: date
   value: the following day
@@ -88,7 +93,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c6
   type: quote
   value: The Magistrate Judge actually signed two warrants.
@@ -98,7 +103,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c7
   type: quote
   value: an access-limited portion of the warehouse controlled by the Clerk of Court
@@ -108,7 +113,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c8
   type: quote
   value: All physical ballots from the 2020 General Election in Fulton County
@@ -118,7 +123,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c9
   type: quote
   value: All tabulator tapes for every voting machine used in Fulton County
@@ -128,7 +133,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c10
   type: quote
   value: All ballot images produced during the original ballot count
@@ -138,7 +143,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c11
   type: quote
   value: All voter rolls from the 2020 General Election in Fulton County
@@ -148,7 +153,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c12
   type: quote
   value: Title 52, United States Code, §§ 20701 and 20511
@@ -158,7 +163,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c13
   type: quote
   value: The property to be searched is The Fulton County Election Hub
@@ -168,7 +173,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c14
   type: quote
   value: The property to be searched is The Office of the Clerk of Court
@@ -178,7 +183,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c15
   type: quote
   value: No. 1:26-mc-0158-CMS
@@ -188,7 +193,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c16
   type: date
   value: 02/10/26
@@ -198,7 +203,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c18
   type: figure
   value: 1:26-mi-00012
@@ -208,7 +213,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
 - id: c17
   type: quote
   value: retained under seal
@@ -218,7 +223,77 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-22'
+  checked: '2026-12-15'
+- id: c19
+  type: date
+  value: January 6, 2026
+  qualifier: assessment
+  span: Here, Agent Evans’s supervisor opened an “assessment” on January 6, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.gand.355452/gov.uscourts.gand.355452.101.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c20
+  type: date
+  value: January 12, 2026
+  qualifier: full investigation
+  span: Agent Evans requested the matter be opened as a full investigation on January 12, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.gand.355452/gov.uscourts.gand.355452.101.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c21
+  type: date
+  value: January 14, 2026
+  qualifier: approved
+  span: That request was approved by the special agent in charge of the Atlanta field office on January 14, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.gand.355452/gov.uscourts.gand.355452.101.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c22
+  type: date
+  value: January 19, 2026
+  qualifier: investigative summary
+  span: On January 19, 2026, Special Agent Evans drafted an investigative summary based on witness interviews and other evidence
+  url: https://storage.courtlistener.com/recap/gov.uscourts.gand.355452/gov.uscourts.gand.355452.101.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c23
+  type: date
+  value: January 22, 2026
+  qualifier: affidavit format
+  span: which he converted into search warrant affidavit format beginning January 22, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.gand.355452/gov.uscourts.gand.355452.101.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c24
+  type: figure
+  value: Document 101
+  qualifier: Document
+  span: Case 1:26-cv-00809-JPB Document 101 Filed 05/01/26 Page 1 of 4
+  url: https://storage.courtlistener.com/recap/gov.uscourts.gand.355452/gov.uscourts.gand.355452.101.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c25
+  type: date
+  value: 05/01/26
+  qualifier: Filed
+  span: Case 1:26-cv-00809-JPB Document 101 Filed 05/01/26 Page 1 of 4
+  url: https://storage.courtlistener.com/recap/gov.uscourts.gand.355452/gov.uscourts.gand.355452.101.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
 ## What happened
@@ -246,6 +321,11 @@ The order states: The Magistrate Judge actually signed two warrants. The propert
 - **Signed:** January 28, 2026.
 - **Executed and records seized:** January 28, 2026.
 - **Warrant papers filed on the public docket:** 02/10/26.
+
+## How the investigation was opened
+
+The government's Notice to the court (Document 101, Filed 05/01/26) gives the steps before the application. The Notice says the supervisor of Agent Evans opened an assessment on January 6, 2026. It says Agent Evans requested the matter be opened as a full investigation on January 12, 2026. It says the special agent in charge of the Atlanta field office approved that request on January 14, 2026. The Notice does not name the special agent in charge. It says Agent Evans drafted an investigative summary on January 19, 2026, and began converting it into search warrant affidavit format on January 22, 2026.
+
 
 ## Limits of the record
 
