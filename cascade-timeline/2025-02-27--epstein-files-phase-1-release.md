@@ -42,7 +42,7 @@ search_keywords:
 - DOJ blocks Epstein files
 related_events:
 - 2025-02-21--bondi-epstein-files-on-desk
-- 2025-05-01--bondi-briefs-trump-epstein-files
+- 2025-07-23--wsj-reports-bondi-and-blanche-told-trump-in-may-his-name-was-in-epstein-files
 - 2025-07-07--doj-blocks-further-epstein-file-releases
 trigger_events:
 - Phase 2 announcement
