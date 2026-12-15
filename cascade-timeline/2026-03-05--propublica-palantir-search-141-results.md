@@ -93,7 +93,7 @@ The scandal is not any individual holding. The scandal is the distribution.
 A concentrated through-line runs through the immigration-enforcement portfolio that Palantir's ImmigrationOS software operates:
 
 - **Donald J. Trump** (President) — PLTR Class A stock, multiple entries
-- **Stephen Miller** (Deputy Chief of Staff for Policy / Homeland Security Advisor) — $100K–$250K in a child's brokerage (sold 2025-08-14). **Architect of the immigration crackdown Palantir operates.**
+- **Stephen Miller** (Deputy Chief of Staff for Policy / Homeland Security Advisor) — $100K–$250K in a child's brokerage (sold 2025-08-14). MSNBC headlined its report on his holding "The Architect of Trump's Immigration Policy Could Be Profiting Off ICE's Cruelty."
 - **Kash Patel** (FBI Director, reported asset range $4.1M–$15M+) — held $50K–$100K in Palantir Class A (Brokerage #3), sold May 12, 2025. Also sold $100K–$250K NVDA, $50K–$100K LLY, $50K–$100K Core Scientific, and ~$1.5M+ across 40+ positions on May 12–20, 2025, replaced with $600K+ in SPY/QQQ index funds. Filed $250M defamation suit claiming evidence of 2020-election rigging (April 2026). Retains $1M–$5M unvested RSUs in Elite Depot Ltd. Consulted for **Embassy of Qatar** via Trishul LLC before confirmation. Was **Center for Renewing America (Vought's think tank) Senior Fellow** 2021–2023. Trump Media and Technology Group Director 2022–2025. Operates a "Kash Patel Legal Offense Trust" (dated June 1, 2021, $50K–$100K).
 - **Jeanine Pirro** (U.S. Attorney, D.C.) — PLTR holder
 - **Dean John Sauer** (Solicitor General) — PLTR holder; argues the administration's immigration cases at the Supreme Court
@@ -215,7 +215,7 @@ The manifesto ([[2026-04-18--palantir-22-point-manifesto-published]]) describes 
 
 - [[2026-04-18--palantir-22-point-manifesto-published]] — ideological production layer
 - [[2026-04-10--trump-truthsocial-palantir-pltr-endorsement]] — President endorses PLTR by ticker
-- [[cn-wn-cabinet-faction]] — overlaps via Patel, Miller (WN architect), Dhillon
+- [[cn-wn-cabinet-faction]] — overlaps via Patel, Miller, Dhillon
 - [[prosecutorial-revenge-faction]] — overlaps via Patel, Pirro, Sauer
 - [[warehouse-fungibility-and-the-detention-hedge]] — the financial-infrastructure layer Palantir operates atop
 - [[thiel-network]] — Helberg is the direct bridge

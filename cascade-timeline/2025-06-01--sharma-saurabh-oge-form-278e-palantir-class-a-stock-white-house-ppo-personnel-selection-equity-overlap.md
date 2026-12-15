@@ -67,7 +67,7 @@ Sharma's OGE Form 278e is the primary tier-1 source for three structural facts:
 This disclosure is one instance of a broader **captured-X structural pattern** documented across Investigation 2: individuals who hold equity in Palantir — the Thiel-network's flagship federal surveillance-defense contractor — are simultaneously positioned at the command points of the federal machinery that Palantir's contracts depend on. The 144-appointee population in the ProPublica disclosure database (see [[2026-03-05--propublica-palantir-search-141-results]]) is the aggregate; Sharma is the single case where the equity-holder's function is **personnel selection itself** — not policy, not procurement, not enforcement, but the gatekeeping of who fills all those roles.
 
 The pattern has three distinguishable structural layers:
-- **Policy-over-program conflicts** (Stephen Miller: immigration policy architect holds PLTR while PLTR operates ImmigrationOS)
+- **Policy-over-program conflicts** (Stephen Miller: White House Deputy Chief of Staff for Policy, holds PLTR while PLTR operates ImmigrationOS)
 - **Procurement-authority conflicts** (Kevin Rhodes / Gregory Barbaccia: procurement officials hold PLTR while setting federal IT procurement rules)
 - **Personnel-selection conflicts** (Sharma: PPO gatekeeper holds PLTR while his vetting function controls appointments at DHS, DoD, HHS — the agencies with the largest Palantir contracts)
 

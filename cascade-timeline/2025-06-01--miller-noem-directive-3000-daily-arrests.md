@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-06-01--miller-noem-directive-3000-daily-arrests
 date: 2025-06-01
-title: Stephen Miller and Kristi Noem demand 3,000 daily ICE arrests
+title: Axios Reports Stephen Miller and Kristi Noem Demanded 3,000 Daily ICE Arrests at an ICE Headquarters Meeting
 importance: 8
 tags:
 - enforcement-escalation
@@ -43,7 +43,7 @@ sources:
   outlet: The Daily Beast
   date: '2025-08-01'
   tier: 2
-status: confirmed
+status: reported
 corrections:
 - date: '2026-11-09'
   was: "This entry called the demand a \"directive\" and said it was a more than fourfold increase, and dated it June 1."
