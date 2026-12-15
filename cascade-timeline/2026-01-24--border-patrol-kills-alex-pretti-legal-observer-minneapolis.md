@@ -142,7 +142,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c2
   type: figure
   value: '37'
@@ -152,7 +152,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c3
   type: attribution
   value: intensive care nurse
@@ -162,7 +162,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c4
   type: attribution
   value: citizen
@@ -172,7 +172,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c5
   type: attribution
   value: 26th Street and Nicollet Avenue
@@ -182,7 +182,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c6
   type: attribution
   value: second fatal shooting
@@ -192,7 +192,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c7
   type: quote
   value: Alex was a kindhearted soul who cared deeply for his family and friends and also the American veterans whom he cared for as an ICU nurse at the Minneapolis VA hospital
@@ -202,7 +202,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c8
   type: attribution
   value: legal gun owner with a permit to carry
@@ -212,7 +212,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c9
   type: attribution
   value: holding only a phone
@@ -222,7 +222,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c10
   type: figure
   value: at least six
@@ -232,7 +232,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c11
   type: figure
   value: 10 shots
@@ -242,7 +242,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c12
   type: quote
   value: It didn't look like he was trying to resist, just trying to help
@@ -252,7 +252,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c13
   type: attribution
   value: no evidence that NPR has verified of Pretti brandishing his handgun
@@ -262,7 +262,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c14
   type: attribution
   value: One video appears to show an officer take away his gun just before another shoots him
@@ -272,27 +272,27 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c15
   type: quote
-  value: but he violently resisted
-  qualifier: Bovino said
-  span: Bovino said agents attempted to disarm him “but he violently resisted” and that “fearing for his life,” an eight-year veteran of the Border Patrol shot the man and that medics attempted life saving measures at the scene. He said the man had two ammunition magazines and speculated that he intended to “massacre law enforcement.”
-  url: https://www.mprnews.org/story/2026/01/24/minneapolis-looking-into-possible-shooting-by-ice-agent
+  value: The officers attempted to disarm the suspect but the armed suspect violently resisted.
+  qualifier: DHS said
+  span: '"At 9:05 AM CT, as DHS law enforcement officers were conducting a targeted operation in Minneapolis against an illegal alien wanted for violent assault, an individual approached US Border Patrol officers with a 9 mm semi-automatic handgun, seen here," DHS said, providing a picture of the handgun on what appears to be the seat of a car. "The officers attempted to disarm the suspect but the armed suspect violently resisted.'
+  url: https://www.factcheck.org/2026/01/video-analyses-at-odds-with-dhs-statements-on-minneapolis-shooting/
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c16
   type: quote
-  value: massacre law enforcement
-  qualifier: speculated
-  span: Bovino said agents attempted to disarm him “but he violently resisted” and that “fearing for his life,” an eight-year veteran of the Border Patrol shot the man and that medics attempted life saving measures at the scene. He said the man had two ammunition magazines and speculated that he intended to “massacre law enforcement.”
-  url: https://www.mprnews.org/story/2026/01/24/minneapolis-looking-into-possible-shooting-by-ice-agent
+  value: This looks like a situation where an individual wanted to do maximum damage and massacre law enforcement.
+  qualifier: looks like
+  span: 'GREGORY BOVINO, BORDER PATROL COMMANDER-AT-LARGE: This looks like a situation where an individual wanted to do maximum damage and massacre law enforcement.'
+  url: https://transcripts.cnn.com/show/sotu/date/2026-01-25/segment/01
   read: fetched
-  source_kind: secondary
+  source_kind: primary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c17
   type: quote
   value: domestic terrorist
@@ -302,7 +302,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c18
   type: quote
   value: I have not concluded anything, I have not given you a conclusion
@@ -312,7 +312,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c19
   type: date
   value: Sunday
@@ -322,7 +322,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c20
   type: quote
   value: incredibly split-second decision
@@ -332,7 +332,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c21
   type: quote
   value: interrupting an ICE operation
@@ -342,7 +342,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c22
   type: quote
   value: nonsense
@@ -352,7 +352,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c23
   type: quote
   value: lies
@@ -362,7 +362,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c24
   type: quote
   value: There will be justice to Minnesotans
@@ -372,7 +372,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c25
   type: attribution
   value: log of evidence for possible future prosecution
@@ -382,7 +382,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c26
   type: quote
   value: an invasion
@@ -392,7 +392,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c27
   type: quote
   value: Stand up for America. Recognize that your children will ask you what side you were on
@@ -402,7 +402,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c28
   type: quote
   value: From a law enforcement perspective, this is astonishing
@@ -412,7 +412,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c29
   type: attribution
   value: ordered the U.S. Department of Homeland Security to preserve evidence
@@ -422,7 +422,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c30
   type: attribution
   value: member of AFGE Local 3669
@@ -432,7 +432,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c31
   type: quote
   value: Our union is heartbroken. An AFGE member is dead. And a family’s life has been forever changed
@@ -442,7 +442,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c32
   type: quote
   value: Never Forget, Never Forgive
@@ -452,7 +452,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c33
   type: attribution
   value: many online were calling for an expanded strike
@@ -462,7 +462,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 - id: c34
   type: attribution
   value: acting as a civilian observer
@@ -472,7 +472,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-14'
+  checked: '2026-12-14'
 event_date_claim: c1
 source_published_date: '2026-01-25'
 ---
@@ -483,10 +483,10 @@ His family said: "Alex was a kindhearted soul who cared deeply for his family an
 
 NPR reported that multiple bystander videos and witness testimony contradict the federal account. In the videos Pretti can be seen holding only a phone before at least six officers tackle him, pin him face down and shoot him in the back, firing what sounds like 10 shots. One eyewitness wrote in a court document that "It didn't look like he was trying to resist, just trying to help" a woman up. NPR also reported that it had verified no evidence that Pretti brandished his handgun at any time, and that one video appears to show an officer take away his gun just before another shoots him.
 
-The official account, attributed. On Saturday Gregory Bovino, the commander at large for Border Patrol, said agents attempted to disarm the man "but he violently resisted," and speculated that he intended to "massacre law enforcement." Trump administration officials called Pretti a "domestic terrorist." Deputy Attorney General Todd Blanche, on NBC's Meet the Press, called it an "incredibly split-second decision" and said Pretti was "interrupting an ICE operation." At a press conference on Sunday, asked whether he had already concluded the shooting was justified, Bovino said: "I have not concluded anything, I have not given you a conclusion." CBS News described that as a walk-back of his Saturday claims.
+The official account, attributed. At 11:31 a.m. Central on Saturday, DHS posted on X that "The officers attempted to disarm the suspect but the armed suspect violently resisted," as FactCheck.org quotes the post. In a press conference that day, Gregory Bovino, the commander at large for Border Patrol, said, "This looks like a situation where an individual wanted to do maximum damage and massacre law enforcement." Trump administration officials called Pretti a "domestic terrorist." Deputy Attorney General Todd Blanche, on NBC's Meet the Press, called it an "incredibly split-second decision" and said Pretti was "interrupting an ICE operation." At a press conference on Sunday, asked whether he had already concluded the shooting was justified, Bovino said: "I have not concluded anything, I have not given you a conclusion." CBS News described that as a walk-back of his Saturday claims.
 
 Governor Tim Walz called the federal narrative "nonsense" and "lies," said the federal government cannot be trusted with the investigation, and said "there will be justice to Minnesotans"; Minnesota is creating a log of evidence for possible future prosecution of immigration agents. Mayor Jacob Frey called the federal surge "an invasion" and told residents: "Stand up for America. Recognize that your children will ask you what side you were on." In a court filing the Minnesota Bureau of Criminal Apprehension wrote of the federal handling of the scene: "From a law enforcement perspective, this is astonishing." A federal judge ordered the U.S. Department of Homeland Security to preserve evidence.
 
 Pretti was a member of AFGE Local 3669. Its parent union's president, Everett Kelley, said: "Our union is heartbroken. An AFGE member is dead. And a family’s life has been forever changed." Kieran Knutson, a Minneapolis CWA local president, wrote "Never Forget, Never Forgive" on Facebook from the streets near the site, and Payday Report reported that on Saturday night many online were calling for an expanded strike.
 
-The Intercept, citing anonymous eyewitnesses, reported that the man was acting as a civilian observer.
+Pretti, who, eyewitnesses told The Intercept, was acting as a civilian observer, did not appear to be a target of immigration enforcement.
