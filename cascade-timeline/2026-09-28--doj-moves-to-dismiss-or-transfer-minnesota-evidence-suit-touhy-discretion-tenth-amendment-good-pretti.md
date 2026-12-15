@@ -98,6 +98,9 @@ claims:
 capture_lanes:
   - Constitutional Crisis
   - Democratic Erosion
+coverage:
+  - url: https://theramm.transparencycascade.org/p/one-second-after-the-gun-was-gone
+    title: "One Second After the Gun Was Gone"
 approved_names:
   - Drew Evans
 ---

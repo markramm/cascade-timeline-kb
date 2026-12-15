@@ -48,6 +48,9 @@ sources:
     outlet: Sahan Journal
     date: "2026-01-25"
     tier: 2
+coverage:
+  - url: https://theramm.transparencycascade.org/p/one-second-after-the-gun-was-gone
+    title: "One Second After the Gun Was Gone"
 capture_lanes:
   - Constitutional Crisis
   - Democratic Erosion

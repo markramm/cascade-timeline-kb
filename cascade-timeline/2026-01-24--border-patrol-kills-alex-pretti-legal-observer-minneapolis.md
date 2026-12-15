@@ -131,6 +131,8 @@ coverage:
   title: 'After the Detention Part 1: Autopsy Shopping'
   date: '2026-02-19'
   publication: theramm
+- url: https://theramm.transparencycascade.org/p/one-second-after-the-gun-was-gone
+  title: "One Second After the Gun Was Gone"
 verification: source-verified
 claims:
 - id: c1

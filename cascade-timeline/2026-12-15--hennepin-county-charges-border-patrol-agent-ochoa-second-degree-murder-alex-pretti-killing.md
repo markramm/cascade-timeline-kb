@@ -209,6 +209,9 @@ sources:
   publisher: Axios Twin Cities
   date: '2026-12-15'
   tier: 1
+coverage:
+  - url: https://theramm.transparencycascade.org/p/one-second-after-the-gun-was-gone
+    title: "One Second After the Gun Was Gone"
 related_events:
 - 2026-01-24--border-patrol-kills-alex-pretti-legal-observer-minneapolis
 - 2026-02-16--fbi-denies-minnesota-bca-evidence-pretti-case

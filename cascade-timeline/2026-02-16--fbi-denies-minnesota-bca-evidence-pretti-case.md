@@ -41,6 +41,8 @@ coverage:
     title: "Three Jesuses, One Building — How the Christian Nationalist Coalition Holds Together"
     date: '2026-05-19'
     publication: theramm
+  - url: https://theramm.transparencycascade.org/p/one-second-after-the-gun-was-gone
+    title: "One Second After the Gun Was Gone"
 approved_names:
   - Gregory Donnell Morgan
   - Gregory Donnell

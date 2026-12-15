@@ -179,6 +179,9 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: minnesota-v-doj-evidence-sharing
+coverage:
+  - url: https://theramm.transparencycascade.org/p/one-second-after-the-gun-was-gone
+    title: "One Second After the Gun Was Gone"
 approved_names:
   - Drew Evans
 ---

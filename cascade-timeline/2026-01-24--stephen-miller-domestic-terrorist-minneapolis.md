@@ -150,6 +150,8 @@ claims:
 coverage:
 - url: https://theramm.transparencycascade.org/p/thirty-three-subpoenas-no-crime-named
   title: Thirty-Three Subpoenas, No Crime Named
+- url: https://theramm.transparencycascade.org/p/one-second-after-the-gun-was-gone
+  title: "One Second After the Gun Was Gone"
 capture_lanes:
 - Democratic Erosion
 corrections:
