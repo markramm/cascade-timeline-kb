@@ -119,40 +119,48 @@ corrections:
   now: "a dual-hat arrangement Reuters called \"unprecedented\" (Dec. 19, 2025), which it reported the FHFA inspector general reviewed for conflict of interest, and which no prior FHFA Director is documented to have attempted since the agency was created by"
   why: "Reuters 2025-12-19 ('unprecedented'; FHFA IG review); fanniemae.com Board Committees page (three members, revised 4/24/26); Fannie Mae Q1 2025 10-Q; Revolving Door Project on GrabAGun — no Washington Post editorial-board source found"
   found_by: "timeline fact-check slice 1 2026-10-08"
-verification: captured
+verification: disputed
 claims:
 - id: c0
   type: attribution
-  value: "Michael Stucky"
-  qualifier: ""
-  span: "Fannie also is adding Christopher Stanley and Michael Stucky to its board"
+  value: Michael Stucky
+  qualifier: ''
+  span: Fannie also is adding Christopher Stanley and Michael Stucky to its board
   url: https://www.nationalmortgagenews.com/news/new-fhfa-chief-shakes-up-fannie-mae-freddie-macs-boards
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c1
   type: attribution
-  value: "Diane Lye"
-  qualifier: ""
-  span: "Diane Lye, a data science and technology expert who most recently served as chief information officer at Rivian Automotive"
+  value: Diane Lye
+  qualifier: ''
+  span: Diane Lye, a data science and technology expert who most recently served as chief information officer at Rivian Automotive
   url: https://www.nationalmortgagenews.com/news/new-fhfa-chief-shakes-up-fannie-mae-freddie-macs-boards
   read: fetched
   source_kind: secondary
+  outcome: span-missing
+  checked: '2026-12-15'
 - id: c2
   type: quote
-  value: "while potentially generating billions of dollars for key Trump supporters"
-  qualifier: ""
-  span: "could rattle financial markets and drive up mortgage rates, while potentially generating billions of dollars for key Trump supporters"
+  value: while potentially generating billions of dollars for key Trump supporters
+  qualifier: ''
+  span: could rattle financial markets and drive up mortgage rates, while potentially generating billions of dollars for key Trump supporters
   url: https://www.npr.org/2026/02/03/nx-s1-5615175/fannie-freddie-housing-pulte-trump-donors
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c3
   type: quote
-  value: "a 3% to 6% stake"
-  qualifier: ""
-  span: "a 3% to 6% stake"
+  value: a 3% to 6% stake
+  qualifier: ''
+  span: a 3% to 6% stake
   url: https://www.npr.org/2026/02/03/nx-s1-5615175/fannie-freddie-housing-pulte-trump-donors
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 approved_names:
   - Amy Alving
   - Brandon Hamara
@@ -279,5 +287,5 @@ The 14 director names are confirmed via the Washington Post's March 18, 2025 rep
 - [[2025-08-20--pulte-mortgage-fraud-campaign-against-democrats]]
 - [[2025-12-04--gao-accepts-senate-democrats-request-to-review-fhfa-director-pulte-mortgage-fraud-referrals]]
 - [[2025-12-08--trump-mortgage-fraud-florida]]
-- [[2026-01-10--doj-serves-powell-grand-jury-subpoena-criminal-investigation]]
+- [[2026-01-09--doj-serves-federal-reserve-grand-jury-subpoenas-powell-investigation]]
 - [[epic-inv4-trump-family-gulf-capital]]
