@@ -5,7 +5,7 @@ date: '2026-02-24'
 date_kind: meeting date (as recited in the court order; Axios reported it the same day)
 title: Hegseth Meets Anthropic's CEO and Sets a February 27 Deadline for "All Lawful Uses"
 importance: 9
-status: reported
+status: confirmed
 event_date_claim: c0
 anthropic_review: required
 anthropic_review_note: Facts here come from the district court's summary-judgment opinion (Dkt. 250) and judgment (Dkt. 252), and an Axios article, each read at source. The declarations the opinion cites were not read. This entry concerns Anthropic, the maker of Claude, so Mark reads it before it publishes. No characterization beyond what the cited documents say.
