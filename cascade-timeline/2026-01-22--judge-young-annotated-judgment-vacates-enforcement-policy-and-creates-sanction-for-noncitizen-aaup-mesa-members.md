@@ -1,0 +1,108 @@
+---
+type: timeline_event
+id: 2026-01-22--judge-young-annotated-judgment-vacates-enforcement-policy-and-creates-sanction-for-noncitizen-aaup-mesa-members
+date: '2026-01-22'
+date_kind: event
+title: Judge Young's Annotated Judgment Vacates the Enforcement Policy and Creates a Sanction for Noncitizen AAUP and MESA Members
+importance: 8
+status: confirmed
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: January 22, 2026
+  span: YOUNG , D.J. January 22 , 2026 ANNOTATED JUDGMENT
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.282460/gov.uscourts.mad.282460.313.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: quote
+  value: enforcement policy and the implementation thereof as set forth in the findings is OF NO EFFECT, VOID, ILLEGAL, SET ASIDE, AND VACATED
+  span: the Court declares that the Public Officials’ enforcement policy and the implementation thereof as set forth in the findings is OF NO EFFECT, VOID, ILLEGAL, SET ASIDE, AND VACATED.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.282460/gov.uscourts.mad.282460.313.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: date
+  value: March 25, 2025
+  span: Any non-citizen member of the plaintiffs AAUP or MESA, who was a member on or after March 25, 2025 and continued as a member through September 30, 2025
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.282460/gov.uscourts.mad.282460.313.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: quote
+  value: by a fair preponderance of the evidence
+  span: shall prove by a fair preponderance of the evidence
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.282460/gov.uscourts.mad.282460.313.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: by clear and convincing evidence
+  span: by clear and convincing evidence that
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.282460/gov.uscourts.mad.282460.313.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: quote
+  value: removal from the United States is automatically STAYED
+  span: removal from the United States is automatically STAYED during the pendency of the Sanction Action
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.282460/gov.uscourts.mad.282460.313.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: gave the Defendants far too much latitude
+  span: gave the Defendants far too much latitude in asserting such privilege
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.282460/gov.uscourts.mad.282460.313.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+tags:
+- oversight-2027
+- rubio
+- noem
+- aaup-v-rubio
+- first-amendment
+- vacatur
+- judicial-pushback
+actors:
+- Marco Rubio
+- Kristi Noem
+- William G. Young
+- American Association of University Professors
+- Middle East Studies Association
+capture_lanes:
+- Democratic Erosion
+- Judicial Capture
+sources:
+- title: 'AAUP v. Rubio, No. 1:25-cv-10685-WGY (D. Mass. Jan. 22, 2026), Dkt. 313, Annotated Judgment'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.282460/gov.uscourts.mad.282460.313.0.pdf
+  publisher: D. Mass. via RECAP
+  date: '2026-01-22'
+  tier: 1
+---
+
+Judge William G. Young entered an Annotated Judgment in the Massachusetts case on January 22, 2026, after a hearing on remedy. It follows his September 30, 2025 findings: [[2025-09-30--judge-young-finds-noem-and-rubio-intentionally-and-in-concert-applied-executive-orders-to-chill-noncitizen-speech-aaup-v-rubio]].
+
+The judgment declares that the officials' "enforcement policy and the implementation thereof as set forth in the findings is OF NO EFFECT, VOID, ILLEGAL, SET ASIDE, AND VACATED". It rests the vacatur on the Administrative Procedure Act.
+
+The judgment also imposes a remedy it labels a sanction. It covers a noncitizen member of the faculty or Middle East studies plaintiff groups who was a member on or after March 25, 2025 and stayed one through September 30, 2025. Such a member may sue in the district where they lived if their immigration status changed. The member must prove membership "by a fair preponderance of the evidence". The government can then defeat the claim only "by clear and convincing evidence". Filing the suit means the member's "removal from the United States is automatically STAYED" while it is pending.
+
+In a footnote, the court wrote that it "gave the Defendants far too much latitude" in asserting the deliberative process privilege at trial.
+
+The judgment is a district court's remedy order. It is on appeal.
