@@ -9,21 +9,16 @@ date: 2025-10-29
 id: 2025-10-29--supreme-court-reviews-trump-national-guard-federalization-chicago
 importance: 10
 sources:
-- date: '2025-10-29'
+- title: 'Trump v. Illinois, No. 25A443, docket (entries of Oct 29 2025)'
+  url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a443.html
+  publisher: Supreme Court of the United States
+  date: '2025-10-29'
   tier: 1
-  title: Supreme Court requests further information in case concerning Trump's deployment of National Guard
-  url: https://www.scotusblog.com/2025/10/supreme-court-requests-further-information-in-case-concerning-trumps-deployment-of-national-guard/
-  outlet: SCOTUSblog
-- date: '2025-10-29'
+- title: 'Trump v. Illinois, No. 25A443, order on application for stay (Dec. 23, 2025)'
+  url: https://www.supremecourt.gov/opinions/25pdf/25a443_new_b07d.pdf
+  publisher: Supreme Court of the United States
+  date: '2025-12-23'
   tier: 1
-  title: Supreme Court wants more time and information before deciding if Trump can send National Guard to Chicago
-  url: https://www.cnn.com/2025/10/29/politics/supreme-court-chicago-national-guard-trump-briefs
-  outlet: CNN
-- date: '2025-10-23'
-  tier: 1
-  title: What to know about legal battles over National Guard deployments
-  url: https://www.npr.org/2025/10/23/nx-s1-5581553/national-guard-supreme-court-legal-cases
-  outlet: NPR
 - title: Secretary of War memorandum, Calling Members of the Texas National Guard into Federal Service (Oregon Doc. 65-1)
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.189270/gov.uscourts.ord.189270.65.1.pdf
   publisher: U.S. District Court for the District of Oregon, via RECAP
@@ -39,7 +34,7 @@ sources:
   publisher: U.S. District Court for the District of Oregon
   date: '2025-11-07'
   tier: 1
-status: reported
+status: confirmed
 tags:
 - chicago
 - constitutional-crisis
@@ -51,12 +46,13 @@ tags:
 - presidential-power
 - separation-of-powers
 - supreme-court
-title: Supreme Court to Review Trump's Federalization of National Guard in Chicago, Nationwide Implications
+event_date_claim: r1
+title: "Supreme Court Refers Trump's Illinois Guard Stay Application to the Full Court and Orders Briefs on What Regular Forces Means"
 capture_lanes:
 - Executive Power Expansion
 - Judicial Capture
 - Environmental Capture
-verification: captured
+verification: source-verified
 claims:
 - type: date
   value: October 5, 2025
@@ -121,6 +117,146 @@ claims:
   id: u7
   outcome: verified
   checked: '2026-12-15'
+- id: r1
+  type: date
+  value: Oct 29 2025
+  qualifier: ''
+  span: Oct 29 2025 The application for stay presented to Justice Barrett is referred by her to the Court.
+  url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a443.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r2
+  type: quote
+  value: The application for stay presented to Justice Barrett is referred by her to the Court
+  qualifier: ''
+  span: The application for stay presented to Justice Barrett is referred by her to the Court.
+  url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a443.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r3
+  type: quote
+  value: regular forces
+  qualifier: ''
+  span: 'The parties are directed to file supplemental letter briefs addressing the following question: Whether the term “regular forces” refers to the regular forces of the United States military, and, if so, how that interpretation affects the operation of 10 U. S. C. §12406(3).'
+  url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a443.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r4
+  type: date
+  value: November 10, 2025
+  qualifier: ''
+  span: The briefs, not to exceed 15 pages, are to be filed by Monday, November 10, 2025.
+  url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a443.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r5
+  type: figure
+  value: 15 pages
+  qualifier: ''
+  span: The briefs, not to exceed 15 pages, are to be filed by Monday, November 10, 2025.
+  url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a443.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r6
+  type: date
+  value: November 17, 2025
+  qualifier: ''
+  span: Letter reply briefs, not to exceed 10 pages, are to be filed by Monday, November 17, 2025.
+  url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a443.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r7
+  type: figure
+  value: 10 pages
+  qualifier: ''
+  span: Letter reply briefs, not to exceed 10 pages, are to be filed by Monday, November 17, 2025.
+  url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a443.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r8
+  type: quote
+  value: unable with the regular forces to execute the laws of the United States
+  qualifier: ''
+  span: In calling forth the Guard, the President relied on 10 U. S. C. §12406(3), which empowers him to federalize members of the Guard if he is “unable with the regular forces to execute the laws of the United States.”
+  url: https://www.supremecourt.gov/opinions/25pdf/25a443_new_b07d.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r9
+  type: date
+  value: October 9
+  qualifier: ''
+  span: On October 9, the Court issued a TRO, enjoining the federalization and deployment of the National Guard within Illinois.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487574/gov.uscourts.ilnd.487574.130.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r10
+  type: quote
+  value: The Seventh Circuit denied in relevant part the Government’s motion for a stay
+  qualifier: ''
+  span: The Seventh Circuit denied in relevant part the Government’s motion for a stay,
+  url: https://www.supremecourt.gov/opinions/25pdf/25a443_new_b07d.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r11
+  type: date
+  value: December 23
+  qualifier: ''
+  span: On December 23, the Supreme Court denied the Government’s stay application, holding that “the term ‘regular forces’ in § 12406(3) likely refers to the regular forces of the United States military.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487574/gov.uscourts.ilnd.487574.130.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r12
+  type: quote
+  value: likely refers to the regular forces of the United States military
+  qualifier: ''
+  span: We conclude that the term “regular forces” in §12406(3) likely refers to the regular forces of the United States military.
+  url: https://www.supremecourt.gov/opinions/25pdf/25a443_new_b07d.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r14
+  type: figure
+  value: 10 U. S. C. §12406(3)
+  qualifier: ''
+  span: In calling forth the Guard, the President relied on 10 U. S. C. §12406(3), which empowers him to federalize members of the Guard if he is “unable with the regular forces to execute the laws of the United States.”
+  url: https://www.supremecourt.gov/opinions/25pdf/25a443_new_b07d.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: r13
+  type: quote
+  value: The application for stay is denied
+  qualifier: ''
+  span: The application for stay is denied.
+  url: https://www.supremecourt.gov/opinions/25pdf/25a443_new_b07d.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 updates:
 - date: '2025-10-05'
   date_kind: filing date
@@ -138,77 +274,25 @@ updates:
   captured_by: capture-watch
   cluster: national-guard-domestic-deployments
 ---
+On October 29, 2025, the docket in Trump v. Illinois records that "The application for stay presented to Justice Barrett is referred by her to the Court".
 
-On October 29, 2025, the U.S. Supreme Court took the rare step of requesting additional briefing in a high-profile emergency case challenging President Trump's federalization of the National Guard in Chicago for immigration enforcement, signaling the Court is grappling with fundamental questions about presidential authority over state military forces. The Court's decision will have nationwide implications for National Guard deployments, with similar litigation pending in California, Oregon, and other states.
+The same day, the Court directed the parties to file supplemental letter briefs on whether the term “regular forces” refers to the regular forces of the United States military. The briefs were due November 10, 2025, and were not to exceed 15 pages. Letter reply briefs were due November 17, 2025, and were not to exceed 10 pages.
 
-**Background of the Chicago Deployment:**
+## What the application was about
 
-Trump federalized 300 members of the Illinois National Guard earlier in October 2025 to "protect officers and federal property" outside Chicago, arguing this was necessary to confront protesters at an ICE facility who he claimed were engaged in "coordinated, violent opposition to the enforcement of federal law." Another 400 federalized members of the Texas National Guard were also deployed to Illinois.
+The Court's later order says the President relied on 10 U. S. C. §12406(3), which lets him federalize members of the Guard if he is "unable with the regular forces to execute the laws of the United States".
 
-**Lower Court Rulings - Both Blocked Trump:**
+The government's brief in the Illinois case says the district court issued a temporary restraining order on October 9, enjoining the federalization and deployment of the National Guard within Illinois. The Court's order says "The Seventh Circuit denied in relevant part the Government’s motion for a stay".
 
-**U.S. District Judge April Perry** issued a temporary restraining order on October 9 prohibiting Trump "from ordering the federalization and deployment of the National Guard of the United States within Illinois" for two weeks, later extending the order. Judge Perry found the administration hadn't attempted using regular federal forces first, as required by statute.
+## How it ended
 
-**U.S. Court of Appeals for the 7th Circuit** upheld Judge Perry's order barring the National Guard deployment, agreeing Trump had not met the statutory requirements for federalizing state military forces.
+On December 23, the Court wrote that the term “regular forces” in §12406(3) "likely refers to the regular forces of the United States military". Its order says "The application for stay is denied". That ruling has its own entry, [[2025-12-23--scotus-trump-v-illinois-6-3-blocks-chicago-national-guard-deployment-stand-down-follows]].
 
-**Supreme Court's Critical Question:**
+## What this entry does not show
 
-Rather than quickly ruling for or against Trump, the Supreme Court ordered both parties to file supplemental briefs by November 10 addressing a fundamental statutory interpretation question:
+This entry rests on the Supreme Court's docket and its December 23 order, and on filings in the Illinois and Oregon cases.
 
-"Does the term 'regular forces' refer to the regular forces of the United States military, and if so, how does that interpretation affect the operation" of the federal law Trump invoked to federalize the Guard?
-
-This question goes to the heart of when a president can federalize state National Guard units. The statute allows federalization when the president cannot "with the regular forces ... execute the laws of the United States." The Court is asking whether "regular forces" means:
-- **Narrow interpretation**: Only the active-duty U.S. military (Army, Navy, Air Force, Marines)
-- **Broad interpretation**: All federal law enforcement agencies (ICE, CBP, FBI, ATF, DEA, etc.)
-
-If "regular forces" means only military, Trump could more easily federalize the Guard for any law enforcement purpose. If it includes all federal law enforcement, Trump would have to exhaust ICE, CBP, FBI, and other agencies before federalizing state troops.
-
-**Significance of Requesting Additional Briefing:**
-
-The Court's request for supplemental briefs is highly unusual in emergency cases and signals:
-- **The Court is not rushing to rule** - Reply briefs due Nov 17, suggesting no decision until after Thanksgiving
-- **The justices are divided** on fundamental questions about presidential power
-- **This case has major implications** beyond Chicago - the Court recognizes this will set precedent for all future National Guard federalizations
-- **The conservative majority may be hesitating** - if they were confident in Trump's authority, they would have quickly overturned the lower courts
-
-**Nationwide Litigation:**
-
-The Supreme Court's decision will affect pending cases in:
-- **California**: Lawsuit over Trump's June 2025 federalization of California National Guard over Governor Newsom's objection
-- **Oregon**: Similar challenge to National Guard federalization
-- **Multiple other states**: Where Trump has threatened to federalize Guard units for immigration enforcement
-
-**Constitutional Questions at Stake:**
-
-1. **Separation of Powers**: Can the president use military forces for domestic law enforcement when civilian agencies are available?
-2. **Federalism**: Can the president override governors and commandeer state military forces against state wishes?
-3. **Posse Comitatus**: Does using the National Guard for immigration enforcement violate the principle against military involvement in civilian law enforcement?
-4. **Statutory Authority**: What does "cannot with the regular forces execute the laws" actually mean?
-
-**Implications of Potential Rulings:**
-
-**If SCOTUS Rules for Trump:**
-- Presidents can federalize state National Guard for any law enforcement purpose
-- Governors lose control over their own military forces
-- Opens door to using military for domestic political purposes
-- Enables Trump to deploy Guard nationwide for immigration crackdowns
-- Effectively militarizes domestic law enforcement
-
-**If SCOTUS Rules Against Trump:**
-- Presidents must exhaust civilian law enforcement before using military
-- Governors retain authority over state Guard units
-- Maintains separation between military and civilian law enforcement
-- Limits Trump's ability to use military for immigration
-- Upholds federalism and state sovereignty
-
-**Political Context:**
-
-The case poses "one of the most consequential tests for the justices in President Donald Trump's second term." The Court's conservative supermajority faces a tension between:
-- **Deference to presidential authority** (which conservatives typically favor)
-- **Federalism and state rights** (which conservatives also traditionally support)
-- **Limiting military involvement in civilian affairs** (a principle conservatives have historically defended)
-
-The Court's request for additional time and briefing suggests the conservative justices may be divided on how to resolve these competing principles when Trump is asking to override Democratic governors and use military forces against civilian protesters.
+> **Revised December 2026.** An earlier version of this entry carried a different source list. It has been rebuilt from the Supreme Court's docket and order and the court filings.
 
 ## Update (2025-10-05, filing date): The Secretary of War's Texas memorandum and the government's account of the Illinois order
 
