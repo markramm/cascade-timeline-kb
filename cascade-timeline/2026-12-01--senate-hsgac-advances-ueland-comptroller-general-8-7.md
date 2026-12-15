@@ -138,7 +138,7 @@ claims:
   checked: '2026-12-14'
 ---
 
-Eric Ueland is deputy director for management at the White House budget office, Roll Call reported, and the White House nominated him to be Comptroller General of the United States.
+OMB Deputy Director for Management Eric Ueland, Roll Call reported, holds that post at the White House budget office, and the White House nominated him to be Comptroller General of the United States.
 
 The Senate Homeland Security and Governmental Affairs Committee held a business meeting on Tuesday, December 1, 2026. The committee record says his nomination was ordered reported favorably by a roll call vote of 8 Yeas, 7 Nays.
 
