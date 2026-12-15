@@ -42,6 +42,7 @@ sources:
   date: '2025-07-07'
   tier: 1
 summary: On Friday, hours after President Trump demanded it on Truth Social, Attorney General Bondi announced on X that SDNY U.S. Attorney Jay Clayton would lead an Epstein-related investigation.
+verification: source-verified
 claims:
 - id: n1
   type: date
@@ -50,6 +51,8 @@ claims:
   url: https://www.npr.org/2025/11/15/g-s1-97958/bondi-investigate-epstein-ties-to-political-foes
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: n2
   type: attribution
   value: Bondi posted on X that she was assigning Manhattan U.S. Attorney Jay Clayton to lead the probe
@@ -57,6 +60,8 @@ claims:
   url: https://www.npr.org/2025/11/15/g-s1-97958/bondi-investigate-epstein-ties-to-political-foes
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: n3
   type: attribution
   value: Hours before Bondi's announcement, Trump posted on his Truth Social platform
@@ -64,6 +69,8 @@ claims:
   url: https://www.npr.org/2025/11/15/g-s1-97958/bondi-investigate-epstein-ties-to-political-foes
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: n5
   type: quote
   value: None of the men he mentioned in a social media post demanding the probe has been accused of sexual misconduct by any of Epstein's victims
@@ -71,6 +78,8 @@ claims:
   url: https://www.npr.org/2025/11/15/g-s1-97958/bondi-investigate-epstein-ties-to-political-foes
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: n6
   type: quote
   value: We did not uncover evidence that could predicate an investigation against uncharged third parties.
@@ -78,6 +87,8 @@ claims:
   url: https://www.justice.gov/opa/media/1407001/dl?inline
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
 - id: n7
   type: quote
   value: The House is speeding toward a vote next week
@@ -85,6 +96,8 @@ claims:
   url: https://www.npr.org/2025/11/15/g-s1-97958/bondi-investigate-epstein-ties-to-political-foes
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: n8
   type: quote
   value: would jeopardize an active federal investigation or ongoing prosecution, provided that such withholding is narrowly tailored and temporary
@@ -92,6 +105,8 @@ claims:
   url: https://www.govinfo.gov/content/pkg/PLAW-119publ38/html/PLAW-119publ38.htm
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
 - id: n9
   type: quote
   value: I'm the chief law enforcement officer of the country. I'm allowed to do it.
@@ -99,6 +114,8 @@ claims:
   url: https://www.npr.org/2025/11/15/g-s1-97958/bondi-investigate-epstein-ties-to-political-foes
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: n10
   type: quote
   value: will pursue this with urgency and integrity to deliver answers to the American people
@@ -106,6 +123,8 @@ claims:
   url: https://www.npr.org/2025/11/15/g-s1-97958/bondi-investigate-epstein-ties-to-political-foes
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 ---
 
 Attorney General Pam Bondi said Friday that she had ordered a top federal prosecutor to investigate Jeffrey Epstein's ties to Trump's political foes, according to the Associated Press. Bondi posted on X that she was assigning Manhattan U.S. Attorney Jay Clayton to lead the probe. In her post, Bondi said the Justice Department "will pursue this with urgency and integrity to deliver answers to the American people."

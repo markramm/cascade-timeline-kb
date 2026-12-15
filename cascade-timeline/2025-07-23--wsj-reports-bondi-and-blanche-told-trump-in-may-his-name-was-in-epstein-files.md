@@ -39,6 +39,7 @@ sources:
   date: '2026-06-04'
   tier: 1
 summary: Reporting on July 23 says the briefing took place in May; no source read gives the day. Two earlier entries with May dates described the same briefing and are merged here.
+verification: source-verified
 claims:
 - id: w1
   type: date
@@ -47,6 +48,8 @@ claims:
   url: https://abcnews.go.com/US/trump-told-bondi-appeared-multiple-times-epstein-files/story?id=124014441
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: w2
   type: attribution
   value: Attorney General Pam Bondi and her deputy Todd Blanche informed President Donald Trump in May
@@ -54,6 +57,8 @@ claims:
   url: https://abcnews.go.com/US/trump-told-bondi-appeared-multiple-times-epstein-files/story?id=124014441
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: w3
   type: attribution
   value: The officials told Trump of their plan not to release any additional documents
@@ -61,6 +66,8 @@ claims:
   url: https://abcnews.go.com/US/trump-told-bondi-appeared-multiple-times-epstein-files/story?id=124014441
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: w4
   type: attribution
   value: sources familiar with the discussion told CNN
@@ -68,6 +75,8 @@ claims:
   url: https://www.cnn.com/2025/07/23/politics/bondi-trump-epstein-list-files
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: w5
   type: attribution
   value: characterized by two White House officials as a "routine briefing"
@@ -75,6 +84,8 @@ claims:
   url: https://www.cnn.com/2025/07/23/politics/bondi-trump-epstein-list-files
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: w6
   type: quote
   value: No, no. She's given us just a very quick briefing.
@@ -82,6 +93,8 @@ claims:
   url: https://www.cnn.com/2025/07/23/politics/bondi-trump-epstein-list-files
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 - id: w7
   type: quote
   value: I won't discuss any conversations that I had or did not have with the President
@@ -89,6 +102,8 @@ claims:
   url: https://oversight.house.gov/wp-content/uploads/2026/06/Final-Bondi-Transcript.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
 - id: w8
   type: quote
   value: we don't even need to formally assert the privilege in this context
@@ -96,6 +111,8 @@ claims:
   url: https://oversight.house.gov/wp-content/uploads/2026/06/Final-Bondi-Transcript.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
 ---
 
 According to the Wall Street Journal, as relayed by ABC News on July 23, 2025, Attorney General Pam Bondi and her deputy Todd Blanche informed President Donald Trump in May that his name appeared multiple times in the government's files on Jeffrey Epstein. The report says the officials also told Trump of their plan not to release any additional documents, because the material contained child pornography and the personal information of victims.
