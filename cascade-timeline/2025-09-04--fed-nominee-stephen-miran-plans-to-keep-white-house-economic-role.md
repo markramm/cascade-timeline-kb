@@ -10,8 +10,8 @@ tags:
 - conflicts-of-interest
 - regulatory-capture
 sources:
-- url: https://www.washingtonpost.com/business/2025/09/04/stephen-miran-fed-white-house-dual-role/
-  title: Fed nominee plans to keep White House role, compromising independence
+- url: https://www.washingtonpost.com/business/2025/09/04/stephen-miran-white-house-federal-reserve/
+  title: Trump's pick for Federal Reserve plans to keep his White House job while on Fed
   date: '2025-09-04'
   tier: 1
   outlet: The Washington Post

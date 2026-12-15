@@ -36,11 +36,6 @@ sources:
   outlet: Banking Dive
   date: '2025-10-15'
   tier: 2
-- title: "Peter Thiel, Palmer Luckey, And Joe Lonsdale Backed Crypto-Friendly Erebor Bank Gets Preliminary Nod From Regulator"
-  url: https://www.sahmcapital.com/news/content/peter-thiel-palmer-luckey-and-joe-lonsdale-backed-crypto-friendly-erebor-bank-gets-preliminary-nod-from-regulator-2025-10-16
-  outlet: Sahm Capital
-  date: '2025-10-16'
-  tier: 3
 - title: "Ahead of Hearing, Warren Probes Suspicious Approval of Bank Charter for Trump's Billionaire Friends in Silicon Valley"
   url: https://www.banking.senate.gov/newsroom/minority/ahead-of-hearing-warren-probes-suspicious-approval-of-bank-charter-for-trumps-billionaire-friends-in-silicon-valley
   outlet: U.S. Senate Banking Committee

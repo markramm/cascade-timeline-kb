@@ -27,10 +27,10 @@ sources:
   outlet: CBS News
   date: '2025-12-01'
   tier: 1
-- title: "ICE detention population hits all-time high of 68,400 ahead of holidays"
-  url: https://www.visahq.com/news/2025-12-23/us/ice-detention-population-hits-all-time-high-of-68400-ahead-of-holidays/
-  outlet: VisaHQ / Reuters
-  date: '2025-12-23'
+- title: "Number of people in ICE detention hits record high, data shows"
+  url: https://www.theguardian.com/us-news/2025/dec/22/ice-detentions-record-immigration
+  outlet: The Guardian
+  date: '2025-12-22'
   tier: 2
 - title: "ICE Detention Trends"
   url: https://www.vera.org/ice-detention-trends

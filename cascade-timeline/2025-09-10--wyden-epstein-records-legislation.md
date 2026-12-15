@@ -15,8 +15,8 @@ sources:
   date: '2025-09-10'
   tier: 1
   outlet: Senate Finance Committee
-- url: https://www.bloomberg.com/news/articles/2025-09-10/wyden-introduces-petra-act-epstein-treasury-records
-  title: Senator Wyden Demands Bank Testimony on Epstein Connections
+- url: https://www.bloomberg.com/news/articles/2025-09-10/wyden-pushes-senate-to-require-treasury-to-share-epstein-records
+  title: Wyden Pushes Senate to Require Treasury to Share Epstein Records
   date: '2025-09-10'
   tier: 1
   outlet: Bloomberg

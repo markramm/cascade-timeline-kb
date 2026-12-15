@@ -10,9 +10,9 @@ tags:
 - scientific-research-sabotage
 - discrimination
 sources:
-- url: https://www.theguardian.com/us-news/2025/sep/10/nsf-grants-eliminated-doge-trump
-  title: Federal Judge Allows $1 Billion in Science Foundation Grant Cuts
-  date: '2025-09-10'
+- url: https://www.theguardian.com/us-news/2025/sep/11/trump-national-science-foundation-grants-ruling
+  title: Judge allows Trump to cut more than $1bn in National Science Foundation grants
+  date: '2025-09-11'
   tier: 1
   outlet: The Guardian
 - url: https://www.highereddive.com/news/federal-judge-declines-to-restore-1b-in-grants-cut-by-nsf/759958/
