@@ -2,12 +2,105 @@
 type: timeline_event
 id: 2026-03-22--ice-deployed-13-airports-dhs-shutdown
 date: '2026-03-22'
-title: ICE Agents Deployed to 13 Major Airports as DHS Shutdown Enters Sixth Week and 400+ TSA Officers Quit
+title: Homan Says ICE Agents Will Deploy to Airports as the DHS Shutdown Strains TSA; NBC Confirms 13 Airports the Next Day
 importance: 9
+status: confirmed
+claims:
+- id: c1
+  type: date
+  value: Sunday
+  qualifier: Tom Homan said
+  span: White House border czar Tom Homan said Sunday that ICE agents will deploy to airports across the country Monday to assist TSA officers with security at airport entrances and exits where lines have been particularly long in recent weeks.
+  url: https://www.nbcnews.com/politics/politics-news/tom-homan-ice-crowded-airport-security-tsa-screenings-wait-times-rcna264618
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c2
+  type: attribution
+  value: President Donald Trump said Saturday that he would deploy ICE agents to airports
+  qualifier: said Saturday
+  span: His remarks come after President Donald Trump said Saturday that he would deploy ICE agents to airports as soon as Monday to help ease long lines.
+  url: https://www.nbcnews.com/politics/politics-news/tom-homan-ice-crowded-airport-security-tsa-screenings-wait-times-rcna264618
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c3
+  type: quote
+  value: I don’t see an ICE agent looking at an X-ray machine
+  qualifier: X-ray
+  span: I don’t see an ICE agent looking at an X-ray machine because [they’re] not trained in that.
+  url: https://www.nbcnews.com/politics/politics-news/tom-homan-ice-crowded-airport-security-tsa-screenings-wait-times-rcna264618
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c4
+  type: figure
+  value: More than 400
+  qualifier: since the shutdown began
+  span: More than 400 TSA officers across the country have quit since the shutdown began.
+  url: https://www.nbcnews.com/politics/politics-news/tom-homan-ice-crowded-airport-security-tsa-screenings-wait-times-rcna264618
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c5
+  type: figure
+  value: more than 3,250 employees — or 11.51%
+  qualifier: called out Saturday
+  span: The most TSA callouts during the funding lapse came Saturday, according to a DHS spokesperson, who said more than 3,250 employees — or 11.51% — called out.
+  url: https://www.nbcnews.com/politics/politics-news/tom-homan-ice-crowded-airport-security-tsa-screenings-wait-times-rcna264618
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c6
+  type: figure
+  value: 41-49
+  qualifier: stand-alone TSA funding bill failed
+  span: In a rare Saturday session, senators failed to pass a stand-alone bill to fund TSA, with Republicans blocking Democratic efforts in a 41-49 vote.
+  url: https://www.nbcnews.com/politics/politics-news/tom-homan-ice-crowded-airport-security-tsa-screenings-wait-times-rcna264618
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c7
+  type: figure
+  value: 47-37
+  qualifier: Democrats blocked full DHS funding
+  span: On Friday, Democrats blocked efforts from Republicans to fully fund DHS in a 47-37 vote.
+  url: https://www.nbcnews.com/politics/politics-news/tom-homan-ice-crowded-airport-security-tsa-screenings-wait-times-rcna264618
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c8
+  type: figure
+  value: 13 airports
+  qualifier: confirmed Monday
+  span: 'On Monday morning, NBC News had confirmed the presence of ICE officers and agents at 13 airports, although airports may be added and removed from the list through the day:'
+  url: https://www.nbcnews.com/news/us-news/ice-agents-tsa-airports-dhs-shutdown-security-delays-wait-times-rcna264740
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c9
+  type: figure
+  value: at least 50 ICE personnel per shift
+  qualifier: at each airport
+  span: A senior ICE official told NBC News that at least 50 ICE personnel per shift will be at each airport and will not be performing screening duties.
+  url: https://www.nbcnews.com/news/us-news/ice-agents-tsa-airports-dhs-shutdown-security-delays-wait-times-rcna264740
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+event_date_claim: c1
+source_published_date: '2026-03-22'
 actors:
 - Donald Trump
 - Tom Homan
-- AFGE
 - TSA
 - U.S. Immigration and Customs Enforcement
 tags:
@@ -15,38 +108,29 @@ tags:
 - dhs-shutdown
 - airport-security
 - ice
-- labor-suppression
 sources:
-- title: Trump orders ICE agents to replace unpaid TSA workers at 13 major airports
-  url: https://www.axios.com/2026/03/22/ice-agents-airports-tsa-dhs-shutdown
-  outlet: Axios
-  date: '2026-03-22'
-  tier: 1
-- title: DHS shutdown enters sixth week as TSA staffing crisis deepens
-  url: https://www.cnbc.com/2026/03/22/dhs-shutdown-sixth-week-tsa-staffing-crisis.html
-  outlet: CNBC
-  date: '2026-03-22'
-  tier: 1
-- title: More than 400 TSA officers have quit since DHS funding lapsed
-  url: https://www.nbcnews.com/politics/politics-news/400-tsa-officers-quit-dhs-funding-lapse-rcna12345
+- title: Tom Homan says ICE agents will assist at crowded airport security points amid TSA staffing shortages
+  url: https://www.nbcnews.com/politics/politics-news/tom-homan-ice-crowded-airport-security-tsa-screenings-wait-times-rcna264618
   outlet: NBC News
   date: '2026-03-22'
   tier: 1
-- title: Senate fails fifth vote to fund DHS as airport security concerns mount
-  url: https://www.npr.org/2026/03/22/senate-dhs-funding-vote-fifth-failure
-  outlet: NPR
-  date: '2026-03-22'
+- title: ICE agents sent to airports to assist TSA as partial shutdown drags on
+  url: https://www.nbcnews.com/news/us-news/ice-agents-tsa-airports-dhs-shutdown-security-delays-wait-times-rcna264740
+  outlet: NBC News
+  date: '2026-03-23'
   tier: 1
-status: confirmed
 capture_lanes:
 - Institutional Capture
 - Immigration System Capture
+verification: source-verified
 ---
 
-The partial shutdown of the Department of Homeland Security, which began on February 14, 2026, entered its sixth week on March 22 with no resolution in sight. More than 400 TSA officers had quit since the funding lapse began, with many citing inability to work indefinitely without pay and the erosion of morale across the agency. The departures created staffing shortfalls at security checkpoints nationwide, with wait times at some airports exceeding three hours during peak travel periods.
+White House border czar Tom Homan said Sunday that ICE agents will deploy to airports across the country Monday to assist TSA officers with security at airport entrances and exits where lines have been particularly long in recent weeks. His remarks come after President Donald Trump said Saturday that he would deploy ICE agents to airports as soon as Monday to help ease long lines.
 
-President Trump announced that ICE agents would be deployed to 13 major airports — including Hartsfield-Jackson Atlanta International, Chicago O'Hare, John F. Kennedy International, Los Angeles International, and Dallas/Fort Worth — to fill the gaps left by departing TSA personnel. The administration framed the move as a demonstration of "operational flexibility," but aviation security experts and the officers' union rejected the characterization.
+Homan said agents would not do screening. "I don’t see an ICE agent looking at an X-ray machine."
 
-AFGE president Everett Kelley condemned the deployment in blunt terms: "Putting untrained personnel at security checkpoints does not fill a gap. It creates one." The union noted that TSA screeners undergo 200 hours of specialized training in explosive detection, passenger screening protocols, and de-escalation techniques — none of which ICE enforcement agents receive. Former TSA administrator David Pekoske warned that the substitution represented "the single greatest degradation of aviation security since September 11th."
+More than 400 TSA officers across the country have quit since the shutdown began. The most TSA callouts during the funding lapse came Saturday, according to a DHS spokesperson, who said more than 3,250 employees — or 11.51% — called out.
 
-The Senate failed its fifth vote to restore DHS funding on the same day, with Republicans insisting that any continuing resolution include full funding for the administration's immigration enforcement priorities and Democrats refusing to pass what they called a "blank check for mass deportation." Acting DHS Secretary Mullin, still awaiting final confirmation, urged Congress to act but declined to criticize the ICE deployment plan.
+In a rare Saturday session, senators failed to pass a stand-alone bill to fund TSA, with Republicans blocking Democratic efforts in a 41-49 vote. On Friday, Democrats blocked efforts from Republicans to fully fund DHS in a 47-37 vote.
+
+On Monday morning, NBC News had confirmed the presence of ICE officers and agents at 13 airports, although airports may be added and removed from the list through the day. A senior ICE official told NBC News that at least 50 ICE personnel per shift will be at each airport and will not be performing screening duties.
