@@ -1,151 +1,273 @@
 ---
 type: timeline_event
 id: 2025-01-14--bondi-oge-278e-nominee-tmtg-djt-warrants-renatus-disclosure
-date: 2025-01-14
-title: "Bondi OGE Form 278e (Nominee) Certified, Disclosing 106,250 DJT Shares + 31,250 DJT Warrants ($1M-$5M Each) From Renatus LLC Consulting Merger with DWAC-TMTG"
+date: '2025-01-14'
+date_kind: date of Bondi's ethics agreement letter
+title: 'Bondi''s Nominee Ethics Papers: Trump Media Stock and Warrants From a Consulting Job, and a Ballard Bar That Runs From Her Resignation'
 importance: 8
 status: confirmed
-location: "Washington, D.C."
+event_date_claim: c1
+source_published_date: '2025-01-14'
+location: Washington, D.C.
 tags:
-  - oge-278e
-  - financial-disclosure
-  - conflicts-of-interest
-  - tmtg
-  - djt
-  - djtww
-  - dwac
-  - warrants
-  - renatus-llc
-  - ballard-partners
-  - ethics-agreement
-  - doj-weaponization
-  - trump-family
-  - investigation-4
+- oge-278e
+- financial-disclosure
+- conflicts-of-interest
+- tmtg
+- djt
+- dwac
+- renatus-llc
+- ballard-partners
+- ethics-agreement
+- oversight-2027
+- bondi
+- investigation-4
 actors:
-  - Pam Bondi
-  - Office of Government Ethics
-  - Trump Media & Technology Group
-  - Digital World Acquisition Corp
-  - Renatus LLC
-  - Ballard Partners
-  - Senate Judiciary Committee
+- Pam Bondi
+- Office of Government Ethics
+- Trump Media & Technology Group
+- Digital World Acquisition Corp
+- Renatus LLC
+- Ballard Partners
 capture_lanes:
-  - Systematic Corruption
-  - Regulatory Capture
-  - Executive Power Expansion
-  - Personnel Capture
+- Systematic Corruption
+- Regulatory Capture
+- Executive Power Expansion
+- Personnel Capture
 capture_type: monetizing_position
 patterns:
-  - kleptocratic-capture
-  - revolving-door
-  - pre-IPO-insider-allocation
+- kleptocratic-capture
+- revolving-door
+- pre-IPO-insider-allocation
 connections:
-  - Trump Media & Technology Group
-  - Digital World Acquisition Corp
-  - Renatus LLC
-  - Ballard Partners
-  - PB Advisory LLC
+- Trump Media & Technology Group
+- Digital World Acquisition Corp
+- Renatus LLC
+- Ballard Partners
+- PB Advisory LLC
 sources:
-  - title: "Bondi, Pam - Nominee OGE Form 278e (final)"
-    url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/ABF60CD8EC97BBB585258C150032DCB2/$FILE/Bondi,%20Pam%20%20final278.pdf
-    publisher: U.S. Office of Government Ethics
-    date: '2025-01-14'
-    tier: 1
-  - title: "Pam Bondi — Trump Team Financial Disclosures"
-    url: https://projects.propublica.org/trump-team-financial-disclosures/appointees/bondi-pam/
-    publisher: ProPublica
-    date: '2025-05-14'
-    tier: 1
-  - title: "U.S. AG Pam Bondi sold more than $1 million in Trump Media stock the day Trump announced sweeping tariffs"
-    url: https://www.propublica.org/article/pam-bondi-trump-media-stock-tariffs
-    publisher: ProPublica
-    date: '2025-05-14'
-    tier: 1
-  - title: "Attorney General Pam Bondi Discloses Sale of Trump Media Shares"
-    url: https://news.bloomberglaw.com/us-law-week/attorney-general-pam-bondi-discloses-sale-of-trump-media-shares
-    publisher: Bloomberg Law
-    date: '2025-05-14'
-    tier: 2
+- title: Bondi, Pam - Nominee OGE Form 278e (final)
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/ABF60CD8EC97BBB585258C150032DCB2/$FILE/Bondi,%20Pam%20%20final278.pdf
+  publisher: U.S. Office of Government Ethics
+  date: '2025-01-14'
+  tier: 1
+- title: Bondi ethics agreement, letter to DOJ ethics official, Jan. 14, 2025
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  publisher: U.S. Office of Government Ethics
+  date: '2025-01-14'
+  tier: 1
+summary: Bondi's nominee disclosure lists Trump Media stock and warrants she received as pay from Renatus LLC, and her ethics agreement sets a one-year Ballard Partners bar that runs from her resignation.
+claims:
+- id: c1
+  type: date
+  value: January 14, 2025
+  span: January 14, 2025 Jolene Ann Lauria Designated Agency Ethics Official Department of Justice
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: date
+  value: 01/03/2025
+  span: /s/ Bondi, Pam [electronically signed on 01/03/2025 by Bondi, Pam in Integrity.gov]
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/ABF60CD8EC97BBB585258C150032DCB2/$FILE/Bondi,%20Pam%20%20final278.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: figure
+  value: $2,969,563
+  span: Renatus LLC N/A Consulting compensated with shares of Digital World Acquistion Corp (DWAC) $2,969,563
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/ABF60CD8EC97BBB585258C150032DCB2/$FILE/Bondi,%20Pam%20%20final278.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: figure
+  value: $1,000,001
+  span: Trump Media & Technology Group (DJT) N/A $1,000,001 $5,000,000
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/ABF60CD8EC97BBB585258C150032DCB2/$FILE/Bondi,%20Pam%20%20final278.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: figure
+  value: $5,000,000
+  span: Trump Media & Technology Group (DJT) N/A $1,000,001 $5,000,000
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/ABF60CD8EC97BBB585258C150032DCB2/$FILE/Bondi,%20Pam%20%20final278.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: figure
+  value: $1,000,001
+  span: 'Trump Media & Technology Group Warrants (DJTWW): vested N/A $1,000,001 $5,000,000'
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/ABF60CD8EC97BBB585258C150032DCB2/$FILE/Bondi,%20Pam%20%20final278.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: Consulting compensated with shares of Digital World Acquistion Corp (DWAC)
+  span: Renatus LLC N/A Consulting compensated with shares of Digital World Acquistion Corp (DWAC) $2,969,563
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/ABF60CD8EC97BBB585258C150032DCB2/$FILE/Bondi,%20Pam%20%20final278.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c8
+  type: date
+  value: March 2024
+  span: My consultant position with Renatus LLC ended in March 2024; following a merger, Renatus is now known as Trump Media & Technology Group.
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c9
+  type: quote
+  value: Renatus is now known as Trump Media & Technology Group
+  span: My consultant position with Renatus LLC ended in March 2024; following a merger, Renatus is now known as Trump Media & Technology Group.
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c10
+  type: quote
+  value: I received shares and warrants of Digital World Acquisition Corp (DWAC)
+  span: As compensation for my consulting services to Renatus LLC, I received shares and warrants of Digital World Acquisition Corp (DWAC), which were converted to shares and warrants of Trump Media & Technology Group.
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c11
+  type: figure
+  value: 90 days
+  span: I will divest my interests in Trump Media & Technology Group, as soon as practicable but not later than 90 days after my confirmation.
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c12
+  type: quote
+  value: not later than 90 days after my confirmation
+  span: I will divest my interests in Trump Media & Technology Group, as soon as practicable but not later than 90 days after my confirmation.
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c13
+  type: quote
+  value: direct and predictable effect
+  span: I will not participate personally and substantially in any particular matter that to my knowledge has a direct and predictable effect on the financial interests of this entity until I have divested it
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c14
+  type: quote
+  value: Upon confirmation, I will resign from my position with Ballard Partners.
+  span: Upon confirmation, I will resign from my position with Ballard Partners.
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c15
+  type: quote
+  value: for a period of one year after my resignation
+  span: Pursuant to the impartiality regulation at 5 C.F.R. § 2635.502, for a period of one year after my resignation, I will not participate personally and substantially in any particular matter involving specific parties in which I know Ballard Partners is a party or represents a party, unless I am first authorized to participate, pursuant to 5 C.F.R. § 2635.502(d).
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c16
+  type: quote
+  value: I know Ballard Partners is a party or represents a party
+  span: Pursuant to the impartiality regulation at 5 C.F.R. § 2635.502, for a period of one year after my resignation, I will not participate personally and substantially in any particular matter involving specific parties in which I know Ballard Partners is a party or represents a party, unless I am first authorized to participate, pursuant to 5 C.F.R. § 2635.502(d).
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c17
+  type: quote
+  value: will remain dormant and will not advertise
+  span: the firm will remain dormant and will not advertise.
+  url: https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/FC3B6F6F496E257B85258C150032F344/%24FILE/Bondi,%20Pam%20%20finalEA.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+verification: source-verified
 ---
 
-## Summary
+The Office of Government Ethics posted Pam Bondi's nominee financial disclosure and her ethics agreement.
 
-Attorney General nominee Pam Bondi electronically signed her OGE Form 278e nominee public financial disclosure on **January 3, 2025**; it was certified by designated ethics officials on **January 14, 2025**, roughly three weeks before her Senate confirmation vote (54-46, February 4, 2025). The disclosure listed concentrated, asymmetric equity exposure to Trump Media & Technology Group (DJT) originating from a 2023-2024 consulting arrangement with Renatus LLC, a Puerto Rico-domiciled consulting vehicle that compensated her in pre-merger Digital World Acquisition Corporation (DWAC) shares and warrants.
+Bondi electronically signed the disclosure on 01/03/2025.
 
-## TMTG / DJT Holdings at Nomination
+The ethics agreement letter is dated January 14, 2025.
 
-Per the OGE Form 278e and ProPublica's Trump Team Financial Disclosures index:
+## The disclosure
 
-- **Trump Media & Technology Group (DJT) common stock**: 106,250 shares
-  - Disclosed value range: **$1,000,001 – $5,000,000**
-  - Income (past year): None (or less than $201)
-  - Acquisition path: "RECEIVED SHARES AND WARRANTS OF DIGITAL WORLD ACQUISITION CORPORATION (DWAC) . . . TOGETHER WITH ALL OTHER SHAREHOLDERS ON THE MORNING OF THE MERGER CLOSING" — shares "were converted to stock in TRUMP MEDIA AND TECHNOLOGY GROUP (DJT) upon closing"
-- **Trump Media & Technology Group Warrants (DJTWW)**: 31,250 warrants, vested
-  - Disclosed value range: **$1,000,001 – $5,000,000**
-  - Income (past year): None (or less than $201)
+The form lists Renatus LLC as a source of "Consulting compensated with shares of Digital World Acquistion Corp (DWAC)."
 
-The DJT stock began trading on Nasdaq on March 26, 2024 (see [[2024-03-26--djt-stock-begins-trading-8-billion-valuation]]); Bondi's entire DJT position therefore pre-dated her nomination by roughly eight months and originated in the pre-merger DWAC SPAC allocation — the same structural pathway that generated the insider-trading charges against Shvartsman/Garelick ([[2023-06-29--trust-social-insider-trading-arrests-shvartsman-garelick]]) and the SEC's $18M penalty against DWAC itself ([[2023-07-18--sec-charges-dwac-material-misrepresentations-18-million-penalty]]).
+The form values that compensation at $2,969,563.
 
-## Renatus LLC Consulting Source
+The form lists Trump Media & Technology Group (DJT) stock in the value range $1,000,001 to $5,000,000.
 
-- **Position**: Consultant to Renatus LLC (Puerto Rico)
-- **Period**: June 2023 – March 2024
-- **Disclosed income**: **$3,000,000**
-- **Form of compensation**: "Consulting compensated with shares of Digital World Acquistion Corp (DWAC)" (spelling per the form)
+The form lists vested Trump Media & Technology Group warrants (DJTWW) in the value range $1,000,001 to $5,000,000.
 
-Renatus's identity, beneficial ownership, and the nature of the consulting work Bondi performed for it are not expanded on the face of the OGE form. The arrangement produced DJT/DJTWW rather than cash.
+## The ethics agreement
 
-## Ethics Agreement and Recusals
+The agreement says Bondi's consultant position with Renatus LLC ended in March 2024.
 
-Per the nominee ethics agreement disclosed to the Senate Judiciary Committee:
+The agreement says that, following a merger, "Renatus is now known as Trump Media & Technology Group."
 
-1. **TMTG divestment**: Bondi committed to divest her Trump Media stake **within 90 days of confirmation** and to not participate in any particular matter with a direct and predictable effect on TMTG's financial interests until the divestment was complete. Confirmation fell on February 4, 2025; the 90-day clock ran to approximately **May 5, 2025**.
-2. **Ballard Partners**: Bondi pledged not to participate "in any particular matter involving specific parties in which [she] knows Ballard Partners is a party or represents a party" for **one year after confirmation** — running until **February 4, 2026**.
-3. **PB Advisory LLC**: Her solo advisory vehicle "will remain dormant and will not advertise" during her tenure.
-4. **No spouse holdings disclosed** on the face of the ProPublica-indexed disclosure.
-5. **No ethics-agreement-level recusal** was listed for DOJ-v-TMTG or SEC-v-TMTG enforcement matters beyond the generic "direct and predictable effect" language; once the stock was divested, the agreement-based recusal wall around TMTG specifically fell away.
+The agreement says she received shares and warrants of Digital World Acquisition Corp as pay for that consulting, and that they were converted to shares and warrants of Trump Media & Technology Group.
 
-## Disposition (For Cross-Reference)
+The agreement says she will divest those interests "not later than 90 days after my confirmation."
 
-Bondi sold her DJT stock and DJTWW warrants on **April 2, 2025** — the day Trump announced the "Liberation Day" tariff package that sent DJT shares into a 13% decline over the following days. See [[2025-05-14--u-s-ag-pam-bondi-sold-more-than-1-million-in-trump-media-sto]] for the public disclosure of that transaction:
+The agreement says she will not participate in any matter with a "direct and predictable effect" on the entity's financial interests until she has divested.
 
-- DJT stock sold: $1,000,001 – $5,000,000 range
-- DJTWW warrants sold: $250,001 – $500,000 range
-- Sale fell within the 90-day ethics agreement window (deadline ~ May 5, 2025)
-- Closing price April 2: $18.76; April 3 open: $17.92
+### The Ballard Partners bar
 
-## Structural Significance
+The agreement says: "Upon confirmation, I will resign from my position with Ballard Partners."
 
-**Three-layer conflict at the Attorney General level.** Bondi took office with simultaneous exposure to:
+The agreement bars her from matters in which she knows Ballard Partners is a party or represents a party "for a period of one year after my resignation."
 
-1. **Trump-family media equity** — 106,250 DJT shares + 31,250 DJTWW warrants, pre-IPO allocation via the DWAC SPAC pathway, divestment conditioned on a 90-day ethics-agreement window rather than pre-confirmation sale. The warrants specifically provide leveraged upside to DJT appreciation, a stronger alignment signal than common shares alone.
-2. **Ballard Partners lobbying residue** — one-year party-representation recusal covering former clients including **GEO Group** (private-prison / ICE detention), **Qatar** (FARA-registered), **Amazon**, **Uber**, **General Motors**, and approximately thirty other entities. See [[bondi-pam]] for full client roster.
-3. **Renatus LLC consulting pathway** — $3M in DWAC-denominated compensation from an opaque Puerto Rico vehicle whose beneficial ownership is not disclosed on the OGE form.
+The one-year period therefore runs from her resignation from Ballard, which the agreement places at confirmation.
 
-**The warrants matter.** Common-stock holdings give linear exposure; warrants give convex (asymmetric upside) exposure. A DJT price appreciation would have benefited warrant holders disproportionately. That Bondi accepted the warrants as compensation — rather than cash equivalent — indicates either (a) Renatus could not pay cash, or (b) Bondi affirmatively preferred the leveraged upside. Either reading is material to assessing her ex ante economic alignment with TMTG at the moment she took over the Justice Department.
+The bar is written around the firm. It does not list the firm's clients.
 
-**Pre-IPO allocation pattern.** Bondi is one of at least 19 Trump 2 administration appointees whose pre-IPO DWAC/TMTG allocations have been surfaced in OGE and ProPublica disclosures — a pattern that runs through [[2026-03-05--propublica-palantir-search-141-results]] and the parallel Palantir / defense-contractor holdings concentration. FBI Director Kash Patel's TMTG board tenure (March 2022 – entry into government) is the adjacent-lane parallel; both Patel and Bondi were insiders to the Trump-family public-company architecture before becoming the two most operationally consequential federal law-enforcement officials in Trump 2.
+### PB Advisory
 
-**The Warner Bros. recusal controversy (December 2025) sits downstream of this disclosure.** Senators Warren and Blumenthal later demanded Bondi's recusal from the DOJ antitrust review of Warner Bros.–Netflix / Paramount deals citing her broader corporate-lobbying conflicts — a demand made plausible because Bondi's January 2025 ethics agreement had already documented the conflict surface.
+The agreement says her consulting firm, PB Advisory LLC, "will remain dormant and will not advertise" during her appointment.
 
-## Research Gaps
+## Not established here
 
-- [ ] Renatus LLC beneficial ownership (Puerto Rico LLC registration search required; PR Department of State Corporation registry)
-- [ ] What consulting services Bondi actually performed for Renatus in 6/2023–3/2024 — the work product underlying $3M in DWAC-denominated compensation
-- [ ] Whether the DWAC shares Bondi received were restricted/locked-up under any SPAC merger agreement, or freely tradeable on the merger-closing date
-- [ ] Full Form 278e amendment history post-confirmation (the April 2, 2025 sale generated a Periodic Transaction Report — PTR — which has been referenced in reporting but not directly located here)
-- [ ] Spouse/dependent holdings detail — ProPublica's indexed view showed none, but the underlying Form 278e may contain spouse columns not visible in the ProPublica extract
-- [ ] Whether any DOJ-v-TMTG or SEC-v-TMTG enforcement matters crossed Bondi's desk during the Feb 5 – April 2, 2025 window when she still held the stock
-- [ ] Warrant strike price and expiration terms for the 31,250 DJTWW warrants (may require SEC filings rather than OGE form)
+- Renatus LLC's beneficial ownership and what consulting work Bondi did for it.
+- Share and warrant counts. The form text we read does not state them.
+- The terms of the warrants.
+- The disposition of the stock and warrants is in [[2025-05-14--u-s-ag-pam-bondi-sold-more-than-1-million-in-trump-media-sto]].
 
 ## Related
 
-- [[bondi-pam]] — actor profile (fired April 2, 2026)
-- [[2025-05-14--u-s-ag-pam-bondi-sold-more-than-1-million-in-trump-media-sto]] — disposition
-- [[2024-03-26--djt-stock-begins-trading-8-billion-valuation]] — DJT SPAC merger and IPO
-- [[2023-06-29--trust-social-insider-trading-arrests-shvartsman-garelick]] — DWAC pre-merger insider-trading parallel
-- [[2023-07-18--sec-charges-dwac-material-misrepresentations-18-million-penalty]] — SEC action against DWAC
-- [[2026-04-02--trump-fires-bondi-attorney-general]] — Bondi's firing as AG
-- [[2026-03-05--propublica-palantir-search-141-results]] — parallel 144-appointee Palantir pattern
-- [[trump-2-personnel-pipelines]] — Pipeline 2 personal-loyalty track
-- [[epic-inv4-trump-family-gulf-capital]] — parent investigation
+- [[bondi-pam]]
+- [[2025-05-14--u-s-ag-pam-bondi-sold-more-than-1-million-in-trump-media-sto]]
+- [[2024-03-26--djt-stock-begins-trading-8-billion-valuation]]
+- [[2026-04-02--trump-fires-bondi-attorney-general]]
+- [[trump-2-personnel-pipelines]]
+- [[epic-inv4-trump-family-gulf-capital]]

@@ -40,6 +40,16 @@ sources:
   publisher: Senate Judiciary Committee Democrats
   date: '2025-05-14'
   tier: 1
+- title: Justice Department withholds memo on Qatari-donated Air Force One, invoking presidential privilege
+  url: https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/
+  publisher: CBS News
+  date: '2026-12-02'
+  tier: 2
+- title: After Nearly 18 Months, DOJ Invokes Presidential Privilege, Refuses to Release Bondi Memo on Qatar's $400 Million Jet
+  url: https://americanoversight.org/press-release/trump-doj-pam-bondi-qatari-jet-memo-foia/
+  publisher: American Oversight (counsel for the requester)
+  date: '2026-12-02'
+  tier: 2
 summary: The memo has not been published; its existence and Bondi's signature rest on anonymous accounts relayed by CNN and the New York Times, and Sen. Durbin asked DOJ for it.
 claims:
 - id: r1
@@ -132,7 +142,66 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-14'
+- type: date
+  value: Dec. 2, 2026
+  span: WASHINGTON, D.C., Dec. 2, 2026 — The Department of Justice (DOJ) told Freedom of the Press Foundation (FPF) that it will invoke the presidential communications privilege and withhold in full a May 2025 memo that then-Attorney General Pam Bondi sent to the White House Counsel’s Office about the Trump administration’s acceptance of a $400 million jet from Qatar.
+  url: https://americanoversight.org/press-release/trump-doj-pam-bondi-qatari-jet-memo-foia/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: withhold in full a May 2025 memo that then-Attorney General Pam Bondi sent to the White House Counsel’s Office
+  span: WASHINGTON, D.C., Dec. 2, 2026 — The Department of Justice (DOJ) told Freedom of the Press Foundation (FPF) that it will invoke the presidential communications privilege and withhold in full a May 2025 memo that then-Attorney General Pam Bondi sent to the White House Counsel’s Office about the Trump administration’s acceptance of a $400 million jet from Qatar.
+  url: https://americanoversight.org/press-release/trump-doj-pam-bondi-qatari-jet-memo-foia/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: Nov. 6
+  span: The department disclosed its decision to keep the memo secret in full in a Nov. 6 letter to the Freedom of the Press Foundation, a nonprofit organization that sued for its release last year.
+  url: https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: four days later
+  span: In a court filing four days later, the department said it was relying on presidential communications privilege, which shields confidential advice to the president, as well as attorney-client and deliberative process privileges.
+  url: https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: is based on the presidential communications privilege, the attorney-client privilege and the deliberative process privilege
+  span: A subsequent filing stated that the withholding “is based on the presidential communications privilege, the attorney-client privilege and the deliberative process privilege.”
+  url: https://americanoversight.org/press-release/trump-doj-pam-bondi-qatari-jet-memo-foia/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-15'
 verification: source-verified
+updates:
+- date: '2026-12-02'
+  date_kind: announcement date (CBS and American Oversight, the same day)
+  heading: DOJ withholds the Bondi memo in full, invoking presidential communications privilege
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: oversight-2027-bondi
 ---
 
 
@@ -157,3 +226,15 @@ Sen. Dick Durbin, the ranking member of the Senate Judiciary Committee, wrote to
 Durbin's letter asked for "The memorandum you produced to WHCO concluding that the acceptance of this gift is “legally permissible.”"
 
 Durbin asked for it no later than May 28, 2025.
+
+## Update (2026-12-02, announcement date (CBS and American Oversight, the same day)): DOJ withholds the Bondi memo in full, invoking presidential communications privilege
+
+American Oversight announced on Dec. 2, 2026 that the Justice Department told the Freedom of the Press Foundation it will withhold in full a May 2025 memo that then-Attorney General Pam Bondi sent to the White House Counsel's Office.
+
+According to CBS, the department disclosed its decision in a Nov. 6 letter to the Freedom of the Press Foundation.
+
+According to CBS, the department said in a court filing four days later that it was relying on presidential communications privilege, attorney-client privilege and deliberative process privilege.
+
+American Oversight, which represents the foundation, quotes a later filing as stating that the withholding "is based on the presidential communications privilege, the attorney-client privilege and the deliberative process privilege."
+
+The letter and the filing themselves were not read for this update. The memo has still not been published.
