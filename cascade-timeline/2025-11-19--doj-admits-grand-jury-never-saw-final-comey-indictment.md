@@ -6,7 +6,6 @@ date_kind: hearing date (Wednesday), per AP
 title: Prosecutor Tells Court Final Comey Indictment Was Not Shown to All Grand Jurors; Halligan Says Two Were Present
 importance: 9
 status: confirmed
-verification: source-verified
 tags:
 - doj
 - doj-weaponization
@@ -33,6 +32,12 @@ sources:
   publisher: E.D. Va. via RECAP
   date: '2025-11-24'
   tier: 1
+- title: United States v. Comey, ECF 207, transcript of the Nov. 19, 2025 motion hearing (Nachmanoff, J.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582136/gov.uscourts.vaed.582136.207.0.pdf
+  publisher: E.D. Va. via RECAP
+  date: '2025-11-20'
+  tier: 1
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -106,6 +111,36 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-14'
+- id: c9
+  type: quote
+  value: My understanding is that a draft prosecution memo had been prepared.
+  qualifier: draft
+  span: My understanding is that a draft prosecution memo had been prepared.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582136/gov.uscourts.vaed.582136.207.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c10
+  type: quote
+  value: In conversations with the Office of the Deputy Attorney General, yes, Your Honor.
+  qualifier: 'yes'
+  span: In conversations with the Office of the Deputy Attorney General, yes, Your Honor.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582136/gov.uscourts.vaed.582136.207.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c11
+  type: quote
+  value: that would be a privileged matter
+  qualifier: privileged
+  span: that would be a privileged matter that I have not gotten
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582136/gov.uscourts.vaed.582136.207.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
 event_date_claim: c1
 ---
 
@@ -120,5 +155,7 @@ AP reported that Halligan, called to the podium by the judge, “said only two g
 AP reported that Magistrate Judge William Fitzpatrick had ruled the Monday before and “had questions about whether the full grand jury had reviewed the final two-count indictment that was returned.”
 
 Judge Currie’s later opinion wrote: “At some point, however, a second, two-count indictment was prepared (it is unclear by whom), which removed Count One of the original indictment.”
+
+**Memo acknowledgment, from the hearing transcript.** At the same hearing, Judge Nachmanoff asked whether there was a declination memo. According to the hearing transcript, Lemons answered that whether a declination memo existed was something "that would be a privileged matter" that he had not gotten permission to disclose. Asked whether someone had told him he could not say, Lemons answered: "In conversations with the Office of the Deputy Attorney General, yes, Your Honor." Asked whether a prosecution memo had been prepared, Lemons said: "My understanding is that a draft prosecution memo had been prepared." The transcript does not give the memo's author, date or conclusion.
 
 The indictment is covered in [[2025-09-25--comey-indicted-by-halligan]]; the dismissal on appointment grounds is [[2025-11-24--halligan-indictments-dismissed-appointment-unconstitutional]]. Judge Currie’s ruling did not decide the grand-jury questions.
