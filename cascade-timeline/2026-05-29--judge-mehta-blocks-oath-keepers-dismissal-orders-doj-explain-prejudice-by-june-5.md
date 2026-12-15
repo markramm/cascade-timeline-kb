@@ -27,30 +27,20 @@ actors:
   - Joseph Hackett
   - David Moerschel
 sources:
-  - title: "Judge Seeks DOJ Explanation on Bid to Vacate Convictions for Unpardoned Jan. 6 Defendants"
-    url: https://www.ntd.com/judge-seeks-doj-explanation-on-bid-to-vacate-convictions-for-unpardoned-jan-6-defendants_1149074.html
-    outlet: NTD News
-    date: '2026-05-30'
-    tier: 2
-  - title: "Stan Woodward's Many Terrorist-Defending Hats"
-    url: https://emptywheel.net/2026/05/30/stan-woodwards-many-terrorist-defending-hats/
-    outlet: Emptywheel
-    date: '2026-05-30'
-    tier: 2
-  - title: "DOJ moves to erase seditious conspiracy convictions of Oath Keepers, Proud Boys in Jan. 6 cases"
-    url: https://www.pbs.org/newshour/politics/doj-moves-to-erase-seditious-conspiracy-convictions-of-oath-keepers-proud-boys-in-jan-6-cases
-    outlet: PBS NewsHour
-    date: '2026-05'
+  - title: "Order, United States v. Rhodes, 22-cr-15 (APM) (D.D.C.), ECF 976"
+    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.976.0.pdf
+    publisher: D.D.C. via RECAP
+    date: '2026-05-29'
     tier: 1
-  - title: "Justice Department moves to dismiss Proud Boys and Oath Keepers' seditious conspiracy convictions"
-    url: https://www.cnn.com/2026/04/14/politics/justice-department-vacate-seditious-conspiracy-convictions-proud-boys-oath-keepers
-    outlet: CNN
-    date: '2026-04-14'
+  - title: "Government's Unopposed Motion to Dismiss Indictment, ECF 967"
+    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.967.0.pdf
+    publisher: D.D.C. via RECAP
+    date: '2026-05-22'
     tier: 1
-  - title: "Trump administration moves to toss remaining Jan. 6 convictions, clearing Proud Boys and Oath Keepers"
-    url: https://www.nbcnews.com/politics/trump-administration/doj-moves-toss-remaining-jan-6-convictions-clearing-proud-boys-oath-ke-rcna331864
-    outlet: NBC News
-    date: '2026-04'
+  - title: "Memorandum Opinion and Order, ECF 981"
+    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.981.0.pdf
+    publisher: D.D.C. via RECAP
+    date: '2026-08-04'
     tier: 1
 capture_lanes:
   - Democratic Erosion
@@ -60,10 +50,73 @@ related_entries:
   - blanche-todd
   - 2025-01-20--trump-2-j6-pardons-proud-boys-oath-keepers
   - 2026-06-05--doj-response-mehta-oath-keepers-deadline-described-insufficient
+  - 2026-08-04--mehta-grants-oath-keepers-dismissal-with-prejudice-reluctantly
+  - decision-ledger-blanche-courts-and-candor-2026-12
+  - 2026-08-04--mehta-grants-oath-keepers-dismissal-with-prejudice-reluctantly
   - forgiveness-over-accountability-ratchet-1974-2026-executive-and-regulatory-tracks
-verification: captured
+verification: source-verified
 claims:
 - id: c1
+  type: date
+  value: May 22, 2026
+  qualifier: moved
+  span: On May 22, 2026, the government moved under Federal Rule of Criminal Procedure 48(a) to dismiss the indictment with prejudice against Defendants Elmer Stewart Rhodes III, Kelly Meggs, Kenneth Harrelson, Jessica Watkins, Roberto Minuta, Joseph Hackett, David Moerschel, and Edward Vallejo.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.976.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c2
+  type: quote
+  value: The court defers ruling on the government’s request until it receives additional information.
+  qualifier: defers
+  span: The court defers ruling on the government’s request until it receives additional information.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.976.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c3
+  type: date
+  value: June 5, 2026
+  qualifier: supplement
+  span: To enable the court to carry out its proper role under Rule 48(a), the government shall supplement its motion to dismiss by June 5, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.976.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c4
+  type: quote
+  value: insufficiently detailed
+  qualifier: insufficiently
+  span: The government’s motion here is insufficiently detailed to allow the court to heed Ammidown’s principles.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.976.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c5
+  type: date
+  value: May 29, 2026
+  qualifier: Dated
+  span: 'To enable the court to carry out its proper role under Rule 48(a), the government shall supplement its motion to dismiss by June 5, 2026. Dated: May 29, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.976.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c6
+  type: quote
+  value: Chief, Criminal Division
+  qualifier: Respectfully
+  span: Respectfully Submitted, JEANINE FERRIS PIRRO UNITED STATES ATTORNEY /s/ G.A. Massucco-LaTaif G.A. MASSUCCO-LATAIF (PA Bar No. 70718) Chief, Criminal Division
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.967.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c7
   type: date
   value: April 14, 2026
   qualifier: moved
@@ -72,8 +125,8 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-16'
-- id: c2
+  checked: '2026-12-14'
+- id: c8
   type: date
   value: May 21, 2026
   qualifier: granted
@@ -82,38 +135,8 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-16'
-- id: c3
-  type: date
-  value: May 22, 2026
-  qualifier: moved
-  span: On May 22, 2026, the government moved under Federal Rule of Criminal Procedure 48(a) to dismiss the indictment with prejudice
-  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.976.0.pdf
-  read: fetched
-  source_kind: primary
-  outcome: verified
-  checked: '2026-11-16'
-- id: c4
-  type: date
-  value: June 5, 2026
-  qualifier: supplement
-  span: the government shall supplement its motion to dismiss by June 5, 2026.
-  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.976.0.pdf
-  read: fetched
-  source_kind: primary
-  outcome: verified
-  checked: '2026-11-16'
-- id: c5
-  type: date
-  value: June 18, 2026
-  qualifier: requests
-  span: The government requests an additional two weeks, until June 18, 2026, to provide a more fulsome response to the Court’s request.
-  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.978.0.pdf
-  read: fetched
-  source_kind: primary
-  outcome: verified
-  checked: '2026-11-16'
-- id: c6
+  checked: '2026-12-14'
+- id: c9
   type: date
   value: June 18, 2026
   qualifier: supplemented
@@ -122,8 +145,8 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-16'
-- id: c7
+  checked: '2026-12-14'
+- id: c10
   type: quote
   value: is hereby dismissed with prejudice
   qualifier: dismissed
@@ -132,99 +155,28 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-16'
-- id: c8
-  type: quote
-  value: A jury convicted all defendants, except one (Thomas Caldwell), of at least one conspiracy offense.
-  qualifier: except
-  span: A jury convicted all defendants, except one (Thomas Caldwell), of at least one conspiracy offense.
-  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.981.0.pdf
-  read: fetched
-  source_kind: primary
-  outcome: verified
-  checked: '2026-11-16'
-- id: c9
-  type: quote
-  value: only one in addition to Rhodes, Kelly Meggs, was found guilty
-  qualifier: acquitted
-  span: All five defendants on trial in this case were charged with seditious conspiracy but only one in addition to Rhodes, Kelly Meggs, was found guilty. The three other defendants — Jessica Watkins, Kenneth Harrelson and Thomas Caldwell — were acquitted on that central charge.
-  url: https://www.npr.org/2022/11/29/1139454126/oath-keepers-stewart-rhodes-seditious-conspiracy-verdict-trial
-  read: fetched
-  source_kind: secondary
-  outcome: verified
-  checked: '2026-11-16'
-- id: c10
-  type: quote
-  value: convicted four members of the extremist group the Oath Keepers of seditious conspiracy
-  qualifier: convicted
-  span: A jury on Monday convicted four members of the extremist group the Oath Keepers of seditious conspiracy. The jury started deliberations Thursday morning after a five-week trial. Prosecutors said the four defendants — Roberto Minuta, Joseph Hackett, David Moerschel and Edward Vallejo
-  url: https://www.cnbc.com/2023/01/23/four-oath-keepers-convicted-of-seditious-conspiracy-in-jan-6-attack.html
-  read: fetched
-  source_kind: secondary
-  outcome: verified
-  checked: '2026-11-16'
-- id: c11
-  type: date
-  value: May 29, 2026
-  qualifier: Dated
-  span: 'Dated: May 29, 2026'
-  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.239207/gov.uscourts.dcd.239207.976.0.pdf
-  read: fetched
-  source_kind: primary
-  outcome: verified
-  checked: '2026-11-16'
-event_date_claim: c11
+  checked: '2026-12-14'
+event_date_claim: c5
 ---
 
-On the evening of May 29, 2026, U.S. District Judge Amit Mehta (D.D.C.) issued a brief order deferring ruling on the Department of Justice's motion to dismiss with prejudice the indictment against eight Oath Keepers defendants whose sentences had been commuted — not fully pardoned — under Trump's January 20, 2025 mass-clemency proclamation (Proclamation 10887).
+On May 29, 2026, U.S. District Judge Amit Mehta (D.D.C.) deferred ruling on the Justice Department's motion to dismiss the Oath Keepers indictment with prejudice. The order set a June 5 deadline for more information.
 
-## The DOJ motion
+## The motion
 
-On April 14, 2026, DOJ moved in the D.C. Circuit to vacate the defendants' convictions and remand so it could move to dismiss. The D.C. Circuit granted that motion on May 21, 2026, and DOJ filed its Rule 48(a) motion to dismiss in the district court on May 22, 2026. The DOJ sought dismissal "with prejudice" — a designation that would not merely terminate the commuted sentences but would administratively erase the jury verdicts from the federal record. The motion was signed by DOJ representatives including U.S. Attorney Jeanine Pirro and filed under acting AG Todd Blanche's authority.
+The D.C. Circuit granted the government's motion to vacate the defendants' convictions on May 21, 2026. The government had moved for that vacatur on April 14, 2026.
 
-The eight Oath Keepers defendants whose convictions were the subject of the motion are:
+The government moved to dismiss the indictment with prejudice on May 22, 2026. The motion names these defendants: Stewart Rhodes, Kelly Meggs, Kenneth Harrelson, Jessica Watkins, Roberto Minuta, Joseph Hackett, David Moerschel and Edward Vallejo.
 
-- **Stewart Rhodes** — Oath Keepers founder; sentenced to 18 years for seditious conspiracy (commuted January 20, 2025)
-- **Kelly Meggs** — Oath Keepers Florida chapter leader
-- **Kenneth Harrelson** — Oath Keepers member
-- **Jessica Watkins** — Oath Keepers member, Ohio chapter
-- **Roberto Minuta** — Oath Keepers associate
-- **Edward Vallejo** — Oath Keepers member, part of "quick reaction force" at Virginia hotel
-- **Joseph Hackett** — Oath Keepers member
-- **David Moerschel** — Oath Keepers member
+The motion is signed G.A. Massucco-LaTaif, Chief, Criminal Division, under the name of U.S. Attorney Jeanine Pirro.
 
-Six of these defendants (Rhodes, Meggs, Minuta, Hackett, Moerschel, Vallejo) had been convicted by juries of seditious conspiracy, the most serious charge arising from the January 6, 2021 attack on the U.S. Capitol. Watkins and Harrelson were acquitted of that charge and convicted of other offenses. Their sentences subsequently commuted (not pardoned) in the January 2025 clemency action. DOJ's motion sought to go further than the commutation by vacating the convictions themselves.
+## Mehta's order
 
-## Mehta's May 29 order
+Mehta wrote that the government's motion was "insufficiently detailed." He deferred ruling until he received more. The order set a deadline of June 5, 2026 for the government's supplement.
 
-Judge Mehta declined to grant the motion outright. His order found the government's motion to dismiss "insufficiently detailed" — specifically, that DOJ had provided only a conclusory statement that dismissal with prejudice serves the public interest, without supplying the "statement of reasons and underlying factual basis" the court required to evaluate the motion. Mehta ordered the government to file a supplemental explanation by **June 5, 2026**, providing:
+## What came next
 
-1. The reasons DOJ believes dismissal with prejudice serves the public interest
-2. The underlying factual basis for those reasons
-3. Sufficient detail for the court to evaluate the motion on its merits
+The government supplemented its motion on June 18, 2026. Mehta dismissed the superseding indictment with prejudice on August 4, 2026; see [[2026-08-04--mehta-grants-oath-keepers-dismissal-with-prejudice-reluctantly]].
 
-The order deferred ruling pending receipt of the supplemental filing.
+## Blanche
 
-## Structural and procedural context
-
-The Oath Keepers seditious-conspiracy convictions were among the most significant accountability outcomes of the January 6 investigation: jury verdicts, in federal court, finding that members of a coordinated paramilitary organization had conspired to use force to prevent the constitutional transfer of presidential power. The commutation of sentences in January 2025 released the defendants from custody but left the conviction record intact. The DOJ's April 2026 motion sought to erase that record.
-
-Judge Mehta had presided over the original Oath Keepers seditious-conspiracy trials. His May 29 order is the first documented instance of a federal court specifically requiring the Trump administration's DOJ to provide documented factual justification for its J6-conviction erasure motion before the court would act. The order does not block dismissal; it conditions dismissal on an adequate showing of public interest. Mehta granted the dismissal with prejudice on August 4, 2026.
-
-**Structural note on the ratchet**: This event is a judicial-resistance moment within the forgiveness-over-accountability ratchet sequence documented across cascade-timeline substrate. The ratchet's J6 track runs: mass pardons (Click 6b, January 2025) → DOJ moves in the D.C. Circuit to vacate convictions (April 14, 2026) → D.C. Circuit vacates and remands (May 21) → DOJ moves to dismiss (May 22) → Mehta orders justification (May 29, 2026). The ratchet mechanism does not reverse; Mehta's order pauses the vacatur maneuver, it does not unwind the pardons or the commutations that preceded it.
-
-**Blanche cross-thread**: Acting AG Todd Blanche is the DOJ official under whose authority the dismissal motion was filed. He simultaneously manages the Epstein "final release" framing, the J6 pardon-recidivism docket, and the Oath Keepers dismissal motion — all three accountability-closing maneuvers operating under a single official. See [[blanche-todd]] actor profile (commit 8382c9fe).
-
-**Discipline**: Mehta's order is documented as a procedural deferral requiring supplemental justification. It is NOT a denial of the dismissal motion, a contempt finding, or a ruling on the merits of whether dismissal is appropriate. No prediction on ultimate disposition.
-
-## Correction (2026-11-16)
-
-The docket (D.D.C. 22-cr-15, read through CourtListener/RECAP) and the court's own opinion give different dates and a different procedural order than this entry did.
-
-1. **Date of the DOJ motion.** Old text: "DOJ filed its motion to dismiss the seditious-conspiracy convictions on April 14, 2026, following the D.C. Circuit Court of Appeals' vacatur of those convictions and remand to Judge Mehta." April 14, 2026 is the date DOJ moved in the D.C. Circuit to vacate the convictions and remand [c1]. The D.C. Circuit granted that on May 21, 2026 [c2]. DOJ's Rule 48(a) motion to dismiss was filed in the district court on May 22, 2026, ECF 967 [c3]. The vacatur came first and the dismissal motion second, and the dismissal motion was not filed on April 14.
-2. **What the motion asked.** Old text: dismissal of "the seditious-conspiracy convictions." The convictions had been vacated by the D.C. Circuit before the motion. The motion asked the district court to dismiss the indictment with prejudice [c3].
-3. **"Eight ... convicted of seditious conspiracy."** Old text: all eight "had been convicted by jury at trial of seditious conspiracy." Six were [c9, c10]. Watkins and Harrelson were acquitted of it in the Nov. 2022 verdict [c9]. Caldwell, the ninth defendant, was not among the eight movants [c8].
-4. **Title.** The title said Mehta "Blocks" the motion. The order only deferred ruling and set a June 5 deadline for a supplement [c4], as the body already said. The title now says "Defers Ruling."
-5. **Outcome, added.** DOJ supplemented on June 18, 2026 [c6], and Mehta granted the motion and dismissed the superseding indictment with prejudice on August 4, 2026 [c7].
-
-Sources: Order, ECF 976 (May 29, 2026); Gov't Motion, ECF 967; Memorandum Opinion and Order, ECF 981 (Aug. 4, 2026), all in United States v. Rhodes, 22-cr-15-APM (D.D.C.); NPR, Nov. 29, 2022; CNBC, Jan. 23, 2023. The motion's signature block carries U.S. Attorney Pirro's name over the Criminal Division chief's signature; this correction does not bear on the "acting AG authority" line, which stays unverified.
+The motion does not mention Todd Blanche. See [[blanche-todd]] and [[decision-ledger-blanche-courts-and-candor-2026-12]].
