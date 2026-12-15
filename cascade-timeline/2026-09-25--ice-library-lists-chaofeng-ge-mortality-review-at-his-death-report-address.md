@@ -66,7 +66,7 @@ claims:
   value: delayed life-saving measures
   speaker: ICE Health Service Corps
   via: the Mortality Review
-  span: Upon discovering Mr. GE hanging in the shower stall, custody staff delayed life-saving measures.
+  span: in the shower stall, custody staff delayed life-saving measures.
   url: https://web.archive.org/web/20260928201323id_/https://www.ice.gov/doclib/foia/reports/ddrChaofengGe.pdf
   read: fetched
   source_kind: primary
