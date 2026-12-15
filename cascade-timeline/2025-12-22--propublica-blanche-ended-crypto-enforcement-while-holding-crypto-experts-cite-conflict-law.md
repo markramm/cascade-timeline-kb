@@ -26,9 +26,6 @@ sources:
 status: confirmed
 event_date_claim: c0
 verification: source-verified
-capture_lanes:
-- Systematic Corruption
-- Financial Capture
 claims:
 - id: c0
   type: date
@@ -37,6 +34,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c1
   type: figure
   value: between $159,000 and $485,000
@@ -45,6 +44,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c2
   type: attribution
   value: 90 days after his Senate confirmation
@@ -53,6 +54,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c3
   type: attribution
   value: about a month into the job
@@ -61,6 +64,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c4
   type: attribution
   value: eliminated an enforcement team
@@ -69,6 +74,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c5
   type: attribution
   value: violated the conflicts of interest law and his ethics agreement
@@ -77,6 +84,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c6
   type: quote
   value: an obvious conflict of interest
@@ -85,6 +94,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c7
   type: quote
   value: were gifted in their entirety to my grandchild and adult children
@@ -93,6 +104,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c8
   type: figure
   value: between $116,000 and $315,000
@@ -101,6 +114,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c9
   type: attribution
   value: technically legal but at odds with the spirit and intent of the law
@@ -109,6 +124,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c10
   type: attribution
   value: would not comment
@@ -117,6 +134,8 @@ claims:
   url: https://www.propublica.org/article/todd-blanche-crypto-doj-trump
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
 ProPublica published a story by Corey G. Johnson and Al Shaw on Deputy Attorney General Todd Blanche's cryptocurrency holdings and the Justice Department's crypto enforcement.
