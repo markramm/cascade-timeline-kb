@@ -25,6 +25,11 @@ sources:
   date: '2025-09-21'
   tier: 1
   outlet: ABC News
+- title: 'DOJ Criminal Division FOIA interim response, DDF v. DOJ, 26-cv-1072 (D.D.C.)'
+  url: https://www.democracydefendersfund.org/wp-content/uploads/2026/12/112526_CRM-Interim-Response-DDF-v.-DOJ-26-cv-1072.pdf
+  publisher: U.S. Department of Justice (produced to Democracy Defenders Fund)
+  date: '2026-11-25'
+  tier: 1
 - title: 'New Documents: Evidence Confirms DOJ Investigation Into Border Czar Tom Homan for $50,000 Kickback'
   url: https://www.democracydefendersfund.org/news/new-documents-evidence-confirms-doj-investigation-into-border-czar-tom-homan-for-50000-kickback/
   publisher: Democracy Defenders Fund
@@ -50,6 +55,14 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: guardrails
+- date: '2026-12-14'
+  date_kind: review date of the released records
+  heading: What the released Criminal Division records say about the closure
+  claims:
+  - u8
+  event_date_claim: u8
+  verification: source-verified
+  captured_by: task canon-blanche-corrections
 corrections:
 - date: '2026-12-14'
   was: 'Two entries recorded the same September 2025 closure. One said Trump appointees including Emil Bove shut the investigation down in September 2025 after Kash Patel asked for a status update. The other carried a table contrasting Homan with Jerome Powell, a Cava restaurant bag, four listed charges, a Campaign Legal Center complaint and a line calling the closure "central to Article V of the impeachment grounds."'
@@ -174,6 +187,15 @@ claims:
   id: u7
   outcome: verified
   checked: '2026-12-14'
+- type: attribution
+  value: ended its participation in the investigation in 2025
+  span: The newly released records disclose that the Public Integrity Section ended its participation in the investigation in 2025.
+  url: https://www.democracydefendersfund.org/news/new-documents-evidence-confirms-doj-investigation-into-border-czar-tom-homan-for-50000-kickback/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-14'
 ---
 
 ABC News reported on September 21, 2025, citing multiple sources familiar with the matter, that the Justice Department had shut down an investigation involving border czar Tom Homan, in which he had been recorded allegedly accepting cash from FBI agents posing as business executives. The sources said agents recorded Homan allegedly accepting a bag containing $50,000 while agreeing to potentially help the men obtain government contracts if Trump won the 2024 election.
@@ -183,3 +205,7 @@ In a statement to ABC News, FBI Director Kash Patel and Deputy Attorney General 
 ## Update (2026-12-02, publication date of the released records): FOIA records released by Democracy Defenders Fund show DOJ opened, then closed, the Homan investigation
 
 On December 2, 2026, Democracy Defenders Fund published Justice Department Criminal Division records it obtained through a FOIA request and litigation. The group says the records show DOJ's Public Integrity Section and the FBI opened the investigation in late 2024 on evidence that Homan "conspired to and did solicit and accept payment from FBI undercover agents in exchange for facilitating future contracts related to border enforcement," and that the section shut it down in June 2025, citing apparent resource or other limitations. Homan has previously denied accepting any money.
+
+## Update (2026-12-14, review date of the released records): what the released Criminal Division records say about the closure
+
+Democracy Defenders Fund says the newly released records disclose that the Public Integrity Section ended its participation in the investigation in 2025. The Criminal Division's pages are page images with no text layer, so a script cannot re-check a quotation from them. A worker's reading by character recognition found two items in the production that give resource limits as the reason: a Public Integrity Section email sent on a case list, and the section's closing write-up on the Homan matter. Neither names Blanche. The reasons on file therefore differ: the Patel and Blanche statement gave no credible evidence, and the released emails give resources. The page references are in the research note on the Blanche canon corrections.

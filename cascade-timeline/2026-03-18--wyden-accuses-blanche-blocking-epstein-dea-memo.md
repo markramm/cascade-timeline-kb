@@ -2,49 +2,104 @@
 type: timeline_event
 id: 2026-03-18--wyden-accuses-blanche-blocking-epstein-dea-memo
 date: '2026-03-18'
-title: Wyden Accuses DAG Blanche of Blocking Unredacted DEA Memo on Epstein Drug Trafficking Investigation
+title: Wyden Letter Accuses Deputy AG Blanche of Preventing DEA From Giving the Senate Finance Committee an Unredacted OCDETF Memo on Epstein
 importance: 9
+status: confirmed
+event_date_claim: c1
 actors:
 - Ron Wyden
 - Todd Blanche
-- DEA
+- Drug Enforcement Administration
 tags:
 - epstein
-- doj-weaponization
-- cover-up
-- drug-trafficking
+- oversight
 sources:
-- title: Wyden accuses Deputy AG Blanche of blocking Epstein DEA memo on drug trafficking probe
-  url: https://www.finance.senate.gov/ranking-members-news/wyden-blanche-epstein-dea-memo-blocked
-  outlet: Senate Finance Committee
+- title: Letter from Sen. Ron Wyden to Deputy Attorney General Todd Blanche
+  url: https://www.finance.senate.gov/imo/media/doc/letter_from_senator_wyden_to_dag_todd_blanche.pdf
+  publisher: Senate Finance Committee (Democratic staff)
   date: '2026-03-18'
   tier: 1
-- title: Senate Democrat says DOJ blocking key Epstein drug trafficking documents
-  url: https://thehill.com/policy/national-security/4568901-wyden-blanche-epstein-dea-memo/
-  outlet: The Hill
+- title: Justice Department blocked release of secret Epstein drug probe file, Sen. Ron Wyden says
+  url: https://www.cbsnews.com/news/justice-department-blocked-release-of-secret-epstein-drug-probe-file-u-s-senator-says/
+  publisher: CBS News
   date: '2026-03-18'
   tier: 1
-- title: Fight over unredacted DEA memo reveals Epstein drug trafficking probe with 14 co-conspirators
-  url: https://www.bloomberg.com/news/articles/2026-03-18/wyden-blanche-epstein-dea-memo-operation-chain-reaction
-  outlet: Bloomberg
-  date: '2026-03-18'
-  tier: 1
-- title: Wyden-Blanche clash over Epstein DEA investigation records escalates
-  url: https://www.cbsnews.com/news/wyden-blanche-epstein-dea-memo-operation-chain-reaction/
-  outlet: CBS News
-  date: '2026-03-18'
-  tier: 1
-status: confirmed
 capture_lanes:
 - Institutional Capture
-- Systematic Corruption
-- Executive Power Expansion
+corrections:
+- date: '2026-12-14'
+  was: 'The entry cited a finance.senate.gov release address and a CBS address that both return 404, said the memo described "$5.6 million in narcotics" (not in either Wyden letter read), and carried unsourced readings such as legal observers noting irony and a suggestion that the case was prematurely shut down.'
+  now: 'Rebuilt on the letter itself and the CBS report at their working addresses. The $5.6 million figure and the unsourced readings are removed. Wyden''s claim is attributed to him, with the stated basis for it, and Blanche''s denial is given in his words.'
+  why: 'https://www.finance.senate.gov/imo/media/doc/letter_from_senator_wyden_to_dag_todd_blanche.pdf; https://www.cbsnews.com/news/justice-department-blocked-release-of-secret-epstein-drug-probe-file-u-s-senator-says/'
+  found_by: task canon-blanche-corrections (2026-12-14), from decision-ledger-blanche-epstein-files-2026-12
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: March 18, 2026
+  qualifier: March 18, 2026
+  span: March 18, 2026 The Honorable Todd Blanche U.S. Department of Justice
+  url: https://www.finance.senate.gov/imo/media/doc/letter_from_senator_wyden_to_dag_todd_blanche.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c2
+  type: attribution
+  value: you are preventing the Drug Enforcement Administration
+  qualifier: preventing
+  span: It has come to my attention that you are preventing the Drug Enforcement Administration (“DEA”) from producing an unredacted copy of a report I requested regarding drug trafficking and money laundering by Jeffrey Epstein and several associates.
+  url: https://www.finance.senate.gov/imo/media/doc/letter_from_senator_wyden_to_dag_todd_blanche.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c3
+  type: quote
+  value: According to a confidential tip received by my staff, DEA Administrator Terry Cole was ready to provide an unredacted copy of the memorandum, but you stepped in to prevent him from doing so.
+  qualifier: confidential tip
+  span: According to a confidential tip received by my staff, DEA Administrator Terry Cole was ready to provide an unredacted copy of the memorandum, but you stepped in to prevent him from doing so.
+  url: https://www.finance.senate.gov/imo/media/doc/letter_from_senator_wyden_to_dag_todd_blanche.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c4
+  type: date
+  value: February 25th
+  qualifier: requested
+  span: As you are aware, on February 25th I requested an unredacted copy of a memorandum prepared in 2015 by the Director of the DEA’s Organized Crime Drug Enforcement Task Forces (OCDETF) related to Operation “Chain Reaction.”
+  url: https://www.finance.senate.gov/imo/media/doc/letter_from_senator_wyden_to_dag_todd_blanche.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c5
+  type: quote
+  value: No one is blocking anything.
+  qualifier: said
+  span: Blanche said in a social media post, " A sitting U.S. Senator has completely fabricated a story for clicks. No one is blocking anything."
+  url: https://www.cbsnews.com/news/justice-department-blocked-release-of-secret-epstein-drug-probe-file-u-s-senator-says/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c6
+  type: quote
+  value: unredacted in our reading room
+  qualifier: available
+  span: He added that the memo is available to members of Congress "unredacted in our reading room," but Wyden never visited.
+  url: https://www.cbsnews.com/news/justice-department-blocked-release-of-secret-epstein-drug-probe-file-u-s-senator-says/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 ---
 
-On March 18, 2026, Sen. Ron Wyden publicly accused Deputy Attorney General Todd Blanche of blocking the release of an unredacted DEA memo detailing "Operation Chain Reaction," a federal investigation into Jeffrey Epstein and 14 co-conspirators for drug trafficking, prostitution, and illicit financial activity. The memo, which Wyden said had been provided to the Senate Finance Committee only in heavily redacted form, described $5.6 million in narcotics and detailed how victims — including underage girls — were drugged as part of the trafficking operation.
+Sen. Ron Wyden wrote to Deputy Attorney General Todd Blanche on March 18, 2026. The letter says Wyden had learned that Blanche was preventing the Drug Enforcement Administration from producing an unredacted copy of a report Wyden requested.
 
-The confrontation between Wyden and Blanche represented a dramatic escalation in the battle over Epstein-related documents. Wyden argued that the redactions were not being made to protect legitimate law enforcement interests but rather to shield powerful individuals named in the investigation from public accountability. The existence of a DEA narcotics investigation connected to Epstein's trafficking operation had been largely unknown to the public, and the memo's description of 14 co-conspirators suggested a far broader criminal network than had been previously acknowledged.
+Wyden's letter says he requested the unredacted memorandum on February 25th. The memorandum is a 2015 report by the DEA's Organized Crime Drug Enforcement Task Forces on Operation Chain Reaction.
 
-Blanche responded forcefully, calling Wyden's characterization of the situation "fabricated" and asserting that the Department of Justice was complying with all lawful requests for information. The denial, however, did not address the specific question of why the memo remained redacted or who had authorized the redactions. Legal observers noted the irony of the Trump administration — which had campaigned on releasing Epstein files — now actively fighting to keep key investigative documents concealed from congressional oversight.
+The letter's stated basis is a tip: "According to a confidential tip received by my staff, DEA Administrator Terry Cole was ready to provide an unredacted copy of the memorandum, but you stepped in to prevent him from doing so."
 
-The clash highlighted the growing tension between congressional investigators seeking full transparency on the Epstein case and a Justice Department that appeared to be selectively withholding information. The DEA memo's references to drug trafficking and financial crimes suggested investigative threads that had never been fully pursued, raising questions about whether Operation Chain Reaction had been prematurely shut down and whether the co-conspirators identified in the memo had ever faced consequences for their alleged roles.
+Blanche said in a social media post, as CBS News quotes him: "No one is blocking anything." CBS also reports that he said the memo is available to members of Congress "unredacted in our reading room," but Wyden never visited.

@@ -6,7 +6,7 @@ approved_names:
 type: timeline_event
 id: 2026-08-08--senate-confirms-blanche-attorney-general-50-49
 date: '2026-08-08'
-title: "Senate Confirms Trump's Former Defense Lawyer Todd Blanche as Attorney General, 50-49"
+title: "Senate Confirms Todd Blanche as Attorney General, 50-49"
 importance: 9
 status: confirmed
 tags:
@@ -25,6 +25,16 @@ actors:
   - Mitch McConnell
   - Pam Bondi
 sources:
+  - title: "Roll Call Vote 119th Congress, 2nd Session, vote 230: On the Nomination PN1078, Todd Blanche to be Attorney General"
+    url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00230.xml
+    publisher: U.S. Senate
+    date: '2026-08-08'
+    tier: 1
+  - title: "Meet the Attorney General"
+    url: https://www.justice.gov/ag/staff-profile/meet-attorney-general
+    publisher: U.S. Department of Justice
+    date: '2026-12-14'
+    tier: 1
   - title: "Senate votes to confirm Todd Blanche as attorney general"
     url: https://www.npr.org/2026/08/08/g-s1-137631/senate-confirms-todd-blanche-attorney-general
     publisher: NPR
@@ -53,22 +63,100 @@ sources:
 related_events:
   - 2026-04-02--trump-fires-bondi-attorney-general
   - 2026-07-14--scotus-trump-v-slaughter-overturns-humphreys-executor
+event_date_claim: c1
+corrections:
+- date: '2026-12-14'
+  was: 'The entry said a reported 4:31 a.m. gavel time was removed because no read source carried it, and gave "overnight" as the only timing.'
+  now: 'The Senate roll call record times the vote at 04:17 AM on August 8, 2026 (roll call 230, PN1078). The 4:31 a.m. figure stays out.'
+  why: 'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00230.xml'
+  found_by: task canon-blanche-corrections (2026-12-14), from oversight-prospectus-blanche-2026-12
 coverage:
   - url: https://theramm.transparencycascade.org/p/the-emergency-is-the-agencies
     title: "The Emergency Is the Agencies"
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: August 8, 2026, 04:17 AM
+  qualifier: 04:17 AM
+  span: August 8, 2026, 04:17 AM
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00230.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c2
+  type: figure
+  value: 50-49
+  qualifier: Confirmed
+  span: Todd Blanche, of Florida, to be Attorney General Nomination Confirmed (50-49)
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00230.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c3
+  type: figure
+  value: '230'
+  qualifier: 04:17 AM
+  span: 230 August 8, 2026, 04:17 AM
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00230.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c4
+  type: figure
+  value: PN1078
+  qualifier: Attorney General
+  span: On the Nomination PN1078 Todd Blanche, of Florida, to be Attorney General
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00230.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c5
+  type: attribution
+  value: Nay
+  qualifier: Nay
+  span: Collins (R-ME) Collins Susan R ME Nay S252
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00230.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c6
+  type: attribution
+  value: Nay
+  qualifier: Nay
+  span: Murkowski (R-AK) Murkowski Lisa R AK Nay S288
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00230.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c7
+  type: attribution
+  value: Not Voting
+  qualifier: Not Voting
+  span: McConnell (R-KY) McConnell Mitch R KY Not Voting S174
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00230.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c8
+  type: date
+  value: August 10, 2026
+  qualifier: sworn in
+  span: He later served as Acting Attorney General and, on August 10, 2026, was sworn in as Attorney General.
+  url: https://www.justice.gov/ag/staff-profile/meet-attorney-general
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
 ---
 
-The Senate confirmed Todd Blanche as Attorney General by a vote of **50-49** in an overnight session early Saturday, August 8, 2026. He was sworn in on Monday, August 10. Blanche had been Trump's personal criminal defense attorney — representing him in two federal prosecutions and the New York hush-money trial — before becoming Deputy Attorney General, then acting AG for roughly four months after Pam Bondi's firing on April 2.
+The Senate confirmed Todd Blanche as Attorney General on roll call 230, nomination PN1078. The Senate voted 50-49. The vote is timed August 8, 2026, 04:17 AM.
 
-The arithmetic of the vote is the record. Susan Collins (ME) and Lisa Murkowski (AK) were the only Republicans to vote no, citing the department's increasing politicization. Every Democrat opposed. Mitch McConnell (KY) was absent. That left Bill Cassidy (LA) — who had been a holdout and announced his support in a floor speech the previous morning — as the deciding vote. One senator's decision, and one absence, separated confirmation from failure.
-
-**This ratifies what the April firing only proposed.** When Trump installed Blanche as acting AG, the significance was that the President's personal defense lawyer now ran the department that prosecutes on the public's behalf — the principal-agent relationship made explicit rather than mediated. That arrangement could have been read as temporary, a stopgap while a conventional nominee was found. The Senate has now made it permanent by one vote, with the chamber's advice-and-consent function exercised and cleared.
-
-Note the argument his own supporters made, because it concedes the premise. Blanche's defenders held that his closeness to Trump would make him **more** able than Bondi to push back on the President's demands — that personal loyalty is a source of independence rather than its absence. Bondi was fired not for weaponizing the department, which was demanded, but for failing to make the weaponization succeed against grand juries and judges. The replacement's qualification is a closer personal relationship with the person whose demands are at issue.
-
-The confirmation fight also surfaced a specific concern that had not been public in April: critics raised a **$1.8 billion fund to compensate Trump allies**, which remains a thread this timeline has not independently documented and should not treat as established on confirmation-hearing coverage alone.
-
-**Sourcing note.** The 50-49 count, the overnight timing, the Collins/Murkowski no votes, McConnell's absence and Cassidy's deciding role are all tier-1 and consistent across NPR, PBS, CNN and NBC. A
-reported 4:31 a.m. gavel time was REMOVED from this entry: check_sourcing.py Rule 1 gated it, and
-three successfully-read sources (NPR, PBS, CNN) contain no such figure. It came from a search
-summary rather than a verified source. "Overnight" and "early Saturday" are what the sources say. The $1.8B fund figure comes from PBS's characterization of critics' arguments and has not been traced to a primary document — flagged rather than asserted.
+Susan Collins of Maine voted nay. Lisa Murkowski of Alaska voted nay. Mitch McConnell of Kentucky is recorded as not voting. Blanche was sworn in as Attorney General on August 10, 2026, according to the Justice Department.
