@@ -15,7 +15,7 @@ tags:
   - dod-purge
   - christopher-miller-chapter
   - senate-confirmation
-  - 51-50
+  - 50-50
 actors:
   - J.D. Vance
   - Pete Hegseth
@@ -66,7 +66,7 @@ coverage:
     publication: theramm
 ---
 
-On January 24, 2025, Vice President JD Vance cast the tiebreaking vote confirming Pete Hegseth as Secretary of Defense, 51-50 (Senate Roll Call Vote 15, 119th Congress, 1st Session). This is a VANCE-PERSONAL footprint event: without Vance's single vote, the Hegseth confirmation would have failed.
+On January 24, 2025, Vice President JD Vance cast the tiebreaking vote confirming Pete Hegseth as Secretary of Defense, 50-50 with his own vote breaking the tie (Senate Roll Call Vote 15, 119th Congress, 1st Session). This is a VANCE-PERSONAL footprint event: without Vance's single vote, the Hegseth confirmation would have failed.
 
 ## The Vote
 

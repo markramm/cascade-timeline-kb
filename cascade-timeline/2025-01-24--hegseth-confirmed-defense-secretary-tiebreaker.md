@@ -1,17 +1,12 @@
 ---
 type: timeline_event
 id: 2025-01-24--hegseth-confirmed-defense-secretary-tiebreaker
-date: 2025-01-24
-title: Pete Hegseth confirmed as Defense Secretary in historic VP tiebreaker vote
-actors:
-- Pete Hegseth
-- J.D. Vance
-- U.S. Senate
-- Mitch McConnell
-- Lisa Murkowski
-- Susan Collins
-- Donald Trump
+date: '2025-01-24'
+date_kind: date of the Senate roll call vote
+title: Senate Confirms Hegseth as Defense Secretary, 50-50, With the Vice President Voting Yea
 importance: 9
+status: confirmed
+event_date_claim: r1
 tags:
 - pete-hegseth
 - defense-secretary
@@ -19,31 +14,82 @@ tags:
 - jd-vance
 - tiebreaker-vote
 - cabinet
-- military-leadership
-- trump-administration
+- oversight-2027
+actors:
+- Pete Hegseth
+- J.D. Vance
+- U.S. Senate
+- Mitch McConnell
+- Lisa Murkowski
+- Susan Collins
 capture_lanes:
-- Regulatory Capture
-- Legislative Capture
 - Executive Power Expansion
 - Military-Industrial Complex
-status: confirmed
 sources:
-- date: '2025-01-24'
-  outlet: NPR
-  title: 'Pete Hegseth, Trump''s embattled pick for defense secretary, confirmed by Senate'
-  url: 'https://www.npr.org/2025/01/24/nx-s1-5272854/trump-cabinet-picks-pete-hegseth-senate-confirmation-vote'
+- title: Roll call vote 119th Congress, 1st session, vote 15, Nomination of Peter Hegseth
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00015.xml
+  publisher: U.S. Senate
+  date: '2025-01-24'
   tier: 1
-- date: '2025-01-24'
-  outlet: NewsNation
-  title: 'Pete Hegseth confirmed as Secretary of Defense with JD Vance''s tiebreaking vote'
-  url: 'https://www.newsnationnow.com/politics/hegseth-senate-vote-confirmation/'
-  tier: 2
-- date: '2025-01-24'
-  outlet: Al Jazeera
-  title: Pete Hegseth confirmed as US defence chief in tiebreaker Senate vote
-  url: 'https://www.aljazeera.com/news/2025/1/25/pete-hegseth-confirmed-as-us-defence-chief-in-tiebreaker-senate-vote'
+- title: Pete Hegseth, Trump's embattled pick for defense secretary, confirmed by Senate
+  url: https://www.npr.org/2025/01/24/nx-s1-5272854/trump-cabinet-picks-pete-hegseth-senate-confirmation-vote
+  publisher: NPR
+  date: '2025-01-24'
   tier: 1
+summary: The Senate confirmed Hegseth 50-50 with the Vice President voting yea; Collins, McConnell and Murkowski voted no.
+verification: source-verified
+claims:
+- id: r1
+  type: date
+  value: January 24, 2025
+  span: January 24, 2025, 08:57 PM
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00015.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r2
+  type: quote
+  value: 50-50, Vice President of the United States, voted Yea
+  span: Nomination Confirmed (50-50, Vice President of the United States, voted Yea)
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00015.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r3
+  type: attribution
+  value: three key GOP senators
+  span: The confirmation vote was razor thin because three key GOP senators — Mitch McConnell of Kentucky, Alaska's Lisa Murkoswski and Susan Collins of Maine — voted no.
+  url: https://www.npr.org/2025/01/24/nx-s1-5272854/trump-cabinet-picks-pete-hegseth-senate-confirmation-vote
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r4
+  type: attribution
+  value: The only previous time a vice president broke a tie on a Cabinet confirmation vote
+  span: The only previous time a vice president broke a tie on a Cabinet confirmation vote was during the first Trump term when Vice President Mike Pence cast a vote to confirm Betsy DeVos, who became education secretary.
+  url: https://www.npr.org/2025/01/24/nx-s1-5272854/trump-cabinet-picks-pete-hegseth-senate-confirmation-vote
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r5
+  type: quote
+  value: Winning is all that matters.
+  span: 'He said he didn''t know McConnell voted no, but added: "Winning is all that matters."'
+  url: https://www.npr.org/2025/01/24/nx-s1-5272854/trump-cabinet-picks-pete-hegseth-senate-confirmation-vote
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 ---
-Pete Hegseth was confirmed as Defense Secretary in a historic 51-50 Senate vote, with Vice President JD Vance casting the tie-breaking vote. Three key Republican senators - Mitch McConnell, Lisa Murkowski, and Susan Collins - voted against confirmation. Hegseth's confirmation was controversial due to allegations of sexual assault, alcohol abuse, and financial mismanagement of veterans' charities. This marked only the second time in U.S. history that a vice president broke a tie for a Cabinet nominee.
 
-Hegseth pledged to challenge military diversity programs and restore what he calls military 'lethality', proposing to review standards for women in combat roles. Trump's post-vote comment emphasized that 'winning is all that matters'.
+The Senate's roll call on January 24, 2025 records the result as "50-50, Vice President of the United States, voted Yea."
+
+NPR reported that three Republican senators voted no: Mitch McConnell, Lisa Murkowski and Susan Collins.
+
+NPR reported that the only previous time a vice president broke a tie on a Cabinet confirmation vote was when Mike Pence voted to confirm Betsy DeVos in the first Trump term.
+
+NPR reported that Trump said of McConnell's no vote, "Winning is all that matters."

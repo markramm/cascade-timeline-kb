@@ -1,57 +1,106 @@
 ---
 type: timeline_event
 id: 2025-01-14--hegseth-confirmation-hearing-dismisses-assault-allegations
-date: 2025-01-14
-title: Pete Hegseth Dismisses Sexual Assault and Alcohol Abuse Allegations as "Smear Campaign" at Confirmation Hearing
+date: '2025-01-14'
+date_kind: date of the Senate Armed Services Committee hearing
+title: Hegseth Testifies at His Senate Armed Services Confirmation Hearing
 importance: 8
+status: confirmed
+tags:
+- cabinet-confirmation
+- sexual-assault-allegation
+- alcohol
+- defense
+- oversight-2027
 actors:
 - Pete Hegseth
 - Senate Armed Services Committee
-tags:
-- cabinet-confirmation
-- sexual-assault
-- alcohol-abuse
-- compromised-appointee
-- defense
-sources:
-- title: Trump defense nominee Pete Hegseth dismisses misconduct allegations
-  url: https://www.cnbc.com/2025/01/14/trump-pete-hegseth-defense-senate-confirmation.html
-  outlet: CNBC
-  tier: 1
-- title: Hegseth faces questions on sexual assault allegation
-  url: https://www.washingtonpost.com/politics/2025/01/14/hegseth-confirmation-hearing/
-  outlet: Washington Post
-  tier: 1
-- title: Hegseth confirmation hearing highlights
-  url: https://www.nytimes.com/live/2025/01/14/us/hegseth-confirmation-hearing
-  outlet: New York Times
-  tier: 1
-- title: READ Jack Smith's final report on Trump's Jan. 6 case
-  url: https://www.axios.com/2025/01/14/jack-smith-trump-final-report-jan-6
-  outlet: Axios
-  date: '2025-01-14'
-  tier: 2
-- title: Special counsel Jack Smith says evidence against Trump was enough to convict him
-  url: https://www.npr.org/2025/01/14/g-s1-42358/trump-jack-smith-election-report
-  outlet: NPR
-  date: '2025-01-14'
-  tier: 1
-- title: Justice Dept. releases Trump special counsel report on Jan. 6 case
-  url: https://www.washingtonpost.com/national-security/2025/01/13/trump-jan-6-classified-documents-investigations-report-jack-smith/
-  outlet: The Washington Post
-  date: '2025-01-14'
-  tier: 1
-status: confirmed
 capture_lanes:
 - Democratic Erosion
+event_date_claim: r1
+sources:
+- title: Nomination hearing transcript, Senate Armed Services Committee, Jan. 14, 2025
+  url: https://www.armed-services.senate.gov/download/01-14-25_nom-transcript?download=1
+  publisher: Senate Armed Services Committee
+  date: '2025-01-14'
+  tier: 1
+- title: Police report gives details, timeline of the sexual assault claim against Pete Hegseth
+  url: https://www.npr.org/2024/11/21/nx-s1-5199630/police-report-gives-details-timeline-of-the-sexual-assault-claim-against-pete-hegseth
+  publisher: NPR
+  date: '2024-11-21'
+  tier: 1
+- title: Pete Hegseth paid $50,000 to a woman alleging 2017 sexual assault
+  url: https://www.cnn.com/2025/01/23/politics/pete-hegseth-payment-woman-sexual-assault-allegation
+  publisher: CNN
+  date: '2025-01-23'
+  tier: 1
+summary: At his confirmation hearing Hegseth said he was falsely accused of sexual assault in 2017; Senator Hirono said she did not think "completely cleared" was accurate, and Senator Kelly said he blamed an "anonymous smear campaign".
+verification: source-verified
+claims:
+- id: r1
+  type: date
+  value: January 14, 2025
+  span: U.S. President-elect Donald Trump's nominee for Secretary of Defense Pete Hegseth testifies during his Senate Armed Services confirmation hearing on Capitol Hill on January 14, 2025, in Washington, DC.
+  url: https://www.cnn.com/2025/01/23/politics/pete-hegseth-payment-woman-sexual-assault-allegation
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r2
+  type: quote
+  value: I was falsely accused in October
+  span: Senator, I was falsely accused in October
+  url: https://www.armed-services.senate.gov/download/01-14-25_nom-transcript?download=1
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r3
+  type: quote
+  value: completely cleared
+  span: I do not think completely cleared is
+  url: https://www.armed-services.senate.gov/download/01-14-25_nom-transcript?download=1
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r4
+  type: quote
+  value: off of a nuisance lawsuit
+  span: agreement off of a nuisance lawsuit.
+  url: https://www.armed-services.senate.gov/download/01-14-25_nom-transcript?download=1
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r6
+  type: quote
+  value: anonymous smear campaign
+  span: anonymous smear campaign, even when many of these claims are
+  url: https://www.armed-services.senate.gov/download/01-14-25_nom-transcript?download=1
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: r8
+  type: quote
+  value: No charges were supported by proof beyond a reasonable doubt
+  span: Monterey County District Attorney Jeannine M. Pacioni said in a statement to NPR that her office declined to pursue the case in early 2018, after determining that "No charges were supported by proof beyond a reasonable doubt."
+  url: https://www.npr.org/2024/11/21/nx-s1-5199630/police-report-gives-details-timeline-of-the-sexual-assault-claim-against-pete-hegseth
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 ---
 
+The Senate Armed Services Committee held its hearing on the nomination of Pete Hegseth for Secretary of Defense on January 14, 2025.
 
-Defense Secretary nominee Pete Hegseth appeared before the Senate Armed Services Committee and dismissed credible sexual assault allegations and documented alcohol abuse as a coordinated "smear campaign" orchestrated by political enemies and the media.
+Hegseth told Senator Hirono, "I was falsely accused in October" 2017.
 
-Hegseth faced questions about a 2017 sexual assault allegation in Monterey, California, for which he paid a settlement to his accuser. He also confronted reports from former colleagues at Fox News describing his heavy drinking and inappropriate workplace behavior. Despite these allegations, Hegseth provided no substantive rebuttal beyond claiming victimhood.
+Hirono answered that she did not think "completely cleared" was accurate.
 
-The hearing exemplified the Trump administration's pattern of elevating compromised loyalists to positions of power. Critics argue that nominees with credible misconduct allegations become more dependent on Trump for protection, ensuring their loyalty. Hegseth was ultimately confirmed on a 50-50 vote with Vice President Vance breaking the tie.
+Hegseth described a payment to the woman as a confidential settlement agreement "off of a nuisance lawsuit."
 
-The confirmation of a Defense Secretary facing unresolved sexual assault allegations sends a troubling message throughout the military chain of command about accountability for misconduct—particularly significant given the Pentagon's ongoing struggles with sexual assault within the armed forces.
+Senator Kelly said Hegseth blamed an "anonymous smear campaign" even though many of the claims were not anonymous.
 
+NPR reported that the Monterey County District Attorney said her office determined that "No charges were supported by proof beyond a reasonable doubt."
