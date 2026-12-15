@@ -7,54 +7,82 @@ importance: 6
 status: confirmed
 verification: source-verified
 event_date_claim: c1
+source_published_date: '2025-12-10'
 claims:
 - id: c1
   type: date
-  value: Dec. 8, 2025
-  qualifier: 'broadcast date: description says Monday; upload 2025-12-09 UTC'
-  speaker: Newsmax (video description)
-  span: On Monday's "Rob Schmitt Tonight," Border czar Tom Homan addressed allegations of immigration fraud involving Rep. Ilhan Omar and the investigation into the matter.
-  url: https://www.youtube.com/watch?v=WORuyzMVqVg
+  value: Monday night
+  speaker: Conservative Brief
+  span: Homan told Newsmax’s Rob Schmitt on Monday night that he has requested Omar’s immigration file for review.
+  url: https://conservativebrief.com/trump-calls-for-omar-97332/
   read: fetched
-  source_kind: primary
+  source_kind: secondary
   outcome: verified
-  checked: '2026-10-15'
+  checked: '2026-12-15'
 - id: c2
   type: quote
-  value: pulling the records, now pulling the files and we're looking at it
-  qualifier: auto-caption transcript
+  value: pulling the records, now pulling the files and we’re looking at it
   speaker: Tom Homan
-  span: So pulling the records, now pulling the files and we're looking at it.
-  url: https://www.youtube.com/watch?v=WORuyzMVqVg
+  span: “So pulling the records, now pulling the files and we’re looking at it. But this fraud investigator who I know personally, one of the best fraud investigators in HSI, Homeland Security Investigations, said there’s no doubt he reviewed the file. So I’m running that down this week, as a matter of fact. And we’ll see.”
+  url: https://trendingpoliticsnews.com/just-in-dhs-investigating-squad-democrat-for-fraud-tom-homan-confirms-jrupp/
   read: fetched
-  source_kind: primary
+  source_kind: secondary
   outcome: verified
-  checked: '2026-10-15'
+  checked: '2026-12-15'
 - id: c3
   type: quote
-  value: this fraud investigator who I know personally, one of the best fraud investigators in Homeland Security Investigations, said there's no doubt he reviewed the file
-  qualifier: auto-caption transcript
+  value: one of the best fraud investigators in HSI, Homeland Security Investigations, said there’s no doubt he reviewed the file
   speaker: Tom Homan
-  span: this fraud investigator who I know personally, one of the best fraud investigators in Homeland Security Investigations, said there's no doubt he reviewed the file.
-  url: https://www.youtube.com/watch?v=WORuyzMVqVg
+  span: “So pulling the records, now pulling the files and we’re looking at it. But this fraud investigator who I know personally, one of the best fraud investigators in HSI, Homeland Security Investigations, said there’s no doubt he reviewed the file. So I’m running that down this week, as a matter of fact. And we’ll see.”
+  url: https://trendingpoliticsnews.com/just-in-dhs-investigating-squad-democrat-for-fraud-tom-homan-confirms-jrupp/
   read: fetched
-  source_kind: primary
+  source_kind: secondary
   outcome: verified
-  checked: '2026-10-15'
+  checked: '2026-12-15'
 - id: c4
   type: quote
   value: The statute of limitation became an issue in the last four years
-  qualifier: auto-caption transcript
   speaker: Tom Homan
-  span: The statute of limitation became an issue in the last four years when this was first brought up, who was president, who run DOJ?
-  url: https://www.youtube.com/watch?v=WORuyzMVqVg
+  span: The statute of limitation became an issue in the last four years when this was first brought up, who was president, who run DOJ.
+  url: https://theamericantribune.com/were-pulling-the-records-tom-homan-says-ilhan-omar-likely-committed-immigration-fraud-could-be-deported-watch/
   read: fetched
-  source_kind: primary
+  source_kind: secondary
   outcome: verified
-  checked: '2026-10-15'
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: Is there an investigation into that?
+  speaker: Rob Schmitt
+  span: “(President Trump) calls that fraud. It’s a story that has never been successfully refuted, even though it’s now a five-year-old story. That’s clearly a deportable offense. Is there an investigation into that?”
+  url: https://trendingpoliticsnews.com/just-in-dhs-investigating-squad-democrat-for-fraud-tom-homan-confirms-jrupp/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: quote
+  value: I just got advised by fraud investigator the other day
+  speaker: Tom Homan
+  span: “I just got advised by fraud investigator the other day that I asked the question, ‘Who reviewed the file?’ Says, ‘No, there was immigration fraud involved.’
+  url: https://www.breitbart.com/politics/2025/12/12/tom-homan-on-rampant-somali-migrant-fraud-multiple-deportations-coming/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+revisions:
+- date: '2026-12-15'
+  note: The earlier version quoted only the video's auto-captions, which the gate cannot read. Rebuilt on readable pages. No Newsmax article or transcript was found; the audio was not checked.
 sources:
+- url: https://conservativebrief.com/trump-calls-for-omar-97332/
+  note: 'Conservative Brief, published 2025-12-10: places the interview on "Monday night" (publication date; the Monday before is Dec. 8)'
+- url: https://trendingpoliticsnews.com/just-in-dhs-investigating-squad-democrat-for-fraud-tom-homan-confirms-jrupp/
+  note: 'Trending Politics, Dec. 2025: transcription of the answer and the host question'
+- url: https://theamericantribune.com/were-pulling-the-records-tom-homan-says-ilhan-omar-likely-committed-immigration-fraud-could-be-deported-watch/
+  note: 'American Tribune, published 2025-12-11: names the show as "Rob Schmitt Tonight" and transcribes the answer'
+- url: https://www.breitbart.com/politics/2025/12/12/tom-homan-on-rampant-somali-migrant-fraud-multiple-deportations-coming/
+  note: 'Breitbart, published 2025-12-12: transcribes the answer'
 - url: https://www.youtube.com/watch?v=WORuyzMVqVg
-  note: broadcast date (Newsmax "Rob Schmitt Tonight", Monday; video uploaded 2025-12-09 02:30 UTC)
+  note: 'Newsmax video (uploaded 2025-12-09 02:30 UTC); the earlier version of this entry quoted its auto-captions. The gate cannot read YouTube pages, and no Newsmax article or transcript was found.'
 - url: https://www.theguardian.com/us-news/2026/oct/12/federal-agents-ilhan-omar-home-raid
   note: 'The Guardian, 2026-10-12 (publication date): the lead that linked to this original'
 tags:
@@ -70,12 +98,12 @@ related_events:
 - 2026-10-12--hsi-searches-rep-ilhan-omar-dc-home-doj-warrant-22-days-before-midterms
 ---
 
-On Newsmax, asked whether there is an investigation into the claim that Rep. Ilhan Omar married her brother, border czar Tom Homan said he had been "advised by [a] fraud investigator the other day," and: "So pulling the records, now pulling the files and we're looking at it." He said the investigator, "one of the best fraud investigators in Homeland Security Investigations," had "no doubt he reviewed the file," and that he was "running that down this week." He also raised the statute of limitations: it "became an issue in the last four years when this was first brought up, who was president, who run DOJ?"
+On Newsmax, host Rob Schmitt asked border czar Tom Homan: "Is there an investigation into that?" The question was about the claim that Rep. Ilhan Omar married her brother. Homan answered: "I just got advised by fraud investigator the other day".
 
-Binding note: The Guardian (Oct. 12, 2026) renders this as "We're pulling the records now." The spoken words, in the Newsmax video's captions, are "pulling the records, now pulling the files"; the Guardian's version is a tightening, not a verbatim quote. Quotes here come from the video's auto-generated captions and have not been checked against the audio.
+Homan said: "pulling the records, now pulling the files and we’re looking at it". He said the investigator was "one of the best fraud investigators in HSI, Homeland Security Investigations, said there’s no doubt he reviewed the file". He also said: "The statute of limitation became an issue in the last four years".
 
-This is the earliest on-record statement by an administration official describing a pending federal records pull on Omar. It is a statement of intent to look at the file, not a statement that a criminal investigation was open. Homan spoke on Newsmax as a White House official; the host framed the question around President Trump's remarks of the week before.
+The remark is a statement that records were being pulled and a file looked at. It does not say a criminal investigation was open.
 
-Date kind: broadcast date (Newsmax "Rob Schmitt Tonight", Monday; video uploaded 2025-12-09 02:30 UTC).
+Date kind: broadcast date, "Monday night" per Conservative Brief; the Monday before that article's publication date is the date in this entry's id.
 
 See [[2026-10-12--hsi-searches-rep-ilhan-omar-dc-home-doj-warrant-22-days-before-midterms]].
