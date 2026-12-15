@@ -569,6 +569,105 @@ claims:
   id: u39
   outcome: verified
   checked: '2026-12-05'
+- type: date
+  value: December 11, 2026
+  span: 'This docket entry was made by the Clerk on Friday, December 11, 2026:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.340.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u40
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: December 10, 2026
+  span: 'Respectfully submitted, Dated: December 10, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.339.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u41
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: has submitted via email a written explanation
+  span: the United States has submitted via email a written explanation for why the metadata provided to the Court indicates that the grand jury transcript email to U.S. Attorney Boutros on 10/14/2025 was “Status:Unread” in light of U.S. Attorney Boutros’s testimony regarding the email.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.339.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u42
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: acknowledges receipt of a submission from the Government regarding the metadata
+  span: The Court acknowledges receipt of a submission from the Government regarding the metadata provided to the Court with respect to the 10/14/2025 email to U.S. Attorney Boutros.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.340.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u43
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: No such criteria appear to be present here, and therefore the Government is asked to file those materials publicly
+  span: No such criteria appear to be present here, and therefore the Government is asked to file those materials publicly.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.340.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u44
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: it should consult Local Rule 26.2
+  span: To the extent that the Government believes that there is a justification for sealing some portion of the materials, it should consult Local Rule 26.2.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.340.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u45
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: '339'
+  span: 'Case: 1:25-cr-00693 Document #: 339 Filed: 12/10/26 Page 1 of 1'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.339.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u46
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: '340'
+  span: 'Case: 1:25-cr-00693 Document #: 340 Filed: 12/11/26 Page 1 of 1'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.340.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u47
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: December 1, 2026
+  span: 'Dated: December 1, 2026 APRIL M. PERRY United States District Judge'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.330.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u48
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: the Court is aware that a one-year statute of limitations may apply to any conduct potentially constituting contempt, some of which occurred as early as March 2026.
+  span: Meanwhile, the Court is aware that a one-year statute of limitations may apply to any conduct potentially constituting contempt, some of which occurred as early as March 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.330.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u49
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: the Court will continue to move this case forward with the appropriate level of urgency
+  span: Therefore, the Court will continue to move this case forward with the appropriate level of urgency.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.330.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u50
+  outcome: verified
+  checked: '2026-12-15'
 sources:
 - title: Response to the Court's October 9 Request for Evidence and Memorandum Addressing Fed. R. Crim. P. 42 (ECF 285), U.S. v. Rabbitt, No. 1:25-cr-00693 (N.D. Ill.)
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.285.0.pdf
@@ -599,6 +698,21 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.314.0.pdf
   publisher: U.S. District Court, N.D. Ill. (via RECAP)
   date: '2026-11-13'
+  tier: 1
+- title: United States v. Rabbitt, Doc. 340, minute entry of Dec. 11, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.340.0.pdf
+  publisher: N.D. Ill. via RECAP
+  date: '2026-12-11'
+  tier: 1
+- title: United States v. Rabbitt, Doc. 339, Notice of Submission Pursuant to ECF No. 336, Dec. 10, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.339.0.pdf
+  publisher: N.D. Ill. via RECAP
+  date: '2026-12-10'
+  tier: 1
+- title: United States v. Rabbitt, Doc. 330, Memorandum Opinion and Order, Dec. 1, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.330.0.pdf
+  publisher: N.D. Ill. via RECAP
+  date: '2026-12-01'
   tier: 1
 updates:
 - date: '2026-10-30'
@@ -688,6 +802,33 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: us-v-rabbitt-broadview
+- date: '2026-12-11'
+  date_kind: order date
+  heading: Government says it emailed the court a metadata explanation; Perry asks that the materials be filed publicly
+  claims:
+  - u40
+  - u41
+  - u42
+  - u43
+  - u44
+  - u45
+  - u46
+  - u47
+  event_date_claim: u40
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: rabbitt-perry-inquiry
+- date: '2026-12-01'
+  date_kind: order date
+  heading: Perry's privilege opinion says a one-year limitations period may apply to potential contempt conduct
+  claims:
+  - u48
+  - u49
+  - u50
+  event_date_claim: u48
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: rabbitt-perry-inquiry
 coverage:
 - url: https://theramm.substack.com/p/meet-kat-abughazaleh-she-ran-on-a
   title: "Meet Kat Abughazaleh: She ran on a similar Platform to El-Sayed, but in Illinois, Outside Money and a Federal Case Shaped Her Race."
@@ -741,3 +882,11 @@ A minute entry dated December 2, 2026 (order date) records that the hearing was 
 ## Update (2026-11-13, filing date): Associate Attorney General certifies he gave the Attorney General no evidence a special prosecutor could not consider
 
 On November 13, 2026 (filing date) the Associate Attorney General filed a one-page certification. It states that his office has not provided the Attorney General, the Acting Deputy Attorney General or the Solicitor General "with any evidence during the pendency of this case that a special prosecutor would not be able to consider". It is the government's own statement, and the court has not ruled on it in the record read.
+
+## Update (2026-12-11, order date): Government says it emailed the court a metadata explanation; Perry asks that the materials be filed publicly
+
+On December 10, 2026 (filing date), Associate Attorney General Stanley E. Woodward, Jr. signed a notice (ECF 339) stating that the United States "has submitted via email a written explanation" of why the metadata shows the grand jury transcript email to U.S. Attorney Andrew Boutros as unread. A minute entry of December 11, 2026 (order date, ECF 340) states that the court "acknowledges receipt of a submission from the Government regarding the metadata." The entry states: "No such criteria appear to be present here, and therefore the Government is asked to file those materials publicly." It adds that if the Government believes a sealing justification exists for some portion, "it should consult Local Rule 26.2." The entry records no finding on the email or on Boutros's testimony.
+
+## Update (2026-12-01, order date): Perry's privilege opinion says a one-year limitations period may apply to potential contempt conduct
+
+In the same footnote that mentions a special prosecutor, Judge Perry's opinion of December 1, 2026 (order date) states that "the Court is aware that a one-year statute of limitations may apply to any conduct potentially constituting contempt, some of which occurred as early as March 2026." The opinion states that "the Court will continue to move this case forward with the appropriate level of urgency."
