@@ -111,4 +111,4 @@ This entry records the letter. It does not record any reply from the Inspector G
 ## Related entries
 
 - [[2025-11-14--propublica-reveals-noem-dhs-220-million-strategy-group-corruption]]
-- [[2026-03-04--noem-220-million-dhs-ad-campaign-senate-scrutiny]]
+- [[2026-03-03--noem-220-million-dhs-ad-campaign-senate-scrutiny]]

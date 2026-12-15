@@ -272,4 +272,4 @@ ProPublica quoted Charles Tiefer, a contracting expert, saying: "It's corrupt, i
 - [[2025-02-13--dhs-signs-two-stronger-borders-advertising-idvs-urgency-justification-posted-later]] (the contract records)
 - [[2025-02-17--dhs-launches-stronger-border-stronger-america-campaign]]
 - [[2025-11-19--sen-welch-asks-dhs-inspector-general-to-review-dhs-advertising-contracts]]
-- [[2026-03-04--noem-220-million-dhs-ad-campaign-senate-scrutiny]]
+- [[2026-03-03--noem-220-million-dhs-ad-campaign-senate-scrutiny]]
