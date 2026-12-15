@@ -46,7 +46,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c2
   type: quote
   value: secured a two-count indictment charging former FBI Director James B. Comey, Jr. with making false statements to Congress and obstructing a congressional proceeding
@@ -55,7 +55,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c3
   type: quote
   value: The charges stem from testimony Mr. Comey gave during a Senate Judiciary Committee hearing in 2020.
@@ -64,7 +64,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c4
   type: quote
   value: Ms. Halligan was the only prosecutor who participated in the Government’s presentation to the grand jury, and only her signature appears on Mr. Comey’s indictment.
@@ -73,7 +73,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c5
   type: quote
   value: The grand jury was originally presented with a three-count indictment.
@@ -82,7 +82,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c6
   type: quote
   value: At some point, however, a second, two-count indictment was prepared (it is unclear by whom), which removed Count One of the original indictment.
@@ -91,7 +91,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c7
   type: quote
   value: the foreperson explained that the grand jury “did not agree on” the “very first count”
@@ -100,7 +100,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c8
   type: quote
   value: An indictment is merely an allegation
@@ -108,6 +108,8 @@ claims:
   url: https://www.justice.gov/opa/pr/attorney-general-bondi-director-patel-statements-regarding-indictment-former-fbi-director
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c9
   type: attribution
   value: Today, a federal grand jury has charged former FBI Director James Comey with serious crimes related to the disclosure of sensitive information
@@ -115,6 +117,8 @@ claims:
   url: https://www.justice.gov/opa/pr/attorney-general-bondi-director-patel-statements-regarding-indictment-former-fbi-director
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c10
   type: quote
   value: No one is above the law
@@ -122,6 +126,8 @@ claims:
   url: https://www.justice.gov/opa/pr/attorney-general-bondi-director-patel-statements-regarding-indictment-former-fbi-director
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 event_date_claim: c1
 revised: 2026-12-15; the duplicate entry 2025-09-25--comey-indictment-disclosure-obstruction was merged in. Its Department of Justice announcement is kept, bound to the release. Its statements that Comey shared memos with a Columbia law professor who leaked them in 2017, and that the charges were the first against a former FBI Director, rest on no source and are not carried over.
 ---

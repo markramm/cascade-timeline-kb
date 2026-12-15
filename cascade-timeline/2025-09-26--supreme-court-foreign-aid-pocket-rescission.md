@@ -6,7 +6,7 @@ date: '2025-09-26'
 title: Supreme Court Grants Stay Letting the Government Withhold $4 Billion in Foreign Aid Subject to the Rescission Message; Kagan Dissents
 importance: 9
 status: reported
-verification: captured
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -15,6 +15,8 @@ claims:
   url: https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25a269.html
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c2
   type: date
   value: August 28
@@ -22,6 +24,8 @@ claims:
   url: https://www.supremecourt.gov/opinions/24pdf/25a269_bp7c.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c3
   type: figure
   value: $4 billion
@@ -30,6 +34,8 @@ claims:
   url: https://www.supremecourt.gov/opinions/24pdf/25a269_bp7c.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c4
   type: figure
   value: roughly $10.5 billion
@@ -38,6 +44,8 @@ claims:
   url: https://www.supremecourt.gov/opinions/24pdf/25a269_bp7c.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c5
   type: quote
   value: The application for stay presented to THE CHIEF JUSTICE and by him referred to the Court is granted
@@ -45,6 +53,8 @@ claims:
   url: https://www.supremecourt.gov/opinions/24pdf/25a269_bp7c.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c6
   type: quote
   value: This order should not be read as a final determination on the merits
@@ -52,6 +62,8 @@ claims:
   url: https://www.supremecourt.gov/opinions/24pdf/25a269_bp7c.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c7
   type: attribution
   value: JUSTICE KAGAN, with whom JUSTICE SOTOMAYOR and JUSTICE JACKSON join, dissenting from the grant of the application for stay
@@ -59,6 +71,8 @@ claims:
   url: https://www.supremecourt.gov/opinions/24pdf/25a269_bp7c.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c8
   type: quote
   value: with scant briefing, no oral argument, and no opportunity to deliberate in conference
@@ -66,6 +80,8 @@ claims:
   url: https://www.supremecourt.gov/opinions/24pdf/25a269_bp7c.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 tags:
 - constitutional-crisis
 - supreme-court

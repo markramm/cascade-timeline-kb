@@ -42,6 +42,8 @@ claims:
   url: https://www.npr.org/2025/12/04/nx-s1-5634017/grand-jury-rejects-new-mortgage-fraud-indictment-against-new-york-attorney-general-letitia-james
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c2
   type: quote
   value: But grand jurors rejected prosecutors' request to bring charges
@@ -49,6 +51,8 @@ claims:
   url: https://www.npr.org/2025/12/04/nx-s1-5634017/grand-jury-rejects-new-mortgage-fraud-indictment-against-new-york-attorney-general-letitia-james
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c3
   type: quote
   value: Prosecutors are expected to try again for an indictment
@@ -56,6 +60,8 @@ claims:
   url: https://www.npr.org/2025/12/04/nx-s1-5634017/grand-jury-rejects-new-mortgage-fraud-indictment-against-new-york-attorney-general-letitia-james
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c4
   type: quote
   value: It is time for this unchecked weaponization of our justice system to stop
@@ -63,6 +69,8 @@ claims:
   url: https://www.npr.org/2025/12/04/nx-s1-5634017/grand-jury-rejects-new-mortgage-fraud-indictment-against-new-york-attorney-general-letitia-james
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c5
   type: quote
   value: This should be the end of this case
@@ -70,6 +78,8 @@ claims:
   url: https://www.npr.org/2025/12/04/nx-s1-5634017/grand-jury-rejects-new-mortgage-fraud-indictment-against-new-york-attorney-general-letitia-james
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c6
   type: quote
   value: The new case was presented to a grand jury in Norfolk, Virginia, by different prosecutors
@@ -77,6 +87,8 @@ claims:
   url: https://www.nbcnews.com/politics/justice-department/grand-jury-declines-indict-ny-attorney-general-letitia-james-less-two-rcna247310
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c7
   type: quote
   value: does not bar prosecutors from attempting to do so again in the future
@@ -84,9 +96,11 @@ claims:
   url: https://www.nbcnews.com/politics/justice-department/grand-jury-declines-indict-ny-attorney-general-letitia-james-less-two-rcna247310
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 event_date_claim: c1
 date_is_publication_date: true
-verification: captured
+verification: source-verified
 revised: '2026-12-15; body rebuilt from the Associated Press report (carried by NPR) and NBC News. The earlier body is not carried over: its grand-jury statistic, mortgage-saving figure, Siebert characterization, bar-association and attorneys-general statements, and Dec. 11 second-grand-jury sentence were not read at a source. Grand-jury proceedings are sealed, so the refusal rests on unnamed sources; no court or Department of Justice document records it. Needs-source: a docket entry or an official statement.'
 ---
 
