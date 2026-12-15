@@ -1,63 +1,213 @@
 ---
 type: timeline_event
 id: 2026-02-24--hegseth-threatens-anthropic-blacklist-military-ai-access
-date: 2026-02-24
-title: 'Hegseth Threatens Anthropic with Defense Production Act Over Military AI Access'
+date: '2026-02-24'
+date_kind: meeting date (as recited in the court order; Axios reported it the same day)
+title: Hegseth Meets Anthropic's CEO and Sets a February 27 Deadline for "All Lawful Uses"
 importance: 9
 status: confirmed
+event_date_claim: c0
+anthropic_review: required
+anthropic_review_note: Facts here come from the court order, the court record and a press page read at source. This entry concerns Anthropic, the maker of Claude, so Mark reads it before it publishes. No characterization beyond what the cited documents say.
+verification: source-verified
+claims:
+- id: c0
+  type: date
+  value: February 24
+  span: On February 24, representatives of Anthropic, including Amodei and
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c1
+  type: quote
+  value: met with representatives of DoW, including Secretary Hegseth
+  span: met with representatives of DoW, including Secretary Hegseth.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c2
+  type: quote
+  value: description of the meeting is undisputed
+  span: description of the meeting is undisputed.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c3
+  type: date
+  value: 5:00 p.m. on February 27
+  span: Secretary Hegseth told Anthropic’s representatives that if Anthropic did not agree to “all lawful uses” of its products by 5:00 p.m. on February 27,
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c4
+  type: quote
+  value: DoW would immediately designate Anthropic a supply chain risk
+  span: DoW would immediately designate Anthropic a supply chain risk and would prevent Anthropic from partnering with DoW, anyone affiliated with DoW, or any other agency.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c5
+  type: quote
+  value: would prevent Anthropic from partnering with DoW, anyone affiliated with DoW, or any other agency.
+  span: DoW would immediately designate Anthropic a supply chain risk and would prevent Anthropic from partnering with DoW, anyone affiliated with DoW, or any other agency.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c6
+  type: quote
+  value: might invoke the Defense Production Act
+  span: Alternatively, Secretary Hegseth warned that DoW might invoke the Defense Production Act to designate Anthropic as essential to national security and thus compel Anthropic to provide its services without the restrictions.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c7
+  type: date
+  value: August 27, 2026
+  span: Having entered summary judgment on all claims on August 27, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.252.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c8
+  type: quote
+  value: Defense Production Act
+  span: Alternatively, Secretary Hegseth warned that DoW might invoke the Defense Production Act to designate Anthropic as essential to national security and thus compel Anthropic to provide its services without the restrictions.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c9
+  type: quote
+  value: exquisite capabilities
+  span: Secretary Hegseth stated that Claude had “exquisite capabilities,” and Anthropic’s concerns were “understandable,”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c10
+  type: quote
+  value: Secretary Hegseth did not say anything about Anthropic’s AI models being unsafe, insecure, or subject to compromise.
+  span: Secretary Hegseth did not say anything about Anthropic’s AI models being unsafe, insecure, or subject to compromise.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c11
+  type: quote
+  value: mass surveillance of Americans and lethal autonomous warfare
+  span: The parties discussed Anthropic’s ongoing concerns regarding the possible use of Claude in mass surveillance of Americans and lethal autonomous warfare.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c12
+  type: quote
+  value: any DoW contract through which AI services are procured
+  span: where Secretary Hegseth instructed that the “any lawful use” provision must be incorporated into “any DoW contract through which AI services are procured.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c13
+  type: quote
+  value: any lawful use
+  span: where Secretary Hegseth instructed that the “any lawful use” provision must be incorporated into “any DoW contract through which AI services are procured.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c14
+  type: date
+  value: January 9
+  span: On January 9, Defendant Secretary of War Pete Hegseth issued a Memorandum
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c15
+  type: quote
+  value: Hegseth told Amodei in a tense meeting on Tuesday that the Pentagon will either cut ties and declare Anthropic a "supply chain risk," or invoke the Defense Production Act
+  span: Hegseth told Amodei in a tense meeting on Tuesday that the Pentagon will either cut ties and declare Anthropic a "supply chain risk," or invoke the Defense Production Act to force the company to tailor its model to the military's needs.
+  url: https://www.axios.com/2026/02/24/anthropic-pentagon-claude-hegseth-dario
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c16
+  type: quote
+  value: Hegseth told Amodei he won't let any company dictate the terms under which the Pentagon makes operational decisions
+  span: Hegseth told Amodei he won't let any company dictate the terms under which the Pentagon makes operational decisions, or object to individual use cases.
+  url: https://www.axios.com/2026/02/24/anthropic-pentagon-claude-hegseth-dario
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 actors:
 - Pete Hegseth
 - Dario Amodei
 - Anthropic
 - U.S. Department of Defense
 sources:
-- url: 'https://www.axios.com/2026/02/24/hegseth-anthropic-defense-production-act-threat'
-  title: 'Hegseth Gives Anthropic Deadline to Grant Pentagon Unrestricted AI Access'
-  date: '2026-02-24'
-  outlet: Axios
-  tier: 2
-- url: 'https://www.npr.org/2026/02/24/hegseth-anthropic-military-ai-threat'
-  title: 'Pentagon Threatens Anthropic Over AI Safety Restrictions on Military Use'
-  date: '2026-02-24'
-  outlet: NPR
+- title: Order on Cross-Motions for Summary Judgment, Anthropic PBC v. U.S. Department of War, No. 3:26-cv-01996-RFL (N.D. Cal.), Dkt. 250 (filed Aug. 27, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  publisher: N.D. Cal. via CourtListener RECAP
+  date: '2026-08-27'
   tier: 1
-- url: 'https://krdo.com/cnn-news/2026/02/26/hegseth-anthropic-ai-safety-military-standoff/'
-  title: 'Anthropic Drops Key Safety Commitments Under Pentagon Pressure'
-  date: '2026-02-26'
-  outlet: KRDO/CNN
-  tier: 1
-- url: 'https://www.democracynow.org/2026/2/26/anthropic_pentagon_ai_safety'
-  title: 'Anthropic AI Safety Confrontation with Pentagon Reaches Breaking Point'
-  date: '2026-02-26'
-  outlet: Democracy Now
-  tier: 2
-- url: 'https://www.bloomberg.com/news/articles/2026-02-26/anthropic-rejects-pentagon-compromise-drops-safety-commitments'
-  title: 'Anthropic Rejects Pentagon Compromise While Dropping Core Safety Pledges'
-  date: '2026-02-26'
-  outlet: Bloomberg
+- title: 'Exclusive: Hegseth gives Anthropic until Friday to back down on AI safeguards'
+  url: https://www.axios.com/2026/02/24/anthropic-pentagon-claude-hegseth-dario
+  publisher: Axios
+  date: '2026-02-24'
   tier: 2
 tags:
 - ai-safety
 - military-ai
 - defense-production-act
-- corporate-coercion
-- autonomous-weapons
-- tech-regulation
+- supply-chain-risk
+- oversight-2027
 capture_lanes:
 - Military-Industrial Capture
 - Digital and Tech Capture
 - Democratic Backsliding
 coverage:
-  - url: https://theramm.substack.com/p/the-pentagon-banned-claude-as-a-national
-    title: "The Pentagon Banned Claude as a National Security Threat. Then It Used Claude to Bomb Iran."
-  - url: "https://theramm.substack.com/p/the-hammer-and-the-guardrail"
-    title: "The Hammer and the Guardrail"
-    date: '2026-02-27'
-    publication: theramm
-    note: "Full analysis of the DPA ultimatum: 76-year history, Youngstown precedent, first-ever use to compel removal of safety commitments; Amodei's refusal"
+- url: https://theramm.substack.com/p/the-pentagon-banned-claude-as-a-national
+  title: The Pentagon Banned Claude as a National Security Threat. Then It Used Claude to Bomb Iran.
+- url: https://theramm.substack.com/p/the-hammer-and-the-guardrail
+  title: The Hammer and the Guardrail
+  date: '2026-02-27'
+  publication: theramm
+  note: 'Full analysis of the DPA ultimatum: 76-year history, Youngstown precedent, first-ever use to compel removal of safety commitments; Amodei''s refusal'
 ---
-Defense Secretary Pete Hegseth issued an ultimatum to Anthropic CEO Dario Amodei on February 24, 2026, setting a deadline of February 27 for the company to grant the Pentagon unrestricted access to its Claude AI models "for all legal purposes" or face being declared a "supply chain risk" and losing approximately $200 million in Pentagon contracts. Hegseth threatened to invoke the Defense Production Act—a Korean War-era emergency authority designed to ensure industrial mobilization during wartime—to compel Anthropic's compliance if the company refused to capitulate.
 
-Anthropic had objected to specific military applications of its AI technology, particularly uses involving domestic mass surveillance and autonomous weapons systems. The company's Responsible Scaling Policy had included commitments to halt the training of models deemed potentially unsafe—guardrails that reflected the AI safety principles on which Anthropic had been founded. Under the pressure of Hegseth's ultimatum, by February 26 Anthropic had dropped core clauses from the Responsible Scaling Policy, including the commitment to halt training of unsafe models. Yet in a paradoxical move, the company simultaneously rejected the Pentagon's latest compromise offer, creating an uncertain standoff.
+On February 24, 2026, representatives of Anthropic, including its CEO, Dario Amodei, met with representatives of the Department of War, including Secretary Pete Hegseth. The court that later decided Anthropic's lawsuit recites the meeting in its opinion of August 27, 2026. The court wrote that the description of the meeting given in a declaration by Anthropic's head of policy "is undisputed."
 
-The confrontation represented a landmark case of executive branch coercion being used to strip a private company of voluntary safety commitments. The Defense Production Act had never been invoked to compel a technology company to remove ethical guardrails from its products. The precedent being set extended far beyond Anthropic: if the government could use contracting leverage and emergency authorities to force AI companies to abandon safety restrictions, the entire framework of voluntary AI safety commitments—already considered insufficient by many experts—would become meaningless. The case crystallized a fundamental tension between national security demands for unrestricted access to powerful AI tools and the emerging consensus that some applications of artificial intelligence require safeguards against catastrophic misuse.
+According to the opinion, the parties discussed Anthropic's concerns about the possible use of Claude in "mass surveillance of Americans and lethal autonomous warfare". The opinion says Hegseth stated that Claude had "exquisite capabilities" and that Anthropic's concerns were "understandable". The opinion says Hegseth "did not say anything about Anthropic’s AI models being unsafe, insecure, or subject to compromise."
+
+The opinion says Hegseth told Anthropic's representatives, at the end of the meeting, that if Anthropic did not agree to "all lawful uses" of its products by 5:00 p.m. on February 27, the department would immediately designate Anthropic a supply chain risk. The opinion says the department "would prevent Anthropic from partnering with DoW, anyone affiliated with DoW, or any other agency." The opinion says Hegseth also warned that the department "might invoke the Defense Production Act" to compel Anthropic to provide its services without the restrictions.
+
+The opinion places the dispute after a Hegseth memorandum of January 9, 2026 instructing that the "any lawful use" provision must be incorporated into "any DoW contract through which AI services are procured". The memorandum itself was not read for this entry; the words are the court's quotation of it.
+
+Axios reported on February 24 that Hegseth told Amodei in a meeting on Tuesday that the Pentagon will either cut ties and declare Anthropic a "supply chain risk," or invoke the Defense Production Act. Axios also reported that Hegseth told Amodei he won't let any company dictate the terms under which the Pentagon makes operational decisions.
+
+What followed is in [[2026-02-26--anthropic-rejects-pentagon-ultimatum-red-lines]], [[2026-02-27--trump-blacklists-anthropic-supply-chain-risk-designation]] and [[2026-08-27--judge-lin-rules-pentagon-anthropic-supply-chain-risk-designation-unlawful-retaliation]].

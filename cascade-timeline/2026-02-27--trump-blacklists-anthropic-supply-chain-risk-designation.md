@@ -2,55 +2,146 @@
 type: timeline_event
 id: 2026-02-27--trump-blacklists-anthropic-supply-chain-risk-designation
 date: '2026-02-27'
-title: Trump Blacklists Anthropic, Designates AI Company a Supply Chain Risk to National Security
+date_kind: post date (Truth Social post at 3:47 p.m.; the Hegseth X post followed a little over an hour later)
+title: Trump Orders Federal Agencies to Stop Using Anthropic; Hegseth Posts That He Is Directing a Supply-Chain-Risk Designation
 importance: 10
 status: confirmed
+event_date_claim: c0
+anthropic_review: required
+anthropic_review_note: Facts here come from the court order, the court record and a press page read at source. This entry concerns Anthropic, the maker of Claude, so Mark reads it before it publishes. No characterization beyond what the cited documents say.
+verification: source-verified
+claims:
+- id: c0
+  type: date
+  value: 3:47 p.m. on February 27, 2026
+  span: 'At 3:47 p.m. on February 27, 2026, President Donald Trump posted the following statement on the social media platform Truth Social:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c1
+  type: quote
+  value: I am directing EVERY Federal Agency in the United States Government to IMMEDIATELY CEASE all use of Anthropic’s technology.
+  span: Therefore, I am directing EVERY Federal Agency in the United States Government to IMMEDIATELY CEASE all use of Anthropic’s technology.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c2
+  type: quote
+  value: There will be a Six Month phase out period for Agencies like the Department of War who are using Anthropic’s products, at various levels.
+  span: There will be a Six Month phase out period for Agencies like the Department of War who are using Anthropic’s products, at various levels.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c3
+  type: quote
+  value: A little over an hour later, Secretary Hegseth posted on the social media platform X
+  span: 'A little over an hour later, Secretary Hegseth posted on the social media platform X:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c4
+  type: quote
+  value: the Department of War must have full, unrestricted access to Anthropic’s models for every LAWFUL purpose in defense of the Republic.
+  span: the Department of War must have full, unrestricted access to Anthropic’s models for every LAWFUL purpose in defense of the Republic.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c5
+  type: quote
+  value: to designate Anthropic a Supply-Chain Risk to National Security.
+  span: First, Anthropic has shown that it suffered a reputational injury when Secretary Hegseth “direct[ed] the Department of War to designate Anthropic a Supply-Chain Risk to National Security.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c6
+  type: quote
+  value: Effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity with Anthropic.
+  span: Effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity with Anthropic.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c7
+  type: quote
+  value: Anthropic will continue to provide the Department of War its services for a period of no more than six months to allow for a seamless transition to a better and more patriotic service.
+  span: Anthropic will continue to provide the Department of War its services for a period of no more than six months to allow for a seamless transition to a better and more patriotic service.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c8
+  type: quote
+  value: created an immediate, permanent, federal-government-wide bar on using any Anthropic technology (except during a six-month transition period)
+  span: Taken together, the Presidential Directive and the Hegseth Directive created an immediate, permanent, federal-government-wide bar on using any Anthropic technology (except during a six-month transition period), and also prohibited private companies who do business with the military from doing any business with Anthropic, even if unrelated to the military or national security.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c9
+  type: quote
+  value: prohibited private companies who do business with the military from doing any business with Anthropic, even if unrelated to the military or national security
+  span: Taken together, the Presidential Directive and the Hegseth Directive created an immediate, permanent, federal-government-wide bar on using any Anthropic technology (except during a six-month transition period), and also prohibited private companies who do business with the military from doing any business with Anthropic, even if unrelated to the military or national security.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c10
+  type: quote
+  value: VACATED and SET ASIDE
+  span: That order within the Hegseth Directive is hereby VACATED and SET ASIDE pursuant to 5 U.S.C. § 706(2).
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c11
+  type: date
+  value: August 27, 2026
+  span: Having entered summary judgment on all claims on August 27, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.252.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
 actors:
 - Donald Trump
 - Pete Hegseth
 - Dario Amodei
 - Anthropic
 - U.S. Department of Defense
+sources:
+- title: Order on Cross-Motions for Summary Judgment, Anthropic PBC v. U.S. Department of War, No. 3:26-cv-01996-RFL (N.D. Cal.), Dkt. 250 (filed Aug. 27, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  publisher: N.D. Cal. via CourtListener RECAP
+  date: '2026-08-27'
+  tier: 1
+- title: Order of Final Relief, Dkt. 251 (filed Aug. 27, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  publisher: N.D. Cal. via CourtListener RECAP
+  date: '2026-08-27'
+  tier: 1
 tags:
 - ai-safety
 - military-ai
-- corporate-coercion
 - supply-chain-risk
-- institutional-capture
-- tech-regulation
-- executive-overreach
-- democratic-backsliding
-sources:
-- url: https://www.cnbc.com/2026/02/27/trump-anthropic-ai-pentagon.html
-  title: Trump admin blacklists Anthropic as AI firm refuses Pentagon demands
-  outlet: CNBC
-  date: '2026-02-27'
-  tier: 1
-- url: https://abcnews.com/Politics/anthropic-latest-pentagon-contract-bar-ai-autonomous-weapons/story?id=130558898
-  title: Trump orders US government to cut ties with Anthropic; Hegseth declares supply chain risk
-  outlet: ABC News
-  date: '2026-02-27'
-  tier: 1
-- url: https://www.axios.com/2026/02/27/ai-trump-supply-chain-anthropic-pentagon-blacklist
-  title: What Trump labeling Anthropic AI a supply chain risk means
-  outlet: Axios
-  date: '2026-02-27'
-  tier: 2
-- url: https://www.npr.org/2026/02/27/nx-s1-5729118/trump-anthropic-pentagon-openai-ai-weapons-ban
-  title: OpenAI announces Pentagon deal after Trump bans Anthropic
-  outlet: NPR
-  date: '2026-02-27'
-  tier: 1
-- url: https://thehill.com/policy/technology/5763323-pentagon-stuns-silicon-valley-with-anthropic-ban/
-  title: Pentagon stuns Silicon Valley with Anthropic ban
-  outlet: The Hill
-  date: '2026-02-27'
-  tier: 2
-- url: https://techcrunch.com/2026/02/27/pentagon-moves-to-designate-anthropic-as-a-supply-chain-risk/
-  title: Pentagon moves to designate Anthropic as a supply-chain risk
-  outlet: TechCrunch
-  date: '2026-02-27'
-  tier: 2
+- executive-power
+- oversight-2027
 capture_lanes:
 - Digital and Tech Capture
 - Military-Industrial Capture
@@ -62,12 +153,13 @@ coverage:
 - url: https://theramm.transparencycascade.org/p/they-said-the-quiet-part-in-june
   title: They Said the Quiet Part in June
 ---
----
 
-On February 27, 2026, President Donald Trump issued a directive ordering all United States government agencies to "immediately cease" using technology from Anthropic, while Defense Secretary Pete Hegseth formally designated the AI company a "Supply-Chain Risk to National Security." The action terminated Anthropic's approximately $200 million Defense Department contract—a contract under which Claude had become the first frontier AI model approved for use on classified military networks—and imposed cascading consequences throughout the federal contractor ecosystem.
+At 3:47 p.m. on February 27, 2026, President Donald Trump posted a statement on Truth Social, which the court quotes in its Aug. 27, 2026 opinion. The post says: "I am directing EVERY Federal Agency in the United States Government to IMMEDIATELY CEASE all use of Anthropic’s technology." The post says: "There will be a Six Month phase out period for Agencies like the Department of War who are using Anthropic’s products, at various levels."
 
-The supply chain risk designation carries consequences that extend far beyond the direct government relationship. Any company seeking to do business with the U.S. military would be required to cut ties with Anthropic's technology. The designation is a classification instrument historically reserved for companies from adversarial foreign nations—Huawei of China being the paradigmatic example—and had never previously been applied to an American company for refusing to remove safety guardrails from its products. Legal experts at Lawfare and Just Security immediately questioned whether the designation would survive judicial scrutiny, noting that it appeared to be retaliatory rather than based on any genuine national security threat.
+A little over an hour later, Secretary of War Pete Hegseth posted on X, according to the opinion. The court quotes the post as saying: "the Department of War must have full, unrestricted access to Anthropic’s models for every LAWFUL purpose in defense of the Republic." The court describes Hegseth as having directed the Department of War "to designate Anthropic a Supply-Chain Risk to National Security." The court quotes the post as saying: "Effective immediately, no contractor, supplier, or partner that does business with the United States military may conduct any commercial activity with Anthropic." The court quotes the post as saying: "Anthropic will continue to provide the Department of War its services for a period of no more than six months to allow for a seamless transition to a better and more patriotic service."
 
-Anthropic responded with a statement promising to challenge the designation in court. "We believe this designation would both be legally unsound and set a dangerous precedent for any American company that negotiates with the government," the company said. CEO Dario Amodei told CBS News that Anthropic had not yet formally received documentation of the designation but said "when we receive some kind of formal action, we will look at it, we will understand it and we will challenge it in court," calling the action "retaliatory and punitive."
+The court's opinion says the Presidential Directive and the Hegseth Directive together "created an immediate, permanent, federal-government-wide bar on using any Anthropic technology (except during a six-month transition period)." The opinion says the posts also "prohibited private companies who do business with the military from doing any business with Anthropic, even if unrelated to the military or national security."
 
-The action represented an unprecedented use of national security contracting power as an instrument of corporate coercion, weaponizing a tool designed to protect American industry from foreign adversaries against a domestic company that had refused to remove AI safety restrictions. The designation established that the Trump administration was willing to treat American technology companies as national security threats if they maintained ethical standards that conflicted with Pentagon preferences—a precedent with profound implications for the future of voluntary AI safety commitments across the entire industry.
+The Hegseth post itself was not fetched for this entry; the words above are the court's quotation of it. In its final-relief order, the court declared the commercial-activity portion of the Hegseth Directive arbitrary and capricious, and ordered it "VACATED and SET ASIDE".
+
+The written designation is recorded in [[2026-03-04--anthropic-dod-supply-chain-risk-designation-formal-notification]]. The ultimatum that preceded the posts: [[2026-02-24--hegseth-threatens-anthropic-blacklist-military-ai-access]]. The court ruling: [[2026-08-27--judge-lin-rules-pentagon-anthropic-supply-chain-risk-designation-unlawful-retaliation]].

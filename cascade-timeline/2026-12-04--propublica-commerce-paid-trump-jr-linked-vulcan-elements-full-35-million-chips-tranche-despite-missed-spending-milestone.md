@@ -146,8 +146,8 @@ sources:
   url: https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment
   tier: 1
 related_events:
-- '[[2025-11-01--vulcan-elements-620m-pentagon-loan-trump-jr]]'
-- '[[2026-11-26--pentagon-weighs-15-billion-loan-to-hadrian-startup-backed-by-trump-jr-1789-capital-propublica]]'
+- '[[2025-11-21--osc-announces-700m-conditional-loan-commitment-620m-vulcan-elements-80m-reelement-trump-jr-1789-capital]]'
+- '[[2026-11-24--pentagon-weighs-15-billion-loan-to-hadrian-startup-backed-by-trump-jr-1789-capital-propublica]]'
 verification: source-verified
 ---
 

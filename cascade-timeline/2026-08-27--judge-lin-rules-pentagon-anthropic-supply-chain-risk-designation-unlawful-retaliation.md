@@ -2,60 +2,197 @@
 type: timeline_event
 id: 2026-08-27--judge-lin-rules-pentagon-anthropic-supply-chain-risk-designation-unlawful-retaliation
 date: '2026-08-27'
-title: "Judge Lin Rules the Pentagon's Anthropic 'Supply Chain Risk' Designation Unlawful Retaliation Under the First Amendment"
+date_kind: date of the orders and judgment (docket entries 250, 251 and 252); the notice of appeal is a later filing on October 26
+title: Judge Lin Declares the Pentagon's Anthropic Designation Unlawful Retaliation and Vacates It; Government Appeals
 importance: 9
 status: confirmed
+event_date_claim: c0
+anthropic_review: required
+anthropic_review_note: Facts here come from the court order, the court record and a press page read at source. This entry concerns Anthropic, the maker of Claude, so Mark reads it before it publishes. No characterization beyond what the cited documents say.
+verification: source-verified
+claims:
+- id: c0
+  type: date
+  value: August 27, 2026
+  span: Having entered summary judgment on all claims on August 27, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.252.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c1
+  type: quote
+  value: Having entered summary judgment on all claims
+  span: Having entered summary judgment on all claims on August 27, 2026, the Court hereby ENTERS judgment.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.252.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c2
+  type: quote
+  value: the Challenged Actions violate the First Amendment because they are unlawful retaliation against Anthropic for constitutionally protected expressive activities.
+  span: It is DECLARED that the Challenged Actions violate the First Amendment because they are unlawful retaliation against Anthropic for constitutionally protected expressive activities.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c3
+  type: quote
+  value: the Challenged Actions violate the Due Process Clause of the Fifth Amendment
+  span: It is DECLARED that the Challenged Actions violate the Due Process Clause of the Fifth Amendment because they deprive Anthropic of constitutionally protected liberty interests without sufficient pre-deprivation notice or opportunity to be heard.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c4
+  type: quote
+  value: The Supply Chain Designation is hereby VACATED, SET ASIDE, and REMANDED
+  span: The Supply Chain Designation is hereby VACATED, SET ASIDE, and REMANDED pursuant to 5 U.S.C. § 706(2).
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c5
+  type: quote
+  value: VACATED and SET ASIDE
+  span: That order within the Hegseth Directive is hereby VACATED and SET ASIDE pursuant to 5 U.S.C. § 706(2).
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c6
+  type: quote
+  value: permanently ENJOINED from implementing, enforcing, or giving effect to the Challenged Actions
+  span: are permanently ENJOINED from implementing, enforcing, or giving effect to the Challenged Actions.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c7
+  type: quote
+  value: As to the ultra vires challenge (Count III), Defendants’ motion is GRANTED and Anthropic’s motion is DENIED with respect to all Defendants.
+  span: As to the ultra vires challenge (Count III), Defendants’ motion is GRANTED and Anthropic’s motion is DENIED with respect to all Defendants.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c8
+  type: quote
+  value: Anthropic’s motion is DENIED and Defendants’ motion is GRANTED with respect to HHS, Commerce, VA, SEC, NASA, and their respective agency heads
+  span: Anthropic’s motion is DENIED and Defendants’ motion is GRANTED with respect to HHS, Commerce, VA, SEC, NASA, and their respective agency heads, and the Non-Participating Defendants.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c9
+  type: quote
+  value: this Order does not require the Department of War to use Anthropic’s products or services
+  span: For example, this Order does not require the Department of War to use Anthropic’s products or services and does not prevent the Department of War from transitioning to other artificial intelligence providers, so long as those actions are consistent with applicable regulations, statutes, and constitutional provisions.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c10
+  type: quote
+  value: Defendants hereby appeal to the United States Court of Appeals for the Ninth Circuit
+  span: Please take notice that Defendants hereby appeal to the United States Court of Appeals for the Ninth Circuit from this Court’s Order on Cross-Motions for Summary Judgment (ECF No. 250), Order of Final Relief (ECF No. 251), and Final Judgment (ECF No. 252).
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.253.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c11
+  type: date
+  value: October 26, 2026
+  span: 'Dated: October 26, 2026 Page 2 of 2'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.253.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c12
+  type: figure
+  value: 3:26-cv-01996-RFL
+  span: Case 3:26-cv-01996-RFL Document 250 Filed 08/27/26 Page 1 of 59
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c13
+  type: quote
+  value: Federal Programs Branch Civil Division U.S. Department of Justice
+  span: Federal Programs Branch Civil Division U.S. Department of Justice
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.253.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c14
+  type: quote
+  value: Document 253 Filed 10/26/26
+  span: Document 253 Filed 10/26/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.253.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
 lane: ai-governance
 tags:
-  - ai-governance
-  - procurement-retaliation
-  - first-amendment
-  - surveillance-infrastructure
-  - anthropic
-  - department-of-defense
+- ai-governance
+- procurement-retaliation
+- first-amendment
+- anthropic
+- department-of-defense
+- oversight-2027
 actors:
-  - Rita Lin
-  - Anthropic
-  - U.S. Department of Defense
-  - Pete Hegseth
+- Rita Lin
+- Anthropic
+- U.S. Department of Defense
+- Pete Hegseth
 sources:
-  - title: "Judge rules the Pentagon's supply chain risk label for Anthropic unlawful"
-    url: https://www.cnn.com/2026/08/27/tech/anthropic-pentagon-supply-chain-risk-unlawful-hnk
-    publisher: CNN Business
-    date: '2026-08-27'
-    tier: 1
-  - title: "Judge says the Pentagon can't designate AI company Anthropic a 'supply chain risk'"
-    url: https://www.npr.org/2026/08/28/nx-s1-5947951/judge-says-the-pentagon-cant-designate-ai-company-anthropic-a-supply-chain-risk
-    publisher: NPR
-    date: '2026-08-28'
-    tier: 1
-  - title: "Judge rules Anthropic supply chain risk designation was 'illegal and baseless'"
-    url: https://www.nextgov.com/artificial-intelligence/2026/08/judge-rules-anthropic-supply-chain-risk-designation-was-illegal-and-baseless/415698/
-    publisher: Nextgov/FCW
-    date: '2026-08-28'
-    tier: 1
-  - title: "Anthropic gets its first court win over the Pentagon's supply-chain risk label"
-    url: https://techcrunch.com/2026/08/28/anthropic-gets-its-first-court-win-over-the-pentagons-supply-chain-risk-label/
-    publisher: TechCrunch
-    date: '2026-08-28'
-    tier: 2
+- title: Order on Cross-Motions for Summary Judgment, Anthropic PBC v. U.S. Department of War, No. 3:26-cv-01996-RFL (N.D. Cal.), Dkt. 250 (filed Aug. 27, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.250.0_1.pdf
+  publisher: N.D. Cal. via CourtListener RECAP
+  date: '2026-08-27'
+  tier: 1
+- title: Order of Final Relief, Dkt. 251 (filed Aug. 27, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0_2.pdf
+  publisher: N.D. Cal. via CourtListener RECAP
+  date: '2026-08-27'
+  tier: 1
+- title: Judgment, Dkt. 252 (filed Aug. 27, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.252.0.pdf
+  publisher: N.D. Cal. via CourtListener RECAP
+  date: '2026-08-27'
+  tier: 1
+- title: Notice of Appeal, Dkt. 253 (filed Oct. 26, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.253.0.pdf
+  publisher: N.D. Cal. via CourtListener RECAP
+  date: '2026-10-26'
+  tier: 1
 related_events:
-  - 2026-02-27--trump-blacklists-anthropic-supply-chain-risk-designation
-  - 2026-03-09--anthropic-files-dual-lawsuits-pentagon-supply-chain-designation
-  - 2026-03-16--cdt-reveals-pentagon-wanted-anthropic-bulk-data
-  - 2026-03-23--warren-calls-anthropic-blacklist-retaliation
+- 2026-02-27--trump-blacklists-anthropic-supply-chain-risk-designation
+- 2026-03-09--anthropic-files-dual-lawsuits-pentagon-supply-chain-designation
+- 2026-03-16--cdt-reveals-pentagon-wanted-anthropic-bulk-data
+- 2026-03-23--warren-calls-anthropic-blacklist-retaliation
 ---
 
-**U.S. District Judge Rita Lin** (N.D. Cal.) ruled on **Thursday evening, August 27, 2026** that the Pentagon's designation of **Anthropic** as a **"supply chain risk"** was unlawful, and ordered the designation removed. The court found that Anthropic's products **did not constitute a meaningful threat to national security**, that the designation was therefore **"unlawful retaliation" in violation of the First Amendment**, that it was **arbitrary and capricious**, and that Anthropic was **denied due process** under the Fifth Amendment. Reporting quotes the judgment describing the measures imposed on Anthropic as **"illegal and baseless,"** and Lin as finding that the Pentagon's own public statements "indicated that the Trump administration's efforts to blacklist Anthropic had less to do with national security … than retaliation." Anthropic filed **two** complaints against DoD in March 2026 — California and the District of Columbia; **the D.C. suit remains ongoing.**
+On August 27, 2026, Judge Rita Lin of the Northern District of California entered orders and judgment in Anthropic PBC v. U.S. Department of War, No. 3:26-cv-01996-RFL. The judgment says: "Having entered summary judgment on all claims" on that date, the court enters judgment.
 
-This is the first judicial answer to the sequence the corpus has tracked since February: Hegseth's Defense Production Act ultimatum ([[2026-02-24--hegseth-threatens-anthropic-blacklist-military-ai-access]]), Anthropic's refusal ([[2026-02-26--anthropic-rejects-pentagon-ultimatum-red-lines]]), the blacklist ([[2026-02-27--trump-blacklists-anthropic-supply-chain-risk-designation]]), and the dual filings ([[2026-03-09--anthropic-files-dual-lawsuits-pentagon-supply-chain-designation]]). What makes the ruling load-bearing is *which* ground it rests on. A finding that the designation was merely arbitrary and capricious would be ordinary administrative law — an agency that reasoned badly can reason again. A finding of **First Amendment retaliation** is a holding about motive: that the instrument was aimed at the company for what it refused to say and do.
+In the order of final relief the court declared that "the Challenged Actions violate the First Amendment because they are unlawful retaliation against Anthropic for constitutionally protected expressive activities." The order also declared that the Challenged Actions violate the Due Process Clause of the Fifth Amendment. The order says: "The Supply Chain Designation is hereby VACATED, SET ASIDE, and REMANDED". The order says that the commercial-activity portion of the Hegseth Directive is "VACATED and SET ASIDE". The order says the defendants who are not named as non-participating are "permanently ENJOINED from implementing, enforcing, or giving effect to the Challenged Actions."
 
-That refusal is the thing the retaliation finding attaches to, and it was not about AI-safety abstractions. The CDT/Time disclosure ([[2026-03-16--cdt-reveals-pentagon-wanted-anthropic-bulk-data]]) reported that the Pentagon wanted help collecting and analyzing **unclassified commercial bulk data on Americans — geolocation and web-browsing** — and that Anthropic was willing to support FISA-authorized work, which carries judicial oversight, while declining the warrantless commercial-data layer. Senator Warren had already characterized the blacklist as retaliation for that position ([[2026-03-23--warren-calls-anthropic-blacklist-retaliation]]); a federal court has now reached the same characterization as a matter of law.
+The ruling did not go Anthropic's way on every count. The order says: "As to the ultra vires challenge (Count III), Defendants’ motion is GRANTED and Anthropic’s motion is DENIED with respect to all Defendants." On one of the Administrative Procedure Act counts the order says "Anthropic’s motion is DENIED and Defendants’ motion is GRANTED with respect to HHS, Commerce, VA, SEC, NASA, and their respective agency heads". The order says "this Order does not require the Department of War to use Anthropic’s products or services".
 
-**Primary-source update, 2026-09-20.** The opinions have since been read directly. The case is **_Anthropic PBC v. U.S. Department of War_, No. 3:26-cv-01996-RFL (N.D. Cal.), Judge Rita F. Lin** — caption, court and docket number independently confirmed via the CourtListener v4 search API. Two orders were filed 2026-08-27: **Dkt. 250**, a 59-page order on cross-motions for summary judgment, and **Dkt. 251**, a four-page order of final relief. The read confirms and corrects the press account in three ways:
+The government appealed. On October 26, 2026, counsel for the defendants filed a notice of appeal, docketed as ECF No. 253, stating that "Defendants hereby appeal to the United States Court of Appeals for the Ninth Circuit" from the summary-judgment order, the order of final relief and the final judgment. The notice is signed for the Federal Programs Branch of the Civil Division of the Department of Justice. A Ninth Circuit docket, any stay motion, and the status of the parallel D.C. Circuit matter were not read for this entry.
 
-1. **First Amendment retaliation is a HOLDING, not a press gloss** — Dkt. 251 ¶ 7 enters it as a declaratory judgment; ¶ 8 declares the Fifth Amendment due-process violation; ¶ 11 vacates the designation under 10 U.S.C. § 3252; ¶ 9 permanently enjoins.
-2. **It was not a clean sweep, and coverage missed this.** Anthropic **lost** Count III (separation of powers) outright, and lost its APA claim as to HHS, Commerce, VA, SEC and NASA. The injunction expressly does **not** require the Department to buy anything from Anthropic.
-3. **The CDT/Time bulk-commercial-data account is NOT in the opinion.** The words *bulk*, *commercially available data*, *geolocation*, *browsing*, *data broker*, *FISA* and *Fourth Amendment* do not appear across 59 pages. What the court found as undisputed fact is that Anthropic's usage policy "prohibited mass surveillance of Americans and lethal autonomous warfare" — a finding about the **category**, not about the data-broker mechanism. Anything in this corpus that treats the CDT reframe as a judicial finding is wrong; it is an advocacy op-ed's characterization and must be attributed to CDT by name.
-
-**The remaining caution.** Whether the government appealed the August 27 final judgment is **not established** — no notice of appeal was found, but that absence is unconfirmed. The parallel D.C. matter (reported as No. 26-1049) is sourced to law-firm client alerts rather than the docket. Before any of this is used in published work, pull the opinion — the distinction between "First Amendment retaliation" as a holding and as a press characterization is exactly the sort of thing that requires the primary document. **Date note:** CNN dates the ruling August 27; NPR, Nextgov and TechCrunch carry August 28 publication dates while describing a ruling issued "Thursday evening." August 28, 2026 was a Friday, so Thursday evening is August 27, and this entry is dated to the ruling rather than to its coverage. The case number and the specific remedy ordered are **not established** in the sources read.
+Earlier steps: the Hegseth ultimatum ([[2026-02-24--hegseth-threatens-anthropic-blacklist-military-ai-access]]), the posts that followed ([[2026-02-27--trump-blacklists-anthropic-supply-chain-risk-designation]]), the formal letter ([[2026-03-04--anthropic-dod-supply-chain-risk-designation-formal-notification]]) and the lawsuits ([[2026-03-09--anthropic-files-dual-lawsuits-pentagon-supply-chain-designation]]). A separate account of what the Pentagon wanted from Anthropic, from the Center for Democracy and Technology, is in [[2026-03-16--cdt-reveals-pentagon-wanted-anthropic-bulk-data]]; that account is not part of the court's opinion as read for this entry.
