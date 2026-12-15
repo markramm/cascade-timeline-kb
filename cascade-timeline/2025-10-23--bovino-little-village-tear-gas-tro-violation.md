@@ -1,21 +1,19 @@
 ---
 type: timeline_event
 id: 2025-10-23--bovino-little-village-tear-gas-tro-violation
-date: 2025-10-23
-title: Border Patrol Commander Bovino Throws Tear Gas at Chicago Protesters, Violating Court Order
+date: '2025-10-23'
+title: Bovino Throws Tear Gas Into a Little Village Crowd; Plaintiffs Allege He Violated Judge Ellis's Order
 importance: 10
 tags:
 - gregory-bovino
 - border-patrol
-- constitutional-violation
-- judicial-defiance
 - use-of-force
 - tear-gas
 - chicago
 - operation-midway-blitz
-- tro-violations
 - first-amendment
 - little-village
+- court-findings
 actors:
 - Gregory Bovino
 - Sara Ellis
@@ -24,83 +22,326 @@ actors:
 - Chicago Headline Club
 - First Amendment advocates
 sources:
-- title: Federal Judge Orders Border Patrol Chief Greg Bovino, Who Fired Tear Gas at Little Village Crowd, Into Court
-  url: https://news.wttw.com/2025/10/24/federal-judge-orders-border-patrol-chief-greg-bovino-who-fired-tear-gas-little-village
-  date: '2025-10-24'
+- url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  title: Chicago Headline Club v. Noem, No. 1:25-cv-12173 (N.D. Ill.), Opinion and Order, ECF 281
+  outlet: U.S. District Court, N.D. Ill., via RECAP
+  date: '2025-11-20'
   tier: 1
-  outlet: WTTW Chicago
-- title: Border Patrol Cmdr. Gregory Bovino accused of violating judge's order by throwing tear gas at crowd in Little Village Thursday
-  url: https://www.chicagotribune.com/2025/10/23/federal-immigration-agents-deploy-tear-gas-discount-mall-little-village/
-  date: '2025-10-23'
-  tier: 2
-  outlet: Chicago Tribune
-- title: Border Patrol chief Gregory Bovino accused of violating restraining order by throwing tear gas in Little Village
-  url: https://www.cbsnews.com/chicago/news/border-patrol-bovino-tear-gas-little-village-chicago/
-  date: '2025-10-23'
-  tier: 1
+- url: https://www.cbsnews.com/chicago/news/border-patrol-bovino-tear-gas-little-village-chicago/
+  title: Border Patrol chief Gregory Bovino accused of violating restraining order by throwing tear gas in Little Village
   outlet: CBS Chicago
-- title: Border Patrol Commander Gregory Bovino summoned to court after allegedly throwing tear gas at Chicago protesters
-  url: https://www.cnn.com/2025/10/28/us/chicago-protestors-tear-gas-gregory-bovino
-  date: '2025-10-28'
+  date: '2025-10-23'
   tier: 1
-  outlet: CNN
+- url: https://storage.courtlistener.com/recap/gov.uscourts.ca7.55142/gov.uscourts.ca7.55142.00704648081.0.pdf
+  title: In re Noem, 7th Cir. No. 25-2936, order granting mandamus
+  outlet: U.S. Court of Appeals for the Seventh Circuit, via RECAP
+  date: '2025-10-31'
+  tier: 1
+- url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.365.0.pdf
+  title: Chicago Headline Club v. Noem, 7th Cir., opinion vacating the preliminary injunction (ECF 365)
+  outlet: U.S. Court of Appeals for the Seventh Circuit, via RECAP
+  date: '2026-04-27'
+  tier: 1
 status: confirmed
 capture_lanes:
 - Judicial Capture
 - Intelligence Penetration
 - Media Capture and Control
 coverage:
-  - url: https://theramm.substack.com/p/renee-goods-last-words-im-not-mad
-    title: "Renee Good's Last Words: \"I'm Not Mad at You\""
-  - url: https://theramm.substack.com/p/noems-podium-one-of-ours-all-of-yours
-    title: "Noem's Podium \"One of Ours, All of Yours:\" The Ideology of Collective Punishment"
-  - url: https://theramm.substack.com/p/the-hammer-gregory-bovinos-12-month
-    title: "The Hammer: Gregory Bovino's 12-Month Escalation"
+- url: https://theramm.substack.com/p/renee-goods-last-words-im-not-mad
+  title: 'Renee Good''s Last Words: "I''m Not Mad at You"'
+- url: https://theramm.substack.com/p/noems-podium-one-of-ours-all-of-yours
+  title: Noem's Podium "One of Ours, All of Yours:" The Ideology of Collective Punishment
+- url: https://theramm.substack.com/p/the-hammer-gregory-bovinos-12-month
+  title: 'The Hammer: Gregory Bovino''s 12-Month Escalation'
+corrections:
+- date: '2026-12-15'
+  was: Title and body stated that Bovino violated a court order. The body said he 'admitted he had lied about the sequence of events' and 'admitted lying under oath', and said he was 'under federal court supervision for contempt'.
+  now: The title says plaintiffs allege a violation. The body attributes the lie admission to Judge Ellis's opinion in her words and states that no ruling of a violation, perjury or contempt is cited.
+  why: The plaintiffs' notice is an allegation. Ellis's opinion finds his testimony 'not credible' and says he 'admitted in his deposition that he lied multiple times'; it does not say 'under oath', and the sources read report no TRO-violation or contempt ruling.
+  applied_to_substack: false
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: October 23, 2025
+  span: October 23, 2025 The following day, Bovino and CBP agents returned to Little Village for immigration enforcement operations.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: quote
+  value: deployed tear gas around 10:01 a.m., admitting that he did not give a warning
+  span: Bovino deployed tear gas around 10:01 a.m., admitting that he did not give a warning.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: quote
+  value: was caught on video throwing at least one canister of tear gas
+  span: Bovino was caught on video throwing at least one canister of tear gas during a confrontation between federal agents and protesters in Chicago's Little Village neighborhood
+  url: https://www.cbsnews.com/chicago/news/border-patrol-bovino-tear-gas-little-village-chicago/
+  qualifier: ''
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: quote
+  value: Bovino rolled a second canister of tear gas at those fleeing
+  span: As people retreated, Bovino rolled a second canister of tear gas at those fleeing,
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: date
+  value: October 9, 2025
+  span: The Court orally set forth its ruling on October 9, 2025, Doc. 45, followed by a written order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: quote
+  value: filed a notice of alleged violation
+  span: filed a notice of alleged violation to U.S. District Court Judge Sara Ellis after Bovino was caught on video
+  url: https://www.cbsnews.com/chicago/news/border-patrol-bovino-tear-gas-little-village-chicago/
+  qualifier: ''
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: multiple paragraphs
+  span: The plaintiffs argue this violates "multiple paragraphs" of the court's Oct. 9 order
+  url: https://www.cbsnews.com/chicago/news/border-patrol-bovino-tear-gas-little-village-chicago/
+  qualifier: ''
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c8
+  type: quote
+  value: filed numerous notices of violations of the TRO
+  span: Plaintiffs also filed numerous notices of violations of the TRO
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c9
+  type: date
+  value: October 31, 2025
+  span: ORDER October 31, 2025 By the Court
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca7.55142/gov.uscourts.ca7.55142.00704648081.0.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c10
+  type: quote
+  value: she had seen videos that led her to question whether the TRO was being obeyed
+  span: The judge justified this order by stating that she had seen videos that led her to question whether the TRO was being obeyed.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca7.55142/gov.uscourts.ca7.55142.00704648081.0.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c11
+  type: date
+  value: Oct. 24, 2025
+  span: Homeland Security (@DHSgov), X (Oct. 24, 2025 8:39 a.m.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c12
+  type: quote
+  value: including one that struck Chief Greg Bovino in the head
+  span: began throwing rocks and other objects at agents, including one that struck Chief Greg Bovino in the head.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c13
+  type: quote
+  value: Bovino admitted that he was not hit with a rock until after he had deployed tear gas
+  span: On the first day, Bovino admitted that he was not hit with a rock until after he had deployed tear gas.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c14
+  type: date
+  value: November 4, 2025
+  span: But on November 4, 2025, the final session of his deposition, Bovino admitted that he was again “mistaken” and that no rock was thrown at him before he deployed the first tear gas canister.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c15
+  type: quote
+  value: no rock was thrown at him before he deployed the first tear gas canister
+  span: no rock was thrown at him before he deployed the first tear gas canister
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c16
+  type: quote
+  value: Presumably, the tear gas canister is what Bovino described as a rock being thrown at him
+  span: Presumably, the tear gas canister is what Bovino described as a rock being thrown at him.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c17
+  type: quote
+  value: Bovino admitted in his deposition that he lied multiple times about the events that occurred in Little Village
+  span: Bovino admitted in his deposition that he lied multiple times about the events that occurred in Little Village that prompted him to throw tear gas at protesters.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c18
+  type: quote
+  value: the Court specifically finds his testimony not credible
+  span: Turning to Bovino, the Court specifically finds his testimony not credible.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c19
+  type: date
+  value: November 6, 2025
+  span: On November 6, 2025, the Court issued an oral ruling granting Plaintiffs’ motions for preliminary injunction and class certification
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c20
+  type: date
+  value: October 28
+  span: On October 28, the Court held a hearing at which Bovino appeared and testified under oath.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c21
+  type: quote
+  value: ordered Bovino to appear in court in person every day
+  span: Finally, the Court ordered Bovino to appear in court in person every day at the end of the day to report on the use of force activities for that day.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c22
+  type: quote
+  value: this aspect (and only this aspect)
+  span: The federal defendants seek a writ of mandamus with respect to this aspect (and only this aspect) of the district court’s rulings.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca7.55142/gov.uscourts.ca7.55142.00704648081.0.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c23
+  type: quote
+  value: we vacate the district court’s preliminary injunction order
+  span: we vacate the district court’s preliminary injunction order and then dismiss this appeal
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.365.0.pdf
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+verification: source-verified
 ---
+On October 23, 2025, Gregory Bovino, the Border Patrol commander leading Operation Midway Blitz, threw tear gas at a crowd in Chicago's Little Village neighborhood.
 
-On October 23, 2025, Border Patrol Commander Gregory Bovino was caught on video personally throwing at least one tear gas canister into a crowd of protesters in Chicago's Little Village neighborhood, directly violating a federal court restraining order issued just two weeks earlier by U.S. District Judge Sara Ellis. The incident occurred during an immigration enforcement operation near the Discount Mall at 26th Street and Whipple Avenue on the city's Southwest Side.
+Judge Sara Ellis's later opinion says Bovino "deployed tear gas around 10:01 a.m., admitting that he did not give a warning."
 
-## The Court Order Violation
+CBS Chicago reported that Bovino "was caught on video throwing at least one canister of tear gas" during the confrontation.
 
-Judge Ellis had issued a temporary restraining order (TRO) on October 9, 2025, that explicitly prohibited federal agents from deploying tear gas and other weapons against journalists, protesters, and anyone not posing an immediate threat to immigration enforcement agents. The order required advance warnings before any tear gas deployment and limited such use to situations involving imminent threats.
+The opinion adds that "Bovino rolled a second canister of tear gas at those fleeing."
 
-Video evidence captured Bovino—visible in uniform without a helmet—pulling a tear gas canister and tossing it over the heads of other agents directly into the crowd of protesters. The deployment occurred without any warning, in direct violation of the court's explicit requirements.
+## The allegation of a violation
 
-## The False Rock Narrative
+Judge Ellis set out the terms of her temporary restraining order on October 9, 2025.
 
-The Department of Homeland Security initially defended the tear gas deployment by claiming that agents, including Bovino, had been attacked by protesters who hit the Border Patrol chief in the head with a rock **before** he deployed the tear gas. This narrative was intended to justify the use of force as defensive action against an immediate threat.
+According to CBS Chicago, the plaintiffs "filed a notice of alleged violation" after the video appeared. The plaintiffs argued, CBS reported, that the throw violated "multiple paragraphs" of the October 9 order.
 
-However, video evidence contradicted this official account. The footage showed that Bovino threw the tear gas canister **first**, and any projectile hitting him occurred **afterward**, not before. This discrepancy between the government's claim and the video evidence would later prove critical in court proceedings.
+The opinion records that the plaintiffs "filed numerous notices of violations of the TRO" in the case.
 
-**In subsequent deposition testimony, Bovino admitted he had lied about the sequence of events**—specifically, that he was not hit by a rock before throwing the tear gas, but rather afterward. This admission of lying under oath would become a central finding in Judge Ellis's November 6, 2025 preliminary injunction ruling.
+On October 31, 2025, the Seventh Circuit described the judge's own stated reason for a later order: "she had seen videos that led her to question whether the TRO was being obeyed."
 
-## Immediate Legal Response
+That is a question and an allegation. This entry holds no ruling that Bovino violated the order.
 
-The Chicago Headline Club and other journalism and First Amendment advocates who had obtained the original restraining order filed a notice of alleged violation immediately after the incident. Attorneys alleged that Bovino violated "multiple paragraphs" of Judge Ellis's October 9 order.
+## The rock account and the court's findings
 
-On October 24, 2025—just one day after the Little Village incident—Judge Ellis summoned Bovino to appear in her courtroom to answer for the alleged TRO violations. This was a highly unusual move, demonstrating the judge's concern about a federal law enforcement commander openly defying a court order.
+DHS's public statement of Oct. 24, 2025 said the crowd threw rocks, "including one that struck Chief Greg Bovino in the head."
 
-## Context: Operation Midway Blitz
+In his deposition, the opinion says, "Bovino admitted that he was not hit with a rock until after he had deployed tear gas."
 
-The Little Village tear gas incident occurred during "Operation Midway Blitz," a massive multi-agency immigration enforcement surge that Bovino was leading in Chicago as "Commander-at-Large." The operation, which began September 6, 2025, had already resulted in over 3,000 arrests by late October and had generated significant community protests.
+The opinion says that on November 4, 2025, the last session of the deposition, Bovino admitted that "no rock was thrown at him before he deployed the first tear gas canister."
 
-Bovino operated outside normal Border Patrol command structure, reporting directly to DHS Secretary Kristi Noem. His role in Chicago was modeled after his earlier Los Angeles operations in summer 2025, which had similarly involved aggressive tactics and military-style enforcement that sparked protests and ultimately led to federal National Guard deployment.
+The opinion also says "Presumably, the tear gas canister is what Bovino described as a rock being thrown at him."
 
-## Pattern of Judicial Defiance
+Judge Ellis wrote that "Bovino admitted in his deposition that he lied multiple times about the events that occurred in Little Village." That is the court's description of his testimony.
 
-The Little Village incident was not an isolated event but part of a pattern:
-- **October 9**: Judge Ellis issues TRO restricting tear gas use
-- **October 16**: Judge Ellis expands order to require body cameras
-- **October 23**: Bovino violates TRO by throwing tear gas without warning
-- **October 24**: Judge Ellis summons Bovino to court
-- **October 28**: Judge Ellis orders Bovino to appear daily to report on operations
+She also wrote that "the Court specifically finds his testimony not credible." The written opinion followed an oral ruling on November 6, 2025.
 
-The speed with which Bovino violated the court order—just 14 days after its issuance—demonstrated either disregard for judicial authority or a deliberate strategy to test the limits of court oversight of federal immigration enforcement.
+## The daily-appearance order and the appeal
 
-## Significance
+On October 28, the court held a hearing at which Bovino appeared and testified under oath, the opinion says.
 
-This event is the critical incident referenced in the October 28, 2025 timeline event about the ICE leadership purge, where it notes that Bovino was "caught on video personally throwing tear gas canisters at protesters in violation of federal court orders." The Little Village incident directly led to unprecedented daily court supervision and ultimately to Judge Ellis's finding that Bovino had lied under oath.
+The opinion says the court then "ordered Bovino to appear in court in person every day" to report on use of force.
 
-Most significantly, **the same day Bovino appeared in court** to answer for this TRO violation (October 28), news broke that he was vetting replacements for 12 ICE field directors being purged by the Trump administration—indicating the administration specifically chose an official under federal court supervision for contempt to select new ICE leaders, signaling preference for officials willing to defy judicial authority.
+The Seventh Circuit granted the government's petition for mandamus on October 31, 2025. It reached "this aspect (and only this aspect)" of the district court's rulings.
 
-The incident represents a fundamental challenge to the principle that federal law enforcement must comply with court orders, establishing precedent for defiance of judicial oversight during immigration enforcement operations.
+The Seventh Circuit later wrote that "we vacate the district court's preliminary injunction order" and dismissed the appeal. See [[2026-03-05--seventh-circuit-vacates-ellis-injunction-chicago-headline-club]].
+
+## What this entry does not show
+
+This entry holds no court ruling of a TRO violation.
+
+This entry holds no ruling of perjury or contempt.
+
+> **Revised December 2026.** An earlier version of this entry stated as fact that Bovino violated the court order, said he admitted lying under oath, and put him under federal court supervision for contempt. This version is rebuilt from the court's written opinion, the Seventh Circuit's orders and CBS Chicago's October 23 story. The earlier source list is not carried over.
