@@ -52,6 +52,11 @@ sources:
   publisher: Newsweek via Yahoo News
   date: '2026-11-18'
   tier: 2
+- title: Order Scheduling Deposition, ECF 241, Trump v. British Broadcasting Corp., No. 1:25-cv-25894 (S.D. Fla. Dec. 15, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.703382/gov.uscourts.flsd.703382.241.0.pdf
+  publisher: CourtListener (RECAP)
+  date: '2026-12-15'
+  tier: 1
 verification: source-verified
 claims:
 - id: c1
@@ -206,6 +211,51 @@ claims:
   id: u8
   outcome: verified
   checked: '2026-11-28'
+- type: date
+  value: December 15, 2026
+  span: The location of the deposition was agreed on the record at the December 15, 2026 hearing.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.703382/gov.uscourts.flsd.703382.241.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: January 19-20, 2027
+  span: The Deposition of President Trump is scheduled for January 19-20, 2027, at 10:00 a.m.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.703382/gov.uscourts.flsd.703382.241.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: seven hours
+  span: The parties agree that the deposition will consist of seven hours “on the record.” The time shall be split evenly over those two days.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.703382/gov.uscourts.flsd.703382.241.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: January 5, 2027
+  span: The parties shall confer and agree to the logistics and details regarding the administration of the Deposition by January 5, 2027.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.703382/gov.uscourts.flsd.703382.241.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: two days
+  span: The parties agree that the deposition will consist of seven hours “on the record.” The time shall be split evenly over those two days.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.703382/gov.uscourts.flsd.703382.241.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-15'
 event_date_claim: c1
 source_published_date: '2025-12-15'
 updates:
@@ -225,6 +275,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: trump-v-bbc
+- date: '2026-12-15'
+  date_kind: order date
+  heading: Kuntz sets Trump's deposition for January 19-20, 2027
+  claims:
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  event_date_claim: u9
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: trump-v-bbc
 ---
 
 Trump sued the BBC in the Southern District of Florida on Monday, the day this entry is dated, in a $10 billion defamation lawsuit over a documentary edit. No money has been paid: this is a pending suit, not a settlement, and it belongs in the ledger only as the next candidate.
@@ -236,3 +299,7 @@ Where it stands: on the 10th day of November, 2026, District Judge Jeffrey T. Ku
 Judge Kuntz extended the schedule in an order dated November 17, 2026. The order says Trump's deposition shall be completed on or before January 22, 2027. According to Newsweek, the deadline for discovery was pushed back from December 18 to January 29. Newsweek also reported that the trial date was scheduled for May 3, 2027, in Fort Lauderdale. Kuntz wrote that "It is Trump's case, so he should expect to be deposed." The order recounts that Trump had filed an Expedited Motion to Stay Enforcement of the order requiring him to sit for his deposition.
 
 In a joint notice filed in response, the BBC told the court that "No date and time were provided." In the same notice, Trump's counsel wrote that "President Trump intends to fully comply with this Court's Scheduling Order."
+
+## Update (2026-12-15, order date): Kuntz sets Trump's deposition for January 19-20, 2027
+
+Judge Kuntz's order, entered after a hearing on December 15, 2026, schedules the deposition of President Trump for January 19-20, 2027, at 10:00 a.m. The order says the parties agree that the deposition will consist of seven hours on the record, split evenly over the two days. The parties are to agree on the logistics of the deposition by January 5, 2027.

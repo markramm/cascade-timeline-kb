@@ -4,6 +4,7 @@ id: 2025-10-16--bolton-indicted-18-counts
 date: 2025-10-16
 title: "Maryland Grand Jury Indicts John Bolton on 18 Counts of Mishandling Classified Information"
 importance: 8
+previous_ids: ["2025-10-10--john-bolton-indictment-expected"]
 status: reported
 actors:
 - John Bolton
