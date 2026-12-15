@@ -1,46 +1,97 @@
 ---
 type: timeline_event
 id: 2026-04-19--us-navy-seizes-iranian-vessel-touska-hormuz
-date: 2026-04-19
-title: "US Navy Destroyer Disables and Seizes Iranian Cargo Ship Touska in Strait of Hormuz, Collapsing Islamabad Peace Talks"
+date: '2026-04-19'
+title: USS Spruance fires on the Iranian-flagged cargo ship Touska's engine room and Marines board it, CENTCOM says
 importance: 9
 status: confirmed
+date_kind: event date (CENTCOM's release is dated the same day)
+event_date_claim: c1
+date_is_publication_date: false
 tags:
-  - iran-war
-  - constitutional-crisis
-  - oversight
-  - trump-administration
-  - rule-of-law
+- iran-war
+- strait-of-hormuz
+- naval-blockade
+- war-powers
+- oversight-2027
 actors:
-  - U.S. Navy
-  - USS Spruance
-  - CENTCOM
-  - U.S. Marines
-  - Iran
-  - Donald Trump
+- U.S. Navy
+- USS Spruance
+- CENTCOM
+- U.S. Marines
+- Iran
 sources:
-  - title: "Peace Talks Falter After US Navy Seizes Iranian Ship in Strait of Hormuz"
-    url: https://www.military.com/daily-news/headlines/2026/04/20/US-Navy-Seizes-Iranian-Ship-in-First-Hormuz-Showdown
-    publisher: Military.com
-    date: '2026-04-20'
-    tier: 1
-  - title: "US captures Iranian ship Touska amid mediation efforts: All we know"
-    url: https://www.aljazeera.com/news/2026/4/20/us-captures-iranian-ship-touska-amid-mediation-efforts-all-we-know
-    publisher: Al Jazeera
-    date: '2026-04-20'
-    tier: 1
-  - title: "U.S. seizes Iranian cargo ship in Strait of Hormuz"
-    url: https://www.npr.org/2026/04/19/nx-s1-5790378/iran-us-hormuz-closed-impossible
-    publisher: NPR
-    date: '2026-04-19'
-    tier: 1
-  - title: "Oil prices jump after U.S. seizes Iranian vessel, imperiling ceasefire"
-    url: https://www.washingtonpost.com/world/2026/04/19/trump-iran-war-hormuz-strait-negotiations/
-    publisher: Washington Post
-    date: '2026-04-19'
-    tier: 1
+- title: U.S. Forces Disable Vessel Attempting to Enter Iranian Port, Violate Blockade
+  url: https://www.dvidshub.net/news/563053/us-forces-disable-vessel-attempting-enter-iranian-port-violate-blockade
+  publisher: U.S. Central Command Public Affairs, via DVIDS
+  date: '2026-04-19'
+  tier: 1
+revision_note: "Rebuilt 2026-12-15 from CENTCOM's DVIDS release. The earlier body had no claim records. It said the seizure collapsed the Islamabad talks, that Iran said it would not send negotiators, and that the ceasefire was effectively ended. None of that is in the CENTCOM release, so it was removed rather than attached to a source that does not carry it."
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: April 19
+  span: U.S. forces operating in the Arabian Sea enforced naval blockade measures against an Iranian-flagged cargo vessel attempting to sail toward an Iranian port, April 19.
+  url: https://www.dvidshub.net/news/563053/us-forces-disable-vessel-attempting-enter-iranian-port-violate-blockade
+  read: fetched
+  source_kind: primary
+  event_date: true
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: quote
+  value: Spruance disabled Touska’s propulsion by firing several rounds from the destroyer’s 5-inch MK 45 Gun into Touska’s engine room.
+  span: Spruance disabled Touska’s propulsion by firing several rounds from the destroyer’s 5-inch MK 45 Gun into Touska’s engine room.
+  url: https://www.dvidshub.net/news/563053/us-forces-disable-vessel-attempting-enter-iranian-port-violate-blockade
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: figure
+  value: six-hour
+  span: After Touska’s crew failed to comply with repeated warnings over a six-hour period, Spruance directed the vessel to evacuate its engine room.
+  url: https://www.dvidshub.net/news/563053/us-forces-disable-vessel-attempting-enter-iranian-port-violate-blockade
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: quote
+  value: U.S. Marines from the 31st Marine Expeditionary Unit later boarded the non-compliant vessel, which remains in U.S. custody.
+  span: U.S. Marines from the 31st Marine Expeditionary Unit later boarded the non-compliant vessel, which remains in U.S. custody.
+  url: https://www.dvidshub.net/news/563053/us-forces-disable-vessel-attempting-enter-iranian-port-violate-blockade
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: American forces acted in a deliberate, professional, and proportional manner to ensure compliance.
+  span: American forces acted in a deliberate, professional, and proportional manner to ensure compliance.
+  url: https://www.dvidshub.net/news/563053/us-forces-disable-vessel-attempting-enter-iranian-port-violate-blockade
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: figure
+  value: 25
+  span: Since the blockade’s commencement, U.S. forces have directed 25 commercial vessels to turn around or return to an Iranian port.
+  url: https://www.dvidshub.net/news/563053/us-forces-disable-vessel-attempting-enter-iranian-port-violate-blockade
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
-On April 19, 2026, the USS Spruance (DDG 111) fired its 5-inch MK 45 gun at the engine room of the Iranian-flagged cargo vessel Touska in the Strait of Hormuz, disabling its propulsion, after which US Marines rappelled from a helicopter to board the ship following a six-hour standoff. CENTCOM confirmed the ship had been attempting to transit from the Arabian Sea to the Iranian port of Bandar Abbas. This is the first direct kinetic enforcement of the US-led Strait of Hormuz blockade that began April 13, 2026 in response to Iran's blockade closure. The operation marks the transition of US activity from deterrence to active interdiction at a chokepoint carrying roughly 20% of global oil and LNG trade.
+U.S. Central Command's release, posted on DVIDS on April 19, 2026, describes the guided-missile destroyer USS Spruance intercepting the Iranian-flagged cargo vessel M/V Touska in the north Arabian Sea. CENTCOM said American forces warned the vessel that it was in violation of the U.S. blockade.
 
-Within hours, Iran announced it would not send negotiators to the Islamabad peace talks and threatened retaliation; oil prices jumped. Al Jazeera reported the seizure had occurred amid active mediation efforts. The Iran conflict has been waged without congressional authorization under Article I, Section 8; the Senate's March 4, 2026 vote on a war powers resolution to require the withdrawal of forces failed 47-53. The April 2, 2026 US intelligence assessment concluded Iran retains roughly half its missile launchers after five weeks of strikes — suggesting the blockade is now the primary coercive instrument rather than a supplement to successful disarmament. The ceasefire that was announced on Day 39 (April 7) is now effectively ended.
+CENTCOM said Touska's crew did not comply over a six-hour period, and that Spruance then directed the vessel to evacuate its engine room. CENTCOM's release states: "Spruance disabled Touska’s propulsion by firing several rounds from the destroyer’s 5-inch MK 45 Gun into Touska’s engine room." The release adds that Marines from the 31st Marine Expeditionary Unit later boarded the vessel.
+
+The release says: "American forces acted in a deliberate, professional, and proportional manner to ensure compliance." It states that U.S. forces had directed 25 commercial vessels to turn around or return to an Iranian port since the blockade began.
+
+The release does not report Iranian fire in return.
+
+Related: [[2026-05-01--trump-tells-congress-iran-hostilities-have-terminated-as-war-powers-60-day-deadline-arrives]]; [[2026-05-04--centcom-says-iran-fired-on-us-navy-vessels-project-freedom-first-reported-exchange-since-ceasefire]].

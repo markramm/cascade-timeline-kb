@@ -2,50 +2,118 @@
 type: timeline_event
 id: 2026-05-05--trump-pauses-project-freedom-hormuz-iran-talks-progress
 date: '2026-05-05'
-title: "Trump Pauses 'Project Freedom' Strait of Hormuz Naval Operation Citing Iran Peace-Talks Progress; 14-Point Plan Under Review"
+title: Trump says he is pausing Project Freedom, the effort to guide ships through the Strait of Hormuz, and keeps the blockade
 importance: 8
 status: confirmed
+date_kind: event date (Trump's post and the NBC and NPR reports are all dated Tuesday, May 5)
+event_date_claim: c1
+date_is_publication_date: true
 tags:
-  - iran-war
-  - strait-of-hormuz
-  - naval-blockade
-  - peace-talks
-  - pakistan-mediation
-  - us-military
+- iran-war
+- strait-of-hormuz
+- naval-blockade
+- peace-talks
+- war-powers
+- oversight-2027
 actors:
-  - Donald Trump
-  - U.S. Central Command
-  - Iran
-  - Pakistan
-  - Shebaz Sharif
+- Donald Trump
+- Pete Hegseth
+- U.S. Central Command
+- Pakistan
+revision_note: "Rebuilt 2026-12-15 from NBC News, NPR and Stars and Stripes. The earlier body said the ceasefire had held for nearly four weeks, with the last fire exchange on April 7. CENTCOM's commander reported Iranian fire at U.S. Navy vessels on May 4, and the Joint Chiefs chairman said Iran had attacked U.S. forces more than 10 times since the ceasefire, so the parenthetical was wrong as of its own date. Unread material (a 14-point plan, a vessel count, the day number, other-entry background) was removed."
 sources:
-  - title: "Trump says he's paused U.S. effort to guide stranded vessels out of Strait of Hormuz"
-    url: https://www.npr.org/2026/05/05/nx-s1-5811770/iran-war-updates
-    publisher: NPR
-    date: '2026-05-05'
-    tier: 1
-  - title: "Trump pauses Hormuz Strait ships drive, claims Iran deal progress"
-    url: https://www.axios.com/2026/05/05/iran-war-trump-hormuz-ships-peace-talks
-    publisher: Axios
-    date: '2026-05-05'
-    tier: 2
-  - title: "Trump pauses 'Project Freedom' in Strait of Hormuz, citing progress on an Iran deal"
-    url: https://www.nbcnews.com/world/iran/us-iran-war-trump-open-hormuz-attacks-ships-ceasefire-rcna343604
-    publisher: NBC News
-    date: '2026-05-05'
-    tier: 1
-  - title: "US and Iranian militaries trade shots as Strait of Hormuz tensions escalate"
-    url: https://www.cnn.com/2026/05/04/world/live-news/iran-war-hormuz-trump
-    publisher: CNN
-    date: '2026-05-04'
-    tier: 1
-  - title: "Iran war updates: Trump announces plan to escort ships in Hormuz Strait"
-    url: https://www.aljazeera.com/news/liveblog/2026/5/3/iran-war-live-trump-says-reviewing-14-point-plan-israel-pounds-lebanon
-    publisher: Al Jazeera
-    date: '2026-05-03'
-    tier: 1
+- title: Trump pauses 'Project Freedom' in Strait of Hormuz, citing progress on an Iran deal
+  url: https://www.nbcnews.com/world/iran/us-iran-war-trump-open-hormuz-attacks-ships-ceasefire-rcna343604
+  publisher: NBC News
+  date: '2026-05-05'
+  tier: 1
+- title: Trump says he's paused U.S. effort to guide stranded vessels out of Strait of Hormuz
+  url: https://www.npr.org/2026/05/05/nx-s1-5811770/iran-war-updates
+  publisher: NPR (Associated Press)
+  date: '2026-05-05'
+  tier: 1
+- title: US forces intercept Iranian attacks on commercial vessels as part of effort to protect Strait of Hormuz
+  url: https://www.stripes.com/theaters/middle_east/2026-05-04/us-intercepts-iranian-missiles-strait-of-hormuz-21573524.html
+  publisher: Stars and Stripes
+  date: '2026-05-04'
+  tier: 2
+related_events:
+- 2026-05-04--centcom-says-iran-fired-on-us-navy-vessels-project-freedom-first-reported-exchange-since-ceasefire
+- 2026-05-01--trump-tells-congress-iran-hostilities-have-terminated-as-war-powers-60-day-deadline-arrives
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: May 5, 2026
+  span: May 5, 2026, 6:23 AM EDT / Updated May 5, 2026, 7:39 PM EDT
+  url: https://www.nbcnews.com/world/iran/us-iran-war-trump-open-hormuz-attacks-ships-ceasefire-rcna343604
+  read: fetched
+  source_kind: secondary
+  event_date: true
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: quote
+  value: Project Freedom (The Movement of Ships through the Strait of Hormuz) will be paused for a short period of time to see whether or not the Agreement can be finalized and signed
+  span: '"Based on the request of Pakistan and other Countries, the tremendous Military Success that we have had during the Campaign against the Country of Iran and, additionally, the fact that Great Progress has been made toward a Complete and Final Agreement with Representatives of Iran, we have mutually agreed that, while the Blockade will remain in full force and effect, Project Freedom (The Movement of Ships through the Strait of Hormuz) will be paused for a short period of time to see whether or not the Agreement can be finalized and signed," Trump wrote on Truth Social.'
+  url: https://www.nbcnews.com/world/iran/us-iran-war-trump-open-hormuz-attacks-ships-ceasefire-rcna343604
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: quote
+  value: more than 10 times
+  span: said that since the ceasefire was announced, Iran had attacked U.S. forces more than 10 times, but he said hostilities were still "below the threshold of restarting major combat operations."
+  url: https://www.nbcnews.com/world/iran/us-iran-war-trump-open-hormuz-attacks-ships-ceasefire-rcna343604
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: quote
+  value: not over
+  span: Defense Secretary Pete Hegseth asserted at a Pentagon briefing Tuesday that the ceasefire was "not over" despite the clashes in the strait.
+  url: https://www.nbcnews.com/world/iran/us-iran-war-trump-open-hormuz-attacks-ships-ceasefire-rcna343604
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: There’s no shooting unless we’re shot at first. OK, we’re not attacking them.
+  span: 'He added: "This is not an offensive operation. This is a defensive operation. And what that means is very simple: There’s no shooting unless we’re shot at first. OK, we’re not attacking them."'
+  url: https://www.nbcnews.com/world/iran/us-iran-war-trump-open-hormuz-attacks-ships-ceasefire-rcna343604
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: quote
+  value: Iran launched multiple cruise missiles, drones and small attack boats at commercial ships and some U.S. Navy vessels
+  span: Iran launched multiple cruise missiles, drones and small attack boats at commercial ships and some U.S. Navy vessels, CENTCOM Commander Adm. Brad Cooper said in a news briefing.
+  url: https://www.stripes.com/theaters/middle_east/2026-05-04/us-intercepts-iranian-missiles-strait-of-hormuz-21573524.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: the American forces' blockade of Iranian ports would remain in place
+  span: U.S. President Donald Trump said Tuesday evening he was pausing the U.S. effort to guide stranded vessels out of the Strait of Hormuz to allow time for a deal to end the Iran war, but that the American forces' blockade of Iranian ports would remain in place.
+  url: https://www.npr.org/2026/05/05/nx-s1-5811770/iran-war-updates
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
-President Trump announced on May 5, 2026 that he was suspending "Project Freedom" — the new U.S. military operation launched in early May to escort stranded vessels out of the Iran-blockaded Strait of Hormuz — citing "progress" in Pakistan-mediated negotiations toward an Iran peace agreement. Trump said he was reviewing a 14-point peace plan. The pause comes after a US-Iran ceasefire that took effect April 8 has held for nearly four weeks (last fire exchange April 7), but with Iran insisting that the continuing US naval blockade of Iranian ports — instituted April 13 — violates the truce. The pause does not end the blockade; it pauses only the active escort operation in the Strait.
+NBC News reported that President Trump announced on May 5, 2026 that Project Freedom would be paused. NBC quoted his Truth Social post: "Project Freedom (The Movement of Ships through the Strait of Hormuz) will be paused for a short period of time to see whether or not the Agreement can be finalized and signed." NPR, citing the Associated Press, reported that the American forces' blockade of Iranian ports would remain in place.
 
-The Hormuz crisis is now in its **66th day** since the February 28, 2026 US-Israel air war on Iran began with the assassination of Supreme Leader Ali Khamenei. The blockade has redirected or returned 33+ Iran-linked vessels and contributed to gasoline-price spikes across Europe and parts of Asia. The May 5 pause arrives concurrent with the [[2026-04-29--congress-passes-fisa-702-45-day-extension-short-term|FISA 45-day extension]], the Comey re-indictment proceedings, and the Patel-removal politics — meaning the administration is simultaneously negotiating an Iran exit while losing its FBI Director's institutional standing. See also [[2026-04-28--us-naval-ship-boarding-iran-blockade-strait-of-hormuz-released]] and [[2026-03-03--kash-patel-fires-fbi-iran-counterintelligence-unit]].
+The pause came after clashes in the strait. Stars and Stripes reported that CENTCOM's commander, Adm. Brad Cooper, said Iran launched multiple cruise missiles, drones and small attack boats at commercial ships and some U.S. Navy vessels. See [[2026-05-04--centcom-says-iran-fired-on-us-navy-vessels-project-freedom-first-reported-exchange-since-ceasefire]].
+
+NBC reported that the chairman of the Joint Chiefs of Staff said Iran had attacked U.S. forces more than 10 times since the ceasefire was announced. NBC reported that Defense Secretary Pete Hegseth said the ceasefire was not over.
+
+NBC quoted Secretary of State Marco Rubio: "There’s no shooting unless we’re shot at first. OK, we’re not attacking them."
+
+For the President's letter to Congress on hostilities, see [[2026-05-01--trump-tells-congress-iran-hostilities-have-terminated-as-war-powers-60-day-deadline-arrives]].
