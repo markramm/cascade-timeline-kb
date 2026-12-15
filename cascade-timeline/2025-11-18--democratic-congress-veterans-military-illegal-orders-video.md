@@ -2,8 +2,9 @@
 type: timeline_event
 id: 2025-11-18--democratic-congress-veterans-military-illegal-orders-video
 date: 2025-11-18
-title: Six Democratic Congress Members Release Video Reminding Military of Constitutional Duty to Refuse Illegal Orders
-importance: 9
+title: Democratic Lawmakers Post a Video Telling Troops They Can Refuse Illegal Orders, and Stephen Miller Answers on X That They Are "Openly Calling for Insurrection"
+importance: 8
+event_date_claim: c1
 tags:
 - military-illegal-orders
 - constitutional-duty
@@ -14,39 +15,125 @@ tags:
 - trump-threatens-lawmakers
 - military-deportations
 sources:
-- title: Trump calls Democratic lawmakers' message to military 'seditious,' says it's punishable by death
-  url: https://www.npr.org/2025/11/20/nx-s1-5615190/trump-democrats-military-video-seditious
-  date: '2025-11-20'
-  tier: 1
-  outlet: NPR
 - title: Trump accuses Democrats of 'seditious behavior, punishable by death,' for urging military to ignore illegal orders
   url: https://www.nbcnews.com/politics/white-house/trump-democrats-death-penalty-sedition-military-orders-rcna245003
   date: '2025-11-20'
   tier: 1
   outlet: NBC News
+- title: Lawmakers urge troops to refuse illegal orders in video
+  url: https://www.armytimes.com/news/your-army/2025/11/20/lawmakers-urge-troops-to-refuse-illegal-orders-in-video/
+  date: '2025-11-20'
+  tier: 2
+  outlet: Army Times
+- title: January 12, 2026
+  url: https://heathercoxrichardson.substack.com/p/january-12-2026
+  date: '2026-01-13'
+  tier: 3
+  outlet: Heather Cox Richardson, Letters from an American
+- title: Sen. Elissa Slotkin on X, Nov. 18, 2025
+  url: https://x.com/SenatorSlotkin/status/1990774492356902948
+  date: '2025-11-18'
+  tier: 1
+  outlet: X
+- title: Stephen Miller on X, Nov. 18, 2025
+  url: https://x.com/StephenM/status/1990872986967326840
+  date: '2025-11-18'
+  tier: 1
+  outlet: X
 actors:
 - Elissa Slotkin
 - Mark Kelly
 - Jason Crow
-- Chris DeLuzio
+- Chris Deluzio
 - Maggie Goodlander
 - Chrissy Houlahan
-- Donald Trump
-- Pete Hegseth
 - Stephen Miller
-- Mike Johnson
-- Chuck Schumer
 capture_lanes:
 - Military-Industrial Complex
 - Legislative Capture
 - Executive Power Expansion
+claims:
+- id: c1
+  type: date
+  value: November 18, 2025
+  span: released a video on November 18, 2025, in which they warned members of the military and the intelligence community
+  url: https://heathercoxrichardson.substack.com/p/january-12-2026
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: attribution
+  value: Slotkin
+  span: The lawmakers in the video, which Michigan Sen. Elissa Slotkin posted Tuesday, are all military veterans and former intelligence officials who spoke directly to members of the military and intelligence community.
+  url: https://www.nbcnews.com/politics/white-house/trump-democrats-death-penalty-sedition-military-orders-rcna245003
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: quote
+  value: You can refuse illegal orders. You must refuse illegal orders
+  span: Our laws are clear. You can refuse illegal orders. You must refuse illegal orders,” they added.
+  url: https://www.nbcnews.com/politics/white-house/trump-democrats-death-penalty-sedition-military-orders-rcna245003
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: quote
+  value: They did not call for opposition to any specific policies or orders.
+  span: They did not call for opposition to any specific policies or orders.
+  url: https://www.nbcnews.com/politics/white-house/trump-democrats-death-penalty-sedition-military-orders-rcna245003
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: Democrat lawmakers are now openly calling for insurrection.
+  span: Democrat lawmakers are now openly calling for insurrection.
+  url: https://x.com/StephenM/status/1990872986967326840
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: attribution
+  value: Stephen Miller, White House deputy chief of staff for policy and homeland security advisor, on X
+  span: “Democrat lawmakers are now openly calling for insurrection,” said Stephen Miller, White House deputy chief of staff for policy and homeland security advisor, on X.
+  url: https://www.armytimes.com/news/your-army/2025/11/20/lawmakers-urge-troops-to-refuse-illegal-orders-in-video/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: Don’t give up the ship.
+  span: 'We want to speak directly to members of the Military and the Intelligence Community.
+
+
+    The American people need you to stand up for our laws and our Constitution.
+
+
+    Don’t give up the ship.'
+  url: https://x.com/SenatorSlotkin/status/1990774492356902948
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-15'
 status: reported
+verification: captured
+corrections:
+- date: '2026-12-15'
+  was: The entry carried the Nov. 20 Trump, Hegseth, Johnson and Schumer reactions, troop-deployment figures (4,000 active-duty personnel, 600 military lawyers), a Guantanamo clause, two Hegseth quotations and a paragraph of our own reading, none bound to a source. It spelled Rep. Deluzio's name 'DeLuzio'. It said Miller condemned the video without saying where; NBC's paragraph does not give the venue.
+  now: Rebuilt to the Nov. 18 event. Miller's remark is a post on X at 20:01 UTC (3:01 p.m. Eastern), a quote-post of Sen. Slotkin's video post of 13:30 UTC; the full sentence is 'Democrat lawmakers are now openly calling for insurrection.' The Nov. 20 reactions are carried by the 2025-11-20 entry on Trump's threats. The unsourced figures and our reading are removed.
+  why: Venue, time and wording fixed at origin by the tick1215aw worker d (note miller-statements-read-at-origin-2026-12).
+  found_by: read-miller-s-five-key-statements-at-their-origin-and-fix-each-date-and-wording
 ---
 
-On November 18, 2025, six Democratic members of Congress—all military and intelligence veterans—released an extraordinary video directly addressing active-duty service members and intelligence community personnel, reminding them of their constitutional obligation to refuse illegal orders. The lawmakers included Senator Elissa Slotkin (D-MI, former CIA officer), Senator Mark Kelly (D-AZ, Navy captain), Representative Jason Crow (D-CO, former Army Ranger and paratrooper), Representative Chris DeLuzio (D-PA, Navy veteran), Representative Chrissy Houlahan (D-PA, Air Force veteran), and Representative Maggie Goodlander (D-NH, former intelligence officer). In the video posted to social media, they stated: "We know you are under enormous stress and pressure right now. This administration is pitting our uniformed military and intelligence community professionals against American citizens. You can refuse illegal orders. You must refuse illegal orders."
+On November 18, 2025, Sen. Elissa Slotkin posted a video of Democratic lawmakers speaking to members of the military and the intelligence community. NBC News named the lawmakers as Slotkin, Sen. Mark Kelly of Arizona and Reps. Chris Deluzio of Pennsylvania, Maggie Goodlander of New Hampshire, Chrissy Houlahan of Pennsylvania and Jason Crow of Colorado. Slotkin's post said: "Don’t give up the ship."
 
-The video, which concluded with the 1812 naval phrase "Don't give up the ship" from Captain James Lawrence, emphasized that service members swore oaths to protect and defend the Constitution, not to execute potentially unconstitutional directives. The lawmakers did not specify particular policies they were challenging, instead maintaining a general constitutional framework focused on the fundamental duty to refuse unlawful commands. However, the video came amid expanding military involvement in the Trump administration's immigration enforcement operations, including deployment of 4,000 active-duty personnel to the southern border, use of military aircraft for deportations, assignment of 600 military lawyers to serve as temporary immigration judges, and preparation of Guantanamo Bay facilities to house detained migrants. Defense Secretary Pete Hegseth had publicly stated that "lawful orders of the president of the United States will be executed swiftly and without excuse."
+In the video, the lawmakers said: "You can refuse illegal orders. You must refuse illegal orders". NBC wrote of the video: "They did not call for opposition to any specific policies or orders."
 
-President Trump responded with unprecedented threats against the lawmakers, posting on Truth Social that their video represented "SEDITIOUS BEHAVIOR, punishable by DEATH!" and demanding they be "ARRESTED AND PUT ON TRIAL." Trump also shared posts stating "Hang them George Washington would." White House Deputy Chief of Staff Stephen Miller condemned the video as "openly calling for insurrection," while Defense Secretary Hegseth dismissed it as "Stage 4 TDS" (Trump Derangement Syndrome). House Speaker Mike Johnson called the video "wildly inappropriate," "dangerous," and "unprecedented in American history," though he attempted to downplay Trump's death penalty threats by claiming the president was merely "defining the crime of sedition." Senate Minority Leader Chuck Schumer forcefully condemned Trump's response, stating: "Let's be crystal clear: the President of the United States is calling for the execution of elected officials. This is an outright threat, and it's deadly serious. He is lighting a match in a country soaked with political gasoline."
-
-The video represents a remarkable and unusual intervention by members of Congress, who rarely if ever directly address military personnel about potential conflicts between presidential orders and constitutional duties. The fact that six lawmakers—all with distinguished military and intelligence service records—felt compelled to make such a statement signals extraordinary concern about the Trump administration potentially issuing orders that uniformed personnel might view as illegal, unconstitutional, or contrary to their oath of service. Trump's immediate response threatening the lawmakers with execution for sedition, rather than engaging with their constitutional arguments, further escalated the confrontation and raised alarms about whether the president views any questioning of his authority as punishable by death. The episode illuminates growing tensions between the executive branch's expanding use of military power for domestic purposes and Congress members' concerns about constitutional boundaries and military personnel being ordered to take actions against American citizens that may violate their oaths.
+Later that day, Stephen Miller posted on X: "Democrat lawmakers are now openly calling for insurrection." Army Times identified him as White House deputy chief of staff for policy and homeland security advisor. Trump's reaction is in the separate entry on his threats against the lawmakers.
