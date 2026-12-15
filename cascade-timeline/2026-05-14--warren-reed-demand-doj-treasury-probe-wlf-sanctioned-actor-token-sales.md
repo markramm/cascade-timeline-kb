@@ -2,35 +2,138 @@
 type: timeline_event
 id: 2026-05-14--warren-reed-demand-doj-treasury-probe-wlf-sanctioned-actor-token-sales
 date: '2026-05-14'
-title: "Warren and Reed Demand DOJ/Treasury Probe of World Liberty Financial Token Sales to Sanctioned Actors"
+title: Warren and Reed Ask Treasury and DOJ to Investigate World Liberty Financial's Ties to Sanctioned Individuals; Answers Requested by May 26
 importance: 7
 status: confirmed
 tags:
-  - economic-policy
-  - crypto-capitalism
-  - world-liberty-financial
-  - congressional-oversight
-  - sanctions-evasion
+- economic-policy
+- crypto-capitalism
+- world-liberty-financial
+- congressional-oversight
+- sanctions
 actors:
-  - Elizabeth Warren
-  - Jack Reed
-  - Scott Bessent
-  - Todd Blanche
-  - World Liberty Financial
-  - Prince Group
+- Elizabeth Warren
+- Jack Reed
+- Scott Bessent
+- Todd Blanche
+- World Liberty Financial
+- Prince Group
 sources:
-  - title: "Ahead of Committee Crypto Market Structure Markup, Warren and Reed Call for Investigation Into World Liberty Financial's Latest Apparent Failure to Detect Ties to Sanctioned Criminals"
-    url: https://www.banking.senate.gov/newsroom/minority/ahead-of-committee-crypto-market-structure-markup-warren-and-reed-call-for-investigation-into-world-liberty-financials-latest-apparent-failure-to-detect-ties-to-sanctioned-criminals
-    publisher: U.S. Senate Committee on Banking, Housing, and Urban Affairs (minority)
-    date: '2026-05-14'
-    tier: 1
-  - title: "Democratic Senators Demand Probe Into World Liberty Financial's Alleged Ties To North Korea"
-    url: https://finance.yahoo.com/news/democratic-senators-demand-probe-world-223151603.html
-    publisher: CNBC (via Yahoo Finance)
-    date: '2026-05-14'
-    tier: 1
+- title: Ahead of Committee Crypto Market Structure Markup, Warren and Reed Call for Investigation Into World Liberty Financial's Latest Apparent Failure to Detect Ties to Sanctioned Criminals
+  url: https://www.banking.senate.gov/newsroom/minority/ahead-of-committee-crypto-market-structure-markup-warren-and-reed-call-for-investigation-into-world-liberty-financials-latest-apparent-failure-to-detect-ties-to-sanctioned-criminals
+  publisher: U.S. Senate Committee on Banking, Housing, and Urban Affairs (minority)
+  date: '2026-05-14'
+  tier: 1
+- title: Letter from Senators Warren and Reed to Secretary Bessent and Acting Attorney General Blanche
+  url: https://www.banking.senate.gov/wp-content/uploads/media/doc/20260513lettertobessentblancheonwlf.pdf
+  publisher: U.S. Senate Committee on Banking, Housing, and Urban Affairs (minority)
+  date: '2026-05-13'
+  tier: 1
+date_is_publication_date: true
+related:
+- 2026-02-26--warren-grills-gould-wlfi-uae-disclosure-hearing
+- 2026-05-21--wlf-nears-occ-conditional-approval-national-trust-bank-charter-usd1
+event_date_claim: c1
+verification: source-verified
+claims:
+- read: fetched
+  source_kind: primary
+  id: c1
+  type: date
+  value: May 14, 2026
+  qualifier: Call
+  span: May 14, 2026 Ahead of Committee Crypto Market Structure Markup, Warren and Reed Call for Investigation Into World Liberty Financial’s Latest Apparent Failure to Detect Ties to Sanctioned Criminals
+  url: https://www.banking.senate.gov/newsroom/minority/ahead-of-committee-crypto-market-structure-markup-warren-and-reed-call-for-investigation-into-world-liberty-financials-latest-apparent-failure-to-detect-ties-to-sanctioned-criminals
+  outcome: verified
+  checked: '2026-12-15'
+- read: fetched
+  source_kind: primary
+  id: c2
+  type: date
+  value: May 13, 2026
+  qualifier: Dear
+  span: 'May 13, 2026 The Honorable Scott Bessent Secretary U.S. Department of the Treasury 1500 Pennsylvania Avenue NW Washington, DC 20220 The Honorable Todd Blanche Acting Attorney General U.S. Department of Justice 950 Pennsylvania Avenue NW Washington, DC 20530 Dear Secretary Bessent and Acting Attorney General Blanche:'
+  url: https://www.banking.senate.gov/wp-content/uploads/media/doc/20260513lettertobessentblancheonwlf.pdf
+  outcome: verified
+  checked: '2026-12-15'
+- read: fetched
+  source_kind: primary
+  id: c3
+  type: attribution
+  value: requesting an investigation
+  qualifier: wrote
+  span: Washington, D.C. – U.S. Senators Elizabeth Warren (D-Mass.), Ranking Member of the Senate Banking, Housing, and Urban Affairs Committee, and Jack Reed (D-RI), Ranking Member of the Senate Committee on Armed Services, wrote to Treasury Secretary Scott Bessent and Acting Attorney General Todd Blanche, requesting an investigation into World Liberty Financial (WLF), the Trump family crypto company, following Wall Street Journal reporting that WLF partnered with a crypto venture whose flagship project had been led by U.S.-sanctioned individuals.
+  url: https://www.banking.senate.gov/newsroom/minority/ahead-of-committee-crypto-market-structure-markup-warren-and-reed-call-for-investigation-into-world-liberty-financials-latest-apparent-failure-to-detect-ties-to-sanctioned-criminals
+  outcome: verified
+  checked: '2026-12-15'
+- read: fetched
+  source_kind: primary
+  id: c4
+  type: quote
+  value: may have partnered with a venture whose “flagship project” had recently been led by U.S.-sanctioned individuals
+  qualifier: reports
+  span: We once again1 call for an investigation into the U.S. crypto platform World Liberty Financial, Inc. (WLF), in light of new reports that WLF may have partnered with a venture whose “flagship project” had recently been led by U.S.-sanctioned individuals.2
+  url: https://www.banking.senate.gov/wp-content/uploads/media/doc/20260513lettertobessentblancheonwlf.pdf
+  outcome: verified
+  checked: '2026-12-15'
+- read: fetched
+  source_kind: primary
+  id: c5
+  type: date
+  value: October 14, 2025
+  qualifier: sanctioned
+  span: On October 14, 2025, the Trump Administration sanctioned the controlling shareholder and the general manager of the resort project for separately managing or directing Grand Legend International Management Co., Ltd., a Prince Group-affiliated company.
+  url: https://www.banking.senate.gov/wp-content/uploads/media/doc/20260513lettertobessentblancheonwlf.pdf
+  outcome: verified
+  checked: '2026-12-15'
+- read: fetched
+  source_kind: primary
+  id: c6
+  type: quote
+  value: had no knowledge of the planned ‘blockchain’ resort when it announced its arrangement
+  qualifier: said
+  span: According to the Wall Street Journal, a lawyer for WLF said that it “had no knowledge of the planned ‘blockchain’ resort when it announced its arrangement with AB.”
+  url: https://www.banking.senate.gov/wp-content/uploads/media/doc/20260513lettertobessentblancheonwlf.pdf
+  outcome: verified
+  checked: '2026-12-15'
+- read: fetched
+  source_kind: primary
+  id: c7
+  type: quote
+  value: Throughout 2025, WLF reportedly sold tokens to buyers conducting business with North Korean state-sponsored hackers, sanctioned Russian money-laundering entities, and other illicit actors
+  qualifier: reportedly
+  span: Throughout 2025, WLF reportedly sold tokens to buyers conducting business with North Korean state-sponsored hackers, sanctioned Russian money-laundering entities, and other illicit actors—giving them “a seat at the table” to set WLF’s forward-looking governance policies.15
+  url: https://www.banking.senate.gov/wp-content/uploads/media/doc/20260513lettertobessentblancheonwlf.pdf
+  outcome: verified
+  checked: '2026-12-15'
+- read: fetched
+  source_kind: primary
+  id: c8
+  type: quote
+  value: We received no response
+  qualifier: urged
+  span: In light of these reports, we urged the Treasury and DOJ last year to investigate WLF.16 We received no response.
+  url: https://www.banking.senate.gov/wp-content/uploads/media/doc/20260513lettertobessentblancheonwlf.pdf
+  outcome: verified
+  checked: '2026-12-15'
+- read: fetched
+  source_kind: primary
+  id: c9
+  type: date
+  value: May 26, 2026
+  qualifier: answer
+  span: we ask you to answer the following requests by May 26, 2026.
+  url: https://www.banking.senate.gov/wp-content/uploads/media/doc/20260513lettertobessentblancheonwlf.pdf
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
-Senators Elizabeth Warren (ranking member, Senate Banking) and Jack Reed (ranking member, Senate Armed Services) sent a letter dated May 14, 2026 to Treasury Secretary Scott Bessent and Acting Attorney General Todd Blanche calling for DOJ and Treasury investigations into World Liberty Financial's repeated failures to detect ties to sanctioned criminals, setting a May 26, 2026 deadline for written responses on possible enforcement. The senators cited the October 2025 U.S. sanctioning of leaders of WLF's crypto partner for ties to the Prince Group — "a massive transnational criminal enterprise" — and stated that throughout 2025 WLF "reportedly sold tokens to buyers conducting business with North Korean state-sponsored hackers, sanctioned Russian money-laundering entities, and other illicit actors." The letter was timed ahead of the Senate Banking Committee's crypto market-structure markup, asserting "WLF has repeatedly failed to maintain safeguards needed to prevent illicit actors from exploiting its platform."
+Senators Elizabeth Warren (D-Mass.), ranking member of the Senate Banking Committee, and Jack Reed (D-R.I.), ranking member of the Senate Armed Services Committee, wrote to Treasury Secretary Scott Bessent and Acting Attorney General Todd Blanche and requested an investigation into World Liberty Financial (WLF). The letter is dated May 13, 2026. The Banking Committee minority posted it with a release on May 14, 2026.
 
-This is the third distinct Warren-led WLF action in five months — the January charter-halt request (`2026-01-23--occ-comptroller-gould-refuses-warren-demand-pause-wlfi-charter`), the February UAE-disclosure grilling (`2026-02-26--warren-grills-gould-wlfi-uae-disclosure-hearing`), and now a sanctions-compliance probe on a separate track. The structural pattern is the timing: an oversight demand issued the same day as a markup that would legitimize the very firm under scrutiny, so the legislation advancing the industry runs in parallel with the request that would constrain it. It cross-cuts the firm's near-approval for a federal bank charter (`2026-05-21--wlf-nears-occ-conditional-approval-national-trust-bank-charter-usd1`): the charter advances while the sanctions probe is pending.
+The letter says it follows new reports that WLF "may have partnered with a venture whose 'flagship project' had recently been led by U.S.-sanctioned individuals." The letter says the Trump administration sanctioned the venture's controlling shareholder and the general manager of its resort project on October 14, 2025, for managing or directing a Prince Group-affiliated company. According to the Wall Street Journal, as the letter describes it, a lawyer for WLF said WLF "had no knowledge of the planned 'blockchain' resort when it announced its arrangement" with the venture.
+
+The senators also write that "Throughout 2025, WLF reportedly sold tokens to buyers conducting business with North Korean state-sponsored hackers, sanctioned Russian money-laundering entities, and other illicit actors." They say they urged Treasury and DOJ the year before to investigate WLF and "received no response." The letter asks for written answers by May 26, 2026.
+
+## Corrections (2026-12-15)
+
+This entry previously gave the letter's date as May 14, 2026. The letter is dated May 13, 2026. The entry also misdescribed who was sanctioned and carried commentary beyond the letter and release; both were removed.
