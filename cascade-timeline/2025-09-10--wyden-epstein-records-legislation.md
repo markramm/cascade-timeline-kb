@@ -20,6 +20,13 @@ sources:
   date: '2025-09-10'
   tier: 1
   outlet: Bloomberg
+  note: Paywalled and blocked to curl; the URL and headline were seen only as a Brave search result and the article was not read.
+- url: https://www.occrp.org/en/news/us-senator-drafts-legislation-to-force-trump-administration-to-release-epstein-financial-records
+  title: U.S. Senator Drafts Legislation to Force Trump Administration to Release Epstein Financial Records
+  date: '2025-09-10'
+  tier: 2
+  outlet: OCCRP
+  note: Read in full on 2026-12-14; open access, same-day report of the bill.
 actors:
 - Ron Wyden
 - Scott Bessent

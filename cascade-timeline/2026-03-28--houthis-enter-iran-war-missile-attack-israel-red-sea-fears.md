@@ -26,6 +26,7 @@ sources:
   outlet: Washington Post
   date: '2026-03-28'
   tier: 1
+  note: Not read. The page refuses curl and Chrome (HTTP/2 protocol error) and Brave does not index this exact URL; the headline matches no result either.
 - title: "Iran-backed Houthis claim first missile launch on Israel, raising fears they will attack ships in the Red Sea"
   url: https://fortune.com/2026/03/28/iran-backed-houthis-first-missile-launch-israel-ships-red-sea-traffic-suez-canal/
   outlet: Fortune
