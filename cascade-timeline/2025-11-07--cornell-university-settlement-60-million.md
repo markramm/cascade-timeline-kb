@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-11-07--cornell-university-settlement-60-million
 date: 2025-11-07
-title: Cornell University Agrees to Pay $60 Million and Accept Federal Oversight to Restore Research Funding
+title: Cornell Agrees to Pay the U.S. Thirty Million Dollars and Invest Thirty Million in Farm Research to End Federal Investigations
 importance: 8
 tags:
 - institutional-capture
@@ -44,8 +44,100 @@ capture_lanes:
 - Media Capture and Control
 - Environmental Capture
 status: reported
-verification: captured
+date_kind: announcement date
+event_date_claim: u1
+verification: source-verified
 claims:
+- id: c1
+  type: figure
+  value: three years
+  span: Cornell will additionally pay thirty million dollars to the United States over the next three years.
+  url: https://www.justice.gov/opa/pr/united-states-announces-agreement-cornell-university
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c1b
+  type: figure
+  value: thirty million dollars
+  span: Cornell will additionally pay thirty million dollars to the United States over the next three years.
+  url: https://www.justice.gov/opa/pr/united-states-announces-agreement-cornell-university
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: figure
+  value: thirty million dollars
+  span: Cornell University will invest thirty million dollars through 2028 in research programs on agriculture, farming, and related studies
+  url: https://www.justice.gov/opa/pr/united-states-announces-agreement-cornell-university
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: figure
+  value: $250 million
+  span: In April, the Trump administration withheld from the university $250 million in federal research funding, accusing Cornell of committing civil rights violations.
+  url: https://www.nbcnews.com/news/us-news/cornell-reaches-60-million-deal-trump-administration-restore-funding-rcna222632
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: The United States will close its pending investigations into the university’s admissions policies and other civil rights concerns.
+  span: The United States will close its pending investigations into the university’s admissions policies and other civil rights concerns.
+  url: https://www.justice.gov/opa/pr/united-states-announces-agreement-cornell-university
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: quote
+  value: closes pending Title VI and Title IX investigations into the university
+  span: The agreement reinstates all Federal grants to Cornell, restores Cornell’s eligibility for future grants and awards, and closes pending Title VI and Title IX investigations into the university.
+  url: https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-secures-major-settlement-with-cornell-university/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: Title VII investigations related to allegations of discrimination in Cornell’s employment practices remain ongoing
+  span: Title VII investigations related to allegations of discrimination in Cornell’s employment practices remain ongoing and are not addressed under this agreement.
+  url: https://www.whitehouse.gov/fact-sheets/2025/11/fact-sheet-president-donald-j-trump-secures-major-settlement-with-cornell-university/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c8
+  type: quote
+  value: This Agreement is not an admission in whole or in part by either party
+  span: 2. This Agreement is not an admission in whole or in part by either party. Cornell expressly denies liability with respect to the subject matter of the Investigations.
+  url: https://statements.cornell.edu/2025/documents/cornell-settlement-agreement.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c9
+  type: date
+  value: December 31, 2028
+  span: 4. The duration of this Agreement will be from the Effective Date until December 31, 2028.
+  url: https://statements.cornell.edu/2025/documents/cornell-settlement-agreement.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c10
+  type: quote
+  value: annual surveys to evaluate the campus climate for Cornell students
+  span: Cornell will continue to conduct annual surveys to evaluate the campus climate for Cornell students, including the climate for students with shared Jewish ancestry.
+  url: https://statements.cornell.edu/2025/documents/cornell-settlement-agreement.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - type: date
   value: November 7, 2025
   span: The United States Announces Agreement with Cornell University Friday, November 7, 2025 Facebook X LinkedIn Email For Immediate Release
@@ -107,11 +199,13 @@ updates:
   cluster: title-vi-university-agreements
 ---
 
-Cornell University announced a $60 million settlement with the Trump administration to restore more than $250 million in federal research funding that had been withheld amid investigations into alleged civil rights violations related to antisemitism. The agreement requires Cornell to pay $30 million directly to the federal government over three years and invest $30 million in "research to strengthen U.S. agriculture." In exchange, the settlement closes pending Title VI and Title IX investigations, reinstates all federal grants, and restores eligibility for future funding.
+Cornell University and the United States announced an agreement on Nov. 7, 2025.
 
-The settlement follows a pattern established by Columbia University's $221 million deal in August 2025 ($200 million to the federal government plus $21 million for EEOC settlements) and Brown University's $50 million commitment over 10 years. Cornell President Michael Kotlikoff characterized the agreement as upholding academic freedom while securing critical research funding, but the deal requires Cornell to comply with the Trump administration's interpretation of civil rights laws on issues involving antisemitism, racial discrimination, and transgender issues—interpretations that have been used to target universities' diversity programs, student protest rights, and policies protecting LGBTQ students.
+Under the agreement, Cornell will pay the United States thirty million dollars over the next three years, according to the Justice Department's release. Cornell will also invest thirty million dollars through 2028 in agriculture and farming research, according to the same release.
 
-The agreement mandates annual campus climate surveys to ensure Jewish student safety and that antisemitism is being addressed, creating ongoing federal oversight mechanisms that extend beyond traditional civil rights enforcement. The financial pressure weaponized federal research funding—historically awarded through competitive peer review based on scientific merit—as a tool to extract both monetary payments and policy concessions from universities. The settlements established a troubling precedent where universities must effectively purchase their way out of politically motivated investigations by paying the federal government and accepting permanent monitoring of campus speech, student activities, and institutional policies, fundamentally compromising university autonomy and academic freedom under threat of financial starvation.
+The Justice Department's release says the United States will close its pending investigations into the university's admissions policies and other civil rights concerns. The White House fact sheet says the agreement closes pending Title VI and Title IX investigations. The fact sheet says Title VII investigations related to allegations of discrimination in Cornell's employment practices remain ongoing. NBC News reported that the administration had withheld $250 million in federal research funding in April.
+
+The agreement states that it is not an admission in whole or in part by either party. It runs until December 31, 2028. Cornell will conduct annual surveys to evaluate the campus climate for Cornell students, according to the agreement.
 
 ## Update (2025-11-07, release date): The signature block for the United States lists the Civil Rights Division's Assistant Attorney General; HHS signs through its Office for Civil Rights
 

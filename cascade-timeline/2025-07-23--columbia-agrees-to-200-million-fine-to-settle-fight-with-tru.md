@@ -3,7 +3,7 @@ type: timeline_event
 id: 2025-07-23--columbia-agrees-to-200-million-fine-to-settle-fight-with-tru
 date: 2025-07-23
 title: Columbia agrees to $200 million fine to settle fight with Trump
-description: Columbia University agreed to pay a $200 million fine over three years plus $21 million to the EEOC to settle investigations and restore federal funding that the Trump administration had frozen, marking the first major university settlement in Trump's push for control over higher education
+description: Columbia University agreed to pay the United States $200 million and an additional $21 million to settle EEOC investigations, with terminated HHS and NIH grants to be restored
 status: reported
 importance: 9
 location: Washington, D.C.
@@ -61,8 +61,74 @@ notes: Event from comprehensive kleptocracy timeline tracking.
 capture_lanes:
 - Regulatory Capture
 - Financial Capture
-verification: captured
+date_kind: agreement date, as reported
+event_date_claim: u1
+source_published_date: '2025-07-24'
+verification: source-verified
 claims:
+- id: c1
+  type: figure
+  value: $200 million
+  span: agreed Wednesday to pay a $200 million fine to resolve a Trump administration investigation
+  url: https://www.axios.com/2025/07/24/columbia-trump-federal-funding-deal
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: figure
+  value: $21 million
+  span: The agreement also calls for the college to pay an additional $21 million to settle investigations brought by the U.S. Equal Employment Opportunity Commission.
+  url: https://www.axios.com/2025/07/24/columbia-trump-federal-funding-deal
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: figure
+  value: $400 million
+  span: The administration had pulled about $400 million in federal grants and contracts from the university in March
+  url: https://www.axios.com/2025/07/24/columbia-trump-federal-funding-deal
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: date
+  value: in March
+  span: The administration had pulled about $400 million in federal grants and contracts from the university in March
+  url: https://www.axios.com/2025/07/24/columbia-trump-federal-funding-deal
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: figure
+  value: three years
+  span: 3. The duration of this Agreement will be three years to the day from the Effective Date.
+  url: https://president.columbia.edu/sites/president.columbia.edu/files/content/July%202025%20Announcement/Columbia%20University%20Resolution%20Agreement.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: quote
+  value: payable in equal installments
+  span: 10. In settlement and compromise of the Released Claims in this Agreement Columbia shall pay the United States the sum of Two Hundred Million Dollars ($200,000,000), payable in equal installments.
+  url: https://president.columbia.edu/sites/president.columbia.edu/files/content/July%202025%20Announcement/Columbia%20University%20Resolution%20Agreement.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: restore to Columbia those Terminated Grants by HHS or NIH
+  span: 7. In consideration for entering into this Agreement the United States shall restore to Columbia those Terminated Grants by HHS or NIH upon the Effective Date of this Agreement.
+  url: https://president.columbia.edu/sites/president.columbia.edu/files/content/July%202025%20Announcement/Columbia%20University%20Resolution%20Agreement.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - type: date
   value: Wednesday
   span: Columbia University agreed Wednesday to pay a $200 million fine to resolve a Trump administration investigation
@@ -114,7 +180,9 @@ updates:
   cluster: title-vi-university-agreements
 ---
 
-Columbia University agreed to pay a $200 million fine to settle federal investigations into alleged discrimination violations after the Trump administration froze $1.3 billion in funding and terminated grants
+Columbia University agreed to pay a $200 million fine to resolve federal investigations, according to Axios. Axios reported that the agreement also calls for Columbia to pay an additional $21 million to settle investigations brought by the U.S. Equal Employment Opportunity Commission.
+
+The administration had pulled about $400 million in federal grants and contracts from the university in March, according to Axios. Under the agreement, the United States shall restore to Columbia those Terminated Grants by HHS or NIH, according to the posted text. The agreement says Columbia shall pay the United States its settlement sum "payable in equal installments." The agreement runs three years.
 
 ## Update (2025-07-23, agreement date, as reported): The signature page lists the departments of Justice, Education and Health and Human Services
 
