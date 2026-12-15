@@ -16,6 +16,9 @@ tags:
 - primary-source
 actors:
 - Brown University
+- Pamela Bondi
+- Linda E. McMahon
+- Robert F. Kennedy Jr.
 - U.S. Department of Education
 - U.S. Department of Health and Human Services
 - U.S. Department of Justice
@@ -167,9 +170,68 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-10-22'
+- type: date
+  value: July 30, 2025
+  span: 'The White House July 30, 2025 SECURING HISTORIC SETTLEMENT WITH BROWN UNIVERSITY: Today, President Donald J. Trump secured a historic settlement with Brown University'
+  url: https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-secures-major-settlement-with-brown-university/
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: Attorney General Pamela Bondi
+  span: 'Attorney General Pamela Bondi Secretary Linda E. McMahon For: Department of Justice For: Department of Education For: Brown University Secretary Robert F. Kennedy, Jr. For: Department of Health and Human Services'
+  url: https://www.brown.edu/sites/default/files/brown-and-united-states-resolution-agreement_July-30-2025.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: those inquiries opened by HHS OCR and Ed. OCR
+  span: “Investigations” means those inquiries opened by HHS OCR and Ed. OCR.
+  url: https://www.brown.edu/sites/default/files/brown-and-united-states-resolution-agreement_July-30-2025.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: by HHS and Ed.
+  span: Permanently close any and all pending Investigations or compliance reviews by HHS and Ed. regarding Brown’s compliance with anti-discrimination laws
+  url: https://www.brown.edu/sites/default/files/brown-and-united-states-resolution-agreement_July-30-2025.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: regarding Brown’s compliance with Title VI’s prohibition against discrimination based on race in undergraduate admissions
+  span: permanently close any and all pending Investigations, compliance reviews, or inquiries by the United States Department of Justice regarding Brown’s compliance with Title VI’s prohibition against discrimination based on race in undergraduate admissions.
+  url: https://www.brown.edu/sites/default/files/brown-and-united-states-resolution-agreement_July-30-2025.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-15'
+updates:
+- date: '2025-07-30'
+  date_kind: announcement date
+  heading: The signature page lists the departments of Justice, Education and Health and Human Services; the Justice closure is limited to admissions
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: title-vi-university-agreements
 ---
 
-Brown University and the United States signed a resolution agreement closing Education Department, Health and Human Services and Justice Department inquiries. **Dates.** July 30, 2025 is the date on the White House fact sheet. The signature line of the scanned agreement reads Day of July, 2025, after an ordinal that OCR reads as 30. The effective date is defined by execution by all parties, and no separate effective date was read.
+Brown University and the United States signed a resolution agreement closing the Education Department and Health and Human Services inquiries it names; the Justice Department closure it describes is limited to inquiries about race in undergraduate admissions (see the update below). **Dates.** July 30, 2025 is the date on the White House fact sheet. The signature line of the scanned agreement reads Day of July, 2025, after an ordinal that OCR reads as 30. The effective date is defined by execution by all parties, and no separate effective date was read.
 
 **Payment.** Brown agrees to pay $50,000,000 to state workforce development organizations over the ten years following the Effective Date; the White House fact sheet describes the same payment as $50 million. The text read contains no payment from Brown to the United States.
 
@@ -178,3 +240,9 @@ Brown University and the United States signed a resolution agreement closing Edu
 **Data and oversight.** Brown provides admissions data "broken down by race, color, grade point average, and performance on standardized tests" each year, and the data "subjected to a comprehensive audit by the United States." Brown also provides "a confidential electronic sortable spreadsheet" of national-origin and shared-ancestry complaints to both civil rights offices. The text creates no named monitor or administrator: "either OCR may visit Brown, interview staff, and request such additional reports or data." The White House fact sheet says "The agreement establishes a three-year monitoring period"; the text's own term is "three (3) years to the day" from the Effective Date.
 
 **Admission and breach.** The agreement says it "is not an admission in whole or in part" and that "Brown expressly denies liability." A party alleging a violation gives written notice and "a reasonable opportunity to cure the alleged violation." The numbered paragraphs in the OCR text skip from the admissions-data paragraph to the dispute paragraph; whether a paragraph was dropped in the scan was not settled.
+
+## Update (2025-07-30, announcement date): The signature page lists the departments of Justice, Education and Health and Human Services; the Justice closure is limited to admissions
+
+The scanned signature page lists Attorney General Pamela Bondi for the Department of Justice, Secretary Linda E. McMahon for the Department of Education, a line for Brown University and Secretary Robert F. Kennedy, Jr. for the Department of Health and Human Services.
+
+The agreement defines "Investigations" as "those inquiries opened by HHS OCR and Ed. OCR." The United States agrees to close pending Investigations or compliance reviews "by HHS and Ed." It separately agrees to close Department of Justice inquiries "regarding Brown’s compliance with Title VI’s prohibition against discrimination based on race in undergraduate admissions."

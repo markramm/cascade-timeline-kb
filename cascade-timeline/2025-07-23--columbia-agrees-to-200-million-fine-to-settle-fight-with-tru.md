@@ -4,12 +4,15 @@ id: 2025-07-23--columbia-agrees-to-200-million-fine-to-settle-fight-with-tru
 date: 2025-07-23
 title: Columbia agrees to $200 million fine to settle fight with Trump
 description: Columbia University agreed to pay a $200 million fine over three years plus $21 million to the EEOC to settle investigations and restore federal funding that the Trump administration had frozen, marking the first major university settlement in Trump's push for control over higher education
-status: confirmed
+status: reported
 importance: 9
 location: Washington, D.C.
 actors:
 - Donald Trump
 - Trump Administration
+- Pamela Bondi
+- Linda E. McMahon
+- Robert F. Kennedy Jr.
 tags:
 - education-control
 - regulatory-capture
@@ -46,6 +49,11 @@ sources:
   outlet: Al Jazeera
   date: '2025-07-24'
   tier: 1
+- title: Resolution Agreement between the United States and Columbia University, as posted by Columbia
+  url: https://president.columbia.edu/sites/president.columbia.edu/files/content/July%202025%20Announcement/Columbia%20University%20Resolution%20Agreement.pdf
+  publisher: Columbia University
+  date: '2025-07-23'
+  tier: 1
 connections: []
 patterns:
 - kleptocratic-capture
@@ -53,6 +61,63 @@ notes: Event from comprehensive kleptocracy timeline tracking.
 capture_lanes:
 - Regulatory Capture
 - Financial Capture
+verification: captured
+claims:
+- type: date
+  value: Wednesday
+  span: Columbia University agreed Wednesday to pay a $200 million fine to resolve a Trump administration investigation
+  url: https://www.axios.com/2025/07/24/columbia-trump-federal-funding-deal
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: Attorney General Pamela Bondi
+  span: 'Attorney General Pamela Bondi Secretary Linda E. McMahon For: The Department of Justice For: The Department of Education'
+  url: https://president.columbia.edu/sites/president.columbia.edu/files/content/July%202025%20Announcement/Columbia%20University%20Resolution%20Agreement.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: Secretary Robert F. Kennedy, Jr.
+  span: 'Secretary Robert F. Kennedy, Jr. University in the City of New York For: The Department of Health and Human Services'
+  url: https://president.columbia.edu/sites/president.columbia.edu/files/content/July%202025%20Announcement/Columbia%20University%20Resolution%20Agreement.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: those inquiries opened by HHS OCR, Ed. OCR, and the United States Department of Justice
+  span: “Investigations” means those inquiries opened by HHS OCR, Ed. OCR, and the United States Department of Justice.
+  url: https://president.columbia.edu/sites/president.columbia.edu/files/content/July%202025%20Announcement/Columbia%20University%20Resolution%20Agreement.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
+updates:
+- date: '2025-07-23'
+  date_kind: agreement date, as reported
+  heading: The signature page lists the departments of Justice, Education and Health and Human Services
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: title-vi-university-agreements
 ---
 
 Columbia University agreed to pay a $200 million fine to settle federal investigations into alleged discrimination violations after the Trump administration froze $1.3 billion in funding and terminated grants
+
+## Update (2025-07-23, agreement date, as reported): The signature page lists the departments of Justice, Education and Health and Human Services
+
+The posted agreement's signature page lists Attorney General Pamela Bondi for the Department of Justice, Secretary Linda E. McMahon for the Department of Education and Secretary Robert F. Kennedy, Jr. for the Department of Health and Human Services.
+
+The agreement defines "Investigations" as "those inquiries opened by HHS OCR, Ed. OCR, and the United States Department of Justice."

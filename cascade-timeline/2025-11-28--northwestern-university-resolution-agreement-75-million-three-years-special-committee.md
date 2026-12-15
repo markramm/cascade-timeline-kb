@@ -18,6 +18,7 @@ actors:
 - Northwestern University
 - Henry S. Bienen
 - Harmeet K. Dhillon
+- Paula M. Stannard
 - U.S. Department of Justice
 - U.S. Department of Education
 - U.S. Department of Health and Human Services
@@ -226,9 +227,78 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-10-22'
+- type: date
+  value: November 28, 2025
+  span: Agreement to Restore Federal Funds November 28, 2025 Henry S. Bienen Dear members of the Northwestern community,
+  url: https://www.northwestern.edu/leadership-notes/2025/agreement-to-restore-federal-funds.html
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: those inquiries opened by the United States into Northwestern, including but not limited to inquiries opened by HHS OCR, Ed. OCR, and DOJ as of the Effective Date
+  span: '"Investigations" means those inquiries opened by the United States into Northwestern, including but not limited to inquiries opened by HHS OCR, Ed. OCR, and DOJ as of the Effective Date of this Agreement.'
+  url: https://www.northwestern.edu/president/docs/resolution-agreement-united-states-northwestern.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: DOJ Civil Rights Division inquiries into Title VI compliance regarding race discrimination in admissions
+  span: (3) DOJ Civil Rights Division inquiries into Title VI compliance regarding race discrimination in admissions, as well as any other pending Investigations or claims.
+  url: https://www.northwestern.edu/president/docs/resolution-agreement-united-states-northwestern.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: Harmeet K. Dhillon
+  span: 'For Northwestern University Henry S. Bienen Interim President, Northwestern University 633 Clark Street Evanston, IL 60208 For the United States: The Honorable Harmeet K. Dhillon Assistant Attorney General U.S. Department of Justice, Civil Rights Division 950 Pennsylvania Avenue, N.W. Washington, D.C. 20530 For the Department of Health and Human Services: Paula M. Stannard Director, Office for Civil Rights U.S. Department of Health & Human Services 200 Independence Avenue, S.W. Washington, D.C. 20201 Dated: 11/28/2025'
+  url: https://www.northwestern.edu/president/docs/resolution-agreement-united-states-northwestern.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: unreachable
+  checked: '2026-12-15'
+- type: attribution
+  value: Paula M. Stannard
+  span: 'For Northwestern University Henry S. Bienen Interim President, Northwestern University 633 Clark Street Evanston, IL 60208 For the United States: The Honorable Harmeet K. Dhillon Assistant Attorney General U.S. Department of Justice, Civil Rights Division 950 Pennsylvania Avenue, N.W. Washington, D.C. 20530 For the Department of Health and Human Services: Paula M. Stannard Director, Office for Civil Rights U.S. Department of Health & Human Services 200 Independence Avenue, S.W. Washington, D.C. 20201 Dated: 11/28/2025'
+  url: https://www.northwestern.edu/president/docs/resolution-agreement-united-states-northwestern.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: unreachable
+  checked: '2026-12-15'
+- type: date
+  value: 11/28/2025
+  span: 'For Northwestern University Henry S. Bienen Interim President, Northwestern University 633 Clark Street Evanston, IL 60208 For the United States: The Honorable Harmeet K. Dhillon Assistant Attorney General U.S. Department of Justice, Civil Rights Division 950 Pennsylvania Avenue, N.W. Washington, D.C. 20530 For the Department of Health and Human Services: Paula M. Stannard Director, Office for Civil Rights U.S. Department of Health & Human Services 200 Independence Avenue, S.W. Washington, D.C. 20201 Dated: 11/28/2025'
+  url: https://www.northwestern.edu/president/docs/resolution-agreement-united-states-northwestern.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: unreachable
+  checked: '2026-12-15'
+updates:
+- date: '2025-11-28'
+  date_kind: announcement date
+  heading: The signature page is dated 11/28/2025 and carries Dhillon's signature line for the United States
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  event_date_claim: u1
+  verification: captured
+  captured_by: capture-watch
+  cluster: title-vi-university-agreements
 ---
 
-Northwestern University and the United States, through the Justice, Education and Health and Human Services departments, signed a resolution agreement. **Dates.** Northwestern's interim president announced it in a message dated November 28, 2025: "the University reached an agreement with the federal government." The signature page of the posted PDF carries a handwritten date line that does not read reliably, so no signature date is stated here; the effective date is set by execution by all parties.
+Northwestern University and the United States, through the Justice, Education and Health and Human Services departments, signed a resolution agreement. **Dates.** Northwestern's interim president announced it in a message dated November 28, 2025: "the University reached an agreement with the federal government." The signature page of the posted PDF is an image with no text layer; its handwritten date line and signature lines are described in the update below. The effective date is set by execution by all parties.
 
 **Payment and federal side.** Northwestern "shall pay the sum of $75,000,000 to the United States" in installments; Northwestern's own FAQ says $75 million. For its part the United States provides "the financial equivalent of the costs associated with the Terminated Grants" listed in Appendix A, and the agreement excludes other terminated grants from that provision.
 
@@ -239,3 +309,9 @@ Northwestern University and the United States, through the Justice, Education an
 **Data.** Northwestern gives the Assistant Attorney General a spreadsheet of complaints to its Office of Civil Rights and Title IX Compliance reaching back to October 7, 2023, and provides admissions data "broken down by race, ethnicity, grade point average, and performance on standardized tests."
 
 **Admission, limits and breach.** The agreement "is not an admission in whole or in part" and "Northwestern expressly denies liability." It also says no provision "shall be construed as giving the United States authority to dictate faculty hiring, University hiring, admission decisions," among other things. Disputes may go to a "non-binding Arbitration" yielding an advisory decision, then to court in the "Northern District of Illinois."
+
+## Update (2025-11-28, announcement date): The signature page is dated 11/28/2025 and carries Dhillon's signature line for the United States
+
+The signature page of the posted PDF has no text layer, so its contents were read from the page image. Its signature lines are for Henry S. Bienen, Interim President, for Northwestern University; for the United States, the Honorable Harmeet K. Dhillon, Assistant Attorney General, Civil Rights Division; and for the Department of Health and Human Services, Paula M. Stannard, Director of the Office for Civil Rights. The handwritten date line reads 11/28/2025.
+
+The agreement defines "Investigations" as "those inquiries opened by the United States into Northwestern, including but not limited to inquiries opened by HHS OCR, Ed. OCR, and DOJ as of the Effective Date." Its released claims include "DOJ Civil Rights Division inquiries into Title VI compliance regarding race discrimination in admissions."
