@@ -15,6 +15,8 @@ claims:
   url: http://web.archive.org/web/20260826125818/https://www.sos.mn.gov/about-the-office/news-room/secretary-simon-issues-response-to-letter-from-the-us-department-of-justice/
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c2
   type: quote
   value: At best, this latest letter is an unnecessary distraction
@@ -23,6 +25,8 @@ claims:
   url: http://web.archive.org/web/20260826125818/https://www.sos.mn.gov/about-the-office/news-room/secretary-simon-issues-response-to-letter-from-the-us-department-of-justice/
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c3
   type: quote
   value: we abide by them all
@@ -31,6 +35,8 @@ claims:
   url: http://web.archive.org/web/20260826125818/https://www.sos.mn.gov/about-the-office/news-room/secretary-simon-issues-response-to-letter-from-the-us-department-of-justice/
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c4
   type: quote
   value: could be subject to criminal liability
@@ -39,6 +45,8 @@ claims:
   url: http://web.archive.org/web/20260826125818if_/https://www.sos.mn.gov/media/h34ox5rq/772026-minnesota-letter-and-memo.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c5
   type: figure
   value: five days
@@ -47,6 +55,49 @@ claims:
   url: http://web.archive.org/web/20260826125818if_/https://www.sos.mn.gov/media/h34ox5rq/772026-minnesota-letter-and-memo.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: July 10, 2026
+  span: July 10, 2026 Harmeet Dhillon Assistant Attorney General
+  qualifier: Harmeet
+  url: https://www.sos.mn.gov/media/frsp3rbh/mn-oss-response-to-7-7-26-letter.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: Lauren Bethke General Counsel
+  qualifier: Sincerely
+  span: Sincerely, Lauren Bethke General Counsel Office of the Minnesota Secretary of State
+  url: https://www.sos.mn.gov/media/frsp3rbh/mn-oss-response-to-7-7-26-letter.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: Minnesota has always complied with
+  qualifier: always complied
+  span: I write in response to your July 7, 2026, letter. Minnesota has always complied with, and will continue to comply with, federal election laws.
+  url: https://www.sos.mn.gov/media/frsp3rbh/mn-oss-response-to-7-7-26-letter.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: has not asked any questions
+  qualifier: To date
+  span: To date, the Department of Justice has not asked any questions nor provided any basis to suggest those practices violate federal elections law.
+  url: https://www.sos.mn.gov/media/frsp3rbh/mn-oss-response-to-7-7-26-letter.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
+
 tags:
 - election-capture
 - voter-rolls
@@ -67,13 +118,35 @@ sources:
   publisher: U.S. Department of Justice, Civil Rights Division
   date: '2026-07-07'
   tier: 1
+- title: Letter, Bethke (Minnesota Secretary of State's general counsel) to Dhillon, July 10, 2026
+  url: https://www.sos.mn.gov/media/frsp3rbh/mn-oss-response-to-7-7-26-letter.pdf
+  publisher: Minnesota Office of the Secretary of State
+  date: '2026-07-10'
+  tier: 1
 related_events:
 - 2026-07-07--doj-threatens-criminal-prosecution-election-officials-50-states
 capture_lanes:
 - Electoral Manipulation
-verification: captured
+verification: source-verified
+updates:
+- date: '2026-07-10'
+  date_kind: letter date
+  heading: The reply letter is signed by the office's general counsel
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: doj-july-7-election-officer-letters
 ---
 
 The Minnesota Secretary of State's July 10, 2026 release says Simon received a letter from Dhillon on July 7 and that his office issued a formal reply on July 10. The letter, which the release links, is a notice that election officers face criminal exposure: it says an election officer who knowingly retains noncitizens on the state's voter list "could be subject to criminal liability," and asks for a response within five days. Simon's statement calls it "an unnecessary distraction" from running elections and says "we abide by them all."
 
-This is the state-level view of the July 7 notice the timeline carries as [[2026-07-07--doj-threatens-criminal-prosecution-election-officials-50-states]]. The state's reply letter, linked from the release, was not retrievable for this pass.
+This is the state-level view of the July 7 notice the timeline carries as [[2026-07-07--doj-threatens-criminal-prosecution-election-officials-50-states]]. The state's reply letter, linked from the release, was not retrievable when this entry was written; it is read in the update below.
+
+## Update (2026-07-10, letter date): The reply letter is signed by the office's general counsel
+
+The Minnesota reply letter, now read, is dated July 10, 2026 and addressed to Dhillon. It is signed by Lauren Bethke, General Counsel of the Office of the Minnesota Secretary of State, and the letterhead carries Simon's name. It says Minnesota has always complied with federal election laws. It also says the Department of Justice has not asked any questions about the list-maintenance information the office sent it almost a year earlier.
