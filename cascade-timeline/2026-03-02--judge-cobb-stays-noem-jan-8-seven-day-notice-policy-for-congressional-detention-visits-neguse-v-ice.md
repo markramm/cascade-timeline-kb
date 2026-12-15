@@ -109,6 +109,51 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-14'
+- type: date
+  value: January 8, 2026
+  span: 'Washington, DC 20528 January 8, 2026 MEMORANDUM FOR: Todd M. Lyons Acting Director for U.S. Immigration and Customs Enforcement'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283200/gov.uscourts.dcd.283200.39.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: 01/10/26
+  span: Case 1:25-cv-02463-JMC Document 39-1 Filed 01/10/26 Page 1 of 2
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283200/gov.uscourts.dcd.283200.39.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: In June 2025, following significant and sometimes violent incidents at ICE facilities, I directed that requests by Members of Congress to visit an ICE facility be submitted at least seven days in advance of the visit.
+  span: In June 2025, following significant and sometimes violent incidents at ICE facilities, I directed that requests by Members of Congress to visit an ICE facility be submitted at least seven days in advance of the visit.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283200/gov.uscourts.dcd.283200.39.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: Acting Director for U.S. Immigration and Customs Enforcement
+  span: Todd M. Lyons Acting Director for U.S. Immigration and Customs Enforcement Holly C. Mehringer Senior Officer Performing the Duties of the Chief Financial Officer
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283200/gov.uscourts.dcd.283200.39.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: 39-1
+  span: Case 1:25-cv-02463-JMC Document 39-1 Filed 01/10/26 Page 1 of 2
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283200/gov.uscourts.dcd.283200.39.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-15'
 tags:
 - congressional-oversight
 - ice-detention
@@ -131,12 +176,31 @@ sources:
   publisher: U.S. District Court for the District of Columbia (via CourtListener RECAP)
   date: '2025-12-17'
   tier: 1
+- title: Neguse v. ICE, No. 1:25-cv-02463 (D.D.C.), ECF 39-1, DHS Secretary memorandum of Jan. 8, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283200/gov.uscourts.dcd.283200.39.1.pdf
+  publisher: U.S. District Court for the District of Columbia (via CourtListener RECAP)
+  date: '2026-01-10'
+  tier: 1
 related_events:
 - 2025-07-30--congress-sues-ice-detention-access
 - 2025-07-28--ice-denies-congress-detention-oversight
 - 2026-01-10--omar-craig-morrison-let-into-whipple-then-told-to-leave-dhs-cites-seven-day-notice
 coverage: []
 summary: On March 2, 2026, Judge Jia Cobb stayed a January 8 memorandum in which Secretary Noem reinstated an advance-notice rule for Members of Congress visiting ICE detention facilities, to be funded exclusively with One Big Beautiful Bill Act money.
+updates:
+- date: '2026-01-08'
+  date_kind: date the memorandum bears
+  heading: Noem's January 8 memorandum, as filed in the case
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: congressional-detention-access
 ---
 
 On March 2, 2026, Judge Jia M. Cobb of the U.S. District Court for the District of Columbia stayed a DHS policy requiring Members of Congress to give seven days' notice before visiting ICE detention facilities. The case is *Neguse v. U.S. Immigration and Customs Enforcement*, No. 1:25-cv-02463.
@@ -158,3 +222,9 @@ The order stayed the January 8 notice policy, including what the court called a 
 ## Why it matters
 
 The funding of ICE detention and the rules on who may enter detention facilities run through the same appropriations. Which money a facility is run on bears on whether the rider reaches it. The opinion is a primary account of that link.
+
+## Update (2026-01-08, date the memorandum bears): Noem's January 8 memorandum, as filed in the case
+
+The January 8, 2026 memorandum is Document 39-1 in the court record, filed 01/10/26. It is addressed to the Acting Director of U.S. Immigration and Customs Enforcement and to the Senior Official Performing the Duties of the Chief Financial Officer. In it, Secretary Noem wrote: "In June 2025, following significant and sometimes violent incidents at ICE facilities, I directed that requests by Members of Congress to visit an ICE facility be submitted at least seven days in advance of the visit."
+
+The June 2025 direction itself was not read. The signature on the filed copy is an image, so this update relies on the text only.

@@ -67,7 +67,56 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-10-19'
+- type: date
+  value: 02/24/2026
+  span: Proponent Review (02/24/2026) • Project Approved (02/24/2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.26.3.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: 02/06/2026
+  span: Environmental Review (02/06/2026) • Senior Environmental Review (02/06/2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.26.3.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: 02/09/2026
+  span: 'Start Date: 02/09/2026 - End Date: On-Going'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.26.3.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: is proposing to acquire and retrofit an existing industrial facility
+  span: ICE is proposing to acquire and retrofit an existing industrial facility located at 1879 Route 46, Roxbury Township, NJ 07054 to serve as a Detention Processing Center.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.26.3.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
 event_date_claim: c1
+updates:
+- date: '2026-02-24'
+  date_kind: action proponent's review and approval date on the record
+  heading: Dates on the Roxbury record's project page
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-warehouse-nepa
 ---
 
 DHS put a Record of Environmental Consideration for the Roxbury warehouse into the New Jersey court record as Exhibit 1 to its opposition to the state's injunction motion. The document states that the action "is categorically excluded under current DHS CATEX E2*,D1,C1".
@@ -77,3 +126,9 @@ The record's digital signatures are dated 02/06/2026 for the preparer and the ap
 **Why it matters.** Corpus work had placed Roxbury among sites where no categorical-exclusion document exists, based on the state's complaint. Roxbury belongs with Williamsport and Romulus as a site where DHS invoked the exclusion stack.
 
 **Not established.** The exhibit carries no form number that was read. No ruling on this record was read.
+
+## Update (2026-02-24, action proponent's review and approval date on the record): Dates on the Roxbury record's project page
+
+The exhibit's project page lists the action proponent's review and the project approval both on 02/24/2026. It lists preparation, environmental review and senior environmental review on 02/06/2026. The same page gives a proposed start date of 02/09/2026.
+
+The project description says ICE "is proposing to acquire and retrofit an existing industrial facility" at the Roxbury address, to serve as a Detention Processing Center. See also [[2026-02-25--morris-county-sr1a-roxbury-nj-warehouse-dhs-sales-price-129300000]].
