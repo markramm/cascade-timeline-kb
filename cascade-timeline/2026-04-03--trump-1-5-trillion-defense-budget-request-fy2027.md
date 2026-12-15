@@ -1,87 +1,142 @@
 ---
+type: timeline_event
 id: 2026-04-03--trump-1-5-trillion-defense-budget-request-fy2027
 date: '2026-04-03'
-type: timeline_event
-title: Trump Requests Record $1.5 Trillion Defense Budget for FY2027, Largest Year-Over-Year Increase Since WWII
+date_kind: the day the White House released the budget request, per CBS News; the fact sheet text carries no date
+title: White House FY2027 Topline Requests $1.5 Trillion in Total Defense Resources, $350 Billion of It Through Reconciliation
 importance: 9
 actors:
 - Donald Trump
-- Pete Hegseth
+- Department of War
 - U.S. Congress
 tags:
 - defense-budget
 - military-spending
-- golden-dome
-- iran-war
 - reconciliation
-- domestic-cuts
-sources:
-- title: Trump proposes $1.5 trillion defense budget, banking on $350 billion from reconciliation
-  url: https://breakingdefense.com/2026/04/trump-to-propose-1-5-trillion-defense-budget-banking-on-350-billion-from-reconciliation/
-  outlet: Breaking Defense
-  date: '2026-04-03'
-  tier: 1
-- title: Trump budget seeks $1.5 trillion in defense spending alongside domestic program cuts
-  url: https://www.npr.org/2026/04/03/nx-s1-5772701/trump-budget-defense-spending
-  outlet: NPR
-  date: '2026-04-03'
-  tier: 1
-- title: Trump requests record-breaking budget of $1.5 trillion for Pentagon
-  url: https://www.washingtonpost.com/politics/2026/04/03/trump-budget-pentagon-defense-spending/
-  outlet: Washington Post
-  date: '2026-04-03'
-  tier: 1
-- title: "Trump's 2027 budget asks Congress for $1.5 trillion in defense spending, with 10% cuts elsewhere"
-  url: https://www.cbsnews.com/news/trump-releases-proposal-blueprint-2027-budget/
-  outlet: CBS News
-  date: '2026-04-03'
-  tier: 1
-- title: Trump seeks $1.5 trillion for defense spending in 2027 budget request
-  url: https://thehill.com/homenews/administration/5814887-15t-defense-budget-request/
-  outlet: The Hill
-  date: '2026-04-03'
-  tier: 1
-- title: White House requests $1.5 trillion for defense spending in 2027 budget
-  url: https://www.npr.org/2026/04/03/nx-s1-5773095/white-house-requests-1-5-trillion-for-defense-spending-in-2027-budget
-  outlet: NPR
-  date: '2026-04-03'
-  tier: 1
+- golden-dome
 status: confirmed
 capture_lanes:
 - Military Capture
 - Fiscal Capture
+event_date_claim: c1
+source_published_date: '2026-04-03'
+revised: '2026-12-15'
+revision_note: "This entry was rebuilt from the White House fact sheet. The earlier version described the increase as \"roughly a 40% jump\"; the fact sheet says 42 percent. The earlier version also said the request included Iran war supplemental funding and that Palantir and Anduril were developing Golden Dome software; the fact sheet says neither, and those statements are removed."
+sources:
+- title: Fiscal Year 2027 Topline (White House fact sheet)
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/04/fiscal-year-2027-topline-fact-sheet.pdf
+  outlet: The White House
+  date: '2026-04-03'
+  tier: 1
+- title: Trump releases 2027 budget proposal
+  url: https://www.cbsnews.com/news/trump-releases-proposal-blueprint-2027-budget/
+  outlet: CBS News
+  date: '2026-04-03'
+  tier: 2
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: released the 92-page budget request on Friday
+  qualifier: released
+  span: The White House released the 92-page budget request on Friday, accompanied by several summaries of the administration's key priorities across the executive branch.
+  url: https://www.cbsnews.com/news/trump-releases-proposal-blueprint-2027-budget/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: figure
+  value: $1.5 trillion
+  qualifier: requests
+  span: The Budget builds upon the historic $1 trillion overall Defense topline for 2026 and requests $1.5 trillion in total budgetary resources for 2027.
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/04/fiscal-year-2027-topline-fact-sheet.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: figure
+  value: $445 billion or 42-percent
+  qualifier: increase
+  span: This is a $445 billion or 42-percent increase from the 2026 total resource level.
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/04/fiscal-year-2027-topline-fact-sheet.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: figure
+  value: $1.1 trillion
+  qualifier: includes
+  span: Of this amount, the Budget includes $1.1 trillion in base discretionary budget authority specifically for DOW in 2027.
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/04/fiscal-year-2027-topline-fact-sheet.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: figure
+  value: $350 billion
+  qualifier: request
+  span: The Budget also includes a request for $350 billion in additional mandatory resources through reconciliation for critical Administration priorities such as increasing access to critical munitions and further expansion of the defense industrial base.
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/04/fiscal-year-2027-topline-fact-sheet.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: quote
+  value: providing flexibility in maturing technology for delivery and allowing for acquisition approaches for portfolios of capabilities
+  qualifier: protects
+  span: The mandatory funding protects key priorities such as providing flexibility in maturing technology for delivery and allowing for acquisition approaches for portfolios of capabilities that broaden opportunities for new entrants.
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/04/fiscal-year-2027-topline-fact-sheet.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: Using reconciliation—which requires only a majority vote in the Congress— shifts the spending paradigm
+  qualifier: shifts
+  span: Using reconciliation—which requires only a majority vote in the Congress— shifts the spending paradigm by preventing these vital increases from being taken hostage by Democrats in exchange for wasteful nondefense spending increases.
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/04/fiscal-year-2027-topline-fact-sheet.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c8
+  type: quote
+  value: continuing to invest in innovative programs such as the Golden Dome for America
+  qualifier: continuing
+  span: The Budget request for the Department of War (DOW) advances President Trump’s delivery of peace through strength by reinvesting in the foundations of American military power— from defense industrial capacity to the readiness and health of the force—and ensuring the United States maintains the world’s most powerful and capable military by continuing to invest in innovative programs such as the Golden Dome for America.
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/04/fiscal-year-2027-topline-fact-sheet.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c9
+  type: figure
+  value: $73 billion, or 10 percent
+  qualifier: reduced
+  span: Nondefense spending is reduced by $73 billion, or 10 percent, while still providing support for our Nation’s veterans, seniors, law enforcement, and other critical priorities for the Federal Government.
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/04/fiscal-year-2027-topline-fact-sheet.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
-On April 3, 2026, President Trump released his FY2027 budget request calling for $1.5 trillion in total defense spending — the largest defense budget in U.S. history and the largest year-over-year increase since World War II, representing roughly a 40% jump from FY2026 levels.
+The White House FY2027 topline fact sheet says the Budget requests $1.5 trillion in total budgetary resources for the Department of War for 2027. The fact sheet calls this a $445 billion or 42-percent increase from the 2026 total resource level.
 
-## Budget Structure
+The fact sheet says $1.1 trillion of that is base discretionary budget authority. It says the Budget also includes a request for $350 billion in additional mandatory resources through reconciliation for critical Administration priorities such as increasing access to critical munitions and further expansion of the defense industrial base.
 
-The $1.5 trillion breaks down into two components:
+The fact sheet says the mandatory funding protects key priorities such as "providing flexibility in maturing technology for delivery and allowing for acquisition approaches for portfolios of capabilities".
 
-- **$1.1 trillion** in base Department of Defense funding — the first time base defense spending has exceeded $1 trillion
-- **$350 billion** requested through Congress's budget reconciliation process for "critical Administration priorities" including expanded munitions production and defense industrial base investments
+The fact sheet describes reconciliation this way: "Using reconciliation—which requires only a majority vote in the Congress— shifts the spending paradigm". The sentence goes on to say that the route prevents the increases from being taken hostage by Democrats.
 
-The reconciliation mechanism was significant: it allowed the administration to bypass the 60-vote Senate filibuster threshold and the traditional defense authorization process, routing defense spending through the same procedure used for tax and entitlement legislation.
+The fact sheet names Golden Dome once, saying the Budget continues "to invest in innovative programs such as the Golden Dome for America". It gives no Golden Dome dollar figure and names no contractor.
 
-## Key Programs
+The fact sheet says nondefense spending is reduced by $73 billion, or 10 percent.
 
-The budget request included funding for:
-- The **Golden Dome** missile defense shield ($185 billion program, with [[palantir|Palantir]] and [[2025-06-05--anduril-30-billion-valuation|Anduril]] developing the software)
-- Lockheed Martin F-35 fighter jets
-- Various warship construction
-- Iran war operations (supplemental spending folded into reconciliation)
-
-## Domestic Cuts
-
-To partially offset the military increase, the budget proposed $73 billion in cuts to nondefense federal spending, including:
-- Health research funding
-- K-12 and higher education programs
-- Renewable energy and climate grants
-- Low-Income Home Energy Assistance Program (LIHEAP)
-- Community development block grants
-
-The 10% across-the-board reduction to domestic discretionary spending continued the pattern established in the [[2025-07-28--trump-s-budget-bill-benefits-private-immigration-detention-c|One Big Beautiful Bill]] reconciliation process — redirecting public investment from social infrastructure to military and enforcement infrastructure.
-
-## Context
-
-The budget request arrived the same day an F-15E was shot down over Iran, the same week Trump fired the Army Chief of Staff, and in the fifth week of a war that intelligence assessments suggested was not achieving its objectives as quickly as advertised. The scale of the request — particularly the $350 billion reconciliation component — suggested the administration was preparing for a prolonged conflict rather than the rapid victory it had initially projected.
+CBS News reported that the White House released the 92-page budget request on Friday.
