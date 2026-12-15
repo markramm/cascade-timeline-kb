@@ -35,6 +35,11 @@ sources:
   publisher: Democracy Defenders Fund
   date: '2026-12-02'
   tier: 2
+- title: "Tom Homan was investigated for accepting $50,000 from undercover FBI agents. Trump's DOJ shut it down. (Carol Leonnig and Ken Dilanian)"
+  url: https://www.ms.now/news/tom-homan-cash-contracts-trump-doj-investigation-rcna232568
+  publisher: MS NOW (then MSNBC)
+  date: '2025-09-20'
+  tier: 2
 capture_lanes:
 - Systematic Corruption
 status: reported
@@ -75,6 +80,17 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: guardrails
+- date: '2025-09-20'
+  date_kind: publication date of the MS NOW report
+  heading: MS NOW's report, a day before ABC's, says the investigation was officially closed after Patel asked for a status update
+  claims:
+  - u13
+  - u14
+  - u15
+  - u16
+  event_date_claim: u13
+  verification: source-verified
+  captured_by: task canon-homan-corrections
 corrections:
 - date: '2026-12-14'
   was: 'Two entries recorded the same September 2025 closure. One said Trump appointees including Emil Bove shut the investigation down in September 2025 after Kash Patel asked for a status update. The other carried a table contrasting Homan with Jerome Powell, a Cava restaurant bag, four listed charges, a Campaign Legal Center complaint and a line calling the closure "central to Article V of the impeachment grounds."'
@@ -244,6 +260,42 @@ claims:
   id: u12
   outcome: verified
   checked: '2026-12-15'
+- type: date
+  value: Sept. 20, 2025
+  span: Sept. 20, 2025, 3:45 PM EDT
+  url: https://www.ms.now/news/tom-homan-cash-contracts-trump-doj-investigation-rcna232568
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: In recent weeks, Trump appointees officially closed the investigation, after FBI Director Kash Patel requested a status update on the case, two of the people said.
+  span: In recent weeks, Trump appointees officially closed the investigation, after FBI Director Kash Patel requested a status update on the case, two of the people said.
+  url: https://www.ms.now/news/tom-homan-cash-contracts-trump-doj-investigation-rcna232568
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: the case indefinitely stalled soon after Donald Trump became president again in January, according to six sources familiar with the matter.
+  span: But the case indefinitely stalled soon after Donald Trump became president again in January, according to six sources familiar with the matter.
+  url: https://www.ms.now/news/tom-homan-cash-contracts-trump-doj-investigation-rcna232568
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: It’s unclear what reasons FBI and Justice Department officials gave for shutting down the investigation.
+  span: It’s unclear what reasons FBI and Justice Department officials gave for shutting down the investigation.
+  url: https://www.ms.now/news/tom-homan-cash-contracts-trump-doj-investigation-rcna232568
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
 ABC News reported on September 21, 2025, citing multiple sources familiar with the matter, that the Justice Department had shut down an investigation involving border czar Tom Homan, in which he had been recorded allegedly accepting cash from FBI agents posing as business executives. The sources said agents recorded Homan allegedly accepting a bag containing $50,000 while agreeing to potentially help the men obtain government contracts if Trump won the 2024 election.
@@ -263,3 +315,7 @@ Democracy Defenders Fund says the newly released records disclose that the Publi
 ABC News printed the Patel and Blanche statement in more than one paragraph. The paragraph that carries the review finding says the probe found no credible evidence of any criminal wrongdoing. The next paragraph says: "The Department’s resources must remain focused on real threats to the American people, not baseless investigations." The statement therefore gives a resources ground and a no-evidence ground together, and the Department's own words do not set them against each other.
 
 The Criminal Division pages released to Democracy Defenders Fund are images, so the red-shaded Homan row and the section's email on matters to close are recorded in the research ledger and not quoted here.
+
+## Update (2025-09-20, publication date of the MS NOW report): MS NOW's report, a day before ABC's, says the investigation was officially closed after Patel asked for a status update
+
+MS NOW (then MSNBC) published a report on Sept. 20, 2025. It says "the case indefinitely stalled soon after Donald Trump became president again in January, according to six sources familiar with the matter." It then says: "In recent weeks, Trump appointees officially closed the investigation, after FBI Director Kash Patel requested a status update on the case, two of the people said." It adds: "It’s unclear what reasons FBI and Justice Department officials gave for shutting down the investigation."
