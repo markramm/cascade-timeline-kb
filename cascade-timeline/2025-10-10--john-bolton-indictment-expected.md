@@ -10,11 +10,6 @@ actors:
 - U.S. Department of Justice
 - Trump Administration
 sources:
-- title: Trump Critic John Bolton to be Charged Soon
-  url: https://www.nbcnews.com/politics/justice-department/john-bolton-indictment-expected-rcna235123
-  date: '2025-10-10'
-  tier: 1
-  outlet: NBC News
 - title: Former Trump adviser John Bolton indicted on classified documents charges
   url: https://abcnews.go.com/US/prosecutors-expected-seek-grand-jury-indictment-former-trump/story?id=126472878
   date: '2025-10-16'
@@ -34,6 +29,13 @@ capture_lanes:
 - Regulatory Capture
 - Systematic Corruption
 status: reported
+corrections:
+- date: '2026-12-15'
+  was: 'The body said Bolton would be "the third major Trump critic to be indicted in October 2025, following James Comey and Letitia James", and closed with a sentence calling the indictments "coordinated weaponization of federal law enforcement for political revenge". The sources listed an NBC link dated Oct. 10.'
+  now: 'Comey was indicted Sept. 25, 2025, so "October" was wrong, and the closing sentence had no source; both are removed. The NBC link is a live blog from Oct. 2, 2025 with no Bolton item and is removed. The ABC link now holds the Oct. 16 report of the indictment itself; the Oct. 10 expected-indictment report this entry describes could not be re-read, so this entry stays unverified. See 2025-10-16--bolton-indicted-18-counts for the indictment.'
+  found_by: task refile-the-schiff-canon-entry-to-aug-8-and-add-two-dated-entries (2026-12-15)
+related_events:
+- 2025-10-16--bolton-indicted-18-counts
 ---
 
-Former National Security Adviser John Bolton faces imminent federal indictment on classified materials charges following FBI raids. This represents the third major Trump critic to be indicted in October 2025, following James Comey and Letitia James. The systematic pattern of indictments targeting Trump critics - using different legal theories but all involving Trump's personal enemies - demonstrates coordinated weaponization of federal law enforcement for political revenge. The charges against Bolton, a lifelong conservative who became critical of Trump, show that ideological alignment offers no protection from political prosecution.
+Former National Security Adviser John Bolton faced an expected federal indictment on classified materials charges, following FBI searches of his home and office in August 2025.
