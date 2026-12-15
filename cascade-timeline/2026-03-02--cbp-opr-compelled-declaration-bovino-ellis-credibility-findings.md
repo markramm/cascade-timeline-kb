@@ -284,7 +284,7 @@ sources:
     tier: 1
 related_events:
   - "2025-11-06--judge-ellis-finds-bovino-lied-preliminary-injunction"
-  - "2026-01-28--bovino-sidelined-minneapolis-homan-takes-command"
+  - "2026-01-26--bovino-sidelined-minneapolis-homan-takes-command"
   - "2026-03-03--bovino-criminal-investigation-minnesota-ice"
   - "2026-03-05--seventh-circuit-vacates-ellis-injunction-chicago-headline-club"
 updates:

@@ -104,7 +104,7 @@ sources:
   tier: 2
 related_events:
 - 2025-10-28--trump-purges-ice-leadership-replaces-with-loyal-cbp-officials
-- 2026-01-28--bovino-sidelined-minneapolis-homan-takes-command
+- 2026-01-26--bovino-sidelined-minneapolis-homan-takes-command
 ---
 
 On Feb. 2, 2026, NBC News published an email that Gregory Bovino, then the Border Patrol commander-at-large, wrote to Department of Homeland Security leaders in Washington. The email concerns a conversation with Todd Lyons, the acting director of Immigration and Customs Enforcement, during the Chicago operation in September 2025.

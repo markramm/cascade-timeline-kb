@@ -82,7 +82,7 @@ sources:
   date: '2026-02-23'
   tier: 1
 related_events:
-- 2026-01-28--bovino-sidelined-minneapolis-homan-takes-command
+- 2026-01-26--bovino-sidelined-minneapolis-homan-takes-command
 - 2026-02-12--homan-announces-operation-metro-surge-ends
 ---
 

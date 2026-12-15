@@ -38,7 +38,7 @@ sources:
     date: '2026-09-10'
     tier: 2
 related_events:
-  - 2026-01-28--bovino-sidelined-minneapolis-homan-takes-command
+  - 2026-01-26--bovino-sidelined-minneapolis-homan-takes-command
   - 2026-08-18--independent-tracker-records-5000th-ice-detainee-flown-out-msp
   - 2026-08-23--lianyong-wei-dies-ice-custody-saipan-cnmi-corrections
 coverage:
