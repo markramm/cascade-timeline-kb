@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-03-17--comer-subpoenas-bondi-epstein-deposition
 date: '2026-03-17'
-title: House Oversight Chairman Comer Subpoenas AG Bondi for Sworn Deposition on Epstein Files
+title: House Oversight Chairman Comer Subpoenas AG Bondi for an April 14 Deposition on Epstein Files
 importance: 7
 actors:
 - James Comer
@@ -13,19 +13,9 @@ tags:
 - congressional-oversight
 - subpoena
 sources:
-- title: Comer subpoenas AG Bondi for deposition on Epstein files
-  url: https://www.cnbc.com/2026/03/17/comer-subpoenas-bondi-epstein-deposition.html
-  outlet: CNBC
-  date: '2026-03-17'
-  tier: 1
-- title: House Oversight chairman demands Bondi sit for sworn deposition on Epstein document handling
-  url: https://www.cnn.com/2026/03/17/politics/comer-bondi-subpoena-epstein-deposition/index.html
-  outlet: CNN
-  date: '2026-03-17'
-  tier: 1
-- title: Bondi faces April deadline for Epstein deposition after Comer subpoena
-  url: https://www.reuters.com/legal/government/bondi-faces-april-deadline-epstein-deposition-comer-subpoena-2026-03-17/
-  outlet: Reuters
+- title: Subpoena cover letter to Attorney General Bondi, March 17, 2026
+  url: https://oversight.house.gov/wp-content/uploads/2026/03/03.17.2026-Subpoena-Cover-Letter-Bondi-FINAL.pdf
+  publisher: House Committee on Oversight and Government Reform
   date: '2026-03-17'
   tier: 1
 - title: Justice Department says Bondi won’t appear for Epstein deposition now that she’s no longer attorney general
@@ -44,10 +34,56 @@ sources:
   date: '2026-05-29'
   tier: 1
 status: reported
-verification: captured
+verification: source-verified
 capture_lanes:
 - Institutional Capture
+event_date_claim: c5
 claims:
+- type: date
+  value: March 17, 2026
+  span: March 17, 2026 The Honorable Pamela J. Bondi Attorney General U.S. Department of Justice
+  url: https://oversight.house.gov/wp-content/uploads/2026/03/03.17.2026-Subpoena-Cover-Letter-Bondi-FINAL.pdf
+  read: fetched
+  source_kind: primary
+  id: c5
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: April 14, 2026
+  span: Pursuant to this direction, please see the attached subpoena for you to appear at a deposition on April 14, 2026.
+  url: https://oversight.house.gov/wp-content/uploads/2026/03/03.17.2026-Subpoena-Cover-Letter-Bondi-FINAL.pdf
+  read: fetched
+  source_kind: primary
+  id: c1
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: March 4, 2026
+  span: On March 4, 2026, the Committee voted to approve a motion directing the Committee to authorize and issue a subpoena to you for a deposition.
+  url: https://oversight.house.gov/wp-content/uploads/2026/03/03.17.2026-Subpoena-Cover-Letter-Bondi-FINAL.pdf
+  read: fetched
+  source_kind: primary
+  id: c2
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: possible mismanagement of the federal government’s investigation of Mr. Jeffrey Epstein and Ms. Ghislaine Maxwell
+  span: The Committee on Oversight and Government Reform (Committee) is reviewing the possible mismanagement of the federal government’s investigation of Mr. Jeffrey Epstein and Ms. Ghislaine Maxwell
+  url: https://oversight.house.gov/wp-content/uploads/2026/03/03.17.2026-Subpoena-Cover-Letter-Bondi-FINAL.pdf
+  read: fetched
+  source_kind: primary
+  id: c3
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: directly responsible for overseeing the Department’s collection, review, and determinations regarding the release of files pursuant to the Epstein Files Transparency Act
+  span: As Attorney General, you are directly responsible for overseeing the Department’s collection, review, and determinations regarding the release of files pursuant to the Epstein Files Transparency Act, and the Committee therefore believes that you possess valuable insight into these efforts.
+  url: https://oversight.house.gov/wp-content/uploads/2026/03/03.17.2026-Subpoena-Cover-Letter-Bondi-FINAL.pdf
+  read: fetched
+  source_kind: primary
+  id: c4
+  outcome: verified
+  checked: '2026-12-15'
 - type: date
   value: Wednesday
   span: The Department of Justice said Wednesday that Pam Bondi will not appear for her upcoming deposition in the House Oversight Committee’s Jeffrey Epstein investigation given that she is no longer serving as the US attorney general.
@@ -137,13 +173,13 @@ updates:
   cluster: oversight-2027-canon-corrections
 ---
 
-On March 17, 2026, House Oversight Committee Chairman James Comer issued a subpoena requiring Attorney General Pam Bondi to appear for a sworn deposition on April 14 regarding the Department of Justice's handling of Jeffrey Epstein case files. The subpoena represented a significant escalation by the Republican chairman, who had grown increasingly frustrated with DOJ's refusal to provide transparent accounting of the Epstein-related documents.
+On March 17, 2026, House Oversight Committee Chairman James Comer sent Attorney General Pam Bondi a subpoena. The subpoena required her to appear at a deposition on April 14, 2026.
 
-The subpoena specifically demanded that Bondi testify under oath about decisions made within DOJ regarding the release, redaction, and handling of Epstein investigation files. Comer's committee had been seeking these materials for months, and DOJ's resistance had become a rare point of bipartisan frustration. The chairman indicated that the deposition format — rather than a public hearing — was chosen to allow for detailed questioning in a setting where evasive answers would carry legal consequences.
+The cover letter says the committee voted on March 4, 2026 to approve a motion directing the committee to issue the subpoena. The letter says the committee is reviewing the "possible mismanagement of the federal government’s investigation of Mr. Jeffrey Epstein and Ms. Ghislaine Maxwell".
 
-The move was notable because it came from a Republican chairman compelling testimony from a Republican administration's attorney general. Comer had publicly expressed frustration with what he characterized as DOJ stonewalling, suggesting that the Epstein file issue had created an unusual breach between congressional Republicans and the Trump DOJ. The April 14 deadline gave Bondi approximately four weeks to either comply or formally challenge the subpoena.
+The letter tells Bondi that, as Attorney General, she is "directly responsible for overseeing the Department’s collection, review, and determinations regarding the release of files pursuant to the Epstein Files Transparency Act".
 
-Legal observers noted that the subpoena put Bondi in a difficult position: defying a subpoena from a chairman of her own party would deepen bipartisan criticism, while testifying under oath about politically sensitive decisions carried its own risks. The Epstein files matter had become one of the few issues where significant numbers of Republican lawmakers were willing to publicly challenge the administration.
+<!-- Revision note, 2026-12-15: the earlier body was replaced; it described the deposition as sworn and gave reasons and a frustration account that the cover letter does not contain. The body now rests on the cover letter. -->
 
 ## Update (2026-04-08, date DOJ told the committee Bondi would not appear (CNN: 'said Wednesday')): DOJ said the subpoena no longer obligated Bondi to appear on April 14
 
