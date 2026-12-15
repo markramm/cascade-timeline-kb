@@ -63,6 +63,18 @@ updates:
   event_date_claim: u8
   verification: source-verified
   captured_by: task canon-blanche-corrections
+- date: '2025-09-21'
+  date_kind: publication date of the ABC News report
+  heading: The statement ABC printed gives a resources ground as well as no credible evidence
+  claims:
+  - u9
+  - u10
+  - u11
+  - u12
+  event_date_claim: u9
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: guardrails
 corrections:
 - date: '2026-12-14'
   was: 'Two entries recorded the same September 2025 closure. One said Trump appointees including Emil Bove shut the investigation down in September 2025 after Kash Patel asked for a status update. The other carried a table contrasting Homan with Jerome Powell, a Cava restaurant bag, four listed charges, a Campaign Legal Center complaint and a line calling the closure "central to Article V of the impeachment grounds."'
@@ -196,6 +208,42 @@ claims:
   id: u8
   outcome: verified
   checked: '2026-12-14'
+- type: date
+  value: September 21, 2025
+  span: September 21, 2025, 1:49 PM
+  url: https://abcnews.go.com/Politics/doj-ended-probe-border-czar-tom-homan-allegedly/story?id=125781386
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: The Department’s resources must remain focused on real threats to the American people, not baseless investigations.
+  span: '"The Department’s resources must remain focused on real threats to the American people, not baseless investigations. As a result, the investigation has been closed," Patel and Blanche said in their statement to ABC News.'
+  url: https://abcnews.go.com/Politics/doj-ended-probe-border-czar-tom-homan-allegedly/story?id=125781386
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: no credible evidence of any criminal wrongdoing
+  span: However, in a statement to ABC News, FBI Director Kash Patel and Deputy Attorney General Todd Blanche confirmed the probe and said it "was subjected to a full review by FBI agents and Justice Department prosecutors. They found no credible evidence of any criminal wrongdoing."
+  url: https://abcnews.go.com/Politics/doj-ended-probe-border-czar-tom-homan-allegedly/story?id=125781386
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: Patel and Blanche said in their statement to ABC News
+  span: '"The Department’s resources must remain focused on real threats to the American people, not baseless investigations. As a result, the investigation has been closed," Patel and Blanche said in their statement to ABC News.'
+  url: https://abcnews.go.com/Politics/doj-ended-probe-border-czar-tom-homan-allegedly/story?id=125781386
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
 ABC News reported on September 21, 2025, citing multiple sources familiar with the matter, that the Justice Department had shut down an investigation involving border czar Tom Homan, in which he had been recorded allegedly accepting cash from FBI agents posing as business executives. The sources said agents recorded Homan allegedly accepting a bag containing $50,000 while agreeing to potentially help the men obtain government contracts if Trump won the 2024 election.
@@ -209,3 +257,9 @@ On December 2, 2026, Democracy Defenders Fund published Justice Department Crimi
 ## Update (2026-12-14, review date of the released records): what the released Criminal Division records say about the closure
 
 Democracy Defenders Fund says the newly released records disclose that the Public Integrity Section ended its participation in the investigation in 2025. The Criminal Division's pages are page images with no text layer, so a script cannot re-check a quotation from them. A worker's reading by character recognition found two items in the production that give resource limits as the reason: a Public Integrity Section email sent on a case list, and the section's closing write-up on the Homan matter. Neither names Blanche. The reasons on file therefore differ: the Patel and Blanche statement gave no credible evidence, and the released emails give resources. The page references are in the research note on the Blanche canon corrections.
+
+## Update (2025-09-21, publication date of the ABC News report): The statement ABC printed gives a resources ground as well as no credible evidence
+
+ABC News printed the Patel and Blanche statement in more than one paragraph. The paragraph that carries the review finding says the probe found no credible evidence of any criminal wrongdoing. The next paragraph says: "The Department’s resources must remain focused on real threats to the American people, not baseless investigations." The statement therefore gives a resources ground and a no-evidence ground together, and the Department's own words do not set them against each other.
+
+The Criminal Division pages released to Democracy Defenders Fund are images, so the red-shaded Homan row and the section's email on matters to close are recorded in the research ledger and not quoted here.
