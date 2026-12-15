@@ -19,7 +19,7 @@ sources:
   title: The Rise or Fall of Iroquois Women
   author: Nancy Shoemaker
   year: 1991
-  url: https://www.tandfonline.com/doi/abs/10.1080/10402659.1991.9964675
+  url: https://muse.jhu.edu/article/362961/summary
   tier: 1
 - outlet: American Indian Quarterly
   title: 'The Lynx in Time: Haudenosaunee Women''s Traditions and History'
@@ -28,13 +28,13 @@ sources:
   url: https://www.jstor.org/stable/1185726
   tier: 1
 - outlet: American Indian Law Review
-  title: Iroquois Great Law of Peace and the United States Constitution
+  title: 'The Iroquois Great Law of Peace and the United States Constitution: How the Founding Fathers Ignored the Clan Mothers'
   author: Renée Jacobs
   year: 1991
-  url: https://www.jstor.org/stable/j.ctt1xhr4j
+  url: https://digitalcommons.law.ou.edu/ailr/vol16/iss2/5
   tier: 1
 - outlet: Women's History Blog
-  title: Iroquois Women's Political Power and Roles
+  title: Iroquois Women
   url: https://www.womenhistoryblog.com/2008/05/iroquois-women.html
   tier: 2
 status: confirmed

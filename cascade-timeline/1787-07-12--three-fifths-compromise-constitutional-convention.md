@@ -20,7 +20,7 @@ tags:
 - slave-power
 sources:
 - title: The Constitution and Slavery
-  url: https://www.gilderlehrman.org/history-resources/teaching-resource/historical-context-constitution-and-slavery
+  url: https://www.gilderlehrman.org/essays/historical-context/constitution-slavery
   outlet: Gilder Lehrman Institute of American History
   date: '2024-01-01'
   verified: true

@@ -15,12 +15,6 @@ tags:
 - institutional-capture
 - speculation
 sources:
-- title: 'Second Bank of the United States (1816-1836)'
-  url: https://www.let.rug.nl/usa/essays/general/a-brief-history-of-central-banking/second-bank-of-the-united-states-(1816-1836).php
-  outlet: University of Groningen
-  date: '2024-01-01'
-  verified: true
-  tier: 1
 - title: 'The "Monster" of Chestnut Street'
   url: https://www.minneapolisfed.org/article/2008/the-monster-of-chestnut-street
   outlet: Federal Reserve Bank of Minneapolis

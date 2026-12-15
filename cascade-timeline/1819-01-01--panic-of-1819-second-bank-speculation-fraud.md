@@ -23,7 +23,7 @@ sources:
   verified: true
   tier: 1
 - title: 'The Panic of 1819 and the Second Bank of the United States'
-  url: https://papers.ssrn.com/sol3/Delivery.cfm/UVA-F-1815.pdf?abstractid=3233300&mirid=1
+  url: https://store.darden.virginia.edu/the-panic-of-1819-and-the-second-bank-of-the-united-states
   outlet: University of Virginia - Darden School
   date: '2024-01-01'
   verified: true

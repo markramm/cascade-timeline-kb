@@ -24,8 +24,8 @@ sources:
   verified: true
   tier: 1
 - title: The Expansion of Slavery and the Missouri Compromise
-  url: https://www.ncpedia.org/anchor/expansion-slavery-and
-  outlet: NCpedia
+  url: https://www.ncanchor.org/anchor/expansion-slavery-and
+  outlet: ANCHOR (North Carolina)
   date: '2025'
   verified: true
   tier: 2
