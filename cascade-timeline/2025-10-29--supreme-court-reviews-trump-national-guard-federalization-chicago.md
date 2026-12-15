@@ -24,7 +24,22 @@ sources:
   title: What to know about legal battles over National Guard deployments
   url: https://www.npr.org/2025/10/23/nx-s1-5581553/national-guard-supreme-court-legal-cases
   outlet: NPR
-status: confirmed
+- title: Secretary of War memorandum, Calling Members of the Texas National Guard into Federal Service (Oregon Doc. 65-1)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ord.189270/gov.uscourts.ord.189270.65.1.pdf
+  publisher: U.S. District Court for the District of Oregon, via RECAP
+  date: '2025-10-05'
+  tier: 1
+- title: Defendants' brief, Illinois v. Trump, No. 1:25-cv-12174 (N.D. Ill.), Doc. 130
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487574/gov.uscourts.ilnd.487574.130.0.pdf
+  publisher: U.S. Department of Justice, via RECAP
+  date: '2026-02-06'
+  tier: 1
+- title: Oregon v. Trump, No. 3:25-cv-1756-IM, Findings of Fact and Conclusions of Law
+  url: https://cases.justia.com/federal/district-courts/oregon/ordce/3:2025cv01756/189270/146/0.pdf
+  publisher: U.S. District Court for the District of Oregon
+  date: '2025-11-07'
+  tier: 1
+status: reported
 tags:
 - chicago
 - constitutional-crisis
@@ -41,6 +56,87 @@ capture_lanes:
 - Executive Power Expansion
 - Judicial Capture
 - Environmental Capture
+verification: captured
+claims:
+- type: date
+  value: October 5, 2025
+  span: Defendant Secretary Hegseth’s October 5, 2025 Memorandum federalizing and deploying the Texas National Guard, to the extent that it deploys members of the Texas National Guard in Oregon, Ex. 6;
+  url: https://cases.justia.com/federal/district-courts/oregon/ordce/3:2025cv01756/189270/146/0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: October 4, 2025
+  span: On October 4, 2025, the President determined that violent incidents, as well as the credible threat of continued violence, are impeding the execution of the laws of the United States in Illinois, Oregon, and other locations throughout the United States.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ord.189270/gov.uscourts.ord.189270.65.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: are impeding the execution of the laws of the United States in Illinois, Oregon, and other locations
+  span: On October 4, 2025, the President determined that violent incidents, as well as the credible threat of continued violence, are impeding the execution of the laws of the United States in Illinois, Oregon, and other locations throughout the United States.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ord.189270/gov.uscourts.ord.189270.65.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: has authorized me to coordinate with you on the mobilization of up to 400 members of the Texas National Guard
+  span: The President has authorized me to coordinate with you on the mobilization of up to 400 members of the Texas National Guard under section 12406 oftitle 10, U.S. Code.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ord.189270/gov.uscourts.ord.189270.65.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: including in the cities of Portland and Chicago
+  span: to perform federal protection missions where needed, including in the cities of Portland and Chicago.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ord.189270/gov.uscourts.ord.189270.65.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: the Secretary of War ordered the deployment of the Illinois National Guard under Title 10 of the U.S. Code
+  span: That same day, upon the governor of Illinois’s refusal, the Secretary of War ordered the deployment of the Illinois National Guard under Title 10 of the U.S. Code.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487574/gov.uscourts.ilnd.487574.130.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: October 4 and 5, 2025
+  span: Plaintiffs filed this action to end Defendants’ federalization and deployment of the Illinois National Guard, and the deployment of any other state’s National Guard in Illinois, under the orders issued on October 4 and 5, 2025.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487574/gov.uscourts.ilnd.487574.130.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-15'
+updates:
+- date: '2025-10-05'
+  date_kind: filing date
+  heading: The Secretary of War's Texas memorandum and the government's account of the Illinois order
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: national-guard-domestic-deployments
 ---
 
 On October 29, 2025, the U.S. Supreme Court took the rare step of requesting additional briefing in a high-profile emergency case challenging President Trump's federalization of the National Guard in Chicago for immigration enforcement, signaling the Court is grappling with fundamental questions about presidential authority over state military forces. The Court's decision will have nationwide implications for National Guard deployments, with similar litigation pending in California, Oregon, and other states.
@@ -113,3 +209,7 @@ The case poses "one of the most consequential tests for the justices in Presiden
 - **Limiting military involvement in civilian affairs** (a principle conservatives have historically defended)
 
 The Court's request for additional time and briefing suggests the conservative justices may be divided on how to resolve these competing principles when Trump is asking to override Democratic governors and use military forces against civilian protesters.
+
+## Update (2025-10-05, filing date): The Secretary of War's Texas memorandum and the government's account of the Illinois order
+
+The Secretary of War's memorandum calling up the Texas National Guard was filed in the Oregon case. It says the President "has authorized me to coordinate with you on the mobilization of up to 400 members of the Texas National Guard." It says the missions are for federal protection "including in the cities of Portland and Chicago." It recites that on October 4, 2025, the President determined that violent incidents "are impeding the execution of the laws of the United States in Illinois, Oregon, and other locations." The court in Oregon calls it the October 5, 2025 Memorandum. The government's later brief in the Illinois case says that "the Secretary of War ordered the deployment of the Illinois National Guard under Title 10 of the U.S. Code." The same brief dates the challenged orders to October 4 and 5, 2025.

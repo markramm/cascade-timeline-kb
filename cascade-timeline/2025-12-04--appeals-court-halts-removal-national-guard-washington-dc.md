@@ -62,8 +62,84 @@ sources:
   date: '2025-12-05'
   archive_url: null
   tier: 2
+- title: District of Columbia v. Trump, No. 1:25-cv-03005-JMC, Memorandum Opinion (D.D.C.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.284495/gov.uscourts.dcd.284495.88.0.pdf
+  publisher: U.S. District Court for the District of Columbia, via RECAP
+  date: '2025-11-20'
+  tier: 1
 notes: 'Federal appeals court panel temporarily lifted District Judge Jia Cobb''s order blocking Trump''s deployment of National Guard troops to Washington D.C. Three judges on D.C. Circuit Court of Appeals granted Trump administration''s emergency stay request while they consider full appeal. Preserves deployment of over 2,300 National Guard troops from eight states operating under Army Secretary command. Lower court had ruled November 20 that deployment illegally intrudes on local law enforcement authority. Appeals court stressed stay should not be construed as merits ruling.'
-status: confirmed
+status: reported
+verification: captured
+claims:
+- type: date
+  value: November 20, 2025
+  span: 'JIA M. COBB United States District Judge Date: November 20, 2025'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.284495/gov.uscourts.dcd.284495.88.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: likely contrary to law under the APA
+  span: The Court grants Plaintiff’s motion because the DOD Defendants’ actions are likely contrary to law under the APA.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.284495/gov.uscourts.dcd.284495.88.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: The Secretary of the Army and the Commanding General of the DCNG implemented the President’s directive
+  span: The Secretary of the Army and the Commanding General of the DCNG implemented the President’s directive.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.284495/gov.uscourts.dcd.284495.88.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: 21 days
+  span: The Court’s order is administratively STAYED for 21 days, until December 11, 2025.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.284495/gov.uscourts.dcd.284495.88.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: December 11, 2025
+  span: The Court’s order is administratively STAYED for 21 days, until December 11, 2025.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.284495/gov.uscourts.dcd.284495.88.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: GRANTED against the DOD Defendants
+  span: Plaintiff’s motion for preliminary relief, ECF 3, is GRANTED against the DOD Defendants.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.284495/gov.uscourts.dcd.284495.88.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-15'
+updates:
+- date: '2025-11-20'
+  date_kind: decision date
+  heading: 'Judge Cobb''s opinion: preliminary relief against the DOD defendants, stayed for 21 days'
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: national-guard-domestic-deployments
 ---
 A three-judge panel of the U.S. Court of Appeals for the District of Columbia Circuit issued an administrative stay on December 4, 2025, temporarily halting enforcement of a lower court order that would have ended President Trump's controversial deployment of thousands of National Guard troops to Washington, D.C. The appeals court decision allows the militarized presence in the nation's capital to continue indefinitely while the Trump administration appeals District Judge Jia Cobb's November 20 ruling that found the deployment "unlawful" and an illegal intrusion on local officials' authority to direct law enforcement in the district. The stay preserves a military occupation of Washington involving more than 2,300 National Guard troops from eight states operating under federal military command, representing an unprecedented peacetime militarization of the capital that raises profound concerns about martial law, executive overreach, and the erosion of civilian control over domestic policing.
 
@@ -108,3 +184,7 @@ The militarization of Washington also has profound implications for Congress and
 As the appeals proceed, likely extending into 2026 and potentially reaching the Supreme Court, the military occupation of Washington continues day after day, normalizing what should be seen as an extraordinary and unconstitutional situation. The longer troops remain deployed, the more the deployment becomes entrenched as the new normal, making it politically and practically difficult to end even if courts ultimately rule it unlawful. This is precisely the danger of granting stays that preserve contested executive actions—they allow the government to create facts on the ground that become difficult to reverse, effectively rewarding the strategy of acting unlawfully and then using the appeals process to maintain the unlawful conduct while courts slowly deliberate.
 
 The appeals court decision to grant the stay represents a critical juncture in the erosion of constitutional constraints on presidential power and the militarization of American society. By allowing continued military occupation of the nation's capital despite a lower court finding that the deployment exceeds legal authority, the appeals court enables Trump's authoritarian project of normalizing military presence in civilian spaces, expanding executive power beyond constitutional bounds, and demonstrating that presidential will backed by military force can override judicial determinations and legal constraints. The thousands of troops patrolling Washington stand as a daily reminder that democratic institutions and rule of law are fragile when confronted by executives willing to defy legal limits and courts reluctant to enforce constitutional boundaries on military deployments and executive overreach.
+
+## Update (2025-11-20, decision date): Judge Cobb's opinion: preliminary relief against the DOD defendants, stayed for 21 days
+
+On November 20, 2025, Judge Cobb granted the District of Columbia's motion for preliminary relief against the DOD Defendants. She wrote that the DOD Defendants' actions are "likely contrary to law under the APA." She wrote that "The Secretary of the Army and the Commanding General of the DCNG implemented the President’s directive." She administratively stayed her order for 21 days, until December 11, 2025.
