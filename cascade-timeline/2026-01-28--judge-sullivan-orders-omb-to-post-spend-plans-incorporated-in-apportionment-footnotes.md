@@ -98,7 +98,7 @@ sources:
   date: '2026-01-28'
   tier: 1
 related_events:
-- 2025-09-22--omb-hidden-spending-controls-footnotes
+- 2025-09-19--crew-moves-to-enforce-omb-spend-plan-footnotes
 - 2026-10-09--judge-sullivan-sets-omb-spend-plan-posting-deadlines-nov-1-nov-16-dec-1
 ---
 
@@ -112,5 +112,5 @@ The court ordered OMB and Director Vought to post "spend plans whose terms are i
 
 ## Related Entries
 
-- [[2025-09-22--omb-hidden-spending-controls-footnotes]]
+- [[2025-09-19--crew-moves-to-enforce-omb-spend-plan-footnotes]]
 - [[2026-10-09--judge-sullivan-sets-omb-spend-plan-posting-deadlines-nov-1-nov-16-dec-1]]
