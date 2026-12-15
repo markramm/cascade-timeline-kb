@@ -2,10 +2,10 @@
 type: timeline_event
 id: 2026-05-08--mullin-letter-to-blumenthal-ice-has-not-rescinded-home-entry-memo-practice-paused
 date: '2026-05-08'
-title: "Mullin Writes Blumenthal That ICE Has Not Rescinded Its Home-Entry Memo and That He Has Paused the Practice While He Assesses It"
+title: Mullin Writes Blumenthal That ICE Has Not Rescinded Its Home-Entry Memo and That He Has Paused the Practice While He Assesses It
 importance: 6
 status: reported
-verification: captured
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -16,7 +16,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c2
   type: attribution
   value: while ICE has not rescinded the memo, he has paused the practice
@@ -25,18 +25,18 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c3
   type: quote
   value: has not rescinded the memorandum
   speaker: Markwayne Mullin
-  span: U.S. Immigration and Customs Enforcement (ICE) has not rescinded the memorandum; however, I have paused the practice of entering an illegal alien's residence who is subject to a final order of removal with an I-205, Warrant of Removal/Deportation, while I assess the policy.
-  url: https://iptp-production.s3.amazonaws.com/media/documents/2026.05.08_DHS_-_Letter_to_Sen._Blumenthal.pdf
+  span: U.S. Immigration and Customs Enforcement (ICE) has not rescinded the memorandum; however, I have paused the practice of entering an illegal alien’s residence who is subject to a final order of removal with an I-205
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291085/gov.uscourts.dcd.291085.11.1.pdf
   read: fetched
   source_kind: primary
-  note: The PDF is a scanned image with no text layer; the span was read from an OCR of the page image (2026-12-14). A text re-fetch cannot match it.
-  outcome: unreachable
-  checked: '2026-12-14'
+  note: The same letter as filed at D.D.C. 1:26-cv-01131 ECF 11-1 (Exhibit A, filed May 21, 2026); the filed copy has a text layer. The IPTP scan has none.
+  outcome: verified
+  checked: '2026-12-15'
 - id: c4
   type: quote
   value: a judicial warrant will be used to go into houses
@@ -47,7 +47,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c5
   type: quote
   value: If confirmed, I will review existing policies
@@ -58,7 +58,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c6
   type: date
   value: May 12, 2025
@@ -68,7 +68,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c7
   type: figure
   value: I-205
@@ -78,7 +78,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c9
   type: date
   value: March 18, 2026
@@ -88,7 +88,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c10
   type: quote
   value: a judicial warrant will be used to go into houses, into place of businesses unless we are pursuing someone that enters in that place.
@@ -98,7 +98,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: c11
   type: quote
   value: If confirmed, I will review existing policies and ensure the Department’s guidance and practices are consistent with the Constitution and applicable law regarding warrants.
@@ -108,7 +108,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 event_date_claim: c1
 source_published_date: '2026-05-08'
 captured_by: investigation-research
@@ -124,17 +124,17 @@ actors:
 - Richard Blumenthal
 - Immigration and Customs Enforcement
 sources:
-- title: Letter from DHS Secretary Mullin to Ranking Member Blumenthal, May 8, 2026 (scanned PDF, hosted by the Immigration Policy Tracking Project)
-  url: https://iptp-production.s3.amazonaws.com/media/documents/2026.05.08_DHS_-_Letter_to_Sen._Blumenthal.pdf
+- title: Letter from DHS Secretary Mullin to Ranking Member Blumenthal, May 8, 2026 (as filed as Exhibit A, D.D.C. 1:26-cv-01131-TSC, ECF 11-1)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291085/gov.uscourts.dcd.291085.11.1.pdf
   publisher: U.S. Department of Homeland Security (via Immigration Policy Tracking Project)
   date: '2026-05-08'
   tier: 1
-- title: "Blumenthal Holds Mullin to Nomination Hearing Promise that He Will Overturn ICE Policy Allowing Agents to Forcibly Enter Homes Without a Judicial Warrant"
+- title: Blumenthal Holds Mullin to Nomination Hearing Promise that He Will Overturn ICE Policy Allowing Agents to Forcibly Enter Homes Without a Judicial Warrant
   url: https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-holds-mullin-nomination-hearing-promise-that-he-will-overturn-ice-policy-allowing-agents-to-forcibly-enter-homes-without-a-judicial-warrant
   publisher: Office of Sen. Richard Blumenthal
   date: '2026-03-31'
   tier: 1
-- title: "ICE authorizes forceful entries to residences based on administrative warrants alone"
+- title: ICE authorizes forceful entries to residences based on administrative warrants alone
   url: https://immpolicytracking.org/policies/ice-authorizes-forceful-entries-to-residences-based-on-administrative-warrants-alone/
   publisher: Immigration Policy Tracking Project
   tier: 2
