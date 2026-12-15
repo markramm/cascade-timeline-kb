@@ -96,7 +96,7 @@ Vance's speech operationalizes the rhetorical predicate for this framework. Key 
 
 Religion News Service (January 28, 2025) characterized the speech as marking "the formal start to 'Pro-life 3.0'" — a new phase in which opposition to abortion is subsumed into a broader pronatalist government agenda rather than treated as solely a restriction issue. This framing precisely mirrors Severino's chapter architecture.
 
-**Additive note**: A timeline entry at `2025-01-24--vance-tiebreaker-hegseth-confirmation.md` covers the Hegseth tiebreaker vote from the same date. This entry is additive — covering the March for Life speech as a distinct Vance footprint event on January 24, 2025.
+**Additive note**: A timeline entry at `2025-01-24--hegseth-confirmed-defense-secretary-tiebreaker.md` covers the Hegseth tiebreaker vote from the same date. This entry is additive — covering the March for Life speech as a distinct Vance footprint event on January 24, 2025.
 
 ## Broader Context
 
@@ -119,7 +119,7 @@ Vance returned as March for Life headliner in January 2026, continuing the prona
 - [[mandate-for-leadership]] — *needs entry*
 - [[vance-project-2025-alignment-audit]]
 - [[project-2025]]
-- [[2025-01-24--vance-tiebreaker-hegseth-confirmation]]
+- [[2025-01-24--hegseth-confirmed-defense-secretary-tiebreaker]]
 - [[2025-07-01--obbba-senate-passage-vance-tiebreaker]] — *needs entry*
 - [[2025-07-05--vance-claremont-statesmanship-award-keynote]]
 - [[2025-02-14--vance-munich-security-conference-speech]]

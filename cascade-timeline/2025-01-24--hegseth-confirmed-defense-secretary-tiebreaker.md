@@ -7,7 +7,12 @@ title: Senate Confirms Hegseth as Defense Secretary, 50-50, With the Vice Presid
 importance: 9
 status: confirmed
 event_date_claim: r1
+previous_ids:
+- 2025-01-24--vance-tiebreaker-hegseth-confirmation
 tags:
+- vance-jd
+- vance-personal-footprint
+- 50-50
 - pete-hegseth
 - defense-secretary
 - confirmation
@@ -37,6 +42,11 @@ sources:
   date: '2025-01-24'
   tier: 1
 summary: The Senate confirmed Hegseth 50-50 with the Vice President voting yea; Collins, McConnell and Murkowski voted no.
+coverage:
+- url: https://theramm.substack.com/p/three-jesuses-one-building
+  title: Three Jesuses, One Building — How the Christian Nationalist Coalition Holds Together
+  date: '2026-05-19'
+  publication: theramm
 verification: source-verified
 claims:
 - id: r1
@@ -47,7 +57,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: r2
   type: quote
   value: 50-50, Vice President of the United States, voted Yea
@@ -56,7 +66,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: r3
   type: attribution
   value: three key GOP senators
@@ -65,7 +75,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: r4
   type: attribution
   value: The only previous time a vice president broke a tie on a Cabinet confirmation vote
@@ -74,7 +84,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 - id: r5
   type: quote
   value: Winning is all that matters.
@@ -83,7 +93,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-15'
 ---
 
 The Senate's roll call on January 24, 2025 records the result as "50-50, Vice President of the United States, voted Yea."
