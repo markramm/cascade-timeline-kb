@@ -1,9 +1,9 @@
 ---
 type: timeline_event
 id: 2025-11-14--propublica-reveals-noem-dhs-220-million-strategy-group-corruption
-date: 2025-11-14
-title: ProPublica Investigation Exposes Hidden Corruption in Noem's $220M DHS Ad Campaign
-description: ProPublica investigation reveals that The Strategy Group, a GOP consulting firm with deep ties to DHS Secretary Kristi Noem, secretly received payments from DHS's $220 million advertising campaign after the agency bypassed competitive bidding by invoking a "national emergency." The firm's CEO is married to Noem's chief spokesperson at DHS, and the company previously received $8.5 million from South Dakota after Noem "quietly intervened" to secure the contract.
+date: '2025-11-14'
+title: ProPublica Reports a Firm Tied to Noem Secretly Got Money From DHS’s $220 Million Ad Contracts
+description: ProPublica reported that The Strategy Group, a Republican consulting firm with personal and business ties to DHS Secretary Kristi Noem and her aides, got money from DHS’s $220 million advertising contracts without appearing on public contract documents. ProPublica wrote that DHS invoked the border “emergency” to skirt competitive bidding rules. DHS said it has no involvement with the selection of subcontractors and that its contracting is done “by the book.”
 status: confirmed
 importance: 9
 location: Washington, D.C.
@@ -18,7 +18,6 @@ actors:
 - Safe America Media
 tags:
 - corruption
-- ethics-violation
 - conflicts-of-interest
 - government-contracts
 - dhs
@@ -55,33 +54,222 @@ patterns:
 - revolving-door-mechanism
 - dark-money-networks
 - cronyism
-notes: Federal contracting expert Charles Tiefer characterized the arrangement as "corrupt," stating the Strategy Group's hidden role should prompt investigations by the DHS inspector general and House Oversight Committee. The office funding the contracts is run by McLaughlin, who is married to the Strategy Group's CEO.
+notes: Charles Tiefer, a contracting expert quoted by ProPublica, said the Strategy Group’s role should prompt investigations by the DHS inspector general and the House Oversight Committee. ProPublica reported that the office funding the contracts is run by the Strategy Group CEO’s spouse.
 capture_lanes:
 - Regulatory Capture
 - Financial Capture
 - Executive Power Expansion
+event_date_claim: c1
+verification: source-verified
+coverage: []
+claims:
+- id: c1
+  type: date
+  value: November 14, 2025
+  span: November 14, 2025, 5:00 am Change Appearance
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: quote
+  value: Firm Tied to Kristi Noem Secretly Got Money From $220 Million DHS Ad Contracts
+  span: Firm Tied to Kristi Noem Secretly Got Money From $220 Million DHS Ad Contracts The company is run by the husband of Noem’s chief DHS spokesperson and has personal and business ties to Noem and her aides.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: quote
+  value: DHS invoked the “emergency” at the border to skirt competitive bidding rules for the taxpayer-funded campaign.
+  span: DHS invoked the “emergency” at the border to skirt competitive bidding rules for the taxpayer-funded campaign.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: quote
+  value: bypassing the normal competitive bidding process designed to prevent waste and corruption
+  span: Her agency invoked the “national emergency” at the border as it awarded contracts for the campaign, bypassing the normal competitive bidding process designed to prevent waste and corruption.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: does not appear on public documents about the contract
+  span: The company running the Mount Rushmore shoot, called the Strategy Group, does not appear on public documents about the contract.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: attribution
+  value: the company’s CEO is married to Noem’s chief spokesperson at DHS
+  span: And the company’s CEO is married to Noem’s chief spokesperson at DHS, Tricia McLaughlin.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: the majority of the money — $143 million — has gone to a mysterious LLC in Delaware
+  span: But the majority of the money — $143 million — has gone to a mysterious LLC in Delaware.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c8
+  type: figure
+  value: $77 million
+  span: One is a Republican ad company in Louisiana called People Who Think, which has been awarded $77 million.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c9
+  type: quote
+  value: It’s corrupt, is the word
+  span: “It’s corrupt, is the word,” said Charles Tiefer, a leading authority on federal contract law and former member of the Commission on Wartime Contracting in Iraq and Afghanistan.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c10
+  type: quote
+  value: I fully recused myself
+  span: “I don’t know who they’re a subcontractor with, but I don’t work with them because I have a conflict of interest and I fully recused myself,” she said.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c11
+  type: quote
+  value: DHS has no involvement with the selection of subcontractors.
+  span: In a written statement, DHS said, “DHS has no involvement with the selection of subcontractors.”
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c12
+  type: figure
+  value: $8.5 million
+  span: As governor of South Dakota in 2023, her administration set off a scandal by hiring the Ohio-based company to do a different ad campaign, paying it $8.5 million in state funds.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c13
+  type: attribution
+  value: a former Noem administration official told ProPublica that Noem quietly intervened to ensure the Strategy Group got the deal
+  span: While the state said the contract was done by the book, a former Noem administration official told ProPublica that Noem quietly intervened to ensure the Strategy Group got the deal.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c14
+  type: figure
+  value: $25,000
+  span: The firm also paid up to $25,000 to one of Noem’s closest advisers in South Dakota, previously unreported records show. (The adviser, 28-year-old Madison Sheahan, now serves at DHS as the second-in-command of Immigration and Customs Enforcement.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c15
+  type: date
+  value: Oct. 2
+  span: On Oct. 2, the second day of the government shutdown, Homeland Security Secretary Kristi Noem arrived at Mount Rushmore to shoot a television ad.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c16
+  type: quote
+  value: by the book
+  span: While the state said the contract was done by the book, a former Noem administration official told ProPublica that Noem quietly intervened to ensure the Strategy Group got the deal.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c17
+  type: quote
+  value: Any delay in providing these critical communications to the public will increase the spread of misinformation, especially misinformation by smugglers
+  span: “Any delay in providing these critical communications to the public will increase the spread of misinformation, especially misinformation by smugglers,” the agency wrote, explaining why it was skipping the competitive bidding process normally required for government contracts.
+  url: https://www.propublica.org/article/kristi-noem-dhs-ad-campaign-strategy-group
+  qualifier: ''
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
-ProPublica published an investigation revealing that The Strategy Group, an Ohio-based Republican consulting firm with deep personal and financial ties to DHS Secretary Kristi Noem, secretly received payments as a subcontractor on DHS's $220 million "Stronger Border, Stronger America" advertising campaign. The agency bypassed normal competitive bidding processes by invoking the "national emergency" at the border.
+ProPublica published its report on November 14, 2025, under the headline "Firm Tied to Kristi Noem Secretly Got Money From $220 Million DHS Ad Contracts".
 
-The investigation uncovered extensive conflicts of interest: The Strategy Group's CEO, Ben Yoho, is married to Tricia McLaughlin, Noem's chief spokesperson and DHS Assistant Secretary for Public Affairs—the official whose office funds these contracts. McLaughlin claimed she "fully recused herself" from decisions involving the Strategy Group, though her office manages the contracting process.
+According to ProPublica, DHS "invoked the "emergency" at the border to skirt competitive bidding rules for the taxpayer-funded campaign."
 
-The firm's connections to Noem run deep. Corey Lewandowski, Noem's top adviser at DHS, has worked extensively with The Strategy Group for years and brought Yoho into Noem's inner circle, putting him in charge of advertising for her 2022 South Dakota gubernatorial reelection campaign. The Strategy Group also received payments from Noem's American Resolve PAC over several years, with the last payment occurring in February 2025, shortly after Noem became DHS Secretary.
+ProPublica wrote that the agency awarded the contracts "bypassing the normal competitive bidding process designed to prevent waste and corruption".
 
-Financial disclosures reveal that Madison Sheahan, now second-in-command at Immigration and Customs Enforcement and one of Noem's closest advisers, received up to $25,000 from Yoho's South Dakota entity (Go West Media) in 2023 for "consulting" work while simultaneously serving as Noem's operations director and campaign political director.
+ProPublica reported that the Strategy Group "does not appear on public documents about the contract".
 
-The Strategy Group's involvement remained hidden from public contract documents. Instead, the majority of funds—$143 million—went to Safe America Media, a Delaware LLC created just days before receiving the award. A second firm, People Who Think (Louisiana), received $77 million. The Strategy Group worked as a subcontractor, and DHS stated it "cannot and does not determine, control, or weigh in on who contractors hire."
+ProPublica reported that the Strategy Group's CEO is married to Noem's chief spokesperson at DHS.
 
-This pattern of favoritism has precedent. As governor of South Dakota in 2023, Noem's administration awarded The Strategy Group an $8.5 million state contract for a "Freedom Works Here" workforce recruitment campaign. A former Noem administration official told ProPublica that Noem "quietly intervened to ensure the Strategy Group got the deal," though state officials claimed proper procedures were followed.
+ProPublica reported that "the majority of the money — $143 million — has gone to a mysterious LLC in Delaware".
 
-The DHS ad campaign included a television commercial filmed at Mount Rushmore on October 2, 2025—the second day of the government shutdown. In the ad, Noem appeared on horseback in chaps and a cowboy hat, delivering a stern message to immigrants: "Break our laws, we'll punish you." The commercial has aired during "Fox & Friends" in recent days.
+ProPublica reported that People Who Think, a Republican ad company in Louisiana, was awarded $77 million.
 
-Government contracting experts strongly condemned the arrangement. Charles Tiefer, a leading authority on federal contract law and former member of the Commission on Wartime Contracting in Iraq and Afghanistan, stated bluntly: "It's corrupt, is the word." He described hiding friends as subcontractors as "playing hide the salami with the taxpayer" and said the Strategy Group's role should prompt investigations by both the DHS inspector general and the House Oversight Committee.
+ProPublica quoted the spokesperson, who said of the Strategy Group: "I fully recused myself".
 
-Scott Amey of the Project on Government Oversight added: "It's worthy of an investigation to ferret out how these decisions were made, and whether they were made legally and without bias."
+ProPublica reported that DHS said in a written statement: "DHS has no involvement with the selection of subcontractors."
 
-DHS defended its contracting process, stating the agency conducts business "by the book" and that the process is run by career officials. However, the department invoked the border "national emergency" to bypass standard competitive bidding procedures, claiming: "Any delay in providing these critical communications to the public will increase the spread of misinformation, especially misinformation by smugglers."
+ProPublica reported that DHS said the agency does its contracting "by the book".
 
-The revelation adds to mounting ethics concerns surrounding Noem's tenure at DHS. In June 2025, ProPublica reported that Noem's personal LLC received $80,000 from a dark money nonprofit while she was South Dakota governor, which she failed to disclose on federal ethics forms before her DHS confirmation.
+ProPublica quoted the DHS explanation for skipping competitive bidding: "Any delay in providing these critical communications to the public will increase the spread of misinformation, especially misinformation by smugglers".
 
-> **Procurement characterization corrected 2026-08-28 (pattern-projection audit).** Language in this entry describing the campaign contracts as "no-bid" or as "bypassing competitive bidding" is contradicted by the awards' own FPDS records: all six "Stronger Border, Stronger America" task orders read `extent_competed` = **FULL AND OPEN COMPETITION AFTER EXCLUSION OF SOURCES**, `other_than_full_and_open` = **URGENCY (FAR 6.302-2)**, with 1–2 offers received on the four fair-opportunity orders (USAspending 291238343, 291238362, 291238346, 291238353, 291238372, 291197275; verified 2026-08-28). The accurate and still-substantive claim: DHS used urgency authority to **restrict the solicited field and compress the response window**, not to skip competition. The conflict-of-interest, shell-company, and hidden-subcontractor findings in this entry are unaffected.
+ProPublica reported that, as governor of South Dakota, Noem's administration hired the Strategy Group for a different ad campaign and paid it $8.5 million in state funds.
+
+According to ProPublica, a former Noem administration official told ProPublica that Noem quietly intervened to ensure the Strategy Group got the deal.
+
+ProPublica reported that the firm also paid up to $25,000 to one of Noem's closest advisers in South Dakota, who now serves at DHS.
+
+ProPublica reported that Noem filmed an ad at Mount Rushmore on Oct. 2.
+
+ProPublica quoted Charles Tiefer, a contracting expert, saying: "It's corrupt, is the word". ProPublica also quoted him saying the Strategy Group's role should prompt investigations by the DHS inspector general and the House Oversight Committee.
+
+## Related entries
+
+- [[2025-02-13--dhs-signs-two-stronger-borders-advertising-idvs-urgency-justification-posted-later]] (the contract records)
+- [[2025-02-17--dhs-launches-stronger-border-stronger-america-campaign]]
+- [[2025-11-19--sen-welch-asks-dhs-inspector-general-to-review-dhs-advertising-contracts]]
+- [[2026-03-04--noem-220-million-dhs-ad-campaign-senate-scrutiny]]
