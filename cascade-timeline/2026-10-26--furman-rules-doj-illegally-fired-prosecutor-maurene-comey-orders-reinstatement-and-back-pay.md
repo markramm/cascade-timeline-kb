@@ -147,6 +147,42 @@ claims:
   id: u6
   outcome: verified
   checked: '2026-11-02'
+- type: date
+  value: May 26, 2026
+  span: On May 26, 2026, Defendants filed their Answer, which asserts eight affirmative defenses.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.96.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: removed at Bondi’s direction
+  span: As relevant here, Defendants allege that Comey was removed at Bondi’s direction, that her removal was ratified by then-Acting Attorney General Blanche, and that 28 U.S.C. § 542(b) authorizes the Attorney General to remove an AUSA without cause (Second Affirmative Defense);
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.96.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: May 26, 2026 memorandum from Blanche
+  span: They attach as an exhibit a May 26, 2026 memorandum from Blanche, see ECF No. 63-1 (“Ratification Memorandum”), which they describe as ratifying “the former Attorney General’s decision to remove Ms. Comey from federal service pursuant to 28 U.S.C. § 542(b) and Article II of the United States Constitution.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.96.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-15'
+- type: posture
+  value: Section 542(b) does not override the for-cause and due process protections of the CSRA
+  span: In sum, the Court concludes that Section 542(b) does not override the for-cause and due process protections of the CSRA and did not provide a statutory basis for Attorney General Bondi to remove Comey at will.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.96.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-15'
 tags:
 - doj
 - democratic-erosion
@@ -192,6 +228,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: doj-fbi-firing-suits
+- date: '2026-05-26'
+  date_kind: filing date (the government's Answer, as described in the Oct. 26, 2026 opinion)
+  heading: The government's Answer says Bondi directed the removal and Blanche ratified it
+  claims:
+  - u7
+  - u8
+  - u9
+  - u10
+  event_date_claim: u7
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: doj-fbi-firing-suits
 ---
 
 U.S. District Judge Jesse Furman ruled on Oct. 26, 2026 that the Trump Justice Department illegally fired Maurene Comey, a Manhattan federal prosecutor, in July 2025. She had been an assistant U.S. attorney for a decade. Furman rejected the government's argument that the removal fell within the president's "conclusive and preclusive" constitutional power, and ruled that the firing violated the separation of powers, the Administrative Procedure Act and her Fifth Amendment due process and statutory rights. He ordered reinstatement and back pay through Dec. 20.
@@ -201,3 +249,7 @@ The AP reports the department has fired scores of career employees, including pr
 ## Update (2026-10-26, filing date (opinion and order, ECF 96)): The opinion: CSRA violation first, Slaughter distinguished, First Amendment count reserved
 
 Furman's opinion holds first that the removal was not authorized by any statute and violated the CSRA. On Trump v. Slaughter, the opinion says the decision "had nothing to say about inferior officers or the Perkins line of cases." The ruling is partial: the First Amendment count is reserved, with Comey's show-cause memorandum due November 9, 2026, and discovery is stayed.
+
+## Update (2026-05-26, filing date (the government's Answer, as described in the Oct. 26, 2026 opinion)): The government's Answer says Bondi directed the removal and Blanche ratified it
+
+In its Answer filed on May 26, 2026, the government alleged that Maurene Comey was removed at the direction of then-Attorney General Pam Bondi, according to the opinion. The government also alleged that her removal was ratified by then-Acting Attorney General Todd Blanche, according to the opinion. The government attached to its Answer a May 26, 2026 memorandum from Blanche, which it described as ratifying the former Attorney General's decision to remove her. The opinion concludes that Section 542(b) did not provide a statutory basis for Attorney General Bondi to remove Comey at will.

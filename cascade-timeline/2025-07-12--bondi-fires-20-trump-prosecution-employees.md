@@ -1,5 +1,12 @@
 ---
 type: timeline_event
+id: 2025-07-12--bondi-fires-20-trump-prosecution-employees
+date: '2025-07-12'
+date_kind: report date (ABC News, citing sources familiar with the matter)
+title: ABC Reports, Citing Sources, That Bondi Fired at Least 20 Justice Department Staffers Tied to Jack Smith's Investigations
+importance: 8
+status: reported
+event_date_claim: c2
 actors:
 - Pam Bondi
 - Department of Justice
@@ -11,26 +18,6 @@ capture_lanes:
 - Regulatory Capture
 - Intelligence Penetration
 - Executive Power Expansion
-date: 2025-07-12
-id: 2025-07-12--bondi-fires-20-trump-prosecution-employees
-importance: 8
-sources:
-- date: '2025-07-12'
-  outlet: NPR
-  title: Layoffs at the Department of Justice are transforming its workforce
-  url: 'https://www.npr.org/2025/07/31/nx-s1-5484932/layoffs-at-the-department-of-justice-are-transforming-its-workforce'
-  tier: 1
-- date: '2025-07-12'
-  outlet: ABC News
-  title: Attorney General Bondi fired at least 20 officials with ties to Jack Smith investigation
-  url: 'https://abcnews.go.com/Politics/attorney-general-bondi-fired-20-officials-ties-jack/story?id=123707683'
-  tier: 1
-- date: '2025-07-12'
-  outlet: NPR
-  title: How Attorney General Pam Bondi has reshaped the Justice Department to suit Trump
-  url: 'https://www.npr.org/2025/08/20/nx-s1-5507021/how-attorney-general-pam-bondi-has-reshaped-the-justice-department-to-suit-trump'
-  tier: 1
-status: confirmed
 tags:
 - pam-bondi
 - doj-weaponization
@@ -40,6 +27,64 @@ tags:
 - political-loyalty
 - jack-smith-investigation
 - workforce-transformation
-title: Bondi Fires 20 Justice Department Employees Tied to Trump Prosecutions
+sources:
+- title: 'Attorney General Bondi fired at least 20 officials with ties to Jack Smith investigation: Sources'
+  url: https://abcnews.go.com/Politics/attorney-general-bondi-fired-20-officials-ties-jack/story?id=123707683
+  publisher: ABC News
+  date: '2025-07-12'
+  tier: 2
+claims:
+- id: c1
+  type: figure
+  value: at least 20
+  span: Attorney General Pam Bondi has fired at least 20 prosecutors and support staffers who assisted former Special Counsel Jack Smith's investigations into President Donald Trump, sources familiar with the matter told ABC News Saturday.
+  url: https://abcnews.go.com/Politics/attorney-general-bondi-fired-20-officials-ties-jack/story?id=123707683
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: date
+  value: July 12, 2025
+  span: July 12, 2025, 3:47 PM
+  url: https://abcnews.go.com/Politics/attorney-general-bondi-fired-20-officials-ties-jack/story?id=123707683
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: attribution
+  value: weaponization working group
+  span: The Justice Department's "weaponization working group" identified the staffers.
+  url: https://abcnews.go.com/Politics/attorney-general-bondi-fired-20-officials-ties-jack/story?id=123707683
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: quote
+  value: may not have had any significant role in driving the prosecutions themselves
+  span: Some of staffers who have been identified through the Justice Department's "weaponization working group" may not have had any significant role in driving the prosecutions themselves and were, support staff, litigation assistants and U.S. marshals, according to sources.
+  url: https://abcnews.go.com/Politics/attorney-general-bondi-fired-20-officials-ties-jack/story?id=123707683
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: attribution
+  value: A DOJ spokesperson didn't immediately respond
+  span: A DOJ spokesperson didn't immediately respond to ABC News' requests for comment.
+  url: https://abcnews.go.com/Politics/attorney-general-bondi-fired-20-officials-ties-jack/story?id=123707683
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+verification: source-verified
 ---
-Attorney General Pam Bondi fired at least 20 Justice Department employees specifically linked to Jack Smith's investigations of Trump, including prosecutors, support staff, litigation assistants, and U.S. marshals. This action is part of a broader systematic purge of DOJ personnel involved in Trump-related prosecutions, demonstrating an unprecedented level of political interference in the Justice Department. The firings have created a chilling effect among career DOJ employees, with hundreds of workers leaving the department and entire investigative units being dismantled. The move appears designed to reshape the DOJ's workforce to align more closely with Trump's political interests, effectively weaponizing the department's hiring and firing practices.
+ABC News reported on July 12, 2025 that Attorney General Pam Bondi had fired at least 20 prosecutors and support staffers who assisted former Special Counsel Jack Smith's investigations into President Donald Trump, according to sources familiar with the matter.
+
+ABC reported that the Justice Department's "weaponization working group" identified the staffers.
+
+ABC reported, according to its sources, that some of the staffers "may not have had any significant role in driving the prosecutions themselves."
+
+ABC reported that a Justice Department spokesperson did not immediately respond to its requests for comment.

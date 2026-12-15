@@ -35,6 +35,21 @@ sources:
   publisher: Office of Sen. Adam Schiff
   date: '2025-07-16'
   tier: 1
+- title: Gordon, Hartman and Tirrell v. Executive Office of the President, 1:25-cv-02409 (D.D.C.), ECF 1, complaint
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.1.0.pdf
+  publisher: D.D.C. via CourtListener RECAP
+  date: '2025-07-24'
+  tier: 1
+- title: Same case, ECF 17-1, defendants' memorandum supporting the motion to dismiss
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.17.1.pdf
+  publisher: D.D.C. via CourtListener RECAP
+  date: '2025-11-25'
+  tier: 1
+- title: Same case, ECF 35, plaintiffs' notice of errata
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.35.0.pdf
+  publisher: D.D.C. via CourtListener RECAP
+  date: '2026-11-12'
+  tier: 1
 summary: The Department of Justice's Departmental Ethics Office director was terminated, and ABC News reported that the termination notice gave no reasoning.
 claims:
 - id: r1
@@ -109,7 +124,56 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-14'
+- type: date
+  value: July 24, 2025
+  span: 'Date: July 24, 2025 Respectfully Submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: signed by Attorney General Bondi
+  span: The Tirrell Termination Memorandum was signed by Attorney General Bondi and dated July 11, 2025.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: appealing their removals to the MSPB
+  span: Plaintiffs here, three former Department of Justice (DOJ) employees who allege that they were unlawfully removed, have availed themselves of that comprehensive scheme, separately appealing their removals to the MSPB.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.17.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: November 12, 2026
+  span: 'Respectfully submitted, Dated: November 12, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.35.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
 verification: source-verified
+updates:
+- date: '2025-07-24'
+  date_kind: filing date (complaint, ECF 1)
+  heading: Tirrell sues in D.D.C.; the complaint alleges Bondi signed the termination memorandum
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: doj-fbi-firing-suits
 ---
 
 
@@ -128,3 +192,7 @@ The senators wrote that Bondi had said in written answers to the Senate Judiciar
 ABC News reported that the removal letter mirrored letters sent to other fired Department of Justice employees, including at least 20 officials who supported former special counsel Jack Smith's team.
 
 ABC News reported that a Department of Justice spokesperson declined to comment.
+
+## Update (2025-07-24, filing date (complaint, ECF 1)): Tirrell sues in D.D.C.; the complaint alleges Bondi signed the termination memorandum
+
+Joseph Tirrell and other former Justice Department employees sued the Executive Office of the President, Attorney General Pamela J. Bondi and the Department of Justice in the U.S. District Court for the District of Columbia on July 24, 2025. The complaint alleges that the Tirrell Termination Memorandum was signed by Attorney General Bondi and dated July 11, 2025. The Department's motion to dismiss argues that the plaintiffs appealed their removals to the Merit Systems Protection Board. Plaintiffs filed a notice of errata dated November 12, 2026.
