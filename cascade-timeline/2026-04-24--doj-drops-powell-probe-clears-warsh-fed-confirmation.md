@@ -24,6 +24,16 @@ actors:
   - Thom Tillis
   - Elizabeth Warren
 sources:
+  - title: Statement from Federal Reserve Chair Jerome H. Powell
+    url: https://www.federalreserve.gov/newsevents/speech/powell20260111a.htm
+    outlet: Federal Reserve Board
+    date: '2026-01-11'
+    tier: 1
+  - title: Board of Governors opposition to the government's motion for reconsideration (ECF 31), In re Grand Jury Subpoenas, No. 1:26-mc-00012 (D.D.C.)
+    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288962/gov.uscourts.dcd.288962.31.0.pdf
+    outlet: U.S. District Court for the District of Columbia
+    date: '2026-04-03'
+    tier: 1
   - title: "DoJ drops Powell probe, paving the way to confirm Kevin Warsh"
     url: https://www.npr.org/2026/04/24/nx-s1-5798724/doj-drops-powell-probe-paving-the-way-to-confirm-kevin-warsh
     publisher: NPR
@@ -53,6 +63,10 @@ sources:
 
 U.S. Attorney for the District of Columbia Jeanine Pirro announced via X that she is abandoning the DOJ's criminal probe of Federal Reserve Chair Jerome Powell, clearing the major political hurdle that had prevented Senate confirmation of Kevin Warsh as Powell's replacement. Sen. Thom Tillis (R-NC), Banking Committee member, had effectively held the Senate from voting on Warsh until the criminal investigation ended. After Pirro's announcement, Tillis dropped the blockade. The Federal Reserve's inspector general agreed to scrutinize the cost overruns at the central bank's Washington headquarters renovation; if the IG finds wrongdoing, Pirro's office reserves the option to restart the criminal probe.
 
-The DOJ launched the Powell criminal investigation in January 2026 — months after Trump began publicly demanding Powell lower interest rates faster. Trump accused Powell of "impropriety and incompetence" specifically tied to the renovation project. The Federal Reserve had refused to comply with DOJ grand jury subpoenas in late January 2026. Sen. Elizabeth Warren (D-MA), Banking Committee ranking member, said the abandonment "is just an attempt to clear the path for Senate Republicans to install President Trump's sock puppet Kevin Warsh as Fed Chair."
+The U.S. Attorney's Office for the District of Columbia opened its investigation in November 2025, and its grand jury subpoenas were served on the Federal Reserve on January 9, 2026, all months after Trump began publicly demanding Powell lower interest rates faster. Trump accused Powell of "impropriety and incompetence" specifically tied to the renovation project. The Federal Reserve had refused to comply with DOJ grand jury subpoenas in late January 2026. Sen. Elizabeth Warren (D-MA), Banking Committee ranking member, said the abandonment "is just an attempt to clear the path for Senate Republicans to install President Trump's sock puppet Kevin Warsh as Fed Chair."
 
 The pattern is structurally significant: the criminal investigation served as leverage for personnel replacement, then was dropped exactly when Senate-confirmation calculus required it. This is the same retaliatory-prosecution-as-personnel-tool architecture that produced the SPLC indictment three days earlier (April 21) and the Brennan "grand conspiracy" probe under DiGenova (April 20). The DOJ under Bondi-Patel-Pirro now openly uses charging and dropping decisions to manage personnel outcomes across federal institutions. The Federal Reserve's structural independence — a core feature of post-Watergate institutional design — is now subject to the same charging-as-leverage tool that produced the gutting of the DOJ Public Integrity Section. See also [[2026-01-28--powell-refuses-comply-doj-grand-jury-subpoenas]] and [[2026-04-20--digenova-appointed-brennan-probe-medetis-long-removed]].
+
+## Correction (2026-12-15)
+
+This entry said the Department of Justice "launched" the Powell criminal investigation in January 2026. The Board of Governors' filing in the court record (ECF 31) says the U.S. Attorney's Office opened its investigation "last November," and Powell's statement of January 11 says the grand jury subpoenas were served "On Friday," January 9. January 2026 is when the subpoenas were served, not when the investigation began. The rest of this entry has not been re-checked against sources in this correction.
