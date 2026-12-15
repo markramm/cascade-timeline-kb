@@ -2,15 +2,16 @@
 type: timeline_event
 id: 2026-03-06--congress-demands-dod-investigation-armageddon-iran-war-claims
 date: '2026-03-06'
-title: 29 Congress Members Demand DOD Inspector General Investigate Commanders Framing Iran War as Biblical Armageddon
-importance: 9
+date_kind: letter date
+title: 30 House Democrats Ask the Pentagon Inspector General to Investigate Reports of Commanders Framing the Iran War in Religious Terms
+importance: 8
+status: reported
 actors:
 - Rep. Jared Huffman
-- Jamie Raskin
-- Chrissy Houlahan
-- Military Religious Freedom Foundation
-- U.S. Department of Defense
+- Rep. Jamie Raskin
+- Rep. Chrissy Houlahan
 - Pete Hegseth
+- U.S. Department of Defense
 tags:
 - christian-nationalism
 - military
@@ -19,37 +20,93 @@ tags:
 - congressional-oversight
 - church-state-separation
 sources:
-- title: Lawmakers Want DOD, Hegseth Investigated For Biblical Armageddon Claims
-  url: https://www.military.com/daily-news/2026/03/06/lawmakers-want-dod-hegseth-investigated-biblical-armageddon-claims.html
-  outlet: Military.com
-  date: '2026-03-06'
-  tier: 2
 - title: Members of Congress Request Investigation into Alleged Reports that Military Leaders Claim War in Iran Part of Biblical End-Times Prophecies
   url: https://huffman.house.gov/media-center/press-releases/members-of-congress-request-investigation-into-alleged-reports-that-military-leaders-claim-war-in-iran-part-of-biblical-end-times-prophecies
   outlet: Rep. Jared Huffman Official Website
   date: '2026-03-06'
   tier: 1
-- title: Military Leaders See Iran War as Part of God's Divine Plan
-  url: https://theintercept.com/2026/03/05/iran-war-end-times-christian/
-  outlet: The Intercept
-  date: '2026-03-05'
+- title: Pete Hegseth’s Christian rhetoric reignites scrutiny after the U.S. goes to war with Iran (AP)
+  url: https://www.pbs.org/newshour/politics/pete-hegseths-christian-rhetoric-reignites-scrutiny-after-the-u-s-goes-to-war-with-iran
+  outlet: PBS NewsHour (Associated Press)
+  date: '2026-03-20'
   tier: 2
-- title: Commanders Accused of Framing Iran War as Biblical Mandate, Jesus Return
-  url: https://www.military.com/daily-news/2026/03/03/military-officers-accused-of-framing-iran-war-biblical-mandate.html
-  outlet: Military.com
-  date: '2026-03-03'
-  tier: 2
-status: confirmed
 capture_lanes:
 - Church-State Capture
 - Military Capture
-- Democratic Erosion
+event_date_claim: c1
+source_published_date: '2026-03-06'
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: Today
+  qualifier: Inspector General
+  span: Today, Congressional Freethought Caucus Co-Chairs Representative Jared Huffman (CA-02) and Jamie Raskin (MD-08) and House Armed Services Subcommittee on Military Personnel Ranking Member Chrissy Houlahan (PA-06) led 27 of their colleagues in requesting U.S. Department of Defense (DOD) Inspector General Platte B. Moring III open an investigation into reports that servicemembers have lodged anonymous complaints about military commanders invoking religious prophecy and apocalyptic theology to justify the United States’ military actions in Iran.
+  url: https://huffman.house.gov/media-center/press-releases/members-of-congress-request-investigation-into-alleged-reports-that-military-leaders-claim-war-in-iran-part-of-biblical-end-times-prophecies
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: figure
+  value: 27 of their colleagues
+  qualifier: led
+  span: Today, Congressional Freethought Caucus Co-Chairs Representative Jared Huffman (CA-02) and Jamie Raskin (MD-08) and House Armed Services Subcommittee on Military Personnel Ranking Member Chrissy Houlahan (PA-06) led 27 of their colleagues in requesting U.S. Department of Defense (DOD) Inspector General Platte B. Moring III open an investigation into reports that servicemembers have lodged anonymous complaints about military commanders invoking religious prophecy and apocalyptic theology to justify the United States’ military actions in Iran.
+  url: https://huffman.house.gov/media-center/press-releases/members-of-congress-request-investigation-into-alleged-reports-that-military-leaders-claim-war-in-iran-part-of-biblical-end-times-prophecies
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: quote
+  value: whether Secretary Hegseth’s extreme religious rhetoric has metastasized into segments of the military chain of command
+  qualifier: Hegseth’s extreme religious rhetoric
+  span: They then requested the DOD conduct an independent investigation to determine the accuracy of these reports and to “assess whether Secretary Hegseth’s extreme religious rhetoric has metastasized into segments of the military chain of command in ways that contravene constitutional protections, departmental rules and standards, or professional military norms.”
+  url: https://huffman.house.gov/media-center/press-releases/members-of-congress-request-investigation-into-alleged-reports-that-military-leaders-claim-war-in-iran-part-of-biblical-end-times-prophecies
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: quote
+  value: Religious Liberty in the Military Services
+  qualifier: '1300.17'
+  span: Whether any such statements constitute violations of Department of Defense policies, including DoD Instruction 1300.17 “Religious Liberty in the Military Services,” regarding religious neutrality, improper proselytizing, or abuse of command authority.
+  url: https://huffman.house.gov/media-center/press-releases/members-of-congress-request-investigation-into-alleged-reports-that-military-leaders-claim-war-in-iran-part-of-biblical-end-times-prophecies
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: has not been able to verify these claims
+  qualifier: Associated Press
+  span: 'The Associated Press has not been able to verify these claims, which stem from one source: Mikey Weinstein, the head of the Military Religious Freedom Foundation, a watchdog group.'
+  url: https://www.pbs.org/newshour/politics/pete-hegseths-christian-rhetoric-reignites-scrutiny-after-the-u-s-goes-to-war-with-iran
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: figure
+  value: 30 Democratic members of Congress
+  qualifier: Based on allegations
+  span: Based on allegations Weinstein said he received from hundreds of troops, 30 Democratic members of Congress asked the Pentagon inspector general to investigate.
+  url: https://www.pbs.org/newshour/politics/pete-hegseths-christian-rhetoric-reignites-scrutiny-after-the-u-s-goes-to-war-with-iran
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
-On March 6, 2026, Congressional Freethought Caucus Co-Chairs Representative Jared Huffman (CA-02) and Jamie Raskin (MD-08), along with House Armed Services Subcommittee on Military Personnel Ranking Member Chrissy Houlahan (PA-06), led 27 Democratic colleagues in formally requesting that the U.S. Department of Defense Inspector General open an investigation into reports that active-duty military commanders were framing the U.S. war against Iran in explicitly religious, end-times prophecy terms.
+Reps. Jared Huffman, Jamie Raskin and Chrissy Houlahan led 27 of their colleagues in asking the Defense Department Inspector General to open an investigation, per Rep. Huffman's release. The request concerns reports that servicemembers had lodged anonymous complaints about commanders invoking religious prophecy to justify military action in Iran.
 
-The request followed an MRFF (Military Religious Freedom Foundation) disclosure that more than 200 complaints had been filed by service members across all branches of the military — from more than 50 installations — describing commanders telling their units that the Iran war was "anointed by Jesus" and designed to trigger Armageddon. One documented complaint described a commander opening a combat readiness briefing by telling troops it was "all part of God's divine plan," invoking the Book of Revelation and stating that "President Trump has been anointed by Jesus to light the signal fire in Iran to cause Armageddon and mark his return to Earth."
+The letter asks the Inspector General to assess "whether Secretary Hegseth’s extreme religious rhetoric has metastasized into segments of the military chain of command." It also asks whether any such statements violate the Defense Department instruction titled "Religious Liberty in the Military Services."
 
-The lawmakers' letter argued that justifying military combat operations based on biblical prophecy raised serious constitutional questions, including violations of the First Amendment's Establishment Clause and DoD regulations requiring religious neutrality in official military settings. Members also pointed to what they described as a broader pattern under Secretary of Defense Pete Hegseth, who in May 2025 inaugurated a monthly Christian prayer service at the Pentagon and who has publicly framed Middle East policy in religious terms.
+The Associated Press reported that it "has not been able to verify these claims." AP says 30 Democratic members of Congress made the request.
 
-The MRFF's Mikey Weinstein called the situation "the undeniable sign of the expeditious approach of fundamentalist Christian 'End Times'" theology entering official military command culture. The complaints spanned Army, Navy, Air Force, Marine Corps, and Space Force units. The DoD had not publicly responded to the investigation request as of the date of filing.
+The letter text was not read for this entry; it rests on the release.
+
+## Revision note (2026-12-15)
+
+The earlier title gave a lower member count than the release does. Earlier statements about complaint counts, installations and quoted complaints were removed.

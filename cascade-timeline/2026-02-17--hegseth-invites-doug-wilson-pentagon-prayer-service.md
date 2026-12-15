@@ -1,5 +1,13 @@
 ---
 type: timeline_event
+id: 2026-02-17--hegseth-invites-doug-wilson-pentagon-prayer-service
+previous_ids:
+- 2026-02-18--hegseth-invites-christian-nationalist-pastor-pentagon-worship
+date: '2026-02-17'
+date_kind: event date
+title: Hegseth Hosts Pastor Doug Wilson as Guest Preacher at the Pentagon Monthly Worship Service
+importance: 7
+status: reported
 actors:
 - Pete Hegseth
 - Doug Wilson
@@ -7,63 +15,132 @@ actors:
 capture_lanes:
 - Church-State Capture
 - Military Capture
-- Institutional Capture
-date: '2026-02-17'
-id: 2026-02-17--hegseth-invites-doug-wilson-pentagon-prayer-service
-importance: 8
-sources:
-- date: '2026-02-17'
-  outlet: Word & Way
-  tier: 2
-  title: Doug Wilson Preaches at Pentagon, Compares Services to Day of Pentecost
-  url: https://wordandway.org/2026/02/17/doug-wilson-preaches-at-pentagon-compares-services-to-day-of-pentecost/
-- date: '2026-02-19'
-  outlet: CNN
-  tier: 1
-  title: Hegseth invited pastor who calls for Christian theocracy to lead Pentagon
-    prayer service
-  url: https://www.cnn.com/2026/02/19/politics/douglas-wilson-pastor-pentagon-service-christian-nationalism
-- date: '2026-02-19'
-  outlet: The Columbian
-  tier: 2
-  title: Hegseth invites controversial Idaho pastor and self-described Christian nationalist
-    to lead Pentagon's monthly prayer meeting
-  url: https://www.columbian.com/news/2026/feb/19/hegseth-invites-controversial-idaho-pastor-and-self-described-christian-nationalist-to-lead-pentagons-monthly-prayer-meeting/
-- date: '2026-02-19'
-  outlet: MSNBC / Maddow Blog
-  tier: 2
-  title: Hegseth welcomes radical Christian nationalist to lead an official Pentagon
-    prayer service
-  url: https://www.ms.now/rachel-maddow-show/maddowblog/hegseth-welcomes-radical-christian-nationalist-to-lead-an-official-pentagon-prayer-service
-- date: '2026-02-19'
-  outlet: Baptist News Global
-  tier: 2
-  title: Hegseth promotes Christian America at Pentagon and NRB
-  url: https://baptistnews.com/article/hegseth-promotes-christian-america-at-pentagon-and-nrb/
-status: confirmed
 tags:
 - christian-nationalism
 - military
 - church-state-separation
 - hegseth
 - pentagon
-- theocracy
-- religious-coercion
-title: Hegseth Invites Christian Nationalist Pastor Doug Wilson to Lead Official Pentagon
-  Prayer Service
+sources:
+- title: Doug Wilson Preaches at Pentagon, Compares Services to Day of Pentecost
+  url: https://wordandway.org/2026/02/17/doug-wilson-preaches-at-pentagon-compares-services-to-day-of-pentecost/
+  outlet: Word & Way
+  date: '2026-02-17'
+  tier: 2
+- title: Who Is Doug Wilson? Pentagon Defends Pastor Who Led Christian Prayer Service
+  url: https://www.military.com/daily-news/2026/02/18/who-doug-wilson-pentagon-defends-pastor-who-led-christian-prayer-service.html
+  outlet: Military.com
+  date: '2026-02-19'
+  tier: 2
+event_date_claim: c1
+source_published_date: '2026-02-17'
 coverage:
   - url: "https://theramm.substack.com/p/the-second-theater-the-moral-battlefield"
     title: "The Second Theater: The Moral Battlefield, Part 5"
     date: '2026-03-27'
     publication: theramm
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: Tuesday
+  qualifier: guest preacher
+  span: Doug Wilson stood at a podium inside the Pentagon on Tuesday (Feb. 17) as the guest preacher for the latest monthly Christian worship service held there for leaders of the U.S. military.
+  url: https://wordandway.org/2026/02/17/doug-wilson-preaches-at-pentagon-compares-services-to-day-of-pentecost/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: quote
+  value: Take a prayer meeting at the Pentagon for a possible example
+  qualifier: God is great
+  span: “We should know by now, what [God] likes to do is to take the most unlikely materials and do something glorious with it. Take a prayer meeting at the Pentagon for a possible example. Many stranger things have happened. God is great.
+  url: https://wordandway.org/2026/02/17/doug-wilson-preaches-at-pentagon-compares-services-to-day-of-pentecost/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: quote
+  value: Thank you for your leadership, for your mentorship, for the things you’ve started, the truth you’ve told
+  qualifier: mentorship
+  span: “Thank you for your leadership, for your mentorship, for the things you’ve started, the truth you’ve told, your willingness to be bold,” Hegseth said to Wilson.
+  url: https://wordandway.org/2026/02/17/doug-wilson-preaches-at-pentagon-compares-services-to-day-of-pentecost/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: quote
+  value: paleo-Confederate
+  qualifier: self-described
+  span: The Idaho pastor and self-described “paleo-Confederate” preached about the importance of trusting God for protection in battle and praised the monthly worship services as perhaps a sign of a new revival like the Great Awakening or the biblical Day of Pentecost.
+  url: https://wordandway.org/2026/02/17/doug-wilson-preaches-at-pentagon-compares-services-to-day-of-pentecost/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: is a proud Christian and was glad to welcome Pastor Wilson to the Pentagon today
+  qualifier: Kingsley Wilson
+  span: “Secretary Hegseth, along with millions of Americans, is a proud Christian and was glad to welcome Pastor Wilson to the Pentagon today,” Pentagon press secretary Kingsley Wilson told Military.com on Wednesday.
+  url: https://www.military.com/daily-news/2026/02/18/who-doug-wilson-pentagon-defends-pastor-who-led-christian-prayer-service.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: quote
+  value: We have gathered at the Pentagon for our monthly worship service
+  qualifier: X post
+  span: 'A photo of Hegseth with his hand on Wilson’s shoulder on Tuesday was accompanied by an X post, reading: “We have gathered at the Pentagon for our monthly worship service. We are One Nation Under God.”'
+  url: https://www.military.com/daily-news/2026/02/18/who-doug-wilson-pentagon-defends-pastor-who-led-christian-prayer-service.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: date
+  value: May 2025
+  qualifier: monthly staple
+  span: Wilson, 72, joined U.S. Defense Secretary Pete Hegseth during what has become a monthly staple under the Secretary’s leadership, starting in May 2025 with Hegseth’s pastor in Tennessee, Brooks Potteiger, and continuing as recently as this week.
+  url: https://www.military.com/daily-news/2026/02/18/who-doug-wilson-pentagon-defends-pastor-who-led-christian-prayer-service.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c8
+  type: quote
+  value: stark, depressing, almost threatening
+  qualifier: contractor
+  span: One contractor, for example, told Military.com that this particular invite, one of many throughout the past few months, was "stark, depressing, almost threatening."
+  url: https://www.military.com/daily-news/2026/02/18/who-doug-wilson-pentagon-defends-pastor-who-led-christian-prayer-service.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c9
+  type: quote
+  value: a denomination founded by Wilson
+  qualifier: Communion of Reformed Evangelical Churches
+  span: The biggest evidence of his rise is that Pete Hegseth, who likes to call himself the “Secretary of War,” is part of the Communion of Reformed Evangelical Churches, a denomination founded by Wilson.
+  url: https://wordandway.org/2026/02/17/doug-wilson-preaches-at-pentagon-compares-services-to-day-of-pentecost/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
-On February 17, 2026, Defense Secretary Pete Hegseth invited Pastor Doug Wilson — a self-described Christian nationalist and leader of the Communion of Reformed Evangelical Churches (CREC), the denomination Hegseth himself belongs to — to lead the Pentagon's monthly official Christian worship service. Wilson preached about trusting God for protection in battle, drawing on biblical examples from Noah, David, and Gideon, and compared Hegseth's monthly Pentagon prayer meetings to historical Christian revival movements, saying: "Prayer meeting at the Pentagon for a possible example...God is great."
+Doug Wilson, an Idaho pastor, was the guest preacher on Tuesday at the Pentagon's monthly Christian worship service, according to Word & Way. Word & Way reports that Defense Secretary Pete Hegseth is part of the Communion of Reformed Evangelical Churches, a denomination founded by Wilson.
 
-Hegseth praised Wilson effusively at the service, saying: "Thank you for your leadership, for your mentorship, for the things you've started, the truth you've told." Hegseth used the occasion to again exhort military personnel under his command to seek redemption through Jesus Christ.
+Wilson said, "Take a prayer meeting at the Pentagon for a possible example," as a sign that revival can start from unlikely materials. Hegseth then told Wilson, "Thank you for your leadership, for your mentorship, for the things you’ve started, the truth you’ve told."
 
-Doug Wilson holds positions that were, until recently, relegated to the fringes of even conservative Christianity. He is a self-identified "paleo-Confederate" who has downplayed the brutality of chattel slavery. He advocates that women's suffrage should be repealed, arguing that only male heads of household should vote on behalf of their families. He supports criminal bans on same-sex marriage, Pride events, and abortion. He openly calls for Christian theocracy — the replacement of secular constitutional governance with governance explicitly derived from his interpretation of Christian scripture — and led his congregation to violate public health orders during the COVID-19 pandemic. He founded the CREC denomination in Moscow, Idaho, where his influence dominates local civic and religious life.
+Military.com reported that an X post with a photo of Hegseth and Wilson said, "We have gathered at the Pentagon for our monthly worship service." Military.com also reported that the services began in May 2025.
 
-Reporting by CNN, Word & Way, and others noted that Hegseth's invitation of Wilson represented not merely the accommodation of personal religious belief within the Pentagon but the explicit promotion of one of the most theocratically aggressive strands of American Christian nationalism through official Defense Department channels. Service members and military contractors had previously described to Military.com a culture in which perceived failure to participate in Hegseth's religious programming could damage careers.
+Pentagon press secretary Kingsley Wilson told Military.com on Wednesday that Hegseth "is a proud Christian and was glad to welcome Pastor Wilson to the Pentagon today." Word & Way describes Doug Wilson as a "self-described" "paleo-Confederate." One contractor told Military.com the invitation to the service was "stark, depressing, almost threatening."
 
-The monthly Pentagon prayer services, which Hegseth began in the summer of 2025, had by February 2026 evolved into a vehicle for platforming figures at the extreme end of Christian nationalist ideology within the world's most powerful military institution. The Pentagon worship series — led on this occasion by a man who openly seeks to replace constitutional democracy with theocratic governance — demonstrated how institutional capture of the military proceeded not through coups or formal policy changes alone, but through the patient remaking of command culture.
+## Revision note (2026-12-15)
+
+This entry merges earlier entries that described the same service, one filed under the day of the service and one under the day of the Pentagon's response. Earlier statements that no page read in this pass supports were removed.
