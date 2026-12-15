@@ -1,57 +1,124 @@
 ---
 type: timeline_event
 id: 2025-11-19--doj-admits-grand-jury-never-saw-final-comey-indictment
-date: 2025-11-19
-title: DOJ Admits Grand Jury Never Saw Final Comey Indictment; Trump's Former Personal Attorney Leading Prosecution
+date: '2025-11-19'
+date_kind: hearing date (Wednesday), per AP
+title: Prosecutor Tells Court Final Comey Indictment Was Not Shown to All Grand Jurors; Halligan Says Two Were Present
 importance: 9
+status: confirmed
+verification: source-verified
 tags:
+- doj
 - doj-weaponization
-- vindictive-prosecution
-- abuse-of-power
+- comey
+- halligan
 - grand-jury
-- legal-violation
-- political-persecution
-- rule-of-law
-sources:
-- title: DOJ says full grand jury in Comey case was not presented copy of final indictment
-  url: https://www.pbs.org/newshour/politics/comeys-lawyers-say-prosecution-pushed-by-trump-is-vindictive-and-case-should-be-tossed
-  date: '2025-11-19'
-  tier: 1
-  outlet: PBS NewsHour
-- title: Justice Department admits grand jury did not review final Comey indictment
-  url: https://www.aljazeera.com/news/2025/11/19/justice-department-admits-grand-jury-did-not-review-final-comey-indictment
-  date: '2025-11-19'
-  tier: 1
-  outlet: Al Jazeera
-- title: DOJ admits not all grand jury members saw the final version of the indictment against James Comey
-  url: https://www.nbcnews.com/politics/justice-department/james-comey-seeks-dismiss-selective-vindictive-case-key-hearing-rcna244777
-  date: '2025-11-19'
-  tier: 2
-  outlet: NBC News
+- oversight-2027
 actors:
 - James Comey
 - Lindsey Halligan
-- Michael Dreeben
-- Judge Michael Nachmanoff
-- Donald Trump
-- Department of Justice
-- Tyler Lemons
-- Erik Siebert
+- Michael Nachmanoff
+- William Fitzpatrick
 capture_lanes:
-- Regulatory Capture
-- Executive Power Expansion
-- Electoral Manipulation
-status: reported
+- Judicial Capture
+- Institutional Capture
+sources:
+- title: Comey’s lawyers say prosecution pushed by Trump is vindictive and case should be tossed (AP)
+  url: https://www.pbs.org/newshour/politics/comeys-lawyers-say-prosecution-pushed-by-trump-is-vindictive-and-case-should-be-tossed
+  publisher: PBS NewsHour (Associated Press)
+  date: '2025-11-19'
+  tier: 1
+- title: United States v. Comey, ECF 213 (Currie, J.), the court’s account of the two indictments
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582136/gov.uscourts.vaed.582136.213.0_9.pdf
+  publisher: E.D. Va. via RECAP
+  date: '2025-11-24'
+  tier: 1
+claims:
+- id: c1
+  type: date
+  value: Nov 19, 2025
+  span: Updated on Nov 19, 2025 2:37 PM EST — Published on Nov 19, 2025 11:48 AM EST ALEXANDRIA, Va. (AP) — The prosecution of former FBI Director James Comey hit another hurdle Wednesday as the Justice Department acknowledged a possible lapse in how the case was presented to a federal grand jury for indictment.
+  url: https://www.pbs.org/newshour/politics/comeys-lawyers-say-prosecution-pushed-by-trump-is-vindictive-and-case-should-be-tossed
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c2
+  type: quote
+  value: After conferring privately with Halligan, Tyler Lemons, a prosecutor in the case, acknowledged that the revised indictment was not shown to all of the grand jurors.
+  span: After conferring privately with Halligan, Tyler Lemons, a prosecutor in the case, acknowledged that the revised indictment was not shown to all of the grand jurors.
+  url: https://www.pbs.org/newshour/politics/comeys-lawyers-say-prosecution-pushed-by-trump-is-vindictive-and-case-should-be-tossed
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c3
+  type: quote
+  value: I was not there, but that is my understanding, your honor
+  span: '"I was not there, but that is my understanding, your honor," Lemons told the judge.'
+  url: https://www.pbs.org/newshour/politics/comeys-lawyers-say-prosecution-pushed-by-trump-is-vindictive-and-case-should-be-tossed
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c4
+  type: quote
+  value: two grand jurors
+  span: She said only two grand jurors, including the foreperson, were there.
+  url: https://www.pbs.org/newshour/politics/comeys-lawyers-say-prosecution-pushed-by-trump-is-vindictive-and-case-should-be-tossed
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c5
+  type: quote
+  value: said only two grand jurors, including the foreperson, were there
+  span: She said only two grand jurors, including the foreperson, were there.
+  url: https://www.pbs.org/newshour/politics/comeys-lawyers-say-prosecution-pushed-by-trump-is-vindictive-and-case-should-be-tossed
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c6
+  type: quote
+  value: acknowledged a possible lapse in how the case was presented to a federal grand jury for indictment
+  span: The prosecution of former FBI Director James Comey hit another hurdle Wednesday as the Justice Department acknowledged a possible lapse in how the case was presented to a federal grand jury for indictment.
+  url: https://www.pbs.org/newshour/politics/comeys-lawyers-say-prosecution-pushed-by-trump-is-vindictive-and-case-should-be-tossed
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c7
+  type: quote
+  value: In a ruling Monday, U.S. Magistrate Judge William Fitzpatrick, also handling parts of the case, said he had reviewed a transcript of the grand jury proceedings and had questions about whether the full grand jury had reviewed the final two-count indictment that was returned.
+  span: In a ruling Monday, U.S. Magistrate Judge William Fitzpatrick, also handling parts of the case, said he had reviewed a transcript of the grand jury proceedings and had questions about whether the full grand jury had reviewed the final two-count indictment that was returned.
+  url: https://www.pbs.org/newshour/politics/comeys-lawyers-say-prosecution-pushed-by-trump-is-vindictive-and-case-should-be-tossed
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c8
+  type: quote
+  value: At some point, however, a second, two-count indictment was prepared (it is unclear by whom), which removed Count One of the original indictment.
+  span: At some point, however, a second, two-count indictment was prepared (it is unclear by whom), which removed Count One of the original indictment.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582136/gov.uscourts.vaed.582136.213.0_9.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+event_date_claim: c1
 ---
 
-In a stunning courtroom admission during a November 19, 2025 hearing, the Justice Department acknowledged that the full grand jury never reviewed the final indictment against former FBI Director James Comey. Prosecutor Tyler Lemons confirmed that only two grand jurors—the foreperson and one other member—were present when the revised two-count indictment was presented for signing. When Judge Michael Nachmanoff asked directly, "So the grand jury never saw the final version?" Lemons responded, "I was not there, but that is my understanding, your honor." This revelation came during a critical hearing on Comey's motion to dismiss the charges as vindictive prosecution.
+The Associated Press reported on Nov 19, 2025, that during a Wednesday hearing the Justice Department “acknowledged a possible lapse in how the case was presented to a federal grand jury for indictment.”
 
-The procedural irregularity stems from the grand jury's initial rejection of one count in a three-count indictment. Rather than presenting a revised indictment to the full grand jury as required by standard procedures, interim U.S. Attorney Lindsey Halligan—Trump's former personal attorney with no prior prosecutorial experience—simply brought an altered version to the magistrate's courtroom with only the grand jury foreperson and one other juror present. A grand jury coordinator reportedly "edited" the first indictment to remove the rejected count, creating a second version that only two grand jurors ever reviewed. This represents a significant departure from established grand jury procedures, which require the full panel to review and approve indictments.
+AP reported: “After conferring privately with Halligan, Tyler Lemons, a prosecutor in the case, acknowledged that the revised indictment was not shown to all of the grand jurors.”
 
-Halligan's appointment itself exemplifies the Trump administration's weaponization of the Justice Department. She was appointed as acting U.S. attorney for the Eastern District of Virginia on September 22, 2025, replacing veteran prosecutor Erik Siebert, who had resigned under pressure after reportedly declining to indict Comey due to insufficient evidence. Halligan, described in court documents as "a White House aide without prior prosecutorial experience" and "a former personal lawyer to President Donald Trump," secured the indictment just days after her appointment, as the statute of limitations was expiring. Judge Nachmanoff questioned the rushed timeline, asking, "What independent evaluation could she have done in that time period?" The timing followed Trump's late September social media post calling Comey "guilty as hell."
+AP quoted the prosecutor telling Judge Michael Nachmanoff: “I was not there, but that is my understanding, your honor.”
 
-Comey's attorney, Michael Dreeben, a former Deputy Solicitor General, argued that the procedural admission meant there was effectively no valid indictment against his client and that the statute of limitations had expired, foreclosing any possibility of securing a new one. Dreeben characterized the prosecution as "a blatant use of criminal justice to achieve political ends," arguing that "the Constitution forbids the government from prosecuting an individual based on his protected speech or based on a government official's animus toward the individual." He further stated that "the government cannot use power of criminal prosecutions to attempt to silence a critic," characterizing Halligan's actions as following orders: "She did what she was told to do."
+AP reported that Halligan, called to the podium by the judge, “said only two grand jurors, including the foreperson, were there” when the final indictment was presented to a magistrate.
 
-Judge Nachmanoff questioned the grand jury procedure extensively and directed the DOJ to respond by 5 p.m. ET that day, but declined to issue an immediate ruling, stating the issues were "too weighty and too complex" to decide from the bench. The two-count indictment charges Comey with obstructing a congressional investigation and lying to senators while under oath. However, the revelation of such a fundamental procedural violation—that the full grand jury never reviewed the final charges they were supposedly approving—raises serious questions about the legitimacy of the entire prosecution.
+AP reported that Magistrate Judge William Fitzpatrick had ruled the Monday before and “had questions about whether the full grand jury had reviewed the final two-count indictment that was returned.”
 
-The case exemplifies the Trump administration's systematic weaponization of the Justice Department against political opponents. Trump fired Comey as FBI director in 2017 and has repeatedly attacked him as a "slime ball" and "phony," accusing him of favoring Hillary Clinton in the 2016 election. Comey subsequently became a vocal Trump critic, telling ABC News in 2018 that Trump was "morally unfit to be president." The appointment of Trump's personal attorney, with no prosecutorial experience, to secure an indictment against one of Trump's most prominent critics—using procedurally defective grand jury processes—represents a stark departure from the rule of law and the Justice Department's traditional independence from political influence.
+Judge Currie’s later opinion wrote: “At some point, however, a second, two-count indictment was prepared (it is unclear by whom), which removed Count One of the original indictment.”
+
+The indictment is covered in [[2025-09-25--comey-indicted-by-halligan]]; the dismissal on appointment grounds is [[2025-11-24--halligan-indictments-dismissed-appointment-unconstitutional]]. Judge Currie’s ruling did not decide the grand-jury questions.
