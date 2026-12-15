@@ -3,6 +3,8 @@ type: timeline_event
 id: 2025-10-09--letitia-james-indicted-by-halligan
 previous_ids:
 - 2025-10-09--letitia-james-indicted-on-mortgage-fraud
+- 2025-10-09--letitia-james-indicted-bank-fraud
+revised: '2026-12-15; the duplicate entry 2025-10-09--letitia-james-indicted-bank-fraud was merged in. Its unsourced figures (a $17,837 mortgage saving, a $594 yearly difference, a rental to a family of three, the Oct. 24, 2025 arraignment and Abbe Lowell quotation, a Jan. 26, 2026 trial date, and a claim that career prosecutors had concluded charges were not warranted) are not carried over; none could be read at a primary source on this pass, and the Department of Justice release it cited returned no text.'
 date: '2025-10-09'
 date_kind: indictment date, as stated in the court’s opinion
 title: Halligan Secures Two-Count Indictment of New York Attorney General Letitia James

@@ -3,6 +3,7 @@ type: timeline_event
 id: 2025-09-25--comey-indicted-by-halligan
 previous_ids:
 - 2025-09-25--james-comey-indictment-political-prosecution
+- 2025-09-25--comey-indictment-disclosure-obstruction
 date: '2025-09-25'
 date_kind: indictment date, as stated in the court’s opinion
 title: Halligan Secures Two-Count Indictment of James Comey Before a Grand Jury in the Eastern District of Virginia
@@ -21,6 +22,7 @@ actors:
 - Lindsey Halligan
 - Pam Bondi
 - Donald Trump
+- Kash Patel
 capture_lanes:
 - Judicial Capture
 - Institutional Capture
@@ -29,6 +31,11 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582136/gov.uscourts.vaed.582136.213.0_9.pdf
   publisher: E.D. Va. via RECAP
   date: '2025-11-24'
+  tier: 1
+- title: Attorney General Bondi, Director Patel Statements Regarding Indictment of Former FBI Director James Comey
+  url: https://www.justice.gov/opa/pr/attorney-general-bondi-director-patel-statements-regarding-indictment-former-fbi-director
+  publisher: U.S. Department of Justice
+  date: '2025-09-25'
   tier: 1
 claims:
 - id: c1
@@ -94,7 +101,29 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-14'
+- id: c8
+  type: quote
+  value: An indictment is merely an allegation
+  span: An indictment is merely an allegation.
+  url: https://www.justice.gov/opa/pr/attorney-general-bondi-director-patel-statements-regarding-indictment-former-fbi-director
+  read: fetched
+  source_kind: primary
+- id: c9
+  type: attribution
+  value: Today, a federal grand jury has charged former FBI Director James Comey with serious crimes related to the disclosure of sensitive information
+  span: Today, a federal grand jury has charged former FBI Director James Comey with serious crimes related to the disclosure of sensitive information.
+  url: https://www.justice.gov/opa/pr/attorney-general-bondi-director-patel-statements-regarding-indictment-former-fbi-director
+  read: fetched
+  source_kind: primary
+- id: c10
+  type: quote
+  value: No one is above the law
+  span: “No one is above the law,” said Attorney General Pamela Bondi.
+  url: https://www.justice.gov/opa/pr/attorney-general-bondi-director-patel-statements-regarding-indictment-former-fbi-director
+  read: fetched
+  source_kind: primary
 event_date_claim: c1
+revised: 2026-12-15; the duplicate entry 2025-09-25--comey-indictment-disclosure-obstruction was merged in. Its Department of Justice announcement is kept, bound to the release. Its statements that Comey shared memos with a Columbia law professor who leaked them in 2017, and that the charges were the first against a former FBI Director, rest on no source and are not carried over.
 ---
 
 The court’s opinion says that on September 25, 2025, Halligan appeared before a federal grand jury in the Eastern District of Virginia.
@@ -112,3 +141,5 @@ The court wrote: “At some point, however, a second, two-count indictment was p
 According to the court, the foreperson explained that the grand jury “did not agree on” the “very first count.”
 
 The grand-jury irregularities the court recounted are covered in [[2025-11-19--doj-admits-grand-jury-never-saw-final-comey-indictment]]. The dismissal is [[2025-11-24--halligan-indictments-dismissed-appointment-unconstitutional]].
+
+The Department of Justice's announcement of the same day, in a release headed with statements from Attorney General Pamela Bondi and FBI Director Kash Patel, says a federal grand jury charged former FBI Director James Comey with serious crimes related to the disclosure of sensitive information. The release quotes Attorney General Pamela Bondi: "No one is above the law." The release also says: "An indictment is merely an allegation."
