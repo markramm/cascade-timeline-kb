@@ -246,6 +246,24 @@ claims:
   id: u17
   outcome: unreachable
   checked: '2026-10-31'
+- type: date
+  value: 'Filed 10/15/26'
+  span: 'Case 2:26-cv-12025 Document 1-3 Filed 10/15/26 Page 1 of 3 Page ID #:21'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1043513/gov.uscourts.cacd.1043513.1.3.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: unreachable
+  checked: '2026-12-15'
+- type: quote
+  value: 'Letter from Acting Deputy Attorney General R. Trent McCotter to California Secretary of State Shirley N. Weber, Ph.D.'
+  span: 'EXHIBIT C Letter from Acting Deputy Attorney General R. Trent McCotter to California Secretary of State Shirley N. Weber, Ph.D.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1043513/gov.uscourts.cacd.1043513.1.3.pdf
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: unreachable
+  checked: '2026-12-15'
 tags:
 - election-capture
 - voter-rolls
@@ -272,6 +290,11 @@ coverage:
 - url: https://theramm.transparencycascade.org/p/ca-told-to-hold-ballots-justice-says
   title: "CA told to “hold” Ballots. Justice Says They Can't Investigate: The Suit Over Tens of Thousands of Votes"
 sources:
+- title: Exhibit C (letter to the California Secretary of State), United States v. California, 2:26-cv-12025 (C.D. Cal.), Document 1-3
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1043513/gov.uscourts.cacd.1043513.1.3.pdf
+  publisher: CourtListener RECAP
+  date: '2026-10-15'
+  tier: 1
 - title: Exclusive-US Justice Department threatens California over alleged noncitizen voters, letters show
   url: https://www.yahoo.com/news/politics/articles/exclusive-us-justice-department-threatens-034849746.html
   publisher: Reuters (via Yahoo News)
@@ -293,6 +316,14 @@ sources:
   date: '2026-10-31'
   tier: 1
 updates:
+- date: '2026-10-15'
+  date_kind: filing date
+  heading: "The letter to the Secretary of State as filed: Exhibit C to DOJ's complaint"
+  claims:
+  - u18
+  - u19
+  event_date_claim: u18
+  verification: source-verified
 - date: '2026-10-31'
   date_kind: filing date, as reported by AP
   heading: Filing says 42% of the DOJ list matches no one on California's voter file
@@ -331,6 +362,10 @@ updates:
 On or about Tuesday, October 13, 2026, Justice Department personnel delivered a password-protected thumb drive to Los Angeles County election officials, and the Department gave California officials 48 hours to review a list of alleged noncitizen voters or face legal action, according to letters reviewed by Reuters. The letters, written by acting Deputy Attorney General R. Trent McCotter to Secretary of State Shirley Weber and Registrar-Recorder Dean Logan, say the drive holds the names of people the federal government believes are likely noncitizens. They demand that the state and county segregate returned mail-in ballots from voters on the list and not tabulate them until citizenship has been determined, and say the government will seek emergency relief otherwise. McCotter wrote that allowing noncitizens to vote cancels citizen votes. A Justice Department spokeswoman confirmed the letters exist. The list is the Department's own belief; neither source reports how many names it contains or how the Department compiled it, and California's response is not yet reported.
 
 The demand follows a record of failed attempts to obtain state voter rolls: Reuters reports the Department has sued 30 states that refused to hand over rolls and lost 26 of those cases without winning one. Rather than win access through the courts, the Department is now handing a county a list built from its own data and asking it to hold ballots, which moves the fight from the voter roll to individual returned ballots weeks before the midterms. See [[2026-09-16--doj-sends-five-grand-jury-subpoenas-san-diego-county-registrar-voter-records]] for the parallel grand-jury route into California registrars and [[2025-09-09--doj-demands-voter-data-centralized-database]] for the original roll demand.
+
+## Update (2026-10-15, filing date): The letter to the Secretary of State as filed: Exhibit C to DOJ's complaint
+
+The Justice Department attached the letter to California's Secretary of State to its complaint in United States v. California, stamped Filed 10/15/26 (filing date). The cover page of Exhibit C is captioned "Letter from Acting Deputy Attorney General R. Trent McCotter to California Secretary of State Shirley N. Weber, Ph.D."
 
 ## Update (2026-10-31, filing date, as reported by AP): Filing says 42% of the DOJ list matches no one on California's voter file
 

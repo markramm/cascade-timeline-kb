@@ -32,6 +32,11 @@ sources:
   publisher: The Daily Beast via Yahoo News (Sarah Ewall-Wice)
   date: '2026-10-22'
   tier: 2
+- title: "Attorney General, FBI Director Announce Significant Law Enforcement Action (news conference video; auto-generated captions)"
+  url: https://www.youtube.com/watch?v=hc0vGY24Uuw
+  publisher: U.S. Department of Justice (YouTube)
+  date: '2026-10-22'
+  tier: 1
 verification: source-verified
 claims:
 - id: c1
@@ -164,7 +169,43 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-10-23'
+- id: u1
+  type: quote
+  value: 'Absolutely, positively not.'
+  span: "Absolutely, positively not. I mean, that's not what the lawsuit alleges."
+  url: https://www.youtube.com/watch?v=hc0vGY24Uuw
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-15'
+- id: u2
+  type: quote
+  value: "I'm not trying to um not have an election certified"
+  span: "I'm not trying to um not have an election certified. Of of course not."
+  url: https://www.youtube.com/watch?v=hc0vGY24Uuw
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-15'
+- id: u3
+  type: quote
+  value: 'the 60-day or 90-day practice, which is not in writing'
+  span: 'the 60-day or 90-day practice, which is not in writing.'
+  url: https://www.youtube.com/watch?v=hc0vGY24Uuw
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-15'
 event_date_claim: c1
+updates:
+- date: '2026-10-22'
+  date_kind: news conference date
+  heading: "DOJ's own video of the Norfolk news conference"
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
 coverage:
 - url: https://theramm.substack.com/p/at-the-door-in-court-and-over-the
   title: "At the Door, in Court, and Over the Count: The Election Week in Review"
@@ -179,3 +220,7 @@ On Thursday, **October 22, 2026**, in Norfolk, Va., NBC News reports, Attorney G
 **Later the same day.** At the Norfolk news conference, NBC reports, he said: "I'm not trying to not have an election certified. Of course not."
 
 **Law.** NBC: "no U.S. laws say the Justice Department can challenge ballots or delay certification." Democracy Docket: "the federal government has no role in the process of state certification of election results."
+
+## Update (2026-10-22, news conference date): DOJ's own video of the Norfolk news conference
+
+DOJ posted a video of the Norfolk news conference on YouTube. The quotes below come from YouTube's auto-generated captions; the audio was not heard. Asked at the conference whether the California election suit was meant to leave certification in question, Blanche said "Absolutely, positively not." In the same answer he said "I'm not trying to um not have an election certified". Asked about the Department's practice of avoiding charges close to an election, he called it "the 60-day or 90-day practice, which is not in writing." The video does not contain the "doomsday" exchange; that comes from the remarks to reporters before he boarded a plane, which the outlets above report.

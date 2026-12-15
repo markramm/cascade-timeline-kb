@@ -4,8 +4,8 @@ id: 2026-10-22--dcd-denies-naacp-tro-dhillon-foia-election-monitors-records-sook
 date: '2026-10-22'
 title: Judge Sooknanan Denies NAACP's TRO for DOJ Election-Monitor Records; DOJ Later Says Civil Rights Division Is Not Using Federal Law Enforcement Officers as Monitors on Election Day
 importance: 6
-status: confirmed
-verification: source-verified
+status: reported
+verification: captured
 event_date_claim: c1
 claims:
 - id: c1
@@ -15,6 +15,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.22.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c2
   type: quote
   value: CRT is not using federal law enforcement officers as election monitors on election day
@@ -22,6 +24,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.22.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c3
   type: quote
   value: such information remains under deliberation
@@ -29,6 +33,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.22.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c4
   type: date
   value: October 29, 2026
@@ -36,6 +42,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.22.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c5
   type: quote
   value: among other things, its breadth
@@ -43,6 +51,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.22.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c6
   type: quote
   value: Defendants declined the offer
@@ -50,6 +60,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.22.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - type: date
   value: October 27, 2026
   span: Pursuant to the Court’s October 27, 2026, Minute Entry, Defendants the Civil Rights
@@ -58,7 +70,7 @@ claims:
   source_kind: primary
   id: u1
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: quote
   value: returned 18,993 potentially responsive
   span: a single search for categories (3) and (4). The former returned 18,993 potentially responsive
@@ -67,7 +79,7 @@ claims:
   source_kind: primary
   id: u2
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: quote
   value: returned 7,842 potentially responsive records.
   span: records; the latter returned 7,842 potentially responsive records. 2 These search results reflect
@@ -76,7 +88,7 @@ claims:
   source_kind: primary
   id: u3
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: figure
   value: two searches
   span: 'documents. In total, CRT performed two searches: a single search for categories (1) and (2); and'
@@ -85,7 +97,7 @@ claims:
   source_kind: primary
   id: u4
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: figure
   value: 18,993
   span: a single search for categories (3) and (4). The former returned 18,993 potentially responsive
@@ -94,7 +106,7 @@ claims:
   source_kind: primary
   id: u5
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: figure
   value: 7,842
   span: records; the latter returned 7,842 potentially responsive records. 2 These search results reflect
@@ -103,7 +115,7 @@ claims:
   source_kind: primary
   id: u6
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: quote
   value: by their nature, overly inclusive
   span: potentially responsive records and are, by their nature, overly inclusive. Tomorrow, CRT can
@@ -112,7 +124,7 @@ claims:
   source_kind: primary
   id: u7
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: posture
   value: number of records
   span: These numbers are for the number of records; they do not reflect the total number of pages
@@ -121,7 +133,7 @@ claims:
   source_kind: primary
   id: u8
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: quote
   value: begin uploading these records into Relativity for manual review
   span: begin uploading these records into Relativity for manual review to determine relevance,
@@ -130,7 +142,7 @@ claims:
   source_kind: primary
   id: u9
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: quote
   value: will not have a finalized list of jurisdictions until
   span: For category (1), CRT reports that it will not have a finalized list of jurisdictions until
@@ -139,7 +151,7 @@ claims:
   source_kind: primary
   id: u10
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: posture
   value: Election Day
   span: Election Day. For category (2), CRT notes that this category necessarily requires that CRT know
@@ -148,7 +160,7 @@ claims:
   source_kind: primary
   id: u11
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: quote
   value: has not collected the position titles of DOJ
   span: the position titles of election monitors; however, CRT has not collected the position titles of DOJ
@@ -157,7 +169,7 @@ claims:
   source_kind: primary
   id: u12
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: quote
   value: would likely need to create a record
   span: employees who have signed up as election monitors, and thus would likely need to create a record
@@ -166,7 +178,7 @@ claims:
   source_kind: primary
   id: u13
   outcome: verified
-  checked: '2026-10-28'
+  checked: '2026-12-15'
 - type: date
   value: Oct. 28
   span: a government official said in a court filing on Oct. 28
@@ -175,7 +187,7 @@ claims:
   source_kind: secondary
   id: u14
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: attribution
   value: Eric Neff
   span: The official, Eric Neff, acting chief of the Voting Section in the department
@@ -184,7 +196,7 @@ claims:
   source_kind: secondary
   id: u15
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: quote
   value: There will be no Federal Bureau of Investigation or U.S. Immigration and Customs Enforcement employees, much less agents, serving as monitors
   span: There will be no Federal Bureau of Investigation or U.S. Immigration and Customs Enforcement employees, much less agents, serving as monitors
@@ -193,7 +205,7 @@ claims:
   source_kind: secondary
   id: u16
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: attribution
   value: Drug Enforcement Administration, the Federal Bureau of Prisons, and the Bureau of Alcohol, Tobacco, Firearms, and Explosives
   span: Neff said monitors would include employees from the Drug Enforcement Administration, the Federal Bureau of Prisons, and the Bureau of Alcohol, Tobacco, Firearms, and Explosives
@@ -202,7 +214,7 @@ claims:
   source_kind: secondary
   id: u17
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: posture
   value: prohibited from carrying guns
   span: Those employees will be prohibited from carrying guns and barred from taking any action
@@ -211,7 +223,7 @@ claims:
   source_kind: secondary
   id: u18
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: figure
   value: one
   span: he was aware of only one Department of Homeland Security (DHS) employee participating in the division
@@ -220,7 +232,7 @@ claims:
   source_kind: secondary
   id: u19
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: attribution
   value: Customs and Border Protection
   span: That employee, from Customs and Border Protection, is serving on behalf of the division
@@ -229,7 +241,7 @@ claims:
   source_kind: secondary
   id: u20
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: posture
   value: still identifying
   span: the division is still identifying all locations it will send monitors to
@@ -238,7 +250,7 @@ claims:
   source_kind: secondary
   id: u21
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: posture
   value: put monitors at risk
   span: He also said that releasing a full list of locations, as sought by a Freedom of Information Act request, would undermine the division's monitoring operation and potentially put monitors at risk.
@@ -247,7 +259,7 @@ claims:
   source_kind: secondary
   id: u22
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: attribution
   value: Democracy Forward
   span: According to government records received by pro-voting organization Democracy Forward
@@ -256,7 +268,7 @@ claims:
   source_kind: secondary
   id: u23
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: attribution
   value: an FBI agent
   span: the DOJ dispatched an FBI agent
@@ -265,7 +277,7 @@ claims:
   source_kind: secondary
   id: u24
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: figure
   value: several
   span: as well as several criminal prosecutors
@@ -274,7 +286,7 @@ claims:
   source_kind: secondary
   id: u25
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: date
   value: July
   span: to monitor the July primary in Arizona
@@ -283,7 +295,7 @@ claims:
   source_kind: secondary
   id: u26
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
 - type: date
   value: 10/29/2026
   span: Signed by Judge Sparkle L. Sooknanan on 10/29/2026. (lcsls1)
@@ -291,8 +303,8 @@ claims:
   read: fetched
   source_kind: primary
   id: u27
-  outcome: verified
-  checked: '2026-10-29'
+  outcome: unreachable
+  checked: '2026-12-15'
 - type: quote
   value: should use reasonable efforts to process and produce records on a rolling basis before the November 3, 2026, election
   span: The Government should use reasonable efforts to process and produce records on a rolling basis before the November 3, 2026, election.
@@ -302,8 +314,8 @@ claims:
   speaker: Judge Sooknanan
   via: minute order
   id: u28
-  outcome: verified
-  checked: '2026-10-29'
+  outcome: unreachable
+  checked: '2026-12-15'
 - type: quote
   value: waited over two weeks to begin these discussions after the Government offered
   span: the Plaintiff waited over two weeks to begin these discussions after the Government offered
@@ -313,8 +325,8 @@ claims:
   speaker: Judge Sooknanan
   via: minute order
   id: u29
-  outcome: verified
-  checked: '2026-10-29'
+  outcome: unreachable
+  checked: '2026-12-15'
 - type: date
   value: November 12, 2026
   span: The Court further ORDERS the Parties to file a further joint status report by November 12, 2026, addressing the status of the processing and production.
@@ -322,8 +334,8 @@ claims:
   read: fetched
   source_kind: primary
   id: u30
-  outcome: verified
-  checked: '2026-10-29'
+  outcome: unreachable
+  checked: '2026-12-15'
 - type: figure
   value: three business days
   span: But the Court notes there are only three business days left between now and then
@@ -331,8 +343,8 @@ claims:
   read: fetched
   source_kind: primary
   id: u31
-  outcome: verified
-  checked: '2026-10-29'
+  outcome: unreachable
+  checked: '2026-12-15'
 - type: posture
   value: continue conferring
   span: The Court ORDERS the Parties to continue conferring regarding the processing and production of responsive records.
@@ -340,8 +352,89 @@ claims:
   read: fetched
   source_kind: primary
   id: u32
+  outcome: unreachable
+  checked: '2026-12-15'
+- id: u33
+  type: date
+  value: Filed 11/19/26
+  span: Case 1:26-cv-03461-SLS Document 32 Filed 11/19/26 Page 1 of 6
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.32.0.pdf
+  read: fetched
+  source_kind: primary
   outcome: verified
-  checked: '2026-10-29'
+  checked: '2026-12-15'
+- id: u34
+  type: quote
+  value: produced 18 in full, 7 in part, and withheld 6 in full
+  span: Of the 31 determined to be responsive, CRT produced 18 in full, 7 in part, and withheld 6 in full.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u35
+  type: quote
+  value: remain to be processed
+  span: At present, 4,370 documents remain to be processed.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u36
+  type: quote
+  value: expects to process 250 pages each month and make its next production by December 15, 2026
+  span: Moving forward, CRT expects to process 250 pages each month and make its next production by December 15, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u37
+  type: date
+  value: January 11, 2027
+  span: The parties respectfully request that the Court amend its November 6, 2026, order and direct the parties to instead file another joint status report on or before January 11, 2027
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u39
+  type: figure
+  value: '31'
+  span: Of the 31 determined to be responsive, CRT produced 18 in full, 7 in part, and withheld 6 in full.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u40
+  type: figure
+  value: 4,370
+  span: At present, 4,370 documents remain to be processed.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u41
+  type: date
+  value: December 4, 2026
+  span: the Court directed Plaintiffs to file an additional joint status report by December 4, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u38
+  type: date
+  value: November 19, 2026
+  span: The Court granted this motion on November 13, 2026 and instructed the parties to file the JSR by November 19, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 sources:
 - title: "Declaration of Eric Neff, ECF 28-2, NAACP v. Dhillon"
   url: "https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.28.2.pdf"
@@ -362,6 +455,11 @@ sources:
   publisher: Democracy Docket
   date: '2026-10-29'
   tier: 2
+- title: Joint Status Report, NAACP v. Dhillon, 1:26-cv-03461 (D.D.C.), ECF 32 (Nov. 19, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.32.0.pdf
+  publisher: U.S. District Court, District of Columbia (via RECAP)
+  date: '2026-11-19'
+  tier: 1
 - title: CourtListener docket, NAACP v. Dhillon, 1:26-cv-03461 (D.D.C.)
   url: https://www.courtlistener.com/docket/74912693/naacp-v-dhillon/?order_by=desc
   publisher: CourtListener
@@ -424,6 +522,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-at-polls
+- date: '2026-11-19'
+  date_kind: filing date
+  heading: 'Joint status report: 31 responsive documents produced Nov. 3, 4,370 left, next production due Dec. 15'
+  claims:
+  - u33
+  - u34
+  - u35
+  - u36
+  - u37
+  - u38
+  - u39
+  - u40
+  - u41
+  event_date_claim: u33
+  verification: source-verified
+  cluster: ice-at-polls
 coverage:
 - url: https://theramm.transparencycascade.org/p/prison-atf-and-dea-staff-will-monitor
   title: 'Prison, ATF and DEA Staff Will Monitor the Polls, DOJ Says'
@@ -455,4 +569,8 @@ In a minute order signed 10/29/2026 (order date), Judge Sparkle L. Sooknanan ord
 
 ## Update (2026-10-28, declaration date): The Neff declaration, read directly
 
-The declaration of Eric Neff, acting chief of the Voting Section, is ECF 28-2. It states: "There will be no Federal Bureau of Investigation or U.S. Immigration and Customs Enforcement employees, much less agents, serving as monitors." It also describes one U.S. Customs and Border Protection employee detailed to the department who will serve as a monitor. It is a sworn statement of plans, not a record of what happens on Election Day. Read by OCR and by hand because the sourcing gate cannot read this scanned PDF.
+The declaration of Eric Neff, acting chief of the Voting Section, is Exhibit 2 to the government's Oct. 28 filing. It states: "There will be no Federal Bureau of Investigation or U.S. Immigration and Customs Enforcement employees, much less agents, serving as monitors." It also describes one U.S. Customs and Border Protection employee detailed to the department who will serve as a monitor. It is a sworn statement of plans, not a record of what happens on Election Day. Read by OCR and by hand because the sourcing gate cannot read this scanned PDF.
+
+## Update (2026-11-19, filing date): Joint status report: 31 responsive documents produced Nov. 3, 4,370 left, next production due Dec. 15
+
+The parties filed a joint status report on November 19, 2026 (filing date). In it, the Civil Rights Division and the NAACP say the division made a production on November 3. The report says that of 31 documents determined to be responsive, the division "produced 18 in full, 7 in part, and withheld 6 in full." It says 4,370 documents "remain to be processed." The division, the report says, "expects to process 250 pages each month and make its next production by December 15, 2026." The parties asked the court to move the next joint report from December 4 to January 11, 2027.
