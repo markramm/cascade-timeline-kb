@@ -2,71 +2,221 @@
 type: timeline_event
 id: 2026-09-10--doj-preservation-letters-29-states-dc-spoliation-warning
 date: '2026-09-10'
-title: "DOJ Sends 29 States and DC Election-Record Preservation Letters Warning of Criminal Sanctions"
+title: DOJ Preservation Letters to Voter-Roll Litigation States Say Recipients Are Under Investigation and Warn of Civil and Criminal Sanctions for Spoliation
 importance: 9
-status: reported
+status: confirmed
 tags:
-  - election-capture
-  - voter-data
-  - doj-weaponization
-  - intimidation
-  - midterms-2026
+- election-capture
+- voter-data
+- doj-weaponization
+- intimidation
+- midterms-2026
 actors:
-  - U.S. Department of Justice
-  - Harmeet Dhillon
-  - DOJ Civil Rights Division
+- U.S. Department of Justice
+- Harmeet Dhillon
+- DOJ Civil Rights Division
 sources:
-  - title: "Justice Department directs states to hold on to 2024 election records as it seeks their voter data"
-    url: https://www.washingtontimes.com/news/2026/sep/10/justice-department-directs-states-hold-2024-election-records-seeks/
-    publisher: The Washington Times
-    date: '2026-09-10'
-    tier: 1
-  - title: "Justice Department directs states to hold on to 2024 election records as it seeks their voter data"
-    url: https://www.news4jax.com/news/politics/2026/09/10/justice-department-directs-states-to-hold-on-to-2024-election-records-as-it-seeks-their-voter-data/
-    publisher: News4Jax (AP)
-    date: '2026-09-10'
-    tier: 1
-  - title: "Tracker: Justice Department demands for state voter data"
-    url: https://www.brennancenter.org/our-work/research-reports/tracker-justice-department-requests-state-voter-data
-    publisher: Brennan Center for Justice
-    date: '2026-09-10'
-    tier: 1
-  - title: Letter, Neff to Wolfe (Wisconsin Elections Commission), Sept 4, 2026, as posted by WPR
-    url: https://www.wpr.org/wp-content/uploads/2026/09/WI-Letter_0.pdf
-    publisher: U.S. Department of Justice, Civil Rights Division
-    date: '2026-09-04'
-    tier: 1
-  - title: DOJ orders Amore to preserve 2024 election records in ongoing voter data fight (Rhode Island Current, Sept. 16, 2026)
-    url: https://rhodeislandcurrent.com/2026/09/16/doj-orders-amore-to-preserve-2024-election-records-in-ongoing-voter-data-fight/
-    publisher: Rhode Island Current
-    date: '2026-09-16'
-    tier: 1
-  - title: Justice Department directs states to hold on to 2024 election records as it seeks their voter data (AP via ClickOrlando, Sept. 10, 2026)
-    url: https://www.clickorlando.com/news/politics/2026/09/10/justice-department-directs-states-to-hold-on-to-2024-election-records-as-it-seeks-their-voter-data/
-    publisher: Associated Press
-    date: '2026-09-10'
-    tier: 1
+- title: Justice Department directs states to hold on to 2024 election records as it seeks their voter data
+  url: https://www.washingtontimes.com/news/2026/sep/10/justice-department-directs-states-hold-2024-election-records-seeks/
+  publisher: The Washington Times
+  date: '2026-09-10'
+  tier: 1
+- title: Letter, Neff to Wolfe (Wisconsin Elections Commission), Sept 4, 2026, as posted by WPR
+  url: https://www.wpr.org/wp-content/uploads/2026/09/WI-Letter_0.pdf
+  publisher: U.S. Department of Justice, Civil Rights Division
+  date: '2026-09-04'
+  tier: 1
+- title: DOJ orders Amore to preserve 2024 election records in ongoing voter data fight (Rhode Island Current, Sept. 16, 2026)
+  url: https://rhodeislandcurrent.com/2026/09/16/doj-orders-amore-to-preserve-2024-election-records-in-ongoing-voter-data-fight/
+  publisher: Rhode Island Current
+  date: '2026-09-16'
+  tier: 1
+- title: Justice Department directs states to hold on to 2024 election records as it seeks their voter data (AP via ClickOrlando, Sept. 10, 2026)
+  url: https://www.clickorlando.com/news/politics/2026/09/10/justice-department-directs-states-to-hold-on-to-2024-election-records-as-it-seeks-their-voter-data/
+  publisher: Associated Press
+  date: '2026-09-10'
+  tier: 1
+- title: U.S. DOJ demands West Virginia election record retention under threat of sanctions (West Virginia MetroNews, Sept. 11, 2026)
+  url: https://wvmetronews.com/2026/09/11/u-s-doj-demands-west-virginia-election-record-retention-under-threat-of-sanctions/
+  publisher: West Virginia MetroNews
+  date: '2026-09-11'
+  tier: 1
 related_events:
-  - 2026-01-16--doj-voter-data-lawsuits-expand-to-24-states-dc
-  - 2026-08-17--minnesota-judge-dismisses-doj-voter-roll-suit-fishing-expedition-0-23
-  - 2026-08-06--aclu-doj-voter-database-12-states-complied-5-suits-dismissed
-  - 2026-06-24--sixth-circuit-doj-first-appellate-loss-voter-rolls-michigan
-  - 2026-08-25--ice-hsi-5m-rfi-recurring-national-voter-file-acquisition
+- 2026-01-16--doj-voter-data-lawsuits-expand-to-24-states-dc
+- 2026-08-17--minnesota-judge-dismisses-doj-voter-roll-suit-fishing-expedition-0-23
+- 2026-08-06--aclu-doj-voter-database-12-states-complied-5-suits-dismissed
+- 2026-06-24--sixth-circuit-doj-first-appellate-loss-voter-rolls-michigan
+- 2026-08-25--ice-hsi-5m-rfi-recurring-national-voter-file-acquisition
 coverage:
-  - daily-capture-reports/headline/2026-09-10--doj-voter-file-preservation-order-30-state-lawsuit.md
+- daily-capture-reports/headline/2026-09-10--doj-voter-file-preservation-order-30-state-lawsuit.md
 corrections:
 - date: '2026-10-08'
-  was: "The Justice Department sent letters on or about September 10, 2026 ... Harmeet Dhillon ... said the letters"
-  now: "The letters came from the Civil Rights Division's Voting Section; the West Virginia letter is dated September 4, 2026 and signed by Eric Neff, Acting Chief, Voting Section; September 10 is the date of the AP/Washington Times reporting; Dhillon is quoted on their purpose"
-  why: "doj-voting-section-preservation-letter-west-virginia-2026-09-04.pdf (archived copy) — letter dated September 4, 2026, signature block 'Eric Neff, Acting Chief, Voting Section, Civil Rights Division'"
-  found_by: "HSI case file 2026-10-08"
+  was: The Justice Department sent letters on or about September 10, 2026 ... Harmeet Dhillon ... said the letters
+  now: The letters came from the Civil Rights Division's Voting Section; the West Virginia letter is dated September 4, 2026 and signed by Eric Neff, Acting Chief, Voting Section; September 10 is the date of the AP/Washington Times reporting; Dhillon is quoted on their purpose
+  why: doj-voting-section-preservation-letter-west-virginia-2026-09-04.pdf (archived copy) — letter dated September 4, 2026, signature block 'Eric Neff, Acting Chief, Voting Section, Civil Rights Division'
+  found_by: HSI case file 2026-10-08
 - date: '2026-10-08'
-  was: "ICE/HSI's September pre-solicitation for recurring nationwide voter-file acquisition"
-  now: "ICE/HSI's August 25, 2026 request for information (SAM.gov notice HSIvoter26), responses due August 28; not a solicitation, not a September action"
-  why: "SAM.gov special notice HSIvoter26, 'Public Voter File Acquisition and Handling', posted 2026-08-25 (ICE contracting office 70CMSD); see 2026-08-25--ice-hsi-5m-rfi-recurring-national-voter-file-acquisition"
-  found_by: "HSI case file 2026-10-08"
-verification: captured
+  was: ICE/HSI's September pre-solicitation for recurring nationwide voter-file acquisition
+  now: ICE/HSI's August 25, 2026 request for information (SAM.gov notice HSIvoter26), responses due August 28; not a solicitation, not a September action
+  why: SAM.gov special notice HSIvoter26, 'Public Voter File Acquisition and Handling', posted 2026-08-25 (ICE contracting office 70CMSD); see 2026-08-25--ice-hsi-5m-rfi-recurring-national-voter-file-acquisition
+  found_by: HSI case file 2026-10-08
+- date: '2026-12-15'
+  was: 'Title: "DOJ Sends 29 States and DC Election-Record Preservation Letters Warning of Criminal Sanctions"; body read the letters as a criminal-liability warning aimed at individual election officials in a pre-election window, cited a litigation history and an unverified 11-loss tally, and linked an ICE/HSI request for information as a parallel track'
+  now: 'Title states what the Wisconsin copy says: recipients are under investigation, and failure to preserve records may bring civil and criminal sanctions for spoliation. The recipient count is given as the sources give it (AP: 29 states and D.C.; DOJ spokeswoman: all 30 litigation states). The litigation history, the loss tally and the timing reading are removed'
+  why: no cited source supports the litigation history or the loss tally; the letter ties the sanctions sentence to spoliation of evidence, not to election administration; the 29 versus 30 difference is stated, not resolved
+  found_by: Dhillon letters decision ledger, 2026-12-15
+verification: source-verified
 claims:
+- id: c1
+  type: figure
+  value: 29 states and the District of Columbia
+  qualifier: sent letters
+  span: The Justice Department sent letters to 29 states and the District of Columbia instructing election officials not to destroy the records.
+  url: https://www.clickorlando.com/news/politics/2026/09/10/justice-department-directs-states-to-hold-on-to-2024-election-records-as-it-seeks-their-voter-data/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: date
+  value: September 10, 2026
+  qualifier: Published
+  span: 'Published: September 10, 2026 at 5:59 PM'
+  url: https://www.clickorlando.com/news/politics/2026/09/10/justice-department-directs-states-to-hold-on-to-2024-election-records-as-it-seeks-their-voter-data/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: quote
+  value: the states we are in active litigation against
+  qualifier: Pels
+  span: Justice Department spokeswoman Kiersten Pels confirmed to The New York Times that the agency sent the demand letters out to all 30 of “the states we are in active litigation against.”
+  url: https://wvmetronews.com/2026/09/11/u-s-doj-demands-west-virginia-election-record-retention-under-threat-of-sanctions/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: figure
+  value: '30'
+  qualifier: spokeswoman
+  span: Justice Department spokeswoman Kiersten Pels confirmed to The New York Times that the agency sent the demand letters out to all 30 of “the states we are in active litigation against.”
+  url: https://wvmetronews.com/2026/09/11/u-s-doj-demands-west-virginia-election-record-retention-under-threat-of-sanctions/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: attribution
+  value: Eric Neff
+  qualifier: Regards
+  span: Regards, /s/ Eric Neff Eric Neff Acting Chief, Voting Section Civil Rights Division
+  url: https://www.wpr.org/wp-content/uploads/2026/09/WI-Letter_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: quote
+  value: may constitute spoliation of evidence
+  qualifier: failure to preserve
+  span: Your failure to preserve relevant data may constitute spoliation of evidence, which may subject you to civil and criminal sanctions.
+  url: https://www.wpr.org/wp-content/uploads/2026/09/WI-Letter_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: civil and criminal sanctions
+  qualifier: spoliation
+  span: Your failure to preserve relevant data may constitute spoliation of evidence, which may subject you to civil and criminal sanctions.
+  url: https://www.wpr.org/wp-content/uploads/2026/09/WI-Letter_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c8
+  type: quote
+  value: declined to elaborate
+  qualifier: Thursday
+  span: The Justice Department declined to elaborate Thursday on the nature of the investigation.
+  url: https://www.clickorlando.com/news/politics/2026/09/10/justice-department-directs-states-to-hold-on-to-2024-election-records-as-it-seeks-their-voter-data/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c9
+  type: quote
+  value: to ensure states do not destroy election records
+  qualifier: Dhillon
+  span: In a social media post Thursday, Harmeet Dhillon, the head of the Civil Rights Division, said the Justice Department sent the letters to ensure states do not destroy election records related to the lawsuits that seek to compel election officials to hand over voter registration lists.
+  url: https://www.clickorlando.com/news/politics/2026/09/10/justice-department-directs-states-to-hold-on-to-2024-election-records-as-it-seeks-their-voter-data/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c10
+  type: quote
+  value: This is standard litigation practice, not a ‘threat,’
+  qualifier: Dhillon said
+  span: “This is standard litigation practice, not a ‘threat,’” Dhillon said in a post on X.
+  url: https://www.clickorlando.com/news/politics/2026/09/10/justice-department-directs-states-to-hold-on-to-2024-election-records-as-it-seeks-their-voter-data/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c11
+  type: quote
+  value: Our office will follow the law
+  qualifier: Calli Jones
+  span: “Our office will follow the law,” said Calli Jones, spokesperson for the Arizona office.
+  url: https://www.clickorlando.com/news/politics/2026/09/10/justice-department-directs-states-to-hold-on-to-2024-election-records-as-it-seeks-their-voter-data/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c12
+  type: figure
+  value: 22 months
+  qualifier: Minnesota
+  span: Minnesota Secretary of State spokesperson Cassondra Knudson said the office will comply with the Justice Department's request but noted that it goes beyond the federal requirement of maintaining records for 22 months following an election.
+  url: https://www.clickorlando.com/news/politics/2026/09/10/justice-department-directs-states-to-hold-on-to-2024-election-records-as-it-seeks-their-voter-data/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c13
+  type: quote
+  value: has not yet responded to the appeal or to the latest letter
+  qualifier: Secretary of State
+  span: The West Virginia Secretary of State’s Office has not yet responded to the appeal or to the latest letter.
+  url: https://wvmetronews.com/2026/09/11/u-s-doj-demands-west-virginia-election-record-retention-under-threat-of-sanctions/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c14
+  type: date
+  value: September 4, 2026
+  qualifier: Wolfe
+  span: September 4, 2026 Via Electronic Mail The Honorable Meagan Wolfe
+  url: https://www.wpr.org/wp-content/uploads/2026/09/WI-Letter_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c15
+  type: quote
+  value: currently under investigation and ongoing litigation
+  qualifier: As you are aware
+  span: As you are aware, you are currently under investigation and ongoing litigation as to the extent to which you have failed to comply with your duties under the CRA as well as the Help America Vote Act of 2002 (“HAVA”), codified at 52 U.S.C. § 20181, et seq.
+  url: https://www.wpr.org/wp-content/uploads/2026/09/WI-Letter_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 - type: date
   value: September 4, 2026
   qualifier: Wolfe
@@ -153,19 +303,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: doj-july-7-election-officer-letters
+event_date_claim: c2
+date_is_publication_date: true
 ---
 
-The Justice Department's Civil Rights Division sent letters to **29 states and the District of Columbia** directing election officials to preserve records from the 2024 election, reported on September 10, 2026, roughly eight weeks before the November 3 midterms. The West Virginia letter is dated September 4, 2026 and is signed by Eric Neff, Acting Chief of the Voting Section (archived as `doj-voting-section-preservation-letter-west-virginia-2026-09-04.pdf`). Harmeet Dhillon, head of the Civil Rights Division, was quoted as saying the letters were to ensure states do not destroy records related to the pending lawsuits seeking their voter-registration databases — files containing addresses, dates of birth, driver's license numbers and partial Social Security numbers.
+The Justice Department sent letters to 29 states and the District of Columbia instructing election officials not to destroy 2024 election records, the Associated Press reported on September 10, 2026. A Justice Department spokeswoman told the New York Times that the letters went to all 30 of "the states we are in active litigation against," West Virginia MetroNews reported. The counts are given as the sources give them and are not reconciled here.
 
-The operative sentence is the warning. The letters state that a failure to preserve relevant data "may constitute spoliation of evidence," which could subject officials to **"civil and criminal sanctions."**
+The Wisconsin copy is dated September 4, 2026. It is signed by Eric Neff, Acting Chief of the Voting Section in the Civil Rights Division. September 10 is the date of the reporting, not the date of the letters.
 
-That is the part worth recording, because of what surrounds it. This timeline has tracked the underlying litigation campaign from demand letters to 44 states in May 2025 through its expansion to 24 states and DC by January 2026, and then through a sustained losing streak: Maryland dismissed 0-9 by a Trump appointee in June, the Sixth Circuit handing DOJ its first appellate loss on Michigan in June, Colorado dismissed with prejudice and DC dismissed in August, Minnesota dismissed in August as a "fishing expedition." By early August a tracker recorded five suits dismissed with twelve states having complied.
+The Wisconsin copy says the recipient is "currently under investigation and ongoing litigation" over its compliance with federal election law. It also says the recipient's failure to preserve relevant data "may constitute spoliation of evidence," which may subject the recipient to "civil and criminal sanctions." The sanctions sentence is about failing to preserve evidence, not about how an election is run.
 
-So the preservation letters arrive at a moment when the courts have been ruling against the demands, and they are addressed not to the states as litigants but to **individual election officials**, carrying a reference to criminal exposure. A preservation notice in live litigation is ordinary and lawful; that is exactly what makes this worth noting rather than alleging. The letter does what a preservation notice does, and it also places the phrase "criminal sanctions" in front of the people who administer the election, at the point where the litigation to compel them has been failing and the election is eight weeks out. Function, not stated intent, is the measure: whatever the purpose, the effect is a federal criminal-liability warning delivered to state election administrators during the pre-election window.
+The Justice Department declined to elaborate on the nature of the investigation on Thursday, AP reported. Harmeet Dhillon, head of the Civil Rights Division, said in a post on X that the Department sent the letters "to ensure states do not destroy election records" tied to the voter-list lawsuits. She wrote: "This is standard litigation practice, not a ‘threat,’"
 
-Set beside the parallel acquisition track — ICE/HSI's request for information (SAM.gov notice HSIvoter26, posted August 25, 2026) for recurring nationwide voter-file acquisition through a private contractor, which requires no state's cooperation at all — the pattern is two routes to the same data, one through the states and one around them.
+Arizona's Secretary of State spokesperson Calli Jones said: "Our office will follow the law." Minnesota's office said it will comply, and noted that the request goes beyond the federal requirement of keeping records for 22 months. West Virginia's Secretary of State's office "has not yet responded to the appeal or to the latest letter," West Virginia MetroNews reported.
 
-**Sourcing note.** The letter count (29 states plus DC), the spoliation and "civil and criminal sanctions" language, the data fields at issue, and Dhillon's attribution are confirmed across AP-syndicated and Washington Times reporting. The capture ledger characterized the campaign as reaching "more than 30 states" with DOJ having "lost 11 district court cases and its first appellate ruling"; the 29-plus-DC figure is what the sourcing supports for the preservation letters, and the 11-loss tally has **not** been independently verified here — canon documents several specific dismissals but no running total, and per corpus discipline an aggregate should be recomputed from a primary list rather than inherited. The Brennan Center tracker is the right source for a current count.
+The letter text and the Department's later description differ on whether an investigation is under way; the update below sets the letter text beside the Department's description. The Division's earlier letters on criminal liability are in [[2026-07-07--doj-threatens-criminal-prosecution-election-officials-50-states]].
 
 ## Update (2026-09-16, date of a DOJ spokesperson's email): The letters say the recipient is under investigation; DOJ's spokesperson says it is not a new investigation
 
