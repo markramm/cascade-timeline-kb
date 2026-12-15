@@ -183,6 +183,96 @@ claims:
   read: fetched
   outcome: verified
   checked: '2026-12-03'
+- type: date
+  value: December 14, 2026
+  span: December 14 2026, 5:00 a.m. ET
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: six ICE officials from four regional jurisdictions
+  span: The Intercept spoke with six ICE officials from four regional jurisdictions that cover a dozen states spanning the Northeast, West, Midwest, and American South.
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: posture
+  value: had not been retrained and remained in the field
+  span: All six said their offices had deportation officers onboarded through the shortened training academy who had not been retrained and remained in the field.
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: 13-week
+  span: Mullin told lawmakers on Capitol Hill on November 18 that all ICE officers who were onboarded through the shortened ICE training program had been ordered to return to a 13-week in-person training academy or placed on administrative leave.
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: “roughly 60 percent”
+  span: He said “roughly 60 percent” of ICE personnel that did not receive full trainings had not been retrained or placed on leave.
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: experienced journeyman
+  span: “The 40 percent left, they’re paired with what we call an experienced journeyman,” Mullin said.
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: accused Mullin of lying under oath
+  span: House Homeland Security Committee ranking member Bennie Thompson, D-Miss., and Rep. Seth Magaziner, D-R.I., accused Mullin of lying under oath to Congress.
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-15'
+- type: posture
+  value: asked for anonymity
+  span: ICE officials across the country who spoke to The Intercept, all of whom asked for anonymity for fear of retribution, said that surge hires who had not been retrained were still working in their jurisdictions.
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-15'
+- type: posture
+  value: Neither the Department of Homeland Security nor ICE responded
+  span: Neither the Department of Homeland Security nor ICE responded to requests for comment.
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-15'
+- type: posture
+  value: Mullin gave false testimony
+  span: Homeland Security Secretary Markwayne Mullin gave false testimony under oath during a November congressional hearing regarding the training of U.S. Immigration and Customs Enforcement personnel hired during the Trump administration’s staffing “surge” of mid-2025 to mid-2026, according to ICE officials who spoke with The Intercept.
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-15'
 tags:
 - ice
 - dhs-oig
@@ -204,11 +294,41 @@ sources:
   publisher: KSTP / Associated Press
   date: '2026-12-02'
   tier: 2
+- title: ICE Officials Say DHS Chief Markwayne Mullin Gave False Testimony Under Oath About ICE Training
+  url: https://theintercept.com/2026/12/14/ice-markwayne-mullin-surge-hires/
+  publisher: The Intercept
+  date: '2026-12-14'
+  tier: 2
 related_events:
 - 2026-12-01--former-acting-ice-director-vitello-tells-cnn-miller-set-arrest-number-goals-and-training-was-cut-to-42-days
 - 2026-10-02--nbc-more-than-10000-ice-officers-with-expedited-training-ordered-to-take-more-training
+updates:
+- date: '2026-12-14'
+  date_kind: publication date
+  heading: ICE officials say Mullin's retraining claims are false
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-training
 ---
 
 The DHS Office of Inspector General's final report OIG-27-04, dated December 2, 2026, found that more than 2,200 deportation officers received up to 45 percent less in-person basic training before deploying. ICE's in-person hours fell from 543 to 297.5 hours, and the course shrank from 72 to 42 days. The OIG wrote, "We found no evidence that ICE conducted analysis prior to reducing training requirements, nor could we identify any clear decision-making rationale for the changes." By February 2026 ICE had revised the curriculum four times. For recruits with prior law enforcement experience the course moved to a virtual, self-paced program in which, per the report, one recruit passed only after 32 attempts. An instructor called the revised training a "catastrophic failure." ICE concurred with the four recommendations, and the report says Secretary Mullin announced in June 2026 a return to pre-surge in-person standards.
 
 By July 2026, ICE had graduated 2,253 officers, 23 percent of its active deportation workforce, who received 34 to 45 percent less in-person basic training; the OIG also reported that an internal review found 84 percent of field offices did not properly execute the on-the-job program meant to compensate. Hiring-target figures differ: the OIG report says ICE designated funds to hire and train up to 10,000 deportation officers, while the AP account describes the hiring of 12,000 officers. This is the audited record behind the account of a former acting ICE director in [[2026-12-01--former-acting-ice-director-vitello-tells-cnn-miller-set-arrest-number-goals-and-training-was-cut-to-42-days]] and the expedited-training reporting in [[2026-10-02--nbc-more-than-10000-ice-officers-with-expedited-training-ordered-to-take-more-training]].
+
+## Update (2026-12-14, publication date): ICE officials say Mullin's retraining claims are false
+
+According to a December 14 report by Karl Loftus, six ICE officials from four regional jurisdictions said surge hires who had not been retrained were still working in the field, contradicting what Secretary Mullin told Congress. Mullin told lawmakers on November 18 that all ICE officers onboarded through the shortened training program had been ordered back to a 13-week in-person academy or placed on administrative leave. After the OIG report, he said in a press conference that "roughly 60 percent" had not been retrained or placed on leave, and that the rest were paired with an experienced journeyman.
+
+The officials, who asked for anonymity, said the offices they work in still had deportation officers from the shortened academy who had not been retrained. Rep. Bennie Thompson, the ranking member of the House Homeland Security Committee, and Rep. Seth Magaziner accused Mullin of lying under oath. Neither the Department of Homeland Security nor ICE responded to requests for comment.
