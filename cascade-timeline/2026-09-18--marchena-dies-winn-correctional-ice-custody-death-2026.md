@@ -1,7 +1,7 @@
 ---
 type: timeline_event
-id: 2026-09-18--marchena-dies-winn-correctional-25th-ice-custody-death-2026
-previous_ids: ["2026-09-17--marchena-dies-winn-correctional-25th-ice-custody-death-2026"]
+id: 2026-09-18--marchena-dies-winn-correctional-ice-custody-death-2026
+previous_ids: ["2026-09-17--marchena-dies-winn-correctional-25th-ice-custody-death-2026", "2026-09-18--marchena-dies-winn-correctional-25th-ice-custody-death-2026"]
 date: '2026-09-18'
 title: 'Carlos Josue Marchena Marchena, 36, Dies in ICE Custody at Winn Correctional Center in Louisiana'
 importance: 8
