@@ -185,6 +185,69 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-10-17'
+- type: quote
+  value: Official Inquiry - compelled statement - 2nd directive
+  span: 'Subject: Official Inquiry - compelled statement - 2nd directive'
+  url: https://www.cbp.gov/sites/default/files/2026-08/cbp_email_package_bovino.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: I was directed by CBP Office of Professional Responsibility
+  span: On 26 February 2026, I was directed by CBP Office of Professional Responsibility
+  url: https://www.cbp.gov/sites/default/files/2026-08/cbp_email_package_bovino.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: 26 February 2026
+  span: On 26 February 2026, I was directed by CBP Office of Professional Responsibility
+  url: https://www.cbp.gov/sites/default/files/2026-08/cbp_email_package_bovino.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: Monday, March 2, 2026
+  span: 'Sent: Monday, March 2, 2026 7:27:08 AM'
+  url: https://www.cbp.gov/sites/default/files/2026-08/cbp_email_package_bovino.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: reportedly under investigation for remarks he made in connection with the Administration's actions in Minneapolis, Minnesota.
+  span: reportedly under investigation for remarks he made in connection with the Administration’s actions in Minneapolis, Minnesota.
+  url: https://www.justsecurity.org/wp-content/uploads/2026/03/Oversight-v.-Customs-and-Border-Protection-Complaint.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: March 4, 2026
+  span: 'Dated: March 4, 2026 Respectfully submitted, /s/ Elizabeth Haddix Elizabeth Haddix'
+  url: https://www.justsecurity.org/wp-content/uploads/2026/03/Oversight-v.-Customs-and-Border-Protection-Complaint.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: Mar. 3, 2026
+  span: Homeland Security Investigates Remarks of Border Patrol Leader Gregory Bovino, N.Y. Times (Mar. 3, 2026, 11:32 AM)
+  url: https://www.justsecurity.org/wp-content/uploads/2026/03/Oversight-v.-Customs-and-Border-Protection-Complaint.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-15'
 tags:
   - gregory-bovino
   - cbp
@@ -214,11 +277,40 @@ sources:
     publisher: "ABC7 Chicago"
     date: '2026-09-02'
     tier: 1
+  - title: American Oversight v. CBP, D.D.C. No. 1:26-cv-00750, Complaint (Doc. 1), as hosted by Just Security
+    url: https://www.justsecurity.org/wp-content/uploads/2026/03/Oversight-v.-Customs-and-Border-Protection-Complaint.pdf
+    publisher: D.D.C. complaint
+    date: '2026-03-04'
+    tier: 1
 related_events:
   - "2025-11-06--judge-ellis-finds-bovino-lied-preliminary-injunction"
   - "2026-01-28--bovino-sidelined-minneapolis-homan-takes-command"
   - "2026-03-03--bovino-criminal-investigation-minnesota-ice"
   - "2026-03-05--seventh-circuit-vacates-ellis-injunction-chicago-headline-club"
+updates:
+- date: '2026-02-26'
+  date_kind: directive date, as recited in Bovino's draft declaration
+  heading: Official Inquiry, compelled statement, 2nd directive
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u3
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: bovino-opr-inquiry
+- date: '2026-03-04'
+  date_kind: complaint filing date
+  heading: Complaint filed March 4, 2026 in American Oversight v. CBP
+  claims:
+  - u5
+  - u6
+  - u7
+  event_date_claim: u6
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: bovino-opr-inquiry
 ---
 
 On March 2, 2026, an assistant director in CBP's Office of Professional Responsibility (OPR) emailed Gregory Bovino, then still Chief Patrol Agent of the El Centro Sector, a "compelled statement" directive. It opened with "I am conducting an official Inquiry into allegations of misconduct reported to CBP," told him to answer an unsworn declaration "Fully and truthfully answer all questions posed on the attached Declaration," and set a deadline of "5:00 P.M. today (March 2, 2026)." The email warned of "discipline up to and include removal" for failure to cooperate. The declaration form recites that a materially false statement "can be prosecuted under Title 18".
@@ -228,3 +320,11 @@ The questions include two on Judge Sara Ellis's Opinion and Order in *Chicago He
 What followed is documented only from Bovino's own email and CBP's statement. On March 18, 2026 he wrote to CBP human resources that he was "set to retire next week" and asked to begin the Senior Executive Service relocation process, 16 days after the directive. CBP's statement to CBS is "Bovino voluntarily retired from CBP." Bovino told CBS he was "forced to retire" and that Commissioner Rodney Scott pursued him because he was "a political rival." The released package contains no outcome of the inquiry, no finding, and no referral to prosecutors or an inspector general.
 
 The order that carried the court's finding was vacated days later (see [[2026-03-05--seventh-circuit-vacates-ellis-injunction-chicago-headline-club]]). In the released package, the internal inquiry is the only step directed at the finding.
+
+## Update (2026-02-26, directive date, as recited in Bovino's draft declaration): Official Inquiry, compelled statement, 2nd directive
+
+The subject line of the March 2 email is "Official Inquiry - compelled statement - 2nd directive". The declaration text that Bovino typed into his own draft says "I was directed by CBP Office of Professional Responsibility" to answer the questions in the declaration. That text dates the directive to the day of this update.
+
+## Update (2026-03-04, complaint filing date): Complaint filed March 4, 2026 in American Oversight v. CBP
+
+A complaint in American Oversight v. CBP, filed March 4, 2026 in the U.S. District Court for the District of Columbia, says Bovino was "reportedly under investigation for remarks he made in connection with the Administration's actions in Minneapolis, Minnesota." The complaint's footnote for that sentence cites a N.Y. Times article dated March 3, 2026. The article was not read for this update.
