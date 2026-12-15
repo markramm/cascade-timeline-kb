@@ -47,6 +47,12 @@ updates:
   claims: [c10, c9]
   event_date_claim: c10
   verification: source-verified
+- date: '2026-06-12'
+  date_kind: date of the bench ruling (AP and Roll Call, both dated June 12)
+  heading: A federal judge extends the block on the fund
+  claims: [c11, c12, c13, c14]
+  event_date_claim: c11
+  verification: source-verified
 verification: source-verified
 claims:
 - id: c1
@@ -139,6 +145,42 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-15'
+- id: c11
+  type: date
+  value: June 12, 2026
+  span: By Michael Macagnone Posted June 12, 2026 at 12:59pm
+  url: https://rollcall.com/2026/06/12/court-extends-block-on-anti-weaponization-fund/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c12
+  type: attribution
+  value: Brinkema said statements by acting Attorney General Todd Blanche to Congress that the fund was not moving forward were not enough
+  span: Brinkema said statements by acting Attorney General Todd Blanche to Congress that the fund was “ not moving forward ” were not enough.
+  url: https://rollcall.com/2026/06/12/court-extends-block-on-anti-weaponization-fund/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c13
+  type: attribution
+  value: a binding statement from both Blanche and Treasury Secretary Scott Bessent
+  span: Brinkema gave the administration a week to enter a binding statement from both Blanche and Treasury Secretary Scott Bessent formally saying the fund would never go forward.
+  url: https://rollcall.com/2026/06/12/court-extends-block-on-anti-weaponization-fund/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c14
+  type: quote
+  value: gave the parties a week to negotiate an agreement for Blanche to submit a sworn declaration that the administration won't revive the fund
+  span: Brinkema gave the parties a week to negotiate an agreement for Blanche to submit a sworn declaration that the administration won't revive the fund.
+  url: https://www.pbs.org/newshour/politics/judge-extends-block-on-trumps-1-8-billion-anti-weaponization-fund
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
 On June 4, 2026, the Deseret News reported that President Donald Trump had said on Wednesday that he would move to make Acting Attorney General Todd Blanche the permanent head of the Justice Department.
@@ -159,4 +201,15 @@ Fox News reported that Senate Judiciary Chairman Chuck Grassley announced Monday
 
 Grassley's statement said: "Today, the Senate received President Trump’s nomination of Todd Blanche to be United States Attorney General"
 
-<!-- Revision note, 2026-12-15: the earlier body (a) said Trump "formally nominated" Blanche on June 4; the record shows Trump announced his intent on Wednesday, June 3, said Thursday he would formally nominate "soon," and the Senate received the nomination on Monday, June 8 (Grassley statement). (b) said Blanche testified before the House and Senate on June 3-4; the sourced hearing is the House Appropriations subcommittee on Tuesday, June 2, and no Senate testimony on those dates was read. (c) said Bondi "named Blanche as solely responsible ... more than 30 times" and that the nomination "functions as a timeline foreclosure" of congressional accountability; the transcript supports neither (the count was never derived, and "supervised that entire process" is not sole responsibility), and the foreclosure reading was an inference with no source, so it was cut. See [[2026-06-04--bondi-epstein-transcript-released-privilege-on-trump-conversations]]. (d) The June 14 update said a federal judge in Alexandria extended an injunction on June 12 and ordered sworn declarations from Blanche and Bessent; that update was not re-read at source here and was removed; the fund's later fate is not stated in this entry. -->
+## Update (2026-06-12, date of the bench ruling): A federal judge extends the block on the fund
+
+Roll Call reported that Judge Leonie Brinkema of the U.S. District Court for the Eastern District of Virginia, ruling from the bench, said the administration cannot move forward with the fund while the lawsuit challenging it proceeds.
+
+Roll Call reported that Brinkema said statements by acting Attorney General Todd Blanche to Congress that the fund was "not moving forward" were not enough.
+
+Roll Call reported that Brinkema gave the administration a week to enter a binding statement from both Blanche and Treasury Secretary Scott Bessent formally saying the fund would never go forward.
+
+The Associated Press, as carried by PBS NewsHour, described the one-week period differently: Brinkema "gave the parties a week to negotiate an agreement for Blanche to submit a sworn declaration that the administration won't revive the fund".
+
+
+<!-- Revision note, 2026-12-15: the earlier body (a) said Trump "formally nominated" Blanche on June 4; the record shows Trump announced his intent on Wednesday, June 3, said Thursday he would formally nominate "soon," and the Senate received the nomination on Monday, June 8 (Grassley statement). (b) said Blanche testified before the House and Senate on June 3-4; the sourced hearing is the House Appropriations subcommittee on Tuesday, June 2, and no Senate testimony on those dates was read. (c) said Bondi "named Blanche as solely responsible ... more than 30 times" and that the nomination "functions as a timeline foreclosure" of congressional accountability; the transcript supports neither (the count was never derived, and "supervised that entire process" is not sole responsibility), and the foreclosure reading was an inference with no source, so it was cut. See [[2026-06-04--bondi-epstein-transcript-released-privilege-on-trump-conversations]]. (d) The June 14 update said a federal judge in Alexandria extended an injunction on June 12 and ordered sworn declarations from Blanche and Bessent; that update was not re-read at source here and was removed; the fund's later fate is not stated in this entry. (e) 2026-12-15 restore: the June 12 update removed in (d) was re-read at source (Roll Call and AP via PBS, both June 12) and is restored above with the two outlets' differing accounts of who was to submit a sworn statement; the fund's later fate is still not stated here. -->
