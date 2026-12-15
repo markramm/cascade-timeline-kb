@@ -1,6 +1,8 @@
 ---
 type: timeline_event
 id: 2025-04-22--ntia-extends-bead-final-proposal-deadline-90-days
+previous_ids:
+- 2025-04-01--bead-program-paused-for-starlink
 date: '2025-04-22'
 title: "NTIA extends every state's BEAD Final Proposal deadline by 90 days while Commerce reviews the program"
 importance: 6
@@ -85,5 +87,3 @@ NTIA's notice of a programmatic waiver grants "a ninety (90) day extension to al
 The notice says the Commerce Department "is currently undertaking a detailed review of the BEAD program".
 
 A later NTIA policy notice told states that "Eligible Entities must rescind all preliminary and provisional subaward selections". See [[2025-06-06--ntia-bead-restructuring-policy-notice-adopts-technology-neutrality-rescinds-provisional-awards-and-orders-benefit-of-the-bargain-round]].
-
-For the satellite share of the approved plans, see [[2025-03-05--lutnick-statement-bead-review-tech-neutral]].
