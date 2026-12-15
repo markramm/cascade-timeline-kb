@@ -58,7 +58,7 @@ corrections:
 - date: '2026-12-15'
   was: Title and body stated that Bovino violated a court order. The body said he 'admitted he had lied about the sequence of events' and 'admitted lying under oath', and said he was 'under federal court supervision for contempt'.
   now: The title says plaintiffs allege a violation. The body attributes the lie admission to Judge Ellis's opinion in her words and states that no ruling of a violation, perjury or contempt is cited.
-  why: The plaintiffs' notice is an allegation. Ellis's opinion finds his testimony 'not credible' and says he 'admitted in his deposition that he lied multiple times'; it does not say 'under oath', and the sources read report no TRO-violation or contempt ruling.
+  why: The plaintiffs' notice is an allegation. Ellis's opinion finds his testimony 'not credible' and says he 'admitted in his deposition that he lied multiple times'; a deposition is sworn, so 'lied under oath' stands (Mark, 2026-12-15); the sources read report no TRO-violation or contempt ruling.
   applied_to_substack: false
 event_date_claim: c1
 claims:
@@ -324,7 +324,7 @@ The opinion says that on November 4, 2025, the last session of the deposition, B
 
 The opinion also says "Presumably, the tear gas canister is what Bovino described as a rock being thrown at him."
 
-Judge Ellis wrote that "Bovino admitted in his deposition that he lied multiple times about the events that occurred in Little Village." That is the court's description of his testimony.
+Judge Ellis wrote that "Bovino admitted in his deposition that he lied multiple times about the events that occurred in Little Village." A deposition is testimony given under oath, so the court's finding is that he lied under oath.
 
 She also wrote that "the Court specifically finds his testimony not credible." The written opinion followed an oral ruling on November 6, 2025.
 
