@@ -1,0 +1,229 @@
+---
+approved_names: ["Jesus Ochoa"]
+type: timeline_event
+id: 2026-12-15--hennepin-county-charges-border-patrol-agent-ochoa-second-degree-murder-alex-pretti-killing
+date: '2026-12-15'
+title: "Hennepin County Charges Border Patrol Agent Jesus Ochoa With Two Counts of Second-Degree Murder in the Killing of Alex Pretti"
+importance: 10
+status: confirmed
+location: Minneapolis, Minnesota
+lane: immigration-detention
+captured_by: capture-watch
+cluster: ice-use-of-force
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: 12/15/2026
+  span: "Filed in District Court State of Minnesota 12/15/2026"
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c2
+  type: quote
+  value: "Murder - 2nd Degree - With Intent-Not Premeditated"
+  span: "Charge: Murder - 2nd Degree - With Intent-Not Premeditated"
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c3
+  type: quote
+  value: "Murder - 2nd Degree - Without Intent - While Committing a Felony"
+  span: "Charge: Murder - 2nd Degree - Without Intent - While Committing a Felony"
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c4
+  type: quote
+  value: "Maximum Sentence: 40 YEARS"
+  span: "Maximum Sentence: 40 YEARS Offense Date (on or about): 01/24/2026"
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c5
+  type: quote
+  value: "assault in the second degree while using a firearm"
+  span: "namely assault in the second degree while using a firearm"
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c6
+  type: quote
+  value: "STATE OF MINNESOTA DISTRICT COURT COUNTY OF HENNEPIN FOURTH JUDICIAL DISTRICT"
+  span: "STATE OF MINNESOTA DISTRICT COURT COUNTY OF HENNEPIN FOURTH JUDICIAL DISTRICT"
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c7
+  type: quote
+  value: "Defendant is a Border Patrol (BP) Agent employed by U.S. Customs and Border Protection (CBP), a law enforcement agency within the Department of Homeland Security (DHS)"
+  span: "Defendant is a Border Patrol (“BP”) Agent employed by U.S. Customs and Border Protection (“CBP”), a law enforcement agency within the Department of Homeland Security (“DHS”)."
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c8
+  type: figure
+  value: since 2018
+  span: "Defendant has been employed as a BP Agent since 2018."
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c9
+  type: quote
+  value: "Ochoa, 44, is not in custody, and the complaint says his whereabouts are unknown."
+  span: "Ochoa, 44, is not in custody, and the complaint says his whereabouts are unknown."
+  url: https://www.cbsnews.com/minnesota/news/border-patrol-officer-charged-murder-alex-pretti-killing-minneapolis/
+  read: fetched
+  source_kind: secondary
+- id: c10
+  type: figure
+  value: $1 million
+  span: "A judge signed a nationwide arrest warrant and set bail at $1 million."
+  url: https://www.cbsnews.com/minnesota/news/border-patrol-officer-charged-murder-alex-pretti-killing-minneapolis/
+  read: fetched
+  source_kind: secondary
+- id: c11
+  type: quote
+  value: "Surrender Passport; Waiver of Extradition"
+  span: "Conditions of Release: No Contact with Witnesses; No Possession of Weapons; Make All Appearances; Remain Law Abiding; Surrender Passport; Waiver of Extradition"
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c12
+  type: quote
+  value: "The Hennepin County Attorney's office charged Customs and Border Protection agent Jesus Ochoa with murder on Tuesday"
+  span: "The Hennepin County Attorney’s office charged Customs and Border Protection agent Jesus Ochoa with murder on Tuesday in the killing of Alex Pretti"
+  url: https://www.startribune.com/alex-pretti-murder-complaint/601945220
+  read: fetched
+  source_kind: secondary
+- id: c13
+  type: quote
+  value: "Assistant Attorney General"
+  span: "Deputy County Attorney Assistant Attorney General"
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c14
+  type: quote
+  value: "Prosecutors did not charge other federal agents involved in the fatal shooting."
+  span: "Prosecutors did not charge other federal agents involved in the fatal shooting."
+  url: https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge
+  read: fetched
+  source_kind: secondary
+- id: c15
+  type: quote
+  value: "The Department of Homeland Security and U.S. Customs and Border Protection, which employs Ochoa, did not immediately respond to an email message seeking comment."
+  span: "The Department of Homeland Security and U.S. Customs and Border Protection, which employs Ochoa, did not immediately respond to an email message seeking comment."
+  url: https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d
+  read: fetched
+  source_kind: secondary
+- id: c16
+  type: quote
+  value: "the Department of Homeland Security said in a statement that Pretti was armed with a handgun, that a struggle ensued as agents tried to subdue him and that an agent \"fired defensive shots.\" But video and eyewitness testimony disputed that account."
+  span: "On Jan. 24, the day that Pretti was shot, the Department of Homeland Security said in a statement that Pretti was armed with a handgun, that a struggle ensued as agents tried to subdue him and that an agent “fired defensive shots.” But video and eyewitness testimony disputed that account."
+  url: https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge
+  read: fetched
+  source_kind: secondary
+- id: c17
+  type: quote
+  value: "The U.S. Department of Justice says it has opened a federal civil rights investigation into Pretti's death"
+  span: "The U.S. Department of Justice says it has opened a federal civil rights investigation into Pretti’s death and Ochoa and Gutierrez were placed on paid administrative leave."
+  url: https://www.startribune.com/pretti-murder-charges/601945185
+  read: fetched
+  source_kind: secondary
+- id: c18
+  type: quote
+  value: "Hennepin County prosecutors expect the agent's legal team to request to move the case to federal court."
+  span: "Hennepin County prosecutors expect the agent's legal team to request to move the case to federal court."
+  url: https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge
+  read: fetched
+  source_kind: secondary
+- id: c19
+  type: quote
+  value: "Federal agents enjoy broad, though not total, immunity from state prosecution for their actions on the job"
+  span: "Federal agents enjoy broad, though not total, immunity from state prosecution for their actions on the job"
+  url: https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge
+  read: fetched
+  source_kind: secondary
+- id: c20
+  type: quote
+  value: "In early July 2026, state investigators received additional evidence, including a set of interviews conducted by federal investigators and recordings from officers' body-worn cameras"
+  span: "In early July 2026, state investigators received additional evidence, including a set of interviews conducted by federal investigators and recordings from officers’ body-worn cameras"
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  read: fetched
+  source_kind: primary
+- id: c21
+  type: quote
+  value: "they allege in a federal lawsuit that they still do not have all of the evidence the federal government collected"
+  span: "Minnesota prosecutors were able to obtain some of the evidence in Pretti’s killing earlier this year, but they allege in a federal lawsuit that they still do not have all of the evidence the federal government collected."
+  url: https://www.startribune.com/pretti-murder-charges/601945185
+  read: fetched
+  source_kind: secondary
+tags:
+- ice-violence
+- border-patrol
+- operation-metro-surge
+- minneapolis
+- minnesota
+- accountability
+- state-federal-conflict
+- evidence-blockade
+- pretti-alex
+- 2026-cascade
+actors:
+- Jesus Ochoa
+- Alex Pretti
+- U.S. Border Patrol
+- U.S. Customs and Border Protection
+- Department of Homeland Security
+- Hennepin County Attorney's Office
+- Mary Moriarty
+sources:
+- title: "State of Minnesota v. Jesus Ochoa, Complaint and Warrant, Hennepin County District Court (file 27-CR-26-32816), filed 12/15/2026"
+  url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
+  publisher: Hennepin County District Court (copy hosted by KSTP)
+  date: '2026-12-15'
+  tier: 1
+- title: "Border Patrol agent charged with murder in killing of Alex Pretti"
+  url: https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge
+  publisher: MPR News
+  date: '2026-12-15'
+  tier: 1
+- title: "Immigration officer charged in the shooting death of Alex Pretti in Minneapolis"
+  url: https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d
+  publisher: Associated Press
+  date: '2026-12-15'
+  tier: 1
+- title: "Federal agent Jesus Ochoa charged with murder for killing Alex Pretti"
+  url: https://www.startribune.com/pretti-murder-charges/601945185
+  publisher: Minnesota Star Tribune
+  date: '2026-12-15'
+  tier: 1
+- title: "Alex Pretti's apparent last words were \"We didn't do anything,\" new murder complaint against CBP officer says"
+  url: https://www.cbsnews.com/minnesota/news/border-patrol-officer-charged-murder-alex-pretti-killing-minneapolis/
+  publisher: CBS News Minnesota
+  date: '2026-12-15'
+  tier: 1
+- title: "Minnesota prosecutors charge federal agent in Alex Pretti's killing"
+  url: https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge
+  publisher: Axios Twin Cities
+  date: '2026-12-15'
+  tier: 1
+related_events:
+- 2026-01-24--border-patrol-kills-alex-pretti-legal-observer-minneapolis
+- 2026-02-16--fbi-denies-minnesota-bca-evidence-pretti-case
+- 2026-03-24--ellison-moriarty-evans-sue-doj-dhs-evidence-blockade-good-pretti
+- 2026-10-13--minnesota-sworn-filings-doj-usao-stopped-evidence-sharing-good-pretti-after-july-13-indefinite-sept-10
+- 2026-05-18--hennepin-county-charges-ice-agent-castro-second-degree-assault-false-report-sosa-celis-shooting
+- 2026-04-16--moriarty-charges-ice-agent-morgan-assault-minnesota
+---
+
+Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa on 12/15/2026 over the killing of Alex Pretti in Minneapolis. The complaint, filed in Hennepin County District Court, charges two counts: "Murder - 2nd Degree - With Intent-Not Premeditated" and "Murder - 2nd Degree - Without Intent - While Committing a Felony" (the underlying felony: "assault in the second degree while using a firearm"). Each carries a stated "Maximum Sentence: 40 YEARS". The Star Tribune reports that "The Hennepin County Attorney's office charged Customs and Border Protection agent Jesus Ochoa"; the complaint is also signed by an "Assistant Attorney General". The complaint describes Ochoa as a Border Patrol agent employed by U.S. Customs and Border Protection, a law enforcement agency within the Department of Homeland Security, and says he has been a Border Patrol agent since 2018. These are charges, not findings; Ochoa has not been convicted. MPR reports: "Prosecutors did not charge other federal agents involved in the fatal shooting."
+
+**Custody.** CBS Minnesota reports: "Ochoa, 44, is not in custody, and the complaint says his whereabouts are unknown." The warrant is nationwide, with bail at $1 million, and the complaint lists conditions of release including "Surrender Passport; Waiver of Extradition".
+
+**Federal response and the removal question.** AP reports that "The Department of Homeland Security and U.S. Customs and Border Protection, which employs Ochoa, did not immediately respond to an email message seeking comment"; no DHS or DOJ statement on the charge was found in the sources read. The earlier DHS account stands in the record: on the day of the killing, "the Department of Homeland Security said in a statement that Pretti was armed with a handgun, that a struggle ensued as agents tried to subdue him and that an agent 'fired defensive shots.' But video and eyewitness testimony disputed that account." The Star Tribune reports the "U.S. Department of Justice says it has opened a federal civil rights investigation into Pretti's death." Axios writes that "Federal agents enjoy broad, though not total, immunity from state prosecution for their actions on the job," and that "Hennepin County prosecutors expect the agent's legal team to request to move the case to federal court."
+
+**The evidence dispute.** The complaint says "In early July 2026, state investigators received additional evidence, including a set of interviews conducted by federal investigators and recordings from officers' body-worn cameras." The Star Tribune reports prosecutors "allege in a federal lawsuit that they still do not have all of the evidence the federal government collected." So the evidence fight ([[2026-03-24--ellison-moriarty-evans-sue-doj-dhs-evidence-blockade-good-pretti]], [[2026-10-13--minnesota-sworn-filings-doj-usao-stopped-evidence-sharing-good-pretti-after-july-13-indefinite-sept-10]]) was not resolved; it was charged around.
+
+Context: the killing ([[2026-01-24--border-patrol-kills-alex-pretti-legal-observer-minneapolis]]), the FBI's refusal of evidence to the state ([[2026-02-16--fbi-denies-minnesota-bca-evidence-pretti-case]]), and Hennepin County's two earlier prosecutions of federal agents for Operation Metro Surge conduct ([[2026-04-16--moriarty-charges-ice-agent-morgan-assault-minnesota]], [[2026-05-18--hennepin-county-charges-ice-agent-castro-second-degree-assault-false-report-sosa-celis-shooting]]).
