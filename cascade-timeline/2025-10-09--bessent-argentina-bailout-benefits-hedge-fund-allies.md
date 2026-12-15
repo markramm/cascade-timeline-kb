@@ -245,6 +245,13 @@ claims:
   id: c13
   outcome: verified
   checked: '2026-12-14'
+- type: figure
+  value: $819 million
+  span: During April 2026, Treasury, through the ESF, at the request of the IMF, sold SDR 598 million to Argentina in exchange for $819 million through the IMF’s Voluntary Trading Arrangement (VTA) market.
+  url: https://home.treasury.gov/system/files/206/ESF-April-2026-FS_Trunc_Notes.pdf
+  read: fetched
+  source_kind: primary
+  id: c14
 verification: source-verified
 ---
 
@@ -257,6 +264,8 @@ Bessent's reply to Sen. Elizabeth Warren says "Use of the Exchange Stabilization
 Treasury's own Exchange Stabilization Fund statements show what was drawn. The October 2025 statement says the central bank exchanged pesos for $2.5 billion in a swap transaction. The December 2025 statement says "In December 2025, BCRA fully repaid the $2.5 billion and the swap transaction was closed."
 
 The October 2025 statement also records a sale of SDRs to Argentina in exchange for $872 million. The January 2026 statement records a second sale in exchange for $808 million.
+
+The April 2026 statement records another sale in exchange for $819 million. The dates and a separate entry are on [[2025-10-15--treasury-sells-argentina-sdrs-three-times-at-imf-request]].
 
 The October 2026 statement says "No drawings are outstanding under either agreement." The agreements are Mexico's $9 billion and the central bank's $20 billion.
 
