@@ -189,5 +189,5 @@ The Sept. 29 order is signed by Judge Faruqui. The emergency request carries the
 
 ## Related
 
-- [[2025-10-04--pirro-office-21-percent-case-dismissal-rate-unprecedented]]
+- [[2025-10-03--faruqui-order-clerk-count-over-4000-complaint-cases-fewer-than-20-dismissal-motions-95-charged-20-dismissed-in-eight-weeks]]
 - [[oversight-prospectus-pirro-2026-12]]
