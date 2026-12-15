@@ -118,6 +118,28 @@ sources:
   publisher: USPS Office of Inspector General
   date: '2026-12-09'
   tier: 1
+- title: USPS planned to comply with Trump order to withhold ballots over errors, watchdog finds
+  url: https://www.newsfromthestates.com/article/usps-planned-comply-trump-order-withhold-ballots-over-errors-watchdog-finds
+  publisher: News From The States
+  date: '2026-12-14'
+  tier: 2
+  role: later coverage of the report (Mark 2026-12-15); binds no claim
+- title: "'Tens of thousands' of unverified users could get access to Trump's proposed mail ballot portal, inspector general finds"
+  url: https://www.democracydocket.com/news-alerts/tens-of-thousands-of-unverified-users-could-get-access-to-trumps-proposed-mail-ballot-portal-inspector-general-finds/
+  publisher: Democracy Docket
+  date: '2026-12-14'
+  tier: 2
+  role: later coverage of the report (Mark 2026-12-15); binds no claim
+- title: USPS planned to reject large number of mail ballots, inspector general finds, confirming whistleblower claims
+  url: https://www.democracydocket.com/news-alerts/usps-planned-to-reject-large-number-of-mail-ballots-inspector-general-finds-confirming-whistleblower-claims/
+  publisher: Democracy Docket
+  tier: 2
+  role: later coverage of the report (Mark 2026-12-15); binds no claim
+- title: Inspector General validates USPS whistleblower allegations on mail ballots
+  url: https://cyberscoop.com/usps-inspector-general-report-mail-in-ballot-rejection-rules/
+  publisher: CyberScoop
+  tier: 2
+  role: later coverage of the report (Mark 2026-12-15); binds no claim
 ---
 
 The USPS Office of Inspector General's audit report 26-117-1-R27, dated December 9, 2026, found the whistleblower allegations about the Postal Service's Federal Ballot Mail Portal and ballot verification were partially substantiated. The OIG found that the Service had planned a zero-percent failure rate: a clerk would sample 30 ballots from a mailing, and if one failed verification the entire mailing would be refused and returned. The OIG separately found that the Portal could have had tens of thousands of authorized users, because management said it would not independently verify the identities of designees invited by state election officials, only that they were located in the United States.
