@@ -116,6 +116,76 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-15'
+- id: k10
+  type: figure
+  value: "approximately 8,427 applications"
+  qualifier: approximately
+  span: "information included data for approximately 8,427 applications for a license to carry a"
+  url: https://www.justice.gov/crt/media/1415706/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: k11
+  type: figure
+  value: "approximately 3,982 new and 4,265 renewal applications"
+  qualifier: including
+  span: "concealed firearm (including approximately 3,982 new and 4,265 renewal applications)"
+  url: https://www.justice.gov/crt/media/1415706/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: k12
+  type: quote
+  value: "issued only two licenses and denied two licenses"
+  qualifier: only
+  span: "concealed firearm, LASD issued only two licenses and denied two licenses during the"
+  url: https://www.justice.gov/crt/media/1415706/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: k13
+  type: figure
+  value: "approximately 2,768 applications"
+  qualifier: approximately
+  span: "subject period. As of May 8, 2025, approximately 2,768 applications for a new license to"
+  url: https://www.justice.gov/crt/media/1415706/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: k14
+  type: figure
+  value: "1,210 applications"
+  qualifier: remaining
+  span: "carry a concealed firearm remained pending, and the remaining 1,210 applications were"
+  url: https://www.justice.gov/crt/media/1415706/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: k15
+  type: date
+  value: "January 2, 2024, to March 31, 2025"
+  qualifier: received
+  span: "that LASD received from January 2, 2024, to March 31, 2025. For each application, this"
+  url: https://www.justice.gov/crt/media/1415706/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: k16
+  type: quote
+  value: "withdrawn for various reasons"
+  qualifier: withdrawn
+  span: "withdrawn for various reasons, often after sitting with Defendants for many months."
+  url: https://www.justice.gov/crt/media/1415706/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
 On September 30, 2025, the Justice Department's Civil Rights Division filed a lawsuit against the Los Angeles County Sheriff's Department over concealed-carry permit delays. The release says the suit rests on a "pattern or practice of infringing the Second Amendment rights of law-abiding citizens seeking concealed carry weapons (CCW) permits".
@@ -131,3 +201,19 @@ The release says the Sheriff's Department's own data "revealed only two approval
 The release says the suit was filed in the Central District of California.
 
 The release quotes Assistant Attorney General Harmeet K. Dhillon: "The Second Amendment is not a second-class right." The release is unsigned Office of Public Affairs text, and it also quotes Attorney General Pamela Bondi and the Acting U.S. Attorney for the Central District of California.
+
+Update (complaint read): the complaint is filed in the Central District of California.
+
+The complaint says LASD's data covered approximately 8,427 applications received from January 2, 2024, to March 31, 2025.
+
+The complaint says those applications included approximately 3,982 new and 4,265 renewal applications.
+
+The complaint says that, as of May 8, 2025, LASD issued only two licenses and denied two licenses on the new-license applications.
+
+The complaint says approximately 2,768 applications for a new license remained pending as of May 8, 2025.
+
+The complaint says the remaining 1,210 applications were "withdrawn for various reasons".
+
+The complaint's two components, new and renewal, do not sum to its 8,427 total. The complaint does not explain the difference.
+
+The release's "two approvals from over 8,000 applications" and the complaint's two licenses issued on the new-license applications use different denominators. The complaint's 8,427 includes renewals.
