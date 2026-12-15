@@ -38,6 +38,11 @@ sources:
   publisher: The Associated Press (via ABC7 News)
   date: '2026-12-10'
   tier: 2
+- title: At least 17 state unemployment systems hit by AI cyberattacks (Stateline, republished)
+  url: https://ohiocapitaljournal.com/2026/12/14/repub/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/
+  publisher: Ohio Capital Journal / Stateline
+  date: '2026-12-14'
+  tier: 2
 verification: source-verified
 claims:
 - id: r1
@@ -319,6 +324,53 @@ claims:
   id: u22
   outcome: verified
   checked: '2026-12-10'
+- type: date
+  value: December 14, 2026
+  span: December 14, 2026 3:25 am
+  url: https://ohiocapitaljournal.com/2026/12/14/repub/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/
+  read: fetched
+  source_kind: secondary
+  id: u23
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: at least 17 states
+  span: At least 17 states were targeted in cyberattacks aimed at unemployment insurance websites, multiple news outlets reported, with seven taking down their systems.
+  url: https://ohiocapitaljournal.com/2026/12/14/repub/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/
+  read: fetched
+  source_kind: secondary
+  id: u24
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: seven
+  span: At least 17 states were targeted in cyberattacks aimed at unemployment insurance websites, multiple news outlets reported, with seven taking down their systems.
+  url: https://ohiocapitaljournal.com/2026/12/14/repub/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/
+  read: fetched
+  source_kind: secondary
+  id: u25
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin
+  qualifier: according to The Washington Post
+  span: Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin have all taken their unemployment insurance websites offline, according to The Washington Post
+  url: https://ohiocapitaljournal.com/2026/12/14/repub/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/
+  read: fetched
+  source_kind: secondary
+  id: u26
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: unusual activity
+  qualifier: Dec. 2
+  span: it took several systems offline on Dec. 2 after flagging “unusual activity.”
+  url: https://ohiocapitaljournal.com/2026/12/14/repub/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/
+  read: fetched
+  source_kind: secondary
+  id: u27
+  outcome: verified
+  checked: '2026-12-15'
 summary: State unemployment insurance systems were offline in at least eight states on Dec 9, Reuters reported, with Maryland citing a cybersecurity incident. The Washington Post reported at least 17 states were hit, according to a Labor Department call with state officials.
 updates:
 - date: '2026-12-09'
@@ -359,6 +411,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: cyber-defense-capacity
+- date: '2026-12-14'
+  date_kind: publication date
+  heading: Stateline counts at least 17 states targeted and seven systems taken down
+  claims:
+  - u23
+  - u24
+  - u25
+  - u26
+  - u27
+  event_date_claim: u23
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-cyber-capability
 ---
 
 Labor department systems supporting unemployment benefits were unavailable on Wednesday, Dec 9, in at least eight states, Reuters reported: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. One of the affected states said the disruption was caused by a cybersecurity incident. Maryland's labor department said its system was "temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system."
@@ -376,3 +441,7 @@ In Wisconsin, Gov. Tony Evers's spokesperson, Britt Cudaback, said officials too
 In a statement late Wednesday, Labor Department Inspector General Anthony D'Esposito said his office is investigating an artificial intelligence-assisted cyberattack that hit unemployment insurance websites in at least 17 states over the past week, the Associated Press reported. Officials in Illinois and Iowa said the technology vendor CGI, which provides payment services in several states, has taken down websites to protect information amid attacks.
 
 South Carolina officials confirmed Thursday afternoon that the state's unemployment insurance tax system had been affected by a “cyber incident” in which an unauthorized user was able to access the full name, partial Social Security number and wage information for about 2,400 workers, the AP reported.
+
+## Update (2026-12-14, publication date): Stateline counts at least 17 states targeted and seven systems taken down
+
+Stateline reported on December 14, 2026 that at least 17 states were targeted in cyberattacks aimed at unemployment insurance websites, multiple news outlets reported, with seven taking down their systems. Citing The Washington Post, it listed Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin as having taken their unemployment insurance websites offline. New Jersey's labor department said it took several systems offline on Dec. 2 after flagging "unusual activity."
