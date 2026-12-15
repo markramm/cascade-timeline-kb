@@ -100,11 +100,11 @@ sources:
   url: https://justsecurity.org/166508/early-edition-december-2-2026
   tier: 2
 related_events:
-- 2025-09-22--tom-homan-bribery-investigation-killed
+- 2025-09-21--doj-closes-homan-investigation-after-reported-50000-cash-recording
 - 2025-10-08--tom-homan-50000-fbi-sting-revealed
 - 2026-03-09--doj-abuse-power-public-integrity-section-gutted
 ---
 
 The New York Times reported that newly released emails show Justice Department officials appeared to justify closing a corruption investigation of border czar Tom Homan by citing a lack of prosecutorial resources. The Times, as relayed by MS NOW, said the messages suggest the administration's purge and reassignment of career prosecutors later served as a partial pretext for ending the probe; MS NOW says it has not independently verified the Times' reporting. The emails were obtained by Democracy Defenders Fund. A DOJ spokesperson told the Times the department stands by its prior statement, and Homan has denied wrongdoing.
 
-Homan was recorded in September 2024 accepting $50,000 in cash from undercover FBI agents, and Patel and Blanche later said agents and prosecutors had found no credible evidence of criminal wrongdoing. The new emails bear on that account and on the earlier closure of the case ([[2025-09-22--tom-homan-bribery-investigation-killed]]), and fit the documented hollowing of the Public Integrity Section ([[2026-03-09--doj-abuse-power-public-integrity-section-gutted]]).
+Homan was recorded in September 2024 accepting $50,000 in cash from undercover FBI agents, and Patel and Blanche later said agents and prosecutors had found no credible evidence of criminal wrongdoing. The new emails bear on that account and on the earlier closure of the case ([[2025-09-21--doj-closes-homan-investigation-after-reported-50000-cash-recording]]), and fit the documented hollowing of the Public Integrity Section ([[2026-03-09--doj-abuse-power-public-integrity-section-gutted]]).

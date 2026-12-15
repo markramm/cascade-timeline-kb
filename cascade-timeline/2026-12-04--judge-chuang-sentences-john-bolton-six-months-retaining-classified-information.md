@@ -28,8 +28,9 @@ sources:
     date: '2026-12-04'
     tier: 1
 related_events:
+  - 2026-06-26--john-bolton-pleads-guilty-to-count-12-retention-of-national-defense-information
   - 2025-10-16--bolton-indicted-18-counts
-  - 2025-08-22--fbi-raids-bolton-home-patel-directed
+  - 2025-08-22--fbi-raids-john-bolton-home
   - 2026-04-28--comey-second-indictment-seashell-photo-trump-threat
 event_date_claim: c1
 approved_names:
@@ -98,10 +99,10 @@ claims:
   checked: '2026-12-14'
 - id: c7
   type: figure
-  value: $2.25 million
-  qualifier: forfeit
-  span: As part of his plea deal, Bolton had already agreed to forfeit $2.25 million
-  url: https://abcnews.com/US/former-trump-adviser-john-bolton-sentenced-handling-classified/story?id=138644253
+  value: $2.25-million
+  qualifier: fine
+  span: He also agrees to pay a $2.25-million fine.
+  url: https://www.justice.gov/api/v1/press_releases.json?parameters[title]=Pleads%20Guilty%20to%20Violating%20the%20Espionage%20Act
   read: fetched
   source_kind: primary
   outcome: verified
@@ -143,10 +144,15 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-14'
+corrections:
+- date: '2026-12-14'
+  was: 'The entry said Bolton had agreed under his plea deal to forfeit $2.25 million, following ABC News.'
+  now: 'The Justice Department release on the plea says he agreed to pay a $2.25-million fine. The criminal monetary penalties on the judgment (ECF 124) list a $2,250,000 fine and no forfeiture. The entry now says fine.'
+  found_by: task canon-patel-timeline-items-bolton-plea-floris-attach-duplicates (2026-12-14)
 ---
 
-U.S. District Judge Theodore Chuang sentenced former national security adviser John Bolton to six months in prison on Dec. 4, 2026, for unlawfully retaining classified information. Prosecutors had asked for five years, and Bolton, who had pleaded guilty in June, told the court "I am sorry." He must report to the Bureau of Prisons on Feb. 8, 2027, and had agreed under his plea deal to forfeit $2.25 million.
+U.S. District Judge Theodore Chuang sentenced former national security adviser John Bolton to six months in prison on Dec. 4, 2026, for unlawfully retaining classified information. Prosecutors had asked for five years, and Bolton, who had pleaded guilty in June, told the court "I am sorry." He must report to the Bureau of Prisons on Feb. 8, 2027, and had agreed under his plea deal to pay a $2.25-million fine.
 
 ABC News described the sentence as making Bolton the first high-profile Trump critic to face successful prosecution and prison time in the second term. Chuang said of the material: "Disclosure of sources and methods is perhaps the most egregious sin that can occur in the intelligence community." Within minutes of the sentencing, President Trump posted on Truth Social: "He did not serve our Country well and, when you don't, this is what should happen!"
 
-Bolton's case began with the FBI search of his home in [[2025-08-22--fbi-raids-bolton-home-patel-directed]] and an 18-count indictment in [[2025-10-16--bolton-indicted-18-counts]]. It sits beside the other prosecutions of Trump critics in the record, such as [[2026-04-28--comey-second-indictment-seashell-photo-trump-threat]].
+Bolton's case began with the FBI search of his home in [[2025-08-22--fbi-raids-john-bolton-home]] and an 18-count indictment in [[2025-10-16--bolton-indicted-18-counts]]. It sits beside the other prosecutions of Trump critics in the record, such as [[2026-04-28--comey-second-indictment-seashell-photo-trump-threat]].

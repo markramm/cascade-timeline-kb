@@ -145,6 +145,42 @@ claims:
   id: u5
   outcome: verified
   checked: '2026-12-01'
+- type: quote
+  value: At the behest of the President of the United States and the Director of the FBI
+  span: 'At the behest of the President of the United States and the Director of the FBI, the government rushed to charge Nicole Floris and Bradley Benavides'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297839/gov.uscourts.dcd.297839.30.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-14'
+- type: date
+  value: July 17, 2026
+  span: 'On July 17, 2026, FBI Director Kash Patel ordered the Kansas City FBI to investigate Ms. Floris and others for obstruction or conspiracy charges.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297839/gov.uscourts.dcd.297839.30.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-14'
+- type: quote
+  value: came from the highest levels, including Director Patel
+  span: 'Pressure to “aggressively” work the investigation and a push to charge the case came from the highest levels, including Director Patel.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297839/gov.uscourts.dcd.297839.30.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-14'
+- type: date
+  value: July 16, 2026
+  span: 'That is until July 16, 2026. That evening, President Trump directed the FBI during a national address to investigate and charge FBI staff over perceived slights related to the 2020 election.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297839/gov.uscourts.dcd.297839.30.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-14'
 tags:
 - doj-weaponization
 - judiciary
@@ -190,6 +226,17 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: doj-weaponization-fbi-officials
+- date: '2026-11-24'
+  date_kind: opinion filing date
+  heading: The opinion on who ordered the charging
+  claims:
+  - u6
+  - u7
+  - u8
+  - u9
+  event_date_claim: u7
+  verification: source-verified
+  captured_by: investigation-conductor
 ---
 
 U.S. Magistrate Judge Zia Faruqui issued a written opinion explaining his earlier dismissal of the criminal complaint against former FBI officials Nicole Floris and Bradley Benavides. Newsweek describes it as a 48-page document. In it he wrote that "the slapdash prosecution" of the two, in response to a public command from the President, shows "a lack of independence and impartiality from the political desires of the Administration", and that "the call is coming from inside the house". He wrote that FBI staff are "one tweet away from being prosecuted by their own government". IBTimes UK reports the opinion tied the charging to a televised Trump speech in July and a Kash Patel order to investigate the next day, and that the allegations stemmed from voluntary House Judiciary Committee interviews in 2023. Its summary of the opinion's takeaway for FBI staff is "to be afraid".
@@ -199,3 +246,11 @@ This is the written reasoning behind the dismissal recorded in [[2026-11-02--mag
 ## Update (2026-11-24, opinion filing date): The opinion's own election-timing passage
 
 The written opinion is posted on the court docket. It says there was "no date of legal significance looming that necessitated the urgency of a complaint." It adds that "there was a date on the calendar that cannot be ignored: the midterm elections." It concludes that "the rush to charge was to impact the looming midterm elections." On the grand jury, the opinion says the government "could have—and should have—gone to the grand jury."
+
+## Update (2026-11-24, opinion filing date): The opinion on who ordered the charging
+
+The opinion's own account of the origin of the case is in the docket document, not only in press summaries. Its opening says the government charged the two "At the behest of the President of the United States and the Director of the FBI". That is the court's characterization.
+
+The opinion places the order on July 17, 2026. It says that on that date FBI Director Kash Patel ordered the Kansas City FBI to investigate Ms. Floris and others. It dates President Trump's direction to the FBI, in a national address, to the evening of July 16, 2026.
+
+The opinion also relays the case agent's hearing testimony. According to the opinion, pressure to work the investigation aggressively and a push to charge the case "came from the highest levels, including Director Patel". The opinion does not decide Patel's motives beyond what it quotes here.
