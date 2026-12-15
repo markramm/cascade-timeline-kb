@@ -5,7 +5,7 @@ previous_ids:
 - 2025-03-01--commerce-broadband-starlink-benefit
 date: '2025-03-05'
 importance: 7
-title: "Lutnick announces a review of the BEAD broadband program and a tech-neutral approach"
+title: Lutnick announces a review of the BEAD broadband program and a tech-neutral approach
 location: Washington, DC
 actors:
 - Howard Lutnick
@@ -49,7 +49,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-12'
+  checked: '2026-12-15'
 - id: c2
   type: quote
   value: a tech-neutral approach that is rigorously driven by outcomes, so states can provide internet access for the lowest cost
@@ -59,7 +59,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-12'
+  checked: '2026-12-15'
 - id: c3
   type: date
   value: Mar 05, 2025
@@ -69,7 +69,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-12'
+  checked: '2026-12-15'
 ---
 
 NTIA's site dates Lutnick's statement on the BEAD program Mar 05, 2025. In it, Lutnick says "the Commerce Department has launched a rigorous review of the BEAD program."

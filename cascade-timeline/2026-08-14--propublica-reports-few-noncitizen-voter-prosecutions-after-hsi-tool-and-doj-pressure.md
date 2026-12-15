@@ -37,6 +37,8 @@ claims:
   url: https://www.propublica.org/article/noncitizen-voting-trump-homeland-security-investigations
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c2
   type: figure
   value: about 130 people
@@ -45,6 +47,8 @@ claims:
   url: https://www.propublica.org/article/noncitizen-voting-trump-homeland-security-investigations
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c3
   type: figure
   value: fewer than 150
@@ -53,6 +57,8 @@ claims:
   url: https://www.propublica.org/article/noncitizen-voting-trump-homeland-security-investigations
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c4
   type: figure
   value: '41'
@@ -61,6 +67,8 @@ claims:
   url: https://www.propublica.org/article/noncitizen-voting-trump-homeland-security-investigations
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c5
   type: quote
   value: a status report — within hours
@@ -69,6 +77,8 @@ claims:
   url: https://www.propublica.org/article/noncitizen-voting-trump-homeland-security-investigations
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c6
   type: attribution
   value: HSI deployed its tech platform to find noncitizens on voter rolls, despite warnings from agency insiders that it would lead to an “ungodly” number of false positives
@@ -77,6 +87,8 @@ claims:
   url: https://www.propublica.org/article/noncitizen-voting-trump-homeland-security-investigations
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c7
   type: attribution
   value: DOJ leaders ignored internal concerns that transferring voter lists to HSI for criminal investigation might not be legal
@@ -85,6 +97,8 @@ claims:
   url: https://www.propublica.org/article/noncitizen-voting-trump-homeland-security-investigations
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c8
   type: quote
   value: Noncitizens voting is a crime. Anyone breaking the law will be held accountable.
@@ -93,6 +107,9 @@ claims:
   url: https://www.propublica.org/article/noncitizen-voting-trump-homeland-security-investigations
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+verification: source-verified
 ---
 
 ProPublica published an investigation on August 14, 2026 into how the Trump administration used Homeland Security Investigations (HSI) to look for noncitizens on state voter rolls.

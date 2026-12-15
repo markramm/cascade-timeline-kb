@@ -4,7 +4,7 @@ id: 2025-12-08--bondi-blanche-statement-rogue-judges-halligan
 previous_ids:
 - 2025-12-10--doj-leaders-attack-federal-judges-halligan-defiance
 date: '2025-12-08'
-title: Bondi and Blanche Call Eastern District of Virginia Judges of Bias and Hostility in a Statement Defending Lindsey Halligan
+title: Bondi and Blanche Accuse Eastern District of Virginia Judges of Bias and Hostility in a Statement Defending Lindsey Halligan
 importance: 8
 actors:
 - Pam Bondi
@@ -33,7 +33,7 @@ capture_lanes:
 status: reported
 event_date_claim: c1
 source_published_date: '2025-12-08'
-verification: source-verified
+verification: captured
 revision_note: 'Rebuilt 2026-12-15 under a new id (the filename date must match the event date). The old entry was dated Dec. 10 (the date of a Law.com article) and described the statement through press commentary. The statement was posted Monday, Dec. 8, per CNN. Removed because no source read supports them: the Dec. 10 framing as the event date, the "three separate judges" count, the "unprecedented" and "constitutional crisis" characterizations, the Office of Legal Counsel argument that Currie''s order did not command Halligan''s removal, a quoted legal commentator, a Daily Press editorial quote, the Fitzpatrick quote (not in the sources cited) and the "war" characterization attributed to Blanche.'
 claims:
 - id: c1
@@ -44,6 +44,8 @@ claims:
   url: https://www.cnn.com/2025/12/08/politics/justice-department-judges-lindsey-halligan
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-15'
 - id: c2
   type: quote
   value: unconscionable campaign of bias and hostility
@@ -52,6 +54,8 @@ claims:
   url: https://www.cnn.com/2025/12/08/politics/justice-department-judges-lindsey-halligan
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-15'
 - id: c3
   type: attribution
   value: The statement from Bondi and Deputy Attorney General Todd Blanche, posted on X
@@ -60,6 +64,8 @@ claims:
   url: https://www.cnn.com/2025/12/08/politics/justice-department-judges-lindsey-halligan
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-15'
 - id: c4
   type: quote
   value: rogue judges who fail to live up to their obligations of impartiality because of their own political views
@@ -68,6 +74,8 @@ claims:
   url: https://www.cnn.com/2025/12/08/politics/justice-department-judges-lindsey-halligan
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-15'
 - id: c5
   type: quote
   value: This Department of Justice has no tolerance for undemocratic judicial activism
@@ -76,6 +84,8 @@ claims:
   url: https://www.cnn.com/2025/12/08/politics/justice-department-judges-lindsey-halligan
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-15'
 - id: c6
   type: quote
   value: following guidance from the Office of Legal Counsel
@@ -84,6 +94,8 @@ claims:
   url: https://thedailyrecord.com/2026/01/08/judge-orders-lindsey-halligan-us-attorney-title-constitutional-ruling/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
 - id: c7
   type: attribution
   value: CNN first reported that two magistrate judges and a district court judge told prosecutors in open court that they didn’t believe Halligan’s name should be on new criminal case filings
@@ -92,6 +104,8 @@ claims:
   url: https://www.cnn.com/2025/12/08/politics/justice-department-judges-lindsey-halligan
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-15'
 - id: c8
   type: attribution
   value: Judge Cameron McGowan Currie determined Halligan was not the US attorney last month because she hadn’t been Senate confirmed after 120 days of a vacancy in the post nor sworn in by the judges of the court
@@ -100,6 +114,8 @@ claims:
   url: https://www.cnn.com/2025/12/08/politics/justice-department-judges-lindsey-halligan
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-15'
 ---
 
 On Monday, Attorney General Pam Bondi and Deputy Attorney General Todd Blanche posted a statement on X about federal judges in Alexandria, Virginia. According to CNN, the statement said the judges had launched an "unconscionable campaign of bias and hostility" against Lindsey Halligan.
