@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-08-10--olc-opinion-says-executive-privilege-can-apply-to-presidential-communications-with-private-advisers
 date: '2026-08-10'
-title: 'OLC Opinion Signed by T. Elliot Gaiser Says Executive Privilege Can Apply to Presidential Communications With Private Advisers, and Leaves White House Staff Contacts With Private Persons Undecided'
+title: 'OLC Opinion Signed by Assistant Attorney General T. Elliot Gaiser Says Executive Privilege Can Apply to Presidential Communications With Private Advisers, and Leaves White House Staff Contacts With Private Persons Undecided'
 importance: 7
 status: confirmed
 location: Washington, DC
@@ -128,7 +128,7 @@ sources:
     tier: 1
 ---
 
-The Office of Legal Counsel's slip opinion *Applicability of Executive Privilege to Presidential Communications with Private Advisers* is dated **August 10, 2026**. It is addressed as a "MEMORANDUM OPINION FOR THE COUNSEL TO THE PRESIDENT". It is signed, in a typed block, by Assistant Attorney General **T. Elliot Gaiser** of the Office of Legal Counsel.
+The Office of Legal Counsel's slip opinion *Applicability of Executive Privilege to Presidential Communications with Private Advisers* is dated **August 10, 2026**. It is addressed as a "MEMORANDUM OPINION FOR THE COUNSEL TO THE PRESIDENT". It is signed, in a typed block, by Assistant Attorney General T. Elliot Gaiser of the Office of Legal Counsel.
 
 **The holding.** The opinion's summary reads: "Executive privilege can apply to presidential communications with private advisers so long as the communications relate to official presidential decisionmaking, involve or reflect communications with the President or his direct advisers, and are confidential." Its closing section repeats that conclusion.
 
