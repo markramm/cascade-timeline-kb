@@ -68,6 +68,26 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-14'
+- id: c7
+  type: quote
+  value: Russell T. Vought
+  qualifier: Director
+  span: I stand ready to work with you for the benefit of the American people. Russell T. Vought Director
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/06/2026.06.24-Letter-to-the-Honorable-Mike-Johnson.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c8
+  type: figure
+  value: $67,146,000,000
+  qualifier: This request would provide
+  span: '67,146,000,000 This request would provide $67.1 billion for the Department of War including: $1.7 billion for Readiness; $17.3 billion for Operational Costs; $0.8 billion for National Guard Support'
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/06/2026.06.24-Letter-to-the-Honorable-Mike-Johnson.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
 tags:
 - iran-war
 - oversight-2027
@@ -96,6 +116,8 @@ related_events:
 The Office of Management and Budget sent the Speaker of the House a supplemental funding request on June 24, 2026. According to the letter, the request was for $87.6 billion in supplemental funding. The letter says: "Most of this request will address urgent needs related to Operation Epic Fury". It lists the Ebola outbreak in Central Africa and aid to farmers as the other purposes.
 
 According to the letter's enclosure, the request would provide $67.1 billion for the Department of War. The letter says the request also provides $21 billion for the Department of War for capabilities, munitions procurement and the industrial base.
+
+The letter is signed by Russell T. Vought, Director. In the enclosure, the Department of War request appears as one line of $67,146,000,000. The text beside it lists the categories as readiness, operational costs and National Guard support, among others, without separating them by account.
 
 Military Times reported that the request "has yet to be passed." The stopgap the Senate cleared on Dec. 11 is in [[2026-12-11--senate-clears-stopgap-82-14-to-march-19-2027-iran-war-funding-restriction-amendment-blocked]].
 
