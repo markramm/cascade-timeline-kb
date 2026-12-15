@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-12-15--trump-sues-bbc-10-billion-documentary-edit-defamation-pending-no-payment
 date: '2025-12-15'
-title: Trump Sues the BBC for $10 Billion Over a Documentary Edit; Judge Kuntz Keeps the Defamation Count and Dismisses the Florida Trade-Practices Count; Trump Ordered to Sit for a Deposition by December 11
+title: Trump Sues the BBC for $10 Billion Over a Documentary Edit; Judge Kuntz Keeps the Defamation Count and Dismisses the Florida Trade-Practices Count; Trump's Deposition Set for January 19-20, 2027
 importance: 6
 status: confirmed
 lane: media-capture
