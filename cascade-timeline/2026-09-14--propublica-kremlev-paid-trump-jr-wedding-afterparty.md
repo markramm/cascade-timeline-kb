@@ -146,6 +146,56 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-14'
+- id: c10
+  type: quote
+  value: It was an extraordinarily generous wedding gift from a friend, and something for which we were and remain incredibly grateful
+  qualifier: extraordinarily generous wedding gift
+  span: It was an extraordinarily generous wedding gift from a friend, and something for which we were and remain incredibly grateful," Anderson wrote in her post
+  url: https://abcnews.com/Politics/russian-oligarch-paid-parts-donald-trump-jrs-wedding/story?id=136425474
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c11
+  type: quote
+  value: Our dear friend Umar very generously hosted two incredible nights of celebrations for us AFTER our wedding
+  qualifier: hosted two incredible nights
+  span: Our dear friend Umar very generously hosted two incredible nights of celebrations for us AFTER our wedding.
+  url: https://abcnews.com/Politics/russian-oligarch-paid-parts-donald-trump-jrs-wedding/story?id=136425474
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c12
+  type: quote
+  value: Umar is a personal friend of Don
+  qualifier: personal friend
+  span: “Umar is a personal friend of Don,” he said.
+  url: https://www.propublica.org/article/donald-trump-jr-wedding-bankrolled-russian-oligarch-umar-kremlev-putin
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c13
+  type: quote
+  value: the boxing organization itself did not incur expenses for the wedding
+  qualifier: did not incur expenses
+  span: They said the boxing organization itself did not incur expenses for the wedding but did not comment on the payments from the Dubai entity.
+  url: https://www.propublica.org/article/donald-trump-jr-wedding-bankrolled-russian-oligarch-umar-kremlev-putin
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-14'
+- id: c14
+  type: quote
+  value: generous wedding gift from a friend
+  qualifier: characterized it as
+  span: Bettina Anderson characterized it as a "generous wedding gift from a friend."
+  url: https://abcnews.com/Politics/russian-oligarch-paid-parts-donald-trump-jrs-wedding/story?id=136425474
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-14'
 
 ---
 
@@ -155,6 +205,11 @@ ProPublica reported that Umar Kremlev, president of the International Boxing Ass
 
 ## Responses, as stated
 
+- Bettina Anderson wrote in an Instagram post: "Our dear friend Umar very generously hosted two incredible nights of celebrations for us AFTER our wedding."
+- Her post continued: "It was an extraordinarily generous wedding gift from a friend, and something for which we were and remain incredibly grateful."
+- A spokesperson for Trump Jr. told ProPublica: "Umar is a personal friend of Don."
+- Kremlev's press office told ProPublica that the boxing organization itself did not incur expenses for the wedding, according to ProPublica.
+- The press office did not comment on the payments from the Dubai entity, according to ProPublica.
 - Attorney General Todd Blanche, asked about Kremlev, said: "I don't know this person either, so I don't have any information about it."
 
 ## Repayment
@@ -165,7 +220,6 @@ President Trump said: "But as I understand it, he paid them back. He didn't want
 
 - [ ] Repayment date, amount and payee: nothing public; no primary document.
 - [ ] Legal framework (foreign-national gifts, FARA, ethics): unresearched.
-- [ ] The couple's statement confirming Kremlev's role (an update to the ProPublica page) did not fetch as article text; not bound.
 - [ ] Congressional responses and later reporting on repayment were cut from this rebuild because no fetched span bound them.
 
 ## Related Entries
