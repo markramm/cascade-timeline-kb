@@ -19,9 +19,13 @@ tags:
 sources:
 - title: "Facebook Lets Advertisers Exclude Users by Race"
   outlet: ProPublica
+  url: https://www.propublica.org/article/facebook-lets-advertisers-exclude-users-by-race
+  date: '2016-10-28'
   tier: 1
-- title: "HUD Charges Facebook With Housing Discrimination Over Company's Advertising Platform"
-  outlet: HUD / Department of Housing and Urban Development (March 2019)
+- title: "HUD Charges Facebook With Housing Discrimination Over Company's Targeted Advertising Platform"
+  outlet: HUD / Department of Housing and Urban Development
+  url: https://archives.hud.gov/news/2019/pr19-035.cfm
+  date: '2019-03-28'
   tier: 1
 - title: "Big Data's Disparate Impact"
   outlet: Solon Barocas & Andrew Selbst / California Law Review

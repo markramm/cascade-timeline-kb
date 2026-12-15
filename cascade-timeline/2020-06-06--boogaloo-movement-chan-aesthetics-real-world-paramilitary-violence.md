@@ -15,7 +15,9 @@ tags:
 - accelerationism
 sources:
 - title: "The Boogaloo Movement Is Not What You Think"
-  outlet: The Atlantic
+  outlet: Bellingcat
+  url: https://www.bellingcat.com/news/2020/05/27/the-boogaloo-movement-is-not-what-you-think/
+  date: '2020-05-27'
   tier: 1
 - title: "Far-right 'boogaloo' movement is evolving"
   outlet: Reuters

@@ -25,7 +25,7 @@ sources:
 - title: "ICE's detainee population reaches 66,000, a new record"
   url: https://www.cbsnews.com/news/ices-detainee-population-reaches-66000-a-new-record-high-statistics-show/
   outlet: CBS News
-  date: '2025-12-01'
+  date: '2025-11-06'
   tier: 1
 - title: "Number of people in ICE detention hits record high, data shows"
   url: https://www.theguardian.com/us-news/2025/dec/22/ice-detentions-record-immigration
@@ -40,14 +40,19 @@ sources:
 - title: "ICE's detainee population reaches new record high of 73,000, as crackdown widens"
   url: https://www.cbsnews.com/news/ices-detainee-population-record-high-of-73000/
   outlet: CBS News
-  date: '2026-01-15'
+  date: '2026-01-16'
   tier: 1
 - title: "New Report Details ICE's Expanding and Increasingly Unaccountable Detention System"
   url: https://www.americanimmigrationcouncil.org/blog/ice-expanding-detention-system/
   outlet: American Immigration Council
-  date: '2025-12-15'
+  date: '2026-01-23'
   tier: 2
-notes: "The detention population continued climbing past 68,400. CBS News, citing internal DHS data, reported about 73,000 in custody in mid-January 2026. The August 2025 milestone of 59,000 at 140% capacity is covered in 2025-08-01--ice-detention-59000-custody-140-percent-capacity."
+- title: "ICE's Largest Prison Contractors Hail 'New Growth Opportunities' as Revenue Reaches All-Time High"
+  url: https://time.com/7378284/ice-immigration-detention-contractors-record-revenue/
+  outlet: TIME
+  date: '2026-02-12'
+  tier: 1
+notes: "The detention population continued climbing past 68,400. CBS News, citing internal DHS data, reported about 73,000 in custody on January 15, 2026. The August 2025 milestone of 59,000 at 140% capacity is covered in 2025-08-01--ice-detention-59000-custody-140-percent-capacity."
 related_events:
 - 2025-08-01--ice-detention-59000-custody-140-percent-capacity
 - 2025-07-04--immigration-detention-privatization
@@ -59,14 +64,18 @@ coverage:
 
 According to the Guardian, which used ICE's biweekly published data, ICE held more than 68,400 people in immigration detention as of December 14, 2025. The Guardian said this was a new record, breaking the previous high set at the beginning of December. TRAC, as cited by researcher Austin Kocher, put the previous high at 68,442 on December 13.
 
-CBS News reported on December 1 that ICE held about 39,000 people when Trump took office in January 2025, and that the population had grown nearly 70% by then, to about 66,000. Against that same January baseline, 68,400 is a rise of roughly 75%. That percentage is our arithmetic on CBS's baseline, not a figure any of the sources states. CBS also reported that the earlier high was about 56,000, in 2019, during Trump's first term, according to figures compiled by Syracuse University researchers.
+CBS News reported on November 6 that ICE held about 39,000 people when Trump took office in January 2025, and that the population had grown nearly 70% by then, to about 66,000. Against that same January baseline, 68,400 is a rise of roughly 75%. That percentage is our arithmetic on CBS's baseline, not a figure any of the sources states. CBS also reported that the earlier high was about 56,000, in 2019, during Trump's first term, according to figures compiled by Syracuse University researchers.
 
-The detention population had climbed through 2025, from about 39,000 in January to 59,000 by August (already 140% of rated facility capacity) to about 66,000 by early December. It kept rising into 2026: CBS reported about 73,000 in mid-January 2026.
+The population kept rising into 2026: CBS reported about 73,000 on January 15, 2026. The August 2025 milestone is covered in the related entry linked below.
 
-The expansion was fueled by several factors: the end of asylum processing and parole programs that had previously allowed migrants to await hearings in the community; aggressive interior enforcement operations like Operation Metro Surge; and the administration's policy of detaining everyone arrested rather than using alternatives to detention such as ankle monitors. Congressional appropriations of $45 billion for immigration enforcement in the 2025 budget provided the funding.
+The American Immigration Council said ICE detention grew by more than 75% in a year, to a record 73,000 in mid-January 2026. It said at-large arrests in American communities rose 600% and that the number of people with no criminal record held on a given day rose 2,450%. It also said discretionary releases from detention fell 87% by the end of November 2025.
 
-The human cost of overcrowding was severe. Facilities designed for far fewer detainees were packed well beyond capacity, with the American Immigration Council and ACLU documenting deteriorating conditions including inadequate medical care, insufficient food, and denial of legal access. Over 70% of detainees had no criminal record, and 93% had never been convicted of a violent crime -- contradicting the administration's repeated claims of targeting dangerous criminals.
+A senior fellow at the Migration Policy Institute told CBS that the growth reflects a broad mandate to arrest anyone in the country illegally, "even if they are non-criminals who were not the original targets of operations." CBS also reported that the administration had made people who entered illegally ineligible for bond, whatever the time since entry.
 
-The detention boom was a windfall for the private prison industry. Companies including CoreCivic and GEO Group, which operate the majority of ICE detention facilities, saw stock prices and revenues surge. The administration awarded emergency contracts for new facilities including the controversial Fort Bliss facility and "Alligator Alcatraz" Everglades camp, while ICE simultaneously denied congressional oversight access to detention facilities.
+CBS reported that ICE received $45 billion in the One Big Beautiful Bill Act just to expand detention. The American Immigration Council said Congress approved that sum in July 2025 and that it is enough to operate more than 135,000 beds through fiscal 2029.
 
-The record detention population represented the largest system of civil incarceration in American history -- people held not for criminal convictions but for administrative immigration violations, often for months or years without trial, in conditions that multiple federal courts had found to violate constitutional standards.
+On criminal records, CBS reported on November 6 that just over half of those in ICE detention, about 33,000, had no criminal charges or convictions and were held solely on civil immigration violations. DHS spokeswoman Tricia McLaughlin told CBS that 70% of people ICE has arrested since Trump took office have criminal convictions or pending charges. She was describing everyone arrested, not the people in custody on a given day. CBS said it was unclear how many of the detainees with records faced violent or serious charges, as opposed to misdemeanors or immigration offenses.
+
+The American Immigration Council reported that ICE facilities saw significant overcrowding in 2025, worsening medical care and extensive violations of detention standards. It said 2025 was the deadliest year on record for ICE detention. CBS reported that on November 5 a federal judge in Chicago ordered ICE to fix what he called "serious conditions" at the Broadview, Illinois, processing facility. DHS has repeatedly denied allegations of substandard conditions.
+
+According to TIME, GEO Group reported $2.6 billion in total revenue for 2025, up 6% from $2.43 billion in 2024. TIME reported that CoreCivic's 2025 revenue was $2.2 billion, up 13% from $1.96 billion. TIME described both as record revenue for ICE contractors. The American Immigration Council said ICE has signed new contracts with private prison companies to reopen shuttered prisons, and that it partnered with Florida on the "Alligator Alcatraz" center and opened a tent camp on a military base in El Paso.

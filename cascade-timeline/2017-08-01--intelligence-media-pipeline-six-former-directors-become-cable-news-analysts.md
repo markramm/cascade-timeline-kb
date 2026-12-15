@@ -20,8 +20,10 @@ sources:
 - title: "Former Intelligence Officials as Media Analysts"
   outlet: Various (CNN, MSNBC, CBS)
   tier: 2
-- title: "The 51 former intelligence officials letter"
+- title: "Hunter Biden story is Russian disinfo, dozens of former intel officials say"
   outlet: Politico
+  url: https://www.politico.com/news/2020/10/19/hunter-biden-story-russian-disinfo-430276
+  date: '2020-10-19'
   tier: 1
 tags:
 - revolving-door

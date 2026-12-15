@@ -20,11 +20,15 @@ sources:
 - title: "Who Is Mike Johnson? What to Know About the New House Speaker"
   outlet: New York Times
   tier: 1
-- title: "Mike Johnson and the rise of Christian nationalism"
+- title: "House speaker's Christian nationalist ties spark first amendment fears"
   outlet: The Guardian
+  url: https://www.theguardian.com/us-news/2023/dec/22/mike-johnson-christian-nationalists-first-amendment-church-and-state
+  date: '2023-12-22'
   tier: 1
-- title: "Mike Johnson's deep ties to Christian nationalism"
+- title: "The Christian Nationalist Ideas That Made Mike Johnson"
   outlet: Politico
+  url: https://www.politico.com/news/magazine/2023/10/27/mike-johnson-christian-nationalist-ideas-qa-00123882
+  date: '2023-10-27'
   tier: 1
 status: confirmed
 capture_lanes:

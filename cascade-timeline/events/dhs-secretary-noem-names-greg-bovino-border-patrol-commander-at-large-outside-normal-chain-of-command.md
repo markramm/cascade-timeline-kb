@@ -43,9 +43,9 @@ sources:
   date: '2025-11-01'
   tier: 1
 - title: "Court transcripts show Border Patrol official Greg Bovino dodging questions about use of force"
-  url: https://www.aol.com/articles/court-transcripts-show-border-patrol-230149471.html
-  outlet: AOL News
-  date: '2026-01-01'
+  outlet: AP (via Yahoo News)
+  url: https://www.yahoo.com/news/articles/court-transcripts-show-border-patrol-230149471.html
+  date: '2025-11-26'
   tier: 1
 approved_names:
 - Renee Nicole

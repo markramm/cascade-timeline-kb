@@ -17,10 +17,12 @@ tags:
 sources:
 - title: "The Red Pill"
   outlet: Wikipedia
-  url: https://en.wikipedia.org/wiki/The_Red_Pill_(film)
+  url: https://en.wikipedia.org/wiki/The_Red_Pill
   tier: 2
 - title: "Reddit and the Struggle to Detoxify the Internet"
   outlet: The New Yorker
+  url: https://www.newyorker.com/magazine/2018/03/19/reddit-and-the-struggle-to-detoxify-the-internet
+  date: '2018-03-19'
   tier: 1
 - title: "The Alt-Right Is Not All Right"
   outlet: Southern Poverty Law Center

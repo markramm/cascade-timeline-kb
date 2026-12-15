@@ -18,12 +18,16 @@ tags:
 sources:
 - title: "Attorney General Eric Holder Delivers Remarks at the Annual Meeting of the American Bar Association"
   outlet: Department of Justice
+  url: https://www.justice.gov/archives/opa/speech/attorney-general-eric-holder-delivers-remarks-annual-meeting-american-bar-associations
+  date: '2013-08-12'
   tier: 1
 - title: "Smart on Crime: Reforming the Criminal Justice System for the 21st Century"
   outlet: DOJ / Office of the Attorney General
   tier: 1
-- title: "Holder Seeks to Avert Mandatory Minimum Sentences for Some Drug Offenders"
-  outlet: New York Times
+- title: "Holder seeks to avert mandatory minimum sentences for some low-level drug offenders"
+  outlet: The Washington Post
+  url: https://www.washingtonpost.com/world/national-security/holder-seeks-to-avert-mandatory-minimum-sentences-for-some-low-level-drug-offenders/2013/08/11/343850c2-012c-11e3-96a8-d3b921c0924a_story.html
+  date: '2013-08-11'
   tier: 1
 status: confirmed
 capture_lanes:

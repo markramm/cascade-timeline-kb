@@ -26,11 +26,6 @@ sources:
   outlet: RT
   date: '2018-02-02'
   tier: 3
-- title: John O. Brennan, former Director of the Central Intelligence Agency, joins WestExec Advisors
-  url: https://www.westexec.com/john-brennan/
-  outlet: WestExec Advisors
-  date: '2020-01-15'
-  tier: 2
 - title: Meet the Consulting Firm That's Staffing the Biden Administration
   url: https://theintercept.com/2021/07/06/westexec-biden-administration/
   outlet: The Intercept

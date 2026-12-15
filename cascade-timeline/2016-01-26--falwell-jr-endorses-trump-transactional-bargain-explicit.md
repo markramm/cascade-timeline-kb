@@ -18,8 +18,10 @@ tags:
 - transactional-alliance
 - religious-right
 sources:
-- title: "Jerry Falwell Jr. endorses Donald Trump"
-  outlet: Washington Post
+- title: "Evangelical leader Jerry Falwell Jr. endorses Trump"
+  outlet: The Washington Post
+  url: https://www.washingtonpost.com/news/post-politics/wp/2016/01/26/evangelical-leader-jerry-falwell-jr-endorses-trump/
+  date: '2016-01-26'
   tier: 1
 - title: "The Immoral Majority"
   outlet: Ben Howe / Broadside Books

@@ -22,14 +22,18 @@ tags:
 - presidential-campaign
 sources:
 - title: "Rick Perry's Army of God"
-  outlet: Texas Observer
+  outlet: The Texas Observer
+  url: https://www.texasobserver.org/rick-perrys-army-of-god/
   tier: 1
-- title: "The Response (event)"
-  outlet: Wikipedia
-  url: https://en.wikipedia.org/wiki/The_Response_(event)
-  tier: 2
-- title: "Perry Prayer Event Spotlights New Apostolic Reformation"
+- title: "More Than 30,000 Pack Perry's Prayer Rally"
+  outlet: The Texas Tribune
+  url: https://www.texastribune.org/2011/08/06/thousands-attend-prayer-rally-houston/
+  date: '2011-08-06'
+  tier: 1
+- title: "The New Apostolic Reformation: The Evangelicals Engaged In Spiritual Warfare"
   outlet: NPR
+  url: https://www.npr.org/2011/08/24/139781021/the-evangelicals-engaged-in-spiritual-warfare
+  date: '2011-08-24'
   tier: 1
 status: confirmed
 capture_lanes:

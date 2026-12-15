@@ -15,11 +15,15 @@ capture_lanes:
 - Regulatory Capture
 status: confirmed
 sources:
-- title: "How a firm linked to Blinken and Flournoy navigated the revolving door"
+- title: "The secretive consulting firm that's become Biden's Cabinet in waiting"
   outlet: Politico
+  url: https://www.politico.com/news/2020/11/23/westexec-advisors-biden-cabinet-440072
+  date: '2020-11-23'
   tier: 1
-- title: "WestExec Advisors and the revolving door"
-  outlet: American Prospect
+- title: "Meet the Consulting Firm That's Staffing the Biden Administration"
+  outlet: The American Prospect
+  url: https://prospect.org/power/meet-the-consulting-firm-staffing-biden-administration-westexec/
+  date: '2021-07-06'
   tier: 1
 tags:
 - westexec

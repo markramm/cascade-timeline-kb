@@ -14,11 +14,15 @@ tags:
 - online-extremism
 - pol
 sources:
-- title: "QAnon: A Timeline of Violence Linked to the Conspiracy Theory"
+- title: "QAnon: a timeline of violence linked to the conspiracy theory"
   outlet: The Guardian
+  url: https://www.theguardian.com/us-news/2020/oct/15/qanon-violence-crimes-timeline
+  date: '2020-10-15'
   tier: 1
 - title: "The Storm Is the New Pizzagate — Only Worse"
-  outlet: The Daily Beast
+  outlet: New York Magazine
+  url: http://nymag.com/selectall/2017/12/qanon-4chan-the-storm-conspiracy-explained.html
+  date: '2017-12-19'
   tier: 1
 - title: "QAnon"
   outlet: Wikipedia

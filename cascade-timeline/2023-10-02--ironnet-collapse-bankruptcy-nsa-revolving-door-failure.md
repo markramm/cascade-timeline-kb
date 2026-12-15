@@ -29,10 +29,9 @@ sources:
   outlet: FedScoop
   date: '2023-09-15'
   tier: 2
-- title: Collapse of Cyber Firm Founded by Former NSA Chief Leaves Bitter Wake
-  url: https://www.military.com/daily-news/2024/10/04/collapse-of-cyber-firm-founded-former-nsa-chief-leaves-bitter-wake.html
-  outlet: Military.com
-  date: '2024-10-04'
+- title: "Collapse of national security elites' cyber firm leaves bitter wake"
+  outlet: Associated Press
+  url: https://apnews.com/article/keith-alexander-ironnet-cybersecurity-nsa-bankruptcy-eddd67f3a1b312face21c29c59400e05
   tier: 2
 - title: IronNet Ceases Operations, Terminates All Remaining Staffers
   url: https://www.bankinfosecurity.com/ironnet-ceases-operations-terminates-all-remaining-staffers-a-23193

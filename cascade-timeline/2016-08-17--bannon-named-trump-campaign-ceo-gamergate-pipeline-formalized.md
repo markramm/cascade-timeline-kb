@@ -25,8 +25,10 @@ sources:
 - title: "How Steve Bannon rode a wave of rage to the White House"
   outlet: Bloomberg
   tier: 1
-- title: "Trump shakes up campaign, hires Breitbart's Bannon"
-  outlet: Associated Press
+- title: "Trump shakes up campaign as poll numbers slide"
+  outlet: Associated Press (via NewsChannel 5)
+  url: https://www.newschannel5.com/news/national/trump-shakes-up-campaign-as-poll-numbers-slide
+  date: '2016-08-17'
   tier: 1
 status: confirmed
 capture_lanes:

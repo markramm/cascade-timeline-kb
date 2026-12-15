@@ -15,11 +15,15 @@ tags:
 - platform-fragmentation
 - radicalization
 sources:
-- title: "Reddit bans 'Fat People Hate' and other subreddits under new harassment policy"
+- title: "Reddit bans 'Fat People Hate' and other subreddits under new harassment rules"
   outlet: The Verge
+  url: https://www.theverge.com/2015/6/10/8761763/reddit-harassment-ban-fat-people-hate-subreddit
+  date: '2015-06-10'
   tier: 1
-- title: "The Great Reddit Revolt"
-  outlet: Wired
+- title: "Reddit Is Revolting"
+  outlet: WIRED
+  url: https://www.wired.com/2015/07/reddit-amageddon/
+  date: '2015-07-03'
   tier: 1
 status: confirmed
 capture_lanes:

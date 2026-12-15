@@ -18,8 +18,10 @@ tags:
 - wallbuilders
 - state-legislation
 sources:
-- title: "Inside the Christian Right Playbook: Project Blitz"
+- title: "Bracing For The Blitz: The Religious Right Has A New Game Plan To Make America More To Its Liking"
   outlet: Americans United for Separation of Church and State
+  url: https://www.au.org/the-latest/church-and-state/articles/bracing-for-the-blitz-the-religious-right-has-a/
+  date: '2018-10-31'
   tier: 1
 - title: "Project Blitz"
   outlet: Frederick Clarkson / Political Research Associates

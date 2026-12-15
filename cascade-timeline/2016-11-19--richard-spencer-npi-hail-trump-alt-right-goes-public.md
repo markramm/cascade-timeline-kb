@@ -15,11 +15,15 @@ tags:
 - hail-trump
 - radicalization
 sources:
-- title: "'Hail Trump!': Richard Spencer Speech Prompts Nazi Salutes"
+- title: "White Nationalists Salute the President-Elect: 'Hail Trump!'"
   outlet: The Atlantic
+  url: https://www.theatlantic.com/politics/archive/2016/11/richard-spencer-speech-npi/508379/
+  date: '2016-11-19'
   tier: 1
 - title: "An Alt-Right Makeover Shrouds the Swastikas"
-  outlet: New York Times
+  outlet: The New York Times
+  url: https://www.nytimes.com/2016/12/10/us/alt-right-national-socialist-movement-white-supremacy.html
+  date: '2016-12-10'
   tier: 1
 status: confirmed
 capture_lanes:

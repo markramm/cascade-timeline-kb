@@ -17,8 +17,10 @@ tags:
 - hate-crime
 - pittsburgh
 sources:
-- title: "Squirrel Hill Shooting"
+- title: "Eleven dead, six wounded in massacre at Squirrel Hill synagogue"
   outlet: Pittsburgh Post-Gazette
+  url: https://www.post-gazette.com/local/city/2018/10/27/Police-responding-to-incident-in-Squirrel-Hill/stories/201810270069
+  date: '2018-10-27'
   tier: 1
 - title: "How the Suspect in the Pittsburgh Synagogue Shooting Was Radicalized"
   outlet: Washington Post

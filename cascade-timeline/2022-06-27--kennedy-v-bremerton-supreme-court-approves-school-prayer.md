@@ -19,8 +19,10 @@ sources:
 - title: "Kennedy v. Bremerton School District, 597 U.S. 507 (2022)"
   outlet: U.S. Supreme Court
   tier: 1
-- title: "Supreme Court rules for praying coach"
+- title: "Justices side with high school football coach who prayed on the field with students"
   outlet: SCOTUSblog
+  url: https://www.scotusblog.com/2022/06/justices-side-with-high-school-football-coach-who-prayed-on-the-field-with-students/
+  date: '2022-06-27'
   tier: 1
 status: confirmed
 capture_lanes:
