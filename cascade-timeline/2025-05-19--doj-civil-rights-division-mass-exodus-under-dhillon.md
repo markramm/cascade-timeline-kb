@@ -49,9 +49,8 @@ sources:
   date: '2025-12-09'
   tier: 2
 - title: "Dismantling of DOJ's Civil Rights Division"
-  url: https://www.thejusticeconnection.org/press-dismantling-doj-civil-rights-division/
+  url: https://www.thejusticeconnection.org/news-and-press/justice-connection-on-the-dismantling-of-dojs-civil-rights-division
   outlet: The Justice Connection
-  date: '2025-10-01'
   tier: 2
 notes: "This entry covers the full division-wide exodus. The voting section gutting is detailed in 2025-04-07--dhillon-guts-doj-voting-section-rewrites-mission. The January 2026 resignations over Renee Good are in 2026-01-13--doj-civil-rights-division-mass-resignations-renee-good."
 related_events:

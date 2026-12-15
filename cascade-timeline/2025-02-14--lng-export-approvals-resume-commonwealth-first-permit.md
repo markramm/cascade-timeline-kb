@@ -27,7 +27,7 @@ sources:
   date: '2025-09-02'
   tier: 1
 - title: "Commonwealth LNG Receives Final Non-FTA Export Authorization From DOE"
-  url: https://commonwealthlng.com/commonwealth-lng-receives-final-non-fta-export-authorization-from-doe/
+  url: https://www.prnewswire.com/news-releases/commonwealth-lng-receives-final-non-fta-export-authorization-from-doe-302542347.html
   outlet: Commonwealth LNG
   date: '2025-09-02'
   tier: 2

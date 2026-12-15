@@ -42,9 +42,8 @@ sources:
   date: '2025-04-28'
   tier: 3
 - title: "Dismantling of DOJ's Civil Rights Division"
-  url: https://www.thejusticeconnection.org/press-dismantling-doj-civil-rights-division/
+  url: https://www.thejusticeconnection.org/news-and-press/justice-connection-on-the-dismantling-of-dojs-civil-rights-division
   outlet: The Justice Connection
-  date: '2025-10-01'
   tier: 2
 - title: "Letter to AAG Dhillon re: DOJ Voting Section"
   url: https://www.padilla.senate.gov/wp-content/uploads/Letter-to-AAG-Dhillon-re-DOJ-Voting-Section.pdf
