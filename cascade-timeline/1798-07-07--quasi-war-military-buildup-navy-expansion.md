@@ -24,7 +24,7 @@ sources:
   verified: true
   tier: 1
 - title: 'Quasi-War with France (1798-1801)'
-  url: https://www.history.navy.mil/content/history/museums/nmusn/explore/photography/forgotten-wars-19th-century/quasi-war-france.html
+  url: http://web.archive.org/web/20251210090136/https://www.history.navy.mil/content/history/museums/nmusn/explore/photography/forgotten-wars-19th-century/quasi-war-france.html
   outlet: U.S. Naval History and Heritage Command
   date: '2024-01-01'
   verified: true

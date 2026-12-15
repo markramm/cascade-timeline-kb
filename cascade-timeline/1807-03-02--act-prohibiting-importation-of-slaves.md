@@ -27,7 +27,7 @@ sources:
   verified: true
   tier: 2
 - title: Act Prohibiting Importation of Slaves
-  url: https://originalpeople.org/act-prohibiting-importation-of-slaves-1807/
+  url: http://web.archive.org/web/20260511051245/https://originalpeople.org/act-prohibiting-importation-of-slaves-1807/
   outlet: Original People
   date: '2024-01-01'
   verified: true

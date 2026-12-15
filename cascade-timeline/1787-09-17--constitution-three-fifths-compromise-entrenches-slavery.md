@@ -31,7 +31,7 @@ sources:
   verified: true
   tier: 1
 - title: Understanding the three-fifths compromise
-  url: https://www.theusconstitution.org/news/understanding-the-three-fifths-compromise/
+  url: http://web.archive.org/web/20260803123038/https://www.theusconstitution.org/news/understanding-the-three-fifths-compromise/
   outlet: Constitutional Accountability Center
   date: '2024-01-01'
   verified: true
