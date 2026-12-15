@@ -5,6 +5,7 @@ date: '2026-11-23'
 title: "Boasberg Orders the Court to Post the Redacted 26-SW-318 Search-Warrant Records on Rep. Omar's Home Search"
 importance: 7
 status: confirmed
+revised: '2026-12-15; added what Attachment C showed in the Nov. 30 production, read from ECF 37-1 pages 131-134 (paragraph 1 with one phrase redacted, opening of paragraph 2 readable, rest of the attachment blacked out); the Dec. 14 exhibit (ECF 43-1, same pages, scanned images) shows paragraph 2.a-2.j readable with one phrase in paragraph 1 still redacted'
 event_date_claim: c1
 verification: source-verified
 claims:
@@ -526,6 +527,26 @@ claims:
   id: u45
   outcome: verified
   checked: '2026-12-14'
+- type: quote
+  value: I have been informed by the Prosecutors overseeing the investigation in this matter
+  span: I have been informed by the Prosecutors overseeing the investigation in this matter that they will comply with the
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.37.1.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: informed
+  id: u47
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: The following special search procedures will be employed with respect to the TARGET LOCATION
+  span: The following special search procedures will be employed with respect to the TARGET LOCATION to ensure that
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297666/gov.uscourts.dcd.297666.37.1.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: will be employed
+  id: u48
+  outcome: verified
+  checked: '2026-12-15'
 tags:
 - omar
 - hsi
@@ -637,6 +658,8 @@ updates:
   - u14
   - u15
   - u16
+  - u47
+  - u48
   event_date_claim: u12
   verification: source-verified
   captured_by: capture-watch
@@ -721,6 +744,8 @@ A day earlier, in a second notice regarding unsealing, the government argued tha
 ## Update (2026-11-30, filing date): The New York Times asks the court to reject the government’s proposed redactions
 
 The New York Times Company filed a supplemental memorandum arguing that the court should reject the government’s proposed redactions to the posted search-warrant records. The Times says the government has taken the position that 103 out of the 169 pages should remain completely redacted. It says the remainder is rife with redactions concealing information the court indicated should be disclosed, including the instructions governing the search warrant, multiple docket sheet entries and legal briefing on the Speech or Debate Clause. It also says the government redacted the statutes it cited as grounds for the search.
+
+Attachment C was not wholly blank in the records posted with that filing. Its paragraph 1 begins "I have been informed by the Prosecutors overseeing the investigation in this matter". Its paragraph 2 begins "The following special search procedures will be employed with respect to the TARGET LOCATION".
 
 ## Update (2026-11-30, filing date): Judicial Watch and the press applicants respond to the government's proposed redactions
 
