@@ -17,9 +17,12 @@ tags:
 - spiritual-warfare
 - dominionism
 sources:
-- title: "Palin blessed by witch hunter"
-  outlet: Associated Press
+- title: "Palin pastor prayed for 'witchcraft' protection"
+  url: https://www.nbcnews.com/id/wbna26880901
+  outlet: Associated Press, via NBC News
+  date: '2008-09-25'
   tier: 1
+  note: The earlier row gave no URL and a title ("Palin blessed by witch hunter") that no search found. This is the AP story on the video, read on 2026-12-14.
 - title: "The New Apostolic Reformation"
   outlet: Talk to Action / Frederick Clarkson
   tier: 1

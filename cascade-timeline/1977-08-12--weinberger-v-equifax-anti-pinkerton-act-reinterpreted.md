@@ -22,9 +22,12 @@ sources:
   outlet: Government Accountability Office
   url: https://www.gao.gov/products/b-139965-1
   tier: 1
-- title: "GAO B-298370/B-298490: Iraq armed contractor compliance analysis"
+- title: "Brian X. Scott, B-298370, B-298490 (Aug. 18, 2006)"
+  url: https://www.govinfo.gov/content/pkg/GAOREPORTS-B-298370/html/GAOREPORTS-B-298370.htm
   outlet: Government Accountability Office
+  date: '2006-08-18'
   tier: 1
+  note: Read on 2026-12-14. A bid-protest decision on two Army solicitations for security services in Iraq, denying the protest because guard and protective services are not "quasi-military armed forces". The earlier row described it as an analysis of whether firms like Blackwater and Wackenhut complied; the decision is a protest ruling on solicitations, and it was not read for any named firm.
 - title: "The Pinkerton Pause: How Opposition to Pinkertonism Delayed the Advent of the Privatized Security State"
   outlet: Intelligence and National Security (Vol. 39, No. 6, 2024)
   tier: 1

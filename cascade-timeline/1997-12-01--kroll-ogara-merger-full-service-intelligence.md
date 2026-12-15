@@ -23,6 +23,7 @@ sources:
   outlet: Crain's New York Business
   date: '1997-08-18'
   tier: 2
+  note: Blocked to curl and Chrome (Access Denied) and not indexed by Brave under this exact URL, so the article was not read. A ProQuest trade-journal listing carries the same title, Investigating Kroll O'Gara merger.
 - title: History of Kroll Inc.
   url: https://www.fundinguniverse.com/company-histories/kroll-inc-history/
   outlet: Funding Universe

@@ -16,12 +16,16 @@ tags:
 - evangelical-leverage
 - culture-war
 sources:
-- title: "Dobson threatens to bolt GOP"
-  outlet: CNN
+- title: "The G.O.P. Mantra: Keep Dobson Happy"
+  url: https://www.cnn.com/ALLPOLITICS/1998/05/04/time/dobson.html
+  outlet: Time, posted by CNN
+  date: '1998-05-04'
   tier: 1
+  note: The earlier row gave a CNN headline ("Dobson threatens to bolt GOP") and no URL. This Time piece on CNN's site, read on 2026-12-14, says Dobson's threat to bolt the party is being taken seriously by House Republican leaders. It does not carry the Feb 7 CNP date or the March 24 DeLay letter.
 - title: "The Power of James Dobson"
   outlet: Time Magazine
   tier: 1
+  note: No URL, and no Time article with this title turned up in a Brave search on 2026-12-14. Not read.
 status: confirmed
 capture_lanes:
 - Electoral Manipulation

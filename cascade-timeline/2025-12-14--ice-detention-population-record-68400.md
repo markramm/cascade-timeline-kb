@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-12-14--ice-detention-population-record-68400
 date: '2025-12-14'
-title: "ICE Detention Population Hits All-Time Record of 68,400 -- 75% Increase Since January"
+title: "ICE Detention Population Passes 68,400, a Record High"
 importance: 7
 status: confirmed
 actors:
@@ -47,7 +47,7 @@ sources:
   outlet: American Immigration Council
   date: '2025-12-15'
   tier: 2
-notes: "The detention population continued climbing past 68,400 -- reaching 70,805 by late January 2026 and 73,000 by mid-January 2026 per CBS. The August 2025 milestone of 59,000 at 140% capacity is covered in 2025-08-01--ice-detention-59000-custody-140-percent-capacity."
+notes: "The detention population continued climbing past 68,400. CBS News, citing internal DHS data, reported about 73,000 in custody in mid-January 2026. The August 2025 milestone of 59,000 at 140% capacity is covered in 2025-08-01--ice-detention-59000-custody-140-percent-capacity."
 related_events:
 - 2025-08-01--ice-detention-59000-custody-140-percent-capacity
 - 2025-07-04--immigration-detention-privatization
@@ -57,9 +57,11 @@ coverage:
     title: "The Mercenaries: GardaWorld, KVG, and the $1.35 Billion Nobody Was Watching"
 ---
 
-As of December 14, 2025, Immigration and Customs Enforcement held 68,417 people in civil immigration detention -- the highest single-day count in the agency's history. The figure represented a roughly 75% increase from the approximately 39,000-40,500 people detained when Trump took office on January 20, 2025, and shattered the previous record of approximately 56,000 set during Trump's first term in 2019.
+According to the Guardian, which used ICE's biweekly published data, ICE held more than 68,400 people in immigration detention as of December 14, 2025. The Guardian said this was a new record, breaking the previous high set at the beginning of December. TRAC, as cited by researcher Austin Kocher, put the previous high at 68,442 on December 13.
 
-The detention population had climbed relentlessly throughout 2025: from 40,500 in January to 59,000 by August (already 140% of rated facility capacity) to 66,000 by early December to the 68,400 peak in mid-December. The population would continue rising into 2026, reaching 73,000 by mid-January 2026.
+CBS News reported on December 1 that ICE held about 39,000 people when Trump took office in January 2025, and that the population had grown nearly 70% by then, to about 66,000. Against that same January baseline, 68,400 is a rise of roughly 75%. That percentage is our arithmetic on CBS's baseline, not a figure any of the sources states. CBS also reported that the earlier high was about 56,000, in 2019, during Trump's first term, according to figures compiled by Syracuse University researchers.
+
+The detention population had climbed through 2025, from about 39,000 in January to 59,000 by August (already 140% of rated facility capacity) to about 66,000 by early December. It kept rising into 2026: CBS reported about 73,000 in mid-January 2026.
 
 The expansion was fueled by several factors: the end of asylum processing and parole programs that had previously allowed migrants to await hearings in the community; aggressive interior enforcement operations like Operation Metro Surge; and the administration's policy of detaining everyone arrested rather than using alternatives to detention such as ankle monitors. Congressional appropriations of $45 billion for immigration enforcement in the 2025 budget provided the funding.
 

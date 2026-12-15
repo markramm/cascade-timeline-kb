@@ -16,9 +16,11 @@ tags:
 - housing-extraction
 - redlining
 sources:
-- title: "Former Wells Fargo Loan Officers Tell of Potential Racial Steering"
-  outlet: New York Times
-  tier: 1
+- title: "Bank Accused of Pushing Mortgage Deals on Blacks"
+  url: https://usloanauditors.com/blog/bank-accused-of-pushing-mortgage-deals-on-blacks.html
+  outlet: New York Times (Michael Powell), read in a June 12, 2009 reprint
+  tier: 2
+  note: The earlier row gave this New York Times story a title it never carried and no URL. The reprint was read on 2026-12-14 and carries the Jacobson interview, the loan officer's affidavit and the "mud people" and "ghetto loans" quotations. The New York Times original was not read.
 - title: "Race, the Power of an Illusion: The House We Live In"
   outlet: PBS / California Newsreel
   tier: 1
@@ -31,7 +33,7 @@ capture_lanes:
 - Regulatory Capture
 ---
 
-On June 8, 2009, the *New York Times* publishes sworn affidavits from former Wells Fargo loan officers revealing that the bank systematically targeted Black borrowers for high-cost subprime mortgages — internally referred to as "ghetto loans" — while steering them away from conventional products for which they qualified. The affidavits, filed in the City of Baltimore's lawsuit against Wells Fargo, describe a corporate culture in which racial predation is not an aberration but a business model.
+In June 2009, the *New York Times* reports sworn affidavits from former Wells Fargo loan officers revealing that the bank systematically targeted Black borrowers for high-cost subprime mortgages — internally referred to as "ghetto loans" — while steering them away from conventional products for which they qualified. The affidavits, filed in the City of Baltimore's lawsuit against Wells Fargo, describe a corporate culture in which racial predation is not an aberration but a business model.
 
 Elizabeth Jacobson, a former Wells Fargo loan officer in the Baltimore region, testifies that the bank pushed subprime loans on Black borrowers who qualified for prime rates. She describes attending events at Black churches — precisely the community institutions most trusted by potential borrowers — to market high-cost products. Tony Paschal, a former Wells Fargo loan officer, testifies that employees referred to subprime loans as "ghetto loans" and to Black borrowers as "mud people." The language is not incidental; it reflects a targeting strategy in which loan officers are incentivized to steer borrowers of color into products that generate higher fees for the bank at greater cost to the borrower.
 
