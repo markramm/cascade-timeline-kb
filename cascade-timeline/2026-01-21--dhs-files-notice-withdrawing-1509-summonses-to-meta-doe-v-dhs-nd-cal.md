@@ -68,6 +68,8 @@ claims:
 coverage:
 - url: "https://theramm.transparencycascade.org/p/the-customs-statute-being-deployed"
   title: "The Customs Statute Being Deployed Against Labor Unions and Nonprofits"
+- url: https://theramm.transparencycascade.org/p/the-window-before-your-name-goes
+  title: "The Window Before Your Name Goes to a Grand Jury"
 ---
 
 In J. Doe v. DHS (N.D. Cal. 3:25-mc-80325), an account holder, identified in the caption only as J. Doe and not named here, moved to quash summonses that Homeland Security Investigations issued to Meta under 19 U.S.C. § 1509. The movant filed on October 16, 2025. On January 21, 2026, Assistant U.S. Attorney Sarah E. Balkissoon filed a Notice of Withdrawal of Summonses before Magistrate Judge Peter H. Kang. Per DHS's own notice, DHS emailed Meta on January 16, 2026 and withdrew the summonses, and notified the movant on January 16, 2026.

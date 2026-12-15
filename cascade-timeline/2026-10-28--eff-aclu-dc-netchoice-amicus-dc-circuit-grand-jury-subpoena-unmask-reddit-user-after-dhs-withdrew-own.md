@@ -107,6 +107,9 @@ claims:
 related_events:
 - 2026-08-29--dhs-19-usc-1509-customs-summonses-journalists-unions-nonprofits-no-judicial-review
 - 2026-02-11--project-whipple-shield-hsi-financial-surveillance-minnesota-unions
+coverage:
+  - url: https://theramm.transparencycascade.org/p/the-window-before-your-name-goes
+    title: "The Window Before Your Name Goes to a Grand Jury"
 sources:
 - title: Court Should Curb Abuse of Grand Jury Subpoenas Targeting Social Media Users
   url: https://www.eff.org/deeplinks/2026/10/court-should-curb-abuse-grand-jury-subpoenas-targeting-social-media-users
