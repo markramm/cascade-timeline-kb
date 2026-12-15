@@ -152,7 +152,7 @@ claims:
 event_date_claim: c1
 ---
 
-Robert McBride, the first assistant U.S. attorney in the Eastern District of Virginia, was fired on Monday, Jan. 12, 2026, according to CBS News, which published its report that day. He was the No. 2 official under Lindsey Halligan.
+First Assistant U.S. Attorney Robert McBride of the Eastern District of Virginia was fired on Monday, Jan. 12, 2026, according to CBS News, which published its report that day. He was the No. 2 official under Lindsey Halligan.
 
 **Who says what.** CBS News reported that a source familiar with the matter said McBride was fired after he refused to help lead the Justice Department's prosecution of James Comey. CNN reported that three people familiar with the development said he had been fired. CNN wrote, in its own words, that his removal was "supported by Justice Department leadership in Washington". The Guardian's source said top Justice Department officials supported the firing.
 
