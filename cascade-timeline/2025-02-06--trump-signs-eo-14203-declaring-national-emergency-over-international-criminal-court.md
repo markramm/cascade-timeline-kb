@@ -5,8 +5,8 @@ date: '2025-02-06'
 title: Executive Order 14203 Imposes Sanctions on the International Criminal Court
 importance: 9
 status: confirmed
-verification: source-verified
 event_date_claim: c1
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -71,6 +71,27 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-15'
+- id: c10
+  type: quote
+  value: the person listed in the Annex to this order
+  span: '(i) the person listed in the Annex to this order; and (ii) any foreign person determined by the Secretary of State, in consultation with the Secretary of the Treasury and the Attorney General:'
+  url: https://www.federalregister.gov/documents/2025/02/12/2025-02612/imposing-sanctions-on-the-international-criminal-court
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c11
+  type: quote
+  value: Karim Khan, Prosecutor of the ICC.
+  span: THE WHITE HOUSE, February 6, 2025. Annex 1. Karim Khan, Prosecutor of the ICC.
+  url: https://www.federalregister.gov/documents/2025/07/01/2025-12036/international-criminal-court-related-sanctions-regulations
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+revisions:
+- date: 2026-12-15
+  note: "Annex listing added 2026-12-15: the order blocks the property of the person listed in its Annex (section 1(a)(i)), and the Annex, as reproduced in OFAC's July 1, 2025 regulations (90 FR 28012), names the ICC Prosecutor. The Federal Register text of the order itself, as read this pass, does not print the Annex name."
 actors:
 - Donald Trump
 - Marco Rubio
@@ -101,9 +122,11 @@ Signing date: February 6, 2025.
 
 President Trump issued Executive Order 14203. In it he wrote: "I hereby declare a national emergency to address that threat."
 
-The order blocks the property of "any foreign person determined by the Secretary of State, in consultation with the Secretary of the Treasury and the Attorney General" to meet any of the criteria it lists. One criterion is "to have directly engaged in any effort by the ICC to investigate, arrest, detain, or prosecute a protected person without consent of that person's country of nationality."
+The order blocks the property of "the person listed in the Annex to this order" and of "any foreign person determined by the Secretary of State, in consultation with the Secretary of the Treasury and the Attorney General" to meet any of the criteria it lists. One criterion is "to have directly engaged in any effort by the ICC to investigate, arrest, detain, or prosecute a protected person without consent of that person's country of nationality."
 
 The order says the United States "expects our allies to oppose any ICC actions against the United States, Israel, or any other ally" that has not consented to ICC jurisdiction.
+
+The Annex, as reproduced in OFAC's regulations, lists ICC Prosecutor Karim Khan.
 
 The order gives the Secretary of the Treasury 60 days to report to the President on additional persons that should be covered.
 
