@@ -37,7 +37,7 @@ related_events:
   - 2025-11-29--white-house-media-offenders-portal-enemies-list
   - 2025-12-03--white-house-media-bias-portal-state-denunciation-system
   - 2025-12-04--new-york-times-sues-pentagon-over-october-press-credential-policy
-  - 2025-10-16--pentagon-press-credential-rules-hegseth
+  - 2025-10-15--pentagon-press-credential-rules-hegseth
   - 2026-03-20--judge-strikes-pentagon-press-policy-unconstitutional
 coverage:
   - daily-capture-reports/headline/2026-09-19--white-house-bans-cnn-politico-msnow-press-passes-september-2026.md
