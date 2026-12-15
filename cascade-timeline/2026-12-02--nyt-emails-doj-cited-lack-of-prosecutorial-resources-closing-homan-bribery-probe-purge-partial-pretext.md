@@ -101,7 +101,6 @@ sources:
   tier: 2
 related_events:
 - 2025-09-21--doj-closes-homan-investigation-after-reported-50000-cash-recording
-- 2025-10-08--tom-homan-50000-fbi-sting-revealed
 - 2026-03-09--doj-abuse-power-public-integrity-section-gutted
 ---
 

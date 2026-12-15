@@ -4,6 +4,7 @@ id: 2025-09-21--doj-closes-homan-investigation-after-reported-50000-cash-recordi
 previous_ids:
 - 2025-09-22--tom-homan-bribery-investigation-killed
 - 2025-09-22--homan-fbi-sting-case-closed-patel-blanche
+- 2025-10-08--tom-homan-50000-fbi-sting-revealed
 date: 2025-09-21
 title: DOJ Closes Investigation of Border Czar Tom Homan After Reported FBI Recording of $50,000 Cash
 importance: 9
@@ -96,6 +97,10 @@ corrections:
   was: 'Two entries recorded the same September 2025 closure. One said Trump appointees including Emil Bove shut the investigation down in September 2025 after Kash Patel asked for a status update. The other carried a table contrasting Homan with Jerome Powell, a Cava restaurant bag, four listed charges, a Campaign Legal Center complaint and a line calling the closure "central to Article V of the impeachment grounds."'
   now: 'Merged under one id; the other id is kept in previous_ids. The Bove and status-update sentence, the Powell table, the four charges and the Article V line have no source read and are removed. The text now rests on ABC News, which reported on September 21, 2025 that DOJ had shut the investigation, with a statement from Patel and Blanche. The closure date is reported inconsistently: ABC News sources said it was formalized in the early days of the administration, and records released by Democracy Defenders Fund say June 2025.'
   found_by: task canon-patel-timeline-items-bolton-plea-floris-attach-duplicates (2026-12-14)
+- date: '2026-12-15'
+  was: 'A separate entry dated October 8, 2025 said the Homan investigation ended in late January or February 2025 when Emil Bove told Justice officials he did not support it, and that this was obstruction by DOJ leadership. It cited the New York Times and ABC News.'
+  now: 'Merged under this id; the October 8 id is kept in previous_ids. The Bove sentence, the late-January-or-February end date and the obstruction characterization are removed: no source read supports them, and the New York Times page could not be read. ABC sources said the closure was formalized in the early days of the administration, and the released records point to May and June 2025. The Senate hearing of October 7, 2025 that the October 8 date followed is a separate event with its own entry.'
+  found_by: task canon-patel-timeline-items-finding-2026-12 (2026-12-14)
 verification: source-verified
 claims:
 - id: c1
