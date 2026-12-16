@@ -50,6 +50,11 @@ sources:
   publisher: D.D.C. via CourtListener RECAP
   date: '2026-11-12'
   tier: 1
+- title: Gordon v. EOP, 1:25-cv-02409 (D.D.C.), ECF 30, defendants' response to the Aug. 18, 2026 minute order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.30.0.pdf
+  publisher: D.D.C. (RECAP copy)
+  date: '2026-09-15'
+  tier: 1
 summary: The Department of Justice's Departmental Ethics Office director was terminated, and ABC News reported that the termination notice gave no reasoning.
 claims:
 - id: r1
@@ -160,6 +165,42 @@ claims:
   id: u4
   outcome: verified
   checked: '2026-12-15'
+- id: u5
+  type: date
+  value: September 15, 2026
+  span: 'CONCLUSION For the foregoing reasons, and for those identified in Defendants’ motion to dismiss briefing, the Court should dismiss the Complaint for lack of jurisdiction. Dated: September 15, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.30.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u6
+  type: quote
+  value: Article II of the United States Constitution
+  span: Here, where the memorandum of removal for each Plaintiff explains that the removal was “‘[p]ursuant to Article II of the United States Constitution,’” Compl., p. 2, it is undisputed that each Plaintiff’s removal was a covered action, and that each removal does not implicate any exception.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.30.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u7
+  type: quote
+  value: requires exclusive channeling of Plaintiffs’ removal claims
+  span: In November 2025, Defendants moved to dismiss for lack of jurisdiction, because the Civil Service Reform Act of 1978 (CSRA) requires exclusive channeling of Plaintiffs’ removal claims to the Merit Systems Protection Board (MSPB or the Board).
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.30.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u8
+  type: posture
+  value: pending
+  span: each has filed an appeal with the MSPB, where their appeals remain pending.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283017/gov.uscourts.dcd.283017.30.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 verification: source-verified
 updates:
 - date: '2025-07-24'
@@ -171,6 +212,18 @@ updates:
   - u3
   - u4
   event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: doj-fbi-firing-suits
+- date: '2026-09-15'
+  date_kind: filing date
+  heading: DOJ tells the court the removal memos cited Article II and argues the claims belong at the MSPB
+  claims:
+  - u5
+  - u6
+  - u7
+  - u8
+  event_date_claim: u5
   verification: source-verified
   captured_by: capture-watch
   cluster: doj-fbi-firing-suits
@@ -196,3 +249,7 @@ ABC News reported that a Department of Justice spokesperson declined to comment.
 ## Update (2025-07-24, filing date (complaint, ECF 1)): Tirrell sues in D.D.C.; the complaint alleges Bondi signed the termination memorandum
 
 Joseph Tirrell and other former Justice Department employees sued the Executive Office of the President, Attorney General Pamela J. Bondi and the Department of Justice in the U.S. District Court for the District of Columbia on July 24, 2025. The complaint alleges that the Tirrell Termination Memorandum was signed by Attorney General Bondi and dated July 11, 2025. The Department's motion to dismiss argues that the plaintiffs appealed their removals to the Merit Systems Protection Board. Plaintiffs filed a notice of errata dated November 12, 2026.
+
+## Update (2026-09-15, filing date): DOJ tells the court the removal memos cited Article II and argues the claims belong at the MSPB
+
+In a September 15, 2026 filing, the Justice Department told the court that the memorandum of removal for each plaintiff explains that the removal was pursuant to "Article II of the United States Constitution." Its stated ground for dismissal is jurisdictional: the Civil Service Reform Act of 1978 (CSRA) "requires exclusive channeling of Plaintiffs' removal claims" to the Merit Systems Protection Board. The filing says each plaintiff has an MSPB appeal that remains pending.
