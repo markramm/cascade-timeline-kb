@@ -2,14 +2,13 @@
 type: timeline_event
 id: 2026-03-11--doj-powell-probe-lead-prosecutor-replaced
 date: '2026-03-11'
-title: Lead Prosecutor in DOJ Criminal Probe of Fed Chair Jerome Powell Replaced
+title: Senate Banking Chair Tim Scott Says the Head Prosecutor in the Powell Probe Has Been Changed
 importance: 9
 actors:
 - U.S. Department of Justice
 - Jerome Powell
 - Federal Reserve
-- Donald Trump
-- Pam Bondi
+- Tim Scott
 tags:
 - doj-politicization
 - institutional-capture
@@ -19,36 +18,72 @@ tags:
 - democratic-erosion
 sources:
 - title: GOP Senator Says 'Head Prosecutor' in Jerome Powell Probe Was Changed
-  url: https://www.bloomberg.com/news/articles/2026-03-11/gop-senator-says-head-prosecutor-in-powell-probe-was-changed
-  outlet: Bloomberg
+  url: https://news.bgov.com/bloomberg-government-news/gop-senator-says-head-prosecutor-in-powell-probe-was-changed
+  outlet: Bloomberg Government
   date: '2026-03-11'
   tier: 1
-- title: Jerome Powell - Federal prosecutors open criminal investigation into the Fed and the Fed chair
-  url: https://www.cnn.com/2026/01/11/business/federal-prosecutors-criminal-investigation-federal-reserve-chair-jerome-powell
-  outlet: CNN
-  date: '2026-01-11'
-  tier: 1
-- title: Federal Reserve receives DOJ subpoena in escalating pressure campaign
-  url: https://www.npr.org/2026/01/11/nx-s1-5674034/fed-powell-subpoena-doj-building-renovation
-  outlet: NPR
-  date: '2026-01-11'
-  tier: 1
-- title: Powell pushes back as Trump's DOJ launches unprecedented investigation into Fed
-  url: https://www.pbs.org/newshour/show/powell-pushes-back-as-trumps-doj-launches-unprecedented-investigation-into-fed
-  outlet: PBS NewsHour
-  date: '2026-01-12'
-  tier: 1
 status: confirmed
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: March 11, 2026
+  qualifier: 5:55 PM UTC
+  span: March 11, 2026, 5:55 PM UTC Amara Omeokwe
+  url: https://news.bgov.com/bloomberg-government-news/gop-senator-says-head-prosecutor-in-powell-probe-was-changed
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: quote
+  value: I believe that the head prosecutor has been changed
+  qualifier: believe
+  span: “I believe that the head prosecutor has been changed,” Senator Tim Scott said Wednesday during an appearance on CNBC.
+  url: https://news.bgov.com/bloomberg-government-news/gop-senator-says-head-prosecutor-in-powell-probe-was-changed
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: quote
+  value: I think that’s a fact
+  qualifier: think
+  span: “I think that’s a fact.”
+  url: https://news.bgov.com/bloomberg-government-news/gop-senator-says-head-prosecutor-in-powell-probe-was-changed
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: attribution
+  value: top Republican on the Senate Banking Committee
+  qualifier: said
+  span: The top Republican on the Senate Banking Committee said the “head prosecutor” handling the Department of Justice’s criminal investigation into Federal Reserve Chair Jerome Powell had been replaced, a potentially notable shift in the highly consequential probe.
+  url: https://news.bgov.com/bloomberg-government-news/gop-senator-says-head-prosecutor-in-powell-probe-was-changed
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: a potentially notable shift in the highly consequential probe
+  qualifier: potentially
+  span: The top Republican on the Senate Banking Committee said the “head prosecutor” handling the Department of Justice’s criminal investigation into Federal Reserve Chair Jerome Powell had been replaced, a potentially notable shift in the highly consequential probe.
+  url: https://news.bgov.com/bloomberg-government-news/gop-senator-says-head-prosecutor-in-powell-probe-was-changed
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-15'
+revised: '2026-12-15'
+revision_note: Rebuilt from the Bloomberg Government page. The earlier text named no speaker and added unsourced analysis (fresh questions about political direction; legal experts calling prosecutor swaps a tool of political management). Neither the prosecutor replaced nor the replacement is named in the source, and no filing read shows the change; see decision-ledger-pirro-powell-investigation-2026-12 and task verify-the-mar-11-2026-powell-probe-lead-prosecutor-entry-at-source.
 capture_lanes:
 - Institutional Capture
 - Executive Power Expansion
 - Systematic Corruption
 ---
 
-On March 11, 2026, the top Republican on the Senate Banking Committee disclosed that the lead prosecutor handling the Department of Justice's criminal investigation into Federal Reserve Chair Jerome Powell had been replaced. Bloomberg reported the development as "a potentially notable shift in the highly consequential probe," raising fresh questions about the political direction and management of the case.
+Bloomberg Government reported on March 11, 2026 that the top Republican on the Senate Banking Committee said the head prosecutor handling the Justice Department's criminal investigation into Federal Reserve Chair Jerome Powell had been replaced. Bloomberg called it "a potentially notable shift in the highly consequential probe."
 
-The criminal probe -- itself an unprecedented use of DOJ power against the head of the independent Federal Reserve -- had begun in January 2026. It centered on allegations that Powell gave false testimony to Congress during a June 2025 Senate Banking Committee hearing about costs associated with the renovation of the Marriner S. Eccles Building, the Federal Reserve's historic headquarters. The Federal Reserve confirmed in January 2026 that it had received grand jury subpoenas warning of a potential indictment.
-
-Powell publicly characterized the subpoenas and investigation as a "pretext" designed to coerce the central bank into lowering interest rates at Trump's direction. Trump had repeatedly and publicly pressured the Fed to cut rates, and the DOJ investigation was widely seen by legal scholars and financial analysts as a weaponization of prosecutorial power to achieve what direct presidential orders could not -- compromise the formal independence of the Federal Reserve.
-
-The replacement of the lead prosecutor mid-investigation added another layer of concern about political interference in DOJ decision-making. Legal experts noted that swapping prosecutors in a high-profile politically sensitive case was a recognized tool of political management of prosecutions.
+Senator Tim Scott, who chairs the Banking Committee, said on CNBC: "I believe that the head prosecutor has been changed." He added: "I think that's a fact."
