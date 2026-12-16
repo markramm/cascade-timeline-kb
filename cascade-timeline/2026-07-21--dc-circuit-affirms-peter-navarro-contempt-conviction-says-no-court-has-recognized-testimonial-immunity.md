@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-07-21--dc-circuit-affirms-peter-navarro-contempt-conviction-says-no-court-has-recognized-testimonial-immunity
 date: '2026-07-21'
-title: D.C. Circuit Affirms Peter Navarro's Contempt Conviction, Says "No Court Has Ever Recognized" Testimonial Immunity but Assumes It Without Deciding
+title: D.C. Circuit Affirms Peter K. Navarro's Contempt Conviction, Says "No Court Has Ever Recognized" Testimonial Immunity but Assumes It Without Deciding
 importance: 6
 status: confirmed
 event_date_claim: c1
@@ -99,9 +99,7 @@ sources:
   publisher: U.S. Court of Appeals for the D.C. Circuit
   date: '2026-07-21'
   tier: 1
-summary: The D.C. Circuit affirmed Peter Navarro's conviction on two counts of contempt of Congress. On the separate claim of testimonial immunity it said no court has recognized the privilege, then assumed it without deciding.
-approved_names:
-- Peter Navarro
+summary: The D.C. Circuit affirmed Peter K. Navarro's conviction on two counts of contempt of Congress. On the separate claim of testimonial immunity it said no court has recognized the privilege, then assumed it without deciding.
 related_events: []
 ---
 
