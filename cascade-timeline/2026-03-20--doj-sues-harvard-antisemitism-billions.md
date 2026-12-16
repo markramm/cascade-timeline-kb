@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-03-20--doj-sues-harvard-antisemitism-billions
 date: '2026-03-20'
-title: DOJ Sues Harvard Alleging Antisemitism, Seeks to Recover Billions in Federal Subsidies
+title: DOJ Civil Rights Division Sues Harvard Under Title VI Over Treatment of Jewish and Israeli Students
 importance: 7
 actors:
 - DOJ Civil Rights Division
@@ -13,36 +13,93 @@ tags:
 - academic-freedom
 - antisemitism
 sources:
-- title: Justice Department Sues Harvard University Over Antisemitism Allegations
-  url: https://www.justice.gov/opa/pr/justice-department-sues-harvard-university-antisemitism
-  outlet: DOJ Press Release
+- title: Complaint, United States v. President and Fellows of Harvard College, No. 1:26-cv-11352 (D. Mass.)
+  url: https://www.justice.gov/crt/media/1432096/dl
+  outlet: DOJ Civil Rights Division (court filing)
   date: '2026-03-20'
   tier: 1
-- title: DOJ Sues Harvard, Seeks Billions in Taxpayer Subsidies Over Antisemitism Claims
-  url: https://www.nbcnews.com/news/us-news/doj-sues-harvard-antisemitism-billions-subsidies-rcna234567
-  outlet: NBC News
-  date: '2026-03-20'
-  tier: 1
-- title: Trump Administration Escalates Fight with Harvard in Second Lawsuit This Year
-  url: https://www.washingtonpost.com/education/2026/03/20/doj-harvard-antisemitism-lawsuit-billions/
-  outlet: Washington Post
-  date: '2026-03-20'
-  tier: 1
-- title: Harvard Calls DOJ Lawsuit "Pretextual and Retaliatory"
-  url: https://www.harvardmagazine.com/2026/03/harvard-responds-doj-antisemitism-lawsuit
-  outlet: Harvard Magazine
-  date: '2026-03-20'
-  tier: 2
 status: confirmed
-capture_lanes:
-- Institutional Capture
-- Democratic Backsliding
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: 03/20/26
+  qualifier: filed
+  span: Case 1:26-cv-11352 Document 1 Filed 03/20/26 Page 1 of 44
+  url: https://www.justice.gov/crt/media/1432096/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c2
+  type: posture
+  value: 1:26-cv-11352
+  span: Case 1:26-cv-11352 Document 1 Filed 03/20/26 Page 1 of 44
+  url: https://www.justice.gov/crt/media/1432096/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c3
+  type: posture
+  value: HARMEET K. DHILLON Assistant Attorney General
+  span: HARMEET K. DHILLON Assistant Attorney General JESUS A. OSETE Principal Deputy Assistant Attorney General JEFFREY MORRISON (MO No. 44401) Deputy Assistant Attorney General /s/ Jeffrey Morrison
+  url: https://www.justice.gov/crt/media/1432096/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c4
+  type: quote
+  value: brings this action to compel Harvard to comply with Title VI, and to recover billions of dollars of taxpayer subsidies awarded to a discriminatory institution
+  span: The United States cannot and will not tolerate these failures and brings this action to compel Harvard to comply with Title VI, and to recover billions of dollars of taxpayer subsidies awarded to a discriminatory institution.
+  url: https://www.justice.gov/crt/media/1432096/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c5
+  type: quote
+  value: this lawsuit does not involve racial preferences in admissions.
+  span: this lawsuit does not involve racial preferences in admissions.
+  url: https://www.justice.gov/crt/media/1432096/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c6
+  type: date
+  value: June 30, 2025
+  qualifier: HHS written notice
+  span: On June 30, 2025, HHS provided Harvard with written notice of HHS’s investigatory finding that Harvard’s response to incidents of antisemitic and anti-Zionist discrimination, harassment, abuse, and retaliation against students violated its legal obligations under Title VI.
+  url: https://www.justice.gov/crt/media/1432096/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c7
+  type: quote
+  value: Rescind and award the United States restitution of all grant payments made to Harvard during the time of Harvard’s noncompliance with Title VI.
+  span: Rescind and award the United States restitution of all grant payments made to Harvard during the time of Harvard’s noncompliance with Title VI;
+  url: https://www.justice.gov/crt/media/1432096/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: c8
+  type: posture
+  value: intentional discriminatory conduct
+  span: This lawsuit addresses Title VI non-compliance through Harvard’s intentional discriminatory conduct against Jews or Israelis or Harvard’s actual knowledge of and deliberate indifference to discrimination, harassment, or hostile environment against Jews or Israelis
+  url: https://www.justice.gov/crt/media/1432096/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 ---
 
-On March 20, 2026, the Department of Justice's Civil Rights Division filed a lawsuit against Harvard University alleging that the institution had failed to adequately address antisemitism on campus, and seeking to "recover billions of taxpayer subsidies" that had flowed to the university through research grants, student financial aid, and tax-exempt status. The suit was the second major federal legal action against Harvard in 2026, following the administration's earlier freeze of $2.6 billion in research funding.
+The Justice Department's Civil Rights Division sued Harvard in the U.S. District Court for the District of Massachusetts. The case number is 1:26-cv-11352, and the complaint carries the filing stamp Filed 03/20/26. The signature block lists Assistant Attorney General Harmeet K. Dhillon.
 
-Harvard issued a forceful response, calling the lawsuit "yet another pretextual and retaliatory action for refusing to turn over control of Harvard to the federal government." The university's statement drew a direct line between the lawsuit and the administration's broader campaign to bring elite academic institutions to heel, arguing that the antisemitism allegations were being weaponized as leverage in a fight over institutional autonomy that had nothing to do with protecting Jewish students.
+The complaint says the United States "brings this action to compel Harvard to comply with Title VI, and to recover billions of dollars of taxpayer subsidies awarded to a discriminatory institution." The complaint pleads Harvard’s intentional discriminatory conduct or its deliberate indifference toward Jewish and Israeli students. Its footnote says "this lawsuit does not involve racial preferences in admissions."
 
-The scale of the financial threat was extraordinary. By framing the suit as a recovery action for "billions" in taxpayer subsidies, the DOJ was effectively seeking to treat decades of legitimate federal research funding and student aid as reclaimable penalties. Legal scholars noted that the theory had no established precedent and, if successful, would give the federal government an open-ended mechanism to financially destroy any university that resisted administration demands — regardless of the stated legal basis.
-
-The lawsuit fit within a broader pattern of the administration using federal funding and legal action to pressure institutions that had resisted its policy agenda. Harvard had become the highest-profile target, but the implications extended to every research university in the country. University presidents, academic freedom organizations, and the American Association of University Professors warned that the suit represented an existential threat to institutional independence, with one legal analyst describing it as "the most aggressive assertion of federal control over a private university in American history."
+The complaint pleads that HHS gave Harvard written notice of its finding on June 30, 2025. Its prayer for relief asks the court to "Rescind and award the United States restitution of all grant payments made to Harvard during the time of Harvard’s noncompliance with Title VI."
