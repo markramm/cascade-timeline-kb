@@ -32,7 +32,7 @@ claims:
   type: figure
   value: 1,000
   qualifier: increasing
-  span: DHS announced it was partnering with Indiana to "expand ICE detention space" at Miami Correctional Facility in Bunker Hill, Indiana, including increasing space by 1,000 beds.
+  span: In a news release issued last year, the Department of Homeland Security announced that it was partnering with Indiana to “expand ICE detention space” at Miami Correctional Facility in Bunker Hill, Indiana, including increasing space by 1,000 beds.
   url: https://chicago.suntimes.com/2026/10/29/civil-rights-aclu-lawsuit-indiana-immigration-detention-center
   read: fetched
   source_kind: secondary
@@ -191,6 +191,159 @@ claims:
   id: u15
   outcome: verified
   checked: '2026-11-15'
+- type: date
+  value: 11/19/26
+  span: USDC IN/ND case 3:26-cv-01582-DRL-SJF document 50 filed 11/19/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.50.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: PLAINTIFFS’ MOTION FOR PRELIMINARY INJUNCTION ADDRESSING INADEQUATE MEDICAL AND MENTAL HEALTH CARE
+  span: PLAINTIFFS’ MOTION FOR PRELIMINARY INJUNCTION ADDRESSING INADEQUATE MEDICAL AND MENTAL HEALTH CARE
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.50.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: the dangerous and unconstitutional medical conditions at Miami Correctional Facility
+  span: seeking immediate relief to address the dangerous and unconstitutional medical conditions at Miami Correctional Facility
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.50.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: 11/25/26
+  span: USDC IN/ND case 3:26-cv-01582-DRL-SJF document 71 filed 11/25/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: Timothy M. Hamilton
+  span: by counsel, Deputy Attorney General Timothy M. Hamilton
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u20
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: December 23, 2026
+  span: their answer or other response to Plaintiff’s complaint is now due on December 23, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: December 11, 2026
+  span: SO ORDERED. s/ Damon R. Leichty Judge, United States District Court December 11, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: Damon R. Leichty
+  span: s/ Damon R. Leichty Judge, United States District Court
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u23
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: access to and adequacy of medical care
+  span: questions related to the access to and adequacy of medical care at the Miami Correctional Facility
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u24
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: denies in part the first motion as premature
+  span: the court now denies in part the first motion as premature
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u25
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: December 15, 2026
+  span: the court will order the noncitizen detainees to file another preliminary injunction motion by December 15, 2026, and to be clear the last
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u26
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: December 31, 2026
+  span: By December 31, 2026, the parties must complete any discovery as it pertains to the first preliminary injunction motion and the class certification motion.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u27
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: January 11, 2027
+  span: By January 11, 2027, the federal and state defendants must file their respective response briefs
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u28
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: January 18, 2027
+  span: By January 18, 2027, the plaintiffs must file their consolidated reply brief
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u29
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: February 8, 2027
+  span: By February 8, 2027, the federal and state defendants must file their response to the second preliminary injunction
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u30
+  outcome: verified
+  checked: '2026-12-15'
+- type: date
+  value: February 15, 2027
+  span: By February 15, 2027, the plaintiffs must file their reply, not to exceed 20 pages.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u31
+  outcome: verified
+  checked: '2026-12-15'
+- type: figure
+  value: '37'
+  span: to weigh the credibility of the 37 detainees or other individuals whose declarations were offered to support the first preliminary injunction motion
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u32
+  outcome: verified
+  checked: '2026-12-15'
 tags:
   - detention
   - litigation
@@ -211,6 +364,21 @@ sources:
     url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.1.0.pdf
     publisher: U.S. District Court, N.D. Indiana (RECAP)
     date: '2026-10-29'
+    tier: 1
+  - title: Motion for Preliminary Injunction Addressing Inadequate Medical and Mental Health Care (Dkt. 50)
+    url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.50.0.pdf
+    publisher: U.S. District Court, N.D. Indiana (RECAP)
+    date: '2026-11-19'
+    tier: 1
+  - title: Notice of Automatic Initial Extension of Time (Dkt. 71)
+    url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.71.0.pdf
+    publisher: U.S. District Court, N.D. Indiana (RECAP)
+    date: '2026-11-25'
+    tier: 1
+  - title: Order revising discovery and briefing schedule (Dkt. 95)
+    url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
+    publisher: U.S. District Court, N.D. Indiana (RECAP)
+    date: '2026-12-11'
     tier: 1
 updates:
 - date: '2026-10-29'
@@ -236,6 +404,47 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-detention-litigation
+- date: '2026-11-19'
+  date_kind: filing date
+  heading: Detainees move for a preliminary injunction on medical and mental health care
+  claims:
+  - u16
+  - u17
+  - u18
+  event_date_claim: u16
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-detention-litigation
+- date: '2026-11-25'
+  date_kind: filing date
+  heading: Indiana Deputy Attorney General appears for the state defendants
+  claims:
+  - u19
+  - u20
+  - u21
+  event_date_claim: u19
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-detention-litigation
+- date: '2026-12-11'
+  date_kind: order date
+  heading: Judge splits the injunction fight and sets the schedule
+  claims:
+  - u22
+  - u23
+  - u24
+  - u25
+  - u26
+  - u27
+  - u28
+  - u29
+  - u30
+  - u31
+  - u32
+  event_date_claim: u22
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-detention-litigation
 ---
 
 Civil rights attorneys from Illinois and Indiana filed a federal lawsuit Thursday over conditions at Miami Correctional Facility in Bunker Hill, Indiana, which DHS is expanding for ICE use by 1,000 beds in partnership with the state. Since 2025, at least two immigrants have died in custody there, the Sun-Times reported. ACLU of Illinois staff attorney Kathleen Hickey said: "People are suffering, people have died, and more people will suffer and die if those continue." DHS denied the allegations.
@@ -247,3 +456,17 @@ Part of the pattern at [[2026-06-24--aclu-17-ice-custody-deaths-warehouse-expans
 The case is Vasenin v. U.S. Department of Homeland Security, No. 3:26-cv-01582, in the U.S. District Court for the Northern District of Indiana, South Bend Division. The class action complaint was filed 10/29/26. The defendants, all sued in their official capacities, are DHS Secretary Markwayne Mullin, ICE Acting Director David J. Venturella, Marcos Charles, Frank Padula, ICE, DHS, the interim warden of Miami Correctional, Indiana Department of Correction Commissioner Lloyd Arnold and Dr. Adrienne Bedford.
 
 The proposed class is "All civil immigration detainees who are currently detained, or who will be detained, at Miami Correctional Facility." The complaint pleads claims: Fifth Amendment conditions of confinement and inadequate medical and mental health care against the federal defendants, and Fourteenth Amendment conditions of confinement and inadequate medical care, under 42 U.S.C. § 1983, against the state defendants. Plaintiffs say they plan to seek "emergency discovery."
+
+## Update (2026-11-19, filing date): Detainees move for a preliminary injunction on medical and mental health care
+
+On 11/19/26 the detainees moved for a preliminary injunction. Their motion is titled "PLAINTIFFS’ MOTION FOR PRELIMINARY INJUNCTION ADDRESSING INADEQUATE MEDICAL AND MENTAL HEALTH CARE." It asks the court to remedy "the dangerous and unconstitutional medical conditions at Miami Correctional Facility."
+
+## Update (2026-11-25, filing date): Indiana Deputy Attorney General appears for the state defendants
+
+On 11/25/26 Indiana Deputy Attorney General Timothy M. Hamilton filed a notice for the state defendants, Commissioner Lloyd Arnold, the interim warden and Dr. Adrienne Bedford of the Indiana Department of Correction. The notice says their answer or other response to the complaint is now due on December 23, 2026.
+
+## Update (2026-12-11, order date): Judge splits the injunction fight and sets the schedule
+
+Judge Damon R. Leichty ordered on December 11, 2026 that the first preliminary injunction motion be decided only on "access to and adequacy of medical care" at Miami Correctional. He denied it in part as premature as to solitary confinement. He ordered the detainees to file a second preliminary injunction motion on solitary confinement by December 15, 2026, and said it would be the last such motion.
+
+Discovery on the first motion and on class certification must be complete by December 31, 2026. The federal and state defendants' responses are due January 11, 2027, and the detainees' reply January 18, 2027. For the second motion, the defendants' response is due February 8, 2027 and the reply February 15, 2027. The order notes that 37 detainees or others gave declarations for the first motion.
