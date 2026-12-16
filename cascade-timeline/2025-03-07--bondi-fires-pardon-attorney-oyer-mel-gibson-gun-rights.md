@@ -38,6 +38,21 @@ sources:
   publisher: Associated Press via WSLS
   date: '2026-09-03'
   tier: 2
+- title: Oyer v. Blanche, 1:26-cv-03092 (D.D.C.), ECF 1, complaint
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.296198/gov.uscourts.dcd.296198.1.0.pdf
+  publisher: D.D.C. (RECAP copy)
+  date: '2026-09-03'
+  tier: 1
+- title: Oyer v. Blanche, ECF 17, memorandum order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.296198/gov.uscourts.dcd.296198.17.0.pdf
+  publisher: D.D.C. (RECAP copy)
+  date: '2026-11-18'
+  tier: 1
+- title: Oyer v. Blanche docket
+  url: https://www.courtlistener.com/docket/74744771/oyer-v-blanche/
+  publisher: CourtListener
+  date: '2026-12-08'
+  tier: 1
 claims:
 - id: c1
   type: date
@@ -183,7 +198,98 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-15'
+- id: u1
+  type: date
+  value: November 18, 2026
+  span: 'ORDERED that the [12] Motion to Intervene is DENIED. SO ORDERED. 2026.11.18 16:58:11 -05''00'' Dated: November 18, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.296198/gov.uscourts.dcd.296198.17.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u2
+  type: quote
+  value: then-Deputy Attorney General Todd Blanche
+  span: Elizabeth Oyer was recently removed as Pardon Attorney by then-Deputy Attorney General Todd Blanche.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.296198/gov.uscourts.dcd.296198.17.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u3
+  type: attribution
+  value: TREVOR N. McFADDEN
+  span: 'Dated: November 18, 2026 TREVOR N. McFADDEN United States District Judge'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.296198/gov.uscourts.dcd.296198.17.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u4
+  type: date
+  value: September 3, 2026
+  span: '*Of Counsel Dated: September 3, 2026 Attorneys for Plaintiff'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.296198/gov.uscourts.dcd.296198.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u5
+  type: figure
+  value: 1:26-cv-03092
+  span: Case 1:26-cv-03092 Document 1 Filed 09/03/26 Page 1 of 15
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.296198/gov.uscourts.dcd.296198.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u6
+  type: date
+  value: November 3, 2026
+  span: 15 Nov 3, 2026 MOTION to Dismiss by TODD W. BLANCHE, U.S. DEPARTMENT OF JUSTICE.
+  url: https://www.courtlistener.com/docket/74744771/oyer-v-blanche/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u7
+  type: date
+  value: December 17, 2026
+  qualifier: reply is due
+  span: Defendants' reply is due December 17, 2026.
+  url: https://www.courtlistener.com/docket/74744771/oyer-v-blanche/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
+- id: u8
+  type: date
+  value: November 11
+  qualifier: MINUTE ORDER
+  span: 'Nov 11, 2026 MINUTE ORDER: Plaintiff''s Motion for Extension of Time is GRANTED.'
+  url: https://www.courtlistener.com/docket/74744771/oyer-v-blanche/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-15'
 verification: source-verified
+updates:
+- date: '2026-11-18'
+  date_kind: order date
+  heading: 'Oyer v. Blanche: the court''s own order says Blanche removed her; motion to dismiss pending'
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: doj-fbi-firing-suits
 ---
 According to the letter that former Pardon Attorney Elizabeth Oyer sent the Senate Judiciary Committee, Deputy Attorney General Todd Blanche fired her on March 7, 2025. She wrote that she was handed a three-sentence memo signed by Blanche. ABC News reported at the time that Oyer posted a termination letter from Blanche on LinkedIn, and that it gave no justification.
 
@@ -196,3 +302,9 @@ Oyer wrote that Blanche directed armed Special Deputy U.S. Marshals to her home 
 AP reported on September 3, 2026 that Blanche, by then Attorney General, said at his Senate confirmation hearing: "I had known nothing about Mel Gibson or that letter when I fired her. Nothing." AP also reported that Blanche said Oyer was fired "for a number of reasons," and that he pointed to her recommendations on death-row commutations. Oyer told senators, AP reported, that this explanation "materialized out of thin air and has never been stated before."
 
 Oyer wrote that she is still in litigation with the Department over the firing.
+
+## Update (2026-11-18, order date): Oyer v. Blanche: the court's own order says Blanche removed her; motion to dismiss pending
+
+Elizabeth Oyer sued Todd Blanche and the Justice Department in the U.S. District Court for the District of Columbia (No. 1:26-cv-03092) on September 3, 2026. In a November 18, 2026 memorandum order on a different motion, Judge Trevor N. McFadden wrote that Oyer was removed as Pardon Attorney by "then-Deputy Attorney General Todd Blanche."
+
+Defendants moved to dismiss on November 3, 2026. A November 11 minute order sets defendants' reply for December 17, 2026; no ruling on the motion appears on the docket as read.
