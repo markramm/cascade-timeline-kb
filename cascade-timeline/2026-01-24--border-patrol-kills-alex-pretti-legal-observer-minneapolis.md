@@ -63,6 +63,11 @@ sources:
   outlet: The Intercept
   date: '2026-01-24'
   tier: 2
+- title: CNN Newsroom rush transcript, Jan. 24, 2026, 2-3 p.m. ET
+  url: https://transcripts.cnn.com/show/cnr/date/2026-01-24/segment/03
+  publisher: CNN
+  date: '2026-01-24'
+  tier: 2
 capture_lanes:
 - Democratic Erosion
 coverage:
@@ -475,8 +480,60 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-14'
+- type: date
+  value: January 24, 2026
+  span: Aired January 24, 2026 - 14:00 ET
+  url: https://transcripts.cnn.com/show/cnr/date/2026-01-24/segment/03
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: The agents attempted to disarm the individual, but he violently resisted.
+  qualifier: violently resisted
+  span: The agents attempted to disarm the individual, but he violently resisted.
+  url: https://transcripts.cnn.com/show/cnr/date/2026-01-24/segment/03
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-15'
+- type: quote
+  value: This looks like a situation where an individual wanted to do maximum damage and massacre law enforcement.
+  qualifier: massacre law enforcement
+  span: This looks like a situation where an individual wanted to do maximum damage and massacre law enforcement.
+  url: https://transcripts.cnn.com/show/cnr/date/2026-01-24/segment/03
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-15'
+- type: attribution
+  value: THIS IS A RUSH TRANSCRIPT. THIS COPY MAY NOT BE IN ITS FINAL FORM AND MAY BE UPDATED.
+  qualifier: RUSH TRANSCRIPT
+  span: THIS IS A RUSH TRANSCRIPT. THIS COPY MAY NOT BE IN ITS FINAL FORM AND MAY BE UPDATED.
+  url: https://transcripts.cnn.com/show/cnr/date/2026-01-24/segment/03
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-15'
 event_date_claim: c1
 source_published_date: '2026-01-25'
+updates:
+- date: '2026-01-24'
+  date_kind: press conference date
+  heading: Bovino's statement at the Jan. 24 press conference
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 Alex Pretti, a 37-year-old intensive care nurse at the Minneapolis VA hospital and a U.S. citizen, was shot and killed by Border Patrol agents on Saturday morning near 26th Street and Nicollet Avenue in Minneapolis. It was the second fatal shooting in Minneapolis by immigration agents that month, after the shooting of Renee Good.
@@ -485,10 +542,14 @@ His family said: "Alex was a kindhearted soul who cared deeply for his family an
 
 NPR reported that multiple bystander videos and witness testimony contradict the federal account. In the videos Pretti can be seen holding only a phone before at least six officers tackle him, pin him face down and shoot him in the back, firing what sounds like 10 shots. One eyewitness wrote in a court document that "It didn't look like he was trying to resist, just trying to help" a woman up. NPR also reported that it had verified no evidence that Pretti brandished his handgun at any time, and that one video appears to show an officer take away his gun just before another shoots him.
 
-The official account, attributed. At 11:31 a.m. Central on Saturday, DHS posted on X that "The officers attempted to disarm the suspect but the armed suspect violently resisted," as FactCheck.org quotes the post. In a press conference that day, Gregory Bovino, the commander at large for Border Patrol, said, "This looks like a situation where an individual wanted to do maximum damage and massacre law enforcement." Trump administration officials called Pretti a "domestic terrorist." Deputy Attorney General Todd Blanche, on NBC's Meet the Press, called it an "incredibly split-second decision" and said Pretti was "interrupting an ICE operation." At a press conference on Sunday, asked whether he had already concluded the shooting was justified, Bovino said: "I have not concluded anything, I have not given you a conclusion." CBS News described that as a walk-back of his Saturday claims.
+The official account, attributed. At 11:31 a.m. Central on Saturday, DHS posted on X that "The officers attempted to disarm the suspect but the armed suspect violently resisted," as FactCheck.org quotes the post. In a press conference that day, Gregory Bovino, the commander at large for Border Patrol, said, "The agents attempted to disarm the individual, but he violently resisted," and, "This looks like a situation where an individual wanted to do maximum damage and massacre law enforcement." Trump administration officials called Pretti a "domestic terrorist." Deputy Attorney General Todd Blanche, on NBC's Meet the Press, called it an "incredibly split-second decision" and said Pretti was "interrupting an ICE operation." At a press conference on Sunday, asked whether he had already concluded the shooting was justified, Bovino said: "I have not concluded anything, I have not given you a conclusion." CBS News described that as a walk-back of his Saturday claims.
 
 Governor Tim Walz called the federal narrative "nonsense" and "lies," said the federal government cannot be trusted with the investigation, and said "there will be justice to Minnesotans"; Minnesota is creating a log of evidence for possible future prosecution of immigration agents. Mayor Jacob Frey called the federal surge "an invasion" and told residents: "Stand up for America. Recognize that your children will ask you what side you were on." In a court filing the Minnesota Bureau of Criminal Apprehension wrote of the federal handling of the scene: "From a law enforcement perspective, this is astonishing." A federal judge ordered the U.S. Department of Homeland Security to preserve evidence.
 
 Pretti was a member of AFGE Local 3669. Its parent union's president, Everett Kelley, said: "Our union is heartbroken. An AFGE member is dead. And a family’s life has been forever changed." Kieran Knutson, a Minneapolis CWA local president, wrote "Never Forget, Never Forgive" on Facebook from the streets near the site, and Payday Report reported that on Saturday night many online were calling for an expanded strike.
 
 Pretti, who, eyewitnesses told The Intercept, was acting as a civilian observer, did not appear to be a target of immigration enforcement.
+
+## Update (2026-01-24, press conference date): Bovino's statement at the Jan. 24 press conference
+
+The "violently resisted" wording was not only DHS's. In his own statement at the Jan. 24 press conference, as CNN's rush transcript has it, Gregory Bovino said: "The agents attempted to disarm the individual, but he violently resisted." In the same statement he said: "This looks like a situation where an individual wanted to do maximum damage and massacre law enforcement." CNN's transcript is marked as a rush transcript that may be updated.
