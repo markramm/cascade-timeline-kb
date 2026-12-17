@@ -281,7 +281,7 @@ actors:
 lane: election-capture
 related_events:
 - 2026-09-16--doj-sends-five-grand-jury-subpoenas-san-diego-county-registrar-voter-records
-- 2026-06-23--doj-voter-roll-maryland-dismissed-0-9-trump-appointee
+- 2026-06-18--doj-voter-roll-suit-maryland-dismissed-with-prejudice
 - 2026-09-30--doj-election-misconduct-cases-reach-90-blanche-no-pattern-save-database
 - 2025-09-09--doj-demands-voter-data-centralized-database
 coverage:

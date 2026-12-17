@@ -32,4 +32,4 @@ On **June 24, 2026**, a federal appeals court blocked the Department of Justice'
 
 This is the **litigation** arm of the same electorate-control architecture being pursued administratively through SAVE (voter-roll purges) and USPS (mail-ballot gating). Where the courts have reached the merits — Michigan here, the SAVE database two days earlier (Sooknanan, 2026-06-22) — the data-seizure mechanisms have lost; the mechanisms that route *around* the courts (the USPS ripeness sequence) are the ones still advancing.
 
-Related events: [[2026-06-23--doj-voter-roll-suit-maryland-dismissed-0-9-record]], [[2026-01-16--doj-voter-data-seizure-lawsuits-expand-24-states-dc]], [[2025-09-25--doj-sues-six-states-seize-voter-data-ssn-drivers-license]], [[2026-06-22--sooknanan-blocks-save-voter-purge-database-unlawful]].
+Related events: [[2026-06-18--doj-voter-roll-suit-maryland-dismissed-with-prejudice]], [[2026-01-16--doj-voter-data-seizure-lawsuits-expand-24-states-dc]], [[2025-09-25--doj-sues-six-states-seize-voter-data-ssn-drivers-license]], [[2026-06-22--sooknanan-blocks-save-voter-purge-database-unlawful]].

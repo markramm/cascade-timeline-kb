@@ -5,7 +5,7 @@ date: '2026-06-18'
 date_kind: order and memorandum opinion signed; docketed June 22, 2026
 title: Federal Judge Dismisses DOJ Voter-Roll Suit Against Maryland With Prejudice; DOJ Appeals to the Fourth Circuit
 importance: 8
-status: confirmed
+status: reported
 actors:
 - Harmeet Dhillon
 - Stephanie Gallagher (U.S. District Judge, D. Md.)
@@ -56,6 +56,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.92.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
 - id: c2
   type: quote
   value: The United States’s Complaint, ECF 1, is DISMISSED WITH PREJUDICE
@@ -64,6 +66,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.92.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
 - id: c3
   type: quote
   value: The United States’s Motion to Compel Production of Documents, ECF 2, is DENIED
@@ -72,6 +76,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.92.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
 - id: c4
   type: quote
   value: The SVRL is not such a record or paper.
@@ -80,6 +86,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.91.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
 - id: c5
   type: quote
   value: one of thirty similar lawsuits
@@ -88,6 +96,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.91.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
 - id: c6
   type: figure
   value: eight of these lawsuits
@@ -96,6 +106,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.91.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
 - id: c7
   type: quote
   value: No court has ruled in favor of the United States to date.
@@ -104,6 +116,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.91.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
 - id: c8
   type: date
   value: 06/22/2026
@@ -112,14 +126,18 @@ claims:
   url: https://www.courtlistener.com/docket/71980724/united-states-v-demarinis/
   read: fetched
   source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-17'
 - id: c9
   type: date
-  value: July 6th, 2026
-  qualifier: Respectfully Submitted
-  span: Respectfully Submitted, July 6th, 2026
+  value: July 6, 2026
+  qualifier: certified served
+  span: I hereby certify that on July 6, 2026, a true and correct copy of the foregoing document was served via the Court’s ECF system to all counsels of record.
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.94.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
 - id: c10
   type: quote
   value: appeals to the United States Court of Appeals for the Fourth Circuit
@@ -128,6 +146,28 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.94.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c11
+  type: quote
+  value: a single claim for violation of the CRA
+  qualifier: single claim
+  span: Several months later, the United States commenced this action, bringing a single claim for violation of the CRA.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.91.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c12
+  type: quote
+  value: this Court need address only one
+  qualifier: only one argument
+  span: Defendants make several arguments supporting dismissal of the United States’s claim, but this Court need address only one
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.595538/gov.uscourts.mdd.595538.91.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
 notes: 'Revision, 2026-12-15 (investigation-conductor tick1216g): rebuilt on the court documents and renamed from the id in previous_ids. The earlier entry was dated June 23, 2026, the day of press reports; the order and opinion are dated June 18 and were docketed June 22. Its headline "0-9" and "five Trump-appointed judges" were not carried over: the opinion counts eight earlier dismissals, and nothing read here gives the appointing presidents. It also said Rhode Island went to the Third Circuit and that the Maryland appeal was not announced; the notice of appeal was filed July 6, 2026.'
 verification: captured
 ---
@@ -136,9 +176,9 @@ U.S. District Judge Stephanie Gallagher (D. Md.) signed an order on June 18, 202
 
 The same order denied the department's motion to compel. It states: "The United States’s Motion to Compel Production of Documents, ECF 2, is DENIED."
 
-The court docket shows the memorandum opinion and the order entered on 06/22/2026, four days after they were signed.
+The court docket shows the memorandum opinion entered on 06/22/2026. The docket lists it as signed on 6/18/2026.
 
-The opinion rests on the Civil Rights Act of 1960 claim, the only claim the department brought. The court wrote that it needed to address only one of the defendants' arguments. It held: "The SVRL is not such a record or paper."
+The opinion says the United States brought "a single claim for violation of the CRA." The court wrote that it "need address only one" of the defendants' arguments. It held: "The SVRL is not such a record or paper."
 
 The opinion describes the suit as "one of thirty similar lawsuits" the department has brought. It says courts had dismissed eight of these lawsuits before this one. It adds: "No court has ruled in favor of the United States to date."
 
