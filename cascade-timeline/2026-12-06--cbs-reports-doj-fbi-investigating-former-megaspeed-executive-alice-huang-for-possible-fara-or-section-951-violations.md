@@ -89,13 +89,77 @@ claims:
   url: https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/
   read: fetched
   source_kind: secondary
+- type: date
+  value: December 17, 2026
+  span: Dec. 17, 2026, 12:22 PM EST / Updated Dec. 17, 2026, 12:27 PM EST
+  url: https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: to be eventually — and I think very soon — indicted
+  span: “Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually — and I think very soon — indicted,” Lutnick told the Senate Banking Committee in televised testimony
+  url: https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: I don’t have anything to say on that
+  span: “I don’t have anything to say on that,” Blanche said.
+  url: https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: there’s ongoing investigations
+  span: “I mean, there’s ongoing investigations,” Blanche added.
+  url: https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: no indication of any forthcoming indictment
+  span: Meanwhile, court dockets reviewed by NBC News on Thursday showed no indication of any forthcoming indictment.
+  url: https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-17'
 sources:
 - title: DOJ investigating Alice Huang for potential foreign agent violations, sources say
   url: https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/
   publisher: CBS News
   date: '2026-12-06'
   tier: 2
+- title: Lutnick says Alice Huang indictment coming 'very soon' but charges do not appear imminent
+  url: https://www.nbcnews.com/business/corporations/lutnick-says-alice-huang-indictment-coming-soon-charges-not-appear-imm-rcna615186
+  publisher: NBC News
+  date: '2026-12-17'
+  tier: 2
 verification: source-verified
+updates:
+- date: '2026-12-17'
+  date_kind: testimony date
+  heading: Lutnick tells Senate Banking he expects Alice Huang to be indicted; Blanche declines to confirm
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 CBS News reported on Dec. 6, 2026 that Alice Huang, the former Megaspeed executive, "is being investigated by the Department of Justice for possible crimes related to acting as an agent of a foreign government, according to sources familiar with the matter." According to CBS's sources, the FBI investigation is examining whether she violated the Foreign Agents Registration Act (FARA) or 18 U.S.C. 951, and it is separate from a preexisting federal probe into possible violations of U.S. export control laws.
@@ -103,3 +167,7 @@ CBS News reported on Dec. 6, 2026 that Alice Huang, the former Megaspeed executi
 CBS reported that she "has not been charged with any crime," that the "nature and scope of the investigation could not be determined immediately," and that the Justice Department did not respond to CBS News' request for comment. China's Foreign Ministry had called the allegations "baseless." Sen. Mark Warner told CBS's Face the Nation there are "ongoing FBI investigations" involving her.
 
 Related: [[2026-12-05--cia-director-ratcliffe-says-cia-identified-national-security-concerns-on-nvidia-china-briefed-gang-of-eight-referred-to-domestic-authorities]], [[2026-11-25--reuters-doj-did-not-formally-investigate-huang-before-reinstatement]], [[2026-11-23--commerce-adds-megaspeed-and-six-affiliates-to-entity-list-effective-nov-23]]
+
+## Update (2026-12-17, testimony date): Lutnick tells Senate Banking he expects Alice Huang to be indicted; Blanche declines to confirm
+
+Commerce Secretary Howard Lutnick told the Senate Banking Committee on December 17, 2026 that, based on what he knew, he expected Alice Huang "to be eventually — and I think very soon — indicted." Attorney General Todd Blanche told reporters the same day, "I don’t have anything to say on that," adding, "there’s ongoing investigations." NBC News reported that court dockets it reviewed showed no indication of any forthcoming indictment.

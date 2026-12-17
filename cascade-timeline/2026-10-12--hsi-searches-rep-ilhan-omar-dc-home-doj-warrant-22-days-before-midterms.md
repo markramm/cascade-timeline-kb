@@ -174,6 +174,69 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-10-13'
+- type: date
+  value: 12/15/26
+  span: Case 1:26-cv-04389 Document 1 Filed 12/15/26 Page 1 of 5
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299802/gov.uscourts.dcd.299802.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-17'
+- type: attribution
+  value: 1:26-cv-04389
+  span: Case 1:26-cv-04389 Document 1 Filed 12/15/26 Page 1 of 5
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299802/gov.uscourts.dcd.299802.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-17'
+- type: attribution
+  value: Freedom of Information Act
+  span: brings this action against Defendant U.S. Department of Homeland Security to compel compliance with the Freedom of Information Act
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299802/gov.uscourts.dcd.299802.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: October 21, 2026
+  span: 'On October 21, 2026, Plaintiff submitted a FOIA request to ICE, a component of Defendant, seeking access to the following public records:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299802/gov.uscourts.dcd.299802.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: including HSI special agents
+  span: All body-worn camera (“BWC”) recordings, including video and audio, captured by any employee of U.S. Immigration and Customs Enforcement (“ICE”), including HSI special agents
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299802/gov.uscourts.dcd.299802.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: whether BWCs were worn and activated by ICE personnel during the October 12, 2026 operation
+  span: Records sufficient to show whether BWCs were worn and activated by ICE personnel during the October 12, 2026 operation
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299802/gov.uscourts.dcd.299802.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: 10-day extension
+  span: ICE also advised Plaintiff it had invoked FOIA’s 10-day extension of time provision for “unusual circumstances.” Plaintiff has received no further communication from Defendant regarding the request.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299802/gov.uscourts.dcd.299802.1.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-17'
 tags:
 - electoral-manipulation
 - election-2026
@@ -216,6 +279,27 @@ sources:
   publisher: U.S. Department of Justice
   date: '2026-10-13'
   tier: 1
+- title: Complaint, Judicial Watch, Inc. v. U.S. Department of Homeland Security, 1:26-cv-04389 (D.D.C.) (CourtListener RECAP)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299802/gov.uscourts.dcd.299802.1.0.pdf
+  publisher: U.S. District Court for the District of Columbia
+  date: '2026-12-15'
+  tier: 1
+updates:
+- date: '2026-12-15'
+  date_kind: filing date
+  heading: Judicial Watch sues DHS for body-camera footage of the Omar search
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-election-program
 ---
 
 Homeland Security Investigations agents searched the Washington, D.C.-area residence of Democratic Rep. Ilhan Omar early Monday morning. A Department of Justice spokesperson said HSI "executed a judicially authorized search warrant secured by the Department of Justice" as part of an ongoing federal criminal investigation. Border czar Tom Homan said, as ABC News reports: "I can confirm that a search warrant was executed this morning, signed by a judge. Department of Justice is leading the investigation along with Department of Homeland Security." He added: "I won't get into the specifics of the criminal investigation." Omar wrote "I will not be silenced"; her spokesperson Jackie Rogers called the search an "outrageous abuse of power and an unprecedented escalation in the weaponization of federal law enforcement to target political enemies." Omar has denied wrongdoing and, ABC reports, has not been charged with a crime.
@@ -225,3 +309,7 @@ What the investigation concerns rests on unnamed sources, and stays attributed. 
 Timing: ABC reports the midterm elections are 22 days away, with early voting starting in Minnesota later this week. The "60 days" figure comes from the outlets, not from a Justice Department text we have read: ABC writes that "the Justice Department's practice has been to advise prosecutors not to take any overt investigative steps against members of Congress or candidates within 60 days of an election," and NPR writes that the department "has had an internal rule that it shouldn't publicly probe election officials or candidates within 60 days of Election Day," adding that the rule "is not legally binding." The Justice Manual page on protecting government integrity states: "Federal prosecutors and agents may never select the timing of any action, including investigative steps, criminal charges, or statements, for the purpose of affecting any election, or for the purpose of giving an advantage or disadvantage to any candidate or political party."
 
 This entry records the search and what officials and outlets say about it; it makes no finding about purpose. See also the HSI election-work entries [[2026-09-01--dhs-hsi-voter-fraud-surge-nine-states-midterms]] and [[2026-10-01--ice-acting-director-lyons-tells-colorado-no-reason-for-ice-at-polling-places-hsi-investigates-voter-fraud]].
+
+## Update (2026-12-15, filing date): Judicial Watch sues DHS for body-camera footage of the Omar search
+
+Judicial Watch filed a Freedom of Information Act suit against the Department of Homeland Security in the District of Columbia (No. 1:26-cv-04389). Its request, submitted October 21, 2026, seeks all body-worn camera recordings made by ICE personnel, "including HSI special agents," during the search, and records showing "whether BWCs were worn and activated by ICE personnel during the October 12, 2026 operation." The complaint says ICE invoked FOIA's 10-day extension and sent nothing further.

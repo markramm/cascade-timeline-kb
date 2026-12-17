@@ -357,6 +357,51 @@ claims:
   id: u20
   outcome: verified
   checked: '2026-12-14'
+- type: date
+  value: 12/16/26
+  span: Case 1:26-cv-04054-JEB Document 29 Filed 12/16/26 Page 1 of 28
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.29.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2026-12-17'
+- type: attribution
+  value: temporary restraining order and provisional class certification
+  span: PLAINTIFFS’ REPLY IN SUPPORT OF THEIR APPLICATION FOR A TEMPORARY RESTRAINING ORDER AND PROVISIONAL CLASS CERTIFICATION
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.29.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: received at least thirteen Investigation 18 subpoenas since November 16, at least nine of which were received after this Court set a briefing schedule and hearing
+  span: indicating that Bluesky received at least thirteen Investigation 18 subpoenas since November 16, at least nine of which were received after this Court set a briefing schedule and hearing on Plaintiffs’ Motion for Preliminary Injunction
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.29.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u23
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: after the TRO scheduling hearing that the Court held on December 10, 2026
+  span: Bluesky has informed Plaintiffs’ counsel that it received additional Investigation 18 subpoenas after the TRO scheduling hearing that the Court held on December 10, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.29.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u24
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: at least dozens—and likely at least hundreds—of people who have criticized Immigration and Customs Enforcement (ICE) will lose their anonymity
+  span: then at least dozens—and likely at least hundreds—of people who have criticized Immigration and Customs Enforcement (ICE) will lose their anonymity
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.29.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u25
+  outcome: verified
+  checked: '2026-12-17'
 captured_by: capture-watch
 cluster: enforcement-funnel
 lane: Democratic Erosion
@@ -407,6 +452,11 @@ sources:
   publisher: Talking Points Memo
   date: '2026-12-11'
   tier: 2
+- title: Plaintiffs' reply in support of TRO and provisional class certification, ECF 29, Bluesky Poster 1 v. Pirro, 1:26-cv-04054 (D.D.C.) (CourtListener RECAP)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.29.0.pdf
+  publisher: U.S. District Court for the District of Columbia
+  date: '2026-12-16'
+  tier: 1
 updates:
 - date: '2026-12-09'
   date_kind: filing date
@@ -444,6 +494,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-subpoenas
+- date: '2026-12-16'
+  date_kind: filing date
+  heading: Plaintiffs' TRO reply says Bluesky kept receiving Investigation 18 subpoenas after the suit was filed
+  claims:
+  - u21
+  - u22
+  - u23
+  - u24
+  - u25
+  event_date_claim: u21
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-subpoenas
 ---
 
 Four pseudonymous social media users filed a class action in the U.S. District Court for the District of Columbia on Monday, November 16 (filing date), challenging grand jury subpoenas that the ACLU says belong to an investigation called "Investigation 18," which targets people who anonymously criticize the Trump administration's immigration enforcement online. The ACLU says the subpoenas for the four users went to Bluesky, X (formerly known as Twitter), and Meta, and that the plaintiffs' initial filings point to 35 subpoenas related to Investigation 18. The case was filed under seal. AP reports that Chief Judge James Boasberg ordered it unsealed on Wednesday, and the ACLU said in a November 27, 2026 release that the unsealed filings were placed on the public docket that day.
@@ -467,3 +530,7 @@ The plaintiffs say government counsel later told them Bluesky's deadline had bee
 On December 10, 2026 (order date), Chief Judge James Boasberg held a scheduling conference by Zoom and ordered the government to file its opposition to the preliminary-injunction and TRO motions by December 14, 2026. The docket says plaintiffs may file a reply on their TRO motion by 10:00 a.m. on December 16, 2026. The docket sets an in-person hearing for December 17, 2026, at 3:00 p.m.
 
 Talking Points Memo reports that Bluesky's legal chief said in a declaration that a D.C. grand jury issued 47 subpoenas to Bluesky from July 9 to December 9. TPM reports that, per court filings, a prosecutor in Pirro's office threatened to prosecute Bluesky if it did not comply with the grand jury subpoenas.
+
+## Update (2026-12-16, filing date): Plaintiffs' TRO reply says Bluesky kept receiving Investigation 18 subpoenas after the suit was filed
+
+In their reply in support of their application for a temporary restraining order and provisional class certification, the plaintiffs said Bluesky "received at least thirteen Investigation 18 subpoenas since November 16, at least nine of which were received after this Court set a briefing schedule and hearing," and that more arrived "after the TRO scheduling hearing that the Court held on December 10, 2026." Without relief, the reply argues, "at least dozens—and likely at least hundreds—of people who have criticized Immigration and Customs Enforcement (ICE) will lose their anonymity."
