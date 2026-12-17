@@ -159,6 +159,60 @@ claims:
   url: https://www.startribune.com/pretti-murder-charges/601945185
   read: fetched
   source_kind: secondary
+- type: date
+  value: December 15, 2026
+  span: — Gregory K Bovino (@GregoryKBovino) December 15, 2026
+  url: https://www.huffpost.com/entry/greg-bovino-alex-pretti-jesus-ochoa-murder-charges_n_6b21e79fe4b06df78a834eef
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: This is nothing more than politically motivated retaliation by the same Democrats that continue to release violent criminal illegal aliens from jail who rape and murder innocent Americans. Federal officers acting in the course of their official duties can only be investigated and charged by other Federal agencies
+  span: This is nothing more than politically motivated retaliation by the same Democrats that continue to release violent criminal illegal aliens from jail who rape and murder innocent Americans. Federal officers acting in the course of their official duties can only be investigated and charged by other Federal agencies
+  url: https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: The Border Patrol Agent charged by extremist Minnesota prosecutors is a hero.
+  span: The Border Patrol Agent charged by extremist Minnesota prosecutors is a hero.
+  url: https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: The CBP Commissioner (Rodney Scott) still remains silent on the Minnesota operation, except to surrender it to those communists, but I won’t.
+  span: The CBP Commissioner (Rodney Scott) still remains silent on the Minnesota operation, except to surrender it to those communists, but I won’t.
+  url: https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: Let’s charge Mayor Frey, the Mayor of Minneapolis for inciting this violence AGAINST Border Patrol.
+  span: Let’s charge Mayor Frey, the Mayor of Minneapolis for inciting this violence AGAINST Border Patrol.
+  url: https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: retired from his role in March
+  span: Bovino, who retired from his role in March, posted a statement to social media
+  url: https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-17'
 tags:
 - ice-violence
 - border-patrol
@@ -209,6 +263,16 @@ sources:
   publisher: Axios Twin Cities
   date: '2026-12-15'
   tier: 1
+- title: DHS calls murder charge against Border Patrol agent ‘politically motivated retaliation’; Bovino calls agent ‘a hero’
+  url: https://www.kttc.com/2026/12/16/dhs-calls-murder-charge-against-border-patrol-agent-politically-motivated-retaliation-bovino-calls-agent-hero/
+  publisher: KTTC
+  date: '2026-12-16'
+  tier: 2
+- title: Gregory Bovino Lashes Out At Minnesota Officials After CBP Agent Indicted For Pretti Killing
+  url: https://www.huffpost.com/entry/greg-bovino-alex-pretti-jesus-ochoa-murder-charges_n_6b21e79fe4b06df78a834eef
+  publisher: HuffPost
+  date: '2026-12-16'
+  tier: 2
 coverage:
   - url: https://theramm.transparencycascade.org/p/one-second-after-the-gun-was-gone
     title: "One Second After the Gun Was Gone"
@@ -219,6 +283,21 @@ related_events:
 - 2026-10-13--minnesota-sworn-filings-doj-usao-stopped-evidence-sharing-good-pretti-after-july-13-indefinite-sept-10
 - 2026-05-18--hennepin-county-charges-ice-agent-castro-second-degree-assault-false-report-sosa-celis-shooting
 - 2026-04-16--moriarty-charges-ice-agent-morgan-assault-minnesota
+updates:
+- date: '2026-12-15'
+  date_kind: statement date
+  heading: DHS and former Border Patrol commander Bovino respond to the charge
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa on 12/15/2026 over the killing of Alex Pretti in Minneapolis. The complaint, filed in Hennepin County District Court, charges two counts: "Murder - 2nd Degree - With Intent-Not Premeditated" and "Murder - 2nd Degree - Without Intent - While Committing a Felony" (the underlying felony: "assault in the second degree while using a firearm"). Each carries a stated "Maximum Sentence: 40 YEARS". The Star Tribune reports that "The Hennepin County Attorney's office charged Customs and Border Protection agent Jesus Ochoa"; the complaint is also signed by an "Assistant Attorney General". The complaint describes Ochoa as a Border Patrol agent employed by U.S. Customs and Border Protection, a law enforcement agency within the Department of Homeland Security, and says he has been a Border Patrol agent since 2018. These are charges, not findings; Ochoa has not been convicted. MPR reports: "Prosecutors did not charge other federal agents involved in the fatal shooting."
@@ -230,3 +309,7 @@ Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa on 12/15/202
 **The evidence dispute.** The complaint says "In early July 2026, state investigators received additional evidence, including a set of interviews conducted by federal investigators and recordings from officers' body-worn cameras." The Star Tribune reports prosecutors "allege in a federal lawsuit that they still do not have all of the evidence the federal government collected." So the evidence fight ([[2026-03-24--ellison-moriarty-evans-sue-doj-dhs-evidence-blockade-good-pretti]], [[2026-10-13--minnesota-sworn-filings-doj-usao-stopped-evidence-sharing-good-pretti-after-july-13-indefinite-sept-10]]) was not resolved; it was charged around.
 
 Context: the killing ([[2026-01-24--border-patrol-kills-alex-pretti-legal-observer-minneapolis]]), the FBI's refusal of evidence to the state ([[2026-02-16--fbi-denies-minnesota-bca-evidence-pretti-case]]), and Hennepin County's two earlier prosecutions of federal agents for Operation Metro Surge conduct ([[2026-04-16--moriarty-charges-ice-agent-morgan-assault-minnesota]], [[2026-05-18--hennepin-county-charges-ice-agent-castro-second-degree-assault-false-report-sosa-celis-shooting]]).
+
+## Update (2026-12-15, statement date): DHS and former Border Patrol commander Bovino respond to the charge
+
+The Department of Homeland Security said on social media: “This is nothing more than politically motivated retaliation by the same Democrats that continue to release violent criminal illegal aliens from jail who rape and murder innocent Americans. Federal officers acting in the course of their official duties can only be investigated and charged by other Federal agencies.” Gregory Bovino, who retired from his role in March, posted a statement on December 15 that said: “The Border Patrol Agent charged by extremist Minnesota prosecutors is a hero.” It continued: “The CBP Commissioner (Rodney Scott) still remains silent on the Minnesota operation, except to surrender it to those communists, but I won’t.” and “Let’s charge Mayor Frey, the Mayor of Minneapolis for inciting this violence AGAINST Border Patrol.”
