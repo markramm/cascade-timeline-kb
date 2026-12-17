@@ -28,7 +28,7 @@ sources:
     tier: 1
 ---
 
-On **June 24, 2026**, a federal appeals court blocked the Department of Justice's effort to **seize Michigan's voter information** ahead of the November 2026 midterms — the latest defeat in the DOJ's nationwide campaign to compel states to hand over voter rolls, Social Security numbers, and driver's-license data. The ruling continues a near-uniform losing record for the DOJ's voter-data-seizure suits: the campaign that began with six states (2025-09-25) and expanded to 24-plus (2026-01-16) has been repeatedly rejected by courts, including the Maryland dismissal that put the DOJ at 0-9 (2026-06-23).
+On **June 24, 2026**, a federal appeals court blocked the Department of Justice's effort to **seize Michigan's voter information** ahead of the November 2026 midterms — the latest defeat in the DOJ's nationwide campaign to compel states to hand over voter rolls, Social Security numbers, and driver's-license data. The ruling continues a near-uniform losing record for the DOJ's voter-data-seizure suits: the campaign that began with six states (2025-09-25) and expanded to 24-plus (2026-01-16) has been repeatedly rejected by courts, including the Maryland dismissal of June 18, 2026. Judge Gallagher's opinion lists eight earlier dismissals and says no court had ruled in favor of the United States.
 
 This is the **litigation** arm of the same electorate-control architecture being pursued administratively through SAVE (voter-roll purges) and USPS (mail-ballot gating). Where the courts have reached the merits — Michigan here, the SAVE database two days earlier (Sooknanan, 2026-06-22) — the data-seizure mechanisms have lost; the mechanisms that route *around* the courts (the USPS ripeness sequence) are the ones still advancing.
 

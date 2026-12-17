@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-01-16--doj-voter-data-lawsuits-expand-to-24-states-dc
 date: 2026-01-16
-title: DOJ Voter Data Seizure Lawsuits Expand to 24 States Plus DC, Targeting Sensitive Personal Information
+title: Brennan Center counts DOJ voter-roll suits against 24 jurisdictions and demands on at least 44 states
 importance: 7
 location: Washington, DC
 actors:
@@ -43,6 +43,7 @@ sources:
   outlet: Brennan Center for Justice
   date: '2026-02-15'
   tier: 1
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -74,6 +75,46 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-17'
+- id: c4
+  type: date
+  value: January 16, 2026
+  qualifier: Voting & Elections
+  span: Los Angeles Times/Getty January 16, 2026 Voting & Elections
+  url: https://www.brennancenter.org/our-work/analysis-opinion/trump-administration-has-sued-more-20-states-refusing-turn-over-voter
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c5
+  type: figure
+  value: '44'
+  qualifier: at least
+  span: the Justice Department has demanded full, unredacted voter rolls — which would include driver’s license and partial Social Security numbers — from at least 44 states and the District of Columbia.
+  url: https://www.brennancenter.org/our-work/analysis-opinion/trump-administration-has-sued-more-20-states-refusing-turn-over-voter
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c6
+  type: figure
+  value: '24'
+  qualifier: sued
+  span: Since September, the DOJ has sued 24 of those jurisdictions for refusing to hand over their voters’ sensitive information.
+  url: https://www.brennancenter.org/our-work/analysis-opinion/trump-administration-has-sued-more-20-states-refusing-turn-over-voter
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c7
+  type: quote
+  value: Courts in California and Oregon have already rejected
+  qualifier: rejected
+  span: Courts in California and Oregon have already rejected the DOJ’s claims that it is entitled to the unredacted voter files.
+  url: https://www.brennancenter.org/our-work/analysis-opinion/trump-administration-has-sued-more-20-states-refusing-turn-over-voter
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
 notes: >
   Correction, 2026-12-17 (tick1217b-a): the entry said judges had dismissed the California, Georgia,
   Michigan and Oregon cases by early 2026 and that "Oklahoma settled its case." The Oregon dismissal
@@ -86,13 +127,13 @@ notes: >
   pace of expansion -- from 18 states to 29+ in roughly three months -- demonstrates
   the DOJ's aggressive escalation of the voter data seizure campaign ahead of the 2026
   midterm elections.
-verification: captured
+event_date_claim: c4
 ---
 
-By January 16, 2026, the Brennan Center for Justice reported that the Trump DOJ's voter data seizure campaign had expanded to 24 states plus the District of Columbia, up from 18 states sued as of December 12, 2025. The DOJ had contacted at least 44 states since May 2025 demanding unredacted voter rolls containing driver's license numbers and partial Social Security numbers, and was now suing approximately half the states that refused to comply.
+The Brennan Center for Justice published an analysis dated January 16, 2026. It said the Justice Department had demanded unredacted voter rolls from at least 44 states and the District of Columbia since May 2025. It said the Justice Department had sued 24 of those jurisdictions since September.
 
-The campaign escalated rapidly: from initial demand letters in May 2025, to the first lawsuits in September 2025, to 18 states by December, to 24 plus DC by January. By March 2026, the total would reach 29 states plus DC -- ultimately targeting every jurisdiction except Iowa, Alabama, and South Carolina, and the 12 states that voluntarily complied (Alaska, Arkansas, Indiana, Louisiana, Mississippi, Nebraska, Ohio, Oklahoma, South Dakota, Tennessee, Texas, and Wyoming).
+The Brennan Center wrote that courts in California and Oregon had already rejected the Justice Department's claims. The District of Oregon's order is dated the 5th day of February 2026, after the article.
 
-Federal courts began pushing back in early 2026. The District of Oregon dismissed the Justice Department's suit without leave to amend on the 5th day of February 2026. The Justice Department later sued Oklahoma. Its notice of voluntary dismissal in that case is dated March 24, 2026. The Oklahoma docket records no ruling and no settlement. The Brennan Center and State Democracy Research Initiative at UW-Madison maintained real-time trackers documenting the unprecedented scope of the federal voter data collection effort.
+A notice of voluntary dismissal in the Oklahoma case is dated March 24, 2026 (W.D. Okla., Doc. 24). The Oklahoma docket records no ruling and no settlement.
 
-The expansion from 18 to 24+ states in a single month demonstrated the DOJ's determination to build a comprehensive national voter database before the 2026 midterm elections, despite growing judicial resistance and the absence of congressional authorization for any such database. Combined with the secret MOUs exposed in December 2025 -- which required states to remove voters flagged by federal analysis within 45 days -- the program represented the infrastructure for federally directed voter purges on an unprecedented scale.
+The Brennan Center and the State Democracy Research Initiative at UW-Madison each kept a tracker of the Justice Department's voter-data requests.
