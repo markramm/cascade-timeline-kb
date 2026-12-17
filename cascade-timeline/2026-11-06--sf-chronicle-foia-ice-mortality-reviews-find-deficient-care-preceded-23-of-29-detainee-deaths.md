@@ -117,6 +117,9 @@ tags:
 - mortality-reviews
 summary: The San Francisco Chronicle published 29 ICE mortality reviews it obtained under FOIA covering detainee deaths from January 2025 through January 2026; ICE's own investigators found deficient medical care preceded 23 of them, including at least eight failures to perform CPR correctly or at all.
 verification: source-verified
+coverage:
+  - url: https://theramm.transparencycascade.org/p/ice-posted-25-death-reviews-within
+    title: "ICE Posted 25 Death Reviews. Within Three Days, It Stopped Listing Them."
 related:
 - 2026-09-25--ice-posts-then-pulls-eight-2025-detainee-death-reviews-substandard-care
 - 2026-09-29--julian-curo-churata-dies-richwood-correctional-center-ice-custody-louisiana

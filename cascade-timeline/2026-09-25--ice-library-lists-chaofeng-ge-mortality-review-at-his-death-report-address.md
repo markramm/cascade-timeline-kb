@@ -82,6 +82,9 @@ actors:
 - Immigration and Customs Enforcement
 - Chaofeng Ge
 - Moshannon Valley Processing Center
+coverage:
+  - url: https://theramm.transparencycascade.org/p/ice-posted-25-death-reviews-within
+    title: "ICE Posted 25 Death Reviews. Within Three Days, It Stopped Listing Them."
 sources:
 - title: ICE FOIA Library listing, Internet Archive capture of Sept. 25, 2026
   url: https://web.archive.org/web/20260925192041/https://www.ice.gov/foia/library
