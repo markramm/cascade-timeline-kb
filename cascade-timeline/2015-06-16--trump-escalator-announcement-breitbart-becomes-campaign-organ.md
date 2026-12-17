@@ -17,7 +17,9 @@ tags:
 - mexican-rapists
 sources:
 - title: "Full text: Donald Trump announces a presidential bid"
-  outlet: Washington Post
+  outlet: The Washington Post
+  url: https://www.washingtonpost.com/news/post-politics/wp/2015/06/16/full-text-donald-trump-announces-a-presidential-bid/
+  date: '2015-06-16'
   tier: 1
 - title: "Devil's Bargain"
   outlet: Joshua Green / Penguin Press
