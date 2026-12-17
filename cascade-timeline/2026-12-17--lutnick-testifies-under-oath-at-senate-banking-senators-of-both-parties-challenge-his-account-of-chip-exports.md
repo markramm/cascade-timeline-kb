@@ -1,0 +1,279 @@
+---
+type: timeline_event
+id: 2026-12-17--lutnick-testifies-under-oath-at-senate-banking-senators-of-both-parties-challenge-his-account-of-chip-exports
+date: '2026-12-17'
+date_kind: hearing date
+title: Lutnick testifies under oath at Senate Banking; senators of both parties challenge his account of chip exports
+importance: 8
+status: confirmed
+captured_by: capture-watch
+cluster: ai-industry-policy
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: Thursday, December 17, 2026
+  span: 'Date: Thursday, December 17, 2026 Time: 9:00 AM Location: Hart Senate Office Building 216'
+  url: https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/
+  read: fetched
+  source_kind: primary
+  event_date: true
+  outcome: verified
+  checked: '2026-12-17'
+- id: c2
+  type: quote
+  value: Oversight of U.S. Export Controls
+  span: 'THE COMMITTEE ON BANKING, HOUSING, AND URBAN AFFAIRS will meet in OPEN SESSION, HYBRID FORMAT to conduct a hearing entitled, “Oversight of U.S. Export Controls.” The witness will be: The Honorable Howard Lutnick, Secretary, Department of Commerce.'
+  url: https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c3
+  type: quote
+  value: You're under oath, since assuming public office, have you ever discussed Cantor Fitzgerald business regarding USA Rare Earth or any other matters with your sons?
+  speaker: Sen. Jack Reed
+  span: '"You''re under oath, since assuming public office, have you ever discussed Cantor Fitzgerald business regarding USA Rare Earth or any other matters with your sons?" Reed asked.'
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c4
+  type: quote
+  value: No, and just so you know, no money has gone from the Commerce Department or the U.S. government to USA Rare Earth.
+  speaker: Howard Lutnick
+  span: '"No, and just so you know, no money has gone from the Commerce Department or the U.S. government to USA Rare Earth. No money has actually gone," he said.'
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c5
+  type: quote
+  value: Documents, emails and texts — they all have good memories.
+  speaker: Sen. Tim Scott
+  span: '"Documents, emails and texts — they all have good memories."'
+  url: https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c6
+  type: quote
+  value: This is your opportunity to tell us your side of the story
+  speaker: Sen. Tim Scott
+  span: '"This is your opportunity to tell us your side of the story," Scott said.'
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c7
+  type: attribution
+  value: Lutnick insisted again that it's "technically true."
+  span: Sen. John Kennedy insisted that Lutnick's assertion equating Nvidia's no-sell list and the Department of Commerce's Entity List is clearly false. Lutnick insisted again that it's "technically true."
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c8
+  type: quote
+  value: You know that's not true, I know that's not true, President Trump knows that it's not true
+  speaker: Sen. John Kennedy
+  span: '"You know that''s not true, I know that''s not true, President Trump knows that it''s not true, and anybody with a brain above a single-cell organism knows that''s not true," Kennedy said.'
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c9
+  type: quote
+  value: you're really hurting the president of the United States
+  speaker: Sen. John Kennedy
+  span: '"I think, Mr. Secretary, that you''re really hurting the president of the United States, and I think you''re hurting your country," Kennedy said.'
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c10
+  type: quote
+  value: There is a stark difference in a private no-sell list and a public Entity List
+  speaker: Sen. Katie Britt
+  span: '"There is a stark difference in a private no-sell list and a public Entity List because it applies just to that company versus every single U.S. supplier," Britt concluded.'
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c11
+  type: figure
+  value: $2 billion
+  span: Britt pointed out that in the year between Megaspeed being added to Nvidia's no-sell list, and Lutnick's department putting it on the Entity List, "$2 billion worth" of equipment was sold to Megaspeed through other suppliers.
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c12
+  type: quote
+  value: It was just State, the rest approved it
+  speaker: Howard Lutnick
+  span: '"It was just State, the rest approved it," Lutnick responded, adding that the Department of Energy and the Pentagon also wanted the licenses approved.'
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c13
+  type: quote
+  value: So the answer is the president, the president, the president approved it over the objections
+  speaker: Sen. Thom Tillis
+  span: '"So the answer is the president, the president, the president approved it over the objections…" Tillis asked.'
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c14
+  type: quote
+  value: disagreed on the H200 license, which the president was positive for
+  speaker: Howard Lutnick
+  span: Lutnick said the State Department "disagreed on the H200 license, which the president was positive for."
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c15
+  type: quote
+  value: Are you responsible for anything that that team does, or do you just sit at the kiddie table?
+  speaker: Sen. Elizabeth Warren
+  span: Warren asked, "You keep saying that the administration works as a team. Are you on that team? Are you responsible for anything that that team does, or do you just sit at the kiddie table?"
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c16
+  type: attribution
+  value: Warren said federal law says the Commerce Department is responsible.
+  span: Warren said federal law says the Commerce Department is responsible.
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c17
+  type: quote
+  value: I am an implementer
+  speaker: Howard Lutnick
+  span: '"The president of the United States said the China trade team, led by Secretary Bessent, would be in charge of China export control policy, and I am an implementer," Lutnick said.'
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c18
+  type: quote
+  value: I do not believe you at all, sir
+  speaker: Sen. Mark Warner
+  span: Warner replied, "I do not believe you at all, sir."
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c19
+  type: attribution
+  value: Warner questioned Lutnick over whether he took BIS agents off of their job to add to his personal security detail
+  span: Warner questioned Lutnick over whether he took BIS agents off of their job to add to his personal security detail.
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c20
+  type: attribution
+  value: Lutnick said he did not
+  span: Lutnick said he did not. He added that there was a "period of time that the people who run that group asked for volunteers, but I was not involved."
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c21
+  type: attribution
+  value: equating Nvidia's move to add the company to its internal "no-sell" list with the government's blacklist
+  span: But Lutnick also downplayed the effect that adding Megaspeed to the Entity List would have had, equating Nvidia's move to add the company to its internal "no-sell" list with the government's blacklist. Senators of both parties undercut that assertion, with GOP Sen. Katie Britt telling him there is a "stark difference [between] a private no-sell list and a public Entity List."
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c22
+  type: quote
+  value: Senators of both parties undercut that assertion
+  speaker: CBS News
+  span: But Lutnick also downplayed the effect that adding Megaspeed to the Entity List would have had, equating Nvidia's move to add the company to its internal "no-sell" list with the government's blacklist. Senators of both parties undercut that assertion, with GOP Sen. Katie Britt telling him there is a "stark difference [between] a private no-sell list and a public Entity List."
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+- id: c23
+  type: attribution
+  value: denied reporting by CBS News that he was responsible for stalling investigations into chip smuggling
+  span: Lutnick said it's "just not fair" to blame him for the scandal and denied reporting by CBS News that he was responsible for stalling investigations into chip smuggling.
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-17'
+tags:
+- ai-industry
+- export-controls
+- nvidia
+- megaspeed
+- congressional-oversight
+actors:
+- Howard Lutnick
+- Tim Scott
+- Jack Reed
+- John Kennedy
+- Katie Britt
+- Thom Tillis
+- Elizabeth Warren
+- Mark Warner
+- Megaspeed
+- Nvidia
+sources:
+- title: Oversight of U.S. Export Controls (hearing page)
+  url: https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/
+  publisher: Senate Committee on Banking, Housing, and Urban Affairs
+  date: '2026-12-09'
+  tier: 1
+- title: Live updates, Lutnick Senate hearing (CBS News)
+  url: https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/
+  publisher: CBS News
+  date: '2026-12-17'
+  tier: 2
+- title: 'Live Updates: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China'
+  url: https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china
+  publisher: Associated Press via PBS News
+  date: '2026-12-17'
+  tier: 2
+---
+
+Commerce Secretary Howard Lutnick testified on Thursday, December 17, 2026, at the Senate Banking Committee's hearing "Oversight of U.S. Export Controls." Sen. Jack Reed, a Democrat from Rhode Island, asked, "You're under oath, since assuming public office, have you ever discussed Cantor Fitzgerald business regarding USA Rare Earth or any other matters with your sons?" Lutnick answered, "No, and just so you know, no money has gone from the Commerce Department or the U.S. government to USA Rare Earth." Opening the hearing, Chairman Tim Scott of South Carolina told him, "Documents, emails and texts — they all have good memories," and, "This is your opportunity to tell us your side of the story."
+
+CBS News reported that Lutnick denied reporting by CBS News that he was responsible for stalling investigations into chip smuggling. It also reported that he was equating Nvidia's move to add the company to its internal "no-sell" list with the government's blacklist, and that "Senators of both parties undercut that assertion." Lutnick insisted again that it's "technically true."
+
+Republican senators pressed him. GOP Sen. Katie Britt of Alabama said, "There is a stark difference in a private no-sell list and a public Entity List," and pointed out that "$2 billion worth" of equipment was sold to Megaspeed through other suppliers in the interval. Sen. John Kennedy told him, "You know that's not true, I know that's not true, President Trump knows that it's not true," and, "you're really hurting the president of the United States." Outgoing GOP Sen. Thom Tillis of North Carolina asked, "So the answer is the president, the president, the president approved it over the objections…" about export licenses for Nvidia's H200 chips; Lutnick answered, "It was just State, the rest approved it."
+
+Democratic senators pressed him as well. Sen. Elizabeth Warren of Massachusetts said federal law says the Commerce Department is responsible and asked, "Are you responsible for anything that that team does, or do you just sit at the kiddie table?" Lutnick said, "I am an implementer." Sen. Mark Warner of Virginia questioned him over whether he took BIS agents off of their job to add to his personal security detail; Lutnick said he did not, and Warner replied, "I do not believe you at all, sir."
+
+Related: [[2026-12-02--commerce-says-lutnick-agreed-to-dec-17-transcribed-interview-under-oath-lutnick-then-posts-he-will-do-a-public-hearing]] (Commerce's earlier agreement to the appearance); [[2026-12-06--cbs-reports-doj-fbi-investigating-former-megaspeed-executive-alice-huang-for-possible-fara-or-section-951-violations]] (carries the hearing's indictment testimony as an update).
