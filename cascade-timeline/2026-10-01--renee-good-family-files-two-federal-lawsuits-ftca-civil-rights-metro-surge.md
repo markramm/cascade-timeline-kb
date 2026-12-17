@@ -102,6 +102,33 @@ claims:
     source_kind: "primary"
     outcome: verified
     checked: '2026-10-03'
+  - type: date
+    value: 12/16/2026
+    span: 'Stephen Miller served on 12/16/2026, answer due 1/6/2027. (Berkman, Benjamin) (Entered: 12/16/2026)'
+    url: https://www.courtlistener.com/docket/74901903/ganger-v-ross/?order_by=desc
+    read: fetched
+    source_kind: primary
+    id: u1
+    outcome: verified
+    checked: '2026-12-17'
+  - type: quote
+    value: Stephen Miller served on 12/16/2026, answer due 1/6/2027.
+    span: Stephen Miller served on 12/16/2026, answer due 1/6/2027.
+    url: https://www.courtlistener.com/docket/74901903/ganger-v-ross/?order_by=desc
+    read: fetched
+    source_kind: primary
+    id: u2
+    outcome: verified
+    checked: '2026-12-17'
+  - type: quote
+    value: JONATHAN ROSS, individually; STEPHEN MILLER, individually; KRISTI NOEM, individually
+    span: JONATHAN ROSS, individually; STEPHEN MILLER, individually; KRISTI NOEM, individually; COREY R. LEWANDOWSKI, individually;
+    url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.236480/gov.uscourts.mnd.236480.1.0.pdf
+    read: fetched
+    source_kind: primary
+    id: u3
+    outcome: verified
+    checked: '2026-12-17'
 tags:
   - immigration-enforcement-violence
   - minneapolis
@@ -126,6 +153,16 @@ sources:
     publisher: "Al Jazeera"
     date: '2026-10-01'
     tier: 1
+  - title: Ganger v. Ross, 0:26-cv-04231 (D. Minn.), docket
+    url: https://www.courtlistener.com/docket/74901903/ganger-v-ross/?order_by=desc
+    publisher: CourtListener (RECAP mirror of the docket)
+    date: '2026-12-17'
+    tier: 1
+  - title: Complaint, Ganger v. Ross, Doc. 1
+    url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.236480/gov.uscourts.mnd.236480.1.0.pdf
+    publisher: U.S. District Court, D. Minn. (RECAP copy)
+    date: '2026-10-01'
+    tier: 1
 related_events:
   - "2026-01-07--ice-agent-kills-legal-observer-minneapolis-operation-metro-surge"
   - "2026-01-13--ice-agents-afraid-minneapolis-deployment-internal-documents"
@@ -136,6 +173,22 @@ related_events:
 coverage:
 - url: https://theramm.transparencycascade.org/p/the-architect-stephen-miller-now
   title: "The Architect: Stephen Miller Now Decides Who Reaches Trump"
+updates:
+- date: '2026-12-16'
+  date_kind: docket entry date
+  heading: Complaint caption names Miller individually; return of service for Miller now on the docket
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 The family of Renee Good, who was killed January 7 by ICE agent Jonathan Ross in Minneapolis during Operation Metro Surge, filed two civil lawsuits in Minnesota federal court. The first lawsuit names the United States as the sole defendant under the Federal Tort Claims Act, seeking damages for wrongful death. The second lawsuit alleges Operation Metro Surge was 'a carefully planned, coordinated effort between senior federal officials and private actors' to interfere with the civil rights of Minnesotans of Somali and Hispanic descent, naming Ross, Stephen Miller, Tom Homan, Kristi Noem, and Greg Bovino as defendants. The lawsuits are the first major civil actions against the Trump administration over the Minneapolis deportation crackdowns. White House spokesperson Lauren Bis said the administration intends 'to vigorously defend these baseless civil lawsuits.' None of the agents involved in Good's killing has faced any charges.
+
+## Update (2026-12-16, docket entry date): Complaint caption names Miller individually; return of service for Miller now on the docket
+
+The complaint in Ganger v. Ross is captioned against "JONATHAN ROSS, individually; STEPHEN MILLER, individually; KRISTI NOEM, individually." A return for Miller was entered 12/16/2026: "Stephen Miller served on 12/16/2026, answer due 1/6/2027."

@@ -43,6 +43,11 @@ sources:
   outlet: The Daily Beast
   date: '2025-08-01'
   tier: 2
+- title: DOJ Rule 28(j) letter, Vasquez Perdomo v. Noem, No. 25-4312 (9th Cir.), Dkt. 47.1
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea.47.0.pdf
+  publisher: U.S. Court of Appeals for the Ninth Circuit (RECAP copy)
+  date: '2025-07-30'
+  tier: 1
 status: reported
 corrections:
 - date: '2026-11-09'
@@ -137,7 +142,81 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-17'
+- type: date
+  value: July 30, 2025
+  span: Washington, D.C. 20530 July 30, 2025 Via ACMS
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea.47.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: DHS has confirmed that neither ICE leadership nor its field offices have been directed to meet any numerical quota or target for arrests, detentions, removals, field encounters, or any other operational activities
+  span: DHS has confirmed that neither ICE leadership nor its field offices have been directed to meet any numerical quota or target for arrests, detentions, removals, field encounters, or any other operational activities
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea.47.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: appears to originate from media reports quoting a White House advisor
+  span: Plaintiffs’ allegation that the government maintains a policy mandating 3,000 arrests per day appears to originate from media reports quoting a White House advisor who described that figure as a “goal” that the Administration was “looking to set.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea.47.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: That quotation may have been accurate, but no such goal has been set as a matter of policy, and no such directive has been issued to or by DHS or ICE.
+  span: That quotation may have been accurate, but no such goal has been set as a matter of policy, and no such directive has been issued to or by DHS or ICE.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea.47.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-17'
+- type: attribution
+  value: Yaakov M. Roth
+  span: /s/ Yaakov M. Roth Yaakov M. Roth Principal Deputy Assistant Attorney General Counsel for Defendants-Appellants
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea.47.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-17'
+- type: figure
+  value: 3,000
+  span: Plaintiffs’ allegation that the government maintains a policy mandating 3,000 arrests per day appears to originate from media reports quoting a White House advisor who described that figure as a “goal” that the Administration was “looking to set.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea/gov.uscourts.ca9.c6a31a83-6eb7-4675-bcf7-933a3cd7e5ea.47.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-17'
+updates:
+- date: '2025-07-30'
+  date_kind: letter date
+  heading: DOJ tells the Ninth Circuit no arrest quota has been set
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 Deputy White House Chief of Staff Stephen Miller and DHS Secretary Kristi Noem demanded in a meeting with ICE officials that ICE arrest 3,000 immigrants each day, approximately triple the number of daily arrests ICE agents were making at the beginning of the administration (Axios, as relayed by The Independent via Yahoo News). The meeting was on May 21 at ICE headquarters in Washington, and the report was published May 28. The meeting was, in the Guardian's words, first reported by Axios and confirmed by the Guardian, and the Guardian described the target as tripling arrest figures from earlier this year. Latin Times, relaying the same Axios report, wrote that the figure is triple the daily average from the early months of Trump's first term, wording that differs from the Independent's and the Guardian's.
 
+## Update (2025-07-30, letter date): DOJ tells the Ninth Circuit no arrest quota has been set
+
+In a letter dated July 30, 2025 in Vasquez Perdomo v. Noem, the Justice Department told the Ninth Circuit: "DHS has confirmed that neither ICE leadership nor its field offices have been directed to meet any numerical quota or target for arrests, detentions, removals, field encounters, or any other operational activities." The letter is signed by Yaakov M. Roth as counsel for the defendants-appellants.
+
+The letter says the plaintiffs' allegation of a 3,000-a-day arrest policy "appears to originate from media reports quoting a White House advisor" who called the figure a goal the Administration was looking to set. It does not name the advisor. The letter then says: "That quotation may have been accurate, but no such goal has been set as a matter of policy, and no such directive has been issued to or by DHS or ICE."
