@@ -402,6 +402,91 @@ claims:
   id: u25
   outcome: verified
   checked: '2026-12-17'
+- type: date
+  value: December 17, 2026
+  span: So ORDERED by Chief Judge James E. Boasberg on December 17, 2026. (lcjeb4)
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u26
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: the Court will DENY the 23 Motion for Temporary Restraining Order Motion to Certify Class
+  span: Motion Hearing held on December 17, 2026 re 23 Motion for Temporary Restraining Order Motion to Certify Class filed by BLUESKY POSTER 2, X POSTER, INSTAGRAM POSTER, BLUESKY POSTER 1. Oral arguments submitted. For the reasons stated on the record, the Court will DENY the 23 Motion for Temporary Restraining Order Motion to Certify Class.
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u27
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: Motion for TRO is DENIED
+  span: 2) Plaintiffs' 23 Motion for TRO is DENIED;
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u28
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: December 21, 2026
+  qualifier: motions to quash as grand-jury matters
+  span: 3) Plaintiffs shall file any Motions to Quash as grand-jury matters by December 21, 2026;
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u29
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: January 4, 2027
+  qualifier: government response
+  span: 4) The Government shall respond to such Motions by January 4, 2027;
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u30
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: January 11, 2027
+  qualifier: reply
+  span: 5) Plaintiffs shall file any Reply by January 11, 2027;
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u31
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: The Government shall not review any information returned to it by subpoenaed companies regarding Plaintiffs until further Order of the Court.
+  span: 6) The Government shall not review any information returned to it by subpoenaed companies regarding Plaintiffs until further Order of the Court;
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u32
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: December 21, 2026
+  qualifier: joint status report on preliminary injunction
+  span: 7) The parties shall file a Joint Status Report by December 21, 2026, regarding how they wish to proceed on the Motion for Preliminary Injunction.
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u33
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: as grand-jury matters
+  span: 3) Plaintiffs shall file any Motions to Quash as grand-jury matters by December 21, 2026;
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u34
+  outcome: verified
+  checked: '2026-12-17'
 captured_by: capture-watch
 cluster: enforcement-funnel
 lane: Democratic Erosion
@@ -507,6 +592,23 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-subpoenas
+- date: '2026-12-17'
+  date_kind: order date
+  heading: Motion for TRO is DENIED; the government shall not review subpoena returns on the plaintiffs until further order
+  claims:
+  - u26
+  - u27
+  - u28
+  - u29
+  - u30
+  - u31
+  - u32
+  - u33
+  - u34
+  event_date_claim: u26
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-subpoenas
 ---
 
 Four pseudonymous social media users filed a class action in the U.S. District Court for the District of Columbia on Monday, November 16 (filing date), challenging grand jury subpoenas that the ACLU says belong to an investigation called "Investigation 18," which targets people who anonymously criticize the Trump administration's immigration enforcement online. The ACLU says the subpoenas for the four users went to Bluesky, X (formerly known as Twitter), and Meta, and that the plaintiffs' initial filings point to 35 subpoenas related to Investigation 18. The case was filed under seal. AP reports that Chief Judge James Boasberg ordered it unsealed on Wednesday, and the ACLU said in a November 27, 2026 release that the unsealed filings were placed on the public docket that day.
@@ -534,3 +636,9 @@ Talking Points Memo reports that Bluesky's legal chief said in a declaration tha
 ## Update (2026-12-16, filing date): Plaintiffs' TRO reply says Bluesky kept receiving Investigation 18 subpoenas after the suit was filed
 
 In their reply in support of their application for a temporary restraining order and provisional class certification, the plaintiffs said Bluesky "received at least thirteen Investigation 18 subpoenas since November 16, at least nine of which were received after this Court set a briefing schedule and hearing," and that more arrived "after the TRO scheduling hearing that the Court held on December 10, 2026." Without relief, the reply argues, "at least dozens—and likely at least hundreds—of people who have criticized Immigration and Customs Enforcement (ICE) will lose their anonymity."
+
+## Update (2026-12-17, order date): Motion for TRO is DENIED; the government shall not review subpoena returns on the plaintiffs until further order
+
+On December 17, 2026 (order date), after a hearing, Chief Judge James Boasberg denied the plaintiffs' motion for a temporary restraining order, docketed together with their motion to certify a class. His minute order directs the plaintiffs to file any motions to quash "as grand-jury matters" by December 21, 2026, with the government's response due January 4, 2027, and any reply by January 11, 2027.
+
+The same order says: "The Government shall not review any information returned to it by subpoenaed companies regarding Plaintiffs until further Order of the Court." The parties must file a joint status report by December 21, 2026, on how they wish to proceed on the motion for a preliminary injunction.

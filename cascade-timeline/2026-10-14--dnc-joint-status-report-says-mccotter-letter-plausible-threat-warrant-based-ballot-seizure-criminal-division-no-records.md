@@ -156,6 +156,123 @@ claims:
   id: u13
   outcome: verified
   checked: '2026-12-02'
+- type: date
+  value: December 15, 2026
+  span: 'Dated: December 15, 2026 Washington, DC Respectfully submitted, JEANINE FERRIS PIRRO United States Attorney'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: December 9, 2026
+  span: Pursuant to the Court’s November 17, 2026 Minute Order, the parties held a meet and confer on December 9, 2026, and will file another Joint Status Report on or before January 5,
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: January 20, 2025 to February 17, 2026
+  span: disclosed that the time period of its search was from January 20, 2025 to February 17, 2026, the date of the FBI’s search.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: March 27, 2026
+  span: The FBI previously denied the DNC’s FOIA request on March 27, 2026 and stated it was
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-17'
+- type: attribution
+  value: raises concerns as to whether the FBI actually conducted an appropriate search
+  span: The disconnect between a February 17 search and a March 27 administrative rejection of the request raises concerns as to whether the FBI actually conducted an appropriate search
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-17'
+- type: attribution
+  value: an additional search is likely necessary
+  span: Thus, the DNC believes an additional search is likely necessary.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: January 28, 2026
+  span: individuals involved in the FBI’s January 28, 2026 raid at the Fulton County Election Hub and
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u20
+  outcome: verified
+  checked: '2026-12-17'
+- type: attribution
+  value: March 2026 grand jury subpoena to the Arizona Senate President
+  span: The DNC further identified in its December 7th Questions a March 2026 grand jury subpoena to the Arizona Senate President, related to 2020 election records, as responsive to the DNC’s FOIA request.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: concluded it does not possess records responsive to the request
+  span: 'CRM: CRM has issued its final response to Plaintiff and concluded it does not possess records responsive to the request.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: FBI has issued its final response
+  span: 'FBI: FBI has issued its final response to Plaintiff and concluded it does not possess records'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u23
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: CRT has issued its final response
+  span: 'CRT: CRT has issued its final response to Plaintiff and concluded it does not possess'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u24
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: OIP is continuing its processing
+  span: filings. OIP is continuing its processing1 of the potentially responsive records identified and will
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u25
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: January 5, 2027
+  span: and will file another Joint Status Report on or before January 5,
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u26
+  outcome: verified
+  checked: '2026-12-17'
 sources:
 - title: "DNC v. U.S. Department of Justice, No. 1:26-cv-02928 (D.D.C.), docket entries 16 and Oct. 16 minute order (CourtListener/RECAP; Dkt. 16 itself is not in RECAP)"
   url: https://www.courtlistener.com/docket/74675703/democratic-national-committee-v-us-department-of-justice/
@@ -176,6 +293,11 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.21.0.pdf
   publisher: U.S. District Court, D.D.C. (via RECAP)
   date: '2026-12-01'
+  tier: 1
+- title: DNC v. U.S. Department of Justice, No. 26-2928 (CKK), Joint Status Report (ECF 22)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.295738/gov.uscourts.dcd.295738.22.0.pdf
+  publisher: U.S. District Court for the District of Columbia, via CourtListener RECAP
+  date: '2026-12-15'
   tier: 1
 tags:
 - election-capture
@@ -222,6 +344,27 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: fulton-records-ladder
+- date: '2026-12-15'
+  date_kind: filing date
+  heading: 'Fourth joint status report: the DNC says the FBI search ran to February 17, 2026, and an additional search is likely necessary'
+  claims:
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  - u21
+  - u22
+  - u23
+  - u24
+  - u25
+  - u26
+  event_date_claim: u14
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: fulton-records-ladder
 ---
 
 Democracy Docket reports that the DNC's side of the joint status report in its FOIA suit over ballot-seizure plans called the acting Deputy Attorney General's California letter "a plausible threat that DOJ will attempt to engage in warrant-based ballot seizure," and that the Criminal Division's final response letter said "no responsive records." That is the DNC's inference as relayed by Democracy Docket; DOJ has not said it plans any seizure. I could not read the report itself, which is not on RECAP.
@@ -235,3 +378,9 @@ In the second joint status report (filed October 30, 2026), the Justice Departme
 ## Update (2026-12-01, filing date): Third joint status report: FBI reports no records; DOJ's Office of Information Policy has found potentially responsive records
 
 In a joint status report filed 12/01/26, the Justice Department said the FBI advised the DNC by letter dated November 20, 2026 that no responsive records were located, after searching with terms including voter fraud and voting machines. The Criminal Division and the Civil Rights Division both gave final responses that they do not possess responsive records. The Office of Information Policy has identified records potentially responsive to the request and begun processing them, and said it is not yet possible to estimate how many will be released or when. The DNC is reviewing the components' search terms ahead of a December 9 meet and confer, and the next joint status report is due by December 15, 2026.
+
+## Update (2026-12-15, filing date): Fourth joint status report: the DNC says the FBI search ran to February 17, 2026, and an additional search is likely necessary
+
+In a joint status report dated December 15, 2026 (filing date), the DNC said that at the December 9, 2026 meet-and-confer the FBI disclosed that the time period of its search was from January 20, 2025 to February 17, 2026, the date of its search, though the FBI denied the request on March 27, 2026. The DNC said that gap raises concerns about whether the FBI actually conducted an appropriate search, and that an additional search is likely necessary.
+
+The DNC said it had asked whether people involved in the FBI's January 28, 2026 raid at the Fulton County Election Hub and Operation Center were asked to search, and named a March 2026 grand jury subpoena to the Arizona Senate President for 2020 election records as responsive. The Justice Department said the FBI, the Criminal Division and the Civil Rights Division have each concluded they do not possess responsive records, while the Office of Information Policy is still processing records potentially responsive to the request. The next joint status report is due on or before January 5, 2027.
