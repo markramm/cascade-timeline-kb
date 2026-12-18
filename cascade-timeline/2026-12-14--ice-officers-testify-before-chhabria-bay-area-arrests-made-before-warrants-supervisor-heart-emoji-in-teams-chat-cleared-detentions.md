@@ -88,6 +88,65 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-15'
+- type: date
+  value: Wednesday
+  span: The director for U.S. Immigration and Customs Enforcement in San Francisco testified Wednesday that he first learned last month that some of his officers were arresting people in the Bay Area before having an arrest order.
+  url: https://abcnews.com/US/wireStory/ice-san-francisco-director-testifies-officers-detained-people-138989526
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: some of his officers were arresting people in the Bay Area before having an arrest order
+  speaker: Associated Press
+  span: The director for U.S. Immigration and Customs Enforcement in San Francisco testified Wednesday that he first learned last month that some of his officers were arresting people in the Bay Area before having an arrest order.
+  url: https://abcnews.com/US/wireStory/ice-san-francisco-director-testifies-officers-detained-people-138989526
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: said he directed his deputy in late November to assess the practice
+  speaker: NBC Bay Area
+  span: Julio Hernandez, acting director of ICE’s San Francisco field office, said he directed his deputy in late November to assess the practice and they have since moved toward waiting for warrants before making arrests.
+  url: https://www.nbcbayarea.com/news/local/sf-ice-director-preceded-warrants-license-plate-check-unit/4192373/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: the change was made because the old practice was wrong, and that the new policy was never put into writing
+  speaker: KTVU
+  span: But Hernandez ultimately acknowledged that the change was made because the old practice was wrong, and that the new policy was never put into writing.
+  url: https://www.ktvu.com/news/san-francisco-ice-field-office-director-testifies-about-practices
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: The five petitioners’ challenges remain pending.
+  speaker: NBC Bay Area
+  span: The five petitioners’ challenges remain pending.
+  url: https://www.nbcbayarea.com/news/local/sf-ice-director-preceded-warrants-license-plate-check-unit/4192373/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: Chhabria has yet to issue an order after hearing the ICE officers' testimony.
+  speaker: KTVU
+  span: Chhabria has yet to issue an order after hearing the ICE officers' testimony.
+  url: https://www.ktvu.com/news/san-francisco-ice-field-office-director-testifies-about-practices
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-17'
 tags:
 - ice
 - arrest-warrants
@@ -108,9 +167,39 @@ sources:
   publisher: NBC Bay Area
   date: '2026-12-14'
   tier: 2
+- title: ICE San Francisco director testifies officers detained people before arrest orders were issued (Associated Press, via ABC News)
+  url: https://abcnews.com/US/wireStory/ice-san-francisco-director-testifies-officers-detained-people-138989526
+  publisher: Associated Press
+  date: '2026-12-16'
+  tier: 1
+- title: SF ICE director admits arrests preceded warrants, details new license plate check unit (NBC Bay Area)
+  url: https://www.nbcbayarea.com/news/local/sf-ice-director-preceded-warrants-license-plate-check-unit/4192373/
+  publisher: NBC Bay Area
+  date: '2026-12-17'
+  tier: 2
+- title: San Francisco ICE director testifies about practices in rare appearance (KTVU)
+  url: https://www.ktvu.com/news/san-francisco-ice-field-office-director-testifies-about-practices
+  publisher: KTVU
+  date: '2026-12-16'
+  tier: 2
 related_events:
 - 2026-12-02--chhabria-order-ice-may-have-backdated-arrest-warrants-sf-field-office-head-ordered-to-dec-14-hearing
 verification: source-verified
+updates:
+- date: '2026-12-16'
+  date_kind: hearing testimony date
+  heading: SF field office head testifies he learned of arrests before warrants in late November and had the practice reviewed
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 ICE officers testified Monday in federal court in San Francisco that they made immigration arrests in the Bay Area before they had arrest orders, the Associated Press reports. A supervisor's heart emoji in a Microsoft Teams chat, not an arrest order, was enough to detain people stopped in vehicles, the officers said.
@@ -120,3 +209,9 @@ U.S. District Judge Vince Chhabria had summoned six ICE officers and the agency'
 The Associated Press reports that Monday's testimony indicated officers picked people up randomly, then backdated the arrest order to make it appear they were targeted all along. That is the AP's reading of the testimony, not a finding by the court. The officers also testified that about two weeks ago they began waiting for electronic copies of administrative warrants before arresting people, the AP reports. Julio Hernandez, acting head of ICE's San Francisco field office, is expected to testify Wednesday, NBC Bay Area reports.
 
 This is the hearing set in [[2026-12-02--chhabria-order-ice-may-have-backdated-arrest-warrants-sf-field-office-head-ordered-to-dec-14-hearing]]. No order after the hearing has been read.
+
+## Update (2026-12-16, hearing testimony date): SF field office head testifies he learned of arrests before warrants in late November and had the practice reviewed
+
+Julio Hernandez, acting director of ICE's San Francisco field office, testified Wednesday that he learned some officers were arresting people before having an arrest order, the Associated Press reports. NBC Bay Area reports that Hernandez said he directed his deputy in late November to assess the practice and that officers have since moved toward waiting for warrants before making arrests. KTVU reports that Hernandez acknowledged the change was made because the old practice was wrong, and that the new policy was never put into writing.
+
+The five petitioners' challenges remain pending, NBC Bay Area reports. KTVU reports that Chhabria has yet to issue an order after the officers' testimony and will wait for closing briefs.
