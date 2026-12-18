@@ -3,7 +3,7 @@ type: timeline_event
 id: 2026-11-17--senators-urge-bessent-extend-genius-act-safe-harbor-to-state-stablecoin-issuers-warn-rules-favor-federal-licenses
 date: '2026-11-17'
 date_kind: letter date
-title: Six Senators Ask Bessent for a GENIUS Act Safe Harbor for State Stablecoin Issuers
+title: Lummis, Gillibrand and Colleagues Ask Bessent for a GENIUS Act Safe Harbor for State Stablecoin Issuers
 importance: 7
 status: confirmed
 event_date_claim: c1
@@ -16,15 +16,6 @@ claims:
   url: https://www.lummis.senate.gov/wp-content/uploads/State-GENIUS-Safe-Harbor-Letter-Final1.pdf
   read: fetched
   source_kind: primary
-  outcome: verified
-  checked: '2026-12-15'
-- id: c2
-  type: figure
-  value: Six
-  span: Six bipartisan senators on Tuesday urged the US Treasury Department to extend proposed regulatory protections to state-supervised stablecoin issuers
-  url: https://cointelegraph.com/news/us-senators-genius-act-rules-favor-federal-stablecoin-issuers
-  read: fetched
-  source_kind: secondary
   outcome: verified
   checked: '2026-12-15'
 - id: c3
@@ -147,7 +138,7 @@ actors:
 - Cynthia Lummis
 - Department of the Treasury
 sources:
-- title: Letter from six senators to Secretary Bessent, Nov. 17, 2026
+- title: Letter from Senators Lummis, Gillibrand and colleagues to Secretary Bessent, Nov. 17, 2026
   url: https://www.lummis.senate.gov/wp-content/uploads/State-GENIUS-Safe-Harbor-Letter-Final1.pdf
   publisher: Office of Senator Cynthia Lummis
   date: '2026-11-17'
@@ -157,15 +148,10 @@ sources:
   publisher: Office of Senator Cynthia Lummis
   date: '2026-11-18'
   tier: 1
-- title: Senators warn GENIUS Act rules could push stablecoin firms toward federal oversight
-  url: https://cointelegraph.com/news/us-senators-genius-act-rules-favor-federal-stablecoin-issuers
-  publisher: Cointelegraph
-  date: '2026-11-19'
-  tier: 2
 source_published_date: '2026-11-17'
 ---
 
-Six senators signed a Nov. 17, 2026 letter to Treasury Secretary Scott Bessent. The printed names are Senators Cynthia M. Lummis, Kirsten Gillibrand, Angela D. Alsobrooks, Kevin Cramer, Pete Ricketts and Mark R. Warner, each over the title United States Senator. According to the senators' release dated Nov. 18, 2026, they are Senators Lummis (R-WY), Gillibrand (D-NY), Alsobrooks (D-MD), Cramer (R-ND), Ricketts (R-NE) and Warner (D-VA). The release calls Lummis Senate Banking Committee Digital Assets Subcommittee Chair.
+A Nov. 17, 2026 letter to Treasury Secretary Scott Bessent carries the printed names of Senators Cynthia M. Lummis, Kirsten Gillibrand, Angela D. Alsobrooks, Kevin Cramer, Pete Ricketts and Mark R. Warner, each over the title United States Senator. According to the senators' release dated Nov. 18, 2026, they are Senators Lummis (R-WY), Gillibrand (D-NY), Alsobrooks (D-MD), Cramer (R-ND), Ricketts (R-NE) and Warner (D-VA). The release calls Lummis Senate Banking Committee Digital Assets Subcommittee Chair.
 
 The letter answers Treasury's proposed rule at 91 Fed. Reg. 53368. It says: "Treasury should establish a safe harbor for state issuers operating in states that will have a framework in place before January 18, 2028." It says Treasury's proposal would offer a safe harbor to issuers with pending federal applications, "without a corresponding protection for state issuers." The senators write that issuers "may be incentivized to seek greater operational clarity under a federal license," which they call "the opposite of our intent in drafting this legislation."
 
