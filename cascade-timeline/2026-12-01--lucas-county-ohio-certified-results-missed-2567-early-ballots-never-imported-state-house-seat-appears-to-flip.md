@@ -160,6 +160,81 @@ claims:
   id: u11
   outcome: verified
   checked: '2026-12-14'
+- type: date
+  value: Dec. 17, 2026
+  span: 'Published: Dec. 17, 2026 at 6:47 PM EST'
+  url: https://www.13abc.com/2026/12/17/first-lucas-county-elections-board-member-removed-ahead-friday-resignation-deadline/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-18'
+- type: posture
+  value: fired board member Kurt Young, effective immediately
+  span: after Ohio Secretary of State Frank LaRose fired board member Kurt Young, effective immediately.
+  url: https://www.13abc.com/2026/12/17/first-lucas-county-elections-board-member-removed-ahead-friday-resignation-deadline/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-18'
+- type: posture
+  value: he would not step down from his role
+  span: The firing came after Young told 13 Action News he would not step down from his role despite LaRose calling for the entire elections board to resign by 5 p.m. Friday.
+  url: https://www.13abc.com/2026/12/17/first-lucas-county-elections-board-member-removed-ahead-friday-resignation-deadline/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-18'
+- type: figure
+  value: 2,567
+  span: LaRose’s call for resignations followed the board’s certification of results that left out 2,567 ballots and declared the wrong winner in the Ohio House District 44 race.
+  url: https://www.13abc.com/2026/12/17/first-lucas-county-elections-board-member-removed-ahead-friday-resignation-deadline/
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: neglect of duty, misfeasance, and nonfeasance in office
+  speaker: Frank LaRose
+  span: pursuant to the authority vested in me by Ohio Revised Code Section 3501.16, I am hereby revoking your appointment to the Lucas County Board of Elections and removing you from office, effective immediately, for neglect of duty, misfeasance, and nonfeasance in office.
+  url: https://www.13abc.com/2026/12/17/first-lucas-county-elections-board-member-removed-ahead-friday-resignation-deadline/
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-18'
+- type: figure
+  value: Jan. 4, 2027
+  span: He said he wants a new board in place Jan. 4, 2027, the first business day of the new year.
+  url: https://www.13abc.com/2026/12/17/first-lucas-county-elections-board-member-removed-ahead-friday-resignation-deadline/
+  read: fetched
+  source_kind: secondary
+  id: u17
+  outcome: verified
+  checked: '2026-12-18'
+- type: figure
+  value: '44'
+  qualifier: Ohio House District
+  span: declared the wrong winner in the Ohio House District 44 race.
+  url: https://www.13abc.com/2026/12/17/first-lucas-county-elections-board-member-removed-ahead-friday-resignation-deadline/
+  read: fetched
+  source_kind: secondary
+  id: u18
+  outcome: verified
+  checked: '2026-12-18'
+- type: figure
+  value: '3501.16'
+  qualifier: Section
+  span: Section 3501.16, I am hereby revoking your appointment to the Lucas County Board of Elections
+  url: https://www.13abc.com/2026/12/17/first-lucas-county-elections-board-member-removed-ahead-friday-resignation-deadline/
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2026-12-18'
 tags:
 - election-administration
 - certification
@@ -181,6 +256,11 @@ sources:
   url: https://www.13abc.com/2026/12/11/lucas-county-election-board-accepts-directors-resignation-chairman-admits-board-also-failed/
   publisher: 13abc (WTVG)
   date: '2026-12-11'
+  tier: 2
+- title: First Lucas County elections board member removed ahead of Friday resignation deadline
+  url: https://www.13abc.com/2026/12/17/first-lucas-county-elections-board-member-removed-ahead-friday-resignation-deadline/
+  publisher: 13abc (WTVG)
+  date: '2026-12-17'
   tier: 2
 related_events:
 - 2026-11-24--fulton-judge-orders-unredacted-2020-election-records-to-georgia-state-election-board-county-appeals
@@ -217,6 +297,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: enforcement-funnel
+- date: '2026-12-17'
+  date_kind: order date (termination letter)
+  heading: LaRose fires Lucas County elections board member who refused to resign
+  claims:
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  event_date_claim: u12
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 The Lucas County, Ohio, Board of Elections announced on Tuesday that results from 2,567 ballots cast in the first two days of early in-person voting were never counted, and said it was amending the general election results it had already certified, the Associated Press reports. When the county rebuilt its election database, results from those two days were saved to external storage devices but never imported after the system was restored. The mistake appears to have changed the winner of a state House seat from the Republican candidate to the Democrat.
@@ -232,3 +328,9 @@ The Lucas County Board of Elections voted unanimously Friday to certify results 
 The Lucas County Board of Elections voted 3-1 on Friday to accept the resignation of Director LaVera Scott, who will stay until Dec. 16, when the post-election audit is completed, WTVG reported. The board's chairman voted against, saying the board also failed. The board is seeking proposals for a third-party independent audit of the office's operation and processes.
 
 The four-member board itself could be replaced, the station reported, and that decision rests with the Ohio secretary of state's office, whether outgoing Secretary LaRose or incoming Secretary Russo.
+
+## Update (2026-12-17, order date (termination letter)): LaRose fires Lucas County elections board member who refused to resign
+
+On Dec. 17 Ohio Secretary of State Frank LaRose fired Lucas County Board of Elections member Kurt Young, effective immediately, after Young said he would not step down. LaRose had called for the entire board to resign by Friday, following a certification that left out 2,567 ballots and declared the wrong winner in the Ohio House District 44 race.
+
+The termination letter cites section 3501.16 of the state code and removes Young for neglect of duty, misfeasance and nonfeasance in office. LaRose said he wants a new board in place Jan. 4, 2027.
