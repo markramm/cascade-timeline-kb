@@ -16,7 +16,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - id: c2
   type: quote
   value: on the first flight of its kind
@@ -25,7 +25,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - id: c3
   type: quote
   value: with further transport onward to Afghanistan
@@ -34,7 +34,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - id: c4
   type: quote
   value: at least 80 Afghans
@@ -43,7 +43,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - id: c5
   type: figure
   value: '34'
@@ -52,7 +52,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - id: c6
   type: figure
   value: '19'
@@ -61,7 +61,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - id: c7
   type: quote
   value: These individuals do not have status in our country, therefore we don’t really care what happens to them
@@ -70,7 +70,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - id: c8
   type: quote
   value: for operational security reasons
@@ -79,7 +79,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - id: c9
   type: quote
   value: as early as Monday
@@ -88,7 +88,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - id: c10
   type: quote
   value: on Tuesday
@@ -97,7 +97,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: date
   value: Oct. 30
   span: An Immigration and Customs Enforcement official said in an Oct. 30 sworn declaration that a charter flight from Alexandria, Louisiana, would have Pakistan as its final flight destination, followed by further transportation to Afghanistan, according to The Associated Press.
@@ -106,7 +106,7 @@ claims:
   source_kind: secondary
   id: u1
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: figure
   value: more than 150 Afghans
   span: The New York Times has reported that more than 150 Afghans could be removed in what would amount to one of the largest single deportations of Afghans from the United States.
@@ -115,7 +115,7 @@ claims:
   source_kind: secondary
   id: u2
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: quote
   value: the removal order named Afghanistan while the government planned to fly the individual first to Pakistan
   span: It said that in at least one case documented in a federal court filing, the removal order named Afghanistan while the government planned to fly the individual first to Pakistan.
@@ -124,7 +124,7 @@ claims:
   source_kind: secondary
   id: u3
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: date
   value: Tuesday
   span: A federal judge in New York on Tuesday temporarily blocked the administration from deporting Afghan nationals to Afghanistan or Pakistan through the end of the week.
@@ -133,7 +133,7 @@ claims:
   source_kind: secondary
   id: u4
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: quote
   value: no planned or confirmed chartered or commercial flights
   span: U.S. District Judge Valerie Caproni in New York issued the order after government attorneys said in court on Tuesday that Immigration and Customs Enforcement has "no planned or confirmed chartered or commercial flights" to deport Afghan nationals to Afghanistan or Pakistan at least through the end of the week.
@@ -142,7 +142,7 @@ claims:
   source_kind: secondary
   id: u5
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: date
   value: Saturday
   span: The order is in effect through Saturday.
@@ -151,7 +151,7 @@ claims:
   source_kind: secondary
   id: u6
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: date
   value: 11/6/2026
   span: (Signed by Judge Victor Marrero on 11/6/2026)
@@ -159,8 +159,8 @@ claims:
   read: fetched
   source_kind: primary
   id: u7
-  outcome: verified
-  checked: '2026-12-09'
+  outcome: unreachable
+  checked: '2026-12-18'
 - type: quote
   value: is enjoined from deporting the Afghan Nationals identified by Project Rousseau, Inc.
   span: The Government is enjoined from deporting the Afghan Nationals identified by Project Rousseau, Inc. and identified in Dkt. No. 16 to Pakistan, Afghanistan, or any other third country pending further order of this Court.
@@ -168,8 +168,8 @@ claims:
   read: fetched
   source_kind: primary
   id: u8
-  outcome: verified
-  checked: '2026-12-09'
+  outcome: unreachable
+  checked: '2026-12-18'
 - type: quote
   value: is EXTENDED pending further order of this Court
   span: ORDERED that the Temporary Restraining Order (Dkt. No. 8) is EXTENDED pending further order of this Court
@@ -177,8 +177,8 @@ claims:
   read: fetched
   source_kind: primary
   id: u9
-  outcome: verified
-  checked: '2026-12-09'
+  outcome: unreachable
+  checked: '2026-12-18'
 - type: quote
   value: manifested for a Special High-Risk Charter (SHRC) flight to Afghanistan
   qualifier: scheduled for November 3, 2026
@@ -188,7 +188,7 @@ claims:
   source_kind: secondary
   id: u10
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: date
   value: December 18
   qualifier: deadline to file a response
@@ -198,7 +198,7 @@ claims:
   source_kind: primary
   id: u11
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: date
   value: January 11, 2027
   qualifier: reply, if any
@@ -208,7 +208,7 @@ claims:
   source_kind: primary
   id: u12
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: date
   value: December 8
   qualifier: would file its opposition
@@ -218,7 +218,7 @@ claims:
   source_kind: primary
   id: u13
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: date
   value: December 15
   qualifier: reply, if any
@@ -228,7 +228,7 @@ claims:
   source_kind: primary
   id: u14
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
 - type: quote
   value: John Doe and Jane Doe Plaintiffs
   qualifier: pending the outcome of this litigation
@@ -238,7 +238,67 @@ claims:
   source_kind: primary
   id: u15
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-18'
+- type: date
+  value: January 11, 2027
+  qualifier: shall be filed by
+  span: Defendants opposition to Plaintiffs motion for a preliminary injunction, as well as Defendants motion to dismiss the amended complaint, shall be filed by January 11, 2027;
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.676381/gov.uscourts.nysd.676381.44.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-18'
+- type: date
+  value: February 5, 2027
+  qualifier: shall be filed by
+  span: Plaintiffs reply in further support of their motion for a preliminary injunction, as well Plaintiffs opposition to Defendants motion to dismiss, shall be filed by February 5, 2027; and
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.676381/gov.uscourts.nysd.676381.44.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: departed the United States voluntarily
+  qualifier: voluntarily
+  span: Subsequently, John Doe 4 departed the United States voluntarily, and he is no longer in the United States.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.676381/gov.uscourts.nysd.676381.45.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: never took off
+  qualifier: never took off
+  span: The November 3 deportation flight never took off.
+  url: https://theappeal.org/ice-cancels-deportation-flights-for-afghan-war-refugees-but-continues-to-jail-them/
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: were canceled
+  qualifier: were canceled
+  span: Both charter flights meant to carry Afghans to Pakistan this month were canceled.
+  url: https://updates.afghanevac.org/p/afghanevac-weekly-update-november-455
+  read: fetched
+  source_kind: secondary
+  id: u20
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: two Afghans, a Cuban, and an Iranian
+  qualifier: November 29
+  span: Then, early Sunday morning, November 29, a deportation flight left Louisiana. On it were two Afghans, a Cuban, and an Iranian.
+  url: https://updates.afghanevac.org/p/afghanevac-weekly-update-november-455
+  read: fetched
+  source_kind: secondary
+  id: u21
+  outcome: verified
+  checked: '2026-12-18'
 sources:
 - title: Trump administration set to deport Afghan refugees to Pakistan
   url: https://www.nbcnews.com/news/us-news/trump-administration-set-deport-afghan-refugees-pakistan-rcna606059
@@ -346,3 +406,11 @@ Judge Caproni's temporary restraining order sat in a case that was then assigned
 ## Update (2026-12-07, filing date): Plaintiffs say a November 3 charter was postponed; the government asks to delay its injunction response
 
 Plaintiffs' preliminary-injunction motion asks the court to bar removal of the John Doe and Jane Doe plaintiffs only. Their memorandum quotes an ICE officer's declaration in another case saying one plaintiff was "manifested for a Special High-Risk Charter (SHRC) flight to Afghanistan" scheduled for November 3, 2026. The same quotation says that flight was postponed. The government's letter asks, on plaintiffs' consent, to move its response from December 8 to December 18. It asks to move the reply from December 15 to January 11, 2027. The December 8 docket entry is an order on that request, and its text is not in RECAP.
+
+## Update (2026-12-17, order date): The government's injunction response moves to January 11, 2027, folded into a motion to dismiss
+
+Judge Marrero's order sets the government's opposition to the preliminary-injunction motion, together with its motion to dismiss the amended complaint, for January 11, 2027. The order sets the plaintiffs' reply, together with their opposition to the motion to dismiss, for February 5, 2027. This replaces the earlier order, which had set the government's response for Dec. 18. The government asked for the change on judicial-economy grounds, and plaintiffs consented.
+
+In a separate letter the same day, plaintiffs ask the court to drop one of the Doe plaintiffs because, their lawyer's declaration says, he "departed the United States voluntarily." The declaration says he had been released from ICE custody about a month earlier. Defendants consented.
+
+The Appeal reported, citing an advocate, that the Nov. 3 flight "never took off." AfghanEvac, an advocacy group, said both charter flights to Pakistan planned for November "were canceled." No report of a Pakistan-bound flight departing has been found. The same group said a flight left Louisiana on November 29 carrying "two Afghans, a Cuban, and an Iranian," and was reported to have dropped them in Guyana.
