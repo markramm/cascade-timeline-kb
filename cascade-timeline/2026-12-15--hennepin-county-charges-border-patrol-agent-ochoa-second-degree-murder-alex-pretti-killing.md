@@ -213,6 +213,42 @@ claims:
   id: u6
   outcome: verified
   checked: '2026-12-17'
+- type: date
+  value: Thursday
+  span: Greg Abbott’s office said Thursday it had not received an extradition request for the Border Patrol agent charged in the deadly shooting
+  url: https://katv.com/news/nation-world/no-extradition-request-for-cbp-border-patrol-agent-jesus-ochoa-charged-in-alex-pretti-killing-texas-governor-greg-abbott-minneapolis-shooting-immigration-crackdown-murder-hennepin-county-attorney-moriarty-nationwide-arrest-warrant
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: Spokespersons for the local sheriff’s office and McAllen police said Wednesday that Ochoa was not in their custody.
+  span: Spokespersons for the local sheriff’s office and McAllen police said Wednesday that Ochoa was not in their custody.
+  url: https://www.denvergazette.com/2026/12/17/minnesota-urges-federal-agent-charged-in-prettis-death-to-surrender/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: It was unknown if Ochoa had an attorney.
+  span: It was unknown if Ochoa had an attorney.
+  url: https://www.denvergazette.com/2026/12/17/minnesota-urges-federal-agent-charged-in-prettis-death-to-surrender/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: stand with and will continue to defend our member, Border Patrol Agent Jesus Ochoa
+  span: The union that represents Border Patrol workers, the National Border Patrol Council, wrote in a post on X that its members “stand with and will continue to defend our member, Border Patrol Agent Jesus Ochoa” against the charges.
+  url: https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-17'
 tags:
 - ice-violence
 - border-patrol
@@ -273,6 +309,21 @@ sources:
   publisher: HuffPost
   date: '2026-12-16'
   tier: 2
+- title: 'No extradition request for CBP agent charged in Alex Pretti killing: Texas governor'
+  url: https://katv.com/news/nation-world/no-extradition-request-for-cbp-border-patrol-agent-jesus-ochoa-charged-in-alex-pretti-killing-texas-governor-greg-abbott-minneapolis-shooting-immigration-crackdown-murder-hennepin-county-attorney-moriarty-nationwide-arrest-warrant
+  publisher: KATV
+  date: '2026-12-17'
+  tier: 2
+- title: Minnesota urges federal agent charged in Pretti's death to surrender
+  url: https://www.denvergazette.com/2026/12/17/minnesota-urges-federal-agent-charged-in-prettis-death-to-surrender/
+  publisher: Denver Gazette (AP)
+  date: '2026-12-17'
+  tier: 2
+- title: Immigration agent charged with Alex Pretti's murder referred to protests as a well-funded criminal enterprise
+  url: https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837
+  publisher: NBC News
+  date: '2026-12-16'
+  tier: 1
 coverage:
   - url: https://theramm.transparencycascade.org/p/one-second-after-the-gun-was-gone
     title: "One Second After the Gun Was Gone"
@@ -298,6 +349,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-17'
+  date_kind: report date
+  heading: Ochoa remains out of custody, his counsel is unknown, and no extradition request has reached Texas
+  claims:
+  - u7
+  - u8
+  - u9
+  - u10
+  event_date_claim: u7
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa on 12/15/2026 over the killing of Alex Pretti in Minneapolis. The complaint, filed in Hennepin County District Court, charges two counts: "Murder - 2nd Degree - With Intent-Not Premeditated" and "Murder - 2nd Degree - Without Intent - While Committing a Felony" (the underlying felony: "assault in the second degree while using a firearm"). Each carries a stated "Maximum Sentence: 40 YEARS". The Star Tribune reports that "The Hennepin County Attorney's office charged Customs and Border Protection agent Jesus Ochoa"; the complaint is also signed by an "Assistant Attorney General". The complaint describes Ochoa as a Border Patrol agent employed by U.S. Customs and Border Protection, a law enforcement agency within the Department of Homeland Security, and says he has been a Border Patrol agent since 2018. These are charges, not findings; Ochoa has not been convicted. MPR reports: "Prosecutors did not charge other federal agents involved in the fatal shooting."
@@ -313,3 +376,7 @@ Context: the killing ([[2026-01-24--border-patrol-kills-alex-pretti-legal-observ
 ## Update (2026-12-15, statement date): DHS and former Border Patrol commander Bovino respond to the charge
 
 The Department of Homeland Security said on social media: “This is nothing more than politically motivated retaliation by the same Democrats that continue to release violent criminal illegal aliens from jail who rape and murder innocent Americans. Federal officers acting in the course of their official duties can only be investigated and charged by other Federal agencies.” Gregory Bovino, who retired from his role in March, posted a statement on December 15 that said: “The Border Patrol Agent charged by extremist Minnesota prosecutors is a hero.” It continued: “The CBP Commissioner (Rodney Scott) still remains silent on the Minnesota operation, except to surrender it to those communists, but I won’t.” and “Let’s charge Mayor Frey, the Mayor of Minneapolis for inciting this violence AGAINST Border Patrol.”
+
+## Update (2026-12-17, report date): Ochoa remains out of custody, his counsel is unknown, and no extradition request has reached Texas
+
+Texas Governor Greg Abbott's office said Thursday it had not received an extradition request for the Border Patrol agent. The Associated Press reports that spokespersons for the local sheriff's office and McAllen police said Wednesday that Ochoa was not in their custody. The AP also reports: "It was unknown if Ochoa had an attorney." No federal removal notice or Supremacy Clause filing was found in CourtListener or in the news read for this update. The National Border Patrol Council, the union that represents Border Patrol workers, wrote in a post on X that its members "stand with and will continue to defend our member, Border Patrol Agent Jesus Ochoa" against the charges. That is a union's public statement; no source read reports who represents Ochoa in court.
