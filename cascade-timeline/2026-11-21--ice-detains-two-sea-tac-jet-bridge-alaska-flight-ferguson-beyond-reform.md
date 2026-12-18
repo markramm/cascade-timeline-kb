@@ -329,6 +329,69 @@ claims:
   id: u20
   outcome: verified
   checked: '2026-12-06'
+- type: date
+  value: December 8
+  span: voted December 8 for an independent investigation of the events and what Port officials were told before the arrests
+  url: https://www.postalley.org/2026/12/14/port-commission-seeks-answers-to-ice-arrests-at-sea-tac/
+  read: fetched
+  source_kind: secondary
+  id: u21
+  outcome: verified
+  checked: '2026-12-17'
+- type: quote
+  value: shall establish a complete timeline of the events surrounding the November 21, 2026, incident
+  span: shall establish a complete timeline of the events surrounding the November 21, 2026, incident
+  url: https://www.postalley.org/2026/12/14/port-commission-seeks-answers-to-ice-arrests-at-sea-tac/
+  read: fetched
+  source_kind: secondary
+  id: u22
+  outcome: verified
+  checked: '2026-12-17'
+- type: date
+  value: Wednesday
+  span: An immigration judge on Wednesday granted bond for a father arrested by Immigration and Customs Enforcement at Seattle-Tacoma International Airport last month, paving the way for his release from detention at the Northwest ICE Processing Center in Tacoma.
+  url: https://www.chronline.com/stories/in-sea-tac-ice-arrest-judge-allows-release-of-father-not-daughter,413617
+  read: fetched
+  source_kind: secondary
+  id: u23
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: granted bond
+  span: An immigration judge on Wednesday granted bond for a father arrested by Immigration and Customs Enforcement at Seattle-Tacoma International Airport last month, paving the way for his release from detention at the Northwest ICE Processing Center in Tacoma.
+  url: https://www.chronline.com/stories/in-sea-tac-ice-arrest-judge-allows-release-of-father-not-daughter,413617
+  read: fetched
+  source_kind: secondary
+  id: u24
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: must remain detained
+  span: But the judge said his daughter, arrested at the same time, must remain detained.
+  url: https://www.chronline.com/stories/in-sea-tac-ice-arrest-judge-allows-release-of-father-not-daughter,413617
+  read: fetched
+  source_kind: secondary
+  id: u25
+  outcome: verified
+  checked: '2026-12-17'
+- type: attribution
+  value: overstayed their visas
+  span: DHS alleges both the father and daughter overstayed their visas.
+  url: https://www.kuow.org/immigration/2026-12-16/father-arrested-by-ice-at-sea-tac-to-be-released-daughter-remains-in-custody
+  read: fetched
+  source_kind: secondary
+  id: u26
+  outcome: verified
+  checked: '2026-12-17'
+- type: posture
+  value: pending habeas corpus petitions
+  span: Both father and daughter have pending habeas corpus petitions in federal court, which also ask for release from federal custody.
+  url: https://www.kuow.org/immigration/2026-12-16/father-arrested-by-ice-at-sea-tac-to-be-released-daughter-remains-in-custody
+  read: fetched
+  source_kind: secondary
+  id: u27
+  outcome: verified
+  checked: '2026-12-17'
 tags:
 - detention
 - ice-enforcement
@@ -374,6 +437,21 @@ sources:
   url: https://www.opb.org/article/2026/12/04/sea-tac-airport-father-daughter-ice-arrest-sue-government-unlawful-detention/
   publisher: OPB (KUOW)
   date: '2026-12-04'
+  tier: 2
+- title: Port Commission seeks Answers to ICE Arrests at Sea-Tac
+  url: https://www.postalley.org/2026/12/14/port-commission-seeks-answers-to-ice-arrests-at-sea-tac/
+  publisher: Post Alley
+  date: '2026-12-14'
+  tier: 2
+- title: In Sea-Tac ICE arrest, judge allows release of father, not daughter
+  url: https://www.chronline.com/stories/in-sea-tac-ice-arrest-judge-allows-release-of-father-not-daughter,413617
+  publisher: The Daily Chronicle (Seattle Times)
+  date: '2026-12-17'
+  tier: 2
+- title: Father wins release after Sea-Tac ICE arrest, reluctant to leave daughter still in detention
+  url: https://www.kuow.org/immigration/2026-12-16/father-arrested-by-ice-at-sea-tac-to-be-released-daughter-remains-in-custody
+  publisher: KUOW
+  date: '2026-12-16'
   tier: 2
 coverage:
   - url: https://theramm.transparencycascade.org/p/the-mask-law-washington-already-has
@@ -424,6 +502,29 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-08'
+  date_kind: commission vote date
+  heading: Port Commission votes for an independent investigation of the jet-bridge arrests
+  claims:
+  - u21
+  - u22
+  event_date_claim: u21
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
+- date: '2026-12-16'
+  date_kind: bond hearing date
+  heading: Immigration judge grants the father bond; the daughter stays detained
+  claims:
+  - u23
+  - u24
+  - u25
+  - u26
+  - u27
+  event_date_claim: u23
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 
@@ -446,3 +547,11 @@ The Port of Seattle and Seattle-Tacoma International Airport now say they did re
 ## Update (2026-12-04, publication date of the report on the filings): Father and daughter file habeas petitions; warrant filed hours after the arrest
 
 The father and daughter detained on the Sea-Tac jet bridge each filed habeas corpus petitions in the U.S. District Court for the Western District of Washington, saying their detention is unlawful. According to the father's petition, an administrative warrant was filed hours after he was taken into custody. Both are held at the Northwest ICE Processing Center in Tacoma, and government attorneys have until Dec. 16 and Dec. 17 to respond.
+
+## Update (2026-12-08, commission vote date): Port Commission votes for an independent investigation of the jet-bridge arrests
+
+The Port of Seattle Commission voted December 8 for an independent investigation of the events and what Port officials were told before the arrests. According to the Commission's order, the investigator "shall establish a complete timeline of the events surrounding the November 21, 2026, incident."
+
+## Update (2026-12-16, bond hearing date): Immigration judge grants the father bond; the daughter stays detained
+
+An immigration judge on Wednesday granted bond for a father arrested by Immigration and Customs Enforcement at Seattle-Tacoma International Airport last month, paving the way for his release from detention at the Northwest ICE Processing Center in Tacoma. But the judge said his daughter, arrested at the same time, must remain detained. DHS alleges both the father and daughter overstayed their visas. Both father and daughter have pending habeas corpus petitions in federal court, which also ask for release from federal custody.
