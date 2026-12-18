@@ -78,6 +78,11 @@ sources:
     publisher: CourtListener (federal docket)
     date: '2026-08-25'
     tier: 1
+  - title: Defendants' Answer, Streever v. Mullin, No. 1:26-cv-02356 (D.D.C.), ECF 30
+    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.294184/gov.uscourts.dcd.294184.30.0.pdf
+    publisher: U.S. District Court for the District of Columbia via CourtListener RECAP
+    date: '2026-12-17'
+    tier: 1
 capture_lanes:
   - Civil Rights Suppression
   - Surveillance State
@@ -121,6 +126,8 @@ claims:
   url: https://www.courthousenews.com/wp-content/uploads/2026/07/streever-dhs-ice-house-visit-lawsuit.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - id: c1
   type: attribution
   value: "had not informed the ICE agents, or anyone else, of the name of the hotel"
@@ -129,6 +136,8 @@ claims:
   url: https://www.courthousenews.com/wp-content/uploads/2026/07/streever-dhs-ice-house-visit-lawsuit.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - id: c2
   type: attribution
   value: "at least two"
@@ -137,8 +146,69 @@ claims:
   url: https://www.pbs.org/newshour/nation/new-york-man-suing-after-ice-sent-officers-to-his-home-over-an-email
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-18'
+- type: date
+  value: December 17, 2026
+  span: 'Document 30 Dated: December 17, 2026 Washington, DC Filed 12/17/26 Page 18 of 18 Respectfully submitted, JEANINE FERRIS PIRRO United States Attorney'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.294184/gov.uscourts.dcd.294184.30.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: entitled “Warning Notice”
+  span: The allegations in paragraph 7 are admitted only to the extent that Senior Special Agents (“SSAs”) Brodie and Henry went to Streever’s house in Rochester, New York, met Plaintiff’s spouse there, spoke with her, and left a one-page document entitled “Warning Notice” requesting that she provide the letter to her spouse and requesting that Plaintiff call the SSAs.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.294184/gov.uscourts.dcd.294184.30.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: requesting that she provide the letter to her spouse
+  span: The allegations in paragraph 7 are admitted only to the extent that Senior Special Agents (“SSAs”) Brodie and Henry went to Streever’s house in Rochester, New York, met Plaintiff’s spouse there, spoke with her, and left a one-page document entitled “Warning Notice” requesting that she provide the letter to her spouse and requesting that Plaintiff call the SSAs.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.294184/gov.uscourts.dcd.294184.30.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: directs DHS and its component agencies, including ICE and OPR
+  span: The allegations of the first sentence in paragraph 30 are admitted only to the extent that Defendant Mullin directs DHS and its component agencies, including ICE and OPR.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.294184/gov.uscourts.dcd.294184.30.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: assert a legal conclusion
+  span: The remaining allegations assert a legal conclusion to which no response is required.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.294184/gov.uscourts.dcd.294184.30.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-18'
 approved_names:
   - Renee Nicole
+updates:
+- date: '2026-12-17'
+  date_kind: filing date
+  heading: Government's answer to the complaint
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-hsi-dhs-streever-warning-notice
 ---
 
 ## Opening paragraph
@@ -179,3 +249,11 @@ The notices themselves invert their own stated legal basis: Gonyea's citation of
 - [[primary-source-ice-opr-warning-notice-gonyea-2026-06-23]] — the authenticated primary-source transcription of Gonyea's notice
 - [[verify-ice-warning-notice-policy-pattern-claim]] — the verification establishing the two-instance count and correcting the four-case overclaim
 - [[cbp-arrival-declaration-data-hsi-locate-streever-hotel]] — resolved mechanism note: CBP inbound-destination data, not a data broker or financial trace
+
+## Update (2026-12-17, filing date): Government's answer to the complaint
+
+The government filed its answer to the complaint on December 17, 2026. The answer is the government's own admissions and denials in a pleading, not a finding by the Court.
+
+On the Streever notice, the answer says Senior Special Agents Brodie and Henry went to his home and left a one-page document entitled “Warning Notice”. The answer describes that document as “requesting that she provide the letter to her spouse”.
+
+On authority, the answer says Mullin “directs DHS and its component agencies, including ICE and OPR”. The answer says the remaining allegations “assert a legal conclusion”.
