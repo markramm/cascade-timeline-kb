@@ -61,6 +61,24 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-18'
+- id: c6
+  type: date
+  value: December 17, 2026
+  span: This rule is effective on December 17, 2026.
+  url: https://www.federalregister.gov/d/2026-23320
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
+- id: c7
+  type: quote
+  value: reducing the appeal period from 30 days to 10 days for all cases
+  span: In the IFR, the Department stated that it had reconsidered the appeal timeline before the Board and was “reducing the appeal period from 30 days to 10 days for all cases” except for certain cases involving asylum applications.
+  url: https://www.federalregister.gov/d/2026-23320
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 tags:
 - immigration-courts
 - bia
@@ -78,10 +96,15 @@ sources:
   url: https://www.yahoo.com/news/us/articles/judge-blocks-trumps-plan-fast-140614564.html
   date: '2026-12-17'
   tier: 2
+- title: Appellate Procedures for the Board of Immigration Appeals (final rule)
+  publisher: Federal Register
+  url: https://www.federalregister.gov/d/2026-23320
+  date: '2026-11-17'
+  tier: 1
 related_events:
 - 2025-12-08--immigration-judge-purge-100-judges-fired
 ---
 
 Newsweek, via Yahoo, reported that U.S. District Judge Randolph Moss in Washington, D.C., issued the ruling on Wednesday, one day before the new regulations were scheduled to take effect. The changes would have reduced the deadline for filing most appeals with the Board of Immigration Appeals (BIA) from 30 days to 10 days. "Even generously read, the Rule is at war with itself," Moss wrote. Moss temporarily blocked those provisions while allowing other parts of the administration's overhaul to proceed.
 
-The Executive Office for Immigration Review responded: "The district court made several errors of law and mischaracterized EOIR's position and reasoning. We are reviewing appellate options." This account rests on a single secondary report; the opinion and the Federal Register rule were not read for this entry.
+The Executive Office for Immigration Review responded: "The district court made several errors of law and mischaracterized EOIR's position and reasoning. We are reviewing appellate options." The Federal Register final rule, final rule on appellate procedures for the Board of Immigration Appeals states that it is effective on December 17, 2026, and describes the Department's earlier interim rule as "reducing the appeal period from 30 days to 10 days for all cases" except for certain cases involving asylum applications. The court opinion itself was not read for this entry.
