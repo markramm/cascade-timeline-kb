@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-08-06--aclu-doj-voter-database-12-states-complied-5-suits-dismissed
 date: '2026-08-06'
-title: "ACLU Suit Against DOJ National Voter Database Proceeds as 12 States Comply Voluntarily, Courts Dismiss 5 State Challenges"
+title: "ACLU Says At Least 12 States Complied Voluntarily With DOJ Voter-Data Demands; Common Cause Summary-Judgment Memo Names 18"
 importance: 8
 status: confirmed
 tags:
@@ -18,7 +18,7 @@ sources:
   - title: "Voting Rights Groups Sue DOJ to Block National Voter Surveillance-and-Purge Database"
     url: "https://www.aclu.org/press-releases/voting-rights-groups-sue-doj-to-block-national-voter-surveil-and-purge-database"
     publisher: "ACLU"
-    date: '2026-08-06'
+    date: '2026-04-21'
     tier: 2
   - title: "Common Cause v. U.S. Department of Justice — Case Page"
     url: "https://www.aclu.org/cases/common-cause-v-u-s-department-of-justice"
@@ -49,3 +49,9 @@ This is a status update on the suit this corpus first captured at filing ([[2026
 **The compulsion-versus-compliance asymmetry the entry describes holds and sharpens:** DOJ's litigation record is 0-23, and eighteen states handed the data over without being ordered to. The database does not depend on winning.
 
 Full working: [[research-doj-voter-database-compliant-states-and-docket-2026-08-27]].
+
+## Correction (added 2026-12-18): what the cited ACLU release says and when
+
+The ACLU press release cited here is dated April 21, 2026, not August 6, 2026. The release says "At least twelve states, including Alaska, Arkansas, Indiana, Louisiana, Mississippi, Nebraska, Ohio, Oklahoma, South Dakota, Tennessee, Texas, and Wyoming, have voluntarily complied." So the twelve are named in the release, and the earlier statement above that they were unnamed is wrong.
+
+The release does not report the five court dismissals the earlier title cited, and the Brennan Center report listed as the second source carries a 2025 publication date. The dismissals are covered by the dated entries linked above. The title now states only what the ACLU release and the Common Cause memorandum support. The entry id and date are left unchanged because other entries link to this id; the conductor may decide whether to rename and re-date it.

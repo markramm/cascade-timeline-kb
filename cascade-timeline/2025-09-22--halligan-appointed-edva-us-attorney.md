@@ -30,6 +30,16 @@ sources:
   publisher: E.D. Va. via RECAP
   date: '2025-11-24'
   tier: 1
+- title: United States v. Comey, No. 1:25-cr-272 (E.D. Va.), ECF 60-1, Exhibit A to motion to dismiss
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582135/gov.uscourts.vaed.582135.60.1.pdf
+  publisher: E.D. Va. via RECAP
+  date: '2025-10-20'
+  tier: 1
+- title: United States v. Comey, ECF 60, motion to dismiss the indictment
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582135/gov.uscourts.vaed.582135.60.0.pdf
+  publisher: E.D. Va. via RECAP
+  date: '2025-10-20'
+  tier: 1
 claims:
 - id: c1
   type: date
@@ -94,7 +104,56 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-14'
+- type: date
+  value: 10/20/25
+  span: Document 60-1 Filed 10/20/25
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582135/gov.uscourts.vaed.582135.60.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: Exhibit A
+  span: JAMES B. COMEY JR.’S MOTION TO DISMISS INDICTMENT Exhibit A
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582135/gov.uscourts.vaed.582135.60.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-18'
+- type: figure
+  value: 60-1
+  span: Document 60-1 Filed 10/20/25
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582135/gov.uscourts.vaed.582135.60.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-18'
+- type: figure
+  value: Order No. 6402-2025
+  span: 'Pamela Bondi, Attorney General, Order No. 6402-2025: Authorizing Lindsey Halligan To Be The Interim United States Attorney For The Eastern District of Virginia During The Vacancy In That Office (Sept. 22, 2025) (“Halligan Appointment Sheet”), Exhibit A.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.582135/gov.uscourts.vaed.582135.60.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-18'
 event_date_claim: c1
+updates:
+- date: '2025-10-20'
+  date_kind: filing date
+  heading: Order No. 6402-2025 is Exhibit A to Comey's motion to dismiss
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: oversight-2027
 ---
 
 The Attorney General issued Att’y Gen. Order No. 6402-2025 on September 22, 2025, “authorizing Lindsey Halligan to be the Interim United States Attorney for the Eastern District of Virginia during the vacancy in that office.”
@@ -108,3 +167,7 @@ The court quoted a message from President Trump addressed to “Pam” that incl
 The court described Halligan as “a former White House aide with no prior prosecutorial experience.”
 
 Judge Cameron McGowan Currie later held the appointment invalid and dismissed the Comey and James indictments without prejudice: see [[2025-11-24--halligan-indictments-dismissed-appointment-unconstitutional]].
+
+## Update (2025-10-20, filing date): Order No. 6402-2025 is Exhibit A to Comey's motion to dismiss
+
+James Comey's motion to dismiss the indictment was filed on 10/20/25, the date stamped on the docket. Its Exhibit A is docketed as 60-1. Comey's motion cites the Attorney General's Order No. 6402-2025 as that exhibit.
