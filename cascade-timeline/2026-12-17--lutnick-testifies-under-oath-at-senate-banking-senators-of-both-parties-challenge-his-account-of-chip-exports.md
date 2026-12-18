@@ -233,6 +233,35 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-17'
+- type: date
+  value: December 17, 2026
+  span: 'December 17, 2026
+
+    Senator Kim Calls on Commerce Secretary Lutnick to Resign for Dereliction of Duty'
+  url: https://www.kim.senate.gov/press_release/senator-kim-calls-on-commerce-secretary-lutnick-to-resign-for-dereliction-of-duty/
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: I call on you to resign
+  span: "This is a disaster, an absolute failure, and I absolutely come out of this with zero confidence in your actions and I call on you to resign,”\n said Senator Kim."
+  url: https://www.kim.senate.gov/press_release/senator-kim-calls-on-commerce-secretary-lutnick-to-resign-for-dereliction-of-duty/
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-18'
+- type: attribution
+  value: Ranking Member of the Senate Banking Committee's Subcommittee on National Security and International Trade and Finance
+  span: Senator Andy Kim (D-N.J.), Ranking Member of the Senate Banking Committee’s Subcommittee on National Security and International Trade and Finance, demanded U.S. Commerce Secretary Howard Lutnick resign
+  url: https://www.kim.senate.gov/press_release/senator-kim-calls-on-commerce-secretary-lutnick-to-resign-for-dereliction-of-duty/
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-18'
 tags:
 - ai-industry
 - export-controls
@@ -266,6 +295,23 @@ sources:
   publisher: Associated Press via PBS News
   date: '2026-12-17'
   tier: 2
+- title: Senator Kim Calls on Commerce Secretary Lutnick to Resign for Dereliction of Duty
+  url: https://www.kim.senate.gov/press_release/senator-kim-calls-on-commerce-secretary-lutnick-to-resign-for-dereliction-of-duty/
+  publisher: Office of Sen. Andy Kim
+  date: '2026-12-17'
+  tier: 1
+updates:
+- date: '2026-12-17'
+  date_kind: hearing date
+  heading: Sen. Andy Kim calls on Lutnick to resign during the hearing
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: lutnick-nvidia-megaspeed-oversight
 ---
 
 Commerce Secretary Howard Lutnick testified on Thursday, December 17, 2026, at the Senate Banking Committee's hearing "Oversight of U.S. Export Controls." Sen. Jack Reed, a Democrat from Rhode Island, asked, "You're under oath, since assuming public office, have you ever discussed Cantor Fitzgerald business regarding USA Rare Earth or any other matters with your sons?" Lutnick answered, "No, and just so you know, no money has gone from the Commerce Department or the U.S. government to USA Rare Earth." Opening the hearing, Chairman Tim Scott of South Carolina told him, "Documents, emails and texts — they all have good memories," and, "This is your opportunity to tell us your side of the story."
@@ -277,3 +323,7 @@ Republican senators pressed him. GOP Sen. Katie Britt of Alabama said, "There is
 Democratic senators pressed him as well. Sen. Elizabeth Warren of Massachusetts said federal law says the Commerce Department is responsible and asked, "Are you responsible for anything that that team does, or do you just sit at the kiddie table?" Lutnick said, "I am an implementer." Sen. Mark Warner of Virginia questioned him over whether he took BIS agents off of their job to add to his personal security detail; Lutnick said he did not, and Warner replied, "I do not believe you at all, sir."
 
 Related: [[2026-12-02--commerce-says-lutnick-agreed-to-dec-17-transcribed-interview-under-oath-lutnick-then-posts-he-will-do-a-public-hearing]] (Commerce's earlier agreement to the appearance); [[2026-12-06--cbs-reports-doj-fbi-investigating-former-megaspeed-executive-alice-huang-for-possible-fara-or-section-951-violations]] (carries the hearing's indictment testimony as an update).
+
+## Update (2026-12-17, hearing date): Sen. Andy Kim calls on Lutnick to resign during the hearing
+
+Sen. Andy Kim (D-N.J.), Ranking Member of the Banking Committee's Subcommittee on National Security and International Trade and Finance, told Lutnick at the hearing: "I call on you to resign." His office's release, dated December 17, 2026, says he demanded that Lutnick resign.
