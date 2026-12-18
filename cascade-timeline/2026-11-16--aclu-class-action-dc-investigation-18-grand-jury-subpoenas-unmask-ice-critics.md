@@ -487,6 +487,51 @@ claims:
   id: u34
   outcome: verified
   checked: '2026-12-17'
+- type: date
+  value: December 14, 2026
+  span: 'Dated: December 14, 2026 Respectfully submitted, JEANINE FERRIS PIRRO United States Attorney'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u35
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: Defendants neither confirm nor deny the existence of any federal grand jury criminal investigation.
+  span: Defendants neither confirm nor deny the existence of any federal grand jury criminal investigation.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u36
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: 'Each Plaintiff has an adequate remedy at law: a motion to quash under Federal Rule of Criminal Procedure 17(c).'
+  span: 'Each Plaintiff has an adequate remedy at law: a motion to quash under Federal Rule of Criminal Procedure 17(c).'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u37
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: Congress has provided that the government may obtain a subscriber's name and other identifying information from a provider by means of a grand jury subpoena. 18 U.S.C. § 2703(c)(2).
+  span: Congress has provided that the government may obtain a subscriber’s name and other identifying information from a provider by means of a grand jury subpoena. 18 U.S.C. § 2703(c)(2).
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u38
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: Nor is it evidence of an improper purpose that, as Plaintiffs allege, a Special Assistant United States Attorney on assignment from the Department of Homeland Security requested subpoenas.
+  span: Nor is it evidence of an improper purpose that, as Plaintiffs allege, a Special Assistant United States Attorney on assignment from the Department of Homeland Security requested subpoenas.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u39
+  outcome: verified
+  checked: '2026-12-18'
 captured_by: capture-watch
 cluster: enforcement-funnel
 lane: Democratic Erosion
@@ -541,6 +586,11 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.29.0.pdf
   publisher: U.S. District Court for the District of Columbia
   date: '2026-12-16'
+  tier: 1
+- title: ECF 28, Defendants' combined response to the PI and TRO motions, Bluesky Poster 1 v. Pirro, No. 1:26-cv-04054 (D.D.C.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.28.0.pdf
+  publisher: D.D.C. via CourtListener RECAP
+  date: '2026-12-14'
   tier: 1
 updates:
 - date: '2026-12-09'
@@ -609,6 +659,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-subpoenas
+- date: '2026-12-14'
+  date_kind: filing date
+  heading: The government's opposition says defendants neither confirm nor deny a grand jury investigation and points plaintiffs to a motion to quash
+  claims:
+  - u35
+  - u36
+  - u37
+  - u38
+  - u39
+  event_date_claim: u35
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-subpoenas
 ---
 
 Four pseudonymous social media users filed a class action in the U.S. District Court for the District of Columbia on Monday, November 16 (filing date), challenging grand jury subpoenas that the ACLU says belong to an investigation called "Investigation 18," which targets people who anonymously criticize the Trump administration's immigration enforcement online. The ACLU says the subpoenas for the four users went to Bluesky, X (formerly known as Twitter), and Meta, and that the plaintiffs' initial filings point to 35 subpoenas related to Investigation 18. The case was filed under seal. AP reports that Chief Judge James Boasberg ordered it unsealed on Wednesday, and the ACLU said in a November 27, 2026 release that the unsealed filings were placed on the public docket that day.
@@ -642,3 +705,11 @@ In their reply in support of their application for a temporary restraining order
 On December 17, 2026 (order date), after a hearing, Chief Judge James Boasberg denied the plaintiffs' motion for a temporary restraining order, docketed together with their motion to certify a class. His minute order directs the plaintiffs to file any motions to quash "as grand-jury matters" by December 21, 2026, with the government's response due January 4, 2027, and any reply by January 11, 2027.
 
 The same order says: "The Government shall not review any information returned to it by subpoenaed companies regarding Plaintiffs until further Order of the Court." The parties must file a joint status report by December 21, 2026, on how they wish to proceed on the motion for a preliminary injunction.
+
+## Update (2026-12-14, filing date): The government's opposition says defendants neither confirm nor deny a grand jury investigation and points plaintiffs to a motion to quash
+
+On December 14, 2026 (filing date), the defendants filed a combined response opposing the plaintiffs' preliminary-injunction and TRO motions. A footnote states: "Defendants neither confirm nor deny the existence of any federal grand jury criminal investigation."
+
+The argument section begins: "Each Plaintiff has an adequate remedy at law: a motion to quash under Federal Rule of Criminal Procedure 17(c)." On the plaintiffs' claim of an improper purpose, the brief says "Congress has provided that the government may obtain a subscriber's name and other identifying information from a provider by means of a grand jury subpoena. 18 U.S.C. § 2703(c)(2)." It also says "Nor is it evidence of an improper purpose that, as Plaintiffs allege, a Special Assistant United States Attorney on assignment from the Department of Homeland Security requested subpoenas." The brief treats the assignment as the plaintiffs' allegation and does not itself state it.
+
+The brief is signed over Pirro's name by an assistant U.S. attorney in the office's Civil Division.
