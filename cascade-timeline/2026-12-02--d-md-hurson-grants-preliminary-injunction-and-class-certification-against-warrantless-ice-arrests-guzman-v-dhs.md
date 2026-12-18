@@ -5,7 +5,7 @@ date: '2026-12-02'
 title: D. Md. Judge Hurson Grants a Preliminary Injunction and Certifies a Class Against Warrantless ICE Arrests in Guzman v. DHS
 importance: 7
 status: confirmed
-verification: captured
+verification: source-verified
 event_date_claim: c1
 captured_by: investigation-research
 cluster: enforcement-funnel
@@ -17,62 +17,80 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - id: c2
   type: quote
-  value: "For the reasons stated on the open record today"
-  span: "For the reasons stated on the open record today"
+  value: For the reasons stated on the open record today
+  span: For the reasons stated on the open record today
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - id: c3
   type: quote
-  value: "motion for preliminary injunction, ECF 5, is GRANTED"
-  span: "motion for preliminary injunction, ECF 5, is GRANTED"
+  value: motion for preliminary injunction, ECF 5, is GRANTED
+  span: motion for preliminary injunction, ECF 5, is GRANTED
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - id: c4
   type: figure
-  value: "$100"
-  span: "Plaintiffs are DIRECTED to pay a bond of$100"
+  value: $100
+  span: Plaintiffs are DIRECTED to pay a bond of$100
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - id: c5
   type: quote
-  value: "motion for class certification, ECF 8, is GRANTED"
-  span: "motion for class certification, ECF 8, is GRANTED"
+  value: motion for class certification, ECF 8, is GRANTED
+  span: motion for class certification, ECF 8, is GRANTED
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - id: c6
   type: quote
-  value: "All persons who, since January 20, 2025, have been or will be arrested in the District of Maryland for alleged immigration violations without a warrant and without a pre-arrest, individualized assessment of probable cause that the person poses an escape risk"
-  span: "All persons who, since January 20, 2025, have been or will be arrested in the District of Maryland for alleged immigration violations without a warrant and without a pre-arrest, individualized assessment of probable cause that the person poses an escape risk"
+  value: All persons who, since January 20, 2025, have been or will be arrested in the District of Maryland for alleged immigration violations without a warrant and without a pre-arrest, individualized assessment of probable cause that the person poses an escape risk
+  span: All persons who, since January 20, 2025, have been or will be arrested in the District of Maryland for alleged immigration violations without a warrant and without a pre-arrest, individualized assessment of probable cause that the person poses an escape risk
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - id: c7
   type: figure
-  value: "72 hours"
-  span: "Defendants shall, within 72 hours of the issuance of this Order, transmit a copy of this Order to Defendants' officers, employees, agents, and contractors"
+  value: 72 hours
+  span: Defendants shall, within 72 hours of the issuance of this Order, transmit a copy of this Order to Defendants' officers, employees, agents, and contractors
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - id: c8
   type: figure
-  value: "14 days"
-  span: "Within 14 days of this Order and every 14 days thereafter until this litigation is terminated or the Court rules otherwise, Defendants SHALL release to Plaintiffs' counsel the documentation describing each warrantless immigration arrest"
+  value: 14 days
+  span: Within 14 days of this Order and every 14 days thereafter until this litigation is terminated or the Court rules otherwise, Defendants SHALL release to Plaintiffs' counsel the documentation describing each warrantless immigration arrest
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - id: c9
   type: quote
-  value: "as required by 8 U.S.C. \u00a7 1357(a)(2) and 8 C.F.R. \u00a7 287.8(c)(2)(ii)"
-  span: "as required by 8 U.S.C. \u00a7 1357(a)(2) and 8 C.F.R. \u00a7 287.8(c)(2)(ii)"
+  value: as required by 8 U.S.C. § 1357(a)(2) and 8 C.F.R. § 287.8(c)(2)(ii)
+  span: as required by 8 U.S.C. § 1357(a)(2) and 8 C.F.R. § 287.8(c)(2)(ii)
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.65.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-18'
 - type: date
   value: 12/04/26
   span: Case 1:26-cv-03579-BAH Document 66 Filed 12/04/26 Page 1 of 59
@@ -81,7 +99,7 @@ claims:
   source_kind: primary
   id: u1
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-18'
 - type: figure
   value: '59'
   span: Case 1:26-cv-03579-BAH Document 66 Filed 12/04/26 Page 1 of 59
@@ -91,7 +109,7 @@ claims:
   qualifier: pages
   id: u2
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-18'
 - type: quote
   value: finds that Plaintiffs have established a high likelihood of success
   span: The Court finds that Plaintiffs have established a high likelihood of success in establishing
@@ -100,7 +118,7 @@ claims:
   source_kind: primary
   id: u3
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-18'
 - type: quote
   value: sorely lacking in critical detail and legally indefensible
   span: The Court finds this explanation sorely lacking in critical detail and legally indefensible.
@@ -109,7 +127,7 @@ claims:
   source_kind: primary
   id: u4
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-18'
 - type: quote
   value: was unable to provide basic information
   span: counsel for Defendants was unable to provide basic information such as how many of the 6,999 non-custodial arrests analyzed by Plaintiffs
@@ -118,7 +136,7 @@ claims:
   source_kind: primary
   id: u5
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-18'
 - type: figure
   value: 6,999
   span: counsel for Defendants was unable to provide basic information such as how many of the 6,999 non-custodial arrests analyzed by Plaintiffs
@@ -128,7 +146,7 @@ claims:
   qualifier: non-custodial
   id: u6
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-18'
 - type: quote
   value: inability to provide more detail about ICE ERO arrests occurring in Maryland
   span: counsels' inability to provide more detail about ICE ERO arrests occurring in Maryland leads the Court to conclude that records of the kind described in the reporting requirement are not being
@@ -137,7 +155,7 @@ claims:
   source_kind: primary
   id: u7
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-18'
 - type: quote
   value: appear nowhere in the Stafford opinion
   span: the quotes Defendants attribute to Stafford appear nowhere in the Stafford opinion.
@@ -146,7 +164,7 @@ claims:
   source_kind: primary
   id: u8
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-18'
 - type: attribution
   value: the same false
   span: Defendants previously presented the same false
@@ -155,7 +173,61 @@ claims:
   source_kind: primary
   id: u9
   outcome: verified
-  checked: '2026-12-14'
+  checked: '2026-12-18'
+- type: date
+  value: 12/04/26
+  span: Case 1:26-cv-03579-BAH Document 66 Filed 12/04/26 Page 1 of 59
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: INA's jurisdiction-stripping provisions are inapplicable to this case
+  span: The Court agrees with Plaintiffs and finds that the INA's jurisdiction-stripping provisions are inapplicable to this case.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: have established irreparable harm to CASA, the Individual Plaintiffs, CASA's members, and putative class members
+  span: The Court is satisfied that Plaintiffs have established irreparable harm to CASA, the Individual Plaintiffs, CASA's members, and putative class members, and rejects Defendants' arguments as the same arguments rejected in the earlier standing analysis.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: Plaintiffs satisfy the numerosity requirement
+  span: Plaintiffs satisfy the numerosity requirement. They provide the Blair-Declaration, executed by Dr. Blair, "a social scientist with expertise in data analysis"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: The Court finds that both adequacy prongs are met here.
+  span: The Court finds that both adequacy prongs are met here.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-18'
+- type: quote
+  value: satisfies Rule 23(b)(2)
+  span: The proposed class satisfies Rule 23(b)(2) because Plaintiffs seek a sirigle, class-wide injunction that would end the challenged policy that Plaintiffs allege harms each putative class member.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-18'
 sources:
 - title: Memorandum Opinion, Guzman v. DHS, No. 1:26-cv-03579-BAH, ECF 66 (D. Md. Dec. 4, 2026)
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
@@ -177,6 +249,20 @@ updates:
   - u8
   - u9
   event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
+- date: '2026-12-04'
+  date_kind: order
+  heading: Hurson's opinion on jurisdiction, irreparable harm and class certification
+  claims:
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  event_date_claim: u10
   verification: source-verified
   captured_by: capture-watch
   cluster: enforcement-funnel
@@ -202,7 +288,7 @@ The docket records a motion hearing held on 12/02/26, and the order was entered 
 
 ## Research Gaps
 
-- [x] The memorandum opinion the order promises: entered 12/04/26 as ECF 66 (see the update below).
+- [x] The memorandum opinion the order promises: entered 12/04/26 (see the update below).
 - [ ] Whether defendants seek a stay or appeal to the Fourth Circuit.
 
 ## Related Entries
@@ -215,3 +301,11 @@ The docket records a motion hearing held on 12/02/26, and the order was entered 
 Judge Hurson's memorandum opinion, 59 pages long, was filed 12/04/26. It says the court "finds that Plaintiffs have established a high likelihood of success" on the claim that the individual plaintiffs' warrantless arrests were contrary to the statute and regulations. Of the explanation in an ICE deputy field office director's declaration for detaining plaintiff Samuel Guzman, the court wrote that it was "sorely lacking in critical detail and legally indefensible."
 
 The opinion also records what the government could not answer. Defense counsel, it says, "was unable to provide basic information" about the 6,999 non-custodial arrests plaintiffs analyzed. A footnote says that counsel's "inability to provide more detail about ICE ERO arrests occurring in Maryland" led the court to conclude that records of the kind the reporting requirement describes are not otherwise kept. The court also wrote that the quotes the government attributed to a Fourth Circuit opinion "appear nowhere in the Stafford opinion," and that the government had presented the same false quote to the court in a prior case.
+
+## Update (2026-12-04, order): Hurson's opinion on jurisdiction, irreparable harm and class certification
+
+The same opinion sets out the court's holdings on the rest of the motions. It states that the "INA's jurisdiction-stripping provisions are inapplicable to this case."
+
+On the remaining injunction factors, the court wrote that plaintiffs "have established irreparable harm to CASA, the Individual Plaintiffs, CASA's members, and putative class members."
+
+On class certification, the opinion holds that "Plaintiffs satisfy the numerosity requirement." It states: "The Court finds that both adequacy prongs are met here." It also holds that the proposed class meets Rule 23(b)(2).
