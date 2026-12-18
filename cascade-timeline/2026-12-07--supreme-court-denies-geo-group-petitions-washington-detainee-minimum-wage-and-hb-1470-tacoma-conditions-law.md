@@ -4,6 +4,11 @@ id: 2026-12-07--supreme-court-denies-geo-group-petitions-washington-detainee-min
 date: '2026-12-07'
 date_kind: order date
 title: "Supreme Court turns away GEO Group's appeals: Washington's detainee minimum-wage judgment and its Tacoma detention-conditions law stand"
+coverage:
+- title: "The Intercept: SCOTUS denies GEO appeal of Tacoma minimum-wage judgment"
+  url: https://theintercept.com/2026/12/16/ice-private-prisons-lawsuit-wages/
+  publisher: The Intercept
+  date: '2026-12-16'
 importance: 7
 status: confirmed
 event_date_claim: c1

@@ -3,6 +3,11 @@ type: timeline_event
 id: 2026-12-09--supreme-court-hears-dvd-third-country-removal-argument-26-426
 date: '2026-12-09'
 title: "Supreme Court Hears DHS v. D.V.D. (No. 26-426) on Third-Country Removals"
+coverage:
+- title: "Mother Jones: Baltimore nurse's son speaks at SCOTUS third-country removal rally"
+  url: https://www.motherjones.com/?p=1266434
+  publisher: Mother Jones
+  date: '2026-12-09'
 importance: 7
 status: confirmed
 lane: judicial-capture

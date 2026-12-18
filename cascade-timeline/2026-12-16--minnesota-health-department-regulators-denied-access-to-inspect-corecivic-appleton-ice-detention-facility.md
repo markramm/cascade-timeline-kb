@@ -5,6 +5,11 @@ date: '2026-12-16'
 date_kind: event date (unannounced inspection visit, per the agency's same-day release)
 date_is_publication_date: true
 title: Minnesota Health Department Regulators Escorted Out and Denied Access to Inspect CoreCivic's Appleton ICE Detention Facility
+coverage:
+- title: "Minnesota Reformer: health inspectors turned away from Appleton detention center (ledger capture, FOX 9 dates visit Wednesday)"
+  url: https://minnesotareformer.com/?p=40411
+  publisher: Minnesota Reformer
+  date: '2026-12-16'
 importance: 7
 status: confirmed
 captured_by: capture-watch
