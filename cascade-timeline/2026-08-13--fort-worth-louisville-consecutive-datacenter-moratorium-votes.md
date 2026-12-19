@@ -41,6 +41,91 @@ sources:
     publisher: NBC News
     date: '2026-08-12'
     tier: 1
+  - title: Louisville Metro Council approves data center regulations, ends moratorium
+    url: https://www.lpm.org/news/2026-12-17/louisville-metro-council-approves-data-center-regulations-ends-moratorium
+    publisher: Louisville Public Media
+    date: '2026-12-17'
+    tier: 2
+claims:
+- type: date
+  value: Dec. 17, 2026
+  span: Its approval sparked backlash by residents and informed the new rules passed by Metro Council on Dec. 17, 2026.
+  url: https://www.lpm.org/news/2026-12-17/louisville-metro-council-approves-data-center-regulations-ends-moratorium
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-19'
+- type: quote
+  value: the city’s first rules governing data center development
+  span: After tense debate over whether the rules go far enough, Louisville Metro Council members passed the city’s first rules governing data center development.
+  url: https://www.lpm.org/news/2026-12-17/louisville-metro-council-approves-data-center-regulations-ends-moratorium
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-19'
+- type: figure
+  value: 17-8
+  span: The new rules, which passed on a 17-8 vote, don’t impact the 150-acre hyperscale data center campus being constructed on Campground Road west of Shively.
+  url: https://www.lpm.org/news/2026-12-17/louisville-metro-council-approves-data-center-regulations-ends-moratorium
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-19'
+- type: figure
+  value: more than 500,000 square feet
+  span: While the regulations passed by Metro Council fall short of that, new data centers with more than 500,000 square feet of floor space will not be allowed.
+  url: https://www.lpm.org/news/2026-12-17/louisville-metro-council-approves-data-center-regulations-ends-moratorium
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-19'
+- type: quote
+  value: to amend the ordinance or convert it to an extended moratorium failed
+  span: Attempts by some council members, citing a desire to tighten restrictions or reflect public opinion, to amend the ordinance or convert it to an extended moratorium failed.
+  url: https://www.lpm.org/news/2026-12-17/louisville-metro-council-approves-data-center-regulations-ends-moratorium
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-19'
+- type: quote
+  value: residents opposing the measure in favor of a total ban filled the chamber
+  span: Louisville Metro Council approved regulations on data center construction Thursday night, reopening the door to approving new projects, as residents opposing the measure in favor of a total ban filled the chamber.
+  url: https://www.lpm.org/news/2026-12-17/louisville-metro-council-approves-data-center-regulations-ends-moratorium
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-19'
+- type: figure
+  value: 150-acre
+  span: The new rules, which passed on a 17-8 vote, don’t impact the 150-acre hyperscale data center campus being constructed on Campground Road west of Shively.
+  url: https://www.lpm.org/news/2026-12-17/louisville-metro-council-approves-data-center-regulations-ends-moratorium
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-19'
+updates:
+- date: '2026-12-17'
+  date_kind: council vote date
+  heading: Louisville Metro Council ends its moratorium with the city's first data center rules
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: data-center-buildout
 ---
 
 Fort Worth City Council voted unanimously on August 11, 2026, after a late-night public hearing, to create a data center committee and advance procedural steps toward a 90-day construction moratorium — a freeze that, following future public hearings, would not take effect until roughly February 2027 and would exempt projects already in the pipeline. The council also moved to establish a data center commission and to require evidence of ERCOT interconnection approval before approving new projects. Two days later, on August 13, Louisville Metro Council voted 24-1 for a six-month moratorium barring city planners from approving new data center proposals until comprehensive zoning rules are adopted, with an amendment closing a loophole that would have allowed existing buildings to be rezoned for data center use. The Louisville vote came days after a developer filed plans to convert a 350,000-square-foot southwest Louisville warehouse into a data center; protesters at the meeting had pushed for a full year.
@@ -84,3 +169,7 @@ Full sourcing and method: [[research-fort-worth-datacenter-moratorium-grandfathe
 ## Dover, DE confirmed as a separate entry (added 2026-08-28)
 
 A Dover, Delaware data-center moratorium proposal was reported alongside this Fort Worth/Louisville pairing, but it is a separate action — Dover's proposal is procedurally two days *earlier* (Committee of the Whole advanced it August 11, unanimous) and is its own committee-stage action, unconnected to Fort Worth or Louisville. See [[2026-08-11--dover-de-committee-advances-18-month-datacenter-moratorium]] for the confirmed, independently sourced write-up.
+
+## Update (2026-12-17, council vote date): Louisville Metro Council ends its moratorium with the city's first data center rules
+
+On Dec. 17, 2026, Louisville Metro Council replaced its data center moratorium with the city's first rules governing data center development, on a 17-8 vote. New data centers with more than 500,000 square feet of floor space will not be allowed. Attempts to amend the ordinance or convert it to an extended moratorium failed, while residents who wanted a total ban filled the chamber. The rules don't impact the 150-acre hyperscale data center campus being constructed on Campground Road west of Shively, the project that started the fight.
