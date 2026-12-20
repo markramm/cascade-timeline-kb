@@ -30,6 +30,7 @@ sources:
     publisher: Virginia Mercury
     date: '2026-04-30'
     tier: 2
+id: virginia-enacts-hb-892-mandating-scc-investigation-of-dominion-load-forecasting
 ---
 
 Virginia Governor Abigail Spanberger signed **House Bill 892** (Del. Irene Shin, D-Fairfax) in late April 2026, enacting a law that directs the State Corporation Commission to initiate a formal hearing investigating how Phase I and Phase II utilities — primarily Dominion Energy Virginia — calculate their electric load growth forecasts for accuracy. The law also authorizes the SCC to coordinate directly with PJM Interconnection to examine load forecast methodology, explicitly recognizing that Dominion's forecasting numbers feed into PJM's regional grid planning and capacity procurement.

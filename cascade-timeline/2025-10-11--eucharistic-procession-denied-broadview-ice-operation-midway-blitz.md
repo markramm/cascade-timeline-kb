@@ -47,6 +47,7 @@ sources:
     outlet: Religion News Service
     date: '2025-10-15'
     tier: 1
+id: eucharistic-procession-of-1-000-denied-entry-at-broadview-ice-ice-relays
 ---
 
 # Eucharistic Procession of ~1,000 Denied Entry at Broadview ICE; ICE Relays Message: No "Compassion, Prayer, Solace or Love of God" Allowed

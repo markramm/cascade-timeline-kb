@@ -18,6 +18,7 @@ sources:
   - url: https://www.cbr.ru/finorg/foinfo/rbr/?id=47710675
     title: "CBR regulatory decision: license reissuance April 20, 2022"
     outlet: Bank of Russia
+id: sberbank-sells-controlling-stake-in-sber-real-estate-funds-days-before-sdn
 ---
 
 # Sberbank Sells Controlling Stake in Sber Real Estate Funds (SFN) Days Before SDN Designation

@@ -34,6 +34,7 @@ sources:
     outlet: America Magazine
     date: '2025-10-12'
     tier: 2
+id: rev-hannah-kardon-united-methodist-arrested-at-broadview-ice-officers-strike
 ---
 
 # Rev. Hannah Kardon (United Methodist) Arrested at Broadview ICE; Officers Strike Leg with Batons, Throw Her to Ground

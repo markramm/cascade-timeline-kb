@@ -38,6 +38,7 @@ sources:
     outlet: WBEZ Chicago
     date: '2025-10-23'
     tier: 1
+id: all-saints-day-auxiliary-bishop-garcia-maldonado-s-formal-delegation-barred-at
 ---
 
 # All Saints Day: Auxiliary Bishop García-Maldonado's Formal Delegation Barred at Broadview Gate; 2,000+ Gather for Outdoor Mass; State-Police-Relay Denial Mechanism Used Again

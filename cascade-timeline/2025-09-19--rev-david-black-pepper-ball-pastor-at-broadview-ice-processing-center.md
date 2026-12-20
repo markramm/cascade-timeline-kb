@@ -43,6 +43,7 @@ sources:
     outlet: Truthout
     date: '2025-09-19'
     tier: 2
+id: ice-agents-fire-pepper-balls-at-presbyterian-pastor-rev-david-black-during
 ---
 
 # ICE Agents Fire Pepper Balls at Presbyterian Pastor Rev. David Black During Altar Call at Broadview

@@ -73,6 +73,7 @@ sources:
     date: '2026-05-28'
     tier: 1
     note: Full docket — 1:25-cv-14168
+id: coalition-for-spiritual-and-public-leadership-files-federal-lawsuit-against
 ---
 
 # Coalition for Spiritual and Public Leadership Files Federal Lawsuit Against Trump Administration Over Broadview ICE Clergy Exclusion

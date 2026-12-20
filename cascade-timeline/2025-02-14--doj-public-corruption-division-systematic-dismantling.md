@@ -81,6 +81,7 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-15'
+id: doj-public-corruption-division-systematic-dismantling-coordinated-across
 ---
 
 Trump administration systematically dismantles federal government's public corruption investigation capabilities through coordinated personnel purges and case dismissals. Key actions include forcing dismissal of Eric Adams prosecution, with seven senior federal prosecutors resigning in protest after being ordered to drop corruption charges. A letter dated August 28, 2025 from Senator Elizabeth Warren, Rep. Jerrold Nadler and other congressional Democrats says the Public Integrity Section was "slashed from more than 30 attorneys down to just four or five"; that is the letter's claim, footnoted to press reporting rather than to DOJ, and it post-dates February 2025. DOJ's own FY2026 budget request lists the section's current services at 28 budgeted positions (18 attorneys) and proposes cutting 19 positions (12 attorneys); these are budgeted positions, not attorneys on board. Together these developments effectively neutralized the DOJ's ability to investigate official corruption. Acting Deputy Attorney General Emil Bove, a former Trump defense lawyer, ordered Manhattan prosecutors to dismiss Adams' case, allegedly in exchange for cooperation on immigration enforcement. Judge Dale Ho ultimately dismissed the case with prejudice, noting the troubling quid pro quo implications.

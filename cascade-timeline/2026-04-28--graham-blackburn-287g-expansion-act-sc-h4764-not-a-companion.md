@@ -41,6 +41,7 @@ sources:
   - url: "https://www.detention-pipeline.transparencycascade.org"
     label: "detention-pipeline KB, charleston-county-sc-racial-profiling-ice.md entry (last researched 2026-05-28)"
     tier: 2
+id: sen-blackburn-graham-cosponsor-introduces-287-g-expansion-act-s-4405-a-funding
 ---
 
 # Sen. Blackburn (Graham Cosponsor) Introduces 287(g) Expansion Act — A Funding Incentive, Not a Federal Companion to SC's Mandatory H.4764

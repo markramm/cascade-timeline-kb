@@ -217,6 +217,7 @@ claims:
   checked: '2026-10-21'
 approved_names:
   - Christopher Armitage
+id: doj-files-notice-of-corrections-in-afscme-v-ssa-disclosing-doge-team-actions
 ---
 
 # DOJ Files Notice of Corrections in AFSCME v. SSA — DOGE Team Actions Outside SSA Policy

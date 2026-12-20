@@ -45,6 +45,7 @@ sources:
   - url: "/Users/markr/detention-pipeline/kb/industry/notes/kentucky-ice-detention-overview-2025-2026.md"
     label: "detention-pipeline KB: Kentucky ICE detention overview — separate 11-jail IGSA/detention-contract dataset"
     tier: 2
+id: ice-s-own-roster-as-of-aug-30-2026-shows-kentucky-at-55-287-g-moas-across-53
 ---
 
 # ICE's Own Roster Shows Kentucky at 55 287(g) MOAs Across 53 Agencies — Growth Is Voluntary-Plus-Financial-Incentive, Not the Failed Legislative Mandate

@@ -29,6 +29,7 @@ tags:
   - captured-x-automation-extension
   - lawfare
 location: "Global (platform); D'Souza: Australia/London"
+id: objection-ai-launches-thiel-backed-ai-tribunal-automates-journalist-targeting-d
 ---
 
 On April 15, 2026, Aron D'Souza — the Australian lawyer who served as Peter Thiel's covert operational architect for the $10 million, decade-long Gawker Media destruction campaign — launched Objection.ai (corporate entity: Objection Pte Ltd), an AI-tribunal platform that automates journalist targeting at $2,000 per complaint. The launch was backed by a "multiple millions" seed round from Peter Thiel (investment vehicle unspecified in public disclosures), Balaji Srinivasan, Social Impact Capital (Sarah Cone), and Off Piste Capital (Max Samuel).

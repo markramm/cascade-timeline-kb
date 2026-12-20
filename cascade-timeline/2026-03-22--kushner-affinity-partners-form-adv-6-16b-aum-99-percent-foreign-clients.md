@@ -32,6 +32,7 @@ sources:
   - url: "https://clearinghouse.net/case/46174/"
     label: "Civil Rights Litigation Clearinghouse: AFSCME v. SSA (cross-reference)"
     tier: 2
+id: kushner-affinity-partners-form-adv-discloses-6-16b-aum-with-99-non-u-s-clients
 ---
 
 # Kushner Affinity Partners Form ADV: $6.16B AUM, 99% Non-U.S. Clients
