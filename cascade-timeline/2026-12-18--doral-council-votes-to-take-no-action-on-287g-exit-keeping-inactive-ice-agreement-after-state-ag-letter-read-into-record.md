@@ -6,7 +6,7 @@ title: "Doral Council Votes to Take No Action on Leaving Its 287(g) Agreement; C
 importance: 5
 event_date_claim: c1
 source_published_date: '2026-12-18'
-status: reported
+status: confirmed
 verification: source-verified
 claims:
 - id: c1
