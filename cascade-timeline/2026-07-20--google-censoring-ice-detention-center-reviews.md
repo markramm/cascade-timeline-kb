@@ -12,6 +12,9 @@ tags:
 actors:
   - Google
   - ICE
+coverage:
+  - url: https://theramm.transparencycascade.org/p/the-space-of-disappearance
+    title: "The Space of Disappearance"
 sources:
   - title: "Google Is Censoring Reviews of ICE Detention Centers"
     url: https://theintercept.com/2026/07/20/google-maps-reviews-ice-detention-centers/

@@ -227,6 +227,8 @@ claims:
 coverage:
   - url: https://theramm.transparencycascade.org/p/hsi-watched-a-church-meeting-in-march
     title: "HSI Watched a Church Meeting in March. Its Report Was Entered in August."
+  - url: https://theramm.transparencycascade.org/p/the-space-of-disappearance
+    title: "The Space of Disappearance"
 approved_names:
   - Isaac Auman Sant
 ---

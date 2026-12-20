@@ -70,6 +70,8 @@ sources:
 coverage:
   - url: https://theramm.transparencycascade.org/p/the-architecture-of-visibility
     title: "The Architecture of Visibility: How Meta Made Political Speech Disappear Without Banning It"
+  - url: https://theramm.transparencycascade.org/p/the-space-of-disappearance
+    title: "The Space of Disappearance"
 ---
 Meta announced on February 9, 2024, that Instagram and Threads would no longer proactively recommend political content from accounts that users do not already follow, making political content non-recommended by default. The change was announced in a post on the Instagram blog and Meta's Transparency Center; Instagram executive Adam Mosseri described it on Threads. It applied to content related to politics, crime, tragedy, and civil unrest. Users who wished to see political content in their Explore feeds, Reels recommendations, or suggested accounts would need to actively opt in through settings changes.
 

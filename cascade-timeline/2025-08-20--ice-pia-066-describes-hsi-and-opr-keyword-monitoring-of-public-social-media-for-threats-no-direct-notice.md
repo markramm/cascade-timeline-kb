@@ -170,6 +170,9 @@ sources:
     publisher: The New Republic
     date: '2026-12-01'
     tier: 2
+coverage:
+  - url: https://theramm.transparencycascade.org/p/the-space-of-disappearance
+    title: "The Space of Disappearance"
 related_events:
 - 2026-08-06--ice-42-ai-tools-23-disclosed-delaney-hall-third-hidden-death
 - 2026-05-13--dhs-zero-privacy-impact-assessments-palantir-1-billion-no-bid

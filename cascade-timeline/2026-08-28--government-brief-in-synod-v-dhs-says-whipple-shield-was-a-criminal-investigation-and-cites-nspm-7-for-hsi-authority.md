@@ -75,7 +75,9 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mad.287352/gov.uscourts.mad.287352.125.0.pdf
   read: fetched
   source_kind: primary
-coverage: []
+coverage:
+  - url: https://theramm.transparencycascade.org/p/the-space-of-disappearance
+    title: "The Space of Disappearance"
 ---
 
 Filed 08/28/26 in New England Synod v. DHS (D. Mass.). The defendants' brief states: "Project Whipple Shield’s purpose was to identify and disrupt individuals and networks who were engaging in acts of violence, destruction of property and intimidation of federal officers and employees—all Title 18 offenses." The brief also states: "In fact, Project Whipple Shield did not execute any immigration enforcement actions under Title 8."

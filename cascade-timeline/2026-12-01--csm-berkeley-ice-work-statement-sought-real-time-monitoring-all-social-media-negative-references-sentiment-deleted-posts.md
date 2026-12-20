@@ -97,6 +97,9 @@ sources:
   publisher: The Christian Science Monitor
   date: '2026-12-01'
   tier: 1
+coverage:
+  - url: https://theramm.transparencycascade.org/p/the-space-of-disappearance
+    title: "The Space of Disappearance"
 verification: source-verified
 ---
 

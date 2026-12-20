@@ -33,6 +33,9 @@ status: reported
 corrected: '2026-11-17'
 event_date_claim: c1
 verification: source-verified
+coverage:
+  - url: https://theramm.transparencycascade.org/p/the-space-of-disappearance
+    title: "The Space of Disappearance"
 claims:
 - id: c1
   type: date

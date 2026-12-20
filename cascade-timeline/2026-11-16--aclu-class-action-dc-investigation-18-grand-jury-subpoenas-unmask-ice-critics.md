@@ -556,6 +556,8 @@ coverage:
     title: "Thirty-Three Subpoenas, No Crime Named"
   - url: https://theramm.transparencycascade.org/p/the-window-before-your-name-goes
     title: "The Window Before Your Name Goes to a Grand Jury"
+  - url: https://theramm.transparencycascade.org/p/the-space-of-disappearance
+    title: "The Space of Disappearance"
 sources:
 - title: Lawsuit Alleges Sprawling Federal Grand Jury Investigation into Anonymous ICE Critics Online
   url: https://www.aclu.org/press-releases/lawsuit-alleges-sprawling-federal-grand-jury-investigation-into-anonymous-ice-critics-online
