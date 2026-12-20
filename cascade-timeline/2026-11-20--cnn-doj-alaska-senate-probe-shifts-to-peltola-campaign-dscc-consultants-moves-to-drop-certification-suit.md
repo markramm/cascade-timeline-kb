@@ -92,6 +92,51 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-03'
+- type: date
+  value: Wednesday
+  span: Alaska law enforcement officials found no evidence of criminal wrongdoing after a weekslong investigation into how two people with the same name ended up on the ballot in the state's Senate election, the Alaska Bureau of Investigation announced Wednesday.
+  url: https://www.cbsnews.com/news/alaska-closes-alaska-dan-sullivan-mary-peltola-senate-investigation/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-19'
+- type: quote
+  value: found no evidence of criminal wrongdoing after a weekslong investigation
+  span: Alaska law enforcement officials found no evidence of criminal wrongdoing after a weekslong investigation into how two people with the same name ended up on the ballot in the state's Senate election, the Alaska Bureau of Investigation announced Wednesday.
+  url: https://www.cbsnews.com/news/alaska-closes-alaska-dan-sullivan-mary-peltola-senate-investigation/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-19'
+- type: quote
+  value: close its probe without filing criminal charges
+  span: The agency's decision to close its probe without filing criminal charges came more than a month after Democrat Mary Peltola ousted incumbent Republican Sen. Daniel S. Sullivan.
+  url: https://www.cbsnews.com/news/alaska-closes-alaska-dan-sullivan-mary-peltola-senate-investigation/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-19'
+- type: quote
+  value: The Justice Department has not charged anybody, but has not indicated the probe is closed
+  span: The Justice Department has not charged anybody, but has not indicated the probe is closed.
+  url: https://www.cbsnews.com/news/alaska-closes-alaska-dan-sullivan-mary-peltola-senate-investigation/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-19'
+- type: quote
+  value: two people with the same name ended up on the ballot
+  span: Alaska law enforcement officials found no evidence of criminal wrongdoing after a weekslong investigation into how two people with the same name ended up on the ballot in the state's Senate election, the Alaska Bureau of Investigation announced Wednesday.
+  url: https://www.cbsnews.com/news/alaska-closes-alaska-dan-sullivan-mary-peltola-senate-investigation/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-19'
 tags:
 - election
 - alaska
@@ -114,7 +159,26 @@ sources:
   publisher: CNN
   date: '2026-11-20'
   tier: 2
+- title: Alaska closes investigation into dueling Dan Sullivans on Senate ballot after finding no evidence of crime
+  url: https://www.cbsnews.com/news/alaska-closes-alaska-dan-sullivan-mary-peltola-senate-investigation/
+  publisher: CBS News
+  date: '2026-12-16'
+  tier: 2
 source_published_date: '2026-11-20'
+updates:
+- date: '2026-12-16'
+  date_kind: announcement date
+  heading: Alaska Bureau of Investigation closes its probe with no charges; the federal probe is not closed
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: certification
 ---
 
 CNN reported, citing anonymous sources familiar with the matter, that with Alaska's Senate race now called, the Justice Department is shifting focus toward Sen.-elect Mary Peltola's campaign as part of its ongoing criminal investigation into an alleged scheme to run a spoiler candidate against her opponent. A second person said the investigation has shifted away from Daniel J. Sullivan and is now focused on Peltola's campaign, the DSCC and outside political consultants allegedly involved in the scheme. The same person said DOJ has sent dozens of FBI agents to Alaska and issued hundreds of subpoenas and preservation letters, and CNN has reported that more than a dozen people have received letters saying they may be targets.
@@ -122,3 +186,7 @@ CNN reported, citing anonymous sources familiar with the matter, that with Alask
 CNN also reported that the Justice Department has moved to drop its lawsuit seeking to block certification of Peltola's victory, and that the administration asked a court to declare the case moot after the race was decided. The Washington Post, syndicated by The Daily Record, reported that in a filing Thursday, Stanley Woodward, the Justice Department's third-ranking official, asked the appellate court to dismiss the matter altogether, and that he also asked the circuit court to vacate the lower court's earlier ruling. Every account of the shift in focus rests on anonymous sources; no on-record DOJ statement is bound here.
 
 Related events: [[2026-11-03--cbs-ap-report-doj-names-marc-elias-target-alaska-senate-criminal-probe]] (target letters); [[2026-11-01--judge-gleason-dismisses-doj-suit-to-block-alaska-senate-certification-doj-to-appeal]] (the certification suit); [[2026-11-17--ap-calls-alaska-senate-for-peltola-144302-to-131844-sullivan-campaign-has-not-conceded]].
+
+## Update (2026-12-16, announcement date): Alaska Bureau of Investigation closes its probe with no charges; the federal probe is not closed
+
+On Wednesday, the Alaska Bureau of Investigation announced it found no evidence of criminal wrongdoing after a weekslong investigation into how two people with the same name ended up on the ballot in the state's Senate election, and closed its probe without filing criminal charges. The federal investigation is separate: the Justice Department has not charged anybody, but has not indicated the probe is closed.
