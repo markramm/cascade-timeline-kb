@@ -183,6 +183,78 @@ claims:
   id: u10
   outcome: verified
   checked: '2026-12-15'
+- type: date
+  value: December 10, 2026
+  span: 'SO ORDERED. Dated: December 10, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.104.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: Count Four, in which Comey alleges that Defendants violated her First Amendment rights
+  span: 'That left only one claim: Count Four, in which Comey alleges that Defendants violated her First Amendment rights to free speech and free association.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.104.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: Count Four is DISMISSED without prejudice as moot
+  span: For these reasons, Count Four is DISMISSED without prejudice as moot.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.104.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: her remedies under the First Amendment would be live and necessary if the Decision is reversed on appeal
+  span: her remedies under the First Amendment would be live and necessary if the Decision is reversed on appeal
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.104.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: judgment should therefore be entered on all claims
+  span: the Court agrees with Defendants that Count Four must be dismissed and that judgment should therefore be entered on all claims.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.104.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: December 21, 2026
+  span: no later than December 21, 2026, the parties shall file an agreed-upon proposed judgment
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.104.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: January 11, 2027
+  span: until January 11, 2027, for the parties to provide those submissions. The government consents to this request.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.106.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: Application GRANTED
+  span: Application GRANTED. The Clerk of Court is directed to terminate ECF No. 105.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.106.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - doj
 - democratic-erosion
@@ -209,6 +281,16 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.96.0.pdf
   publisher: S.D.N.Y. via CourtListener RECAP
   date: '2026-10-26'
+  tier: 1
+- title: Comey v. DOJ, 25-cv-7625 (S.D.N.Y.), Memorandum Opinion and Order, ECF 104
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.104.0.pdf
+  publisher: S.D.N.Y. via CourtListener RECAP
+  date: '2026-12-10'
+  tier: 1
+- title: Comey v. DOJ, 25-cv-7625 (S.D.N.Y.), endorsed letter granting extension, ECF 106
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.649409/gov.uscourts.nysd.649409.106.0.pdf
+  publisher: S.D.N.Y. via CourtListener RECAP
+  date: '2026-12-22'
   tier: 1
 related_events:
 - 2026-05-09--doj-edva-prosecutors-purged-comey-prosecution-fallout
@@ -240,6 +322,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: doj-fbi-firing-suits
+- date: '2026-12-10'
+  date_kind: order date (memorandum opinion and order, ECF 104; docketed Dec. 11)
+  heading: Comey's last open claim is dismissed as moot, and judgment is to be entered on all claims
+  claims:
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  event_date_claim: u11
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: doj-fbi-firing-suits
 ---
 
 U.S. District Judge Jesse Furman ruled on Oct. 26, 2026 that the Trump Justice Department illegally fired Maurene Comey, a Manhattan federal prosecutor, in July 2025. She had been an assistant U.S. attorney for a decade. Furman rejected the government's argument that the removal fell within the president's "conclusive and preclusive" constitutional power, and ruled that the firing violated the separation of powers, the Administrative Procedure Act and her Fifth Amendment due process and statutory rights. He ordered reinstatement and back pay through Dec. 20.
@@ -253,3 +351,7 @@ Furman's opinion holds first that the removal was not authorized by any statute 
 ## Update (2026-05-26, filing date (the government's Answer, as described in the Oct. 26, 2026 opinion)): The government's Answer says Bondi directed the removal and Blanche ratified it
 
 In its Answer filed on May 26, 2026, the government alleged that Maurene Comey was removed at the direction of then-Attorney General Pam Bondi, according to the opinion. The government also alleged that her removal was ratified by then-Acting Attorney General Todd Blanche, according to the opinion. The government attached to its Answer a May 26, 2026 memorandum from Blanche, which it described as ratifying the former Attorney General's decision to remove her. The opinion concludes that Section 542(b) did not provide a statutory basis for Attorney General Bondi to remove Comey at will.
+
+## Update (2026-12-10, order date (memorandum opinion and order, ECF 104; docketed Dec. 11)): Comey's last open claim is dismissed as moot, and judgment is to be entered on all claims
+
+On December 10, 2026, Furman wrote that Count Four is DISMISSED without prejudice as moot. Count Four is the First Amendment claim. The court quoted Comey's position that her remedies under the First Amendment would be live and necessary if the Decision is reversed on appeal. The court agreed with the government that judgment should therefore be entered on all claims. It directed the parties to file a proposed judgment, or competing ones, by December 21, 2026. Comey asked for more time, until January 11, 2027, and wrote that the government consents to this request. The court granted the request on her letter. The order does not itself enter a final judgment.
