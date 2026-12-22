@@ -159,6 +159,14 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-16'
+- id: c13
+  type: quote
+  value: a 120% increase in our workforce
+  qualifier: McLaughlin
+  span: said Assistant Secretary Tricia McLaughlin . “That’s a 120% increase in our workforce.
+  url: https://www.dhs.gov/news/2026/01/03/ice-announces-historic-120-manpower-increase-thanks-recruitment-campaign-brought
+  read: fetched
+  source_kind: primary
 ---
 
 DHS announced on January 3, 2026 that ICE had hired more than 12,000 officers and agents in less than a year. DHS said the agency received more than 220,000 applications, passed its original hiring target of 10,000, and more than doubled its officers and agents from 10,000 to 22,000.
