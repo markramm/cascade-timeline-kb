@@ -23,6 +23,16 @@ actors:
 capture_lanes:
 - Regulatory Capture
 sources:
+- title: S. 6088, Export Controls Modernization Act of 2026 (enrolled bill)
+  url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+  publisher: GovInfo (U.S. Government Publishing Office)
+  date: '2026-12-21'
+  tier: 1
+- title: Bill status, S. 6088 (119th Congress)
+  url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml
+  publisher: GovInfo (U.S. Government Publishing Office)
+  date: '2026-12-22'
+  tier: 1
 - title: House passes AI chip export restrictions, sending bill to Trump’s desk
   url: https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847
   publisher: NBC News
@@ -40,6 +50,33 @@ sources:
   tier: 2
 verification: source-verified
 claims:
+- id: c12
+  type: figure
+  value: 'Roll no. 382'
+  span: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 331 - 0 (Roll no. 382).'
+  url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c13
+  type: quote
+  value: shall deny all licenses
+  span: 'Industry and Security, in consultation with each agency that is part of the Operating Committee for Export Policy, shall deny all licenses for'
+  url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c14
+  type: quote
+  value: review under a presumption of denial
+  span: shall review under a presumption of denial
+  url: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - type: date
   value: December 21, 2026
   span: December 21, 2026, 6:18 PM The House of Representatives on Monday afternoon unanimously passed the Export Controls Modernization Act
@@ -144,5 +181,7 @@ claims:
 The House passed the Export Controls Modernization Act 331-0 on December 21, 2026, sending limits on AI-chip exports to President Trump's desk. The Senate unanimously passed the bill early Sunday. ABC News reported that the White House did not respond to questions about whether Trump would sign it.
 
 According to ABC News, which obtained a draft, the Commerce Department would be barred from issuing export licenses for "restricted" chips to companies inside China. It could license "covered" chips, a tier that includes the older Nvidia H200, with 15 days' notice to Congress. ABC also reported a difference from the defense-bill text: the new version would allow the department to theoretically approve some sales to Chinese companies outside China. The package includes language from a trio of bills, the AI Overwatch Act, the MATCH Act and the Chip Security Act, which CNBC reported the Senate repackaged after negotiations over the defense bill broke down.
+
+The House vote was Roll no. 382. The enrolled text says Commerce shall deny all licenses for "restricted" chips to an entity located in a country of concern, and to an entity elsewhere if it or a parent is listed as a Chinese military company. It sends other applications for restricted chips, and for "covered" chips to entities outside such countries, from firms headquartered in one, to review under a presumption of denial.
 
 Related events: [[2026-12-08--house-ndaa-print-h-r-11244-requires-licenses-for-advanced-ai-chip-exports-to-china-bars-licenses-for-top-tier-chips-and-orders-chip-security-mechanisms]], [[2026-12-17--lutnick-testifies-under-oath-at-senate-banking-senators-of-both-parties-challenge-his-account-of-chip-exports]], [[2026-01-15--bis-rule-eases-h200-mi325x-ai-chip-exports-to-china-25-percent-surcharge]]
