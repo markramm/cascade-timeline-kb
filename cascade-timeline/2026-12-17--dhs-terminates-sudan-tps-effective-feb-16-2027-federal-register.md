@@ -143,10 +143,9 @@ The notice states that DHS automatically extends the validity of certain work pe
 ## Research Gaps
 
 - [ ] The date on which the determination was made.
-- [ ] Whether a statutory extension ran from October 19, 2026. See the research note linked below.
+- [ ] Whether a statutory extension ran from October 19, 2026.
 
 ## Related Entries
 
-- [[sudan-tps-244b3c-automatic-extension-what-the-documents-say-2026-12]]
 - [[2026-12-14--dhs-terminates-lebanon-tps-effective-feb-12-2027-federal-register]]
 - [[2026-06-25--scotus-mullin-v-doe-ends-haiti-syria-tps-judicial-review-barred]]
