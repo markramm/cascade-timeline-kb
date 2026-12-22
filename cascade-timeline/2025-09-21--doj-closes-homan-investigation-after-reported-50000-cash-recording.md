@@ -41,6 +41,14 @@ sources:
   publisher: MS NOW (then MSNBC)
   date: '2025-09-20'
   tier: 2
+- title: 'Notice of Request for Pre-Motion Conference (FBI), DDF v. FBI, D.D.C. 1:26-cv-00496, ECF 16'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.289436/gov.uscourts.dcd.289436.16.0.pdf
+  date: '2026-06-11'
+  tier: 1
+- title: 'Response to Notice of Request for Pre-Motion Conference (Democracy Defenders Fund), ECF 17'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.289436/gov.uscourts.dcd.289436.17.0.pdf
+  date: '2026-06-18'
+  tier: 1
 capture_lanes:
 - Systematic Corruption
 status: reported
@@ -92,6 +100,19 @@ updates:
   event_date_claim: u13
   verification: source-verified
   captured_by: task canon-homan-corrections
+- date: '2026-06-11'
+  date_kind: filing date of the FBI's notice in DDF v. FBI
+  heading: FBI tells a federal court why it is withholding Homan records
+  claims:
+  - u17
+  - u18
+  - u19
+  - u20
+  - u21
+  - u22
+  event_date_claim: u17
+  verification: source-verified
+  captured_by: task decision-ledger-patel-homan-closure
 corrections:
 - date: '2026-12-14'
   was: 'Two entries recorded the same September 2025 closure. One said Trump appointees including Emil Bove shut the investigation down in September 2025 after Kash Patel asked for a status update. The other carried a table contrasting Homan with Jerome Powell, a Cava restaurant bag, four listed charges, a Campaign Legal Center complaint and a line calling the closure "central to Article V of the impeachment grounds."'
@@ -301,6 +322,60 @@ claims:
   id: u16
   outcome: verified
   checked: '2026-12-15'
+- id: u17
+  type: date
+  value: 'June 11, 2026'
+  span: 'Dated: June 11, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.289436/gov.uscourts.dcd.289436.16.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u18
+  type: quote
+  value: 'refusing under Exemptions 6 and 7(C) to confirm or deny the existence of responsive records'
+  span: 'On January 5, 2026, the FBI issued a Glomar response as to Part One, refusing under Exemptions 6 and 7(C) to confirm or deny the existence of responsive records, and categorically denied access to the records requested in Part Two under the same exemptions.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.289436/gov.uscourts.dcd.289436.16.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u19
+  type: quote
+  value: 'would draw negative and unwanted attention to Mr. Homan, subject him to harassing inquiries, or otherwise stigmatize and adversely affect him'
+  span: 'Further, releasing the media in Part One would draw negative and unwanted attention to Mr. Homan, subject him to harassing inquiries, or otherwise stigmatize and adversely affect him, thereby constituting foreseeable harm.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.289436/gov.uscourts.dcd.289436.16.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u20
+  type: quote
+  value: 'also proper under Exemption 7(E)'
+  span: 'The FBI has since determined that its Glomar response as to Part One was also proper under Exemption 7(E).'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.289436/gov.uscourts.dcd.289436.16.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u21
+  type: quote
+  value: 'Plaintiff merely speculates about nefarious motives for closing the investigation'
+  span: 'But here, Plaintiff merely speculates about nefarious motives for closing the investigation.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.289436/gov.uscourts.dcd.289436.16.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u22
+  type: quote
+  value: 'overwhelming public interest in the release of the materials'
+  span: 'The invasion of Mr. Homan’s vestigial privacy interest is justified due to the overwhelming public interest in the release of the materials.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.289436/gov.uscourts.dcd.289436.17.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 ---
 
 ABC News reported on September 21, 2025, citing multiple sources familiar with the matter, that the Justice Department had shut down an investigation involving border czar Tom Homan, in which he had been recorded allegedly accepting cash from FBI agents posing as business executives. The sources said agents recorded Homan allegedly accepting a bag containing $50,000 while agreeing to potentially help the men obtain government contracts if Trump won the 2024 election.
@@ -324,3 +399,10 @@ The Criminal Division pages released to Democracy Defenders Fund are images, so 
 ## Update (2025-09-20, publication date of the MS NOW report): MS NOW's report, a day before ABC's, says the investigation was officially closed after Patel asked for a status update
 
 MS NOW (then MSNBC) published a report on Sept. 20, 2025. It says "the case indefinitely stalled soon after Donald Trump became president again in January, according to six sources familiar with the matter." It then says: "In recent weeks, Trump appointees officially closed the investigation, after FBI Director Kash Patel requested a status update on the case, two of the people said." It adds: "It’s unclear what reasons FBI and Justice Department officials gave for shutting down the investigation."
+
+## Update (2026-06-11, filing date of the FBI's notice): FBI tells a federal court why it is withholding Homan records
+
+Democracy Defenders Fund sued the FBI for records on the Homan investigation. In a notice dated June 11, 2026, the FBI said that on Jan. 5 it had refused, under the privacy exemptions 6 and 7(C), to confirm or deny that audio, video or photos exist, and had withheld the requested investigative records as a category. The FBI argued that releasing the media "would draw negative and unwanted attention to Mr. Homan, subject him to harassing inquiries, or otherwise stigmatize and adversely affect him." It said the refusal to confirm or deny was "also proper under Exemption 7(E)," which covers law enforcement techniques. It also argued that "Plaintiff merely speculates about nefarious motives for closing the investigation." These are the FBI's litigation positions, not court findings.
+
+The group answered that there is an "overwhelming public interest in the release of the materials."
+
