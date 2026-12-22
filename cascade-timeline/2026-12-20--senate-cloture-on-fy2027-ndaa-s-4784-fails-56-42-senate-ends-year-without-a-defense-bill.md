@@ -55,7 +55,7 @@ claims:
   checked: '2026-12-22'
 ---
 
-A Senate motion to limit debate on taking up the Senate's fiscal 2027 defense authorization bill, failed on December 20, 2026. The tally was 56-42, short of what cloture requires.
+A Senate motion to limit debate on taking up its fiscal 2027 defense authorization bill, S. 4784, failed on December 20, 2026. The tally was 56-42, short of what cloture requires.
 
 Roll Call reported that the bill was left for the new year as partisan disputes over Iran war funding could not be resolved.
 
