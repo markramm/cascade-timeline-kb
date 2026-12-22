@@ -1,8 +1,8 @@
 ---
 type: timeline_event
-id: 2026-12-20--trump-says-classified-report-shows-elections-rigged-warner-himes-reject-after-review
+id: 2026-12-20--trump-calls-classified-midterm-report-accurate-says-elections-are-rigged-warner-himes-dispute-him
 date: '2026-12-20'
-title: Trump Says of the Classified Midterm Report That "Our Elections are rigged"; Warner and Himes, Who Say They Reviewed It, Reject His Account
+title: Trump Says of the Classified Midterm Report That "Our Elections are rigged"; Warner and Himes Dispute His Account
 importance: 8
 status: confirmed
 lane: election-capture
@@ -281,7 +281,7 @@ Sen. Mark Warner, incoming chairman of the Senate Intelligence Committee, releas
 
 MS NOW reported that Warner had reviewed the report, which remains classified.
 
-Rep. Jim Himes, the top Democrat on the House Intelligence Committee, posted on X on the evening of Dec. 21 that he had reviewed the document and wrote: "None of this is true. None." He said that "by spreading these falsehoods the President does the job of our adversaries for them."
+Rep. Jim Himes, the top Democrat on the House Intelligence Committee, posted on X on the evening of Dec. 21: that he had reviewed the document: "None of this is true. None." He was answering an image posted by another account, which we could not read. He said that "by spreading these falsehoods the President does the job of our adversaries for them."
 
 A congressional official speaking anonymously told MS NOW that the report identified efforts by foreign actors to influence the outcome of the midterms. The official said it found no evidence that a foreign actor had successfully interfered, for example by changing vote totals or race outcomes.
 

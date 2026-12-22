@@ -142,6 +142,6 @@ The order then gives the Attorney General and the Secretary of Homeland Security
 
 The assessment is classified. Fox News reported that the intelligence community had previously released declassified versions of its post-election findings weeks or months later.
 
-What the President, Sen. Mark Warner and Rep. Jim Himes later said about the report: [[2026-12-20--trump-says-classified-report-shows-elections-rigged-warner-himes-reject-after-review]].
+What the President, Sen. Mark Warner and Rep. Jim Himes later said about the report: [[2026-12-20--trump-calls-classified-midterm-report-accurate-says-elections-are-rigged-warner-himes-dispute-him]].
 
 Related: [[2026-10-21--himes-warner-say-classified-report-shows-russia-opposes-pro-ukraine-candidates-preparing-for-trump-foreign-meddling-claim]], [[2026-09-22--hegseth-memo-orders-cybercom-defense-intelligence-enterprise-counter-foreign-election-threats]].
