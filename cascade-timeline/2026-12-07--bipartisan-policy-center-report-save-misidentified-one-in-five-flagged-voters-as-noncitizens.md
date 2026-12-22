@@ -23,13 +23,18 @@ sources:
   publisher: Votebeat
   date: '2026-12-07'
   tier: 2
+- title: 'Evaluating How the USCIS SAVE System Performs in Practice: Evidence from Election Offices'
+  url: https://bipartisanpolicy.org/report/evaluating-how-the-uscis-save-system-performs-in-practice-evidence-from-election-offices/
+  publisher: Bipartisan Policy Center
+  date: '2026-12-07'
+  tier: 2
 related_events:
 - 2026-09-25--scotus-6-3-lifts-block-save-database-voter-citizenship-checks
 - 2026-09-15--texas-sos-refers-117-noncitizen-voting-cases-narrows-2724-save-flags-578-shown-citizens
 - 2026-10-07--doj-tells-eighth-circuit-it-intends-to-resume-using-save-after-supreme-court-stay
-verification: captured
+verification: source-verified
 source_published_date: '2026-12-07'
-source_notes: The BPC report itself was not read for this entry; figures are as Votebeat reports them.
+source_notes: Figures are as Votebeat reports them. The passport-record dates were read in the BPC report on Dec. 22, 2026.
 captured_by: capture-watch
 cluster: enforcement-funnel
 claims:
@@ -42,7 +47,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c2
   type: figure
   value: one in five
@@ -52,7 +57,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c3
   type: figure
   value: four
@@ -62,7 +67,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c4
   type: quote
   value: As the sole arbiter of whether a person is a citizen, it performs poorly
@@ -72,7 +77,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c5
   type: quote
   value: As an initial screen, however, it appears to perform reasonably well
@@ -82,7 +87,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c6
   type: figure
   value: '36'
@@ -92,7 +97,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c7
   type: figure
   value: 9,746
@@ -102,7 +107,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c8
   type: figure
   value: 54.5 million
@@ -112,7 +117,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c9
   type: figure
   value: '13'
@@ -122,7 +127,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c10
   type: figure
   value: 0.018%
@@ -132,7 +137,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c11
   type: figure
   value: '615'
@@ -142,7 +147,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c12
   type: figure
   value: 2,835
@@ -152,7 +157,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c13
   type: quote
   value: cannot, by themselves, show that a voter is ineligible
@@ -162,7 +167,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c14
   type: posture
   value: the Supreme Court reinstated it in September
@@ -172,7 +177,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c15
   type: quote
   value: legally tenuous
@@ -182,7 +187,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c16
   type: figure
   value: two
@@ -192,9 +197,31 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
+- id: c17
+  type: date
+  value: August 28, 2025
+  qualifier: manual reviews
+  span: On August 28, 2025, USCIS began using State Department passport records in manual reviews, and on December 5, it linked SAVE’s automated checks to those records.
+  url: https://bipartisanpolicy.org/report/evaluating-how-the-uscis-save-system-performs-in-practice-evidence-from-election-offices/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c18
+  type: date
+  value: December 5
+  qualifier: automated checks
+  span: On August 28, 2025, USCIS began using State Department passport records in manual reviews, and on December 5, it linked SAVE’s automated checks to those records.
+  url: https://bipartisanpolicy.org/report/evaluating-how-the-uscis-save-system-performs-in-practice-evidence-from-election-offices/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 ---
 
 The Bipartisan Policy Center released a 36-page report on Monday assessing DHS's SAVE system, which the administration overhauled to check voter citizenship, Votebeat reported. In a review of records from Texas, Yavapai County, Arizona, and two Florida counties, 615 of the 2,835 voters SAVE flagged as potential noncitizens turned out to be eligible Americans: at least one in five, across the four jurisdictions with detailed data.
 
 Across the 13 states that ran all or most of their rolls through SAVE, the report counted 9,746 possible noncitizens among about 54.5 million records, about 0.018%. It concludes that "As the sole arbiter of whether a person is a citizen, it performs poorly" but that "As an initial screen, however, it appears to perform reasonably well," and SAVE's results "cannot, by themselves, show that a voter is ineligible." A companion issue brief called the administration's changes to SAVE "legally tenuous." A federal judge blocked the expanded system in June; the Supreme Court reinstated it in September ([[2026-09-25--scotus-6-3-lifts-block-save-database-voter-citizenship-checks]]).
+
+The BPC report says USCIS began using State Department passport records in SAVE manual reviews on August 28, 2025. It says SAVE's automated checks were linked to those records on December 5 of that year. Both dates come before the State Department's October 2026 passport-records notice adding a voter-eligibility routine use ([[2026-10-23--state-department-passport-records-sorn-adds-routine-use-for-voter-eligibility-verification-effective-nov-23]]). The passage does not say what Privacy Act authority covered the earlier queries.
