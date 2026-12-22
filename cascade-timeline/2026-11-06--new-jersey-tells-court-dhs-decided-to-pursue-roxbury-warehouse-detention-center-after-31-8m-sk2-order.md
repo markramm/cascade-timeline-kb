@@ -6,7 +6,7 @@ date_kind: filing date
 source_published_date: '2026-11-06'
 title: New Jersey Tells Court DHS Has Decided to Pursue Roxbury Warehouse Detention Center After Reported $31.8 Million SK2 Conversion Order
 importance: 7
-status: confirmed
+status: reported
 captured_by: capture-watch
 cluster: detention-expansion
 event_date_claim: c1
@@ -557,7 +557,7 @@ tags:
 - nepa
 - sk2
 summary: New Jersey and Roxbury Township told a federal court on Friday that DHS counsel advised them for the first time that DHS had decided to proceed with a detention facility at its Roxbury warehouse, after a reported $31.8 million order to SK2 LLC to convert the site; a May 12, 2026 stipulated order restricts conversion work pending environmental review. New Jersey's motion to enforce the order is set for oral argument on Jan. 8, 2027.
-verification: source-verified
+verification: captured
 related:
 - 2026-03-20--nj-roxbury-sue-ice-dhs-detention-warehouse
 - 2026-06-29--dhs-abandons-roxbury-nj-warehouse-ice-detention-after-lawsuit
@@ -662,7 +662,7 @@ updates:
   - u37
   - u38
   event_date_claim: u38
-  verification: source-verified
+  verification: captured
   captured_by: investigation
   cluster: detention-expansion
 ---
