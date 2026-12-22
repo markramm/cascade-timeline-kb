@@ -68,6 +68,15 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-07'
+- id: c6
+  type: quote
+  value: "Giving someone money doesn't make that someone a bank."
+  span: "Giving someone money doesn't make that someone a bank."
+  url: https://public.api.bsky.app/xrpc/app.bsky.feed.getPosts?uris=at://did:plc:2tjnqjbnqampayvk4hez7q3h/app.bsky.feed.post/3n3rlt4x7yk2z
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 sources:
 - title: 'Hearing Entitled: “Oversight of Prudential Regulators”'
   url: https://financialservices.house.gov/calendar/eventsingle.aspx?EventID=411254
@@ -84,8 +93,13 @@ sources:
   publisher: crypto.news
   date: '2026-12-02'
   tier: 3
+- title: Sean Casten thread on OCC bank charters for crypto companies (Bluesky, personal account)
+  url: https://public.api.bsky.app/xrpc/app.bsky.feed.getPosts?uris=at://did:plc:2tjnqjbnqampayvk4hez7q3h/app.bsky.feed.post/3n3rlt4x7yk2z
+  publisher: Sean Casten (Bluesky)
+  date: '2026-12-03'
+  tier: 1
 verification: source-verified
-verification_note: 'The exchange is in the committee''s official hearing video (https://www.youtube.com/watch?v=K8UhEi27U6w), YouTube auto-captions, hearing clock about 02:39:43 to 02:44:57. These words come from machine captions, not a listener. In the captions Casten asks whether an applicant with ties to financial crime would be ruled out and Gould points to the statute and the licensing manual; asked about foreign ownership, Gould says it is "disclosed fully in our Comptroller''s licensing manual". Casten then asks whether OCC consulted "our intelligence agencies", State or Treasury; Gould answers "we have a number of banks in this country that have foreign ownership. There''s no prohibition in law against foreigners owning banks in this country." Casten asks whether Binance, "whose CEO pled guilty", is disqualifying; Gould begins "those are allegations you''re making" and Casten answers "No, the CEO pled guilty. That is not an allegation." The chair asks for written answers. Casten''s ownership figures (49 percent UAE security official, 38 percent Trump family) are his statement in the question, not a finding. About 04:04:10 a later member asks for a written answer to the intelligence-agency question. The phrase "Giving someone money doesn''t make that someone a bank" was NOT found in the captions or in any outlet read; the captions have Casten saying "a crypto company is not a bank". Tier 3 secondary used for the gate spans; primary quotes await a listener check.'
+verification_note: 'The exchange is in the committee''s official hearing video (https://www.youtube.com/watch?v=K8UhEi27U6w), YouTube auto-captions, hearing clock about 02:39:43 to 02:44:57. These words come from machine captions, not a listener. In the captions Casten asks whether an applicant with ties to financial crime would be ruled out and Gould points to the statute and the licensing manual; asked about foreign ownership, Gould says it is "disclosed fully in our Comptroller''s licensing manual". Casten then asks whether OCC consulted "our intelligence agencies", State or Treasury; Gould answers "we have a number of banks in this country that have foreign ownership. There''s no prohibition in law against foreigners owning banks in this country." Casten asks whether Binance, "whose CEO pled guilty", is disqualifying; Gould begins "those are allegations you''re making" and Casten answers "No, the CEO pled guilty. That is not an allegation." The chair asks for written answers. Casten''s ownership figures (49 percent UAE security official, 38 percent Trump family) are his statement in the question, not a finding. About 04:04:10 a later member asks for a written answer to the intelligence-agency question. The phrase "Giving someone money doesn''t make that someone a bank" is not in the hearing captions; it is from Casten''s Bluesky thread of Dec. 3 (read 2026-12-22). The captions have Casten saying "a crypto company is not a bank". Tier 3 secondary used for the gate spans; primary quotes await a listener check.'
 ---
 
 The House Financial Services Committee's event page lists the hearing on Tuesday, December 01, 2026.
@@ -99,5 +113,7 @@ Casten asked whether World Liberty's business ties to Binance should have disqua
 Gould said foreign ownership of U.S. banks is legal and common, according to crypto.news.
 
 Gould said national trust banks have performed nonfiduciary custody work for decades, according to crypto.news.
+
+In a later thread on Bluesky, Casten wrote: "Giving someone money doesn't make that someone a bank."
 
 This is the same hearing as the Gould and Liccardo exchange in [[2026-12-01--gould-tells-house-financial-services-the-occ-will-look-into-the-usd1-depeg]].
