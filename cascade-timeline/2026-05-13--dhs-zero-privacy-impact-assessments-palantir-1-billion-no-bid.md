@@ -17,6 +17,11 @@ corrections:
   now: "Slug and id kept unchanged so links resolve (house convention: keep filename and id). The slug still says \"zero\" and \"no-bid\" although the title, status and body no longer make either claim: five 2026 PIAs exist on DHS's server, and the BPA is coded full-and-open with one offer. Anyone citing this entry should cite the title, not the filename."
   why: "https://www.dhs.gov/sites/default/files/2026-01/26_0129_priv_pia-ice-067-bondmanagement.pdf and https://www.dhs.gov/sites/default/files/2026-07/26_0729_privacy-usss-pia034-helix.pdf both returned HTTP 200 on 2026-10-21 per the ledger; counts of 51, 22 and 5 were not re-audited this pass"
   found_by: "editorial verification, 2026-10-21"
+- date: '2026-12-22'
+  was: "Sourcing note of 2026-08-28: DHS ran the award as a formally competitive fair-opportunity solicitation and received exactly one bid; a flat no-bid characterization is contestable."
+  now: "Wrong. DHS did not compete the agreement. It issued it to Palantir alone under Limited-Sources Justification FY25-00257 (FAR 8.405-6(a)(1)(B)). Call it sole-source."
+  why: "The justification is on SAM.gov (https://sam.gov/opp/5ec301a2417f4e68aed185d8fefe379e/view) under award number 70RTAC26A00000001, and the award record codes the agreement 'ONLY ONE SOURCE - OTHER'."
+  found_by: "parallel-tick1222m reconciliation, 2026-12-22"
 tags:
   - surveillance
   - government-contracts
@@ -61,6 +66,8 @@ DHS posted five new or updated Privacy Impact Assessments (PIAs) dated 2026 thro
 The 2026 decline in PIA postings runs alongside the Palantir procurement expansion; no PIA was found for ELITE or ImmigrationOS on DHS's component pages (bounded search, 2026-10-08).
 
 ## Sourcing note — 2026-08-28 pattern-projection audit
+
+**Correction, 2026-12-22: the conclusion of this note about competition is wrong.** DHS did not run a competitive solicitation for this agreement. Its [Limited-Sources Justification](https://sam.gov/opp/5ec301a2417f4e68aed185d8fefe379e/view) (FY25-00257, posted May 14, 2026, under this award number) says that DHS/OPO "intends to procure a DHS-wide sole source through the Multiple Award Schedules Program" (page 3) and that OPO "intends to solicit Palantir directly" (page 1). The one offer was the offer of the one company solicited. The note also says the limited-sources field is null; the record's `fair_opportunity_limited` field reads "ONE", "ONLY ONE SOURCE - OTHER". The "full and open" code matches Palantir's parent GSA schedule contract, and FAR 8.405-6 exempts schedule agreements from the Part 6 competition rules while requiring a written justification to limit sources. "Sole-source" is supported. The obligated and ceiling figures below are as of the 2026-08-28 audit and were not re-read.
 
 The phrase **"without competitive bidding"** applied to the February 2026 DHS Palantir arrangement needs qualifying against the vehicle's own contracting record.
 
