@@ -262,6 +262,33 @@ claims:
   id: u3
   outcome: verified
   checked: '2026-12-18'
+- id: u4
+  type: quote
+  value: 'was wrong'
+  span: 'Under oath, Lutnick said Treasury Secretary Scott Bessent “was wrong” to blame Commerce for the delay in blacklisting Megaspeed, and that documents will prove Commerce was not the hold-up.'
+  url: https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u5
+  type: quote
+  value: 'the trade team of Secretary Bessent and Ambassador Greer'
+  span: 'He put the decision on “the trade team of Secretary Bessent and Ambassador Greer,” pulling U.S. Trade Representative Jamieson Greer into the fight.'
+  url: https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u6
+  type: attribution
+  value: 'a letter asking Bessent and Greer to come before the committee'
+  span: 'He said he’ll co-write a letter asking Bessent and Greer to come before the committee.'
+  url: https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - ai-industry
 - export-controls
@@ -300,6 +327,11 @@ sources:
   publisher: Office of Sen. Andy Kim
   date: '2026-12-17'
   tier: 1
+- title: Lutnick blames Bessent and Greer for Megaspeed delay at Senate Banking
+  url: https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/
+  publisher: Fortune
+  date: '2026-12-17'
+  tier: 2
 updates:
 - date: '2026-12-17'
   date_kind: hearing date
@@ -312,6 +344,16 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: lutnick-nvidia-megaspeed-oversight
+- date: '2026-12-17'
+  date_kind: hearing date
+  heading: Lutnick disputes Bessent's account; Scott says he will ask Bessent and Greer to testify
+  claims:
+  - u4
+  - u5
+  - u6
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: investigation-research
 ---
 
 Commerce Secretary Howard Lutnick testified on Thursday, December 17, 2026, at the Senate Banking Committee's hearing "Oversight of U.S. Export Controls." Sen. Jack Reed, a Democrat from Rhode Island, asked, "You're under oath, since assuming public office, have you ever discussed Cantor Fitzgerald business regarding USA Rare Earth or any other matters with your sons?" Lutnick answered, "No, and just so you know, no money has gone from the Commerce Department or the U.S. government to USA Rare Earth." Opening the hearing, Chairman Tim Scott of South Carolina told him, "Documents, emails and texts — they all have good memories," and, "This is your opportunity to tell us your side of the story."
@@ -327,3 +369,7 @@ Related: [[2026-12-02--commerce-says-lutnick-agreed-to-dec-17-transcribed-interv
 ## Update (2026-12-17, hearing date): Sen. Andy Kim calls on Lutnick to resign during the hearing
 
 Sen. Andy Kim (D-N.J.), Ranking Member of the Banking Committee's Subcommittee on National Security and International Trade and Finance, told Lutnick at the hearing: "I call on you to resign." His office's release, dated December 17, 2026, says he demanded that Lutnick resign.
+
+## Update (2026-12-17, hearing date): Lutnick disputes Bessent's account; Scott says he will ask Bessent and Greer to testify
+
+Fortune reported that Lutnick, under oath, said Treasury Secretary Scott Bessent "was wrong" to blame Commerce for the delay in blacklisting Megaspeed, and that documents will prove Commerce was not the hold-up. It reported that he put the decision on "the trade team of Secretary Bessent and Ambassador Greer" (U.S. Trade Representative Jamieson Greer). Fortune also reported that Chairman Tim Scott said he will co-write a letter asking Bessent and Greer to come before the committee.
