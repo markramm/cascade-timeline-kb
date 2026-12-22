@@ -158,6 +158,26 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-10'
+- id: c16
+  type: figure
+  value: '2–0'
+  qualifier: 'passed'
+  span: 'Mayor Peden seconded the motion. The motion passed 2–0.'
+  url: https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6b2073c235d7fea3e3063e64_Starbase%20City%20Commission-Packet-2026-12-14.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c17
+  type: posture
+  value: 'Absent: Commissioner Buss'
+  qualifier: 'Absent'
+  span: 'Present: Mayor Peden and Commissioner Ruvalcaba. Absent: Commissioner Buss.'
+  url: https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6b2073c235d7fea3e3063e64_Starbase%20City%20Commission-Packet-2026-12-14.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - datacenter
 - tax-abatement
@@ -180,6 +200,11 @@ sources:
   publisher: City of Starbase
   date: '2026-12-09'
   tier: 1
+- title: Starbase City Commission special meeting packet, Dec. 14, 2026 (Dec. 9 minutes, for approval)
+  url: https://cdn.prod.website-files.com/67fcab04e05680343de9ea4e/6b2073c235d7fea3e3063e64_Starbase%20City%20Commission-Packet-2026-12-14.pdf
+  publisher: City of Starbase
+  date: '2026-12-14'
+  tier: 1
 - title: City Commission and Staff
   url: https://www.starbase.texas.gov/city-commission-and-staff
   publisher: City of Starbase
@@ -197,6 +222,6 @@ The agreement posted in the commission's own meeting packet grants SpaceX an aba
 
 The commission also adopted a non-binding resolution declaring its intent to eliminate the city's property taxes in fiscal year 2027.
 
-The city's own page lists Mayor Bobby Peden as a SpaceX vice president. It lists Commissioner Buss as a SpaceX senior director. The agreement states that the premises are not owned or leased by any member of the commission. The release and packet do not give a vote count or say whether any commissioner recused; the minutes had not been posted when this entry was written.
+The city's own page lists Mayor Bobby Peden as a SpaceX vice president. It lists Commissioner Buss as a SpaceX senior director. The agreement states that the premises are not owned or leased by any member of the commission. The Dec. 9 minutes, posted for approval at the following meeting, record that the resolution approving both agreements passed 2–0. Mayor Peden and Commissioner Ruvalcaba were present, and Mayor Peden seconded the motion. Commissioner Buss was absent.
 
 This follows the Cameron County commissioners' rejection of the county abatement (see the earlier entry on that vote).
