@@ -178,7 +178,7 @@ claims:
   checked: '2026-12-22'
 ---
 
-The House passed the Export Controls Modernization Act 331-0 on December 21, 2026, sending limits on AI-chip exports to President Trump's desk. The Senate unanimously passed the bill early on Sunday, December 20. ABC News reported that the White House did not respond to questions about whether Trump would sign it.
+The House passed the Export Controls Modernization Act 331-0 on December 21, 2026, sending limits on AI-chip exports to President Trump's desk. The Senate had unanimously passed the bill the day before. ABC News reported that the White House did not respond to questions about whether Trump would sign it.
 
 According to ABC News, which obtained a draft, the Commerce Department would be barred from issuing export licenses for "restricted" chips to companies inside China. It could license "covered" chips, a tier that includes the older Nvidia H200, with 15 days' notice to Congress. ABC also reported a difference from the defense-bill text: the new version would allow the department to theoretically approve some sales to Chinese companies outside China. The package includes language from a trio of bills, the AI Overwatch Act, the MATCH Act and the Chip Security Act, which CNBC reported the Senate repackaged after negotiations over the defense bill broke down.
 
