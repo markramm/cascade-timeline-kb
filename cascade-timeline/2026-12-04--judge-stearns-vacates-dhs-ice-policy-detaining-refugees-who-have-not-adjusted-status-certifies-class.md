@@ -94,6 +94,33 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-05'
+- id: c10
+  type: quote
+  value: The motion is denied
+  span: This matter is before the court on "Appellants' Motion to Expedite." The motion is denied.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.55209/gov.uscourts.ca1.55209.00108555679.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c11
+  type: date
+  value: December 22, 2026
+  span: 'ORDER OF COURT Entered: December 22, 2026 This matter is before the court on "Appellants'' Motion to Expedite."'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.55209/gov.uscourts.ca1.55209.00108555679.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c12
+  type: figure
+  value: 26-2411
+  span: United States Court of Appeals For the First Circuit _____________________ No. 26-2411
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.55209/gov.uscourts.ca1.55209.00108555679.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - refugees
 - immigration-detention
@@ -121,9 +148,16 @@ sources:
   publisher: Associated Press (via Yahoo News)
   date: '2026-12-05'
   tier: 1
+- title: Order denying motion to expedite, Jean A. v. Mullin, No. 26-2411 (1st Cir.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.55209/gov.uscourts.ca1.55209.00108555679.0.pdf
+  publisher: U.S. Court of Appeals for the First Circuit (via RECAP)
+  date: '2026-12-22'
+  tier: 1
 verification: source-verified
 ---
 
 U.S. District Judge Richard G. Stearns on December 4, 2026, declared unlawful and vacated the DHS and ICE policy that required refugees in the United States for more than one year who had not adjusted to permanent residency to return to federal custody. The order of vacatur says the policies are "DECLARED unlawful, and VACATED and SET ASIDE" under the Administrative Procedure Act, including the DHS policy of Feb. 18, 2026. The court also allowed class certification and denied the government's cross-motion for summary judgment.
 
 Stearns found that, apart from a narrow exception, the government "has, historically, never interpreted" the Refugee Act's return-to-custody provision as authority to detain refugees awaiting adjustment. The Associated Press reported the policy could have led to the detention of tens of thousands of refugees; the court had stayed it in March while the case, brought by six refugees, the International Institute of New England and Jewish Family Service of Western Massachusetts, proceeded.
+
+The government appealed to the First Circuit (No. 26-2411). On December 22, 2026, that court denied the government's motion to expedite the appeal and said the clerk will enter a standard briefing schedule.
