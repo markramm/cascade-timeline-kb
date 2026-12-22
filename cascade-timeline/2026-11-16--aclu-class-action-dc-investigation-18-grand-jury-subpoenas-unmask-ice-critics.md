@@ -532,6 +532,42 @@ claims:
   id: u39
   outcome: verified
   checked: '2026-12-18'
+- type: date
+  value: December 21, 2026
+  span: December 21, 2026 Respectfully submitted, /s/ Laura Moraff
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.31.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u40
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: withdraw their Motion for Preliminary Injunction
+  span: Plaintiffs hereby withdraw their Motion for Preliminary Injunction, and the parties agree that the hearing scheduled for January 6, 2027 should be taken off the calendar.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.31.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u41
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: January 6, 2027
+  span: the parties agree that the hearing scheduled for January 6, 2027 should be taken off the calendar.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.31.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u42
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: should be taken off the calendar
+  span: the parties agree that the hearing scheduled for January 6, 2027 should be taken off the calendar.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.31.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u43
+  outcome: verified
+  checked: '2026-12-22'
 captured_by: capture-watch
 cluster: enforcement-funnel
 lane: Democratic Erosion
@@ -593,6 +629,11 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.28.0.pdf
   publisher: D.D.C. via CourtListener RECAP
   date: '2026-12-14'
+  tier: 1
+- title: Joint Status Report (ECF No. 31), Bluesky Poster 1 v. Pirro, No. 1:26-cv-04054
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.298930/gov.uscourts.dcd.298930.31.0.pdf
+  publisher: U.S. District Court, D.D.C. (via CourtListener RECAP)
+  date: '2026-12-21'
   tier: 1
 updates:
 - date: '2026-12-09'
@@ -674,6 +715,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-subpoenas
+- date: '2026-12-21'
+  date_kind: filing date
+  heading: Plaintiffs withdraw their preliminary-injunction motion and the January 6 hearing comes off the calendar
+  claims:
+  - u40
+  - u41
+  - u42
+  - u43
+  event_date_claim: u40
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-subpoenas
 ---
 
 Four pseudonymous social media users filed a class action in the U.S. District Court for the District of Columbia on Monday, November 16 (filing date), challenging grand jury subpoenas that the ACLU says belong to an investigation called "Investigation 18," which targets people who anonymously criticize the Trump administration's immigration enforcement online. The ACLU says the subpoenas for the four users went to Bluesky, X (formerly known as Twitter), and Meta, and that the plaintiffs' initial filings point to 35 subpoenas related to Investigation 18. The case was filed under seal. AP reports that Chief Judge James Boasberg ordered it unsealed on Wednesday, and the ACLU said in a November 27, 2026 release that the unsealed filings were placed on the public docket that day.
@@ -715,3 +768,7 @@ On December 14, 2026 (filing date), the defendants filed a combined response opp
 The argument section begins: "Each Plaintiff has an adequate remedy at law: a motion to quash under Federal Rule of Criminal Procedure 17(c)." On the plaintiffs' claim of an improper purpose, the brief says "Congress has provided that the government may obtain a subscriber's name and other identifying information from a provider by means of a grand jury subpoena. 18 U.S.C. § 2703(c)(2)." It also says "Nor is it evidence of an improper purpose that, as Plaintiffs allege, a Special Assistant United States Attorney on assignment from the Department of Homeland Security requested subpoenas." The brief treats the assignment as the plaintiffs' allegation and does not itself state it.
 
 The brief is signed over Pirro's name by an assistant U.S. attorney in the office's Civil Division.
+
+## Update (2026-12-21, filing date): Plaintiffs withdraw their preliminary-injunction motion and the January 6 hearing comes off the calendar
+
+In a joint status report dated December 21, 2026 (filing date), the plaintiffs withdrew their motion for a preliminary injunction, and both sides agreed that the hearing scheduled for January 6, 2027 "should be taken off the calendar." The report gives no reason for the withdrawal.

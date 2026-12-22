@@ -43,6 +43,11 @@ sources:
   publisher: U.S. Attorney's Office for D.C., filed in D.D.C.
   date: '2026-12-07'
   tier: 1
+- title: Order extending Temporary Restraining Order (ECF No. 28)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299498/gov.uscourts.dcd.299498.28.0.pdf
+  publisher: U.S. District Court, D.D.C. (via CourtListener RECAP)
+  date: '2026-12-18'
+  tier: 1
 verification: source-verified
 claims:
 - id: c1
@@ -207,6 +212,60 @@ claims:
   id: u10
   outcome: verified
   checked: '2026-12-09'
+- type: date
+  value: December 18, 2026
+  span: 'Dated: December 18, 2026 Amit P. Mehta United States District Judge'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299498/gov.uscourts.dcd.299498.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: January 3, 2027
+  span: for an additional fourteen days, through Sunday, January 3, 2027.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299498/gov.uscourts.dcd.299498.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-22'
+- type: figure
+  value: fourteen days
+  span: for an additional fourteen days, through Sunday, January 3, 2027.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299498/gov.uscourts.dcd.299498.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: the grounds for temporary relief have only strengthened
+  span: If anything, the grounds for temporary relief have only strengthened.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299498/gov.uscourts.dcd.299498.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: At the hearing, Defendants conceded that they performed no formal privacy review before releasing the two tranches of USAID files. It is therefore likely that the presently planned releases likewise involved no such evaluations.
+  span: At the hearing, Defendants conceded that they performed no formal privacy review before releasing the two tranches of USAID files. It is therefore likely that the presently planned releases likewise involved no such evaluations.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299498/gov.uscourts.dcd.299498.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: no formal privacy review
+  span: Defendants conceded that they performed no formal privacy review before releasing the two tranches of USAID files.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299498/gov.uscourts.dcd.299498.28.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-22'
 verification_note: Bound to NPR (Dec. 7) and, in the update, to the order, opinion and notice of compliance (D.D.C. 1:26-cv-04286, read at RECAP). The TRO limits further releases; NPR does not say whether files already posted were ordered removed.
 summary: A federal judge in Washington temporarily blocked the administration from releasing more unredacted USAID internal documents, finding former staff and local partners would suffer "immediate and irreparable harm" from their names and images being disseminated, NPR reported.
 related:
@@ -232,6 +291,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-subpoenas
+- date: '2026-12-18'
+  date_kind: order date
+  heading: Mehta extends the USAID files restraining order through January 3, 2027, noting no formal privacy review was done
+  claims:
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  event_date_claim: u11
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: coristine-watch
 corrections:
 - date: '2026-12-09'
   was: 'Dated December 7, 2026, as the order date, from NPR ("The court ruling came on Monday").'
@@ -248,3 +321,7 @@ Over the last two weeks, the administration had released more than 2,000 pages o
 ## Update (2026-12-06, order date (ex parte TRO signed 6:40 P.M.; unsealed Dec. 7)): The order itself: signed December 6, ex parte, effective until December 20
 
 The order is dated December 6, 2026, and a minute order unsealed it the next day. Judge Mehta granted the ex parte temporary restraining order and a stay under 5 U.S.C. § 705 in the case docketed as USAID Alumni Association v. U.S. Agency for International Development, No. 1:26-cv-04286, in the U.S. District Court for the District of Columbia. The order says defendants "are temporarily restrained and enjoined from publishing or otherwise publicly disseminating any additional, previously internal USAID records as part of the USAID Files initiative or any similar initiative." The court also stayed the publication policy for additional records under § 705. The order is limited to additional records. The order text does not direct that already posted files come down. The order expires on December 20, 2026, at 6:40 P.M. Eastern Time unless dissolved, superseded by a preliminary injunction or extended. The court set no bond, finding that no security shall be required. The memorandum opinion cites a declaration that the released files exposed the identities of over 500 members of the USAID Alumni Association. In a notice of compliance, the government stated it did not understand the order to prevent disclosure under the Freedom of Information Act in the normal course.
+
+## Update (2026-12-18, order date): Mehta extends the USAID files restraining order through January 3, 2027, noting no formal privacy review was done
+
+After a hearing on December 18, 2026 (order date), Judge Mehta extended the temporary restraining order for an additional fourteen days, through January 3, 2027, while he considers the motion for a preliminary injunction. The order says that "the grounds for temporary relief have only strengthened": "At the hearing, Defendants conceded that they performed no formal privacy review before releasing the two tranches of USAID files. It is therefore likely that the presently planned releases likewise involved no such evaluations."

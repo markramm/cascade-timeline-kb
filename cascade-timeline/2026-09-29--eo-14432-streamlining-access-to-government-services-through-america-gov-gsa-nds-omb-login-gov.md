@@ -188,6 +188,60 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-10-21'
+- type: date
+  value: December 21, 2026
+  span: Mon, December 21, 2026 at 5:40 PM UTC
+  url: https://www.yahoo.com/news/politics/articles/trump-administration-launches-online-tool-174017689.html
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: On Monday
+  span: On Monday, America.gov, powered by the U.S. General Services Administration, partnered with the Social Security Administration to make changing one's legal name faster and simpler, a White House official said.
+  url: https://www.yahoo.com/news/politics/articles/trump-administration-launches-online-tool-174017689.html
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-22'
+- type: figure
+  value: 21 states
+  span: Residents of 21 states will be able to use the federal website www.America.gov to submit their Social Security name change application entirely online
+  url: https://www.cbsnews.com/news/name-change-marriage-online-tool/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: verify their identity through Login.gov
+  span: Eligible people can begin the process on America.gov, then verify their identity through Login.gov
+  url: https://www.yahoo.com/news/politics/articles/trump-administration-launches-online-tool-174017689.html
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: project of the National Design Studio
+  span: The effort is a project of the National Design Studio, the White House agency led by Airbnb co-founder Joe Gebbia
+  url: https://www.cbsnews.com/news/name-change-marriage-online-tool/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: one place to change their legal name across multiple government agencies
+  span: part of an effort to eventually give people one place to change their legal name across multiple government agencies
+  url: https://www.cbsnews.com/news/name-change-marriage-online-tool/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - eo-14432
 - america-gov
@@ -213,9 +267,34 @@ sources:
   publisher: Federal Register
   date: '2026-10-02'
   tier: 1
+- title: Trump administration launching online tool for Americans to change their names after getting married
+  url: https://www.cbsnews.com/news/name-change-marriage-online-tool/
+  publisher: CBS News
+  date: '2026-12-20'
+  tier: 2
+- title: Trump administration launches online tool to change name after marriage
+  url: https://www.yahoo.com/news/politics/articles/trump-administration-launches-online-tool-174017689.html
+  publisher: NewsNation, via Yahoo News
+  date: '2026-12-21'
+  tier: 2
 coverage:
   - url: https://theramm.transparencycascade.org/p/the-trump-administration-will-pay
     title: "The Trump Administration Will Pay Up to $30,000 for a Fraud Tip About Your Neighbor"
+updates:
+- date: '2026-12-21'
+  date_kind: launch date
+  heading: America.gov begins taking Social Security name-change applications in 21 states
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  event_date_claim: u2
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: america-gov-ai-front-door
 ---
 
 **Date kind.** Signing date is September 29, 2026, the day of the America.gov launch ([[2026-09-29--national-design-studio-hello-america-event-launches-america-gov-trump-names-coristine-lead-engineer-thanks-arnell-musk]]). The Federal Register published it at 91 FR 63121 (document 2026-20319) as Executive Order 14432.
@@ -231,3 +310,7 @@ coverage:
 **What the order omits.** It names no AI model, vendor or contract, and sets no privacy or retention rule beyond the sentences above; the vendor question is handled separately. The Justice Department program announced weeks later tells the public to "report fraud by going to america.gov/fraud": [[2026-10-20--doj-whip-fraud-whistleblower-incentive-program-announced-25m-treasury-30k-awards-trump-arbitrator]]. Related federal AI procurement: [[2025-08-07--gsa-aws-onegov]].
 
 **Companion order.** The same day's order on Super Intelligence terminology: [[2026-09-29--eo-14434-inaugurating-the-era-of-super-intelligence-orders-si-in-place-of-ai-executive-branch]].
+
+## Update (2026-12-21, launch date): America.gov begins taking Social Security name-change applications in 21 states
+
+On Monday, December 21, 2026, America.gov began offering an online tool for changing a legal name after marriage, NewsNation reported, citing a White House official. Residents of 21 states can submit the Social Security application entirely online; users verify their identity through Login.gov. CBS News reported that the effort is a project of the National Design Studio, with the General Services Administration and the Social Security Administration. Officials told CBS it is part of an effort to eventually give people one place to change their legal name across multiple government agencies.
