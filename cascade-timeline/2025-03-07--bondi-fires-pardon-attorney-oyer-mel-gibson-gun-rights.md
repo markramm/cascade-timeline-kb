@@ -53,6 +53,11 @@ sources:
   publisher: CourtListener
   date: '2026-12-08'
   tier: 1
+- title: Oyer v. Blanche, ECF 20, reply in support of motion to dismiss
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.296198/gov.uscourts.dcd.296198.20.0.pdf
+  publisher: D.D.C. (RECAP copy)
+  date: '2026-12-17'
+  tier: 1
 claims:
 - id: c1
   type: date
@@ -272,6 +277,24 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-15'
+- type: date
+  value: December 17, 2026
+  span: 'Dated: December 17, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.296198/gov.uscourts.dcd.296198.20.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: because the Attorney General has since ratified the decision.
+  span: “irrelevant” because the Attorney General has since ratified the decision.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.296198/gov.uscourts.dcd.296198.20.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-22'
 verification: source-verified
 updates:
 - date: '2026-11-18'
@@ -287,6 +310,16 @@ updates:
   - u7
   - u8
   event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: doj-fbi-firing-suits
+- date: '2026-12-17'
+  date_kind: filing date (defendants' reply, ECF 20)
+  heading: 'Oyer v. Blanche: DOJ says the Attorney General has since ratified Oyer''s removal'
+  claims:
+  - u9
+  - u10
+  event_date_claim: u9
   verification: source-verified
   captured_by: capture-watch
   cluster: doj-fbi-firing-suits
@@ -308,3 +341,7 @@ Oyer wrote that she is still in litigation with the Department over the firing.
 Elizabeth Oyer sued Todd Blanche and the Justice Department in the U.S. District Court for the District of Columbia (No. 1:26-cv-03092) on September 3, 2026. In a November 18, 2026 memorandum order on a different motion, Judge Trevor N. McFadden wrote that Oyer was removed as Pardon Attorney by "then-Deputy Attorney General Todd Blanche."
 
 Defendants moved to dismiss on November 3, 2026. A November 11 minute order sets defendants' reply for December 17, 2026; no ruling on the motion appears on the docket as read.
+
+## Update (2026-12-17, filing date (defendants' reply, ECF 20)): Oyer v. Blanche: DOJ says the Attorney General has since ratified Oyer's removal
+
+In a reply filed December 17, 2026 in support of dismissal, the Justice Department argued that it does not matter that the Deputy Attorney General issued Oyer's removal notice in 2025, "because the Attorney General has since ratified the decision." The reply's pages read for this update give no date for the ratification, and the exhibit carrying it was not read. The motion to dismiss had not been ruled on in the docket as read.
