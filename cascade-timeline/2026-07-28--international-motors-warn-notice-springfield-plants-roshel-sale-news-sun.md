@@ -20,16 +20,24 @@ sources:
     publisher: Springfield News-Sun
     date: '2026-07-30'
     tier: 2
+  - title: "Historic Ohio truck plant shuts, leaving 1,341 jobless as new owner gives no reopening date"
+    url: https://www.ibtimes.co.uk/international-motors-ohio-truck-plant-closes-1824397
+    publisher: IBTimes UK
+    date: '2026-10-08'
+    tier: 3
+event_date_claim: c2
 verification: source-verified
 claims:
 - id: c1
   type: figure
-  value: '1,341'
+  value: 1,341
   qualifier: intention
   span: International Motors LLC warned the state of Ohio of its intention to lay off 1,341 Springfield workers by October across two plants, a result of the company’s assets sale to Canadian manufacturer Roshel.
   url: https://www.springfieldnewssun.com/local/international-motors-files-warn-notice-on-layoffs-of-1-341-springfield-workers/article_d89d6d09-1c2c-5529-b045-3513cf8b7e7a.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c2
   type: date
   value: July 28
@@ -38,6 +46,8 @@ claims:
   url: https://www.springfieldnewssun.com/local/international-motors-files-warn-notice-on-layoffs-of-1-341-springfield-workers/article_d89d6d09-1c2c-5529-b045-3513cf8b7e7a.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c3
   type: quote
   value: has not been publicly clarified
@@ -46,7 +56,18 @@ claims:
   url: https://www.springfieldnewssun.com/local/international-motors-files-warn-notice-on-layoffs-of-1-341-springfield-workers/article_d89d6d09-1c2c-5529-b045-3513cf8b7e7a.html
   read: fetched
   source_kind: secondary
-event_date_claim: c2
+  outcome: verified
+  checked: '2026-12-22'
+- id: c4
+  type: date
+  value: 30 September
+  qualifier: ended production
+  span: International Motors ended production at its Springfield, Ohio, truck plant on Wednesday, 30 September, after six decades.
+  url: https://www.ibtimes.co.uk/international-motors-ohio-truck-plant-closes-1824397
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 ---
 
 The entry date is the date the state said it received the WARN notice (a filing-receipt date); the article ran later. International Motors LLC warned the state of Ohio of its intention to lay off 1,341 Springfield workers by October, because of the sale of its assets to Roshel. The News-Sun reported that whether Roshel will retain local workers, and how many, has not been publicly clarified.
@@ -54,3 +75,5 @@ The entry date is the date the state said it received the WARN notice (a filing-
 This is a separate job loss from the Haitian TPS file. The notice is not a TPS document, and any Springfield jobs figure read as a TPS effect has to be kept apart from it.
 
 Related: [[2026-07-10--springfield-employers-decline-comment-haitian-tps-work-permits-end-news-sun]]
+
+**Update.** International Motors later ended production at its Springfield truck plant, according to IBTimes UK.
