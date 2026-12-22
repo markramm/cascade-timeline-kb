@@ -253,6 +253,66 @@ claims:
   id: u7
   outcome: verified
   checked: '2026-11-19'
+- type: date
+  value: Dec. 16
+  span: The settlement, signed Dec. 16 and announced in a statement from the archdiocese on Dec. 21, details the amended practices
+  url: https://www.stlouisreview.com/story/sacraments-ste-genevieve-county-detention-center-settlement/
+  read: fetched
+  source_kind: secondary
+  qualifier: signed
+  id: u8
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: Dec. 21
+  span: The settlement, signed Dec. 16 and announced in a statement from the archdiocese on Dec. 21, details the amended practices
+  url: https://www.stlouisreview.com/story/sacraments-ste-genevieve-county-detention-center-settlement/
+  read: fetched
+  source_kind: secondary
+  qualifier: announced
+  id: u9
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: notice of voluntary dismissal
+  span: Under the settlement agreement, plaintiffs will file a notice of voluntary dismissal of their claims against all defendants with prejudice.
+  url: https://www.stlouisreview.com/story/sacraments-ste-genevieve-county-detention-center-settlement/
+  read: fetched
+  source_kind: secondary
+  qualifier: with prejudice
+  id: u10
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: permitted to celebrate Mass
+  span: priests are now permitted to celebrate Mass in the jail’s attorney-client visitation room on Monday mornings, with groups of detainees present for the liturgies on a rotating basis
+  url: https://www.stlouisreview.com/story/sacraments-ste-genevieve-county-detention-center-settlement/
+  read: fetched
+  source_kind: secondary
+  qualifier: Monday mornings
+  id: u11
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: separated from detainees by a glass partition
+  span: Clergy remain separated from detainees by a glass partition, but mesh screen openings installed below the glass allow them to speak directly without using phones and without being recorded.
+  url: https://www.stlouisreview.com/story/sacraments-ste-genevieve-county-detention-center-settlement/
+  read: fetched
+  source_kind: secondary
+  qualifier: remain
+  id: u12
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: weekly inspections
+  span: U.S. Immigration and Customs Enforcement has agreed to inspect religious accommodations during officials’ weekly inspections of the detention center.
+  url: https://www.stlouisreview.com/story/sacraments-ste-genevieve-county-detention-center-settlement/
+  read: fetched
+  source_kind: secondary
+  qualifier: agreed
+  id: u13
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - ice-detention
 - clergy-access
@@ -297,6 +357,11 @@ sources:
   publisher: U.S. District Court, E.D. Mo. (via RECAP)
   date: '2026-11-09'
   tier: 1
+- title: Settlement on sacraments at the Ste. Genevieve County Detention Center
+  url: https://www.stlouisreview.com/story/sacraments-ste-genevieve-county-detention-center-settlement/
+  publisher: St. Louis Review (Archdiocese of St. Louis)
+  date: '2026-12-21'
+  tier: 2
 related_events:
 - 2025-11-19--clergy-plaintiffs-constitutional-lawsuit-trump-administration-broadview
 - 2025-11-04--pope-leo-xiv-ice-clergy-access
@@ -329,6 +394,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: detention-expansion
+- date: '2026-12-16'
+  date_kind: settlement signed
+  heading: The archdiocese reports a settlement of the clergy-access suit
+  claims:
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  event_date_claim: u8
+  verification: source-verified
+  captured_by: capture-watch
 ---
 
 Archbishop Mitchell Thomas Rozanski of St. Louis, Fr. Christopher Schroeder and the Archdiocese filed a complaint on Monday (Oct. 5) in the U.S. District Court for the Eastern District of Missouri, *Rozanski, Schroeder and Archdiocese of St. Louis v. Stolzer et al.*, No. 1:26-cv-00224-MTS. The defendants are Sheriff Gary Stolzer, Major Jason Schott and Lt. Andrew Johnson of the Sainte Genevieve County jail, and DHS Secretary Markwayne Mullin, ICE Acting Director David J. Venturella and Jennifer M. Fenton, Associate Director of ICE's Office of Professional Responsibility, each sued in an official capacity. The complaint alleges that the government has instituted a 'no contact' policy at the Sainte Genevieve County Detention Center, where immigrants detained by Immigration and Customs Enforcement officials are being held, that forces clergy to speak to detainees through a glass partition and 'prevents priests from administering the sacraments of confession and Communion', limiting clergy to one four-hour visit a week. The Catholic leaders also allege lawyers visiting clients at the facility are not bound by the same rules or are 'readily' granted exemptions.
@@ -344,3 +422,9 @@ By order, Judge Matthew T. Schelp granted a joint motion adopting the parties' p
 In a memorandum and order dated 11/09/26 (Doc. 48), the court wrote that it "will postpone the hearing set in this matter and the associated disclosure deadline pending further order of the Court." It noted that the parties had scheduled a mediation for November 23, and required the Archbishop to attend it, in person or by video conference.
 
 A separate order the same day (Doc. 49) states: "This case is referred to Mediation."
+
+## Update (2026-12-16, settlement signed): The archdiocese reports a settlement of the clergy-access suit
+
+The St. Louis Review, the archdiocese's newspaper, reported that the settlement was signed Dec. 16 and announced by the archdiocese on Dec. 21. By its account, plaintiffs will file a notice of voluntary dismissal of their claims against all defendants with prejudice.
+
+The newspaper reported that priests are now permitted to celebrate Mass in the jail's attorney-client visitation room on Monday mornings. Clergy remain separated from detainees by a glass partition, but mesh screen openings below the glass allow them to speak without phones and without being recorded. ICE agreed to inspect religious accommodations during its weekly inspections of the detention center. The settlement agreement itself was not read for this entry.
