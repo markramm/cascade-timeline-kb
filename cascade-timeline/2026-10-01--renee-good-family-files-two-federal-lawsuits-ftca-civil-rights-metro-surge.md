@@ -129,6 +129,33 @@ claims:
     id: u3
     outcome: verified
     checked: '2026-12-17'
+  - type: date
+    value: December 11, 2026
+    span: 'Minneapolis, Minnesota 55415. Dated: December 11, 2026 Respectfully submitted,'
+    url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.236479/gov.uscourts.mnd.236479.20.0.pdf
+    read: fetched
+    source_kind: primary
+    id: u4
+    outcome: verified
+    checked: '2026-12-22'
+  - type: quote
+    value: will bring a Motion to Dismiss
+    span: PLEASE TAKE NOTICE that on April 13, 2027, at 11:00 a.m., the United States will bring a Motion to Dismiss before the Honorable Jeffrey M. Bryan
+    url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.236479/gov.uscourts.mnd.236479.20.0.pdf
+    read: fetched
+    source_kind: primary
+    id: u5
+    outcome: verified
+    checked: '2026-12-22'
+  - type: date
+    value: April 13, 2027
+    span: PLEASE TAKE NOTICE that on April 13, 2027, at 11:00 a.m., the United States will bring a Motion to Dismiss before the Honorable Jeffrey M. Bryan
+    url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.236479/gov.uscourts.mnd.236479.20.0.pdf
+    read: fetched
+    source_kind: primary
+    id: u6
+    outcome: verified
+    checked: '2026-12-22'
 tags:
   - immigration-enforcement-violence
   - minneapolis
@@ -163,6 +190,11 @@ sources:
     publisher: U.S. District Court, D. Minn. (RECAP copy)
     date: '2026-10-01'
     tier: 1
+  - title: Notice of Hearing (Doc. 20), Ganger v. United States, No. 0:26-cv-04230
+    url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.236479/gov.uscourts.mnd.236479.20.0.pdf
+    publisher: U.S. District Court, D. Minn. (via CourtListener RECAP)
+    date: '2026-12-11'
+    tier: 1
 related_events:
   - "2026-01-07--ice-agent-kills-legal-observer-minneapolis-operation-metro-surge"
   - "2026-01-13--ice-agents-afraid-minneapolis-deployment-internal-documents"
@@ -185,6 +217,17 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: enforcement-funnel
+- date: '2026-12-11'
+  date_kind: filing date
+  heading: United States gives notice it will move to dismiss the tort suit
+  claims:
+  - u4
+  - u5
+  - u6
+  event_date_claim: u4
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 The family of Renee Good, who was killed January 7 by ICE agent Jonathan Ross in Minneapolis during Operation Metro Surge, filed two civil lawsuits in Minnesota federal court. The first lawsuit names the United States as the sole defendant under the Federal Tort Claims Act, seeking damages for wrongful death. The second lawsuit alleges Operation Metro Surge was 'a carefully planned, coordinated effort between senior federal officials and private actors' to interfere with the civil rights of Minnesotans of Somali and Hispanic descent, naming Ross, Stephen Miller, Tom Homan, Kristi Noem, and Greg Bovino as defendants. The lawsuits are the first major civil actions against the Trump administration over the Minneapolis deportation crackdowns. White House spokesperson Lauren Bis said the administration intends 'to vigorously defend these baseless civil lawsuits.' None of the agents involved in Good's killing has faced any charges.
@@ -192,3 +235,7 @@ The family of Renee Good, who was killed January 7 by ICE agent Jonathan Ross in
 ## Update (2026-12-16, docket entry date): Complaint caption names Miller individually; return of service for Miller now on the docket
 
 The complaint in Ganger v. Ross is captioned against "JONATHAN ROSS, individually; STEPHEN MILLER, individually; KRISTI NOEM, individually." A return for Miller was entered 12/16/2026: "Stephen Miller served on 12/16/2026, answer due 1/6/2027."
+
+## Update (2026-12-11, filing date): United States gives notice it will move to dismiss the tort suit
+
+In a notice dated December 11, 2026 (filing date), the United States said it "will bring a Motion to Dismiss" in the family's suit against the government before Judge Jeffrey M. Bryan in Minneapolis on April 13, 2027 (hearing date). The notice does not state the grounds.
