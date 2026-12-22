@@ -149,6 +149,15 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-16'
+- id: c13
+  type: date
+  value: 'December 14'
+  span: 'Hassett said late last week that the Justice Department had no active criminal investigation into Cook, but invited members of its civil division to the hearing, which took place December 14.'
+  url: https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 ---
 
 A presidential memorandum dated October 7, 2026 (the date printed on the White House page; the press reported the announcement the Friday after) says "I hereby establish a committee of inquiry" to examine allegations that Fed Governor Lisa Cook made false statements on mortgage paperwork, and to report whether there is "cause" to remove her under the Federal Reserve Act. The memo names its members by office only: "The Assistant to the President for Economic Policy, the Chairman of the Equal Employment Opportunity Commission, and the Director of the Office of Government Ethics shall serve as members of the Committee." Reporting identifies them as Kevin Hassett, Andrea Lucas and Keith Sonderling; AP's copy spells the EEOC chair "Rich," which is wrong on its face.
@@ -157,4 +166,4 @@ The hearing is set for November 5, 2026, closed but transcribed, at the White Ho
 
 Cook's lawyers (Abbe Lowell, Norm Eisen) call the panel "demonstrably biased," and the letter noted Hassett "has already said the president has \"cause\" to fire Cook." One reading, that the lawyers say the panel is made up of Trump appointees is slightly off: that sentence is AP's own, that the other members "are also Trump appointees." The letter's attack is on Hassett's prior statement and the process, and it says Cook cannot attend on Nov. 5, with Dec. 8-9 the Fed meeting after which she could appear. AP reports no criminal charges have been filed.
 
-**Sourcing note**: the core pull is the memo's own text and AP via PBS, both fetched directly. Open items: Federal Register publication, any postponement of the hearing, and the Supreme Court opinion text.
+The November 5 hearing did not take place as scheduled. The hearing was moved to and held on December 14, 2026, without Cook: [[2026-12-14--hassett-letter-tells-lisa-cook-no-active-doj-criminal-investigation-ahead-of-white-house-panel-hearing]].
