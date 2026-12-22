@@ -668,6 +668,204 @@ claims:
   id: u50
   outcome: verified
   checked: '2026-12-15'
+- type: date
+  value: December 11, 2026
+  span: Pursuant to the Court’s December 11, 2026 Minute Entry (ECF No. 340), the United States
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.341.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u51
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: cannot serve as a reliable indicator
+  span: metadata field cannot serve as a reliable indicator of whether an email or any attachment was ultimately opened or not.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.341.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u52
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: Mr. Boutros opened the attachment on October 14, 2025, at 6:01:27 PM Eastern Time
+  span: Mr. Boutros opened the attachment on October 14, 2025, at 6:01:27 PM Eastern Time, and then again on May 26, 2026, at 3:29:50 PM Eastern Time.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.341.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u53
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: Consistent with Mr. Boutros’s testimony
+  span: Consistent with Mr. Boutros’s testimony on this point, EOUSA answered
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.341.1.pdf
+  read: fetched
+  source_kind: primary
+  id: u54
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: historical network logs
+  span: A custom query was executed against the historical network logs maintained within
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.341.2.pdf
+  read: fetched
+  source_kind: primary
+  id: u55
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: December 17, 2026
+  span: filing his Position Paper today, December 17, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.354.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u56
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: he made no willful false statement to the Court
+  span: he made no willful false statement to the Court.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.353.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u57
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: there is no basis to impose sanctions against him
+  span: Attorney Boutros respectfully submits that there is no basis to impose sanctions against him in
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.353.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u58
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: forensic analysis shows that he opened the transcript
+  span: acknowledges that a forensic analysis shows that he opened the transcript at 5:01 p.m.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.353.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u59
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: was too strong
+  span: in retrospect the final clause regarding certainty was too strong.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.353.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u60
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: at all times fully forthcoming and candid
+  span: he was at all times fully forthcoming and candid in all his actions in this matter
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.348.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u61
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: sanctions are unwarranted
+  span: Mr. Skiba respectfully submits that sanctions are unwarranted against
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.350.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u62
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: did not intend to mislead
+  span: Mr. Skiba did not intend to mislead this Court
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.350.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u63
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: Office of Professional Responsibility
+  span: inquiry from the Department of Justice’s Office of Professional Responsibility and
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.350.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u64
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: Attorney Registration and Disciplinary
+  span: preliminary inquiries from Illinois’s Attorney Registration and Disciplinary
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.350.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u65
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: December 18, 2026
+  span: This docket entry was made by the Clerk on Friday, December 18, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.358.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u66
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: As best the Court can tell, the goal of submitting these emails is to implicate others on his staff as being responsible for the edits to Docket 110
+  span: As best the Court can tell, the goal of submitting these emails is to implicate others on his staff as being responsible for the edits to Docket 110
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.358.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u67
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: The time for litigating privilege issues, admitting new evidence, and blaming others has passed.
+  span: The time for litigating privilege issues, admitting new evidence, and blaming others has passed.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.358.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u68
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: strikes Docket
+  span: The Court therefore will not rely on the materials and strikes Docket
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.358.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u69
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: December 21, 2026
+  span: 'Dated: December 21, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.359.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u70
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: could not be farther from the truth
+  span: “blam[e] others” (Dkt. 358) could not be farther from the truth.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.359.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u71
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: motion to seal
+  span: U.S. Attorney Boutros’s motion to seal [354] is denied.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.358.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u72
+  outcome: verified
+  checked: '2026-12-22'
 sources:
 - title: Response to the Court's October 9 Request for Evidence and Memorandum Addressing Fed. R. Crim. P. 42 (ECF 285), U.S. v. Rabbitt, No. 1:25-cr-00693 (N.D. Ill.)
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.285.0.pdf
@@ -713,6 +911,51 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.330.0.pdf
   publisher: N.D. Ill. via RECAP
   date: '2026-12-01'
+  tier: 1
+- title: Notice of submission, ECF 341, U.S. v. Rabbitt, No. 1:25-cr-00693
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.341.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-11'
+  tier: 1
+- title: December 10 letter, ECF 341-1, U.S. v. Rabbitt
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.341.1.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-10'
+  tier: 1
+- title: Declaration attached to ECF 341 (ECF 341-2), U.S. v. Rabbitt
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.341.2.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-09'
+  tier: 1
+- title: Position paper of intervenor Andrew S. Boutros, ECF 353, U.S. v. Rabbitt
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.353.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-17'
+  tier: 1
+- title: Position paper of intervenor AUSA Hogan, ECF 348
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.348.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-17'
+  tier: 1
+- title: Position paper of intervenor Matthew Skiba, ECF 350
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.350.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-17'
+  tier: 1
+- title: Intervenor Boutros motion to seal exhibits, ECF 354
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.354.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-17'
+  tier: 1
+- title: Minute entry, ECF 358, U.S. v. Rabbitt
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.358.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-18'
+  tier: 1
+- title: Intervenor Boutros motion for clarification, ECF 359
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.359.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-21'
   tier: 1
 updates:
 - date: '2026-10-30'
@@ -829,6 +1072,52 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: rabbitt-perry-inquiry
+- date: '2026-12-11'
+  date_kind: filing date
+  heading: Government's filed explanation says network logs show Boutros opened the grand jury transcript attachment
+  claims:
+  - u51
+  - u52
+  - u53
+  - u54
+  - u55
+  event_date_claim: u51
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: rabbitt-perry-inquiry
+- date: '2026-12-17'
+  date_kind: filing date
+  heading: Boutros, Hogan and Skiba ask Perry not to sanction or fault them
+  claims:
+  - u56
+  - u57
+  - u58
+  - u59
+  - u60
+  - u61
+  - u62
+  - u63
+  - u64
+  - u65
+  event_date_claim: u56
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: rabbitt-perry-inquiry
+- date: '2026-12-18'
+  date_kind: order date
+  heading: Perry strikes an email exhibit Boutros filed after the evidence closed
+  claims:
+  - u66
+  - u67
+  - u68
+  - u69
+  - u70
+  - u71
+  - u72
+  event_date_claim: u66
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: rabbitt-perry-inquiry
 coverage:
 - url: https://theramm.substack.com/p/meet-kat-abughazaleh-she-ran-on-a
   title: "Meet Kat Abughazaleh: She ran on a similar Platform to El-Sayed, but in Illinois, Outside Money and a Federal Case Shaped Her Race."
@@ -890,3 +1179,15 @@ On December 10, 2026 (filing date), Associate Attorney General Stanley E. Woodwa
 ## Update (2026-12-01, order date): Perry's privilege opinion says a one-year limitations period may apply to potential contempt conduct
 
 In the same footnote that mentions a special prosecutor, Judge Perry's opinion of December 1, 2026 (order date) states that "the Court is aware that a one-year statute of limitations may apply to any conduct potentially constituting contempt, some of which occurred as early as March 2026." The opinion states that "the Court will continue to move this case forward with the appropriate level of urgency."
+
+## Update (2026-12-11, filing date): Government's filed explanation says network logs show Boutros opened the grand jury transcript attachment
+
+On December 11, 2026 (filing date) the government put on the docket the explanation it had emailed the court the day before. The Associate Attorney General's letter says the software's status field "cannot serve as a reliable indicator" of whether an email or attachment was opened. An attached declaration describes a search of historical network logs. The same letter reads: "Mr. Boutros opened the attachment on October 14, 2025, at 6:01:27 PM Eastern Time", and again on May 26, 2026.
+
+## Update (2026-12-17, filing date): Boutros, Hogan and Skiba ask Perry not to sanction or fault them
+
+On December 17, 2026 (filing date) Boutros, Hogan and Skiba filed position papers. Boutros's paper says "he made no willful false statement to the Court" and that "there is no basis to impose sanctions against him". It acknowledges that a forensic analysis shows he opened the transcript, says he has no recollection of reviewing it, and says that an earlier statement of certainty that he had not reviewed it then "was too strong". Hogan asks the court to find that he was "at all times fully forthcoming and candid". Skiba's paper says sanctions are unwarranted against him and that he did not intend to mislead the court. It also says he faces an inquiry by the Justice Department's Office of Professional Responsibility and preliminary inquiries by the Illinois Attorney Registration and Disciplinary Commission. These are the intervenors' own positions; the court has not ruled on them.
+
+## Update (2026-12-18, order date): Perry strikes an email exhibit Boutros filed after the evidence closed
+
+A minute entry of December 18, 2026 (order date) denied Boutros's motion to seal exhibits to his position paper and struck the email exhibit. Judge Perry wrote that "As best the Court can tell, the goal of submitting these emails is to implicate others on his staff as being responsible for the edits to Docket 110", and that "The time for litigating privilege issues, admitting new evidence, and blaming others has passed." The entry imposes no sanction and makes no contempt finding. On December 21, 2026 Boutros moved for clarification and disputed the court's reading of his purpose.
