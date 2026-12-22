@@ -26,6 +26,16 @@ sources:
   publisher: U.S. Immigration and Customs Enforcement
   date: '2026-12-21'
   tier: 1
+- title: WBIR report that the TBI is investigating the Knox County jail death
+  url: https://www.wbir.com/article/news/crime/tbi-investigating-death-of-mexican-man-who-fell-ill-while-in-knox-county-jail/51-1bb35b91-0000-4a4a-ae50-c1c5f6f1342e
+  publisher: WBIR
+  date: '2026-12-22'
+  tier: 2
+- title: El Pais English report on Mexico's request for an investigation
+  url: https://english.elpais.com/usa/2026-12-22/another-mexican-migrant-dies-in-ice-custody.html
+  publisher: El Pais
+  date: '2026-12-22'
+  tier: 2
 verification: source-verified
 claims:
 - type: date
@@ -109,10 +119,26 @@ claims:
   id: c9
   outcome: verified
   checked: '2026-12-22'
+- type: attribution
+  value: 'Tennessee Bureau of Investigation'
+  span: 'The Tennessee Bureau of Investigation confirmed Tuesday they are investigating the circumstances leading to'
+  url: https://www.wbir.com/article/news/crime/tbi-investigating-death-of-mexican-man-who-fell-ill-while-in-knox-county-jail/51-1bb35b91-0000-4a4a-ae50-c1c5f6f1342e
+  read: fetched
+  source_kind: secondary
+  id: c10
+- type: quote
+  value: 'medical reports and an immediate, thorough, and transparent investigation'
+  span: 'has formally requested from ICE, through its Atlanta Consulate, “medical reports and an immediate, thorough, and transparent investigation” into the facts.'
+  url: https://english.elpais.com/usa/2026-12-22/another-mexican-migrant-dies-in-ice-custody.html
+  read: fetched
+  source_kind: secondary
+  id: c11
 ---
 
 A 37-year-old man from Mexico died on December 18, 2026 at the University of Tennessee Medical Center in Knoxville while in ICE custody, according to ICE. The agency gave the preliminary cause of death as hypertensive intracerebral hemorrhage and said the official cause is pending further medical examination.
 
 ICE said he was taken into its custody on December 14, 2026, following a law enforcement encounter by a 287(g) Task Force partner, which it did not name. He was transferred to the Knox County Detention Facility pending removal. On December 17, facility medical staff told ICE he had suffered an apparent seizure and was taken by ambulance to the hospital. This account is ICE's own.
+
+WBIR reported that the Tennessee Bureau of Investigation confirmed it is investigating the circumstances leading to his death. El País reported that Mexico's Foreign Ministry asked ICE for "medical reports and an immediate, thorough, and transparent investigation."
 
 Related events: [[2026-05-19--tennessee-hb2219-287g-sheriff-mandate-signed-law]]
