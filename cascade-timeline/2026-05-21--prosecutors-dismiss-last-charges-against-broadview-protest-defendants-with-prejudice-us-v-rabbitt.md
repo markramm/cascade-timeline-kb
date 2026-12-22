@@ -866,6 +866,33 @@ claims:
   id: u72
   outcome: verified
   checked: '2026-12-22'
+- type: date
+  value: December 22, 2026
+  span: 'This docket entry was made by the Clerk on Tuesday, December 22, 2026:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.361.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u73
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: agreements in principle
+  span: 'the government has reached agreements in principle to resolve the Hyde Amendment fees'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.361.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u74
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: finalize settlement
+  span: 'The parties are now working to finalize settlement'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.361.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u75
+  outcome: verified
+  checked: '2026-12-22'
 sources:
 - title: Response to the Court's October 9 Request for Evidence and Memorandum Addressing Fed. R. Crim. P. 42 (ECF 285), U.S. v. Rabbitt, No. 1:25-cr-00693 (N.D. Ill.)
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.285.0.pdf
@@ -956,6 +983,11 @@ sources:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.359.0.pdf
   publisher: U.S. District Court, N.D. Ill. (via RECAP)
   date: '2026-12-21'
+  tier: 1
+- title: Minute entry, ECF 361, U.S. v. Rabbitt
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.488591/gov.uscourts.ilnd.488591.361.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2026-12-22'
   tier: 1
 updates:
 - date: '2026-10-30'
@@ -1118,6 +1150,16 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: rabbitt-perry-inquiry
+- date: '2026-12-22'
+  date_kind: docket entry date
+  heading: Court confirms agreements in principle on the Hyde Amendment fee claims
+  claims:
+  - u73
+  - u74
+  - u75
+  event_date_claim: u73
+  verification: source-verified
+  cluster: rabbitt-perry-inquiry
 coverage:
 - url: https://theramm.substack.com/p/meet-kat-abughazaleh-she-ran-on-a
   title: "Meet Kat Abughazaleh: She ran on a similar Platform to El-Sayed, but in Illinois, Outside Money and a Federal Case Shaped Her Race."
@@ -1191,3 +1233,7 @@ On December 17, 2026 (filing date) Boutros, Hogan and Skiba filed position paper
 ## Update (2026-12-18, order date): Perry strikes an email exhibit Boutros filed after the evidence closed
 
 A minute entry of December 18, 2026 (order date) denied Boutros's motion to seal exhibits to his position paper and struck the email exhibit. Judge Perry wrote that "As best the Court can tell, the goal of submitting these emails is to implicate others on his staff as being responsible for the edits to Docket 110", and that "The time for litigating privilege issues, admitting new evidence, and blaming others has passed." The entry imposes no sanction and makes no contempt finding. On December 21, 2026 Boutros moved for clarification and disputed the court's reading of his purpose.
+
+## Update (2026-12-22, docket entry date): Court confirms agreements in principle on the Hyde Amendment fees
+
+A minute entry by Magistrate Judge Heather K. McShain, made December 22, 2026, confirms that the government has reached agreements in principle to resolve the Hyde Amendment fee claims of Rabbitt, Abughazaleh, Martin, Sharp and Straw. The entry strikes the in-person settlement conference that had been set with Sharp, and says the parties are working to finalize settlement agreements. It states no amounts. It does not address the sanctions or contempt inquiry before Judge Perry.
