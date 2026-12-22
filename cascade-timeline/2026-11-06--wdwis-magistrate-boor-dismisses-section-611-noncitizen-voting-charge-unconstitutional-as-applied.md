@@ -325,6 +325,159 @@ claims:
   id: u8
   outcome: verified
   checked: '2026-12-11'
+- id: o1
+  type: date
+  value: 'December 7, 2026'
+  span: 'Entered December 7, 2026. BY THE COURT:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.22.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o2
+  type: posture
+  value: 'GRANTED'
+  span: 'motion to dismiss the complaint, Dkt. 18, is GRANTED and the complaint is DISMISSED.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.22.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o3
+  type: posture
+  value: 'GRANTED'
+  span: 'motion to dismiss the complaint, Dkt. 20, is GRANTED and the complaint is DISMISSED.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57262/gov.uscourts.wiwd.57262.23.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o4
+  type: posture
+  value: 'GRANTED'
+  span: 'motion to dismiss the complaint, Dkt. 15, is GRANTED and the complaint is DISMISSED.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57655/gov.uscourts.wiwd.57655.22.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o5
+  type: attribution
+  value: 'one new argument'
+  span: 'but the government presented one new argument here worth further'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.22.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o6
+  type: quote
+  value: 'the government says'
+  span: 'the government says the court must reject defendant’s hypothetical as-applied challenge.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.22.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o7
+  type: quote
+  value: 'has the exclusive right to define its federal electorate'
+  span: 'What matters is that defendant voted in a state that has the exclusive right to define its federal electorate.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.22.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o8
+  type: posture
+  value: 'did not also rule'
+  span: 'This court did not also rule on whether § 611 could be constitutionally'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.22.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o9
+  type: posture
+  value: 'may appeal'
+  span: 'The government may appeal this ruling to a district court judge in compliance with'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.22.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o10
+  type: date
+  value: 'December 10, 2026'
+  span: 'Entered December 10, 2026. BY THE COURT:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.23.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o11
+  type: date
+  value: 'February 1, 2027'
+  span: '45 days to February 1, 2027, to file its brief in this case which is currently due December'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.55304/gov.uscourts.wiwd.55304.45.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o12
+  type: quote
+  value: 'novel constitutional challenge, which has potential nationwide implications'
+  span: 'The appeal involves a novel constitutional challenge, which has potential nationwide implications.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.55304/gov.uscourts.wiwd.55304.45.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o13
+  type: posture
+  value: 'does not oppose'
+  span: 'The defendant, through his attorney Jonathan Greenberg, does not oppose this request.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.55304/gov.uscourts.wiwd.55304.45.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o14
+  type: attribution
+  value: 'using a similar argument on appeal'
+  span: 'Justice Department spokesperson Kiersten Pels said they’ll be using a similar argument on appeal'
+  url: https://knsiradio.com/2026/12/18/trumps-crackdown-on-noncitizen-voting-could-undo-the-federal-law-banning-it/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o15
+  type: attribution
+  value: '3:26-mj-00245'
+  span: 'Case: 3:26-mj-00245-amb Document #: 22 Filed: 12/07/26 Page 1 of 4'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.22.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o16
+  type: attribution
+  value: '3:26-mj-00226'
+  span: 'Case: 3:26-mj-00226-amb Document #: 23 Filed: 12/07/26 Page 1 of 4'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57262/gov.uscourts.wiwd.57262.23.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: o17
+  type: attribution
+  value: '3:26-mj-00259'
+  span: 'Case: 3:26-mj-00259-amb Document #: 22 Filed: 12/07/26 Page 1 of 4'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57655/gov.uscourts.wiwd.57655.22.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 sources:
 - title: Opinion and Order granting motion to dismiss, W.D. Wis. 3:25-mj-00148 ECF 42
   url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.55305/gov.uscourts.wiwd.55305.42.0.pdf
@@ -345,6 +498,36 @@ sources:
   url: https://www.votebeat.org/wisconsin/2026/12/07/judge-dismisses-three-noncitizen-voting-cases/
   publisher: Votebeat
   date: '2026-12-07'
+  tier: 2
+- title: "Opinion and Order, W.D. Wis. 3:26-mj-00245 ECF 22"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.22.0.pdf
+  publisher: ''
+  date: '2026-12-07'
+  tier: 1
+- title: "Opinion and Order, W.D. Wis. 3:26-mj-00226 ECF 23"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57262/gov.uscourts.wiwd.57262.23.0.pdf
+  publisher: ''
+  date: '2026-12-07'
+  tier: 1
+- title: "Opinion and Order, W.D. Wis. 3:26-mj-00259 ECF 22"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57655/gov.uscourts.wiwd.57655.22.0.pdf
+  publisher: ''
+  date: '2026-12-07'
+  tier: 1
+- title: "Amended Opinion and Order, W.D. Wis. 3:26-mj-00245 ECF 23"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.57617/gov.uscourts.wiwd.57617.23.0.pdf
+  publisher: ''
+  date: '2026-12-10'
+  tier: 1
+- title: "Unopposed motion for extension of time to file brief, W.D. Wis. 3:25-mj-00148 ECF 45"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wiwd.55304/gov.uscourts.wiwd.55304.45.0.pdf
+  publisher: ''
+  date: '2026-12-10'
+  tier: 1
+- title: "Trump's crackdown on noncitizen voting could undo the federal law banning it (Votebeat, republished by KNSI)"
+  url: https://knsiradio.com/2026/12/18/trumps-crackdown-on-noncitizen-voting-could-undo-the-federal-law-banning-it/
+  publisher: KNSI
+  date: '2026-12-18'
   tier: 2
 tags:
 - election
@@ -388,6 +571,31 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-election-program
+- date: '2026-12-07'
+  date_kind: order date
+  heading: "The three Dec. 7 orders, read: granted on the defendants' motions; the government seeks until Feb. 1 to brief a November appeal"
+  claims:
+  - o1
+  - o2
+  - o3
+  - o4
+  - o5
+  - o6
+  - o7
+  - o8
+  - o9
+  - o10
+  - o11
+  - o12
+  - o13
+  - o14
+  - o15
+  - o16
+  - o17
+  event_date_claim: o1
+  verification: source-verified
+  captured_by: investigation-research
+  cluster: hsi-election-program
 ---
 
 Magistrate Judge Anita Marie Boor granted a defendant's motion to dismiss an information charging one count of voting unlawfully in a presidential election as a noncitizen in violation of 18 U.S.C. § 611(a), in an order entered November 6, 2026 (3:25-mj-00148). The court said it had addressed and accepted the argument that the statute was unconstitutional as applied to the defendant in a second case, and because this defendant is also alleged to have voted unlawfully in the State of Wisconsin, it granted dismissal for the reasons stated in its November 6, 2026, order in that case (Case No. 26-mj-4-amb, Dkt. 45). The motion was GRANTED and the information DISMISSED.
@@ -407,3 +615,9 @@ The Justice Department had argued the statute was "rather a regulation over spec
 ## Update (2026-12-07, order date (as reported by Votebeat)): Boor dismisses three more noncitizen-voting cases, five in all; DOJ appealed the prior two
 
 On Monday, Magistrate Judge Anita Marie Boor dismissed three more Western District of Wisconsin prosecutions of alleged noncitizen voters, Votebeat reported on December 7, 2026. She "has now dismissed a total of five cases against alleged noncitizen voters in Wisconsin", each on the reasoning that the 1996 federal law "is unconstitutional because it sets a voter qualification". In the new rulings she wrote that each state "has the exclusive right to define its federal electorate." Votebeat reported that the Justice Department appealed the prior two dismissals to district judges of the Western District of Wisconsin.
+
+## Update (2026-12-07, order date): The three Dec. 7 orders, read: granted on the defendants' motions; the government seeks until Feb. 1 to brief a November appeal
+
+Magistrate Judge Boor entered the orders on December 7, 2026. In 3:26-mj-00245 she granted the defendant's motion to dismiss the complaint. She did the same on the defendant's motion in 3:26-mj-00226. She also granted the defendant's motion in 3:26-mj-00259. The order in 3:26-mj-00245 says the government presented one new argument. According to the order, the government says the court must reject the defendant's as-applied challenge as hypothetical. The judge rejected that, holding that the state where the vote was cast "has the exclusive right to define its federal electorate." She wrote that the court did not also rule on whether Section 611 could be applied to a noncitizen voter in another jurisdiction. The order says the government may appeal to a district court judge. The order does not say whether the dismissal is with or without prejudice. Amended orders dated December 10, 2026 correct a typographical error.
+
+On the appeal of a November dismissal (3:25-mj-00148), the government moved on December 10 to extend its brief deadline to February 1, 2027. Its motion says the appeal involves a "novel constitutional challenge, which has potential nationwide implications." The motion says the defendant does not oppose the request. Votebeat reported that a Justice Department spokesperson said the department will use a similar argument on appeal.
