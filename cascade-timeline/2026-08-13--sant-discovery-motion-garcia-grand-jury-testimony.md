@@ -25,6 +25,21 @@ sources:
     publisher: "US District Court, D. Minn., 0:26-cr-00115-KMM-DTS, filed 08/13/26"
     date: '2026-08-13'
     tier: 1
+  - title: "Brief of Amici Curiae Minnesota Churches (Doc. 326)"
+    url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.326.0.pdf
+    publisher: US District Court, D. Minn., 0:26-cr-00115-KMM-DTS (RECAP)
+    date: '2026-11-18'
+    tier: 1
+  - title: "Order granting leave to file amicus brief (Doc. 325)"
+    url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.325.0.pdf
+    publisher: US District Court, D. Minn., 0:26-cr-00115-KMM-DTS (RECAP)
+    date: '2026-11-18'
+    tier: 1
+  - title: "Third Declaration of defense counsel (Doc. 332)"
+    url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.332.0_1.pdf
+    publisher: US District Court, D. Minn., 0:26-cr-00115-KMM-DTS (RECAP)
+    date: '2026-12-03'
+    tier: 1
 capture_lanes:
   - Civil Rights Suppression
 coverage: []
@@ -45,7 +60,57 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
+- id: u1222a
+  type: quote
+  value: in support of Defendants’ motion for discovery
+  qualifier: ''
+  span: Amici submit this brief in support of Defendants’ motion for discovery
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.326.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u1222e
+  type: posture
+  value: changed how they assemble
+  qualifier: ''
+  span: Since the government’s surveillance began, amici and their congregants have changed how they assemble, speak, worship, and engage with their communities.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.326.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u1222c
+  type: quote
+  value: UCA 5022
+  qualifier: ''
+  span: Report of Investigation submitted in Project Whipple Shield discussing the vetting process by which UCA 5022 gained admittance to certain Signal chats
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.332.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u1222d
+  type: date
+  value: December 3, 2026
+  qualifier: ''
+  span: 'Dated: December 3, 2026 /s/ Kevin C. Riach'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.332.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u1222f
+  type: quote
+  value: vetting process
+  qualifier: ''
+  span: discussing the vetting process by which UCA 5022 gained admittance to certain Signal chats
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.332.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 editorial_note: 'Edited 2026-11-17: names of line-level agents removed at the editor''s decision; they appear in the cited filings.'
 approved_names:
   - Isaac Sant
@@ -153,3 +218,8 @@ defense's characterization, never adopt it.
 - [[us-v-sant-0-26-cr-00115-doc-212-full-roi-set]]
 - [[criminalizing-dissent-the-descending-gradient]]
 
+## Update, 2026-12-22: filings in support
+
+The court later let three Minneapolis and St. Paul churches file a brief in support of Defendants’ motion for discovery. The churches say that since the surveillance began, their congregants have changed how they assemble, speak and worship.
+
+On December 3, 2026, defense counsel filed a declaration attaching a Report of Investigation submitted in Project Whipple Shield. Counsel describes it as discussing the "vetting process" by which an undercover agent, UCA 5022, gained admittance to certain Signal chats. These are defense and amicus filings. The court had not ruled on the motion.

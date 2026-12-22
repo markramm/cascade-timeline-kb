@@ -5,6 +5,7 @@ date: '2026-10-22'
 title: Superseding Indictment in US v. Sant Keeps 15 Defendants and Eight Counts, Cuts Numbered Overt Acts From 269 to 200 and Drops DHS and ICE From the Conspiracy's Object
 importance: 6
 status: reported
+verification: captured
 captured_by: investigation-research
 tags:
 - us-v-sant
@@ -39,8 +40,44 @@ sources:
   publisher: CourtListener (RECAP docket mirror)
   date: '2026-10-23'
   tier: 2
+- title: "Order extending the motions deadline (Doc. 329)"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.329.0.pdf
+  publisher: US District Court, D. Minn., 0:26-cr-00115-KMM-DTS (RECAP)
+  date: '2026-11-24'
+  tier: 1
 approved_names:
 - Isaac Auman Sant
+claims:
+- id: u1122a
+  type: date
+  value: February 23, 2027
+  qualifier: ''
+  span: All motions in this case shall be filed by February 23, 2027.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.329.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u1122b
+  type: date
+  value: March 17, 2027
+  qualifier: ''
+  span: The motions shall be heard before Magistrate Judge David T. Schultz on March 17, 2027 at 10:00 a.m.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.329.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u1122c
+  type: date
+  value: November 24, 2026
+  qualifier: ''
+  span: The period from November 24, 2026 through the motions filing date of February 23, 2027 shall be excluded from Speedy Trial Act computations for this case.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.329.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 ---
 
 A superseding indictment in United States v. Sant (D. Minn., 0:26-cr-00115) was filed October 22, 2026 as Doc. 308 (docket text by AUSA Tory Sailer; entered on the docket October 23). It replaces the 94-page indictment filed June 11 (Doc. 1, marked "TO BE FILED UNDER SEAL"; unsealed June 16). Both are image-only scans; the comparison below was read from page images and OCR of both documents.
@@ -58,3 +95,7 @@ A superseding indictment in United States v. Sant (D. Minn., 0:26-cr-00115) was 
 **Timing.** The filing came two days after the October 20 evidentiary hearing before Magistrate Judge Schultz on Sant's discovery motion (Doc. 212) and a non-party motion about an ICE memorandum (Doc. 276); supplemental briefing on Doc. 212 is due November 16 (defendants) and December 4 (government). The October 22 date is the filing date; the docket entry is dated October 23 and was quality-checked October 27.
 
 The Whipple Shield, Puppet Master and Keyhole records that drive the surveillance side of the case are defense-filed exhibits, not part of either indictment, and neither indictment mentions NSPM-7.
+
+## Update, 2026-12-22: new schedule
+
+On November 24, 2026, Magistrate Judge Schultz moved the deadline for pretrial motions to February 23, 2027, at the defendants' unopposed request. The court will hear them on March 17, 2027.

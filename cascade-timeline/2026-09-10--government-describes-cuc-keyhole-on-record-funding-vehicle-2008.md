@@ -47,6 +47,11 @@ sources:
   publisher: US District Court, D. Minn., 0:26-cr-00115-KMM-DTS, Kevin C. Riach for Defendant Sant
   date: '2026-11-16'
   tier: 1
+- title: "Defendant's Post-Hearing Brief (Doc. 327)"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.327.0_1.pdf
+  publisher: US District Court, D. Minn., 0:26-cr-00115-KMM-DTS (RECAP)
+  date: '2026-11-21'
+  tier: 1
 related_events:
 - 2026-01-28--puppet-master-accepted-under-cuc-op-keyhole
 - 2026-08-27--minnesota-15-discovery-hearing-vindictive-prosecution-presumption-of-regularity
@@ -90,7 +95,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c2
   type: figure
   value: '263'
@@ -100,7 +105,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c3
   type: figure
   value: '258'
@@ -110,7 +115,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c4
   type: figure
   value: '257'
@@ -120,7 +125,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c5
   type: figure
   value: '259'
@@ -130,7 +135,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c6
   type: figure
   value: '320'
@@ -140,7 +145,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c7
   type: date
   value: August 27, 2026
@@ -150,7 +155,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c8
   type: quote
   value: it became clear how important
@@ -160,7 +165,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c9
   type: attribution
   value: certified undercover operation (CUC), administered exclusively by the Special Agent in Charge (SAC) for Homeland Security Investigations (HSI) St. Paul
@@ -170,7 +175,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c10
   type: attribution
   value: Minnesota, North Dakota, and South Dakota, and historically included Iowa and Nebraska
@@ -180,7 +185,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c11
   type: date
   value: December 22, 2008
@@ -190,7 +195,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c12
   type: date
   value: '2008'
@@ -200,7 +205,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c13
   type: attribution
   value: 8 U.S.C. § 1363a and 19 U.S.C. § 2081
@@ -210,7 +215,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c14
   type: quote
   value: often bear higher costs than other investigative activities
@@ -220,7 +225,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c15
   type: quote
   value: functioned as a funding source, not an investigative tool
@@ -230,7 +235,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c16
   type: quote
   value: enabled the use of CUC Keyhole funds to provide investigative support
@@ -240,7 +245,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c17
   type: figure
   value: 77 separate criminal investigations
@@ -250,7 +255,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c18
   type: quote
   value: including but not limited to
@@ -260,7 +265,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c19
   type: date
   value: June 2026
@@ -270,7 +275,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c20
   type: date
   value: June 29, 2026
@@ -280,7 +285,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c21
   type: date
   value: December 31, 2026
@@ -290,7 +295,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c22
   type: date
   value: January 2026
@@ -300,7 +305,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c23
   type: date
   value: March 2026
@@ -310,7 +315,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c24
   type: figure
   value: six active criminal investigations
@@ -320,7 +325,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c25
   type: quote
   value: ceased undercover activity under CUC Keyhole
@@ -330,7 +335,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c26
   type: quote
   value: all are unrelated to this prosecution and these defendants
@@ -340,7 +345,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c27
   type: quote
   value: fishing outing into an unrelated operation
@@ -350,7 +355,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c28
   type: attribution
   value: in-camera review of its contents
@@ -360,7 +365,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c29
   type: date
   value: 09/01/26
@@ -370,7 +375,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c30
   type: date
   value: September 2, 2026
@@ -380,7 +385,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c31
   type: date
   value: September 11, 2026
@@ -390,7 +395,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c32
   type: attribution
   value: within 7 days of the date when the supplemental briefing is filed
@@ -400,7 +405,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c33
   type: attribution
   value: The Court will rule on Defendant Sant’s request for an evidentiary hearing following the filing of Plaintiff’s supplemental briefing.
@@ -410,7 +415,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c34
   type: quote
   value: asks the Court to schedule an evidentiary hearing on the relevant scope and purpose
@@ -420,7 +425,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c35
   type: quote
   value: looked into this further yesterday
@@ -430,7 +435,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c36
   type: date
   value: September 1, 2026
@@ -440,7 +445,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c37
   type: date
   value: November 16, 2026
@@ -450,7 +455,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c38
   type: date
   value: October 20, 2026
@@ -460,7 +465,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c39
   type: date
   value: November 20, 2026
@@ -470,7 +475,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c40
   type: attribution
   value: The government does not object to this request.
@@ -480,7 +485,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c41
   type: quote
   value: the government committed to producing receipts documenting Operation Keyhole expenses related to Operation Puppet Master and Project Whipple Shield
@@ -490,7 +495,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c42
   type: quote
   value: is still working on producing these materials
@@ -500,7 +505,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c43
   type: quote
   value: travel chaos arising from the recent nationwide ground-stop
@@ -510,7 +515,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
 - id: c44
   type: date
   value: December 4, 2026
@@ -520,7 +525,37 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-22'
+- id: u1222a
+  type: quote
+  value: should be produced
+  qualifier: ''
+  span: Such evidence is discoverable and should be produced.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.327.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u1222c
+  type: posture
+  value: are discoverable
+  qualifier: ''
+  span: documents related to the authorization of Operation Puppet Master and Project Whipple Shield under CUC Keyhole, and the oversight of those operations by Keyhole supervisors, are discoverable under Rule 16
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.327.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u1222b
+  type: date
+  value: November 20, 2026
+  qualifier: ''
+  span: 'DATED: November 20, 2026 /s/ Kevin C. Riach'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.327.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 approved_names:
   - Isaac Sant
 ---
@@ -558,3 +593,7 @@ The motion gives two reasons. The first is the defence's account of the governme
 ## Correction, 2026-11-17
 
 This pass bound the whole entry to the court filings named in the sources. Changed: the title now uses the brief's own term for Keyhole's role; the claim that the brief described Keyhole for the first time is cut, because the document does not say it; one quotation was replaced by the brief's exact words; the remark that Keyhole predates this administration, the political-surveillance label for the two investigations, and the case-number reading of the Ann Arbor and Chicago operations are removed, because their sources are not text-readable or do not carry them. The earlier corrections stay in the frontmatter.
+
+## Update, 2026-12-22
+
+Sant signed his post-hearing brief on November 20, 2026. It argues that the Keyhole records about these two operations are discoverable and "should be produced". It attaches receipts the government produced. The government's brief, due December 4, was not on the docket as read on December 22. The court had not ruled. The testimony the brief quotes is in [[2026-10-20--hsi-st-paul-asac-testifies-on-keyhole-oversight-sant-hearing]].
