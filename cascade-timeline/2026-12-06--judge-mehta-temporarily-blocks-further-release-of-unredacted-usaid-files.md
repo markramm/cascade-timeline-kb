@@ -310,6 +310,11 @@ corrections:
   was: 'Dated December 7, 2026, as the order date, from NPR ("The court ruling came on Monday").'
   now: 'The temporary restraining order (ECF 7) is dated December 6, 2026, 6:40 P.M.; a minute order unsealed it December 7, the day NPR reported it. The entry is dated December 6; its old id is kept in previous_ids.'
   found_by: task read-the-dec-7-usaid-files-tro-and-docket (2026-12-09); read against ECF 7
+- date: '2026-12-22'
+  was: 'The two releases exposed the identities of "over 500 members of the USAID Alumni Association".'
+  now: 'Over 500 of its "existing or eligible members", as the court''s opinion puts it.'
+  why: 'Memorandum opinion, ECF 6, citing the Briggs declaration (ECF 3-5, para. 9).'
+  found_by: task recheck-the-usaid-files-case-after-the-dec-18-hearing-and-dec-20-tro-expiry (2026-12-22)
 ---
 
 A federal judge has temporarily blocked the Trump administration from releasing additional unredacted internal documents from the former U.S. Agency for International Development, NPR reported on Monday. The order itself is dated December 6, 2026, and was unsealed the next day.
@@ -320,7 +325,7 @@ Over the last two weeks, the administration had released more than 2,000 pages o
 
 ## Update (2026-12-06, order date (ex parte TRO signed 6:40 P.M.; unsealed Dec. 7)): The order itself: signed December 6, ex parte, effective until December 20
 
-The order is dated December 6, 2026, and a minute order unsealed it the next day. Judge Mehta granted the ex parte temporary restraining order and a stay under 5 U.S.C. § 705 in the case docketed as USAID Alumni Association v. U.S. Agency for International Development, No. 1:26-cv-04286, in the U.S. District Court for the District of Columbia. The order says defendants "are temporarily restrained and enjoined from publishing or otherwise publicly disseminating any additional, previously internal USAID records as part of the USAID Files initiative or any similar initiative." The court also stayed the publication policy for additional records under § 705. The order is limited to additional records. The order text does not direct that already posted files come down. The order expires on December 20, 2026, at 6:40 P.M. Eastern Time unless dissolved, superseded by a preliminary injunction or extended. The court set no bond, finding that no security shall be required. The memorandum opinion cites a declaration that the released files exposed the identities of over 500 members of the USAID Alumni Association. In a notice of compliance, the government stated it did not understand the order to prevent disclosure under the Freedom of Information Act in the normal course.
+The order is dated December 6, 2026, and a minute order unsealed it the next day. Judge Mehta granted the ex parte temporary restraining order and a stay under 5 U.S.C. § 705 in the case docketed as USAID Alumni Association v. U.S. Agency for International Development, No. 1:26-cv-04286, in the U.S. District Court for the District of Columbia. The order says defendants "are temporarily restrained and enjoined from publishing or otherwise publicly disseminating any additional, previously internal USAID records as part of the USAID Files initiative or any similar initiative." The court also stayed the publication policy for additional records under § 705. The order is limited to additional records. The order text does not direct that already posted files come down. The order expires on December 20, 2026, at 6:40 P.M. Eastern Time unless dissolved, superseded by a preliminary injunction or extended. The court set no bond, finding that no security shall be required. The memorandum opinion cites a declaration that the released files exposed the identities of over 500 existing or eligible members of the USAID Alumni Association. In a notice of compliance, the government stated it did not understand the order to prevent disclosure under the Freedom of Information Act in the normal course.
 
 ## Update (2026-12-18, order date): Mehta extends the USAID files restraining order through January 3, 2027, noting no formal privacy review was done
 
