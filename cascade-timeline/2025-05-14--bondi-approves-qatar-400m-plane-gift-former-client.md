@@ -50,7 +50,17 @@ sources:
   publisher: American Oversight (counsel for the requester)
   date: '2026-12-02'
   tier: 2
-summary: The memo has not been published; its existence and Bondi's signature rest on anonymous accounts relayed by CNN and the New York Times, and Sen. Durbin asked DOJ for it.
+- title: FPF v. DOJ, D.D.C. 1:25-cv-02432, ECF 19, Joint Status Report
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283060/gov.uscourts.dcd.283060.19.0.pdf
+  publisher: D.D.C. (RECAP copy)
+  date: '2026-11-10'
+  tier: 1
+- title: FPF v. DOJ, ECF 20, scheduling order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283060/gov.uscourts.dcd.283060.20.0_2.pdf
+  publisher: D.D.C. (RECAP copy)
+  date: '2026-11-16'
+  tier: 1
+summary: The memo has not been published. A joint court filing in November 2026 describes a memorandum Bondi sent to the White House Counsel's Office, which the Justice Department is withholding; her signature and the memo's conclusion rest on anonymous accounts relayed by CNN and the New York Times.
 claims:
 - id: r1
   type: date
@@ -187,6 +197,60 @@ claims:
   id: u5
   outcome: verified
   checked: '2026-12-15'
+- type: date
+  value: November 10, 2026
+  span: 'Dated: November 10, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283060/gov.uscourts.dcd.283060.19.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: a FOIA request seeking a copy of a May 2025 memorandum sent by former Attorney General Bondi to the White House Counsel’s Office concerning the administration’s acceptance of a plane from Qatar.
+  span: This is an action brought under the Freedom of Information Act (“FOIA”), based on a FOIA request seeking a copy of a May 2025 memorandum sent by former Attorney General Bondi to the White House Counsel’s Office concerning the administration’s acceptance of a plane from Qatar.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283060/gov.uscourts.dcd.283060.19.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: November 6, 2026
+  span: By letter dated November 6, 2026, the Department’s Office of Information Policy provided a final response to the FOIA request, advising Plaintiff that the memorandum is privileged and is therefore being withheld in full under Exemption 5 of FOIA.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283060/gov.uscourts.dcd.283060.19.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: presidential communications privilege, the attorney client privilege and the deliberative process privilege
+  span: the Department states that its Exemption 5 withholding is based on the presidential communications privilege, the attorney client privilege and the deliberative process privilege.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283060/gov.uscourts.dcd.283060.19.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: January 15, 2027
+  span: ORDERED that, on or before January 15, 2027, the defendant shall file its motion for summary judgment.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283060/gov.uscourts.dcd.283060.20.0_2.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-22'
+- type: figure
+  value: Exemption 5
+  span: By letter dated November 6, 2026, the Department’s Office of Information Policy provided a final response to the FOIA request, advising Plaintiff that the memorandum is privileged and is therefore being withheld in full under Exemption 5 of FOIA.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.283060/gov.uscourts.dcd.283060.19.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-22'
 verification: source-verified
 updates:
 - date: '2026-12-02'
@@ -199,6 +263,20 @@ updates:
   - u4
   - u5
   event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: oversight-2027-bondi
+- date: '2026-11-10'
+  date_kind: filing date (joint status report, ECF 19)
+  heading: Joint court filing describes the record as a May 2025 memorandum Bondi sent to the White House Counsel's Office
+  claims:
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  event_date_claim: u6
   verification: source-verified
   captured_by: capture-watch
   cluster: oversight-2027-bondi
@@ -215,7 +293,7 @@ The New York Times reported, in FactCheck.org's account, that "A person familiar
 
 According to FactCheck.org's account of the Times report, the same person added that the memo had been "drafted and cleared by lawyers in the department’s Office of Legal Counsel."
 
-The memo has not been published. Its existence and Bondi's signature rest on anonymous accounts in the Times and in CNN, and on no document the public can read.
+The memo has not been published. Bondi's signature and the memo's conclusion rest on anonymous accounts in the Times and in CNN. That Bondi sent a May 2025 memorandum on the plane to the White House Counsel's Office is also stated in a court filing of November 2026 (see the update below).
 
 The Justice Department official also told CNN that Bondi consulted career ethics officials, who found "there was no conflict that would require her recusal."
 
@@ -238,3 +316,11 @@ According to CBS, the department said in a court filing four days later that it 
 American Oversight, which represents the foundation, quotes a later filing as stating that the withholding "is based on the presidential communications privilege, the attorney-client privilege and the deliberative process privilege."
 
 The letter and the filing themselves were not read for this update. The memo has still not been published.
+
+## Update (2026-11-10, filing date (joint status report, ECF 19)): Joint court filing describes the record as a May 2025 memorandum Bondi sent to the White House Counsel's Office
+
+The parties' joint status report dated November 10, 2026 in the FOIA suit of the Freedom of the Press Foundation against the Department of Justice describes "a FOIA request seeking a copy of a May 2025 memorandum sent by former Attorney General Bondi to the White House Counsel’s Office concerning the administration’s acceptance of a plane from Qatar."
+
+According to the report, the Department's Office of Information Policy wrote on November 6, 2026 that the memorandum is privileged and is being withheld in full under Exemption 5. The report says the Department states that the withholding rests on the presidential communications, attorney client and deliberative process privileges.
+
+The court ordered the Department to file its motion for summary judgment by January 15, 2027. The filing was read for this update; the November 6 letter itself was not.
