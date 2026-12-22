@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-09-11--dc-circuit-vacates-doe-campbell-section-202c-order-michigan-v-doe-25-1159
 date: '2026-09-11'
-title: "D.C. Circuit vacates DOE's Campbell coal-plant emergency order; rehearing denied"
+title: "D.C. Circuit vacates DOE's Campbell coal-plant emergency order"
 importance: 8
 status: reported
 tags:
@@ -178,7 +178,7 @@ The opinion reads the statute narrowly. The plain meaning of the text limits sec
 
 ## What happened next
 
-DOE and the Justice Department filed a petition for rehearing en banc or panel rehearing; it opens by arguing that the panel erred by vacating that order. The court denied it on Dec. 4 (see the update below).
+DOE and the Justice Department filed a petition for rehearing en banc or panel rehearing; it opens by arguing that the panel erred by vacating that order. The court's Dec. 4 order on the petition is in the update below.
 
 ## Not bound here
 
