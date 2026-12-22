@@ -1,12 +1,14 @@
 ---
 type: timeline_event
-id: 2026-04-23--homan-answers-benny-johnson-question-on-omar-the-whole-file-is-being-reviewed-stay-tuned
-date: '2026-04-23'
-date_is_publication_date: true
+id: 2026-04-22--homan-answers-benny-johnson-question-on-omar-the-whole-file-is-being-reviewed-stay-tuned
+previous_ids:
+- 2026-04-23--homan-answers-benny-johnson-question-on-omar-the-whole-file-is-being-reviewed-stay-tuned
+date: '2026-04-22'
+source_published_date: '2026-04-23'
 title: 'Homan on Omar Immigration Fraud Review: ''The Whole File Is Being Reviewed''; ''Stay Tuned'' (Grabien Excerpt)'
 importance: 5
 status: reported
-event_date_claim: c1
+event_date_claim: c4
 claims:
 - id: c1
   type: date
@@ -17,6 +19,25 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-15'
+- id: c4
+  type: date
+  value: Wednesday
+  span: filled Waco Hall Wednesday evening as the room prepared for Baylor’s stop on the TPUSA tour.
+  url: http://baylorlariat.com/wp-content/uploads/2026/04/423.pdf
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c5
+  type: attribution
+  value: Homan
+  speaker: The Baylor Lariat
+  span: Homan’s speech centered on his experience as border czar.
+  url: http://baylorlariat.com/wp-content/uploads/2026/04/423.pdf
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c2
   type: quote
   value: The whole file is being reviewed. A lot of smart people are on it. Stay tuned.
@@ -40,6 +61,10 @@ claims:
 sources:
 - url: https://news.grabien.com/story/tom-homan-on-ilhan-omar-immigration-fraud-review-stay-tuned
   note: Grabien News excerpt, posted 2026-04-23 (publication date); the page does not give the date or place of the event
+- url: http://baylorlariat.com/wp-content/uploads/2026/04/423.pdf
+  note: The Baylor Lariat, April 23, 2026 issue; reports the Turning Point USA tour stop with Homan at Waco Hall
+- url: https://www.youtube.com/watch?v=L4kKprF3l20
+  note: Video of the exchange; in its auto-captions a later audience member thanks Homan for visiting Baylor
 tags:
 - omar
 - public-statements
@@ -53,10 +78,12 @@ lane: Democratic Erosion
 related_events:
 - 2026-09-13--homan-on-fox-news-cannot-comment-on-ongoing-criminal-investigation-of-omar-let-hsi-continue
 - 2025-12-08--homan-newsmax-pulling-the-records-on-omar-hsi-fraud-investigator-reviewed-the-file
-date_kind: publication date
+date_kind: event date
 verification: source-verified
 ---
 
 Grabien News posted an excerpt of a Tom Homan answer to a question from a questioner at an event, under the headline "Tom Homan on Ilhan Omar Immigration Fraud Review". Homan answered: "The whole file is being reviewed. A lot of smart people are on it. Stay tuned."
 
 Rep. Ilhan Omar was the subject of the question.
+
+The exchange took place on a Wednesday evening at a Turning Point USA tour stop at Waco Hall in Waco, Texas. The Baylor Lariat reported that Homan’s speech centered on his experience as border czar. The match between the video and that event rests on the video's auto-captions, in which a later questioner thanks Homan for visiting Baylor.
