@@ -4,7 +4,7 @@ id: 2026-12-16--ice-says-it-is-exploring-legal-action-against-a-san-mateo-county
 date: '2026-12-16'
 date_kind: announcement date (ICE release); the incident ICE describes was Nov. 24
 date_is_publication_date: true
-title: ICE Says It Is Exploring Legal Action Against San Mateo County Board President Noelia Corzo for Recording Officers in a Jail Restroom
+title: ICE Says It Is Exploring Legal Action Against San Mateo County Board President Noelia Corzo, Alleging She Recorded Officers in a Jail Restroom
 importance: 5
 status: reported
 captured_by: investigation-research
