@@ -1904,6 +1904,64 @@ claims:
   id: u198
   outcome: verified
   checked: '2026-12-05'
+- type: date
+  value: December 21, 2026
+  span: 'FOR THE NINTH CIRCUIT
+
+    DEC 21 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5.44.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u199
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: This appeal is dismissed as moot.
+  span: This appeal is dismissed as moot.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5.44.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u200
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: Bybee, Lee and Bress
+  span: 'Before: BYBEE, LEE, and BRESS, Circuit Judges.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5.44.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u201
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: the district court’s November 1, 2026 order
+  span: 'Appellant’s request that this court vacate the district court’s November 1,
+
+    2026 order is denied.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5.44.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u202
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: lacked standing
+  span: The three-judge panel on Monday dismissed the appeal as moot but rejected the DOJ ask to vacate the lower court's ruling, leaving intact Gleason's finding that the government lacked standing to bring the lawsuit.
+  url: https://www.upi.com/Top_News/US/2026/12/22/appeals-court-Trump-ruling-Alaska-lawsuit/5331797928930/
+  read: fetched
+  source_kind: secondary
+  id: u203
+  outcome: verified
+  checked: '2026-12-22'
+- type: posture
+  value: sanctions
+  span: sanctions, set forth in the motion for summary affirmance, is denied.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5.44.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u204
+  outcome: verified
+  checked: '2026-12-22'
 tags:
   - election-2026
   - certification
@@ -2135,6 +2193,16 @@ sources:
     publisher: 9th Cir. via CourtListener RECAP
     date: '2026-11-19'
     tier: 1
+  - title: Order, United States v. State of Alaska, No. 26-7304, DktEntry 44 (9th Cir.)
+    url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5/gov.uscourts.ca9.8a0b432c-0e24-4384-bbb1-a17023532ab5.44.0.pdf
+    publisher: U.S. Court of Appeals for the Ninth Circuit (RECAP)
+    date: '2026-12-21'
+    tier: 1
+  - title: Court refuses to vacate ruling against DOJ in Alaska election case
+    url: https://www.upi.com/Top_News/US/2026/12/22/appeals-court-Trump-ruling-Alaska-lawsuit/5331797928930/
+    publisher: UPI
+    date: '2026-12-22'
+    tier: 2
 coverage:
 - url: https://theramm.transparencycascade.org/p/dojs-lawyer-said-its-fair-to-say
   title: "The Supreme Court Rejected DOJ's Bid to Set Aside California Ballots. DOJ's Own Lawyer Said It's 'Fair' to Say the List Has a High Error Rate."
@@ -2583,6 +2651,20 @@ updates:
   verification: source-verified
   captured_by: daily-capture
   cluster: certification
+- date: '2026-12-21'
+  date_kind: order date
+  heading: Ninth Circuit dismisses the appeal as moot and refuses to vacate the Nov. 1 dismissal
+  claims:
+  - u199
+  - u200
+  - u201
+  - u202
+  - u203
+  - u204
+  event_date_claim: u199
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: certification
 approved_names:
   - Daniel Sullivan
 ---
@@ -2714,3 +2796,7 @@ The United States wrote on November 19, 2026 that "the case is now moot." It ask
 ## Update (2026-11-24, filing date): League of Women Voters of Alaska files its reply brief on summary affirmance
 
 The League of Women Voters of Alaska filed its reply brief in support of the motion for summary affirmance on November 24, 2026, according to Democracy Docket's case tracker.
+
+## Update (2026-12-21, order date): Ninth Circuit dismisses the appeal as moot and refuses to vacate the Nov. 1 dismissal
+
+On December 21, 2026, a Ninth Circuit panel of Judges Bybee, Lee and Bress ordered that "This appeal is dismissed as moot." The panel denied the government's request to vacate "the district court’s November 1, 2026 order". The refusal leaves that order on the books: UPI reported that it left intact Judge Gleason's finding that the government lacked standing to bring the lawsuit. The panel also denied a request on sanctions that had been set forth in the motion for summary affirmance.
