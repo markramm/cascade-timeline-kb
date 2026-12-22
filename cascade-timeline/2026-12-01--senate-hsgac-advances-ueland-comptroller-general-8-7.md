@@ -20,6 +20,16 @@ actors:
   - Thom Tillis
   - John Thune
 sources:
+  - title: "Senate won't vote on Eric Ueland's nomination to lead GAO"
+    url: https://fedscoop.com/eric-ueland-no-senate-confirmation-vote-gao/
+    publisher: FedScoop
+    date: '2026-12-17'
+    tier: 2
+  - title: "Executive Calendar, Calendar No. 1055 (PN1504-2)"
+    url: https://www.senate.gov/legislative/LIS/executive_calendar/xcalv.pdf
+    publisher: U.S. Senate
+    date: '2026-12-22'
+    tier: 1
   - title: "Nominations Sent to the Senate (Nov. 16, 2026)"
     url: https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-a864/
     publisher: The White House
@@ -56,6 +66,15 @@ related_events:
 event_date_claim: c1
 verification: source-verified
 claims:
+- id: c9
+  type: quote
+  value: will not be put forward in the Senate
+  span: 'In remarks on the Senate floor, Minority Leader Chuck Schumer, D-N.Y., said that after Democrats’ “negotiating efforts” with Republicans, Ueland’s confirmation to be the GAO’s comptroller general “will not be put forward in the Senate.”'
+  url: https://fedscoop.com/eric-ueland-no-senate-confirmation-vote-gao/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c1
   type: date
   value: December 1, 2026
@@ -145,3 +164,5 @@ The Senate Homeland Security and Governmental Affairs Committee held a business 
 At the committee's hearing, Ueland told senators, according to Federal News Network, "I’m not here as a plant, a stooge, a lackey for anybody." Government Executive reported that Ueland "took an affirmative decision" not to review the GAO reports that found Impoundment Control Act violations. In written answers after the hearing, Ueland wrote, according to Government Executive, that disagreements between GAO and the administration over legal interpretation would be "handled internally by GAO."
 
 Roll Call reported that the nomination was "excluded from a long list of nominees" that Senate leaders plan to take up in a combo package before the end of the lame-duck session. Roll Call also reported that Sen. Thom Tillis placed a hold on considering the nomination as part of an en bloc package of nominees. No floor vote on the nomination appears in the sources read for this entry.
+
+FedScoop reported that Senate Minority Leader Chuck Schumer said in remarks on the Senate floor that Ueland's confirmation "will not be put forward in the Senate."
