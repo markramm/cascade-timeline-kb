@@ -22,6 +22,18 @@ sources:
   url: https://www.propublica.org/article/about-russell-vought-trump-shadow-president
   outlet: ProPublica
   tier: 1
+- title: Kaptur and Murray letter to the Army Corps of Engineers on the pause of over $11 billion in projects (Oct. 27, 2025)
+  url: https://www.appropriations.senate.gov/wp-content/uploads/media/doc/251027_letter_to_army_corps_on_11b_projects_pause.pdf
+  outlet: Senate and House Appropriations Committees, Democratic ranking members
+  tier: 1
+- title: Gillibrand Releases Statement On Infrastructure Funding Pullback
+  url: https://www.gillibrand.senate.gov/news/press/release/gillibrand-releases-statement-on-infrastructure-funding-pullback/
+  outlet: Office of Sen. Kirsten Gillibrand
+  tier: 1
+- title: Energy Department Announces Termination of 223 Projects, Saving Over $7.5 Billion
+  url: https://www.energy.gov/articles/energy-department-announces-termination-223-projects-saving-over-75-billion
+  outlet: U.S. Department of Energy
+  tier: 1
 status: reported
 event_date_claim: k1
 date_kind: publication date of ProPublica's article (Democracy Now's interview followed on Oct. 21, 2025)
@@ -58,15 +70,6 @@ claims:
   type: quote
   value: has centralized decision-making power to an extent that he is the commander in chief
   span: He has centralized decision-making power to an extent that he is the commander in chief.
-  url: https://www.propublica.org/article/about-russell-vought-trump-shadow-president
-  read: fetched
-  source_kind: secondary
-  outcome: verified
-  checked: '2026-12-15'
-- id: k5
-  type: figure
-  value: $26 billion
-  span: Vought has frozen $26 billion in federal funding for infrastructure and clean energy projects in blue states in the days after the federal government shut down on Oct. 1.
   url: https://www.propublica.org/article/about-russell-vought-trump-shadow-president
   read: fetched
   source_kind: secondary
@@ -117,19 +120,55 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-15'
-- id: k12
+- id: k13
   type: figure
-  value: $11 billion
-  span: Russell Vought, announced an $11 billion funding cut to the Army Corps of Engineers projects in the Democrat-led cities of Baltimore, New York, San Francisco and Boston.
-  url: https://www.democracynow.org/2025/10/21/russell_vought_propublica_shadow_president
+  value: "$18 billion"
+  span: "the Trump administration’s decision to withhold $18 billion in infrastructure funding from New York City for the Second Avenue Subway Phase 2 and the Hudson Tunnel Gateway project"
+  url: https://www.gillibrand.senate.gov/news/press/release/gillibrand-releases-statement-on-infrastructure-funding-pullback/
   read: fetched
-  source_kind: secondary
+  source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-22'
+- id: k14
+  type: figure
+  value: "$7.56 billion"
+  span: "termination of 321 financial awards supporting 223 projects, resulting in a savings of approximately $7.56 billion"
+  url: https://www.energy.gov/articles/energy-department-announces-termination-223-projects-saving-over-75-billion
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: k15
+  type: figure
+  value: "over $11 billion"
+  span: "the Army Corps of Engineers will immediately pause over $11 billion in funding for essential Corps projects"
+  url: https://www.appropriations.senate.gov/wp-content/uploads/media/doc/251027_letter_to_army_corps_on_11b_projects_pause.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: k16
+  type: figure
+  value: "321"
+  span: "termination of 321 financial awards supporting 223 projects"
+  url: https://www.energy.gov/articles/energy-department-announces-termination-223-projects-saving-over-75-billion
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: k17
+  type: date
+  value: "October 1, 2025"
+  span: "resulting in a savings of approximately $7.56 billion dollars for American taxpayers. Energy.gov October 1, 2025"
+  url: https://www.energy.gov/articles/energy-department-announces-termination-223-projects-saving-over-75-billion
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 capture_lanes:
 - Executive Power Expansion
 ---
 
-ProPublica published a profile of Office of Management and Budget Director Russell Vought on Oct. 20, 2025. ProPublica wrote that Vought's "influence in Trump's second administration is so pronounced that people have described him as akin to a shadow president." A senior agency official who regularly deals with OMB told ProPublica, "it feels like we work for Russ Vought." The same official said Vought "has centralized decision-making power to an extent that he is the commander in chief." ProPublica wrote that Vought had frozen $26 billion in federal funding for infrastructure and clean energy projects in blue states in the days after the government shut down on Oct. 1. Vought declined to be interviewed for the article.
+ProPublica published a profile of Office of Management and Budget Director Russell Vought on Oct. 20, 2025. ProPublica wrote that Vought's "influence in Trump's second administration is so pronounced that people have described him as akin to a shadow president." A senior agency official who regularly deals with OMB told ProPublica, "it feels like we work for Russ Vought." The same official said Vought "has centralized decision-making power to an extent that he is the commander in chief." ProPublica wrote that Vought had frozen federal funding for infrastructure and clean energy projects in blue states in the days after the government shut down on Oct. 1. Vought declined to be interviewed for the article.
 
-Democracy Now interviewed ProPublica reporter Andy Kroll about the profile. Democracy Now's summary quoted Kroll as saying Vought is "basically a second commander-in-chief, a shadow president." Kroll said Vought is "arguably the most important aide, adviser to President Donald Trump in the administration right now." Kroll said Vought is "as influential as anyone in this administration has been." Kroll said viewers may think of Stephen Miller "perhaps as maybe the number two to President Trump." Democracy Now reported that Vought had announced an $11 billion funding cut to Army Corps of Engineers projects in Baltimore, New York, San Francisco and Boston.
+Democracy Now interviewed ProPublica reporter Andy Kroll about the profile. Democracy Now's summary quoted Kroll as saying Vought is "basically a second commander-in-chief, a shadow president." Kroll said Vought is "arguably the most important aide, adviser to President Donald Trump in the administration right now." Kroll said Vought is "as influential as anyone in this administration has been." Kroll said viewers may think of Stephen Miller "perhaps as maybe the number two to President Trump." Sen. Kirsten Gillibrand said on Oct. 1 that the administration had decided to withhold $18 billion from New York City for the Second Avenue Subway and Hudson Tunnel projects. The Energy Department announced the same day that it was terminating 321 financial awards, and put the savings at about $7.56 billion. Rep. Marcy Kaptur and Sen. Patty Murray, the Democratic ranking members on the energy and water appropriations subcommittees, wrote that Vought had posted on X that the Army Corps of Engineers would pause over $11 billion in funding for projects, including in New York, San Francisco, Boston and Baltimore. See [[2025-10-17--infrastructure-freeze-democratic-cities]].
