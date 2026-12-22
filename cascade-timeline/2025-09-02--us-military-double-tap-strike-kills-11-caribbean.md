@@ -11,6 +11,11 @@ tags:
 - international-law-violations
 - human-rights-violations
 sources:
+- title: "Navy admiral tells lawmakers there was no 'kill all' order from Hegseth in boat attack"
+  url: https://www.pbs.org/newshour/politics/who-is-adm-bradley-lawmakers-will-hear-from-navy-admiral-who-reportedly-ordered-attack-that-killed-boat-strike-survivors
+  date: '2025-12-04'
+  tier: 1
+  outlet: Associated Press via PBS NewsHour
 - url: https://www.nbcnews.com/politics/white-house/white-house-confirms-second-sept-2-strike-alleged-drug-boat-rcna246834
   title: White House confirms second Sept. 2 strike on alleged drug boat
   date: '2025-12-01'
@@ -44,10 +49,12 @@ capture_lanes:
 status: reported
 ---
 
-The US military conducted a controversial "double tap" strike in international waters in the Caribbean, killing all 11 people aboard a suspected drug vessel. The first strike killed nine individuals and set the boat ablaze. Minutes later, Admiral Frank "Mitch" Bradley, then commander of Joint Special Operations Command, ordered a second strike targeting two survivors who were clinging to debris in the water. According to witnesses, "those two men were blown apart in the water." Defense Secretary Pete Hegseth had authorized Bradley to conduct the strikes and communicated he wanted everyone aboard killed.
+The US military conducted a controversial "double tap" strike in international waters in the Caribbean, killing all 11 people aboard a suspected drug vessel. The first strike killed nine individuals and set the boat ablaze. Minutes later, Admiral Frank "Mitch" Bradley, then commander of Joint Special Operations Command, ordered a second strike targeting two survivors who were clinging to debris in the water. "Those two men were blown apart in the water," Washington Post reporter Alex Horton told NPR, citing someone who watched it. Defense Secretary Pete Hegseth authorized Bradley to conduct the strikes, the White House said. The Washington Post reported, citing unnamed officials, that Hegseth had made clear he wanted everyone aboard killed. Hegseth called the report "fabricated." Bradley told lawmakers in closed briefings on December 4 that there was no such order: "Bradley was very clear that he was given no such order, to give no quarter or to kill them all," Sen. Tom Cotton said. Rep. Adam Smith, the top Democrat on House Armed Services, described it differently: "The order was basically: Destroy the drugs, kill the 11 people on the boat."
 
 The Trump administration claimed the vessel was operated by members of Tren de Aragua, a Venezuelan gang that Trump had designated as a Foreign Terrorist Organization in February 2025. The White House defended the operation as lawful under international law and conducted "in self-defense to protect Americans and vital United States interests." However, the second strike against shipwrecked survivors sparked immediate legal controversy and bipartisan congressional investigations.
 
 Multiple legal experts and lawmakers characterized the second strike as a potential war crime. Senator Angus King, an independent from Maine on the Senate Armed Services Committee, stated unequivocally: "If the facts are as have been alleged, that's a stone-cold war crime." King cited Section 18.3.2.1 of the Pentagon's own Law of War Manual, which states that "orders to fire upon the shipwrecked would be clearly illegal" and that "persons incapacitated by shipwreck are in a helpless state." Former Air Force Secretary Frank Kendall called it "a textbook example of a war crime." Georgetown law professor David Cole noted that maritime law established after World War II provides "very clear protections" for survivors in water who cannot retreat or pose threats.
 
 Both the House and Senate Armed Services Committees launched bipartisan investigations into the incident. The strike marked the opening operation in what would become a broader campaign of military strikes on suspected drug vessels in the Caribbean, with over 80 people killed in subsequent operations. Admiral Bradley was promoted from commander of Joint Special Operations Command to four-star commander of US Special Operations Command one month after the strike, despite the mounting controversy over his order to kill shipwrecked survivors.
+
+**Correction (Dec. 22, 2026):** This entry first stated as fact that Hegseth communicated he wanted everyone aboard killed. That is the Washington Post's reporting from unnamed officials. Hegseth's denial, and the accounts lawmakers gave of Bradley's closed briefing, are now stated.
