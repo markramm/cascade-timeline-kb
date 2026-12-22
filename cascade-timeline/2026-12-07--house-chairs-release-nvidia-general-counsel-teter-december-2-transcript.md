@@ -38,6 +38,11 @@ sources:
   publisher: House Foreign Affairs Committee (Democratic ranking member)
   date: '2026-12-02'
   tier: 1
+- title: Joint Statement from the Department of Commerce and the Department of Justice on Megaspeed Investigation
+  url: https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation
+  publisher: Department of Justice
+  date: '2026-11-17'
+  tier: 1
 claims:
 - id: c1
   type: date
@@ -99,12 +104,34 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-22'
+- id: c7
+  type: date
+  value: June 2025
+  qualifier: no sell
+  span: In June 2025, Nvidia placed Megaspeed on its “no sell” list.
+  url: https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c8
+  type: quote
+  value: I'm not sure that it also happened in June.
+  speaker: Tim Teter
+  span: I'm not sure that it also happened in June.
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 ---
 
 The chairs of the House China select committee and House Foreign Affairs Committee released the transcript of their December 2 interview with Nvidia General Counsel Tim Teter. The release is dated December 7, 2026.
 
 Teter testified, "I'm certain we blocked them in October 2025." He was speaking of Megaspeed.
 
-The majority's release says Teter stated that Nvidia did not tell the United States government that Megaspeed was placed on the no-sell list in June 2025.
+The Commerce and Justice departments had said in a joint statement that Nvidia placed Megaspeed on its no-sell list in June 2025. Teter testified, "I'm not sure that it also happened in June."
+
+The majority's release says Teter stated that Nvidia did not tell the United States government that Megaspeed was placed on the no-sell list in June 2025. That is the majority's summary of his testimony.
 
 Rep. Gregory Meeks, the Foreign Affairs ranking member, gave his own account on December 2. He said Teter warned the company there was "no legal or constitutional way to simply hand over company profits to the U.S. government," and that the administration then, as Meeks put it, concocted a workaround to collect a 25% tariff on the chip exports. That is Meeks's characterization.
