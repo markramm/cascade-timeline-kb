@@ -240,6 +240,16 @@ claims:
   id: u13
   outcome: verified
   checked: '2026-12-22'
+- id: p1
+  type: figure
+  value: 119-155
+  qualifier: Public Law
+  span: 'Became Public Law No: 119-155.'
+  url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - permitting
 - nepa
@@ -252,6 +262,11 @@ actors:
 - Martin Heinrich
 - Council on Environmental Quality
 sources:
+- title: Bill status, H.R. 2347 (BILLSTATUS XML)
+  url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml
+  publisher: U.S. Government Publishing Office
+  date: '2026-12-22'
+  tier: 1
 - title: Congressional Bill H.R. 2347 Signed into Law
   url: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/
   publisher: The White House
@@ -308,7 +323,7 @@ updates:
   cluster: ai-datacenter-ratepayers
 ---
 
-President Donald Trump signed the Bipartisan American Affordability and Jobs Act of 2026 on Thursday, December 3, 2026. The White House statement lists the enacted bill as H.R. 2347.
+President Donald Trump signed the Bipartisan American Affordability and Jobs Act of 2026 on Thursday, December 3, 2026. The White House statement lists the enacted bill as H.R. 2347. The enacted law is Public Law No. 119-155.
 
 ## What the enrolled text does to NEPA review
 
