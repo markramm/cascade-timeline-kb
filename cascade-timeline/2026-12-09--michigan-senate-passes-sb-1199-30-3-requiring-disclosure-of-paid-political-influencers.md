@@ -30,6 +30,11 @@ sources:
   publisher: Michigan Public (Michigan Public Radio Network)
   date: '2026-12-09'
   tier: 2
+- title: Senate Bill 1199 of 2026, bill history
+  url: https://www.legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1199
+  publisher: Michigan Legislature
+  date: '2026-12-17'
+  tier: 1
 verification: source-verified
 claims:
 - id: n1
@@ -129,7 +134,46 @@ claims:
   url: https://www.michiganpublic.org/politics-government/2026-12-09/michigan-senate-votes-for-transparency-in-election-content-from-influencers
   read: fetched
   source_kind: secondary
+- type: date
+  value: 12/17/2026
+  span: '12/17/2026 HJ 90 Pg. 2029 passed; given immediate effect Roll Call #450 Yeas 91 Nays 4'
+  url: https://www.legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1199
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-22'
+- type: figure
+  value: '91'
+  span: 'passed; given immediate effect Roll Call #450 Yeas 91 Nays 4 Excused 0 Not Voting 15'
+  url: https://www.legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1199
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-22'
+- type: figure
+  value: '4'
+  span: 'passed; given immediate effect Roll Call #450 Yeas 91 Nays 4 Excused 0 Not Voting 15'
+  url: https://www.legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1199
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-22'
 summary: The Michigan Senate voted 30-3 on Dec. 9 to pass SB 1199, which would require people paid to post about candidates or ballot questions on social media to disclose the paying committee, and committees to report those payments. It goes to the Republican-led House in the lame-duck session.
+updates:
+- date: '2026-12-17'
+  date_kind: House vote date
+  heading: Michigan House passes the paid-influencer disclosure bill
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: paid-political-influencers
 ---
 
 The Michigan Senate passed SB 1199 by a 30-3 vote after it was read to the full chamber on Dec. 9, FOX 2 Detroit reported. The bill, sponsored by state Sen. Jeremy Moss (D-Bloomfield), would require someone who was paid to support or oppose a candidate or ballot question on social media to disclose the name and street address of the committee, and would require an election committee to file a campaign statement that includes the payment made to the individual who posted on social media. Currently, content creators located in Michigan do not have to disclose such payments, according to FOX 2.
@@ -137,3 +181,7 @@ The Michigan Senate passed SB 1199 by a 30-3 vote after it was read to the full 
 Moss said the bill builds upon Proposal 2, a ballot measure Michigan voters approved this year, Michigan Public reported. "The problem is the deception," he said, describing paid posts presented as organic opinion. State Sen. Thomas Albert (R-Lowell) said, "I feel there has not been enough time to properly vet this bill in this short lame duck period." The bill now goes to the Republican-led Michigan House of Representatives; Michigan Public reported that next week will likely be its last chance to pass this legislative term.
 
 Related events: [[2026-11-07--wapo-loomer-paid-60000-undisclosed-political-posts-x-bruesewitz]]
+
+## Update (2026-12-17, House vote date): Michigan House passes the paid-influencer disclosure bill
+
+The Michigan House passed the bill with 91 members voting yes and 4 voting no, and gave it immediate effect, according to the Legislature's bill history.
