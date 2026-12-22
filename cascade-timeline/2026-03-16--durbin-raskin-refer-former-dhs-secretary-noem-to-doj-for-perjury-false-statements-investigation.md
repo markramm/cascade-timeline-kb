@@ -78,6 +78,51 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-14'
+- type: date
+  value: March 16, 2026
+  span: March 16, 2026 Criminal Referral Regarding Former Secretary Noem’s Perjury Before the Senate and House Judiciary Committees
+  url: https://www.judiciary.senate.gov/imo/media/doc/2026-07-01%20Letter%20to%20DOJ%20re%20Outstanding%20Oversight%20Requests.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: responded unequivocally, “No.”
+  span: Senator Blumenthal pressed again, “So he does have a role?” and the Secretary responded unequivocally, “No.”
+  url: https://www.judiciary.senate.gov/imo/media/doc/2026-3-16%20Letter%20to%20DOJ%20re%20Noem%20Criminal%20Referral.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: So, he does have a role.
+  span: 'Noem: His role is as a special government employee, and special government employees work for the White House and the administration. There are thousands of them. Blumenthal: So, he does have a role.'
+  url: https://www.blumenthal.senate.gov/newsroom/press/release/icymi-video-blumenthal-grills-noem-about-constitutional-violations-and-abuses-of-us-citizens-by-dhs-agents
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: yesterday
+  span: Yesterday, during an oversight hearing conducted by the Senate Judiciary Committee, you denied under oath that Department of Homeland Security (“DHS”) special government employee Corey Lewandowski has a role in approving DHS contracts.
+  url: https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-demands-noem-answer-for-apparently-false-testimony-about-lewandowskis-role-in-dhs-contracts
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: 'Noem: No.'
+  span: 'Blumenthal: So, he does have a role. Noem: No.'
+  url: https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-demands-noem-answer-for-apparently-false-testimony-about-lewandowskis-role-in-dhs-contracts
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-22'
 event_date_claim: c8
 source_published_date: '2026-03-16'
 captured_by: investigation-research
@@ -108,10 +153,39 @@ sources:
   publisher: Senate Judiciary Committee Democrats
   date: '2026-07-01'
   tier: 1
+- title: Durbin and Raskin to Attorney General Bondi, criminal referral regarding Secretary Noem, Mar. 16, 2026
+  url: https://www.judiciary.senate.gov/imo/media/doc/2026-3-16%20Letter%20to%20DOJ%20re%20Noem%20Criminal%20Referral.pdf
+  publisher: Senate and House Judiciary ranking members
+  date: '2026-03-16'
+  tier: 1
+- title: Blumenthal release with video and transcript of the Noem exchange
+  url: https://www.blumenthal.senate.gov/newsroom/press/release/icymi-video-blumenthal-grills-noem-about-constitutional-violations-and-abuses-of-us-citizens-by-dhs-agents
+  publisher: Office of Sen. Richard Blumenthal
+  date: '2026-03-03'
+  tier: 1
+- title: Blumenthal Demands Noem Answer for Apparently False Testimony About Lewandowski's Role in DHS Contracts
+  url: https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-demands-noem-answer-for-apparently-false-testimony-about-lewandowskis-role-in-dhs-contracts
+  publisher: Office of Sen. Richard Blumenthal
+  date: '2026-03-04'
+  tier: 1
 related_events:
 - 2026-03-03--kristi-noem-senate-judiciary-hearing-bipartisan-rebuke
 - 2026-03-05--trump-fires-noem-nominates-mullin-dhs-secretary
 coverage: []
+updates:
+- date: '2026-03-16'
+  date_kind: referral date
+  heading: The referral's quotation of the reply to Blumenthal
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: noem-testimony
 ---
 
 Sen. Dick Durbin and Rep. Jamie Raskin, the ranking members of the Senate and House Judiciary Committees, referred Kristi Noem to the Justice Department, according to a Senate Judiciary Democrats release published March 16, 2026.
@@ -129,3 +203,7 @@ The members wrote that "the statute of limitations for perjury and for knowingly
 The referral is the members' accusation, not a finding.
 
 A later letter from Senate Judiciary Democrats to the Justice Department lists the referral, dated March 16, 2026, under the heading "Outstanding Requests with No Response:"
+
+## Update (2026-03-16, referral date): The referral's quotation of the reply to Blumenthal
+
+The referral letter says that Blumenthal pressed again and that Noem 'responded unequivocally, “No.”' Blumenthal's release from the day of the hearing, with its own transcript of the exchange, ends at 'So, he does have a role.' and prints no reply. A second release from his office, referring to the hearing as yesterday, adds 'Noem: No.'
