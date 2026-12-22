@@ -85,6 +85,6 @@ sources:
   tier: 2
 ---
 
-On Thursday, the Department of Homeland Security began using the new tent space at the Buffalo Federal Detention Facility in Batavia. The Times Union reported it was the first time an immigrant woman had been detained there. The New York Immigration Coalition said ICE transferred the first woman that day.
+On Thursday, Dec. 17, 2026, the Department of Homeland Security began using the new tent space at the Buffalo Federal Detention Facility in Batavia. The Times Union reported it was the first time an immigrant woman had been detained there. The New York Immigration Coalition said ICE transferred the first woman that day.
 
-The opening followed Judge Sinatra's denial of the state's emergency motion ([[2026-12-11--judge-sinatra-denies-new-york-tro-against-batavia-ice-tent]]). ICE had said on Dec. 4 that the structure is designed to withstand all four seasons in Western New York. Gov. Kathy Hochul said on Monday that people were being held there without enough heat, water or plumbing for the winter.
+The opening followed Judge Sinatra's denial of the state's emergency motion ([[2026-12-11--judge-sinatra-denies-new-york-tro-against-batavia-ice-tent]]). ICE had said on Dec. 4 that the structure is designed to withstand all four seasons in Western New York. Gov. Kathy Hochul said on Monday, Dec. 21, that people were being held there without enough heat, water or plumbing for the winter.
