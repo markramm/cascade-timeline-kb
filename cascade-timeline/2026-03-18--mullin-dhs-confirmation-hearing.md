@@ -29,6 +29,11 @@ sources:
   outlet: CBS News
   date: '2026-03-18'
   tier: 1
+- title: 'S. Hrg. 119-353, Nomination of Hon. Markwayne Mullin to be Secretary of Homeland Security'
+  url: https://www.govinfo.gov/content/pkg/CHRG-119shrg63380/pdf/CHRG-119shrg63380.pdf
+  outlet: U.S. Government Publishing Office
+  date: '2026-03-18'
+  tier: 1
 status: confirmed
 capture_lanes:
 - Immigration System Capture
@@ -37,8 +42,10 @@ capture_lanes:
 
 Markwayne Mullin's confirmation hearing before the Senate Homeland Security Committee on March 18, 2026, was defined by a sharp personal confrontation with Sen. Rand Paul of Kentucky. Paul, referencing Mullin's widely reported comments from 2023 in which the former Oklahoma senator expressed understanding for why Paul's neighbor attacked him — an assault that left Paul with six broken ribs — questioned whether Mullin possessed the temperament to lead the nation's largest law enforcement agency. Mullin attempted to dismiss the exchange as "old news," but Paul pressed him repeatedly, calling the comments "an endorsement of political violence."
 
-Beyond the theatrics, the hearing produced a substantive policy development that surprised observers on both sides of the immigration debate. Mullin stated under oath that, if confirmed, he would require ICE agents to obtain judicial warrants before entering private homes to make arrests — a significant departure from the policy under his predecessor Kristi Noem, who had authorized ICE to conduct home raids using only administrative warrants signed by ICE supervisors rather than judges.
+Beyond the theatrics, the hearing produced a substantive policy development that surprised observers on both sides of the immigration debate. Mullin stated under oath that, if confirmed, he would require ICE agents to obtain judicial warrants before entering homes or places of business to make arrests, except when pursuing someone who runs inside — a significant departure from the policy under his predecessor Kristi Noem, who had authorized ICE to conduct home raids using only administrative warrants signed by ICE supervisors rather than judges. His words, per the official hearing record: "I said we will not enter a home or a place of business without a judicial warrant, unless we are pursuing the individual that runs into a place of business or a house."
 
 The warrant commitment drew immediate praise from immigrant rights organizations, who noted that administrative warrants lack the Fourth Amendment protections of judicial warrants, including the requirement of probable cause reviewed by a neutral magistrate. However, immigration hawks within the Republican caucus expressed concern that the policy shift would slow enforcement operations. Tom Homan, who had been operating as de facto immigration enforcer, was notably silent on the commitment.
 
 The hearing lasted more than five hours and covered a range of DHS responsibilities beyond immigration, including cybersecurity, the ongoing DHS funding lapse, and FEMA disaster preparedness. Mullin repeatedly emphasized his intention to "restore professionalism" to the department, a phrase widely interpreted as an implicit critique of Noem's turbulent tenure.
+
+**Correction (Dec. 22, 2026):** This entry first described the warrant pledge without its exception for pursuit and its coverage of places of business. Both are now stated, with Mullin's words from the official hearing record.
