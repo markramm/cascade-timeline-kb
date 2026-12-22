@@ -72,6 +72,43 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-15'
+- id: c8
+  type: quote
+  value: This case is presently scheduled to be called for oral argument on Monday, February 1, 2027, at 9:30 a.m. in Boston, MA
+  qualifier: scheduled
+  span: 'This case is presently scheduled to be called for oral argument on Monday, February 1, 2027, at 9:30 a.m. in Boston, MA'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.53856/gov.uscourts.ca1.53856.108555760.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c9
+  type: date
+  value: December 22, 2026
+  span: 'Issued: December 22, 2026 This case is presently scheduled'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.53856/gov.uscourts.ca1.53856.108555760.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c10
+  type: figure
+  value: 26-1141
+  span: 'United States Court of Appeals For the First Circuit No. 26-1141'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.53856/gov.uscourts.ca1.53856.108555760.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c11
+  type: figure
+  value: 26-1195
+  span: 'No. 26-1195 AMERICAN ASSOCIATION OF UNIVERSITY PROFESSORS'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.53856/gov.uscourts.ca1.53856.108555760.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - oversight-2027
 - rubio
@@ -95,6 +132,11 @@ sources:
   publisher: D. Mass. via RECAP
   date: '2026-01-22'
   tier: 1
+- title: 'AAUP v. Rubio, Nos. 26-1141, 26-1195 (1st Cir.), Calendaring Notice (Dec. 22, 2026)'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.53856/gov.uscourts.ca1.53856.108555760.0.pdf
+  publisher: 1st Cir. via RECAP
+  date: '2026-12-22'
+  tier: 1
 ---
 
 Judge William G. Young entered an Annotated Judgment in the Massachusetts case on January 22, 2026, after a hearing on remedy. It follows his September 30, 2025 findings: [[2025-09-30--judge-young-finds-noem-and-rubio-intentionally-and-in-concert-applied-executive-orders-to-chill-noncitizen-speech-aaup-v-rubio]].
@@ -106,3 +148,5 @@ The judgment also imposes a remedy it labels a sanction. It covers a noncitizen 
 In a footnote, the court wrote that it "gave the Defendants far too much latitude" in asserting the deliberative process privilege at trial.
 
 The judgment is a district court's remedy order. It is on appeal.
+
+**Update, December 22, 2026.** The First Circuit issued a calendaring notice in Nos. 26-1141 and 26-1195. It says: "This case is presently scheduled to be called for oral argument on Monday, February 1, 2027, at 9:30 a.m. in Boston, MA".
