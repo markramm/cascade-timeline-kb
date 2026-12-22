@@ -127,7 +127,7 @@ sources:
 source_published_date: '2026-12-18'
 ---
 
-On Friday, asked by reporters about removing Fed Governor Lisa Cook, President Trump said, "I'd like to." He said he believes she is incompetent and not honorable, and also pointed to interest rates: "And the Federal Reserve would have lowered the interest rates."
+Asked by reporters about removing Fed Governor Lisa Cook, President Trump said, "I'd like to." He said he believes she is incompetent and not honorable, and also pointed to interest rates: "And the Federal Reserve would have lowered the interest rates."
 
 Hassett told CNBC that the committee would have a report ready for the president "sometime soon" and that the president would "make the call." He described the committee's job as fact-finding. The Washington Times quotes him saying of a personnel matter that "it's ultimately his judgment, not a court's." A spokeswoman for Cook's lawyer Abbe Lowell did not immediately respond to CNBC's request for comment. Cook has denied wrongdoing.
 
