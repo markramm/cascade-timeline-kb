@@ -126,6 +126,42 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-15'
+- id: u1
+  type: date
+  value: 'December 15, 2026'
+  span: '[Congressional Record Volume 172, Number 191 (Tuesday, December 15, 2026)]'
+  url: https://www.govinfo.gov/content/pkg/CREC-2026-12-15/html/CREC-2026-12-15-pt1-PgS6540-4.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u2
+  type: quote
+  value: 'if Congress fails to pass the fiscal year 2027'
+  span: 'Mr. REED. Mr. President, I rise to address the significant consequences if Congress fails to pass the fiscal year 2027 National Defense Authorization Act.'
+  url: https://www.govinfo.gov/content/pkg/CREC-2026-12-15/html/CREC-2026-12-15-pt1-PgS6540-4.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u3
+  type: quote
+  value: 'actual execute orders, unredacted civilian casualty investigations, unedited strike videos'
+  span: 'The NDAA prohibits the Department from spending travel funds until they provide Congress with the actual execute orders, unredacted civilian casualty investigations, unedited strike videos from the Caribbean boat strikes, and other information owed to Congress.'
+  url: https://www.govinfo.gov/content/pkg/CREC-2026-12-15/html/CREC-2026-12-15-pt1-PgS6540-4.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u4
+  type: quote
+  value: 'They are deliberately holding this material'
+  span: 'They are deliberately holding this material, and the only one obvious conclusion: It suggests that irregularities took place.'
+  url: https://www.govinfo.gov/content/pkg/CREC-2026-12-15/html/CREC-2026-12-15-pt1-PgS6540-4.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - ndaa
 - oversight-2027
@@ -139,6 +175,11 @@ actors:
 - House Armed Services Committee
 - Roger Wicker
 sources:
+- title: 'Congressional Record, Dec. 15, 2026, S6540-S6542'
+  url: https://www.govinfo.gov/content/pkg/CREC-2026-12-15/html/CREC-2026-12-15-pt1-PgS6540-4.htm
+  publisher: 'GovInfo'
+  date: '2026-12-15'
+  tier: 1
 - title: S. 4784, National Defense Authorization Act for Fiscal Year 2027, as reported in the Senate
   url: https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/html/BILLS-119s4784rs.htm
   publisher: GovInfo
@@ -155,6 +196,18 @@ sources:
   date: '2026-12-11'
   tier: 2
 verification: source-verified
+updates:
+- date: '2026-12-15'
+  date_kind: Senate floor speech
+  heading: 'Sen. Reed tells the Senate the Pentagon is holding back strike orders and unedited video'
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: investigation-research
 ---
 
 S. 4784, the Senate Armed Services Committee's original bill for fiscal year 2027, was reported on June 15, 2026, according to its printed header. Section 354 of S. 4784 provides that "not more than 25 percent may be obligated or expended" of the Office of the Secretary of Defense's travel funds until the Secretary carries out listed conditions. Among them, the Secretary "Provides to the Committees on Armed Services of the Senate and the House of Representatives unedited video of strikes conducted against designated terrorist organizations in the area of responsibility of the United States Southern Command".
@@ -162,3 +215,9 @@ S. 4784, the Senate Armed Services Committee's original bill for fiscal year 202
 Section 1072 of H.R. 8800, as engrossed in the House, is the House counterpart. It provides that "not more than 75 percent may be obligated or expended" of the same funds until the Secretary submits a certification of compliance with section 1067 of the FY2025 NDAA. Section 1072 as engrossed has no video condition in the text read for this entry. Section 1089G of H.R. 8800 separately requires a report on the civilian harm investigation into the Minab strike, in "unclassified form, but may contain a classified annex", within 30 days of the investigation's completion.
 
 Military Times reported that both bills require the findings of the Minab investigation within 30 days, and that both versions carry the travel-funds provision. Military Times's account of the percentages and of the video condition in the House version differs from the engrossed text read here; the House's later compromise text was not read. The section of the enacted FY2026 law this builds on is in [[2025-12-17--senate-passes-ndaa-hegseth-boat-strike-oversight]]. The House's FY2027 NDAA vote is in [[2026-07-23--house-passes-save-act-via-ndaa-216-212-eac-headless]].
+
+## Update (2026-12-15, Senate floor speech): Sen. Reed tells the Senate the Pentagon is holding back strike orders and unedited video
+
+Sen. Jack Reed spoke on the Senate floor on December 15, 2026, about what happens if Congress fails to pass the fiscal year 2027 defense bill. He said that bill bars travel spending until the Department provides "actual execute orders, unredacted civilian casualty investigations, unedited strike videos" from the Caribbean boat strikes and other information. "They are deliberately holding this material," he said. He said this suggests that irregularities took place; that is his conclusion.
+
+In the speech as printed, Reed does not mention the fiscal 2026 travel cap, or say whether any travel money was withheld or spent.

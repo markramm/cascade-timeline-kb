@@ -250,6 +250,15 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-22'
+- id: p2
+  type: quote
+  value: 'signed the Bipartisan American Affordability and Jobs Act into law'
+  span: 'President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law.'
+  url: https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - permitting
 - nepa
@@ -262,6 +271,11 @@ actors:
 - Martin Heinrich
 - Council on Environmental Quality
 sources:
+- title: 'Trump signs energy permitting bill'
+  url: https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html
+  publisher: 'CNBC'
+  date: '2026-12-03'
+  tier: 2
 - title: Bill status, H.R. 2347 (BILLSTATUS XML)
   url: https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml
   publisher: U.S. Government Publishing Office
