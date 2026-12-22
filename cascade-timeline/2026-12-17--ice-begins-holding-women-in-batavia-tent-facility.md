@@ -58,6 +58,36 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-22'
+- id: u1
+  type: attribution
+  value: approximately 100 detainees
+  span: The temporary housing unit, which consists of two pods configured in a dormitory style, will add bedspace for approximately 100 detainees.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nywd.166808/gov.uscourts.nywd.166808.18.1_1.pdf
+  read: fetched
+  source_kind: primary
+  speaker: ICE acting assistant field office director, sworn declaration, Dec. 9
+  outcome: verified
+  checked: '2026-12-22'
+- id: u2
+  type: attribution
+  value: heating, ventilation, and air conditioning
+  span: The temporary housing unit is equipped with heating, ventilation, and air conditioning (HVAC) systems to maintain appropriate interior temperatures during both extreme heat and cold weather.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nywd.166808/gov.uscourts.nywd.166808.18.1_1.pdf
+  read: fetched
+  source_kind: primary
+  speaker: ICE declarant, Dec. 9
+  outcome: verified
+  checked: '2026-12-22'
+- id: u3
+  type: attribution
+  value: hauled in
+  span: All potable water will be hauled in for the temporary housing unit daily by a company that will be certified by the appropriate department.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nywd.166808/gov.uscourts.nywd.166808.18.1_1.pdf
+  read: fetched
+  source_kind: primary
+  speaker: ICE declarant, Dec. 9
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - detention
 - ice-dhs
@@ -83,8 +113,15 @@ sources:
   publisher: FingerLakes1.com
   date: '2026-12-22'
   tier: 2
+- title: Declaration of Nathaniel J. Koson, Doc. 18-1, W.D.N.Y. No. 1:26-cv-02853
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nywd.166808/gov.uscourts.nywd.166808.18.1_1.pdf
+  publisher: CourtListener RECAP
+  date: '2026-12-09'
+  tier: 1
 ---
 
-On Thursday, Dec. 17, 2026, the Department of Homeland Security began using the new tent space at the Buffalo Federal Detention Facility in Batavia. The Times Union reported it was the first time an immigrant woman had been detained there. The New York Immigration Coalition said ICE transferred the first woman that day.
+On Thursday, the Department of Homeland Security began using the new tent space at the Buffalo Federal Detention Facility in Batavia. The Times Union reported it was the first time an immigrant woman had been detained there. The New York Immigration Coalition said ICE transferred the first woman that day.
 
-The opening followed Judge Sinatra's denial of the state's emergency motion ([[2026-12-11--judge-sinatra-denies-new-york-tro-against-batavia-ice-tent]]). ICE had said on Dec. 4 that the structure is designed to withstand all four seasons in Western New York. Gov. Kathy Hochul said on Monday, Dec. 21, that people were being held there without enough heat, water or plumbing for the winter.
+The opening followed Judge Sinatra's denial of the state's emergency motion ([[2026-12-11--judge-sinatra-denies-new-york-tro-against-batavia-ice-tent]]). ICE had said on Dec. 4 that the structure is designed to withstand all four seasons in Western New York. Gov. Kathy Hochul said on Monday that people were being held there without enough heat, water or plumbing for the winter.
+
+ICE's account, in a sworn declaration filed in the case, is that the unit adds space for about 100 detainees and has heating and cooling for extreme weather. The declaration said potable water would be hauled in daily and wastewater held in tanks and trucked to the Batavia treatment plant.
