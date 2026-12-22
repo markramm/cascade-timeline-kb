@@ -33,6 +33,11 @@ sources:
   publisher: CBS News
   date: '2026-12-07'
   tier: 2
+- title: "Democrats seek GAO probe into Trump's use of $300M TikTok settlement"
+  url: https://www.upi.com/Top_News/US/2026/12/22/GAO-congress-tik-tok-settlement/9941797965075
+  publisher: UPI
+  date: '2026-12-22'
+  tier: 2
 claims:
 - id: c1
   type: figure
@@ -110,8 +115,30 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-14'
+- id: c9
+  type: figure
+  value: 'Four'
+  qualifier: 'asked'
+  span: "Four House Democrats asked the Government Accountability Office to determine whether the Trump administration violated federal law by redirecting $300 million from a settlement with TikTok to fund President Donald Trump's construction projects in Washington."
+  url: https://www.upi.com/Top_News/US/2026/12/22/GAO-congress-tik-tok-settlement/9941797965075
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c10
+  type: date
+  value: 'Monday'
+  qualifier: 'letter'
+  span: "In a letter to acting Comptroller General Orice Williams Brown on Monday, the lawmakers questioned the legality of depositing the settlement money into a National Park Service donations account rather than the Treasury Department's general fund."
+  url: https://www.upi.com/Top_News/US/2026/12/22/GAO-congress-tik-tok-settlement/9941797965075
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 ---
 
 Vice President J.D. Vance confirmed at a press conference Monday that the Trump administration has used funds from a Justice Department settlement with TikTok to fund President Trump's efforts to remake parts of Washington, D.C. PBS NewsHour reported that the administration has tapped at least 300 million in settlement payments from TikTok and other defendants for the makeover, including a new White House ballroom and design work for a proposed Triumphal Arch. CBS News reported that in August the Justice Department announced a $400 million settlement with TikTok and its former owner ByteDance over claims that the platform violated U.S. children's online privacy laws.
 
 CBS News reported that settlements with the U.S. government in similar cases are typically paid directly to the U.S. Treasury, and Congress directs how the funds are to be used. In the PBS NewsHour segment, an interviewee said that when TikTok agreed to pay $300 million, the Justice Department quietly shunted the money into a Park Service donations account, circumventing Congress' control over federal money, and that the account received $747 million in fiscal 2026 alone. The same interviewee said the Justice Department was arguing that it had somehow given itself the power of appropriations, which the Constitution gives to Congress. A legal director at Georgetown University's Institute for Constitutional Advocacy and Protection said, per CBS News, that the department's reasoning "would enable the Department to take any settlement money that is being used to settle any case and divert it as the Justice Department sees fit," and called that "unprecedented." Related: [[2026-03-23--abc-meta-paramount-answer-congress-on-trump-library-settlement-money-original-fund-dissolved]].
+
+UPI reported that four House Democrats asked the Government Accountability Office to determine whether the administration violated federal law by redirecting $300 million from the settlement. UPI dates their letter to Monday.

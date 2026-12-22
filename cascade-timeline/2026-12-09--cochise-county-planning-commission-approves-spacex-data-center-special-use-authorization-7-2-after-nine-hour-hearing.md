@@ -58,6 +58,16 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-14'
+- id: c8
+  type: figure
+  value: '5'
+  qualifier: 'p.m.'
+  span: 'Appeals to the county Board of Supervisors are due by 5 p.m. Dec. 24.'
+  url: https://ktar.com/arizona-technology-news/spacex-data-center-appeal-planned
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c7
   type: figure
   value: $103 million
@@ -106,6 +116,16 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-14'
+- id: c7
+  type: date
+  value: 'Dec. 24'
+  qualifier: 'due by 5 p.m.'
+  span: 'Appeals to the county Board of Supervisors are due by 5 p.m. Dec. 24.'
+  url: https://ktar.com/arizona-technology-news/spacex-data-center-appeal-planned
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - data-colonialism
 - data-centers
@@ -122,6 +142,11 @@ sources:
   publisher: KVOA
   date: '2026-12-10'
   tier: 2
+- title: 'Watch: SpaceX data center foes vow to appeal Cochise County vote'
+  url: https://ktar.com/arizona-technology-news/spacex-data-center-appeal-planned
+  publisher: KTAR News
+  date: '2026-12-15'
+  tier: 2
 coverage:
 - daily-capture-reports/datacenter/2026-12-09--cochise-county-spacex-colossus3-planning-commission-7-2-vote-dec2026.md
 related_events:
@@ -131,3 +156,5 @@ related_events:
 KVOA reports that the Cochise County Planning and Zoning Commission voted 7-2 on Wednesday night to approve, with conditions, a special use authorization for a SpaceX data center project southwest of Willcox, after a roughly nine-hour public hearing. One of the two dissenting commissioners said there are not enough sufficient conditions in place to protect the public. A motion to table failed 6-3, as did a proposal to add conditions of approval, also 6-3. SpaceX says the 6-gigawatt project would provide 1,000 permanent jobs and projects as much as $103 million in annual property tax revenue; those are the applicant's figures.
 
 County staff said more than 500 responses from residents came in opposition, with more than 100 in support. The county says the authorization does not allow immediate construction or operation, and any appeal within 15 days would go to the Board of Supervisors. Earlier entry on the project's public rollout: [[2026-11-04--spacex-hosts-cochise-county-meeting-on-proposed-6-gigawatt-data-center-tombstone-resources]].
+
+KTAR reported that appeals to the Board of Supervisors are due by 5 p.m. Dec. 24.

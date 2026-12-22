@@ -178,6 +178,56 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-22'
+- id: c18
+  type: date
+  value: 'December 22, 2026'
+  qualifier: 'Press Release'
+  span: 'December 22, 2026 Press Release WASHINGTON, D.C. – Today, Congressman Greg Casar (D-Texas) sent a letter to the Texas Commission on Environmental Quality (TCEQ) demanding answers about its handling of air permits for data center gas plants that appear to violate the Clean Air Act.'
+  url: https://casar.house.gov/media/press-releases/news-casar-demands-answers-texas-permits-spacex-gas-plant
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c19
+  type: date
+  value: 'November 13'
+  qualifier: 'complaint'
+  span: 'On November 13, TCEQ received a complaint alleging that SpaceX had begun construction on its Cameron County gas plant without a permit.'
+  url: https://casar.house.gov/media/press-releases/news-casar-demands-answers-texas-permits-spacex-gas-plant
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c20
+  type: figure
+  value: '43 gas turbines'
+  qualifier: 'up to'
+  span: 'Three days later, the agency approved the permit, which covers up to 43 gas turbines.'
+  url: https://casar.house.gov/media/press-releases/news-casar-demands-answers-texas-permits-spacex-gas-plant
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c22
+  type: figure
+  value: 'Three days'
+  qualifier: 'later'
+  span: 'Three days later, the agency approved the permit, which covers up to 43 gas turbines.'
+  url: https://casar.house.gov/media/press-releases/news-casar-demands-answers-texas-permits-spacex-gas-plant
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c21
+  type: date
+  value: 'January 4, 2027'
+  qualifier: 'written responses'
+  span: 'Casar requested written responses by January 4, 2027.'
+  url: https://casar.house.gov/media/press-releases/news-casar-demands-answers-texas-permits-spacex-gas-plant
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - datacenter
 - tax-abatement
@@ -205,6 +255,11 @@ sources:
   publisher: City of Starbase
   date: '2026-12-14'
   tier: 1
+- title: 'NEWS: Casar Demands Answers on Texas Permits for SpaceX Gas Plant'
+  url: https://casar.house.gov/media/press-releases/news-casar-demands-answers-texas-permits-spacex-gas-plant
+  publisher: Office of Rep. Greg Casar
+  date: '2026-12-22'
+  tier: 1
 - title: City Commission and Staff
   url: https://www.starbase.texas.gov/city-commission-and-staff
   publisher: City of Starbase
@@ -225,3 +280,5 @@ The commission also adopted a non-binding resolution declaring its intent to eli
 The city's own page lists Mayor Bobby Peden as a SpaceX vice president. It lists Commissioner Buss as a SpaceX senior director. The agreement states that the premises are not owned or leased by any member of the commission. The Dec. 9 minutes, posted for approval at the following meeting, record that the resolution approving both agreements passed 2–0. Mayor Peden and Commissioner Ruvalcaba were present, and Mayor Peden seconded the motion. Commissioner Buss was absent.
 
 This follows the Cameron County commissioners' rejection of the county abatement (see the earlier entry on that vote).
+
+Rep. Greg Casar's office said on December 22, 2026 that he sent a letter to the Texas Commission on Environmental Quality about its air permitting. According to Casar, the commission received a complaint on November 13 alleging that SpaceX had begun construction on the gas plant without a permit. According to Casar, the agency approved the permit, covering up to 43 gas turbines, three days later. He requested written responses by January 4, 2027.
