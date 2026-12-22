@@ -18,6 +18,7 @@ tags:
 - california
 - ninth-circuit
 - standing
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -26,6 +27,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c2
   type: figure
   value: No. 25-4047
@@ -33,6 +36,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c3
   type: quote
   value: we lift the preliminary injunction
@@ -41,6 +46,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c4
   type: quote
   value: The district court considered only Plaintiffs' allegations of past harm.
@@ -48,6 +55,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c5
   type: figure
   value: 120 days
@@ -56,6 +65,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c6
   type: quote
   value: We stay further proceedings in this court while this matter is before the district court on remand.
@@ -63,6 +74,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c7
   type: quote
   value: from conducting detentive stops in this District unless, pre-stop, the detaining agent has
@@ -71,6 +84,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.138.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c8
   type: date
   value: September 17, 2026
@@ -78,6 +93,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.208.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c9
   type: date
   value: October 1, 2026
@@ -85,6 +102,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.208.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c10
   type: date
   value: October 15, 2026
@@ -92,6 +111,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.208.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c11
   type: date
   value: September 14, 2026
@@ -99,6 +120,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.208.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c12
   type: date
   value: April 29, 2025
@@ -106,6 +129,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.138.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c13
   type: figure
   value: five days
@@ -113,6 +138,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c14
   type: figure
   value: 4 of 4
@@ -120,6 +147,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c15
   type: quote
   value: for the limited purpose of determining in the first instance whether Plaintiffs have standing to seek prospective relief
@@ -127,6 +156,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c16
   type: attribution
   value: it does not, on its own, establish standing to seek prospective injunctive relief
@@ -134,6 +165,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c17
   type: attribution
   value: standing is a jurisdictional consideration that cannot be waived by the parties
@@ -141,6 +174,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c18
   type: date
   value: March 11, 2026
@@ -148,6 +183,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.176.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c19
   type: figure
   value: Document 176 Filed 04/01/26
@@ -155,6 +192,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.176.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c20
   type: attribution
   value: Plaintiffs’ motion to enforce (Doc. 81) is GRANTED IN PART.
@@ -162,6 +201,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.176.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c21
   type: figure
   value: Document 208
@@ -169,6 +210,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.208.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c22
   type: attribution
   value: It did not order this Court to conduct a new preliminary injunction
@@ -176,7 +219,21 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.207.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c23
+  type: date
+  value: Nov. 6, 2026
+  span: (E.D. Cal. Nov. 6, 2026), ECF No. 251. The order is attached hereto as Exhibit A.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.24e5bd7d-cdaa-4be1-903f-b195e56540ab/gov.uscourts.ca9.24e5bd7d-cdaa-4be1-903f-b195e56540ab.70.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 sources:
+- title: Notice Regarding Limited Remand Ruling by District Court, 9th Cir. No. 25-4047, DktEntry 70.1 (Nov. 10, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.24e5bd7d-cdaa-4be1-903f-b195e56540ab/gov.uscourts.ca9.24e5bd7d-cdaa-4be1-903f-b195e56540ab.70.0.pdf
+  tier: 1
 - title: Order, United Farm Workers v. Mullin, No. 25-4047 (9th Cir. Aug. 24, 2026) (E.D. Cal. Doc. 204)
   url: https://storage.courtlistener.com/recap/gov.uscourts.caed.461248/gov.uscourts.caed.461248.204.0.pdf
   tier: 1
@@ -204,3 +261,5 @@ On August 24, 2026, a Ninth Circuit panel of Circuit Judges Schroeder, Christen 
 What the injunction had required (per the district court's own summary): Border Patrol could not make detentive stops in the Eastern District of California without pre-stop reasonable suspicion that the person is a removable noncitizen, nor warrantless arrests without pre-arrest probable cause that the person is likely to escape before a warrant can be obtained. It also required documentation of articulable facts for every immigration-related stop, compliance with DHS's Broadcast Statement of Policy, guidance on reasonable suspicion, and proof of agent training. The injunction bound Border Patrol, not ICE. The district court had granted in part a motion to enforce it over a Sacramento Home Depot action (Doc. 176, dated March 11, 2026 and docket-stamped 04/01/26); the Ninth Circuit's order does not mention that ruling.
 
 After the order Judge Thurston directed briefing on standing (Doc. 208, Sept. 14) and allowed Defendants to submit supplemental evidence; plaintiffs' supplemental brief was due Sept. 17, Defendants' opposition is due Oct. 1 and plaintiffs' reply Oct. 15. In the joint status report, Plaintiffs argued that standing should be decided on the established preliminary injunction record rather than in a new preliminary injunction proceeding. The law the injunction enforced remains in force whether or not an order backs it.
+
+On Nov. 6, 2026, the district court found that the named individual plaintiffs have standing: [[cascade-timeline:2026-11-06--judge-thurston-finds-ufw-v-mullin-individual-plaintiffs-have-standing-ninth-circuit-remand]].
