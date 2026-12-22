@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-09-11--dc-circuit-vacates-doe-campbell-section-202c-order-michigan-v-doe-25-1159
 date: '2026-09-11'
-title: "D.C. Circuit vacates DOE's Campbell coal-plant emergency order; DOE seeks rehearing en banc"
+title: "D.C. Circuit vacates DOE's Campbell coal-plant emergency order; rehearing denied"
 importance: 8
 status: reported
 tags:
@@ -178,13 +178,12 @@ The opinion reads the statute narrowly. The plain meaning of the text limits sec
 
 ## What happened next
 
-DOE and the Justice Department filed a petition for rehearing en banc or panel rehearing; it opens by arguing that the panel erred by vacating that order. No order on the petition appears in RECAP as of the docket's last update.
+DOE and the Justice Department filed a petition for rehearing en banc or panel rehearing; it opens by arguing that the panel erred by vacating that order. The court denied it on Dec. 4 (see the update below).
 
 ## Not bound here
 
 - The ruling covers only the original Campbell order. The later renewal orders for Campbell, and the orders for the other plants held open under 202(c), are separate petitions; the opinion's reasoning is precedent for them but it does not vacate them.
 - A separate FERC proceeding on how Consumers Energy may recover the costs of the forced operation remains pending, per the opinion.
-- The rehearing petition's outcome is unknown. RECAP holds only what has been pulled from PACER; check the docket for an order on the petition.
 
 ## Related Entries
 

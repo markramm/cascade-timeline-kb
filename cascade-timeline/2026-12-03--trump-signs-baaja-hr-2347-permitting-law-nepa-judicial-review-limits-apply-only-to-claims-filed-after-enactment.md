@@ -181,6 +181,65 @@ claims:
   id: u7
   outcome: verified
   checked: '2026-12-05'
+- type: date
+  value: December 3, 2026
+  span: 'On Thursday, December 3, 2026, the President signed into law:'
+  url: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: so that such costs are not borne by other customers, including residential customers
+  qualifier: residential
+  span: so that such costs are not borne by other customers, including residential customers
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/pdf/BILLS-119hr2347enr.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-22'
+- type: figure
+  value: 90 days
+  qualifier: not later than
+  span: Not later than 90 days after the date of enactment of this Act, the Commission shall
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/pdf/BILLS-119hr2347enr.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-22'
+- type: figure
+  value: 1 year
+  qualifier: final rule
+  span: Not later than 1 year after the date on which the notice of proposed rulemaking described in subparagraph (A)(ii) is issued, the Commission shall issue a final rule
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/pdf/BILLS-119hr2347enr.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator
+  qualifier: No portion
+  span: No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/pdf/BILLS-119hr2347enr.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: interconnects on or after the date of enactment of this section
+  qualifier: apply
+  span: apply to any computational load site that interconnects on or after the date of enactment of this section
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/pdf/BILLS-119hr2347enr.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - permitting
 - nepa
@@ -208,6 +267,11 @@ sources:
   publisher: The Intercept
   date: '2026-12-01'
   tier: 2
+- title: H.R. 2347 Enrolled Bill (PDF), ratepayer protection section
+  url: https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/pdf/BILLS-119hr2347enr.pdf
+  publisher: U.S. Government Publishing Office
+  date: '2026-12-01'
+  tier: 1
 capture_lanes:
 - Environmental Capture
 - Regulatory Capture
@@ -228,6 +292,20 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: nepa-permitting-detention
+- date: '2026-12-03'
+  date_kind: signing date
+  heading: The law also assigns data centers' grid costs
+  claims:
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  event_date_claim: u8
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ai-datacenter-ratepayers
 ---
 
 President Donald Trump signed the Bipartisan American Affordability and Jobs Act of 2026 on Thursday, December 3, 2026. The White House statement lists the enacted bill as H.R. 2347.
@@ -243,3 +321,9 @@ The enrolled text also sets lead-agency deadlines of 1 year for an environmental
 The Intercept reported that the House passed the bill on Tuesday, 249-176, with eight members not voting, and that 46 Democrats broke from their party to vote for it. Progressives argue the bill could imperil the anti-detention center lawsuits and future efforts to prevent detention center development.
 
 The Intercept counts four lawsuits in federal court, in Williamsport, Maryland; Roxbury, New Jersey; Surprise, Arizona; and San Antonio, Texas, blocking detention facilities that rely on NEPA. Rep. Delia Ramirez, D-Ill., said the bill "threatens our community's ability to disrupt DHS's warehouse and detention for-profit scheme." Whether the enacted limits reach those pending suits turns on the enrolled text's filing-date provision, summarized in the entry above.
+
+## Update (2026-12-03, signing date): The law also assigns data centers' grid costs
+
+The law's ratepayer section says data center costs should be assigned "so that such costs are not borne by other customers, including residential customers." The Federal Energy Regulatory Commission must act on its transmission pricing not later than 90 days after enactment, and issue a final rule not later than 1 year after its proposal.
+
+On retail rates the law says: "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator." That applies to a site that "interconnects on or after the date of enactment of this section."
