@@ -246,7 +246,7 @@ The court dismissed Counts VII, VIII and IX with leave to amend. Plaintiffs have
 
 On Count VII, the court wrote that none of the complaint paragraphs plaintiffs cited allege arrests "without warrants." The court said it "construes the opposition as in effect conceding" that the claim, as pled, fails to state a claim.
 
-Counts VIII and IX challenge ICE's "Blind Removal Policy" under 8 U.S.C. § 1227(d)(1). The court said "the Court reconsiders its interpretation" of that statute. It wrote that it "cannot sustain this interpretation," and held the statute "does not require the Secretary to make a prima facie determination before deciding a stay request." This reverses the reading in its May 2026 preliminary-injunction order ([[2026-05-20--icwc-v-noem-preliminary-injunction-u-visa-arrest-protections]]).
+Counts VIII and IX challenge ICE's "Blind Removal Policy" under 8 U.S.C. § 1227(d)(1). The court said "the Court reconsiders its interpretation" of that statute. It wrote that it "cannot sustain this interpretation," and held the statute "does not require the Secretary to make a prima facie determination before deciding a stay request." This reverses the reading in its May 2026 preliminary-injunction order ([[2026-05-20--court-stays-ice-2025-guidance-on-victim-based-visa-petitioners-icwc-v-noem]]).
 
 The court wrote that the organizational plaintiffs "have pled facts showing that the 2025 Guidance directly interferes with their core activities." It wrote that "The Motion challenging the Organizational Plaintiffs’ standing is therefore DENIED."
 
