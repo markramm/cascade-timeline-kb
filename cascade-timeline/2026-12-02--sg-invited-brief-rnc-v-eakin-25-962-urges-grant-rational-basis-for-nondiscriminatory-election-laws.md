@@ -13,10 +13,12 @@ claims:
 - id: c1
   type: quote
   value: Brief amicus curiae of United States filed
-  span: 'Dec 02 2026 Brief amicus curiae of United States filed.'
+  span: Dec 02 2026 Brief amicus curiae of United States filed.
   url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c2
   type: quote
   value: The Solicitor General is invited to file a brief in this case expressing the views of the United States.
@@ -24,13 +26,17 @@ claims:
   url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c3
   type: date
   value: Jun 29 2026
-  span: 'Jun 29 2026 The Solicitor General is invited to file a brief in this case expressing the views of the United States.'
+  span: Jun 29 2026 The Solicitor General is invited to file a brief in this case expressing the views of the United States.
   url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c5
   type: quote
   value: this Court should grant the petitions for writs of certiorari, but reformulate the questions presented as set forth in this brief
@@ -38,6 +44,8 @@ claims:
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c6
   type: quote
   value: Because the Constitution protects the right to vote only against discriminatory laws, a court should review nondiscriminatory election laws
@@ -45,13 +53,17 @@ claims:
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c7
   type: quote
   value: the voter is not denied ‘the right to vote.’
-  span: "the voter is not denied ‘the right to vote.’ Rather, that individual’s vote is not counted because he or she did not follow the rules for casting a ballot."
+  span: the voter is not denied ‘the right to vote.’ Rather, that individual’s vote is not counted because he or she did not follow the rules for casting a ballot.
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c8
   type: quote
   value: ballot-access context
@@ -59,6 +71,8 @@ claims:
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c9
   type: quote
   value: could hear and resolve the case before the end of the October 2026 Term
@@ -66,6 +80,8 @@ claims:
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c10
   type: quote
   value: Crawford should not be read as silently overruling earlier cases
@@ -73,6 +89,8 @@ claims:
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c11
   type: figure
   value: 7-6
@@ -80,6 +98,8 @@ claims:
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c12
   type: figure
   value: 25-962
@@ -87,6 +107,8 @@ claims:
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c13
   type: figure
   value: 25-967
@@ -94,6 +116,8 @@ claims:
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c14
   type: quote
   value: The Third Circuit should have reviewed the date requirement under the rational-basis test, not the Anderson-Burdick framework.
@@ -101,6 +125,8 @@ claims:
   url: https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - type: date
   value: June 22, 2026
   span: 'Washington, D.C. 20044-4403 771-333-0027 Date: June 22, 2026'
@@ -109,7 +135,7 @@ claims:
   source_kind: primary
   id: u1
   outcome: verified
-  checked: '2026-12-03'
+  checked: '2026-12-22'
 - type: quote
   value: Anderson-Burdick balancing test
   span: When “reviewing constitutional challenges to state electoral regulations” under the Fourteenth Amendment, courts must apply the “Anderson-Burdick balancing test.”
@@ -118,7 +144,7 @@ claims:
   source_kind: primary
   id: u2
   outcome: verified
-  checked: '2026-12-03'
+  checked: '2026-12-22'
 - type: quote
   value: reviewing constitutional challenges to state electoral regulations
   span: When “reviewing constitutional challenges to state electoral regulations” under the Fourteenth Amendment, courts must apply the “Anderson-Burdick balancing test.”
@@ -127,7 +153,7 @@ claims:
   source_kind: primary
   id: u3
   outcome: verified
-  checked: '2026-12-03'
+  checked: '2026-12-22'
 - type: figure
   value: 26-1783
   span: No. 26-1783 IN THE UNITED STATES COURT OF APPEALS FOR THE SEVENTH CIRCUIT
@@ -136,7 +162,61 @@ claims:
   source_kind: primary
   id: u4
   outcome: verified
-  checked: '2026-12-03'
+  checked: '2026-12-22'
+- type: quote
+  value: DISTRIBUTED for Conference of 1/8/2027.
+  span: DISTRIBUTED for Conference of 1/8/2027.
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: Dec 16 2026
+  span: Dec 16 2026 DISTRIBUTED for Conference of 1/8/2027.
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: Dec 15 2026
+  span: Dec 15 2026 Supplemental brief of respondents Bette Eakin, et al. filed.
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: August 26, 2025
+  span: 'Case Numbers: (25-1644) Decision Date: August 26, 2025'
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: we hold that the date requirement imposes a minimal burden on voting rights
+  span: we hold that the date requirement imposes a minimal burden on voting rights.
+  url: https://www2.ca3.uscourts.gov/opinarch/251644p.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: We will affirm the District Court’s judgment.
+  span: We will affirm the District Court’s judgment.
+  url: https://www2.ca3.uscourts.gov/opinarch/251644p.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - election-capture
 - midterms-2026
@@ -149,6 +229,11 @@ actors:
 - Republican National Committee
 - Supreme Court of the United States
 sources:
+- title: Opinion, Eakin v. Adams County Board of Elections appeal, 3d Cir. No. 25-1644
+  url: https://www2.ca3.uscourts.gov/opinarch/251644p.pdf
+  publisher: U.S. Court of Appeals for the Third Circuit
+  date: '2025-08-26'
+  tier: 1
 - title: Docket, Nos. 25-962 and 25-967 (RNC v. Eakin)
   url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-962.html
   publisher: Supreme Court of the United States
@@ -177,6 +262,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: eakin
+- date: '2026-12-16'
+  date_kind: docket distribution date
+  heading: Petitions set for the January 8 conference
+  claims:
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  event_date_claim: u6
+  verification: source-verified
 ---
 
 The Supreme Court's docket shows "Brief amicus curiae of United States filed" on December 2, 2026 in No. 25-962, Republican National Committee v. Eakin, which is linked with Pennsylvania's own petition, No. 25-967. It is an invited brief: the docket records that on June 29, 2026, "The Solicitor General is invited to file a brief in this case expressing the views of the United States."
@@ -187,8 +284,14 @@ The brief's central argument is stated in its own words: "Because the Constituti
 
 The brief's argument that a voter whose mail ballot goes uncounted over a mistake keeps the right to vote is, in its own words, a quotation from Justice Alito's dissent from the denial of a stay in Ritter v. Migliori (2022). The brief cites it as such, so the line is Alito's, not the Solicitor General's.
 
-On timing, the brief says the Court "could hear and resolve the case before the end of the October 2026 Term," so a ruling would come after the 2026 elections and ahead of 2028. The Third Circuit opinion itself was not read for this entry; the brief describes the rehearing denial as a 7-6 vote.
+On timing, the brief says the Court "could hear and resolve the case before the end of the October 2026 Term," so a ruling would come after the 2026 elections and ahead of 2028. The brief describes the rehearing denial as a 7-6 vote.
 
 ## Update (2026-06-22, brief filing date): Earlier, DOJ told the Seventh Circuit courts must apply Anderson-Burdick
 
 In a brief dated June 22, 2026 in Count US IN v. Morales (Seventh Circuit No. 26-1783), the Justice Department's Civil Rights Division wrote that when "reviewing constitutional challenges to state electoral regulations" under the Fourteenth Amendment, courts must apply the "Anderson-Burdick balancing test." That brief applied the framework to Indiana's law; the Solicitor General's brief in this case asks the Supreme Court to confine it to ballot access.
+
+## Update (2026-12-16, docket distribution date): Petitions set for the January 8 conference
+
+The Supreme Court docket entry dated December 16, 2026 reads "DISTRIBUTED for Conference of 1/8/2027." A supplemental brief of respondents Bette Eakin, et al. is docketed December 15, 2026.
+
+The decision under review was filed August 26, 2025. In it the Third Circuit wrote that "we hold that the date requirement imposes a minimal burden on voting rights." The court nonetheless found the state's interests did not justify that burden, and wrote: "We will affirm the District Court’s judgment."
