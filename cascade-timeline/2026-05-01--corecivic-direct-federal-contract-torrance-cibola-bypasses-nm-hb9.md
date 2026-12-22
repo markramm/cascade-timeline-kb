@@ -20,12 +20,12 @@ actors:
   - Cibola County
 sources:
   - title: "USAspending.gov award record CONT_IDV_70CDCR26D00000029_7012 (parent IDV, single-award IDIQ)"
-    url: "https://api.usaspending.gov/api/v2/awards/357660075/"
+    url: "https://api.usaspending.gov/api/v2/awards/CONT_IDV_70CDCR26D00000029_7012/"
     publisher: USAspending.gov (primary federal spending data)
     date: '2026-04-30'
     tier: 1
   - title: "USAspending.gov award record CONT_AWD_70CDCR26FR0000058 (delivery order, $14,085,950)"
-    url: "https://www.usaspending.gov/award/357645733"
+    url: "https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000058_7012_70CDCR26D00000029_7012"
     publisher: USAspending.gov (primary federal spending data)
     date: '2026-04-30'
     tier: 1

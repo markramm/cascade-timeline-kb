@@ -18,7 +18,7 @@ actors:
   - Rudiarius Holdings
 sources:
   - title: "USAspending API: award 362519502 (70CMSW26D00000013, Rapid Deployment Inc, El Paso)"
-    url: https://api.usaspending.gov/api/v2/awards/362519502/
+    url: https://api.usaspending.gov/api/v2/awards/CONT_IDV_70CMSW26D00000013_7012/
     publisher: USAspending.gov (Treasury)
     date: '2026-10-01'
     tier: 1

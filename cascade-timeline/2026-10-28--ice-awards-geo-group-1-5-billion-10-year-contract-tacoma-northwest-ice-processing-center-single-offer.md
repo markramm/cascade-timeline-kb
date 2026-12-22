@@ -161,17 +161,17 @@ claims:
   checked: '2026-10-29'
 - type: date
   value: '2026-10-28'
-  span: '"piid":"70CDCR27D00000002","date_signed":"2026-10-28"'
-  url: https://api.usaspending.gov/api/v2/awards/363766341/
+  span: '"total_subaward_amount": null, "date_signed": "2026-10-28",'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_IDV_70CDCR27D00000002_7012/
   read: fetched
   source_kind: primary
   id: u1
   outcome: unreachable
-  checked: '2026-11-25'
+  checked: '2026-12-22'
 - type: figure
   value: '1'
   span: '"solicitation_procedures":"NP","number_of_offers_received":"1","extent_competed":"A"'
-  url: https://api.usaspending.gov/api/v2/awards/363766341/
+  url: https://api.usaspending.gov/api/v2/awards/CONT_IDV_70CDCR27D00000002_7012/
   read: fetched
   source_kind: primary
   id: u2
@@ -179,13 +179,13 @@ claims:
   checked: '2026-11-25'
 - type: posture
   value: FULL AND OPEN COMPETITION
-  span: '"extent_competed":"A","extent_competed_description":"FULL AND OPEN COMPETITION"'
-  url: https://api.usaspending.gov/api/v2/awards/363766341/
+  span: '"solicitation_procedures_description": "NEGOTIATED PROPOSAL/QUOTE", "extent_competed_description": "FULL AND OPEN COMPETITION",'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_IDV_70CDCR27D00000002_7012/
   read: fetched
   source_kind: primary
   id: u3
   outcome: unreachable
-  checked: '2026-11-25'
+  checked: '2026-12-22'
 related_events:
 - 2026-08-16--tacoma-nipc-fourth-hunger-strike-congressional-inspection-ice-takeover
 - 2026-09-11--ice-turnkey-detention-solicitation-four-aors-deadline-extended
@@ -203,7 +203,7 @@ sources:
   date: '2026-10-29'
   tier: 2
 - title: USAspending award, parent IDV of the Tacoma task order
-  url: https://api.usaspending.gov/api/v2/awards/363766341/
+  url: https://api.usaspending.gov/api/v2/awards/CONT_IDV_70CDCR27D00000002_7012/
   publisher: USAspending.gov (FPDS data)
   date: '2026-11-25'
   tier: 1

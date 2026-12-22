@@ -13,8 +13,8 @@ claims:
   type: date
   value: '2026-06-22'
   qualifier: date_signed
-  span: '"piid":"47QMCB26F000U","category":"contract","type":"C","type_description":"DELIVERY ORDER","description":"THE WASHINGTON DC NATIONAL GUARD BUREAU JOINT LOGISTICS DIVISION LONG TERM LODGING","total_obligation":0.0,"subaward_count":0,"total_subaward_amount":null,"date_signed":"2026-06-22","base_exercised_options":80196945.0,"base_and_all_options":292139130.96'
-  url: https://api.usaspending.gov/api/v2/awards/359627454/
+  span: '"total_obligation": 0.0, "subaward_count": 0, "total_subaward_amount": null, "date_signed": "2026-06-22",'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_47QMCB26F000U_4732_47QMCB25D000C_4732/
   read: fetched
   source_kind: primary
 - id: c2
@@ -29,8 +29,8 @@ claims:
   type: figure
   value: '0.0'
   qualifier: total_obligation
-  span: '"piid":"47QMCB26F000U","category":"contract","type":"C","type_description":"DELIVERY ORDER","description":"THE WASHINGTON DC NATIONAL GUARD BUREAU JOINT LOGISTICS DIVISION LONG TERM LODGING","total_obligation":0.0,"subaward_count":0,"total_subaward_amount":null,"date_signed":"2026-06-22","base_exercised_options":80196945.0,"base_and_all_options":292139130.96'
-  url: https://api.usaspending.gov/api/v2/awards/359627454/
+  span: '"total_obligation": 0.0, "subaward_count": 0, "total_subaward_amount": null, "date_signed": "2026-06-22",'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_47QMCB26F000U_4732_47QMCB25D000C_4732/
   read: fetched
   source_kind: primary
 - id: c4
@@ -45,8 +45,8 @@ claims:
   type: figure
   value: '47QMCB26F000U'
   qualifier: piid
-  span: '"piid":"47QMCB26F000U","category":"contract","type":"C","type_description":"DELIVERY ORDER","description":"THE WASHINGTON DC NATIONAL GUARD BUREAU JOINT LOGISTICS DIVISION LONG TERM LODGING","total_obligation":0.0,"subaward_count":0,"total_subaward_amount":null,"date_signed":"2026-06-22","base_exercised_options":80196945.0,"base_and_all_options":292139130.96'
-  url: https://api.usaspending.gov/api/v2/awards/359627454/
+  span: '"piid": "47QMCB26F000U", "category": "contract", "type": "C", "type_description": "DELIVERY ORDER",'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_47QMCB26F000U_4732_47QMCB25D000C_4732/
   read: fetched
   source_kind: primary
 - id: c6
@@ -94,9 +94,9 @@ actors:
   - D.C. National Guard
 sources:
   - title: "USAspending award record"
-    url: https://www.usaspending.gov/award/359627454
+    url: https://www.usaspending.gov/award/CONT_AWD_47QMCB26F000U_4732_47QMCB25D000C_4732
   - title: "USAspending API award detail (fetched 2026-10-25)"
-    url: https://api.usaspending.gov/api/v2/awards/359627454/
+    url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_47QMCB26F000U_4732_47QMCB25D000C_4732/
   - title: "National Guard awards $292 million for 2,000 'apartment-style' units for DC deployments (Military Times)"
     url: https://www.militarytimes.com/news/your-military/2026/07/24/national-guard-awards-292-million-for-2000-apartment-style-units-for-dc-deployments/
   - title: "National Guard's $292 Million Housing Deal Could Last Through 2029 (City Cast DC)"
