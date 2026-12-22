@@ -19,7 +19,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-22'
 - id: c2
   type: quote
   value: for the first time
@@ -28,7 +28,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-22'
 - id: c3
   type: figure
   value: $31.8 million
@@ -37,7 +37,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-22'
 - id: c4
   type: quote
   value: money has been obligated for maintenance, design of ICE’s preferred alternative, and the NEPA analysis of that design
@@ -46,7 +46,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-22'
 - id: c5
   type: date
   value: May 12, 2026
@@ -55,7 +55,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-22'
 - id: c6
   type: quote
   value: significant concerns
@@ -64,7 +64,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-22'
 - id: c7
   type: attribution
   value: on two occasions in September, Immigration and Customs Enforcement (ICE) used the parking lot of the Roxbury warehouse to process individuals whom ICE had apprehended
@@ -73,7 +73,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-22'
 - id: c10
   type: operator
   value: SK2 LLC
@@ -82,7 +82,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-22'
 - id: c11
   type: date
   value: Nov. 5
@@ -91,7 +91,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c11b
   type: date
   value: Nov. 14
@@ -100,7 +100,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c11c
   type: quote
   value: develop a design for renovation of the existing ICE-owned permanent structure in Roxbury, NJ to serve as a processing and detention facility
@@ -109,7 +109,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: c8
   type: posture
   value: received a $31.8 million order on Thursday to renovate the Roxbury warehouse into a processing and detention center
@@ -118,7 +118,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-22'
 - id: c9
   type: date
   value: Nov. 6
@@ -127,7 +127,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-09'
+  checked: '2026-12-22'
 - type: date
   value: 11/10/2026
   span: So Ordered by Judge Jamel K. Semper on 11/10/2026.
@@ -135,8 +135,8 @@ claims:
   read: fetched
   source_kind: primary
   id: u1
-  outcome: verified
-  checked: '2026-11-16'
+  outcome: unreachable
+  checked: '2026-12-22'
 - type: date
   value: Tuesday, November 17, 2026
   span: on or before Tuesday, November 17, 2026
@@ -144,8 +144,8 @@ claims:
   read: fetched
   source_kind: primary
   id: u2
-  outcome: verified
-  checked: '2026-11-16'
+  outcome: unreachable
+  checked: '2026-12-22'
 - type: quote
   value: including the filing of any amended complaint and renewed motion for preliminary injunction
   span: confer and submit a joint status report to the Court proposing a schedule for future proceedings, including the filing of any amended complaint and renewed motion for preliminary injunction
@@ -153,8 +153,8 @@ claims:
   read: fetched
   source_kind: primary
   id: u3
-  outcome: verified
-  checked: '2026-11-16'
+  outcome: unreachable
+  checked: '2026-12-22'
 - type: date
   value: May 12
   span: Pursuant to this Court's May 12, 2026 Order
@@ -162,8 +162,8 @@ claims:
   read: fetched
   source_kind: primary
   id: u4
-  outcome: verified
-  checked: '2026-11-16'
+  outcome: unreachable
+  checked: '2026-12-22'
 - type: date
   value: November 23, 2026
   span: PLEASE TAKE NOTICE that on November 23, 2026, Plaintiffs shall move this Court to enforce its May 12, 2026 Order
@@ -172,7 +172,7 @@ claims:
   source_kind: primary
   id: u5
   outcome: verified
-  checked: '2026-11-30'
+  checked: '2026-12-22'
 - type: posture
   value: approve interior construction and reconfiguration of office space
   span: approve interior construction and reconfiguration of office space for a detention center before environmental reviews are completed.
@@ -181,7 +181,7 @@ claims:
   source_kind: primary
   id: u6
   outcome: verified
-  checked: '2026-11-30'
+  checked: '2026-12-22'
 - type: figure
   value: $31 million
   span: Second, the contract preemptively commits $31 million to “Transition In” activities that include renovations to the facility and the delivery of detention beds.
@@ -190,7 +190,7 @@ claims:
   source_kind: primary
   id: u7
   outcome: verified
-  checked: '2026-11-30'
+  checked: '2026-12-22'
 - type: posture
   value: enjoin Defendants from performing, or agreeing to perform, any work at the site
   span: enjoin Defendants from performing, or agreeing to perform, any work at the site for purposes of detention center conversion
@@ -199,7 +199,7 @@ claims:
   source_kind: primary
   id: u8
   outcome: verified
-  checked: '2026-11-30'
+  checked: '2026-12-22'
 - type: posture
   value: de-obligate any funds committed
   span: The Court should also direct Defendants to de-obligate any funds committed for work other than the preparation of facility designs, environmental review of those designs, and the narrow set of maintenance and site security tasks allowed by the May 12 Order.
@@ -208,7 +208,7 @@ claims:
   source_kind: primary
   id: u9
   outcome: verified
-  checked: '2026-11-30'
+  checked: '2026-12-22'
 - type: posture
   value: permit Plaintiffs to inspect the warehouse site
   span: the Court should permit Plaintiffs to inspect the warehouse site to ensure compliance with the May 12 Order.
@@ -217,52 +217,52 @@ claims:
   source_kind: primary
   id: u10
   outcome: verified
-  checked: '2026-11-30'
+  checked: '2026-12-22'
 - id: u11
   type: quote
   value: Defendants have not violated any order of this Court
-  span: "Defendants have not violated any order of this Court."
+  span: Defendants have not violated any order of this Court.
   url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.0.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: u12
   type: quote
   value: no interior construction or reconfiguration of the Roxbury facility will proceed while the NEPA review process is ongoing
-  span: "To make this point clearer, ICE amended the contract to expressly state that “no interior construction or reconfiguration of the Roxbury facility will proceed while the NEPA review process is ongoing.”"
+  span: To make this point clearer, ICE amended the contract to expressly state that “no interior construction or reconfiguration of the Roxbury facility will proceed while the NEPA review process is ongoing.”
   url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.0.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: u13
   type: date
   value: 7th day of December 2026
-  span: "Respectfully submitted this 7th day of December 2026."
+  span: Respectfully submitted this 7th day of December 2026.
   url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.0.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: u14
   type: quote
   value: used it four to five days per week
-  span: "The Training Unit has used the facility on an ad hoc basis since April 2026 and used it four to five days per week for such purposes between October 1, 2026, and December 1, 2026."
+  span: The Training Unit has used the facility on an ad hoc basis since April 2026 and used it four to five days per week for such purposes between October 1, 2026, and December 1, 2026.
   url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.6.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: u15
   type: quote
   value: has brought and stored vehicles inside the facility, and set up moveable walls within it
-  span: "To facilitate this training, ERO Newark has brought and stored vehicles inside the facility, and set up moveable walls within it."
+  span: To facilitate this training, ERO Newark has brought and stored vehicles inside the facility, and set up moveable walls within it.
   url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.6.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: u17
   type: date
   value: 12/21/2026
@@ -271,16 +271,16 @@ claims:
   read: fetched
   source_kind: primary
   outcome: unreachable
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - id: u18
   type: date
   value: December 14, 2026
-  span: "Plaintiffs' reply is due on or before December 14, 2026."
+  span: Plaintiffs' reply is due on or before December 14, 2026.
   url: https://www.courtlistener.com/docket/72520349/new-jersey-v-united-states-immigration-and-customs-enforcement/
   read: fetched
   source_kind: primary
   outcome: unreachable
-  checked: '2026-12-08'
+  checked: '2026-12-22'
 - type: date
   value: November 20, 2026
   span: 'So Ordered: /s/ Jamel K. Semper Hon. Jamel K. Semper U.S. District Judge Dated: November 20, 2026'
@@ -289,7 +289,7 @@ claims:
   source_kind: primary
   id: u16
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-22'
 - type: posture
   value: So Ordered
   span: 'So Ordered: /s/ Jamel K. Semper Hon. Jamel K. Semper U.S. District Judge Dated: November 20, 2026'
@@ -298,7 +298,7 @@ claims:
   source_kind: primary
   id: u19
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-22'
 - type: posture
   value: they intend to file a motion to enforce this Court’s May 12, 2026 Order
   span: Plaintiffs write to advise the Court that they intend to file a motion to enforce this Court’s May 12, 2026 Order.
@@ -307,7 +307,7 @@ claims:
   source_kind: primary
   id: u20
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-22'
 - type: posture
   value: Plaintiffs seek expedited consideration of their forthcoming motion to enforce
   span: Because the text of the contract itself makes clear that work pursuant to the contract would begin immediately upon its execution, Plaintiffs seek expedited consideration of their forthcoming motion to enforce.
@@ -316,7 +316,7 @@ claims:
   source_kind: primary
   id: u21
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-22'
 - type: date
   value: Due November 23
   span: 'To that end, Plaintiffs respectfully request that the Court enter the following briefing schedule on their forthcoming motion: • Plaintiffs’ motion: Due November 23 • Defendants’ opposition: Due December 2 • Plaintiffs’ reply: Due December 7'
@@ -325,7 +325,7 @@ claims:
   source_kind: primary
   id: u22
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-22'
 - type: date
   value: Due December 2
   span: 'To that end, Plaintiffs respectfully request that the Court enter the following briefing schedule on their forthcoming motion: • Plaintiffs’ motion: Due November 23 • Defendants’ opposition: Due December 2 • Plaintiffs’ reply: Due December 7'
@@ -334,7 +334,7 @@ claims:
   source_kind: primary
   id: u23
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-22'
 - type: date
   value: Due December 7
   span: 'To that end, Plaintiffs respectfully request that the Court enter the following briefing schedule on their forthcoming motion: • Plaintiffs’ motion: Due November 23 • Defendants’ opposition: Due December 2 • Plaintiffs’ reply: Due December 7'
@@ -343,7 +343,7 @@ claims:
   source_kind: primary
   id: u24
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-22'
 - type: attribution
   value: Judge Jamel Semper agreed to expedite the case deadlines
   span: On November 20, Judge Jamel Semper agreed to expedite the case deadlines.
@@ -352,7 +352,7 @@ claims:
   source_kind: secondary
   id: u25
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-22'
 - type: posture
   value: Defendants do not consent to the above proposed schedule
   span: Plaintiffs have conferred with counsel for Defendants, who has advised that Defendants do not consent to the above proposed schedule.
@@ -361,7 +361,124 @@ claims:
   source_kind: primary
   id: u26
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-22'
+- id: u27
+  type: date
+  value: November 5, 2026
+  span: ICE solicited proposals on August 12, 2026, and awarded a task order on November 5, 2026, for the ICE-owned permanent structure in Roxbury, New Jersey
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.3.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u28
+  type: figure
+  value: $31,777,231
+  span: ICE has only committed funds for the purpose of paying for the first set of tasks, in the amount of $31,777,231.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.3.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u29
+  type: figure
+  value: $998,285,252.59
+  span: the total amount of the contract would be $998,285,252.59.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.3.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u30
+  type: figure
+  value: $206,539,272.43
+  span: CLIN 0008 for Full Retrofitting of the Building for a total of $206,539,272.43 is optional, with no money obligated against it
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.3.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u31
+  type: quote
+  value: shall not undertake any activities at the Roxbury Warehouse site for purposes of converting it into a detention center other than those identified in paragraph 4
+  span: Defendants shall not undertake any activities at the Roxbury Warehouse site for purposes of converting it into a detention center other than those identified in paragraph 4
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.66.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u32
+  type: quote
+  value: definite commitment
+  span: But the obligation of funds is a “definite commitment,” as the Supreme Court has recognized.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.66.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u33
+  type: quote
+  value: while environmental review is ongoing
+  span: the Government may grant approval for the contractor to begin interior construction or reconfiguration of administrative and office space while environmental review is ongoing
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.4.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u34
+  type: date
+  value: December 14, 2026
+  span: I certify that on December 14, 2026, I electronically filed this Reply Memorandum of Law in Support of Plaintiffs’ Motion to Enforce and accompanying papers
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.66.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u35
+  type: quote
+  value: a new construction company would assume care of the Warehouse and move forward with projects
+  span: “The guard explained that, as of January 1, 2027, a new construction company would assume care of the Warehouse and move forward with projects,” Darcy wrote.
+  url: https://jerseyvindicator.org/2026/12/15/nj-officials-say-construction-firm-is-set-to-take-over-proposed-roxbury-ice-detention-site-jan-1/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u36
+  type: attribution
+  value: did not know the specific nature of the projects
+  span: The guard said he did not know the specific nature of the projects but expected a substantial increase in traffic in the area
+  url: https://jerseyvindicator.org/2026/12/15/nj-officials-say-construction-firm-is-set-to-take-over-proposed-roxbury-ice-detention-site-jan-1/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u37
+  type: date
+  value: January 8, 2027
+  span: In person oral argument is scheduled for Friday, January 8, 2027 at 11:00 a.m.
+  url: https://www.courtlistener.com/docket/72520349/new-jersey-v-united-states-immigration-and-customs-enforcement/
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-22'
+- id: u38
+  type: date
+  value: 12/21/2026
+  span: So Ordered by Judge Jamel K. Semper on 12/21/2026.
+  url: https://www.courtlistener.com/docket/72520349/new-jersey-v-united-states-immigration-and-customs-enforcement/
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-22'
+- id: u39
+  type: posture
+  value: set aside for the vendor to bill against
+  span: Rather, this money is set aside for the vendor to bill against as tasks are completed.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.3.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 sources:
 - title: Plaintiffs' Status Report, New Jersey v. ICE, D.N.J. 2:26-cv-02884, ECF 51 (Nov. 6, 2026)
   url: https://www.projectsaltbox.com/api/v1/file/3d3ae24b-5248-4184-9b79-b61537a6fd27.pdf
@@ -408,13 +525,38 @@ sources:
   publisher: Project Salt Box
   date: '2026-12-09'
   tier: 2
+- title: "Declaration of ICE contracting officer (ECF 65-3), New Jersey v. ICE, 2:26-cv-02884 (D.N.J.)"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.3.pdf
+  publisher: U.S. District Court for the District of New Jersey (via RECAP)
+  date: '2026-12-07'
+  tier: 1
+- title: "Amended Performance Work Statement (ECF 65-4), New Jersey v. ICE, 2:26-cv-02884 (D.N.J.)"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.65.4.pdf
+  publisher: U.S. District Court for the District of New Jersey (via RECAP)
+  date: '2026-12-07'
+  tier: 1
+- title: "Plaintiffs' Reply on Motion to Enforce (ECF 66), New Jersey v. ICE, 2:26-cv-02884 (D.N.J.)"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.66.0_1.pdf
+  publisher: U.S. District Court for the District of New Jersey (via RECAP)
+  date: '2026-12-14'
+  tier: 1
+- title: "Declaration of the Roxbury Water Department supervisor (ECF 66-2), New Jersey v. ICE"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.66.2.pdf
+  publisher: U.S. District Court for the District of New Jersey (via RECAP)
+  date: '2026-12-14'
+  tier: 1
+- title: "NJ officials say construction firm is set to take over proposed Roxbury ICE detention site Jan. 1"
+  url: https://jerseyvindicator.org/2026/12/15/nj-officials-say-construction-firm-is-set-to-take-over-proposed-roxbury-ice-detention-site-jan-1/
+  publisher: The Jersey Vindicator
+  date: '2026-12-15'
+  tier: 2
 tags:
 - ice-warehouses
 - detention-expansion
 - roxbury-nj
 - nepa
 - sk2
-summary: New Jersey and Roxbury Township told a federal court on Friday that DHS counsel advised them for the first time that DHS had decided to proceed with a detention facility at its Roxbury warehouse, after a reported $31.8 million order to SK2 LLC to convert the site; a May 12, 2026 stipulated order bars conversion.
+summary: New Jersey and Roxbury Township told a federal court on Friday that DHS counsel advised them for the first time that DHS had decided to proceed with a detention facility at its Roxbury warehouse, after a reported $31.8 million order to SK2 LLC to convert the site; a May 12, 2026 stipulated order restricts conversion work pending environmental review. New Jersey's motion to enforce the order is set for oral argument on Jan. 8, 2027.
 verification: source-verified
 related:
 - 2026-03-20--nj-roxbury-sue-ice-dhs-detention-warehouse
@@ -486,9 +628,46 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: detention-expansion
+- date: '2026-11-05'
+  date_kind: transaction date
+  heading: ICE awards the Roxbury task order, according to its contracting officer
+  claims:
+  - u27
+  - u28
+  - u29
+  - u30
+  - u39
+  event_date_claim: u27
+  verification: source-verified
+  captured_by: investigation
+  cluster: detention-expansion
+- date: '2026-12-14'
+  date_kind: filing date
+  heading: New Jersey and Roxbury reply and report a guard's statement about Jan. 1
+  claims:
+  - u31
+  - u32
+  - u33
+  - u34
+  - u35
+  - u36
+  event_date_claim: u34
+  verification: source-verified
+  captured_by: investigation
+  cluster: detention-expansion
+- date: '2026-12-21'
+  date_kind: order date
+  heading: Judge Semper sets oral argument on the motion to enforce for Jan. 8
+  claims:
+  - u37
+  - u38
+  event_date_claim: u38
+  verification: source-verified
+  captured_by: investigation
+  cluster: detention-expansion
 ---
 
-In a status report filed Nov. 6 in their suit against ICE, New Jersey and Roxbury Township told the court that counsel for DHS had advised them "for the first time" that DHS had decided to proceed with pursuing a detention facility at its Roxbury warehouse (filed 11/06/26). The plaintiffs said they contacted DHS after public reporting that DHS had entered a $31.8 million contract to convert the site. DHS counsel could not confirm the report but said "money has been obligated for maintenance, design of ICE’s preferred alternative, and the NEPA analysis of that design." A stipulated order the court entered on May 12, 2026 bars converting the site into a detention center; the plaintiffs wrote that a conversion contract would raise "significant concerns" about DHS's compliance with it. They also cited DHS's admission that on two occasions in September, Immigration and Customs Enforcement (ICE) used the parking lot of the Roxbury warehouse to process individuals whom ICE had apprehended.
+In a status report filed Nov. 6 in their suit against ICE, New Jersey and Roxbury Township told the court that counsel for DHS had advised them "for the first time" that DHS had decided to proceed with pursuing a detention facility at its Roxbury warehouse (filed 11/06/26). The plaintiffs said they contacted DHS after public reporting that DHS had entered a $31.8 million contract to convert the site. DHS counsel could not confirm the report but said "money has been obligated for maintenance, design of ICE’s preferred alternative, and the NEPA analysis of that design." A stipulated order the court entered on May 12, 2026 restricts work to convert the site into a detention center while an environmental assessment is pending; the plaintiffs wrote that a conversion contract would raise "significant concerns" about DHS's compliance with it. They also cited DHS's admission that on two occasions in September, Immigration and Customs Enforcement (ICE) used the parking lot of the Roxbury warehouse to process individuals whom ICE had apprehended.
 
 Project Salt Box, which first reported the contract, said the contractor, SK2 LLC, is the Tennessee company that helped DHS buy warehouses for immigrant detention this year, and that it received a $31.8 million order on Thursday to renovate the Roxbury warehouse into a processing and detention center. The original SAM.gov award record, posted Nov. 5, described the work as the renovation of a building in San Antonio. Project Salt Box reported that ICE revised the record on Nov. 14 to say the order is to "develop a design for renovation of the existing ICE-owned permanent structure in Roxbury, NJ to serve as a processing and detention facility."
 
@@ -515,3 +694,17 @@ The docket says the motion is set for 12/21/2026. Plaintiffs' reply is due on or
 On November 20, 2026, Judge Jamel K. Semper endorsed a letter from the State of New Jersey. The endorsement reads So Ordered above the judge's signature block. In the letter, Plaintiffs said they intend to file a motion to enforce the Court's May 12, 2026 Order and that they seek expedited consideration of the forthcoming motion. The letter proposed that the motion be due November 23, the opposition December 2 and the reply December 7, and said Defendants do not consent to the proposed schedule.
 
 Project Salt Box's December report says that on November 20, Judge Jamel Semper agreed to expedite the case deadlines; the order text above is the primary record.
+
+## Update (2026-11-05, transaction date): ICE awards the Roxbury task order, according to its contracting officer
+
+ICE's contracting officer declared that ICE awarded a task order for the Roxbury building on November 5, 2026. She declared that ICE committed $31,777,231 to the first set of tasks. She declared that this money is set aside for the vendor to bill against and has not necessarily been paid. She declared that the contract would total $998,285,252.59 if ICE obligated every optional item. A line for full retrofitting of the building, $206,539,272.43, is optional and has no money obligated against it, according to the declaration.
+
+## Update (2026-12-14, filing date): New Jersey and Roxbury reply and report a guard's statement about Jan. 1
+
+In their reply, New Jersey and Roxbury quoted the May 12 order: Defendants "shall not undertake any activities at the Roxbury Warehouse site for purposes of converting it into a detention center other than those identified in paragraph 4." The plaintiffs argued that obligating the funds is itself a "definite commitment" that the order does not allow. The amended work statement ICE filed still says in its environmental compliance section that the Government may approve interior construction or reconfiguration of administrative and office space "while environmental review is ongoing." A different section of the same amended document says the Government will not grant that approval until the review is complete and a final agency decision is issued.
+
+A Roxbury Water Department supervisor declared that a Department of Homeland Security security guard at the warehouse told him about a planned change. The supervisor wrote that, as the guard explained it, "a new construction company would assume care of the Warehouse and move forward with projects" as of January 1, 2027. The guard said he did not know the specific nature of the projects, according to the declaration. This is one guard's statement as relayed by the supervisor.
+
+## Update (2026-12-21, order date): Judge Semper sets oral argument on the motion to enforce for Jan. 8
+
+Judge Semper ordered in-person oral argument on the motion for Friday, January 8, 2027, at 11:00 a.m. in Newark. The text order is dated 12/21/2026.
