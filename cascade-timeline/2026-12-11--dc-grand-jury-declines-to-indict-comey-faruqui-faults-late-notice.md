@@ -95,12 +95,97 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-22'
+- id: c8
+  type: quote
+  value: notify the court of the outcome.
+  span: the Form AO 191 and arrange to notify the court of the outcome.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297298/gov.uscourts.dcd.297298.29.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c9
+  type: quote
+  value: The prosecutors refused and instructed the grand jury that the supervisors within the Department of Justice had directed a different process.
+  span: The prosecutors refused and instructed the grand jury that the supervisors within the Department of Justice had directed a different process.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297298/gov.uscourts.dcd.297298.29.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c10
+  type: quote
+  value: expressed concern and refused to leave
+  span: The grand jury expressed concern and refused to leave without further
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297298/gov.uscourts.dcd.297298.29.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c11
+  type: quote
+  value: their supervisors did not want the foreperson to follow the process that grand jury had adopted with all other no true bills.
+  span: The prosecutors returned shortly thereafter and again stated that their supervisors did not want the foreperson to follow the process that grand jury had adopted with all other no true bills.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297298/gov.uscourts.dcd.297298.29.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c12
+  type: quote
+  value: had nothing to do with the failures discussed here.
+  span: the D.C. USAO had nothing to do with the failures discussed here.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297298/gov.uscourts.dcd.297298.29.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c13
+  type: figure
+  value: 5:00 p.m.
+  span: the government incorrectly alleges that a Magistrate Judge was not available after 5:00 p.m.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297298/gov.uscourts.dcd.297298.29.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c14
+  type: quote
+  value: this is demonstrably false.
+  span: First, this ignores that the foreperson asked prior to 5:00 p.m. to present the Form AO 191 to the Court. Second, this is demonstrably false.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297298/gov.uscourts.dcd.297298.29.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c15
+  type: quote
+  value: That weighs in favor of contempt.
+  span: But the prosecutors refused. That weighs in favor of contempt.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297298/gov.uscourts.dcd.297298.29.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c16
+  type: quote
+  value: the duty magistrate judge was not available through 5:00 p.m.
+  span: the duty magistrate judge was not available through 5:00 p.m., which would have permitted a far more prompt return on December 11.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297298/gov.uscourts.dcd.297298.27.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 ---
 
 A federal grand jury in Washington declined to indict James Comey on December 11, 2026. The government's filing says the vote was a no true bill, taken around 4:30 p.m.
 
+According to Faruqui's opinion, the foreperson asked the prosecutors to prepare the no-true-bill form and "notify the court of the outcome." He wrote: "The prosecutors refused and instructed the grand jury that the supervisors within the Department of Justice had directed a different process." The grand jury "expressed concern and refused to leave" without further follow-up. The prosecutors returned and again said "their supervisors did not want the foreperson to follow the process that grand jury had adopted with all other no true bills."
+
+Faruqui wrote that the D.C. U.S. Attorney's office "had nothing to do with the failures discussed here." He attributed them to visiting, out-of-district prosecutors.
+
 Magistrate Judge Zia M. Faruqui wrote in a later opinion that the government first acknowledged the vote to the court after the court asked about it. He held that what the government did "was not prompt, forthright, or upholding with its duty of candor to the court."
 
-The government argued that Rule 6 puts the reporting duty "on the grand jury—not the prosecutor." It also blamed the court's 4:00 p.m. cutoff.
+The government argued that Rule 6 puts the reporting duty "on the grand jury—not the prosecutor." It also blamed the court's 4:00 p.m. cutoff, and said "the duty magistrate judge was not available through 5:00 p.m." Faruqui rejected the government's claim about magistrate availability: "this is demonstrably false."
 
-Faruqui imposed no contempt sanction. He wrote that the law had not clearly stated what Rule 6(f) required, and that this "decisively weighs against contempt." He warned that future failures "may be subject to criminal contempt and bar disciplinary proceedings."
+Faruqui wrote that the prosecutors refused after the grand jury warned them: "That weighs in favor of contempt." He nonetheless imposed no contempt sanction. He wrote that the law had not clearly stated what Rule 6(f) required, and that this "decisively weighs against contempt." He warned that future failures "may be subject to criminal contempt and bar disciplinary proceedings."
