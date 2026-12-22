@@ -108,6 +108,33 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-14'
+- id: u1
+  type: date
+  value: 'December 12, 2026'
+  span: 'On Saturday, December 12, 2026, the President signed into law:'
+  url: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u2
+  type: quote
+  value: 'provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027'
+  span: 'provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027; and extends various expiring programs and authorities.'
+  url: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: u3
+  type: quote
+  value: 'provides full-year Fiscal Year 2027 appropriations for the legislative branch, military construction, and veterans affairs'
+  span: 'which provides full-year Fiscal Year 2027 appropriations for the legislative branch, military construction, and veterans affairs;'
+  url: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - iran-war
 - oversight-2027
@@ -134,10 +161,26 @@ sources:
   publisher: Roll Call
   date: '2026-12-11'
   tier: 2
+- title: Congressional Bill H.R. 1520 Signed into Law
+  url: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/
+  publisher: The White House
+  date: '2026-12-12'
+  tier: 1
 related_events:
 - 2026-12-07--senate-republicans-signal-openness-to-limits-on-offensive-iran-operations-as-dec-11-shutdown-deadline-nears
 - 2026-11-24--trump-tells-new-york-post-iran-war-funded-through-end-of-january-as-democrats-prepare-to-restrict-funding
 - 2026-06-24--omb-transmits-87-6-billion-supplemental-request-67-1-billion-for-department-of-war-most-for-operation-epic-fury
+updates:
+- date: '2026-12-12'
+  date_kind: signing date
+  heading: Trump signs the stopgap
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: investigation-research
 ---
 
 The Senate agreed to a motion to concur in the House amendment to the stopgap bill on December 11, 2026. The vote was 82-14. The House amendment to the Senate amendment is dated December 9, 2026 in the GovInfo text.
@@ -149,3 +192,7 @@ Roll Call reported: "Despite Democratic protests, the package contains no fundin
 According to Roll Call, Sen. Tammy Duckworth "asked on the floor for the amendment to be considered by unanimous consent, which was promptly rejected." Roll Call wrote: "Duckworth then voted against the bill." Roll Call quoted Schumer on the floor: "our new majority will move quickly after Jan. 3 and use every tool at our disposal to stop Trump's blunder in Iran."
 
 The run-up to the vote is in [[2026-12-07--senate-republicans-signal-openness-to-limits-on-offensive-iran-operations-as-dec-11-shutdown-deadline-nears]]. The earlier funding remark is in [[2026-11-24--trump-tells-new-york-post-iran-war-funded-through-end-of-january-as-democrats-prepare-to-restrict-funding]].
+
+## Update (2026-12-12, signing date): Trump signs the stopgap
+
+The White House says the President signed the bill into law on December 12, 2026. According to its statement, the act "provides full-year Fiscal Year 2027 appropriations for the legislative branch, military construction, and veterans affairs" and "provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027".
