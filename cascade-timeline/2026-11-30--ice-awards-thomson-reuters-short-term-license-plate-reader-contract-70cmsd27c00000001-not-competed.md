@@ -29,6 +29,21 @@ sources:
     publisher: Biometric Update
     date: '2026-12-01'
     tier: 2
+  - title: SAM.gov notice 30bc78d66e4c43789b1240b2ac9f2c6e, justification for 70CMSD27C00000001 (first version, API)
+    url: https://sam.gov/api/prod/opps/v2/opportunities/30bc78d66e4c43789b1240b2ac9f2c6e
+    publisher: SAM.gov
+    date: '2026-12-17'
+    tier: 1
+  - title: SAM.gov notice c1bc4c27e91740719223c38d0f70503b, updated version (API)
+    url: https://sam.gov/api/prod/opps/v2/opportunities/c1bc4c27e91740719223c38d0f70503b
+    publisher: SAM.gov
+    date: '2026-12-18'
+    tier: 1
+  - title: SAM.gov attachment listing for the notice (API, returned no files)
+    url: https://sam.gov/api/prod/opps/v3/opportunities/c1bc4c27e91740719223c38d0f70503b/resources
+    publisher: SAM.gov
+    date: '2026-12-18'
+    tier: 1
 related_events:
   - 2026-07-14--ice-sole-source-notice-125m-thomson-reuters-special-services-clear-data-withdrawn-then-awarded-one-offer
   - 2026-11-27--ice-places-19-65m-thomson-reuters-order-under-bpa-fully-obligated-office-of-intelligence
@@ -168,6 +183,45 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-08'
+- type: date
+  value: '2026-12-17'
+  span: '"postedDate":"2026-12-17T15:42:19.562Z"'
+  url: https://sam.gov/api/prod/opps/v2/opportunities/30bc78d66e4c43789b1240b2ac9f2c6e
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: License Plate Reader Subscription Services
+  span: '"title":"License Plate Reader Subscription Services"'
+  url: https://sam.gov/api/prod/opps/v2/opportunities/30bc78d66e4c43789b1240b2ac9f2c6e
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: A contract award was already made. This is a NOTIFICATION ONLY to fulfill compliance with RFO FAR 6.301(c) The justification must be made publicly available.
+  span: A contract award was already made. This is a NOTIFICATION ONLY to fulfill compliance with RFO FAR 6.301(c) The justification must be made publicly available.
+  url: https://sam.gov/api/prod/opps/v2/opportunities/30bc78d66e4c43789b1240b2ac9f2c6e
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-22'
+updates:
+- date: '2026-12-17'
+  date_kind: notice posting date
+  heading: ICE posts a justification notice on SAM.gov with no justification attached
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-surveillance
 ---
 
 According to the USAspending record, ICE signed contract 70CMSD27C00000001 with Thomson Reuters Special Services LLC on the record's date_signed date, the date of this entry. That date is the signing date in the record, not a reporting date. Biometric Update reports that the contract was awarded November 30. The record's description reads "THIS CONTRACT PROVIDES ICE WITH A SHORT-TERM CONTRACT FOR LICENSE PLATE READER (LPR) SUBSCRIPTION SERVICES GRANTING ACCESS TO PUBLIC RECORDS TO SUPPORT CRIMINAL INVESTIGATIONS."
@@ -179,3 +233,9 @@ Biometric Update reports an initial period that began December 1, with options t
 The record codes the competition "NOT COMPETED UNDER SAP," that is, under simplified acquisition procedures. It lists 1 offer received.
 
 The record names the Chief Information Officer Business Resource Management office as the funding office. This is a separate vehicle from the agreement with a ceiling of $125,000,000 ([[2026-09-17--ice-signs-125m-thomson-reuters-bpa-70cmsd26a00000008-one-offer-zero-obligated-single-award]]), and from the order under it ([[2026-11-27--ice-places-19-65m-thomson-reuters-order-under-bpa-fully-obligated-office-of-intelligence]]). Background on the Thomson Reuters Special Services procurement is in [[2026-07-14--ice-sole-source-notice-125m-thomson-reuters-special-services-clear-data-withdrawn-then-awarded-one-offer]].
+
+## Update (2026-12-17, notice posting date): ICE posts a justification notice on SAM.gov with no justification attached
+
+ICE later posted a notice on SAM.gov titled "License Plate Reader Subscription Services" under the contract number. The notice reads: "A contract award was already made. This is a NOTIFICATION ONLY to fulfill compliance with RFO FAR 6.301(c) The justification must be made publicly available."
+
+No justification document was attached to either posted version of the notice when it was read for this entry. The notice itself does not state why the contract was not competed or name the source of the plate data.
