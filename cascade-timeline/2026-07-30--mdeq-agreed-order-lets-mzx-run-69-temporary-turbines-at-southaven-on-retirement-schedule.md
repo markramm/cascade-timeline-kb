@@ -163,4 +163,4 @@ The order states that running the listed turbines without separate construction 
 
 The state's PSD permit had authorized 41 permanent turbines. The order says supply chain challenges delayed construction of some of them. It lets SMT-130 temporary units run no later than December 31, 2026. The company said all temporary turbines will be removed by July 2027.
 
-A federal judge later ruled that the turbines must still comply with Clean Air Act standards: [[2026-10-30--naacp-v-xai-brown-denies-motion-dismiss-colossus-gas-plant-turbines-not-mobile-sources-southaven]].
+A federal judge later declined to dismiss the NAACP's Clean Air Act suit over the turbines: [[2026-10-30--naacp-v-xai-brown-denies-motion-dismiss-colossus-gas-plant-turbines-not-mobile-sources-southaven]].
