@@ -107,4 +107,4 @@ The release is unsigned Office of Public Affairs text. It quotes Assistant Attor
 
 The release gives the Department's reasons. It says the earlier suits worked by "wrongly equating statistical disparities with intentional discrimination." It says the proposed decrees would have meant "potentially hundreds of millions of dollars of compliance costs."
 
-This entry records the announcement only. Court action on each suit is separate: the Minneapolis order and the Louisville order are not bound here.
+This entry records the announcement only. Court action on each suit is separate: [[2025-05-27--judge-magnuson-dismisses-doj-minneapolis-police-suit-with-prejudice]] and [[2025-12-31--judge-beaton-dismisses-doj-louisville-police-suit-with-prejudice]].
