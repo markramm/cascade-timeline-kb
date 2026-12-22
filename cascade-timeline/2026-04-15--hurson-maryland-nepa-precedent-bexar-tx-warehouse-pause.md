@@ -87,6 +87,11 @@ coverage:
     date: '2026-03-2026'
     publication: theramm
 corrections:
+- date: '2026-12-22'
+  was: 'Surprise facility: $70M (483% markup from 2023 purchase)'
+  now: 'Markup removed: the $12M paid in 2023 was the price of the land, before the warehouse was built.'
+  why: 'See the sources and correction in 2026-01-23--dhs-purchases-rockefeller-surprise-az-warehouse.'
+  found_by: 'conductor tick 1222m recheck'
 - date: '2026-10-08'
   was: "produced Judge Hurson's most quoted line: *\"How can you say with a straight face that four toilets is the same as with 542?\"*"
   now: "produced this question from Judge Hurson to government lawyers: *\"How can you say with a straight face that four toilets [in the warehouse] is the same as you would have with 542 people?\"* (CBS Baltimore, April 15, 2026)"
@@ -169,7 +174,7 @@ The Hurson ruling sits within four simultaneous WEXMAC-TITUS warehouse challenge
 
 - **Maryland (Williamsport) — origin**: *Maryland v. Mullin* (originally *v. Noem*), 1:26-cv-00733-BAH (D. Md.). April 15, 2026 preliminary injunction (ECF 42); April 17, 2026 memorandum opinion (ECF 43). NEPA failure: three stacked categorical exclusions (C1/D1/E2*) invoked via DHS's REC, found likely arbitrary and capricious — not skipped. See correction above. Facility: 825,620 sq ft, $102.4M, 1,500/542 dual capacity.
 - **Bexar TX (San Antonio) — pause linked to the Maryland case by the San Antonio Current**: Oakmont 410, 640,000 sq ft, $66.1M. Late April 2026 pause (ICE putting projects on hold for environmental review). Commissioner Calvert likened his county resolution to what the Maryland AG sued on (San Antonio Current). City preparing NEPA complaint via national law firm; no federal suit located as of 2026-09-17 (see Research Gaps).
-- **Arizona (Surprise) — filed April 24, 2026**: *Arizona v. Mullin*, No. 2:26-cv-02857 (D. Ariz.). AG Kris Mayes. Complaint alleges (¶140, unadjudicated) "Defendants have invoked no categorical exclusion excusing their failure to [prepare an EIS or EA], nor is there any such applicable categorical exclusion" — a no-document allegation, structurally different from Williamsport's invoked-but-invalid exclusion. Additional fact: facility located across from Rinchem hazardous-chemical storage site — a hazardous-siting argument not available in the Maryland record. Facility: 418,000 sq ft, $70M (483% markup from 2023 purchase), 1,500/550 dual capacity.
+- **Arizona (Surprise) — filed April 24, 2026**: *Arizona v. Mullin*, No. 2:26-cv-02857 (D. Ariz.). AG Kris Mayes. Complaint alleges (¶140, unadjudicated) "Defendants have invoked no categorical exclusion excusing their failure to [prepare an EIS or EA], nor is there any such applicable categorical exclusion" — a no-document allegation, structurally different from Williamsport's invoked-but-invalid exclusion. Additional fact: facility located across from Rinchem hazardous-chemical storage site — a hazardous-siting argument not available in the Maryland record. Facility: 418,000 sq ft, $70M, 1,500/550 dual capacity.
 - **New Jersey (Roxbury) — filed March 20, 2026 (NEPA theory supplemented)**: *State of New Jersey et al. v. ICE et al.*, Civil Action 26-02884, Judge Jamel K. Semper (D.N.J.). Primary theory is state conservation easement, but the Roxbury complaint also documents NEPA failure, citing the same structural deficiencies. Hearing scheduled May 12, 2026. Facility: 470,000 sq ft, $129.3M, 1,500/542 dual capacity.
 
 Per Stateline's April 17, 2026 reporting, DHS Secretary Markwayne Mullin had already begun reviewing Noem-era warehouse purchases and agreed to scale the Surprise, Arizona plan back from 1,500 to 542 detainees and offered the same scale-back at Williamsport — a move that reduced the official capacity number while leaving unresolved whether it changed the physical infrastructure or the operational plan. The Hurson ruling's core question — which number governs the NEPA analysis — remains unresolved on appeal.
