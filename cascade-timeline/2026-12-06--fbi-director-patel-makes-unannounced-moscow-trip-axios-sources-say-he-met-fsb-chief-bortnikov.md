@@ -62,6 +62,16 @@ sources:
   publisher: The Associated Press (via KOB)
   date: '2026-12-09'
   tier: 2
+- title: Kash Patel made an unannounced visit to Russia, sources say, in a rare trip for an FBI director
+  url: https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit
+  publisher: CNN
+  date: '2026-12-09'
+  tier: 2
+- title: '''Another insult'' as Trump team leaves diplomats in the dark on secret trip: report'
+  url: https://www.rawstory.com/state-department-turmoil-new-report/
+  publisher: Raw Story (relaying Politico, Dec. 16; Politico refused the fetch)
+  date: '2026-12-16'
+  tier: 3
 verification: captured
 claims:
 - id: m1
@@ -429,6 +439,26 @@ claims:
   id: u16
   outcome: verified
   checked: '2026-12-10'
+- id: u17
+  type: attribution
+  value: 'the assistant director of the FBI’s cyber division traveled with Patel'
+  qualifier: 'A source familiar with the matter said'
+  span: 'A source familiar with the matter said the assistant director of the FBI’s cyber division traveled with Patel.'
+  url: https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: u18
+  type: attribution
+  value: "didn't learn until afterward"
+  qualifier: Politico reported
+  span: "Senior staff at the U.S. Embassy in Riga, Latvia, didn't learn until afterward that a Justice Department plane had stopped in the country, apparently as part of Patel's secret trip to Russia, Politico reported citing documents and a person familiar with the controversial visit."
+  url: https://www.rawstory.com/state-department-turmoil-new-report/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 verification_note: Axios broke the story but blocks scripts; its account is bound through Meduza (which attributes each fact to Axios's sources) and CBS (separate sourcing and flight data). The Bortnikov meeting rests on two unnamed sources; no U.S. or Russian official has confirmed it. The trip's purpose is undisclosed; Attorney General Blanche's description is his. Russian-media speculation about the trip's purpose (surfaced by Olga Lautman, Dec. 9) is not recorded here.
 previous_ids:
 - 2026-12-09--fbi-director-patel-made-unannounced-trip-to-russia-blanche-confirms-official-talks
@@ -474,6 +504,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: guardrails
+- date: '2026-12-09'
+  date_kind: publication date of CNN's report
+  heading: A source tells CNN the assistant director of the FBI's cyber division traveled with Patel
+  claims:
+  - u17
+  verification: captured
+  captured_by: investigation-research
+  cluster: enforcement-funnel
+- date: '2026-12-16'
+  date_kind: publication date of Politico's report, as relayed by Raw Story
+  heading: Politico reports senior U.S. Embassy staff in Riga learned of the plane's stop only afterward
+  claims:
+  - u18
+  verification: captured
+  captured_by: investigation-research
+  cluster: enforcement-funnel
 ---
 
 FBI Director Kash Patel flew to Moscow on December 6 and met with Russian officials, four sources told Axios, as Meduza reported. Two of those sources said that while in Moscow, Patel met with Alexander Bortnikov, director of Russia’s Federal Security Service, known as the FSB. According to Axios’ sources, Patel flew back on Tuesday, December 8; one source said the United States had asked Ukraine not to strike Moscow during the visit. The purpose of the trip is unknown.
@@ -497,3 +543,11 @@ Kyiv Post, citing Reuters, reports that on Tuesday the Justice Department plane 
 ## Update (2026-12-09, statement date): Attorney General Blanche confirms Patel's Russia visit; FBI statement does not name Russia
 
 Attorney General Todd Blanche, asked about the trip at an unrelated news conference on Wednesday, said it was about “coordination and work and discussions” with Russian officials, the Associated Press reported. “This has to do with cybersecurity, it has to do with anti-terrorism and other issues where we don’t necessarily agree,” Blanche said. The FBI did not confirm that Patel had been in Russia. Its statement said: “Director Patel just returned from a series of counterpart engagements to advance the mission of U.S. national security and defending the homeland.”
+
+## Update (2026-12-09, publication date of CNN's report): A source tells CNN the assistant director of the FBI's cyber division traveled with Patel
+
+A source familiar with the matter told CNN that the assistant director of the FBI's cyber division traveled with Patel. The FBI has not said who was on the trip.
+
+## Update (2026-12-16, publication date of Politico's report, as relayed by Raw Story): Politico reports senior U.S. Embassy staff in Riga learned of the plane's stop only afterward
+
+Senior staff at the U.S. Embassy in Riga, Latvia, did not learn until afterward that a Justice Department plane had stopped in the country, apparently as part of Patel's trip to Russia, Politico reported, as relayed by Raw Story. Politico cited documents and a person familiar with the visit.
