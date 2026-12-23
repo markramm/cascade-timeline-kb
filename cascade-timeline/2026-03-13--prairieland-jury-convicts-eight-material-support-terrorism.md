@@ -19,6 +19,11 @@ actors:
 - Ines Soto
 - Daniel Rolando Sanchez-Estrada
 sources:
+- url: 'https://www.lawfaremedia.org/article/antifa--on-trial--the-prairieland-nine'
+  title: 'Antifa on Trial: The Prairieland Nine'
+  outlet: 'Lawfare'
+  date: '2026-12-23'
+  tier: 2
 - url: 'https://www.keranews.org/criminal-justice/2026-03-13/prairieland-detention-center-ice-antifa-shooting-terrorism-trial-verdict-texas'
   title: "Prairieland shooter convicted of attempted murder, others on lesser charges in 'antifa' trial"
   date: '2026-03-13'
@@ -67,6 +72,22 @@ tags:
 capture_lanes:
 - domestic-terrorism-framework
 - detention-infrastructure
+corrections:
+- date: '2026-12-23'
+  was: 'the jury rejected the government''s theory that everyone present aided and abetted the shooting'
+  now: 'the jury acquitted the others charged with attempted murder; a jury gives no reasons'
+  why: 'A verdict does not show which theory a jury rejected'
+  found_by: 'agent:claude-sonnet-5-6-parallel-tick1223q-c'
+- date: '2026-12-23'
+  was: 'a quotation from Tom Brzozowski beginning "Prosecutors didn''t have to prove"'
+  now: 'reported speech attributed to Texas Standard'
+  why: 'The words are Texas Standard''s paraphrase, not a direct quotation'
+  found_by: 'agent:claude-sonnet-5-6-parallel-tick1223q-c'
+- date: '2026-12-23'
+  was: '16 people were convicted of terrorism-related charges; presence at a protest is sufficient'
+  now: '15 people stand convicted of material support; Sanchez-Estrada was convicted of concealment only'
+  why: 'The total counted a concealment-only defendant, and the eight were also convicted of riot and explosives counts'
+  found_by: 'agent:claude-sonnet-5-6-parallel-tick1223q-c'
 ---
 
 A federal jury in Fort Worth delivered a mixed verdict in the Prairieland trial after a 12-day trial with 45-plus witnesses and 210-plus exhibits, convicting eight of nine defendants on terrorism charges while acquitting all but the actual shooter on attempted murder -- a result that simultaneously validated the government's unprecedented material support theory and rejected its claim that everyone present aided the shooting.
@@ -75,18 +96,18 @@ A federal jury in Fort Worth delivered a mixed verdict in the Prairieland trial 
 
 - **Benjamin Song**: Guilty of attempted murder (1 count), discharging a firearm during a crime of violence (3 counts), rioting, providing material support to terrorists, conspiracy to use/carry an explosive, and use/carry of an explosive. Faces 20 years to life.
 
-- **Autumn Hill, Zachary Evetts, Savanna Batten, Meagan Morris, Maricela Rueda, Elizabeth Soto, Ines Soto**: Guilty of rioting, providing material support to terrorists, conspiracy to use/carry an explosive, and use/carry of an explosive (the "explosives" being consumer fireworks). Acquitted on all attempted murder and firearm discharge counts. Face 10 to 60 years each.
+- **Autumn Hill, Zachary Evetts, Savanna Batten, Meagan Morris, Maricela Rueda, Elizabeth Soto, Ines Soto**: Guilty of rioting, providing material support to terrorists, conspiracy to use/carry an explosive, and use/carry of an explosive (the "explosives" being consumer fireworks). Those charged with attempted murder or firearm discharge were acquitted of those counts. Face 10 to 60 years each.
 
 - **Daniel Rolando Sanchez-Estrada**: Guilty of corruptly concealing a document and conspiracy to conceal documents. Sanchez-Estrada was not present at the July 4 demonstration. His conviction rested on moving boxes of anarchist pamphlets after his wife Maricela Rueda's arrest. Faces up to 40 years.
 
-The acquittals on attempted murder were significant: the jury rejected the government's theory that everyone present aided and abetted Song's shooting of the officer, recognizing that most participants did not know a shooting would occur. But the material support convictions established a devastating precedent -- that attending a protest where someone else commits violence, while wearing dark clothing and setting off fireworks, constitutes terrorism.
+Song was the only defendant convicted of attempted murder; the jury acquitted the others who were charged with it. A jury gives no reasons for its verdicts. The eight were also convicted of riot and two explosives counts over the fireworks. On material support, prosecutors argued that dressing in "black bloc" provided anonymity.
 
-The material support statute (18 U.S.C. 2339A) required no proof of terroristic intent. As former DOJ counsel Tom Brzozowski explained: "Prosecutors didn't have to prove the Prairieland defendants had terroristic intent or that antifa even existed" to secure convictions. The antifa framing was political messaging, not legal necessity. Brzozowski called it "a pretty obvious, blatant effort by the government to affix the term 'antifa' to this sort of activity."
+The material support statute (18 U.S.C. 2339A) required no proof of terroristic intent. According to Texas Standard, former DOJ counsel Tom Brzozowski said prosecutors did not have to prove that the defendants had terroristic intent, or that antifa existed, to make their case. The antifa framing was political messaging, not legal necessity. Brzozowski called it "a pretty obvious, blatant effort by the government to affix the term 'antifa' to this sort of activity."
 
 **What defendants actually did versus what they were convicted of:**
 
-- Elizabeth and Ines Soto, a married couple, operated a small printing press and ran the Emma Goldman Book Club, a local anarchist reading group. They made and distributed zines. They were convicted of terrorism.
-- Savanna Batten helped create and distribute anarchist zines. Convicted of terrorism.
+- Elizabeth and Ines Soto, a married couple, operated a small printing press and ran the Emma Goldman Book Club, a local anarchist reading group. They made and distributed zines. They were convicted of providing material support to terrorists, riot and explosives counts.
+- Savanna Batten helped create and distribute anarchist zines. Convicted on the same counts.
 - Seth Sikes found the event on Discord, drove alone, knew no one, expected fireworks -- but Sikes was not a trial defendant. He pleaded guilty to material support on 2025-11-19, four months before this verdict ([[2025-11-19--seven-prairieland-defendants-plead-guilty-material-support]]); his conviction came via that plea, not this jury. He testified at trial as a cooperating witness.
 - Sanchez-Estrada moved pamphlets. Was not present at the protest. Convicted of concealing documents, facing 40 years.
 - Cooperating witnesses testified they expected a "noise demonstration." The jury convicted them anyway.
@@ -97,4 +118,4 @@ HSI Dallas Special Agent in Charge Travis Pickard called it "the nation's initia
 
 Former U.S. Attorney Leigha Simonton warned that the prosecution risked criminalizing conduct that "might be protected" under the First Amendment, driven by a desire to be seen as "trying to protect law enforcement."
 
-The Prairieland verdict established the legal architecture for prosecuting political protest as terrorism under the domestic terrorism framework articulated by NSPM-7. While the incident predated the September 2025 memorandum, the prosecution was shaped by its logic: that ideological beliefs (anarchism, anti-capitalism, opposition to immigration detention) could be reframed as indicators of terrorist intent, and that presence at a protest where violence occurs -- even unexpected violence by one person -- is sufficient for terrorism charges against all participants. Combined with the seven guilty pleas, 16 people were convicted of terrorism-related charges for what cooperating witnesses described as a noise demonstration gone wrong.
+The Prairieland verdict established the legal architecture for prosecuting political protest as terrorism under the domestic terrorism framework articulated by NSPM-7. While the incident predated the September 2025 memorandum, the prosecution was shaped by its logic: that ideological beliefs (anarchism, anti-capitalism, opposition to immigration detention) could be reframed as indicators of terrorist intent. Combined with the seven guilty pleas, 15 people stand convicted of providing material support to terrorists. Sanchez-Estrada's convictions are for concealing documents.

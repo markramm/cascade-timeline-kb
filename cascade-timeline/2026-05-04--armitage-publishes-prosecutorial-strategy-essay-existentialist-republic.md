@@ -21,6 +21,11 @@ actors:
 - Christopher Armitage
 - The Existentialist Republic
 sources:
+- url: 'https://themobmuseum.org/blog/the-commission-trial-lifted-the-lid-on-the-new-york-mafia/'
+  title: 'The Commission Trial lifted the lid on the New York Mafia'
+  outlet: 'The Mob Museum'
+  date: '2026-12-23'
+  tier: 2
 - title: This is way bigger than RICO. Is There a Legal Strategy That Could Put the Entire Trump-GOP Criminal Enterprise in Jail Without Waiting for an Election?
   url: https://cmarmitage.substack.com/p/is-there-a-legal-strategy-that-could
   publisher: The Existentialist Republic (Substack)
@@ -33,6 +38,16 @@ sources:
   date: '2026-03-25'
   tier: 2
 claims:
+- id: c40
+  type: date
+  value: February 1985
+  qualifier: original indictments
+  span: The original 15-count indictments were revealed in February 1985.
+  url: https://themobmuseum.org/blog/the-commission-trial-lifted-the-lid-on-the-new-york-mafia/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c3
   type: quote
   value: A federal officer doesn't get a federal force field that turns off state criminal codes when he crosses the state line.
@@ -336,7 +351,7 @@ Christopher Armitage published the essay *This is way bigger than RICO* on his S
 
 ## The essay's argument
 
-The essay holds that a federal officer is subject to a state's criminal law for conduct in that state. In its words: "A federal officer doesn't get a federal force field that turns off state criminal codes when he crosses the state line." It says that "State prosecution is structurally pardon-proof." It proposes the method of the 1985 Commission case, charging soldiers and working up the chain, and asks governors, attorneys general, district attorneys and legislators to begin state investigations.
+The essay holds that a federal officer is subject to a state's criminal law for conduct in that state. In its words: "A federal officer doesn't get a federal force field that turns off state criminal codes when he crosses the state line." It says that "State prosecution is structurally pardon-proof." It proposes the method of the 1985 Commission case, which it describes as charging soldiers and working up the chain (the Mob Museum reports that the original indictments of February 1985 named family bosses), and asks governors, attorneys general, district attorneys and legislators to begin state investigations.
 
 ## Three cases as the essay cites them
 

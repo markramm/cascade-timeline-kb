@@ -29,6 +29,16 @@ actors:
   - CBP Border Patrol San Diego Sector
   - Critical Incident Investigative Team (CIIT)
 sources:
+  - url: 'https://www.finance.senate.gov/imo/media/doc/responses_to_questions_for_the_record_to_rodney_scott.pdf'
+    title: 'Responses to Questions for the Record to Rodney Scott'
+    outlet: 'U.S. Senate Committee on Finance'
+    date: '2025-04-30'
+    tier: 1
+  - url: 'https://www.latimes.com/politics/story/2025-04-30/trump-pick-to-lead-cbp-accused-of-cover-up-over-death-of-man-at-california-border'
+    title: 'Trump''s pick to lead CBP accused of cover-up over death of man at California border'
+    outlet: 'Los Angeles Times'
+    date: '2025-04-30'
+    tier: 2
   - title: "Border Patrol Beat an Immigrant to Death and Then Covered It Up"
     url: https://theintercept.com/2021/02/04/border-patrol-killing-impunity-iachr/
     publisher: The Intercept
@@ -81,6 +91,12 @@ coverage:
 approved_names:
   - Anastasio Hernández Rojas
   - Hernández Rojas
+corrections:
+- date: '2026-12-23'
+  was: 'Rodney Scott supervised the CIIT that managed the scene and signed the improper subpoena; the supervisor of the canonical cover-up unit now runs the institution that replaced it'
+  now: 'Scott signed the subpoena, which he confirms; that he supervised a cover-up is James Wong''s allegation, given with Scott''s written answers'
+  why: 'An allegation about a named living official was stated as fact and his answer was missing'
+  found_by: 'agent:claude-sonnet-5-6-parallel-tick1223q-c'
 ---
 
 ## Opening
@@ -119,7 +135,7 @@ The Anastasio Hernandez Rojas case is the **canonical worked example of the CIT 
 
 1. **Depth of documented record**: Fifteen years of legal proceedings, civil litigation, IACHR proceedings, congressional hearings, and investigative reporting have produced a documented comparison between what CIT/CIIT found and what external investigators, sworn affidavits, bystander video, and the Medical Examiner found. The discrepancy is documented at primary-source level.
 
-2. **Named chain-of-command accountability**: Rodney Scott — who supervised the CIIT that managed the scene and signed the improper subpoena in 2010 — is now (2025-2026) CBP Commissioner under Trump-2, overseeing the OPR that inherited CIT functions. The personnel rotation is documented: the supervisor of the canonical cover-up unit now runs the institution that replaced it. This is not a historical accountability failure; it is an ongoing structural one.
+2. **Named chain of command, with the dispute**: Rodney Scott was acting deputy chief patrol agent of the San Diego sector in 2010. He confirms that he signed the administrative subpoena for Hernandez Rojas's medical records. In written answers to senators he said he relied on agency counsel to ensure its legality, reviewed some but not all of the CIIT's reports, and did not instruct anyone to withhold materials. James Wong, a former deputy assistant commissioner of CBP internal affairs, wrote to Senator Wyden that this "was not an investigation, it was a cover-up — one Mr. Scott supervised." The Senate confirmed Scott as CBP Commissioner in 2025.
 
 3. **International tribunal ruling**: The IACHR's April 28, 2025 merits decision is the first extrajudicial killing case involving U.S. law enforcement decided against the United States by an international human rights body. It ordered a reopened criminal investigation. The U.S. has not complied.
 
