@@ -37,6 +37,11 @@ sources:
   publisher: AP News
   date: '2026-12-18'
   tier: 1
+coverage:
+- url: https://www.yahoo.com/news/us/articles/judge-strikes-down-trump-policy-184312097.html
+  title: Judge strikes down Trump policy to hold ICE detainees in Guantanamo (CNN via Yahoo)
+- url: https://immigration-analytics.com/2026/12/18/guantanamo-ice-detention-policy-set-aside-by-d-c-federal-judge/
+  title: Guantanamo ICE Detention Policy Set Aside by D.C. Federal Judge (Immigration Analytics)
 claims:
 - id: c1
   type: date
