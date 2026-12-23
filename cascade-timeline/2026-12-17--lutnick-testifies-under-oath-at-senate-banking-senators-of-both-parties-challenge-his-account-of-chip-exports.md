@@ -20,7 +20,7 @@ claims:
   source_kind: primary
   event_date: true
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c2
   type: quote
   value: Oversight of U.S. Export Controls
@@ -29,7 +29,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c3
   type: quote
   value: You're under oath, since assuming public office, have you ever discussed Cantor Fitzgerald business regarding USA Rare Earth or any other matters with your sons?
@@ -39,7 +39,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c4
   type: quote
   value: No, and just so you know, no money has gone from the Commerce Department or the U.S. government to USA Rare Earth.
@@ -49,7 +49,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c5
   type: quote
   value: Documents, emails and texts — they all have good memories.
@@ -59,7 +59,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c6
   type: quote
   value: This is your opportunity to tell us your side of the story
@@ -69,7 +69,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c7
   type: attribution
   value: Lutnick insisted again that it's "technically true."
@@ -78,7 +78,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c8
   type: quote
   value: You know that's not true, I know that's not true, President Trump knows that it's not true
@@ -88,7 +88,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c9
   type: quote
   value: you're really hurting the president of the United States
@@ -98,7 +98,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c10
   type: quote
   value: There is a stark difference in a private no-sell list and a public Entity List
@@ -108,7 +108,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c11
   type: figure
   value: $2 billion
@@ -117,7 +117,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c12
   type: quote
   value: It was just State, the rest approved it
@@ -127,7 +127,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c13
   type: quote
   value: So the answer is the president, the president, the president approved it over the objections
@@ -137,7 +137,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c14
   type: quote
   value: disagreed on the H200 license, which the president was positive for
@@ -147,7 +147,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c15
   type: quote
   value: Are you responsible for anything that that team does, or do you just sit at the kiddie table?
@@ -157,7 +157,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c16
   type: attribution
   value: Warren said federal law says the Commerce Department is responsible.
@@ -166,7 +166,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c17
   type: quote
   value: I am an implementer
@@ -176,7 +176,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c18
   type: quote
   value: I do not believe you at all, sir
@@ -186,7 +186,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c19
   type: attribution
   value: Warner questioned Lutnick over whether he took BIS agents off of their job to add to his personal security detail
@@ -195,7 +195,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c20
   type: attribution
   value: Lutnick said he did not
@@ -204,7 +204,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c21
   type: attribution
   value: equating Nvidia's move to add the company to its internal "no-sell" list with the government's blacklist
@@ -213,7 +213,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c22
   type: quote
   value: Senators of both parties undercut that assertion
@@ -223,7 +223,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - id: c23
   type: attribution
   value: denied reporting by CBS News that he was responsible for stalling investigations into chip smuggling
@@ -232,7 +232,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-17'
+  checked: '2026-12-23'
 - type: date
   value: December 17, 2026
   span: 'December 17, 2026
@@ -243,7 +243,7 @@ claims:
   source_kind: primary
   id: u1
   outcome: verified
-  checked: '2026-12-18'
+  checked: '2026-12-23'
 - type: quote
   value: I call on you to resign
   span: "This is a disaster, an absolute failure, and I absolutely come out of this with zero confidence in your actions and I call on you to resign,”\n said Senator Kim."
@@ -252,7 +252,7 @@ claims:
   source_kind: primary
   id: u2
   outcome: verified
-  checked: '2026-12-18'
+  checked: '2026-12-23'
 - type: attribution
   value: Ranking Member of the Senate Banking Committee's Subcommittee on National Security and International Trade and Finance
   span: Senator Andy Kim (D-N.J.), Ranking Member of the Senate Banking Committee’s Subcommittee on National Security and International Trade and Finance, demanded U.S. Commerce Secretary Howard Lutnick resign
@@ -261,34 +261,79 @@ claims:
   source_kind: primary
   id: u3
   outcome: verified
-  checked: '2026-12-18'
+  checked: '2026-12-23'
 - id: u4
   type: quote
-  value: 'was wrong'
-  span: 'Under oath, Lutnick said Treasury Secretary Scott Bessent “was wrong” to blame Commerce for the delay in blacklisting Megaspeed, and that documents will prove Commerce was not the hold-up.'
+  value: was wrong
+  span: Under oath, Lutnick said Treasury Secretary Scott Bessent “was wrong” to blame Commerce for the delay in blacklisting Megaspeed, and that documents will prove Commerce was not the hold-up.
   url: https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-22'
+  checked: '2026-12-23'
 - id: u5
   type: quote
-  value: 'the trade team of Secretary Bessent and Ambassador Greer'
-  span: 'He put the decision on “the trade team of Secretary Bessent and Ambassador Greer,” pulling U.S. Trade Representative Jamieson Greer into the fight.'
+  value: the trade team of Secretary Bessent and Ambassador Greer
+  span: He put the decision on “the trade team of Secretary Bessent and Ambassador Greer,” pulling U.S. Trade Representative Jamieson Greer into the fight.
   url: https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-22'
+  checked: '2026-12-23'
 - id: u6
   type: attribution
-  value: 'a letter asking Bessent and Greer to come before the committee'
-  span: 'He said he’ll co-write a letter asking Bessent and Greer to come before the committee.'
+  value: a letter asking Bessent and Greer to come before the committee
+  span: He said he’ll co-write a letter asking Bessent and Greer to come before the committee.
   url: https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-22'
+  checked: '2026-12-23'
+- id: c24
+  type: quote
+  value: Restricting Foreign Country of Concern Access to U.S. Data Centers
+  span: 0694-AK63 Restricting Foreign Country of Concern Access to U.S. Data Centers Interim Final Rule No 2026-12-16
+  url: https://www.reginfo.gov/public/do/XMLViewFileAction?f=EO_RULES_UNDER_REVIEW.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c25
+  type: figure
+  value: 0694-AK63
+  span: 0694-AK63 Restricting Foreign Country of Concern Access to U.S. Data Centers Interim Final Rule No 2026-12-16
+  url: https://www.reginfo.gov/public/do/XMLViewFileAction?f=EO_RULES_UNDER_REVIEW.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c26
+  type: date
+  value: December 16
+  span: it reached the White House review desk on December 16 under the identifier RIN 0694-AK63
+  url: https://theinference.org/article/us-moves-to-bar-chinese-companies-from-renting-nvidia-compute-inside-american-data-centers
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c27
+  type: quote
+  value: should be coming out over the next couple of weeks
+  span: He told senators that a new Commerce rule is now in the works that aims to close the domestic loophole, and "should be coming out over the next couple of weeks."
+  url: https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c28
+  type: attribution
+  value: pending "regulatory review," according to White House records
+  span: The proposed rule was submitted the day before the hearing, titled "Restricting Foreign Country of Concern Access to U.S. Data Centers," and is currently pending "regulatory review," according to White House records.
+  url: https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 tags:
 - ai-industry
 - export-controls
@@ -332,6 +377,19 @@ sources:
   publisher: Fortune
   date: '2026-12-17'
   tier: 2
+- title: Regulatory actions currently under review (XML list)
+  url: https://www.reginfo.gov/public/do/XMLViewFileAction?f=EO_RULES_UNDER_REVIEW.xml
+  publisher: Office of Information and Regulatory Affairs (reginfo.gov)
+  tier: 1
+- title: White House reviews rule to block Chinese firms from renting US data centers
+  url: https://theinference.org/article/us-moves-to-bar-chinese-companies-from-renting-nvidia-compute-inside-american-data-centers
+  publisher: The Inference
+  tier: 3
+- title: While lawmakers focus on Nvidia chip smuggling, loophole lets Chinese firms access AI chips on U.S. soil
+  url: https://www.cbsnews.com/news/ai-chips-us-data-center-loophole-china/
+  publisher: CBS News
+  date: '2026-12-21'
+  tier: 2
 updates:
 - date: '2026-12-17'
   date_kind: hearing date
@@ -373,3 +431,7 @@ Sen. Andy Kim (D-N.J.), Ranking Member of the Banking Committee's Subcommittee o
 ## Update (2026-12-17, hearing date): Lutnick disputes Bessent's account; Scott says he will ask Bessent and Greer to testify
 
 Fortune reported that Lutnick, under oath, said Treasury Secretary Scott Bessent "was wrong" to blame Commerce for the delay in blacklisting Megaspeed, and that documents will prove Commerce was not the hold-up. It reported that he put the decision on "the trade team of Secretary Bessent and Ambassador Greer" (U.S. Trade Representative Jamieson Greer). Fortune also reported that Chairman Tim Scott said he will co-write a letter asking Bessent and Greer to come before the committee.
+
+## Update (2026-12-16, date received for White House review): a Commerce rule on foreign access to U.S. data centers
+
+The Office of Information and Regulatory Affairs lists a rule titled "Restricting Foreign Country of Concern Access to U.S. Data Centers" (RIN 0694-AK63) at the interim final rule stage, received on December 16. CBS News reported that White House records showed it pending "regulatory review"; CBS called it a proposed rule. CBS also reported that Lutnick told senators at the hearing that a new rule "should be coming out over the next couple of weeks". The rule's text is not public.
