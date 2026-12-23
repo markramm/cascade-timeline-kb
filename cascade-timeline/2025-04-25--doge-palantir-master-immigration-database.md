@@ -55,8 +55,6 @@ The DOGE-Palantir collaboration connects several previously separate data stream
 - **DHS/CBP border crossing data**
 - **USCIS application records** (via new VOWS contract)
 
-This creates precisely the kind of comprehensive cross-agency surveillance database that Congress banned when it defunded Total Information Awareness in 2003 — now reconstructed through private contractor Palantir, funded by DOGE, and deployed for immigration enforcement.
-
 ## Legal Challenges
 
 Eight members of Congress (including Sen. Ron Wyden, Rep. Alexandria Ocasio-Cortez) warned this creates a "surveillance nightmare" and potential "mega-database for targeting political enemies." The GAO is investigating DOGE's management of sensitive data. At least 15 federal lawsuits challenge DOGE's access to sensitive IRS and agency data. Career IRS employees raised concerns about access by personnel without legitimate need.
