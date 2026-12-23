@@ -130,6 +130,24 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-10-26'
+- id: c14
+  type: date
+  value: December 21, 2026
+  span: 'Dated: December 21, 2026 Respectfully submitted:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.162696/gov.uscourts.utd.162696.71.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c15
+  type: posture
+  value: appeals to the United States Court of Appeals for the Tenth Circuit
+  span: Plaintiff UNITED STATES OF AMERICA, by and through the Attorney General, appeals to the United States Court of Appeals for the Tenth Circuit
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.162696/gov.uscourts.utd.162696.71.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 event_date_claim: c1
 captured_by: capture-watch
 cluster: voter-roll-suits
@@ -161,6 +179,11 @@ sources:
   publisher: FOX 13 News Utah
   date: '2026-10-24'
   tier: 2
+- title: "Notice of Appeal, United States v. Henderson, No. 2:26-cv-00166 (D. Utah Dec. 21, 2026), ECF No. 71"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.162696/gov.uscourts.utd.162696.71.0.pdf
+  publisher: U.S. District Court for the District of Utah (via RECAP)
+  date: '2026-12-21'
+  tier: 1
 related_events:
 - 2026-09-30--georgia-judge-calvert-dismisses-doj-voter-data-suit-26th-loss
 - 2026-06-24--sixth-circuit-doj-first-appellate-loss-voter-rolls-michigan
@@ -171,3 +194,7 @@ coverage: []
 U.S. District Judge David Barlow of the District of Utah dismissed the Justice Department's suit for Utah's full statewide voter registration list on October 23, 2026, in [United States v. Henderson](https://storage.courtlistener.com/recap/gov.uscourts.utd.162696/gov.uscourts.utd.162696.68.0.pdf). The order reads: "the Attorney General’s Motion to Compel is DENIED," and the complaint, filed Feb. 26, 2026, is "DISMISSED with prejudice." Barlow, a Trump nominee, held that Utah's database is "not a record or paper" that comes into the lieutenant governor's possession, so Title III of the Civil Rights Act of 1960 does not reach it, and wrote that if purpose were the test, "it is clear enough that Title III was intended to address voter suppression." Because of that holding the court "does not reach Defendants’ other arguments for dismissal," among them Utah's privacy laws and the Privacy Act. The NAACP and League of Women Voters of Utah had intervened on Lt. Gov. Deidre Henderson's side. The department told a Salt Lake City TV station: "We intend to appeal."
 
 The Salt Lake Tribune counts Utah as the 27th of these suits to be dismissed by a district court; the department has sued 30 states, plus Washington, D.C. Utah was one of the cases still pending when Georgia became the 26th ([[2026-09-30--georgia-judge-calvert-dismisses-doj-voter-data-suit-26th-loss]]). "The one appellate court to reach a decision so far upheld" the district court, which is the Sixth Circuit's Michigan ruling ([[2026-06-24--sixth-circuit-doj-first-appellate-loss-voter-rolls-michigan]]); an appeal from Utah would go to the Tenth Circuit.
+
+## Update (2026-12-21, filing): DOJ appeals to the Tenth Circuit
+
+The Justice Department filed a [notice of appeal](https://storage.courtlistener.com/recap/gov.uscourts.utd.162696/gov.uscourts.utd.162696.71.0.pdf) dated December 21, 2026. It appeals to the United States Court of Appeals for the Tenth Circuit from Barlow's October 23 decision and final judgment.
