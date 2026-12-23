@@ -148,6 +148,11 @@ claims:
   id: u9
   outcome: verified
   checked: '2026-12-18'
+coverage:
+- title: "Eyes On Ice: Hell on Earth With a Side of Forever Chemicals (ledger capture of the mid-December opening)"
+  url: https://www.eyesonice.net/p/hell-on-earth-with-a-side-of-forever
+  publisher: Eyes On Ice
+  date: '2026-12-18'
 tags:
 - family-detention
 - alexandria-louisiana
