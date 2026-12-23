@@ -77,7 +77,7 @@ claims:
   checked: '2026-11-16'
 - type: date
   value: Wednesday, November 18, 2026
-  span: Wednesday, November 18, 2026
+  span: 'Wednesday, November 18, 2026 An ICE officer accused of running over a man was disciplined twice at a former prison job, records show.'
   url: https://abc13.com/post/ice-officer-accused-running-man-was-disciplined-former-prison-job-records-show/20049785/
   read: fetched
   source_kind: secondary
