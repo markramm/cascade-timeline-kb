@@ -212,7 +212,7 @@ The report says JPMorgan and Capital One expressly considered political or relig
 
 The findings are examples. No total of customers debanked and no rate appear in it, and no examples for Citibank or U.S. Bank.
 
-Pirro, at her press conference, said: "Now, did this behavior violate federal law? No." Her office sent the report to the House Financial Services Committee.
+U.S. Attorney Jeanine Pirro said at her press conference: "Now, did this behavior violate federal law? No." Her office sent the report to the House Financial Services Committee.
 
 JPMorgan said the report discusses a limited number of historical interactions. Capital One declined to comment. Wells Fargo declined to comment.
 

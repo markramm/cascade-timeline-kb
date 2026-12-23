@@ -128,4 +128,4 @@ On December 7, 2026, the Marshalltown, Iowa City Council voted 4-3 to approve a 
 
 The council also took up a new temporary moratorium on data center approvals for 120 days, terminating upon passage of permanent regulations. The current moratorium expires January 22, 2027. A meeting summary reports that the council approved 4–3 the new moratorium.
 
-Ordinance 15139, the second temporary moratorium, was listed for a First Reading on DECEMBER 21, 2026. This is the city's action, separate from the Marshall County supervisors' moratorium ([[2026-09-23--marshall-county-ia-six-month-data-center-moratorium-unanimous-vote]]).
+Ordinance 15139, the second temporary moratorium, was listed for a first reading on December 21, 2026. This is the city's action, separate from the Marshall County supervisors' moratorium ([[2026-09-23--marshall-county-ia-six-month-data-center-moratorium-unanimous-vote]]).
