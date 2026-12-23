@@ -51,6 +51,11 @@ sources:
   outlet: Springfield News-Sun
   date: '2026-06-25'
   tier: 2
+- title: "Temporary Protected Status Designated Country: Syria (archived page)"
+  url: https://www.uscis.gov/archive/temporary-protected-status-designated-country-syria
+  outlet: USCIS
+  date: '2026-07-31'
+  tier: 1
 verification: source-verified
 claims:
 - id: c1
@@ -258,11 +263,11 @@ claims:
   value: Sotomayor and Jackson
   qualifier: Kagan
   span: Kagan, J., filed a dissenting opinion, in which Sotomayor and Jackson, JJ., joined
-  url: https://www.supremecourt.gov/opinions/25pdf/609us1r60_7mip.pdf
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-1083.html
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-19'
+  checked: '2026-12-23'
 - id: c21
   type: posture
   value: judicial review of non-constitutional claims
@@ -323,6 +328,16 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-10-19'
+- id: c28
+  type: date
+  value: July 27, 2026
+  qualifier: terminated, effective
+  span: The Syria TPS designation is terminated, effective July 27, 2026.
+  url: https://www.uscis.gov/archive/temporary-protected-status-designated-country-syria
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 event_date_claim: c5
 coverage_notes:
   - drafts/drafts/springfield-the-protection-is-gone-2026-06-26 (The RAMM, "After the Arrest" series)
@@ -343,4 +358,4 @@ The reasoning reaches beyond Haiti and Syria. The opinion says the Secretary has
 
 **Context / pattern.** This is the resolution of the Haiti/Syria TPS case the administration brought to the Court in March ([[2026-03-11--trump-asks-supreme-court-end-haiti-tps-350000]], cert granted [[2026-03-16--scotus-grants-cert-haiti-syria-tps]]), and it extends the path the Court ran on Venezuelan TPS in 2025 ([[2025-05-19--scotus-stays-noem-v-ntpsa-venezuelan-tps-termination]], [[2025-10-03--scotus-stays-ntpsa-venezuelan-tps-summary-judgment]]). It goes further, because it holds non-constitutional challenges to terminations unreviewable rather than merely staying relief. The case caption names Markwayne Mullin as Secretary of Homeland Security ([[2026-03-11--mullin-dhs-confirmation-hearing-march-18-scheduled]]). The use of immigration status as a removable, court-proof category, applied to a population already marked by a fabricated slander, fits the documented pattern of accountability-elimination and the deportation-pipeline beat. The harm lands hardest in concentrated communities like Springfield, Ohio. Gov. Mike DeWine (R) said the policy to remove these individuals is a “mistake,” and that the over 10,000 Haitians in Ohio were “working and contributing to our community and economy yesterday” while “today it is now illegal to employ them.”
 
-**Update: the Haiti termination took effect July 27, 2026, and work permits ran through that day.** USCIS's Haiti TPS page states that the designation is terminated effective July 27, 2026, the day the Supreme Court's judgment issued in the consolidated case. Employment authorization documents under the Haiti designation stayed valid until then: an earlier USCIS release for employers says their validity “is extended per court order”. A later USCIS release says work permits in the Haiti TPS categories “are no longer valid”. Haitian TPS holders, as a class, therefore lost both work authorization and protection from removal on and after July 27, not in the days before it. The Syria termination date and any Syria-specific work-permit dates were not verified. This is the operational consequence the June 25 ruling made legally possible: about a month separated the Court removing judicial review of those claims from the termination taking effect.
+**Update: the Haiti termination took effect July 27, 2026, and work permits ran through that day.** USCIS's Haiti TPS page states that the designation is terminated effective July 27, 2026, the day the Supreme Court's judgment issued in the consolidated case. Employment authorization documents under the Haiti designation stayed valid until then: an earlier USCIS release for employers says their validity “is extended per court order”. A later USCIS release says work permits in the Haiti TPS categories “are no longer valid”. Haitian TPS holders, as a class, therefore lost both work authorization and protection from removal on and after July 27, not in the days before it. USCIS's archived Syria page states that the Syria designation is terminated, effective July 27, 2026. Syria-specific work-permit dates were not checked. The Syria district-court postponement that this ruling reversed is in [[2025-11-19--judge-failla-postpones-syria-tps-termination-doe-v-noem]], and the appeals court's refusal to pause it is in [[2026-02-17--second-circuit-denies-stay-syria-tps-postponement-doe-v-noem]]. This is the operational consequence the June 25 ruling made legally possible: about a month separated the Court removing judicial review of those claims from the termination taking effect.
