@@ -233,6 +233,86 @@ claims:
   id: u7
   outcome: verified
   checked: '2026-12-09'
+- type: date
+  value: Dec. 1, 2026
+  qualifier: testifies
+  span: FAA Administrator Bryan Bedford testifies before the House Transportation and Infrastructure Committee at the Rayburn House Office Building on Dec. 1, 2026 in Washington, D.C.
+  url: https://fedscoop.com/faa-groundstop-cause-root-analysis-preliminary-hearing/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: improper configuration and bad installation
+  qualifier: preliminary, Bedford
+  span: FAA Administrator Bryan Bedford said an improper configuration and bad installation were to blame, according to the findings of a recently concluded preliminary root cause analysis that is being evaluated.
+  url: https://fedscoop.com/faa-groundstop-cause-root-analysis-preliminary-hearing/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: had a fault in it
+  qualifier: fiber optic line
+  span: What he didn’t realize at the time was that the primary fiber optic line that he was trying to connect had a fault in it
+  url: https://fedscoop.com/faa-groundstop-cause-root-analysis-preliminary-hearing/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: L3Harris
+  qualifier: contractor
+  span: The update from Bedford aligns somewhat with the rather vague explanation L3Harris, the contractor responsible for the work, provided to the public on the evening before Bedford testified.
+  url: https://fedscoop.com/faa-groundstop-cause-root-analysis-preliminary-hearing/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: Dec. 18, 2026
+  qualifier: Updated
+  span: Updated Fri., Dec. 18, 2026 at 10:18 p.m.
+  url: https://www.spokesman.com/stories/2026/dec/18/us-transportation-department-making-significant-ov/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: the router was not configured correctly, and the monitoring of our network was insufficient
+  qualifier: Duffy
+  span: Duffy, who said Friday “the router was not configured correctly, and the monitoring of our network was insufficient,”
+  url: https://www.spokesman.com/stories/2026/dec/18/us-transportation-department-making-significant-ov/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: We’re in the midst of making some significant oversight changes
+  qualifier: Duffy
+  span: “We’re in the midst of making some significant oversight changes,” Duffy said
+  url: https://www.spokesman.com/stories/2026/dec/18/us-transportation-department-making-significant-ov/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: L3Harris said on Dec. 1
+  qualifier: full access to all logs
+  span: L3Harris said on Dec. 1 during the investigation it provided the FAA with full access to all logs which they reviewed at its headquarters.
+  url: https://www.spokesman.com/stories/2026/dec/18/us-transportation-department-making-significant-ov/
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-22'
 tags:
   - infrastructure-crisis
   - aviation
@@ -273,6 +353,16 @@ sources:
     publisher: Aviation Week
     date: '2026-12-03'
     tier: 2
+  - title: Improper configuration, installation led to FAA nationwide ground stop, administrator says
+    url: https://fedscoop.com/faa-groundstop-cause-root-analysis-preliminary-hearing/
+    publisher: FedScoop
+    date: '2026-12-01'
+    tier: 2
+  - title: U.S. Transportation Department making 'significant oversight changes' after aviation telecom outage
+    url: https://www.spokesman.com/stories/2026/dec/18/us-transportation-department-making-significant-ov/
+    publisher: The Spokesman-Review (Reuters)
+    date: '2026-12-18'
+    tier: 2
 updates:
 - date: '2026-12-02'
   date_kind: letter and testimony date (Aviation Week, Dec. 3)
@@ -289,6 +379,30 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: cyber-defense-capacity
+- date: '2026-12-01'
+  date_kind: testimony date
+  heading: FAA administrator tells House panel preliminary analysis points to configuration and installation
+  claims:
+  - u8
+  - u9
+  - u10
+  - u11
+  event_date_claim: u8
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: none
+- date: '2026-12-18'
+  date_kind: statement date
+  heading: Duffy says router was misconfigured and network monitoring insufficient, and cites oversight changes
+  claims:
+  - u12
+  - u13
+  - u14
+  - u15
+  event_date_claim: u12
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: none
 ---
 
 The FAA says that on November 13 it issued a nationwide ground stop, which ABC News describes as covering all airports and lasting more than four hours. The FAA says air traffic resumed as of 8:15 p.m. that day and that operators canceled approximately 12,462 flights on November 13. The FAA's account is that legacy equipment became unstable when data flooded its network at a rate of 1,000 connection attempts every 4 to 5 seconds, with instability at 17 of its 22 Air Route Traffic Control Centers. Its initial investigation points to possible origin sites, including a radio site in El Dorado, Arkansas, where L3 Harris, its network service provider, had deployed a new router. The FAA says it has no indication of a cyberattack, and Administrator Bryan Bedford said "zero evidence of anything nefarious, and zero evidence of anything AI-related", attributing the stop to faulty equipment.
@@ -302,3 +416,11 @@ Earlier entries on FAA systems and contractors: [[2025-02-05--musk-says-doge-wil
 Duffy on Dec. 2 asked the Transportation Department (DOT) Inspector General to investigate L3Harris Technologies’ management of the FAA Telecommunications Infrastructure, Aviation Week reported. In his letter, Duffy said an internal investigation had identified "potential misrepresentations," and he also requested an audit of the FAA's oversight of L3Harris’ contract performance.
 
 Testifying before the Senate Aviation Subcommittee the same day, Duffy said of the incident logs, "they haven’t given them to us." L3Harris said it had been "providing full access to all logs, which they reviewed at our headquarters beginning on Nov. 14."
+
+## Update (2026-12-01, testimony date): FAA administrator tells House panel preliminary analysis points to configuration and installation
+
+FAA Administrator Bryan Bedford said an improper configuration and bad installation were to blame, FedScoop reported, citing a preliminary root cause analysis that was still being evaluated. Bedford testified that the primary fiber optic line the L3Harris technician was trying to connect "had a fault in it".
+
+## Update (2026-12-18, statement date): Duffy says router was misconfigured and network monitoring insufficient, and cites oversight changes
+
+Transportation Secretary Sean Duffy said on Friday that "the router was not configured correctly, and the monitoring of our network was insufficient," Reuters reported. Duffy said, "We’re in the midst of making some significant oversight changes." Reuters also reported that L3Harris said on Dec. 1 it had given the FAA full access to all logs during the investigation.

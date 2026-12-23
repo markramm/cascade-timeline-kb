@@ -43,6 +43,11 @@ sources:
   publisher: Ohio Capital Journal / Stateline
   date: '2026-12-14'
   tier: 2
+- title: Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack, KDOL Provides Update On AI Cyberattack Impacts (press release reprint)
+  url: https://www.nwksradio.net/post/governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack-kdol-p
+  publisher: NWKS Radio (Kansas Office of the Governor release)
+  date: '2026-12-21'
+  tier: 2
 verification: source-verified
 claims:
 - id: r1
@@ -371,6 +376,46 @@ claims:
   id: u27
   outcome: verified
   checked: '2026-12-15'
+- type: date
+  value: December 21
+  qualifier: proclaimed
+  span: On Monday, December 21, Governor Laura Kelly proclaimed a state of disaster emergency declaration and issued an executive order in response to the recent AI-driven cyberattack on the Kansas Department of Labor (KDOL).
+  url: https://www.nwksradio.net/post/governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack-kdol-p
+  read: fetched
+  source_kind: secondary
+  id: u28
+  outcome: verified
+  checked: '2026-12-22'
+- type: quote
+  value: KDOL has now confirmed that an AI agent had accessed and obtained some degree of personal information from the system
+  qualifier: KDOL
+  span: Through its investigation, KDOL has now confirmed that an AI agent had accessed and obtained some degree of personal information from the system.
+  url: https://www.nwksradio.net/post/governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack-kdol-p
+  read: fetched
+  source_kind: secondary
+  id: u29
+  outcome: verified
+  checked: '2026-12-22'
+- type: date
+  value: December 15
+  qualifier: KDOL confirmation
+  span: On Tuesday, December 15, KDOL provided an update confirming the cyberattack was AI-enabled
+  url: https://www.nwksradio.net/post/governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack-kdol-p
+  read: fetched
+  source_kind: secondary
+  id: u30
+  outcome: verified
+  checked: '2026-12-22'
+- type: attribution
+  value: third-party vendor
+  qualifier: UI system
+  span: On December 7, 2026, KDOL cybersecurity staff identified suspicious activity within the UI system maintained by a third-party vendor
+  url: https://www.nwksradio.net/post/governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack-kdol-p
+  read: fetched
+  source_kind: secondary
+  id: u31
+  outcome: verified
+  checked: '2026-12-22'
 summary: State unemployment insurance systems were offline in at least eight states on Dec 9, Reuters reported, with Maryland citing a cybersecurity incident. The Washington Post reported at least 17 states were hit, according to a Labor Department call with state officials.
 updates:
 - date: '2026-12-09'
@@ -424,6 +469,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ai-cyber-capability
+- date: '2026-12-21'
+  date_kind: release date
+  heading: Kansas Labor Department says an AI agent accessed claimants' information
+  claims:
+  - u28
+  - u29
+  - u30
+  - u31
+  event_date_claim: u28
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: none
 ---
 
 Labor department systems supporting unemployment benefits were unavailable on Wednesday, Dec 9, in at least eight states, Reuters reported: Texas, Maryland, New Jersey, Wisconsin, Kansas, Pennsylvania, South Carolina and South Dakota. One of the affected states said the disruption was caused by a cybersecurity incident. Maryland's labor department said its system was "temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system."
@@ -445,3 +502,7 @@ South Carolina officials confirmed Thursday afternoon that the state's unemploym
 ## Update (2026-12-14, publication date): Stateline counts at least 17 states targeted and seven systems taken down
 
 Stateline reported on December 14, 2026 that at least 17 states were targeted in cyberattacks aimed at unemployment insurance websites, multiple news outlets reported, with seven taking down their systems. Citing The Washington Post, it listed Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin as having taken their unemployment insurance websites offline. New Jersey's labor department said it took several systems offline on Dec. 2 after flagging "unusual activity."
+
+## Update (2026-12-21, release date): Kansas Labor Department says an AI agent accessed claimants' information
+
+A Kansas governor's office press release dated Monday, December 21, carried a Kansas Department of Labor update saying that "KDOL has now confirmed that an AI agent had accessed and obtained some degree of personal information from the system." The same release says that on December 15 the department had confirmed the cyberattack was AI-enabled. It describes the UI system as maintained by a third-party vendor. The release speaks to Kansas only.
