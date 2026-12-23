@@ -100,6 +100,33 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-11-17'
+- type: date
+  value: May 12
+  span: Moody’s Investors Service downgraded Peraton by two notches to Caa2 from B3 with a negative outlook yesterday, May 12, following Fitch Ratings’ earlier one-notch downgrade to CCC+ from B-.
+  url: https://octus.com/resources/articles/clo-managers-sold-peraton-ahead-of-triple-c-downgrade/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: Caa2
+  span: Moody’s Investors Service downgraded Peraton by two notches to Caa2 from B3 with a negative outlook yesterday, May 12, following Fitch Ratings’ earlier one-notch downgrade to CCC+ from B-.
+  url: https://octus.com/resources/articles/clo-managers-sold-peraton-ahead-of-triple-c-downgrade/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: CCC+
+  span: Moody’s Investors Service downgraded Peraton by two notches to Caa2 from B3 with a negative outlook yesterday, May 12, following Fitch Ratings’ earlier one-notch downgrade to CCC+ from B-.
+  url: https://octus.com/resources/articles/clo-managers-sold-peraton-ahead-of-triple-c-downgrade/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-23'
 tags:
   - faa
   - aviation
@@ -136,6 +163,22 @@ sources:
     publisher: Reuters via WHBL
     date: '2026-02-10'
     tier: 2
+  - title: CLO Managers Sold Peraton Ahead of Triple-C Downgrade
+    url: https://octus.com/resources/articles/clo-managers-sold-peraton-ahead-of-triple-c-downgrade/
+    publisher: Octus
+    date: '2025-05-13'
+    tier: 2
+updates:
+- date: '2025-05-12'
+  date_kind: rating action date, per Octus
+  heading: Before the FAA award, Moody's and Fitch had cut Peraton to triple-C ratings
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
 ---
 Transportation Secretary Sean Duffy and FAA Administrator Bryan Bedford announced on December 4 that Peraton would be the prime integrator of the air traffic control overhaul.
 
@@ -148,3 +191,7 @@ At a House Transportation and Infrastructure hearing, Representative Hank Johnso
 Reuters later reported Bedford's account as a $200 million discount off the initial proposed contract price.
 
 Related: [[2026-11-13--faa-nationwide-ground-stop-all-airports-network-instability]]. The FAA's account of that ground stop names L3 Harris as the current network service provider, not Peraton.
+
+## Update (2025-05-12, rating action date, per Octus): Before the FAA award, Moody's and Fitch had cut Peraton to triple-C ratings
+
+Octus reported that Moody's Investors Service downgraded Peraton to Caa2, with a negative outlook, on May 12. Octus said this followed an earlier one-notch downgrade by Fitch Ratings to CCC+. Both actions came before the FAA named Peraton its prime integrator.

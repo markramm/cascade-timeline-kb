@@ -34,9 +34,54 @@ sources:
     date: '2024'
     verified: true
     tier: 3
-status: confirmed
+  - title: United States v. Haldeman, 559 F.2d 31 (D.C. Cir. 1976)
+    url: https://static.case.law/f2d/559/html/0031-01.html
+    publisher: Caselaw Access Project
+    date: '1976-10-12'
+    tier: 1
+status: reported
 capture_lanes:
 - Electoral Manipulation
+verification: captured
+claims:
+- type: date
+  value: Oct. 12, 1976
+  span: Argued Jan. 6, 1976. Decided Oct. 12. 1976.
+  url: https://static.case.law/f2d/559/html/0031-01.html
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: We deal in the instant appeals only with the convictions of Haldeman, Ehrlichman, and Mitchell. We affirm.
+  span: We deal in the instant appeals only with the convictions of Haldeman, Ehrlichman, and Mitchell. We affirm.
+  url: https://static.case.law/f2d/559/cases/0031-01.json
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: May 23, 1977
+  span: Certiorari Denied May 23, 1977. See 97 S.Ct. 2641.
+  url: https://static.case.law/f2d/559/html/0031-01.html
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-23'
+updates:
+- date: '1976-10-12'
+  date_kind: decision date
+  heading: Appeals court affirms the convictions of Haldeman, Ehrlichman and Mitchell; certiorari later denied
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
 ---
 
 On February 21, 1975, former Attorney General John N. Mitchell and former White House aides H.R. Haldeman and John D. Ehrlichman were sentenced to 2.5 to 8 years in prison for their roles in the Watergate cover-up. All three men had been convicted of every count against them—a total of 14 felonies including conspiracy, obstruction of justice, and perjury. Mitchell, who had served as Nixon's Attorney General before directing his 1972 re-election campaign, was the highest-ranking former law enforcement official in American history to be convicted of crimes. Haldeman, as Nixon's Chief of Staff, and Ehrlichman, as his domestic affairs advisor, had been among the President's closest and most powerful advisors, functioning as gatekeepers who controlled access to Nixon and implemented his directives.
@@ -44,3 +89,7 @@ On February 21, 1975, former Attorney General John N. Mitchell and former White 
 The sentencing marked a significant milestone in holding senior Nixon administration officials accountable for orchestrating the cover-up. Judge John Sirica, who had broken the initial cover-up by threatening maximum sentences for the burglars, now sentenced the men who had directed those burglars to substantial prison terms. In 1977, the sentences were reduced to one to four years. Mitchell ultimately served 19 months in federal prison, while Haldeman and Ehrlichman each served 18 months. Ehrlichman voluntarily entered the Swift Trail Federal Prison Camp in Safford, Arizona on October 28, 1976, and was released on April 27, 1978—unusually entering prison before his appeals were exhausted, perhaps recognizing the futility of further legal challenges.
 
 The convictions and prison sentences represented both the promise and the failure of accountability for Watergate. On one hand, senior White House officials went to prison for their crimes—an outcome that would have been unthinkable before the scandal and demonstrated that some measure of justice was possible. On the other hand, the men who carried out the President's orders served time while Nixon himself, who had directed the entire criminal enterprise, was pardoned by Gerald Ford and faced no legal consequences. The dual system of justice was stark: subordinates served 18-19 months in prison while their boss escaped prosecution entirely. This established a troubling precedent that would echo through subsequent decades—that presidential advisors might face accountability, but presidents themselves operate in a separate legal sphere where political solutions (resignation, pardon) replace criminal prosecution.
+
+## Update (1976-10-12, decision date): Appeals court affirms the convictions of Haldeman, Ehrlichman and Mitchell; certiorari later denied
+
+On Oct. 12, 1976, in United States v. Haldeman, the D.C. Circuit wrote: "We deal in the instant appeals only with the convictions of Haldeman, Ehrlichman, and Mitchell. We affirm." Certiorari was denied May 23, 1977.

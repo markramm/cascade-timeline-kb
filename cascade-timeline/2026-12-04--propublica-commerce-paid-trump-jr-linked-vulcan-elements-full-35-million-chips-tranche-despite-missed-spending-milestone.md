@@ -141,16 +141,85 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-05'
+- type: date
+  value: December 15, 2026
+  span: December 15, 2026 The Honorable Howard Lutnick
+  url: https://amo.house.gov/sites/evo-subsites/amo.house.gov/files/evo-media-document/12.15.26-letter-to-commerce-re-vulcan-elementsfinal.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: Who approved the waiver that allowed Vulcan Elements to receive full payment after failing to meet the agreement's terms?
+  span: Who approved the waiver that allowed Vulcan Elements to receive full payment after failing to meet the agreement's terms?
+  url: https://amo.house.gov/sites/evo-subsites/amo.house.gov/files/evo-media-document/12.15.26-letter-to-commerce-re-vulcan-elementsfinal.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: January 6, 2027
+  span: I request written answers to the following questions no later than January 6, 2027
+  url: https://amo.house.gov/sites/evo-subsites/amo.house.gov/files/evo-media-document/12.15.26-letter-to-commerce-re-vulcan-elementsfinal.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: At best, this deal represents a conflict of interest and, at worst, blatant corruption.
+  span: At best, this deal represents a conflict of interest and, at worst, blatant corruption.
+  url: https://amo.house.gov/sites/evo-subsites/amo.house.gov/files/evo-media-document/12.15.26-letter-to-commerce-re-vulcan-elementsfinal.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: claim that they are passive investors not involved in federal award decisions.
+  span: Donald Trump Jr. and 1789 Capital claim that they are passive investors not involved in federal award decisions.
+  url: https://amo.house.gov/sites/evo-subsites/amo.house.gov/files/evo-media-document/12.15.26-letter-to-commerce-re-vulcan-elementsfinal.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-23'
 sources:
 - title: A Donald Trump Jr.-Linked Company Didn't Meet Requirements for Government Money. It Got Paid Anyway. (ProPublica)
   url: https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment
+  tier: 1
+- title: Letter from Rep. Amo to Secretary Lutnick on Vulcan Elements
+  url: https://amo.house.gov/sites/evo-subsites/amo.house.gov/files/evo-media-document/12.15.26-letter-to-commerce-re-vulcan-elementsfinal.pdf
+  publisher: Office of Rep. Gabe Amo
+  date: '2026-12-15'
   tier: 1
 related_events:
 - '[[2025-11-21--osc-announces-700m-conditional-loan-commitment-620m-vulcan-elements-80m-reelement-trump-jr-1789-capital]]'
 - '[[2026-11-24--pentagon-weighs-15-billion-loan-to-hadrian-startup-backed-by-trump-jr-1789-capital-propublica]]'
 verification: source-verified
+updates:
+- date: '2026-12-15'
+  date_kind: letter date
+  heading: Rep. Amo asks Lutnick who approved the Vulcan Elements waiver
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
 ---
 
 In September the Commerce Department paid Vulcan Elements, a rare earth magnet startup in which Donald Trump Jr.'s venture firm 1789 Capital has invested, the full $35 million tranche of its CHIPS Act award, ProPublica reported. To unlock that tranche Vulcan had to spend $50 million on specific equipment; it spent about $42 million and received a waiver. The $50 million award, made last year, gave the government a stake in the company.
 
 An official involved in the deal told ProPublica, "This was one of a kind." The waiver documents ProPublica reviewed cite no pressing need or outside factor, only that the company bought more efficient equipment for less. Commerce said "funds will only be distributed upon proof of eligible expenses per the contract." A lawyer for 1789 Capital called it a "passive, minority investor" with no part in the award, and Vulcan said it delivered "under budget." The same company received a $620 million Pentagon loan in 2025 after a White House aide intervened, ProPublica reported in May.
+
+## Update (2026-12-15, letter date): Rep. Amo asks Lutnick who approved the Vulcan Elements waiver
+
+Rep. Amo wrote to Commerce Secretary Howard Lutnick on December 15, 2026. The letter asks "Who approved the waiver that allowed Vulcan Elements to receive full payment after failing to meet the agreement's terms?" It requests written answers no later than January 6, 2027.
+
+The letter says that "At best, this deal represents a conflict of interest and, at worst, blatant corruption." It also records that Donald Trump Jr. and his firm "claim that they are passive investors not involved in federal award decisions."

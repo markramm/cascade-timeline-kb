@@ -156,6 +156,60 @@ claims:
   id: u5
   outcome: verified
   checked: '2026-12-06'
+- type: date
+  value: December 7, 2026
+  span: 'December 7, 2026 Press Release For Immediate Release: December 7, 2026'
+  url: https://mejia.house.gov/media/press-releases/reps-mejia-mciver-menendez-hold-ice-accountable-at-delaney-hall-oversight-visit
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-23'
+- type: attribution
+  value: oversight visit
+  span: Today, Representatives Analilia Mejia (NJ-11), LaMonica McIver (NJ-10), and Rob Menendez (NJ-08) conducted an oversight visit at GEO Group’s Delaney Hall detention facility in Newark.
+  url: https://mejia.house.gov/media/press-releases/reps-mejia-mciver-menendez-hold-ice-accountable-at-delaney-hall-oversight-visit
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: You cannot hide what is happening inside Delaney Hall which is why GEO Group is trying to sell it.
+  span: You cannot hide what is happening inside Delaney Hall which is why GEO Group is trying to sell it.
+  url: https://mejia.house.gov/media/press-releases/reps-mejia-mciver-menendez-hold-ice-accountable-at-delaney-hall-oversight-visit
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-23'
+- type: attribution
+  value: could provide no information
+  span: McIver said facility staff, including acting ICE Newark field office director Arthur Wilson, could provide no information about the sale.
+  url: https://newjerseymonitor.com/2026/12/07/delaney-hall-sale/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-23'
+- type: attribution
+  value: hunger strike
+  span: The visit comes in response to detainees launching a hunger strike to protest the dangerous conditions inside the facility
+  url: https://mejia.house.gov/media/press-releases/reps-mejia-mciver-menendez-hold-ice-accountable-at-delaney-hall-oversight-visit
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: There is NO hunger strike at Delaney Hall.
+  span: 'The U.S. Department of Homeland Security responded on Tuesday: “There is NO hunger strike at Delaney Hall. This is yet another illegal alien sob story hoax peddled by the media and sanctuary politicians.”'
+  url: https://2paragraphs.com/2026/12/dhs-denies-detention-center-hunger-strike-calls-it-a-sob-story-hoax-congresswoman-i-spoke-to-detainees-there-is/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-23'
 tags:
 - detention
 - ice-dhs
@@ -188,6 +242,21 @@ sources:
   publisher: Gothamist
   date: '2026-12-06'
   tier: 1
+- title: Reps. Mejia, McIver, Menendez Hold ICE Accountable at Delaney Hall Oversight Visit
+  url: https://mejia.house.gov/media/press-releases/reps-mejia-mciver-menendez-hold-ice-accountable-at-delaney-hall-oversight-visit
+  publisher: Office of Rep. Analilia Mejia
+  date: '2026-12-07'
+  tier: 1
+- title: Lawmakers don't expect sale to improve Delaney Hall conditions
+  url: https://newjerseymonitor.com/2026/12/07/delaney-hall-sale/
+  publisher: New Jersey Monitor
+  date: '2026-12-07'
+  tier: 2
+- title: DHS Denies Detention Center Hunger Strike
+  url: https://2paragraphs.com/2026/12/dhs-denies-detention-center-hunger-strike-calls-it-a-sob-story-hoax-congresswoman-i-spoke-to-detainees-there-is/
+  publisher: 2paragraphs
+  date: '2026-12-08'
+  tier: 3
 updates:
 - date: '2026-12-06'
   date_kind: date of the officials' statements
@@ -202,6 +271,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: detention-expansion
+- date: '2026-12-07'
+  date_kind: visit date
+  heading: New Jersey representatives tour Delaney Hall and raise the sale; DHS denies a hunger strike
+  claims:
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  event_date_claim: u6
+  verification: source-verified
+  captured_by: capture-watch
 ---
 
 Project Salt Box reported that the Department of Homeland Security has agreed to buy Delaney Hall, the 1,000-bed immigration detention center in Newark that GEO Group owns and operates, according to a notice recorded with Essex County on Nov. 12. The notice names a GEO subsidiary, CPT Operating Partnership, as the seller and the federal government as the buyer; the recorded notice states that a contract exists between the parties, and Salt Box says it does not describe the contract's terms or list a price. Salt Box also reports that GEO listed Delaney Hall among four facilities it had classified as held for sale in a quarterly filing, and that GEO has a 15-year contract to operate Delaney Hall on behalf of ICE.
@@ -211,3 +293,9 @@ This would be the next in GEO's run of sales to the federal government: Adelanto
 ## Update (2026-12-06, date of the officials' statements): Governor's office and Rep. Menendez say Delaney Hall must close whoever owns it; Gothamist dates the notice to Nov. 10
 
 Gothamist reported Sunday that neither DHS nor GEO Group answered its questions about the purchase, and that it is unclear if the purchase would affect the 15-year, $1 billion contract GEO holds to run the facility. A spokesperson for Gov. Mikie Sherrill said the sale "does not change the fact that Delaney Hall must be closed." Rep. Rob Menendez wrote that "a change in ownership would leave people detained at Delaney Hall facing the same unconscionable conditions." Reading the same Essex County records, Gothamist dates the notice of settlement to Nov. 10, a different day from the one Project Salt Box gave.
+
+## Update (2026-12-07, visit date): New Jersey representatives tour Delaney Hall and raise the sale; DHS denies a hunger strike
+
+Reps. Analilia Mejia, LaMonica McIver and Rob Menendez conducted an oversight visit at Delaney Hall on December 7, 2026. In their release, Menendez said "You cannot hide what is happening inside Delaney Hall which is why GEO Group is trying to sell it." New Jersey Monitor reported that McIver said facility staff could provide no information about the sale.
+
+The release says detainees had launched a hunger strike. DHS responded: "There is NO hunger strike at Delaney Hall."

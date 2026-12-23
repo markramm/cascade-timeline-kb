@@ -41,6 +41,16 @@ sources:
   publisher: Senate Budget Committee Democrats
   date: '2025-10-27'
   tier: 1
+- title: Judgment in a Civil Case, Illinois v. Trump, No. 1:25-cv-12174, Doc. 152
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487574/gov.uscourts.ilnd.487574.152.0.pdf
+  publisher: U.S. District Court, N.D. Ill., via RECAP
+  date: '2026-04-21'
+  tier: 1
+- title: Notice of Filing Publicly Available Memorandum, Illinois v. Trump, Doc. 153
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487574/gov.uscourts.ilnd.487574.153.0.pdf
+  publisher: U.S. Department of Justice, via RECAP
+  date: '2026-04-21'
+  tier: 1
 capture_lanes:
 - Democratic Erosion
 verification: source-verified
@@ -225,6 +235,33 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-15'
+- type: date
+  value: April 21, 2026
+  span: 'Dated: April 21, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487574/gov.uscourts.ilnd.487574.153.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: the Court finds that this case is moot
+  span: the reasons stated in open court, the Court finds that this case is moot, and therefore dismisses the matter with
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487574/gov.uscourts.ilnd.487574.152.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: Demobilization of Federal Protective Mission (FPM) Forces
+  span: Defendants attach an unredacted and decontrolled version of the document entitled "Demobilization of Federal Protective Mission (FPM) Forces" that was referenced in the Court's decision on April 20, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487574/gov.uscourts.ilnd.487574.153.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-23'
 updates:
 - date: '2026-01-28'
   date_kind: letter date
@@ -252,6 +289,16 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: national-guard-domestic-deployments
+- date: '2026-04-21'
+  date_kind: judgment date
+  heading: Illinois court dismisses the Guard case as moot; the government files the demobilization memo
+  claims:
+  - u11
+  - u12
+  - u13
+  event_date_claim: u11
+  verification: source-verified
+  captured_by: capture-watch
 ---
 Stars and Stripes reported on January 7, 2026 that "All troops assigned to federal protection missions in Los Angeles, Chicago and Portland, Ore., are returning home".
 
@@ -278,3 +325,7 @@ In a letter dated January 28, 2026 from CBO Director Phillip L. Swagel to Sen. J
 ## Update (2026-02-06, filing date): Government tells the Illinois court the case is moot because no Guard troops remain deployed
 
 In a brief filed in the Illinois case, the Department of Justice wrote: "It is undisputed that all federalized Illinois National Guard troops have been de-mobilized, all National Guard troops from other states have been withdrawn from Illinois, and no National Guard troops remain deployed in the state for the Federal Protection Mission." The brief then says: "Because of those developments, the case is moot." Those are the government's statements.
+
+## Update (2026-04-21, judgment date): Illinois court dismisses the Guard case as moot; the government files the demobilization memo
+
+On April 21, 2026, judgment was entered in the Illinois case. It says "the Court finds that this case is moot" and dismisses the matter. The same day, the government filed a memo entitled "Demobilization of Federal Protective Mission (FPM) Forces" that the court had referred to in its decision.
