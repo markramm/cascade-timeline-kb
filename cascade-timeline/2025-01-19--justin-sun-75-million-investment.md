@@ -5,28 +5,42 @@ previous_ids:
 - 2025-01-20--justin-sun-75-million-investment
 date: '2025-01-19'
 importance: 10
-title: Justin Sun's $75 Million Crypto Investment Signals Complex Trump Financial Network
-description: 'Justin Sun, founder of blockchain platform TRON, made a strategic $75 million investment in Trump''s World Liberty Financial cryptocurrency platform. The investment occurred in two major stages: $30 million in November 2024 and an additional $45 million in January 2025. Simultaneously, Sun was under SEC investigation for market manipulation, which was mysteriously paused in February 2025, shortly after his substantial investment.'
+title: "Justin Sun announces a $75 million World Liberty stake; records show his company paid $45 million for tokens"
+description: 'Sun posted on Jan. 19, 2025 that he was adding $45 million, for $75 million in all. His complaint and on-chain records show his company Blue Anthem paid $45 million in two purchases.'
 location: Washington, DC
 actors:
 - Justin Sun
 - World Liberty Financial
 - Securities and Exchange Commission
-- Donald Trump
-- Richard Blumenthal
 - TRON DAO
 tags:
-- foreign-influence
 - crypto
 - sec-investigation
 - world-liberty-financial
-- china
-- campaign-finance
-- regulatory-capture
 capture_lanes:
 - International Kleptocracy
 - Regulatory Capture
 sources:
+- title: 'Declaration of Corey Caplan, Sun v. World Liberty Financial, Doc. 40-6'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.40.6.pdf
+  outlet: CourtListener (RECAP)
+  date: '2026-06-02'
+  tier: 1
+- title: 'Sun v. World Liberty Financial, state-court complaint'
+  url: https://storage.mollywhite.net/pdfs/Sun%20v.%20World%20Liberty%20state%20complaint.pdf
+  outlet: court filing, copy hosted by Citation Needed
+  date: '2026-12-09'
+  tier: 1
+- title: 'Blue Anthem purchase transaction, Nov. 25, 2024'
+  url: https://etherscan.io/tx/0x0560495eb3986a085e7f595302f1c35297acbe60aab9c4405664c3ccfb7601cc
+  outlet: Ethereum blockchain
+  date: '2024-11-25'
+  tier: 1
+- title: 'Blue Anthem purchase transaction, Jan. 19, 2025'
+  url: https://etherscan.io/tx/0xfe7b013387b232780601e977ee2df8e1ee39ba80135122775064faf706b467e8
+  outlet: Ethereum blockchain
+  date: '2025-01-19'
+  tier: 1
 - title: 'Fortune Crypto: Billionaire Justin Sun''s Investment in Trump''s World Liberty Financial'
   url: https://fortune.com/crypto/2024/11/25/trump-world-liberty-financial-crypto-project-30-million-justin-sun-tron/
   outlet: Fortune
@@ -47,58 +61,17 @@ sources:
   outlet: Axios
   date: '2025-09-05'
   tier: 2
-connections:
-- Trump cryptocurrency ecosystem
-- Foreign financial influence
-- Regulatory investigation manipulation
-patterns:
-- investment-for-influence
-- regulatory-capture
-- cross-border-financial-manipulation
-notes: Complex financial arrangement involving potential political leverage. SEC investigation pause raises significant conflict of interest questions. Demonstrates intricate financial networks surrounding Trump's cryptocurrency initiatives.
 status: confirmed
+corrections:
+- date: '2026-12-23'
+  was: 'Title and body: Justin Sun ''invested $75 million in World Liberty Financial''; SEC case ''mysteriously paused''; ''quid pro quo''; a 2026-11-17 note left the $75 million and $45 million figures unreconciled.'
+  now: 'Blue Anthem paid $45 million for tokens ($30 million on Nov. 25, 2024; $15 million on Jan. 19, 2025). $75 million is the figure Sun announced. The motive language is removed.'
+  why: 'World Liberty CTO declaration under penalty of perjury (N.D. Cal. 3:26-cv-03360, Doc. 40-6) identifies Blue Anthem wallet transactions of Nov. 25, 2024 and Jan. 19, 2025; read on chain through a public Ethereum node on 2026-12-23 they paid 30,000,000 USDC and 15,000,000 USDT. Sun complaint (N.D. Cal. Doc. 1; state complaint para 39) states $45 million.'
+  found_by: "reconcile-what-justin-sun-paid (tick1223i-a)"
+event_date_claim: c1
+verification: source-verified
 claims:
 - id: c1
-  type: figure
-  value: $45 million
-  qualifier: investments totaling
-  span: three billion from Blue Anthem’s investments totaling $45 million
-  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf
-  read: fetched
-  source_kind: primary
-- id: c2
-  type: figure
-  value: $30 million
-  qualifier: two billion
-  span: two billion $WLFI tokens from World Liberty for $30 million.
-  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf
-  read: fetched
-  source_kind: primary
-- id: c3
-  type: figure
-  value: $15 million
-  qualifier: one billion tokens
-  span: purchased an additional one billion tokens for $15 million more in
-  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf
-  read: fetched
-  source_kind: primary
-- id: c4
-  type: figure
-  value: $75 million
-  qualifier: total investment
-  span: brings his total investment in the platform to $75 million
-  url: https://cryptopotato.com/justin-sun-raises-stake-in-world-liberty-financial-to-75m/
-  read: fetched
-  source_kind: secondary
-- id: c5
-  type: quote
-  value: We trondao are continuing to increase our investment in World Liberty Financial, with an additional $45 million.
-  qualifier: We trondao
-  span: We trondao are continuing to increase our investment in World Liberty Financial, with an additional $45 million.
-  url: https://cryptopotato.com/justin-sun-raises-stake-in-world-liberty-financial-to-75m/
-  read: fetched
-  source_kind: secondary
-- id: c6
   type: date
   value: January 19
   qualifier: announcement
@@ -106,32 +79,84 @@ claims:
   url: https://cryptopotato.com/justin-sun-raises-stake-in-world-liberty-financial-to-75m/
   read: fetched
   source_kind: secondary
-event_date_claim: c6
-financial_details:
-  total_investment: $75 million
-  investment_stages:
-  - date: '2024-11-25'
-    amount: $30 million
-  - date: '2025-01-19'
-    amount: $45 million
-  additional_tokens:
-    $TRUMP_meme_coin: $18.6 million
-legal_context:
-  sec_investigation_status: Paused February 2025
-  initial_charges: Market manipulation and fraud (2023)
-  political_connections: Attended Trump crypto dinner, May 2025
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: quote
+  value: We trondao are continuing to increase our investment in World Liberty Financial, with an additional $45 million.
+  qualifier: ''
+  span: We trondao are continuing to increase our investment in World Liberty Financial, with an additional $45 million.
+  url: https://cryptopotato.com/justin-sun-raises-stake-in-world-liberty-financial-to-75m/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: figure
+  value: $75 million
+  qualifier: total investment
+  span: brings his total investment in the platform to $75 million
+  url: https://cryptopotato.com/justin-sun-raises-stake-in-world-liberty-financial-to-75m/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: figure
+  value: $45 million
+  qualifier: investments totaling
+  span: three billion from Blue Anthem’s investments totaling $45 million
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: figure
+  value: $30 million
+  qualifier: two billion
+  span: two billion $WLFI tokens from World Liberty for $30 million.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: figure
+  value: $15 million
+  qualifier: one billion tokens
+  span: purchased an additional one billion tokens for $15 million more in
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: date
+  value: November 25, 2024
+  qualifier: purchased
+  span: Blue Anthem went through this process on November 25, 2024 when it purchased
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.40.6.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: date
+  value: January 19, 2025
+  qualifier: purchased
+  span: on January 19, 2025, when it purchased
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.40.6.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
-Chinese-born crypto billionaire Justin Sun invested $75 million in World Liberty Financial (WLF) through staged investments, simultaneously facing SEC fraud investigations. The investment coincided with the SEC pausing legal proceedings against Sun, raising questions about potential political influence and quid pro quo arrangements.
+On January 19, Justin Sun announced on X that he was adding to his World Liberty Financial investment. CryptoPotato quoted the post: "We trondao are continuing to increase our investment in World Liberty Financial, with an additional $45 million." CryptoPotato reported that this brought his total investment in the platform to $75 million.
 
-## Correction (2026-11-17)
+Purchase records do not bear out $75 million. Sun's complaint says his company Blue Anthem bought $WLFI tokens from World Liberty for $30 million. It says Blue Anthem purchased an additional one billion tokens for $15 million more in January 2025. It puts Blue Anthem's investments at $45 million in total.
 
-The $75 million total above is Sun's own announced figure.
+Blue Anthem purchased on November 25, 2024 and again on January 19, 2025.
 
-Sun posted: "We trondao are continuing to increase our investment in World Liberty Financial, with an additional $45 million."
-
-CryptoPotato reported that this brought his total investment in the platform to $75 million.
-
-Sun's complaint against World Liberty gives different figures for what he paid. The complaint lists Blue Anthem's investments totaling $45 million. The complaint lists a purchase price of $30 million. The complaint lists a purchase price of $15 million more.
-
-This entry has not checked either set of figures against World Liberty's records or on-chain transfers. See [[reconciliation-justin-sun-wlfi-figures-2026-11-17]].
+Sun was then a defendant in an SEC civil fraud case, later stayed: [[2025-02-27--sec-justin-sun-fraud-case-paused]].

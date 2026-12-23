@@ -76,6 +76,11 @@ capture_lanes:
 - Regulatory Capture
 coverage: []
 corrections:
+- date: '2026-12-23'
+  was: 'Several lines said Sun invested $75 million in WLFI (and $118.6 million in $TRUMP).'
+  now: 'His company paid $45 million for about 3 billion WLFI tokens; $75 million is his announced figure. The $118.6 million $TRUMP total, which added a May market value to a July announcement, is removed.'
+  why: 'World Liberty CTO declaration under penalty of perjury (N.D. Cal. 3:26-cv-03360, Doc. 40-6) identifies Blue Anthem wallet transactions of Nov. 25, 2024 and Jan. 19, 2025; read on chain through a public Ethereum node on 2026-12-23 they paid 30,000,000 USDC and 15,000,000 USDT. Sun complaint (N.D. Cal. Doc. 1; state complaint para 39) states $45 million.'
+  found_by: "reconcile-what-justin-sun-paid (tick1223i-a)"
 - date: '2026-10-08'
   was: "\"Our address only conducted a few generic exchange deposit tests, with very low amounts. Without involving any buying or selling, ...\""
   now: "\"[Our] address only conducted a few generic exchange deposit tests, with very low amounts, and then created address dispersion, without involving any buying or selling, which could not possibly have any impact on the market.\" (Sun, translated post on X, as quoted by CoinDesk)"
@@ -115,52 +120,64 @@ verification: captured
 claims:
 - id: c0
   type: quote
-  value: "address only conducted a few generic exchange deposit tests, with very low amounts, and then created address dispersion"
-  qualifier: ""
-  span: "address only conducted a few generic exchange deposit tests, with very low amounts, and then created address dispersion, without involving any buying or selling, which could not possibly have any impact on the market."
+  value: address only conducted a few generic exchange deposit tests, with very low amounts, and then created address dispersion
+  qualifier: ''
+  span: address only conducted a few generic exchange deposit tests, with very low amounts, and then created address dispersion, without involving any buying or selling, which could not possibly have any impact on the market.
   url: https://www.coindesk.com/tech/2025/09/04/world-liberty-financial-blacklists-justin-sun-s-address-with-usd107m-wlfi
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-23'
 - id: c1
   type: figure
-  value: "40%"
-  qualifier: "since it became tradable"
-  span: "40% decline in the cryptocurrency's price to around 19 cents since it became tradable on Monday"
+  value: 40%
+  qualifier: since it became tradable
+  span: 40% decline in the cryptocurrency's price to around 19 cents since it became tradable on Monday
   url: https://fortune.com/crypto/2025/09/05/justin-sun-donald-trump-world-liberty-financial-blacklisted-crypto-address-wlfi/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c2
   type: attribution
-  value: "where Sun has previously been active"
-  qualifier: "HTX"
-  span: "HTX, where Sun has previously been active"
+  value: where Sun has previously been active
+  qualifier: HTX
+  span: HTX, where Sun has previously been active
   url: https://coingape.com/world-liberty-financial-blacklists-justin-suns-wallet/
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-23'
 - id: c3
   type: figure
-  value: "approximately 2.4 billion WLFI"
-  qualifier: "remain locked under vesting"
-  span: "approximately 2.4 billion WLFI remain locked under vesting"
+  value: approximately 2.4 billion WLFI
+  qualifier: remain locked under vesting
+  span: approximately 2.4 billion WLFI remain locked under vesting
   url: https://coingape.com/world-liberty-financial-blacklists-justin-suns-wallet/
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-23'
 - id: c4
   type: figure
-  value: "$10 million"
-  qualifier: "offered to buy"
-  span: "He even offered to buy $10 million worth in stock of a Trump-link public company and another $10 million in WLFI."
+  value: $10 million
+  qualifier: offered to buy
+  span: He even offered to buy $10 million worth in stock of a Trump-link public company and another $10 million in WLFI.
   url: https://fortune.com/crypto/2025/09/05/justin-sun-donald-trump-world-liberty-financial-blacklisted-crypto-address-wlfi/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c5
   type: quote
-  value: "We do not seek to blacklist anyone"
-  qualifier: "World Liberty Financial social media account"
-  span: "We do not seek to blacklist anyone,\" the social media account for World Liberty Financial posted early Friday evening."
+  value: We do not seek to blacklist anyone
+  qualifier: World Liberty Financial social media account
+  span: We do not seek to blacklist anyone," the social media account for World Liberty Financial posted early Friday evening.
   url: https://fortune.com/crypto/2025/09/05/justin-sun-donald-trump-world-liberty-financial-blacklisted-crypto-address-wlfi/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 On **September 4, 2025** — three days after WLFI's public token launch on September 1 — **World Liberty Financial** executed a smart-contract blacklisting of a blockchain address associated with **Justin Sun**, freezing approximately **595 million unlocked WLFI tokens** with a market value of roughly **$107 million**. The action was executed via the WLFI token contract's **`guardianSetBlacklistStatus` function**, which allowed WLFI's controlling guardian address to unilaterally freeze any wallet's transfers, sales, and protocol interactions without a public governance vote. The triggering event was Sun's transfer of approximately **50 million WLFI tokens** (valued at approximately $9 million) to HTX exchange — where Sun has previously been active, and which he has described himself as advising rather than owning — which WLFI's core team characterized as suspicious selling behavior. Sun denied any market-moving intent, characterizing the transactions as routine "exchange deposit tests." The blacklisting is the documented **rupture-begins beat** in the Sun-WLFI captured-X relationship — the pivot point between an active pay-for-regulatory-access relationship and an adversarial legal dispute that culminated in federal litigation in April 2026.
@@ -169,7 +186,7 @@ On **September 4, 2025** — three days after WLFI's public token launch on Sept
 
 ### The WLFI Token Launch Context (September 1, 2025)
 
-WLFI launched for public trading on **September 1, 2025** — less than a year after its token sale opened in October 2024 (Fortune); that sale closed in March 2025 having raised about $550 million (The Block). Sun bought $30 million of tokens in late 2024 (CoinDesk) and said in January 2025 that he had bought $75 million in total (Fortune). According to CryptoPotato, the token debuted at approximately **$0.20** with a market capitalization of approximately **$1 billion**; that conflicts with CoinDesk's and Fortune's reports of a 40-42% decline to about $0.19, which imply an opening price near $0.30 and a stated circulating supply of roughly 6.8% of total supply. Sun held a total of approximately **3 billion WLFI tokens** (3% of total supply), reflecting his $75 million total investment of which about 600 million (20%) unlocked at launch. Of this position, **20% was unlocked at launch** — approximately 600 million tokens — with the rest vesting over a scheduled period.
+WLFI launched for public trading on **September 1, 2025** — less than a year after its token sale opened in October 2024 (Fortune); that sale closed in March 2025 having raised about $550 million (The Block). Sun bought $30 million of tokens in late 2024 (CoinDesk) and said in January 2025 that he had bought $75 million in total (Fortune); his own complaint puts what his company paid at $45 million. According to CryptoPotato, the token debuted at approximately **$0.20** with a market capitalization of approximately **$1 billion**; that conflicts with CoinDesk's and Fortune's reports of a 40-42% decline to about $0.19, which imply an opening price near $0.30 and a stated circulating supply of roughly 6.8% of total supply. Sun held a total of approximately **3 billion WLFI tokens** (3% of total supply), bought for $45 million, of which about 600 million (20%) unlocked at launch. A further one billion tokens were granted to him as an adviser. Of this position, **20% was unlocked at launch** — approximately 600 million tokens — with the rest vesting over a scheduled period.
 
 **HTX Exchange** was the first exchange to announce a WLFI listing and opened deposits August 29, 2025, with trading beginning September 1. HTX is the exchange "where Sun has previously been active" (CoinGape); Sun has publicly described himself as an adviser to HTX (formerly Huobi) and denied buying it (The Block, 2022), so its ownership is disputed.
 
@@ -195,7 +212,7 @@ WLFI's token contract contained an admin-controlled **`guardianSetBlacklistStatu
 
 The function was callable unilaterally by the guardian address without a community governance vote, without Sun's consent, and without prior notice. When WLFI's controlling address invoked `guardianSetBlacklistStatus` on September 4, **Sun's wallet was frozen immediately and completely**.
 
-The existence of this function in a project marketed as "DeFi" — a category premised on decentralized control without admin override capability — became a central point of Sun's later legal claims. In his April 2026 federal lawsuit, Sun alleged this function constituted a concealed "trap door" that was not disclosed to investors when he made his $75 million investment. Whether the function's existence was adequately disclosed in WLFI's token documentation was not resolved in the public reporting available through the September 2025 blacklisting.
+The existence of this function in a project marketed as "DeFi" — a category premised on decentralized control without admin override capability — became a central point of Sun's later legal claims. In his April 2026 federal lawsuit, Sun alleged this function constituted a concealed "trap door" that was not disclosed to investors when he invested. Whether the function's existence was adequately disclosed in WLFI's token documentation was not resolved in the public reporting available through the September 2025 blacklisting.
 
 **WLFI's stated justification**: Reported as concerns about "unusual on-chain activity that raised concerns about insider selling" (per CryptoPotato / Bubblemaps tracking). WLFI did not publicly comment on the freeze on September 4. On the evening of September 5, WLFI's social media account posted: "We do not seek to blacklist anyone. We respond when alerted to malicious or high-risk activity that could harm community members" (Fortune). The "insider selling" explanation came from on-chain trackers such as Bubblemaps, not from WLFI.
 
@@ -233,7 +250,7 @@ Sun also pledged publicly that he "would not sell his tokens" and said he "suppo
 
 The September 4 blacklisting is the **documented inflection point** in the Sun-WLFI captured-X relationship arc — the moment at which an aligned pay-for-access relationship became adversarial. The sequence:
 
-- **November 2024 → July 2025**: Sun invested $75 million in WLFI and $118.6 million in $TRUMP tokens; SEC fraud case was paused (February 2025) and ultimately settled (March 2026) with Sun's personal charges dismissed with prejudice; Sun attended the private presidential dinner (May 22, 2025) as the #1 $TRUMP holder
+- **November 2024 → July 2025**: Sun's company paid $45 million for WLFI tokens; Sun held about $19 million in $TRUMP in May and announced a further $100 million purchase in July; SEC fraud case was paused (February 2025) and ultimately settled (March 2026) with the claims against Sun dismissed with prejudice; Sun attended the private presidential dinner (May 22, 2025) as the #1 $TRUMP holder
 - **September 4, 2025** (this entry): WLFI freezes Sun's $107M wallet — rupture begins
 - **April 2026**: Sun publicly accuses WLFI of building a "trap door" into his position; claims $70M in losses; files federal suit (April 21, 2026)
 - **May 2026**: WLFI countersues Sun for defamation
@@ -265,12 +282,12 @@ The blacklisting response to the HTX transfer also reveals WLFI's own structural
 At the time of the September 4 blacklisting, Sun's full WLFI position structure was:
 
 - **$30M initial investment** (November 2024): ~2 billion WLFI at $0.015
-- **Additional $45M** (January 2025, surrounding inauguration): total stake reaches $75M / ~3 billion WLFI (the 600M Onchain Lens reported as an unlock is the 20% unlocked at launch, not extra tokens)
+- **Additional $15M** (January 2025, surrounding inauguration): total paid reaches $45M / ~3 billion WLFI, plus a one billion token adviser grant (the 600M Onchain Lens reported as an unlock is the 20% unlocked at launch, not extra tokens)
 - **Total tokens**: approximately 3 billion WLFI (~3% of supply)
 - **Unlocked at launch (20%)**: approximately 595–600 million tokens
 - **Still vesting at blacklist**: approximately 2.4 billion tokens
 
-Sun's $75 million total WLFI investment — at the launch-day price of approximately $0.18 — represented a paper value of approximately **$540 million** on the total ~3 billion token position. The unlocked 595 million at $0.18 = $107 million. The blacklisting froze the liquid 16.5% of his total position while the remaining ~83.5% continued vesting under a schedule he could no longer exercise.
+At the launch-day price of approximately $0.18, the ~3 billion tokens Sun bought for $45 million had a paper value of approximately **$540 million**. The unlocked 595 million at $0.18 = $107 million. The blacklisting froze the liquid 16.5% of his total position while the remaining ~83.5% continued vesting under a schedule he could no longer exercise.
 
 ### The Zak Folkman and Witkoff Context
 
@@ -303,7 +320,7 @@ The 40–42% decline cited in the September 5 CoinDesk/Fortune reporting is meas
 
 - [[sun-justin]] — Sun actor profile; full bribery-receipt arc ($175–190M total payments to Trump-family vehicles)
 - [[kompromat-as-operational-coordination-mechanism-captured-x-personal-leverage-variant]] — theme documenting the personal-leverage tier of the Sun-WLFI dispute; Witkoff arrest footage context
-- [[2025-01-19--justin-sun-75-million-investment]] — Sun's stake expansion to $75M and WLFI adviser appointment (January 2025); the investment that created the position frozen here
+- [[2025-01-19--justin-sun-75-million-investment]] — Sun's January 2025 purchase and $75M announcement; the investment that created the position frozen here
 - [[2025-02-27--sec-justin-sun-fraud-case-paused]] — SEC fraud case stay (February 2025); the alignment incentive that kept Sun publicly committed to WLFI despite the freeze
 - [[2025-05-23--trump-s-crypto-dinner-guests-admit-they-re-trying-to-buy-him]] — Sun's presidential dinner attendance as #1 $TRUMP holder (May 22, 2025); peak of Sun-Trump alignment, four months before rupture
 - [[2025-09-03--american-bitcoin-nasdaq-hut8-trump-sons]] — concurrent Trump-family crypto activity (American Bitcoin Nasdaq listing) September 3, 2025

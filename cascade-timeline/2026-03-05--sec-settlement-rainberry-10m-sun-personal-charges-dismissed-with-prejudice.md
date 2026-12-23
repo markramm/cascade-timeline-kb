@@ -63,13 +63,16 @@ sources:
 connections:
 - id: 2025-01-19--justin-sun-75-million-investment
   relationship: "earlier entry on Sun's World Liberty Financial investment"
-- id: 2025-02-28--justin-sun-sec-investigation-paused
-  relationship: "earlier entry: SEC investigation paused"
 - id: 2025-02-27--sec-justin-sun-fraud-case-paused
   relationship: "earlier entry: SEC case paused"
 - id: 2026-05-04--wlfi-token-new-all-time-lows-bloomberg-reports-undisclosed-private-sale
   relationship: "later entry on the World Liberty Financial token"
 corrections:
+- date: '2026-12-23'
+  was: 'Body gave CoinDesk''s ''about $75 million'' of World Liberty tokens without qualification.'
+  now: 'Added that $75 million is Sun''s announced total and that his company paid $45 million for tokens.'
+  why: 'World Liberty CTO declaration under penalty of perjury (N.D. Cal. 3:26-cv-03360, Doc. 40-6) identifies Blue Anthem wallet transactions of Nov. 25, 2024 and Jan. 19, 2025; read on chain through a public Ethereum node on 2026-12-23 they paid 30,000,000 USDC and 15,000,000 USDT. Sun complaint (N.D. Cal. Doc. 1; state complaint para 39) states $45 million.'
+  found_by: "reconcile-what-justin-sun-paid (tick1223i-a)"
 - date: '2026-12-09'
   was: "Title and body: Justin Sun's 'personal charges' were 'dismissed with prejudice' on March 5, as part of the proposed settlement."
   now: "On March 5 the SEC's letter (ECF 95) attached 'with prejudice' only to the remaining claims against Rainberry and said the judgment would also dismiss all claims against Sun, Tron Foundation and BitTorrent Foundation. The final judgment filed March 9 (ECF 98) dismisses the claims against Sun and the two foundations with prejudice. Title now says 'Claims Against Justin Sun Dismissed With Prejudice' and the body gives the two documents separately."
@@ -92,7 +95,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-23'
 - id: c2
   type: attribution
   value: No. 1:23-cv-02433
@@ -102,7 +105,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-23'
 - id: c3
   type: figure
   value: $10 million
@@ -112,7 +115,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-23'
 - id: c4
   type: attribution
   value: Section 17(a)(3)
@@ -122,7 +125,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-23'
 - id: c5
   type: attribution
   value: without admitting or denying
@@ -132,7 +135,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-23'
 - id: c6
   type: attribution
   value: dismissed with prejudice
@@ -142,7 +145,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-23'
 - id: c7
   type: attribution
   value: DISMISSED WITH PREJUDICE
@@ -152,7 +155,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: unreachable
-  checked: '2026-12-09'
+  checked: '2026-12-23'
 - id: c8
   type: quote
   value: I am very pleased to confirm that the SEC has moved to dismiss all claims against me, Tron Foundation, and BitTorrent Foundation
@@ -162,7 +165,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-23'
 - id: c9
   type: figure
   value: about $75 million
@@ -172,7 +175,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-23'
 - id: c10
   type: attribution
   value: paused last year
@@ -182,7 +185,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-23'
 - id: c11
   type: attribution
   value: sued the company
@@ -192,7 +195,17 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-09'
+  checked: '2026-12-23'
+- id: c12
+  type: figure
+  value: $45 million
+  qualifier: investments totaling
+  span: three billion from Blue Anthem’s investments totaling $45 million
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 On March 5, 2026, the SEC filed a proposed final judgment to settle its civil case against Justin Sun, Tron Foundation, BitTorrent Foundation and Rainberry, Inc. The case is SEC v. Sun, No. 1:23-cv-02433, in the Southern District of New York. If the court approved it, the SEC said, the judgment would order Rainberry to pay a $10 million civil penalty and permanently enjoin it from violating Section 17(a)(3) of the Securities Act.
@@ -203,6 +216,6 @@ A final judgment followed. It states that all of the SEC's claims against Sun, T
 
 According to the SEC, the defendants consented to the judgment without admitting or denying the allegations as to Rainberry. Sun wrote on X, as Decrypt quoted him: "I am very pleased to confirm that the SEC has moved to dismiss all claims against me, Tron Foundation, and BitTorrent Foundation."
 
-CoinDesk reported that Sun bought about $75 million worth of World Liberty Financial tokens, and that the SEC's case against him was paused last year. CNBC later reported that Sun sued World Liberty Financial, alleging that it froze his holdings.
+CoinDesk reported that Sun bought about $75 million worth of World Liberty Financial tokens, and that the SEC's case against him was paused last year. His own complaint puts Blue Anthem's investments at $45 million. CNBC later reported that Sun sued World Liberty Financial, alleging that it froze his holdings.
 
-Related entries: [[2025-01-19--justin-sun-75-million-investment]] · [[2025-02-27--sec-justin-sun-fraud-case-paused]] · [[2025-02-28--justin-sun-sec-investigation-paused]] · [[2026-04-21--sun-sues-wlfi-frozen-assets-sworn-litigation-disclosure]] · [[2026-05-04--wlfi-token-new-all-time-lows-bloomberg-reports-undisclosed-private-sale]]
+Related entries: [[2025-01-19--justin-sun-75-million-investment]] · [[2025-02-27--sec-justin-sun-fraud-case-paused]] · [[2026-04-21--sun-sues-wlfi-frozen-assets-sworn-litigation-disclosure]] · [[2026-05-04--wlfi-token-new-all-time-lows-bloomberg-reports-undisclosed-private-sale]]

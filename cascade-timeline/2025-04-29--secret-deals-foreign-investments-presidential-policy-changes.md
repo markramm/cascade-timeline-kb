@@ -5,8 +5,7 @@ date: 2025-04-29
 title: Trump's World Liberty Financial Reveals Major Foreign Crypto Investments
 description: An investigation revealed that Trump's cryptocurrency firm, World Liberty
   Financial, engaged in questionable foreign investment practices. The company received
-  $2 billion from an Abu Dhabi state-backed firm and $75 million from Chinese investor
-  Justin Sun, raising significant conflict of interest concerns about potential policy
+  $2 billion from an Abu Dhabi state-backed firm and purchases by Chinese-born investor Justin Sun (he announced $75 million; his complaint says $45 million), raising significant conflict of interest concerns about potential policy
   influence.
 status: confirmed
 importance: 8
@@ -48,6 +47,12 @@ capture_lanes:
 - Financial Capture
 - Intelligence Penetration
 - Executive Power Expansion
+corrections:
+- date: '2026-12-23'
+  was: '$75 million from Chinese investor Justin Sun.'
+  now: 'Sun announced $75 million; his company''s documented token purchases are $45 million.'
+  why: 'World Liberty CTO declaration under penalty of perjury (N.D. Cal. 3:26-cv-03360, Doc. 40-6) identifies Blue Anthem wallet transactions of Nov. 25, 2024 and Jan. 19, 2025; read on chain through a public Ethereum node on 2026-12-23 they paid 30,000,000 USDC and 15,000,000 USDT. Sun complaint (N.D. Cal. Doc. 1; state complaint para 39) states $45 million.'
+  found_by: "reconcile-what-justin-sun-paid (tick1223i-a)"
 ---
 
-Trump's cryptocurrency firm, World Liberty Financial, made $550 million through secret payments from foreign entities, including a $2 billion investment from an Abu Dhabi state-backed firm and $75 million from Chinese investor Justin Sun, raising significant conflict of interest concerns.
+Trump's cryptocurrency firm, World Liberty Financial, made $550 million through secret payments from foreign entities, including a $2 billion investment from an Abu Dhabi state-backed firm and purchases by Chinese-born investor Justin Sun (he announced $75 million; his complaint says $45 million), raising significant conflict of interest concerns.

@@ -58,9 +58,15 @@ coverage:
   - url: "https://theramm.transparencycascade.org/p/why-im-digging-into-data-colonialism"
     title: "Why I'm Digging Into Data Colonialism"
     publication: theramm
+corrections:
+- date: '2026-12-23'
+  was: 'Called Sun''s complaint against World Liberty sworn.'
+  now: 'The complaint is unverified. The $45 million is also borne out by World Liberty''s declaration and on-chain records.'
+  why: 'World Liberty CTO declaration under penalty of perjury (N.D. Cal. 3:26-cv-03360, Doc. 40-6) identifies Blue Anthem wallet transactions of Nov. 25, 2024 and Jan. 19, 2025; read on chain through a public Ethereum node on 2026-12-23 they paid 30,000,000 USDC and 15,000,000 USDT. Sun complaint (N.D. Cal. Doc. 1; state complaint para 39) states $45 million.'
+  found_by: "reconcile-what-justin-sun-paid (tick1223i-a)"
 ---
-World Liberty Financial, a cryptocurrency venture co-founded by Trump's associates, announced the launch of USD1, a stablecoin pegged 1-to-1 to the U.S. dollar. Some coverage tied the launch to a partnership with Binance and to Justin Sun's $75 million; Sun's money bought WLFI tokens, not USD1 ($45 million by his own sworn complaint; $75 million by his January 2025 posts).
+World Liberty Financial, a cryptocurrency venture co-founded by Trump's associates, announced the launch of USD1, a stablecoin pegged 1-to-1 to the U.S. dollar. Some coverage tied the launch to a partnership with Binance and to Justin Sun's $75 million; Sun's money bought WLFI tokens, not USD1 ($45 million by his own complaint; $75 million by his January 2025 posts).
 
 ## Correction (2026-12-09)
 
-An earlier version said the USD1 launch was backed by a $75 million investment from Justin Sun. Sun's purchases were of WLFI tokens, not USD1. His sworn complaint in Sun v. World Liberty puts what he paid at $45 million; $75 million is the total he announced in January 2025 posts.
+An earlier version said the USD1 launch was backed by a $75 million investment from Justin Sun. Sun's purchases were of WLFI tokens, not USD1. His complaint in Sun v. World Liberty puts what he paid at $45 million; $75 million is the total he announced in January 2025 posts.

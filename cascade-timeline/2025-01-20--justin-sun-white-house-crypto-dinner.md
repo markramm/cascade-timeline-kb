@@ -42,6 +42,12 @@ sources:
   date: '2025-05-23'
   tier: 1
 notes: Sen. Richard Blumenthal called this "an unprecedented, pay-to-play scheme to provide access to the presidency to the highest bidder." Bloomberg analysis showed most top $TRUMP holders used foreign exchanges off-limits to US residents. The Trump family directly earned up to $56 million from Sun's investment through their 75% fee structure. SEC mysteriously paused fraud case after Sun's investment, suggesting quid pro quo.
+corrections:
+- date: '2026-12-23'
+  was: 'Body and 2026-08-28 note treated $75 million invested, about $56 million to the Trump family and $93 million total as supported.'
+  now: '$75 million is Sun''s announcement; his company paid $45 million for tokens. The derived figures are withdrawn.'
+  why: 'World Liberty CTO declaration under penalty of perjury (N.D. Cal. 3:26-cv-03360, Doc. 40-6) identifies Blue Anthem wallet transactions of Nov. 25, 2024 and Jan. 19, 2025; read on chain through a public Ethereum node on 2026-12-23 they paid 30,000,000 USDC and 15,000,000 USDT. Sun complaint (N.D. Cal. Doc. 1; state complaint para 39) states $45 million.'
+  found_by: "reconcile-what-justin-sun-paid (tick1223i-a)"
 ---
 
 Chinese crypto billionaire Justin Sun invested $75 million in Trump's World Liberty Financial (75% of proceeds go to Trump family as fees, netting them ~$56 million) and over $20 million in $TRUMP memecoin, totaling $93+ million in Trump crypto ventures. Sun attended a May 2025 black-tie gala at Trump's Virginia golf club where he received a $100,000 Trump Golden Tourbillon watch. The SEC paused its 2023 fraud charges against Sun after his investment announcement.
@@ -80,3 +86,8 @@ is to re-date the entry to the documented May 2025 gala, correct the venue, and 
 House framing entirely — or split it into an investment entry and a gala entry, which is probably
 cleaner since the $75M investment and the gala are separate occurrences. **Do not restore
 `status: confirmed` until the date and venue match a source.**
+
+## Correction, 2026-12-23
+
+The $75 million, the roughly $56 million family share derived from it and the $93 million total above should not be used. Sun announced $75 million in January 2025. His complaint and on-chain records show his company paid $45 million for World Liberty tokens. See [[2025-01-19--justin-sun-75-million-investment]].
+

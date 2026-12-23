@@ -59,6 +59,11 @@ capture_lanes:
 - Regulatory Capture
 coverage: []
 corrections:
+- date: '2026-12-23'
+  was: 'The $45 million and $75 million figures were flagged as unreconciled, possibly describing a tranche and a total.'
+  now: '$45 million is the total paid; $75 million is Sun''s announcement.'
+  why: 'World Liberty CTO declaration under penalty of perjury (N.D. Cal. 3:26-cv-03360, Doc. 40-6) identifies Blue Anthem wallet transactions of Nov. 25, 2024 and Jan. 19, 2025; read on chain through a public Ethereum node on 2026-12-23 they paid 30,000,000 USDC and 15,000,000 USDT. Sun complaint (N.D. Cal. Doc. 1; state complaint para 39) states $45 million.'
+  found_by: "reconcile-what-justin-sun-paid (tick1223i-a)"
 - date: '2026-10-08'
   was: "Per CoinDesk, Sun posted on X (formerly Twitter) referencing an earlier date ... available for this pass."
   now: "Per CoinDesk, Sun said in a post on X that he had \"tried in good faith to resolve this situation,\" and added: \"I also want the community to know that I strongly oppose the new governance proposal World Liberty published on April 15.\" April 15 is the date WLFI published its governance proposal."
@@ -69,60 +74,6 @@ corrections:
   now: "one party's allegation in an unverified civil complaint, not an adjudicated fact."
   why: "https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf (Doc. 1, 52 pp.) — caption 'COMPLAINT', no verification page or declaration under penalty of perjury; signed '/s/ Robert A. Van Nest' for counsel; https://www.coindesk.com/policy/2026/04/21/tron-s-justin-sun-sues-trump-linked-world-liberty-financial-over-frozen-assets never calls it sworn"
   found_by: "timeline fact-check slice 1 2026-10-08"
-verification: captured
-claims:
-- id: c0
-  type: quote
-  value: "strongly oppose the new governance proposal World Liberty published on April 15"
-  qualifier: "Sun"
-  span: "I also want the community to know that I strongly oppose the new governance proposal World Liberty published on April 15,\" Sun said in his post."
-  url: https://www.coindesk.com/policy/2026/04/21/tron-s-justin-sun-sues-trump-linked-world-liberty-financial-over-frozen-assets
-  read: fetched
-  source_kind: secondary
-- id: c1
-  type: attribution
-  value: "COMPLAINT"
-  qualifier: ""
-  span: "COMPLAINT"
-  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf
-  read: fetched
-  source_kind: primary
-- type: date
-  value: August 20, 2026
-  span: Pursuant to the Court’s direction at the August 20, 2026, hearing on the Motion to Compel
-  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.67.0.pdf
-  read: fetched
-  source_kind: primary
-  id: u1
-  outcome: verified
-  checked: '2026-12-09'
-- type: attribution
-  value: maybe a majority
-  span: that at least some -- maybe a majority of the claims -- are
-  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.65.0.pdf
-  read: fetched
-  source_kind: primary
-  id: u2
-  outcome: verified
-  checked: '2026-12-09'
-- type: attribution
-  value: a statement listing the claims to be sent to arbitration
-  span: The parties will jointly file by August 27, 2026, a statement listing the claims to be sent to arbitration.
-  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.64.0.pdf
-  read: fetched
-  source_kind: primary
-  id: u3
-  outcome: verified
-  checked: '2026-12-09'
-- type: attribution
-  value: remains pending
-  span: request that remains pending). See ECF No. 40 at Relief Requested.
-  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.74.0.pdf
-  read: fetched
-  source_kind: primary
-  id: u4
-  outcome: verified
-  checked: '2026-12-09'
 updates:
 - date: '2026-08-20'
   date_kind: hearing date
@@ -136,6 +87,64 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: sun-v-world-liberty
+verification: captured
+claims:
+- id: c0
+  type: quote
+  value: strongly oppose the new governance proposal World Liberty published on April 15
+  qualifier: Sun
+  span: I also want the community to know that I strongly oppose the new governance proposal World Liberty published on April 15," Sun said in his post.
+  url: https://www.coindesk.com/policy/2026/04/21/tron-s-justin-sun-sues-trump-linked-world-liberty-financial-over-frozen-assets
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c1
+  type: attribution
+  value: COMPLAINT
+  qualifier: ''
+  span: COMPLAINT
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: August 20, 2026
+  span: Pursuant to the Court’s direction at the August 20, 2026, hearing on the Motion to Compel
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.67.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-23'
+- type: attribution
+  value: maybe a majority
+  span: that at least some -- maybe a majority of the claims -- are
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.65.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-23'
+- type: attribution
+  value: a statement listing the claims to be sent to arbitration
+  span: The parties will jointly file by August 27, 2026, a statement listing the claims to be sent to arbitration.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.64.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-23'
+- type: attribution
+  value: remains pending
+  span: request that remains pending). See ECF No. 40 at Relief Requested.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.74.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 On **April 21, 2026** (filing date), **Justin Sun** and two affiliated entities — **Blue Anthem Limited** and **Black Anthem Limited** — filed a civil complaint against **World Liberty Financial LLC** in the **U.S. District Court for the Northern District of California**, case **3:26-cv-03360**, assigned to **Judge James Donato**. The complaint alleges breach of contract, fraudulent misrepresentation, and related claims arising from WLFI's freeze of Sun's WLFI-token holdings. **Everything below attributed to "the complaint" or "Sun alleges" is one party's allegation in an unverified civil complaint, not an adjudicated fact** — WLFI had not filed a public response as of this entry, and no court has ruled on the merits of these allegations.
@@ -161,7 +170,7 @@ This entry documents the **filing**, not the underlying dispute's merits and not
 
 ### The investment figure the complaint asserts
 
-Per CoinDesk's direct quotation of the complaint: **"At that pivotal time for World Liberty, Mr. Sun invested $45 million to purchase $WLFI tokens from World Liberty."** This $45 million figure is **the complaint's own stated investment amount** — distinct from the $75 million total WLFI stake figure used elsewhere in this KB's Sun coverage (which appears to aggregate Sun's November 2024 and January 2025 purchases plus bonus-token allocations). The $45M figure and the $75M figure are not reconciled in the sources gathered here; both trace to different documents (the April 2026 complaint vs. earlier reporting on Sun's cumulative WLFI position) and should not be treated as interchangeable without further verification. **Research gap, flagged rather than silently resolved.**
+Per CoinDesk's direct quotation of the complaint: **"At that pivotal time for World Liberty, Mr. Sun invested $45 million to purchase $WLFI tokens from World Liberty."** The figures were reconciled on 2026-12-23. The $45 million is what Sun's company paid: $30 million in November 2024 and $15 million in January 2025. The $75 million is the total Sun announced in January 2025. The one billion adviser tokens were not bought. See [[2025-01-19--justin-sun-75-million-investment]].
 
 The complaint does **not**, per the CoinDesk reporting available, state a specific dollar figure for the amount of tokens currently frozen as of the April 21, 2026 filing — CoinDesk's coverage of this filing describes the freeze qualitatively ("unfairly locked up his $WLFI holdings") rather than quantifying it. The $107 million frozen-value figure belongs to the September 4, 2025 blacklisting event, reported at that time; whether that figure still describes the frozen amount as of the April 2026 filing is not confirmed in the sourcing for this entry.
 
@@ -204,7 +213,7 @@ Litigation between two parties who both benefited from the Trump-crypto alignmen
 
 ## Research Gaps
 
-- [ ] **Reconciliation of the $45M complaint figure against the $75M cumulative WLFI investment figure** used elsewhere in this KB's Sun coverage — these may describe different things (a single tranche vs. total position) but the complaint's own $45M framing as "at that pivotal time" is ambiguous without the underlying paragraph context.
+- [x] **$45M against $75M**: settled 2026-12-23; see the investment figure section above.
 - [ ] **Precise identity and structure of Blue Anthem Limited and Black Anthem Limited** — their relationship to Sun personally (wholly owned vehicles, investment funds, other) is not established in the sourcing for this entry.
 - [ ] **Full complaint text** — this entry relies on CoinDesk's direct quotations rather than the underlying PDF; CourtListener's docket entry for the initial complaint was not independently retrieved (the docket confirms the case's existence, parties, judge, and filing date, but the specific complaint document was not pulled). The complaint document itself was not fetched.
 - [ ] **The specific dollar amount of tokens frozen as of April 21, 2026** — not stated in the CoinDesk coverage available; whether it matches, exceeds, or is less than the September 2025 $107M figure is unconfirmed.
