@@ -27,6 +27,11 @@ sources:
     publisher: USAspending.gov (Treasury)
     date: '2026-10-01'
     tier: 1
+  - title: "USAspending API: 70CMSW26D00000016 (El Centro), modification P00001 of Nov. 9, 2026"
+    url: https://api.usaspending.gov/api/v2/awards/CONT_IDV_70CMSW26D00000016_7012/
+    publisher: USAspending.gov (Treasury)
+    date: '2026-11-09'
+    tier: 1
 related_events:
   - 2026-09-21--dhs-awards-7-3b-idiq-detention-contracts-five-states
   - 2026-09-20--dhs-signs-1-2b-gardaworld-contract-florence-az-detention
@@ -45,3 +50,5 @@ By contrast, two earlier IDIQs to Burrow Global JV (signed September 12; Los Fre
 - Burrow Global: 70CMSW26FR0000082 `obligated_amount 21425669.5`, 70CMSW26FR0000083 `26534641.32`, both start 2026-09-21 (idvs/awards child_awards endpoint).
 
 Note: USAspending dates the five awards September 20; the 09-21 entry above uses September 21 (reporting date).
+
+**Update, Dec. 23, 2026:** A modification (P00001) dated Nov. 9 moved the two largest and smallest ceilings between El Paso and El Centro. USAspending's transaction record says it reduced El Paso's (70CMSW26D00000013) "FROM $2,222,732,348.00 TO $1,200,000,000.00" and raised El Centro's (70CMSW26D00000016) "FROM $1,200,000,000.00 TO $2,222,732,348.00". The $2,222,732,348 figure for El Paso in the span below is the Oct. 1 reading. The $7.3 billion total is unchanged.

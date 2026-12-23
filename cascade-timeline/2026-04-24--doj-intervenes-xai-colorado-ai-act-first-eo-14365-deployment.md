@@ -20,6 +20,11 @@ actors:
   - Philip Weiser
   - State of Colorado
 sources:
+  - title: "Notice of Dismissal Without Prejudice, X.AI LLC v. Weiser, Doc. 31 (D. Colo.)"
+    url: https://storage.courtlistener.com/recap/gov.uscourts.cod.253513/gov.uscourts.cod.253513.31.0.pdf
+    publisher: U.S. District Court for the District of Colorado (via CourtListener)
+    date: '2026-12-18'
+    tier: 1
   - title: "DOJ Joins xAI in Lawsuit Challenging Colorado AI Act"
     url: https://www.jenner.com/en/news-insights/client-alerts/doj-joins-xai-in-lawsuit-challenging-colorado-ai-act
     publisher: Jenner & Block
@@ -46,6 +51,8 @@ sources:
     date: '2026-05-01'
     tier: 1
 related_events:
+  - 2026-12-18--xai-dismisses-its-colorado-ai-law-suit-without-prejudice
+  - 2026-12-09--colorado-ag-files-final-automated-decision-and-chatbot-rules-effective-january-14-2027
   - 2025-12-11--eo-14365-ai-preemption-doj-litigation-task-force-against-state-ai-laws
   - 2026-06-04--great-american-ai-act-discussion-draft-three-year-state-preemption
   - 2026-03-16--warren-questions-xai-grok-classified-access
@@ -67,3 +74,5 @@ That is the structurally interesting part, and it is a shape this corpus has rec
 Note also who is on which side. xAI holds a **$200 million Pentagon Grok contract** (July 2025) and has been the subject of congressional questions about classified-data access (March 2026). The federal government intervened as co-plaintiff in interest alongside a major federal AI vendor, against a state rule governing discrimination in lending, insurance, and hiring.
 
 **Sourcing note.** Dates, docket number, case caption, and the terms of the April 27 order are consistent across Jenner & Block, Norton Rose Fulbright, and HR Dive, with DOJ's complaint in intervention public at justice.gov. **Correction (2026-10-20):** this entry originally called the intervention the "first practical deployment" of the Task Force and said the complaint was unread, with DOJ's "preemption theory" taken from law-firm analyses. The complaint has since been read: it pleads Equal Protection only, with no preemption, Commerce Clause or First Amendment count, and does not mention the Task Force. The capture ledger's framing described DOJ as having "intervened" on April 24 without recording the April 27 stay; the stay is the consequential fact and is added here. The ledger's claim that "five states have enacted counter-shield legislation" is **not carried** — it was not verified against a primary list, and per corpus discipline a count of that kind needs the statutes parsed state by state rather than inherited.
+
+**Later history (added 2026-12-23).** X.AI dismissed its suit without prejudice on December 18, 2026. The notice is signed for X.AI alone. The account above of the April 27 stay and of the Act being unenforced describes the posture before that filing. What the dismissal does to the stay, and to the United States' complaint in intervention, was not settled by any docket entry read on December 23. See [[2026-12-18--xai-dismisses-its-colorado-ai-law-suit-without-prejudice]].
