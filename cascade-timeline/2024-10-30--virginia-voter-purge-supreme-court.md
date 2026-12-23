@@ -21,6 +21,16 @@ capture_lanes:
 - International Kleptocracy
 status: confirmed
 sources:
+- url: https://www.justice.gov/crt/media/1373371/dl
+  title: "Complaint, United States v. Commonwealth of Virginia, No. 1:24-cv-01807"
+  date: 2024-10-11
+  tier: 1
+  outlet: "U.S. Department of Justice"
+- url: https://wset.com/news/local/governor-glenn-youngkin-signs-executive-order-aiming-to-enhance-virginias-election-security-democrat-republican-paper-ballots-voting-machines-ballot-drop-box-department-of-elections-virginia-august-2024
+  title: "Governor Youngkin signs executive order aiming to enhance Virginia's election security"
+  date: 2024-08-07
+  tier: 2
+  outlet: "WSET"
 - title: Supreme Court allows Virginia to remove suspected non-citizens from voter rolls
   url: https://www.scotusblog.com/2024/10/supreme-court-allows-virginia-to-remove-suspected-non-citizens-from-voter-rolls
   outlet: SCOTUSblog
@@ -191,13 +201,44 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-11-15'
+- id: c16
+  type: figure
+  value: "Thirty-Five"
+  qualifier: "Executive Order Number"
+  span: "Executive Order Number Thirty-Five: Comprehensive Election Security Protecting Legal Voters and Accurate Counting (Aug. 7, 2024)"
+  url: https://www.justice.gov/crt/media/1373371/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c17
+  type: date
+  value: "August 7, 2024"
+  qualifier: "the day the Governor issued Executive Order 35"
+  span: "On August 7, 2024, 90 days before the November 5, 2024, federal General Election, the Virginia Governor issued Executive Order 35."
+  url: https://www.justice.gov/crt/media/1373371/dl
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c18
+  type: attribution
+  value: "Executive Order 35"
+  qualifier: "Governor Glenn Youngkin"
+  span: "Governor Glenn Youngkin (R-Virginia) issued Executive Order 35 on Wednesday"
+  url: https://wset.com/news/local/governor-glenn-youngkin-signs-executive-order-aiming-to-enhance-virginias-election-security-democrat-republican-paper-ballots-voting-machines-ballot-drop-box-department-of-elections-virginia-august-2024
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 The Supreme Court on Wednesday temporarily blocked an order by a federal judge that would have required Virginia to return more than 1,600 people to the voter rolls. U.S. District Judge Patricia Tolliver Giles found that since early August the state had canceled the registration of more than 1,600 voters, at least some of whom were U.S. citizens eligible to vote, under a program intended to remove suspected noncitizens from the voting rolls.
 
 In a brief unsigned order, the justices granted Virginia's request to put the order on hold while a challenge to it continues. The justices did not provide any reasoning for their decision. Of the justices, Sotomayor, Kagan and Jackson would have denied the state's request.
 
-The program rested on an Aug. 7 executive order by Governor Glenn Youngkin. The Biden administration and the private challengers contend that the order violates the National Voter Registration Act's quiet period provision, which generally prohibits states from systematically removing ineligible voters within 90 days of a federal election.
+The program rested on Executive Order 35, which Governor Glenn Youngkin issued on August 7, 2024. The Biden administration and the private challengers contend that the order violates the National Voter Registration Act's quiet period provision, which generally prohibits states from systematically removing ineligible voters within 90 days of a federal election.
+
 
 ## Parties, mechanism and dispute
 
@@ -212,3 +253,7 @@ Under the executive order, according to SCOTUSblog, the state's department of mo
 - The phrase "clear violation" was this entry's wording, not a holding. It is removed.
 - The dead NPR URL is replaced with SCOTUSblog. Restored from sources read: a party as the Court's docket lists it, the 90-day quiet period beginning on the day of the order, and the DMV data mechanism. The earlier statement about naturalized citizens and outdated DMV records stays out; no source read carries it.
 - Basis: [[vt-flagged-voter-table-reconciliation-2026-11-15]].
+
+## Additions (2026-12-23)
+
+- Added the executive order's number, 35, and its full date.
