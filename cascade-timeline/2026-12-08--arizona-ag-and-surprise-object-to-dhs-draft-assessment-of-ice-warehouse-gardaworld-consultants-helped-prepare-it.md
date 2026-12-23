@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-12-08--arizona-ag-and-surprise-object-to-dhs-draft-assessment-of-ice-warehouse-gardaworld-consultants-helped-prepare-it
 date: '2026-12-08'
-title: Arizona AG and Surprise Object to DHS Draft Assessment of ICE Warehouse; Which GardaWorld Consultants Helped Prepare
+title: Arizona AG and Surprise Object to DHS Draft Assessment of ICE Warehouse, Which GardaWorld Consultants Helped Prepare
 importance: 6
 status: confirmed
 captured_by: investigation-research
