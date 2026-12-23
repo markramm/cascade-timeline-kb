@@ -52,6 +52,12 @@ capture_lanes:
   - Detention Industrial Complex
   - Private Real Estate Capital Extraction
 coverage: []
+corrections:
+- date: '2026-12-23'
+  was: "A WEXMAC-TITUS federal-buyer-of-last-resort function."
+  now: "DHS was the buyer; no record we hold ties this purchase to WEXMAC-TITUS."
+  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
 On February 2, 2026, the U.S. Department of Homeland Security acquired a 518,140–520,000 square-foot Class A warehouse at 3501 Mountain Road in Upper Bern Township, Berks County, Pennsylvania from **PCCP LLC** — operating through its entity "3501 Mountain Road Owner LLC" — for **$87.4 million**. PCCP had acquired the same property in September 2024 for $57.5 million from a joint venture of Transwestern Development Co. and QuadReal Property Group, financing the purchase with a **$46.4 million acquisition loan from Heitman Capital Management** (maturity 2027). The federal sale produced a $29.9 million gross gain — a 52% markup on a 17-month hold — on a building that was vacant at acquisition and had no commercial tenant at time of sale to DHS.
@@ -72,7 +78,7 @@ The PCCP / Upper Bern transaction adds a third structural specimen to the lender
 - **DWS/RREEF (Salt Lake City)**: Deutsche Bank subsidiary extracts $145.4M from private fund LLC with minimal US securities disclosure.
 - **Heitman/PCCP (Upper Bern, PA)**: Private real-estate credit lender (Heitman Capital Management, a Chicago-based institutional real-estate investment manager) holds a high-LTV loan against a vacant speculative warehouse. A DHS purchase 17 months into a 30-month window retires the loan at par and produces a 3.7x+ equity multiple for PCCP.
 
-The common structure: a high-LTV loan against a vacant or underperforming commercial property; federal purchase at premium pricing that retires the loan cleanly and converts the lender's collateral from an occupancy-risk position into cash. The PCCP / Heitman case is the clearest example yet of a private-credit lender benefiting from the WEXMAC-TITUS federal-buyer-of-last-resort function.
+The common structure: a high-LTV loan against a vacant or underperforming commercial property; federal purchase at premium pricing that retires the loan cleanly and converts the lender's collateral from an occupancy-risk position into cash. The PCCP / Heitman case is the clearest example yet of a private-credit lender benefiting from DHS acting as federal buyer of last resort.
 
 **No personnel-capture leg**: PCCP is privately held. No Trump administration officials hold PCCP equity positions in the ProPublica financial disclosures database. The absence of personnel-capture conflicts makes Upper Bern structurally identical to the PNK Social Circle pattern: capture operates entirely through the transaction, not through prior equity alignment between seller and approving officials. See [[2026-02-03--dhs-purchases-carlyle-oakwood-ga-warehouse]] for the contrasting Carlyle pattern (22 officials with equity conflicts).
 
@@ -85,7 +91,7 @@ DHS planned to convert the Berks County warehouse to an approximately 1,500-bed 
 - [ ] Whether PCCP's Heitman loan was in fact repaid from the DHS sale proceeds, or whether a different refinancing occurred
 - [ ] Whether Transwestern Development Co. or QuadReal Property Group had any prior awareness of federal interest in the property before PCCP's acquisition
 - [ ] PCCP's other speculative warehouse acquisitions in Pennsylvania or adjacent states during 2024–2026 — potential additional properties in the DHS pipeline
-- [ ] Heitman Capital Management's total commercial real estate loan book exposure to WEXMAC-TITUS adjacent properties
+- [ ] Heitman Capital Management's total commercial real estate loan book exposure to properties near detention-warehouse sites
 
 ## Related Entries
 

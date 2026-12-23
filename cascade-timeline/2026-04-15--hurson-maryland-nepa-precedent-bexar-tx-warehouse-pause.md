@@ -122,6 +122,11 @@ corrections:
   now: "San Antonio Current (April 30, 2026) reported the San Antonio project on pause after NEPA lawsuits elsewhere, including the Maryland ruling; it reported on August 31, 2026 that ICE had awarded the site's operation contract to GardaWorld Federal Services."
   why: "https://www.sacurrent.com/news/san-antonio-news/legal-fights-put-san-antonio-ice-warehouse-on-pause/ — article never mentions GardaWorld; Aug 31, 2026 SA Current reports the GardaWorld award"
   found_by: "timeline fact-check slice 1 2026-10-08"
+- date: '2026-12-23'
+  was: "DHS's procurement vehicle was specifically designed to avoid environmental review of acquisitions."
+  now: "The statement is attributed to the RAMM article, with what our records show. The 'designed to avoid' reading is removed."
+  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 verification: captured
 claims:
 - id: c0
@@ -185,7 +190,7 @@ The NEPA challenge mechanism operates as a forcing function: even a preliminary 
 
 The Bexar pause is the clearest documented instance of legal-precedent transplantation within the WEXMAC-TITUS litigation cluster. Commissioner Calvert's comparison of his county resolution to the Maryland AG's suit — before any court filing in Texas — shows the mechanism operating at the pre-litigation stage: the existence of a winning NEPA theory in another jurisdiction changes local officials' assessment of what is achievable, which changes their public posture, which creates political pressure complementary to the legal challenge.
 
-The "Surprise" RAMM article (May 7, 2026) documents the Mayes lawsuit and Roxbury as instances of NEPA being deployed as a check on the WEXMAC-TITUS architecture, noting that DHS's procurement vehicle was specifically designed to avoid the environmental-review mechanisms that would otherwise slow or expose acquisitions.
+The "Surprise" RAMM article (May 7, 2026) documents the Mayes lawsuit and Roxbury as instances of NEPA being deployed as a check on the warehouse program. That article said the warehouses were purchased through WEXMAC-TITUS in a way that avoided environmental review. No record we hold shows a warehouse bought through WEXMAC-TITUS; the purchase agreements are unread. WEXMAC orders bought conversion or operating work.
 
 ## Research Gaps
 

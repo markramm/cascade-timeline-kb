@@ -48,9 +48,15 @@ capture_lanes:
 - Detention Industrial Complex
 - Alumni-Firm Procurement Capture
 - Investment Bank Warehouse Seller
+corrections:
+- date: '2026-12-23'
+  was: "Procurement routed through WEXMAC-TITUS rather than GSA, so Forst's agency was bypassed."
+  now: "Title passed by deed; no record we hold shows the purchase went through WEXMAC-TITUS or what part GSA had."
+  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
-In mid- to late-February 2026, a Delaware entity called **DG Roxbury Property Owner LP** — a joint venture of **Goldman Sachs Asset Management** and **Dalfen Industrial** — sold a 470,000-square-foot vacant industrial warehouse in Roxbury, New Jersey to the U.S. Department of Homeland Security for **$129.3 million**. The sale represented a **~137% markup** over the property's prior valuation. The property was the fourth-largest WEXMAC-TITUS transaction in the eleven-warehouse initial buildout.
+In mid- to late-February 2026, a Delaware entity called **DG Roxbury Property Owner LP** — a joint venture of **Goldman Sachs Asset Management** and **Dalfen Industrial** — sold a 470,000-square-foot vacant industrial warehouse in Roxbury, New Jersey to the U.S. Department of Homeland Security for **$129.3 million**. The sale represented a **~137% markup** over the property's prior valuation. The property was one of the eleven warehouses in the initial buildout.
 
 ## Transaction Details
 
@@ -58,7 +64,7 @@ In mid- to late-February 2026, a Delaware entity called **DG Roxbury Property Ow
 - **Seller**: DG Roxbury Property Owner LP (Goldman Sachs Asset Management + Dalfen Industrial JV)
 - **Purchase price**: $129.3 million
 - **Markup**: ~137% over value
-- **Procurement vehicle**: WEXMAC-TITUS
+- **Acquisition instrument**: deed made February 19, 2026 and recorded February 25. No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread.
 
 ## The Forst Alumni Conflict
 
@@ -76,7 +82,7 @@ Per his ProPublica disclosure, Forst retains approximately **$1.8M–$6.1M+ in o
 - **GS Capital Partners VI PMD QP Fund, LP**: $250K–$500K
 - **Healthcare coverage** ongoing since December 2011 for Forst and spouse
 
-The Roxbury transaction closed **under Forst's GSA tenure** while Goldman Sachs Asset Management — the division he formerly co-led — was the selling party. The procurement routed through WEXMAC-TITUS (Navy) rather than GSA (his agency's normal authority), meaning Forst's agency was *bypassed* on a transaction in which his alumni firm was the seller and his direct financial exposure was material.
+The Roxbury transaction closed **under Forst's GSA tenure** while Goldman Sachs Asset Management — the division he formerly co-led — was the selling party. His alumni firm was the seller and his direct financial exposure was material. No record we hold shows the purchase went through WEXMAC-TITUS or what part GSA had in it.
 
 ## The Dalfen Industrial Partner
 
@@ -98,7 +104,7 @@ Combined Goldman direct-seller and lender exposure across just these two transac
 
 ## Significance
 
-The Roxbury transaction is the case study for the **alumni-firm procurement capture** pattern. A GSA Administrator retains material financial exposure to a major investment bank that previously employed him — and whose asset-management division he formerly co-led. The procurement architecture through which the bank sells to the federal government routes *around* the administrator's agency (via WEXMAC-TITUS). The result is a formal separation between agency responsibility and agency-administrator conflict — while the financial benefit to the administrator's retained Goldman PE positions flows through regardless.
+The Roxbury transaction is the case study for the **alumni-firm procurement capture** pattern. A GSA Administrator retains material financial exposure to a major investment bank that previously employed him — and whose asset-management division he formerly co-led. Who negotiated the purchase for the government is not established: the purchase agreement is unread.
 
 This is the cleanest single-transaction illustration of the Forst-specific conflict structure documented in the research record.
 
@@ -107,7 +113,7 @@ This is the cleanest single-transaction illustration of the Forst-specific confl
 - [ ] Specific deed date — sources indicate late February 2026 but the exact date is not yet pinned down
 - [ ] DG Roxbury Property Owner LP's complete ownership structure and the Goldman Sachs Asset Management fund vehicle
 - [ ] Dalfen Industrial's full U.S. industrial portfolio and its overlap with Carlyle, Blue Owl, or Rockefeller-adjacent properties
-- [ ] Whether Forst filed any specific recusal on Goldman-related WEXMAC-TITUS matters
+- [ ] Whether Forst filed any specific recusal on Goldman-related warehouse matters
 - [ ] The acquisition date and purchase price of the Roxbury property by the Goldman/Dalfen JV (needed to compute the markup multiple)
 - [ ] The operating-contract status for Roxbury — who will run the detention facility?
 

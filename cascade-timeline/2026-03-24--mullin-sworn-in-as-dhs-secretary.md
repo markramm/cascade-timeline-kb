@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-03-24--mullin-sworn-in-as-dhs-secretary
 date: '2026-03-24'
-title: 'Markwayne Mullin Sworn In as DHS Secretary After 54-45 Senate Confirmation; Immediately Pauses WEXMAC-TITUS Warehouse Detention Buildout'
+title: 'Markwayne Mullin Sworn In as DHS Secretary After 54-45 Senate Confirmation; Immediately Pauses Warehouse Detention Buildout'
 importance: 8
 status: confirmed
 actors:
@@ -80,6 +80,12 @@ coverage:
     title: "CoreCivic's Bullish Outlook on Detention Center Profits: No Material Change"
     date: '2026-05-07'
     publication: theramm
+corrections:
+- date: '2026-12-23'
+  was: "Title and body: the 11 warehouses were the asset cohort of the WEXMAC-TITUS Navy procurement bypass."
+  now: "Title and body no longer tie the purchases to WEXMAC-TITUS."
+  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
 The U.S. Senate confirmed Sen. Markwayne Mullin (R-OK) as the ninth Secretary of the Department of Homeland Security on March 23, 2026, in a 54-45 vote. Trump swore Mullin in the following day, March 24, in an Oval Office ceremony administered by Attorney General Pam Bondi, with Mullin's wife Christie and their six children present. Mullin replaced Kristi Noem, whom Trump had fired March 5, 2026 (see [[2026-03-05--trump-fires-noem-nominates-mullin-dhs-secretary]]).
@@ -102,9 +108,9 @@ Mullin declined to affirm that Trump lost the 2020 election, saying only that Bi
 
 Within the first two weeks of taking office, Mullin announced or implemented at least five substantial departures from Noem-era practice:
 
-### 1. Pause on WEXMAC-TITUS Warehouse Acquisitions
+### 1. Pause on Warehouse Acquisitions
 
-Mullin ordered an immediate pause on all ICE warehouse-to-detention conversion projects, citing reports that his predecessor's DHS had dramatically overpaid for facilities. As of April 1, 2026, 11 warehouses had been purchased across Michigan, Arizona, Georgia, Maryland, New Jersey, Pennsylvania, Texas, and Utah for a combined $1.074 billion — the core asset cohort of the WEXMAC-TITUS Navy-procurement-bypass mechanism. One Utah facility had reportedly cost $145 million despite being valued at $97 million. Mullin instructed his team to investigate each of the 10 active conversion efforts before any further commitments. This is the first federal-administrative rollback of the warehouse buildout and is the direct operational trigger for the scale-backs documented in [[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]]. For the asset-level accounting of the affected cohort, see `themes/wexmac-titus-warehouse-census.md`.
+Mullin ordered an immediate pause on all ICE warehouse-to-detention conversion projects, citing reports that his predecessor's DHS had dramatically overpaid for facilities. As of April 1, 2026, 11 warehouses had been purchased across Michigan, Arizona, Georgia, Maryland, New Jersey, Pennsylvania, Texas, and Utah for a combined $1.074 billion — the core asset cohort of the Detention Reengineering Initiative. No record we hold shows a warehouse bought through WEXMAC-TITUS; the purchase agreements are unread. One Utah facility had reportedly cost $145 million despite being valued at $97 million. Mullin instructed his team to investigate each of the 10 active conversion efforts before any further commitments. This is the first federal-administrative rollback of the warehouse buildout and is the direct operational trigger for the scale-backs documented in [[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]]. For the asset-level accounting of the affected cohort, see `themes/wexmac-titus-warehouse-census.md`.
 
 ### 2. Contract Approval Threshold Raised from $100,000 to $25 Million
 
@@ -137,7 +143,7 @@ In an April 16 CNBC interview, Mullin drew a direct contrast with Noem: "We do h
 
 ## Significance
 
-**Operational trigger for WEXMAC-TITUS rollback**: Mullin's warehouse-acquisition pause is the direct administrative cause of the April-2026 scale-backs at Williamsport MD, Surprise AZ, and Social Circle GA ([[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]]). The prior rollbacks — Merrimack NH scuttling (pre-Noem-firing), the Choctaw Nation's March 2026 purchase of the Durant OK warehouse, and city-level resistance at Social Circle — were site-specific or private-party actions. Mullin's pause is the first federal-administrative signal that the WEXMAC-TITUS buildout has entered a contraction phase rather than a growth phase.
+**Operational trigger for the warehouse rollback**: Mullin's warehouse-acquisition pause is the direct administrative cause of the April-2026 scale-backs at Williamsport MD, Surprise AZ, and Social Circle GA ([[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]]). The prior rollbacks — Merrimack NH scuttling (pre-Noem-firing), the Choctaw Nation's March 2026 purchase of the Durant OK warehouse, and city-level resistance at Social Circle — were site-specific or private-party actions. Mullin's pause is the first federal-administrative signal that the warehouse buildout has entered a contraction phase rather than a growth phase.
 
 **Procurement centralization unwound**: The $100,000-to-$25-million contract-review threshold change explicitly dismantles one of the mechanisms through which the Noem-Lewandowski shadow-governance structure had exercised granular control over DHS procurement. Whether the unwinding represents genuine reform or merely a delegation of the same practices to the deputy-secretary and component-head levels is an open question.
 

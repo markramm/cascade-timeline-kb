@@ -33,11 +33,27 @@ sources:
     publisher: Nasdaq / Benzinga
     date: '2025-05-21'
     tier: 2
+  - title: "USAspending award record, GardaWorld order 70CDCR26FR0000043"
+    url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000043_7012_N0002325D0032_9700/
+    publisher: USAspending.gov
+    date: '2026-12-23'
+    tier: 1
+  - title: "USAspending award record, KVG order 70CDCR26FR0000035"
+    url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000035_7012_N0002325D0048_9700/
+    publisher: USAspending.gov
+    date: '2026-12-23'
+    tier: 1
 capture_lanes:
   - Detention Industrial Complex
   - Corporate Capture
   - Regulatory Capture
 coverage: []
+corrections:
+- date: '2026-12-23'
+  was: "WEXMAC-TITUS is an Other Transaction Authority that eliminates per-award competition for conversions."
+  now: "It is a multi-vendor ordering vehicle; the conversion orders read were competed."
+  why: "USAspending awards 70CDCR26FR0000043 (6 offers) and 70CDCR26FR0000035 (4 offers)."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
 On May 21, 2025, Target Hospitality Corp announced it had been awarded a seat on the **Emergency Detention and Related Services Strategic Sourcing Vehicle (SSV)** — a $4.0 billion, multi-year federal contract vehicle established by DHS and ICE to support emergency detention capacity expansion under the Executive Orders issued January 20, 2025. Period of performance runs through May 16, 2027.
@@ -56,7 +72,7 @@ On May 21, 2025, Target Hospitality Corp announced it had been awarded a seat on
 
 ## Why This Matters
 
-**Competition bypass**: The SSV's structural function is to allow DHS/ICE to issue task orders to Target Hospitality without competitive bidding for each new emergency detention facility. This is structurally parallel to the WEXMAC-TITUS Other Transaction Authority used for warehouse-to-detention conversions — both mechanisms eliminate per-award competition to accelerate the detention buildout.
+**Competition bypass**: The SSV's structural function is to allow DHS/ICE to issue task orders to Target Hospitality without competitive bidding for each new emergency detention facility. WEXMAC-TITUS, the Navy vehicle used for warehouse conversions, is also a multi-vendor ordering vehicle, but the conversion orders read were competed among its holders: six offers for GardaWorld's Surprise order and four for KVG's Williamsport order.
 
 **Capacity pre-authorization**: The SSV positions Target as a pre-approved provider for any emergency detention surge the administration orders through May 2027. If the administration deploys new family detention sites — whether converted buildings, new construction, or surplus facilities — Target holds the procurement vehicle to staff them rapidly.
 

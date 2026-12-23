@@ -65,9 +65,15 @@ coverage:
     title: "Detention Pipeline: The May Inflection"
     date: '2026-05-05'
     publication: theramm
+corrections:
+- date: '2026-12-23'
+  was: "Romulus described as a WEXMAC-TITUS acquisition."
+  now: "A warehouse purchase by deed. The state's complaint alleges a planned WEXMAC task order for retrofit work, not for the purchase."
+  why: "Michigan and Romulus complaint, ECF 1 paragraph 61 (retrofit task order, on information and belief); Wayne County warranty deed index, doc 2026045477."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
-On March 24, 2026, the City of Romulus (Mayor Robert McCraight) and the State of Michigan (Attorney General Dana Nessel) jointly filed **Case 2:26-cv-10968-JJCG-EAS** in the U.S. District Court for the Eastern District of Michigan challenging the Department of Homeland Security's purchase and planned conversion of a ~250,000-square-foot warehouse at **7525 Cogswell Street, Romulus** into a 500-detainee ICE facility. DHS acquired the property on February 4, 2026 for **$34.7 million** — the smallest acquisition in the WEXMAC-TITUS cohort.
+On March 24, 2026, the City of Romulus (Mayor Robert McCraight) and the State of Michigan (Attorney General Dana Nessel) jointly filed **Case 2:26-cv-10968-JJCG-EAS** in the U.S. District Court for the Eastern District of Michigan challenging the Department of Homeland Security's purchase and planned conversion of a ~250,000-square-foot warehouse at **7525 Cogswell Street, Romulus** into a 500-detainee ICE facility. DHS acquired the property on February 4, 2026 for **$34.7 million** — the smallest acquisition in the warehouse cohort.
 
 ## The Transaction
 
@@ -85,11 +91,11 @@ Mayor McCraight and AG Nessel asked the court to pause the plan while the city a
 
 ## The Post-Noem DHS Review
 
-On **April 2, 2026** — roughly a week after the complaint was filed and two days after Secretary Markwayne Mullin was sworn in (March 31) — DHS announced it was **reviewing the Romulus purchase** and had paused acquisitions of other warehouses nationwide pending Mullin's scrutiny of Noem-era detention-procurement decisions. This made Romulus one of the first WEXMAC-TITUS transactions to trigger a formal post-acquisition administrative review.
+On **April 2, 2026** — roughly a week after the complaint was filed and two days after Secretary Markwayne Mullin was sworn in (March 31) — DHS announced it was **reviewing the Romulus purchase** and had paused acquisitions of other warehouses nationwide pending Mullin's scrutiny of Noem-era detention-procurement decisions. This made Romulus one of the first warehouse purchases to trigger a formal post-acquisition administrative review.
 
 ## Why This Matters
 
-1. **The smallest price, still challenged.** At $34.7M — roughly one-third the average of the 11 WEXMAC-TITUS acquisitions — Romulus demonstrates that state-level resistance is not proportional to deal size. The principle at stake (federal bypass of state consultation for detention siting) applies equally at every dollar level.
+1. **The smallest price, still challenged.** At $34.7M — roughly one-third the average of the 11 warehouse acquisitions — Romulus demonstrates that state-level resistance is not proportional to deal size. The principle at stake (federal bypass of state consultation for detention siting) applies equally at every dollar level.
 
 2. **First administrative review acknowledged by DHS.** Unlike the Stateline-reported scale-backs at Williamsport and Surprise, which came via litigation and settlement pressure, the Romulus review was announced as an administrative decision under Mullin. This creates a category of "voluntary" DHS retreat that may spread to other sites.
 

@@ -64,8 +64,13 @@ sources:
 status: confirmed
 capture_lanes:
 - Detention Industrial Complex
-- No-Bid and Rapid-Close Federal Procurement
 - Local Democratic Bypass
+corrections:
+- date: '2026-12-23'
+  was: "Social Circle and Tremont were both bought via the WEXMAC-TITUS procurement vehicle; capture lane 'No-Bid and Rapid-Close Federal Procurement'."
+  now: "Both passed by deed; no record we hold shows either went through WEXMAC-TITUS. Lane removed: nothing shows the sale was a no-bid award."
+  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
 In early January 2026, a Delaware entity called PNK S1 LLC — a subsidiary of PNK Group, the Russian-founded industrial real-estate developer owned by Andrey Sharkov — sold a 1.2-million-square-foot warehouse at 1365 E. Hightower Trail in Social Circle, Walton County, Georgia, to the U.S. Department of Homeland Security for $128.5M (some sources report $128.6M). PNK had acquired the property from Walton Leaf LLC for $29,392,500 in 2023. The gross gain of ~$99M in under three years represents approximately a 4x return. Press reports (WhoWhatWhy) say the sale "closed in just four days"; that interval has not been traced to a procurement or deed record (see verification block below), so it is reported here as an unverified claim, and "unprecedented" is this entry's characterization.
@@ -83,7 +88,7 @@ Social Circle's 5,500 residents learned their town had been selected as a mass-d
 - **Gross gain**: ~$99 million (approximately 4x)
 - **Closing window**: "Four days" per WhoWhatWhy; unverified against deed and award records
 - **Planned ICE use**: 10,000-bed detention facility
-- **Procurement vehicle**: WEXMAC-TITUS (Navy contracting vehicle repurposed for domestic detention — see [[wexmac-titus-military-procurement-bypass]] in detention-industrial KB)
+- **Acquisition instrument**: warranty deed, as reported from a copy obtained by The Covington News (deed not read by us). No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread.
 
 ## Program Context
 
@@ -123,7 +128,7 @@ Senator Elizabeth Warren and Representative Jamie Raskin, as part of their broad
 | Tremont, PA | Blue Owl RE Net Lease Fund | Jan 2026 | $119.5M | 7,500 beds |
 | Salt Lake City, UT | Deutsche Bank | 2025 | $145.4M | TBD |
 
-The Social Circle and Tremont transactions closed within weeks of each other, both at deeply discounted compared-to-market multiples, and both via the WEXMAC-TITUS procurement vehicle — a Navy logistics contract originally designed for forward operating bases in Afghanistan, repurposed for domestic detention acquisitions.
+The Social Circle and Tremont transactions closed within weeks of each other. Both passed by deed. No record we hold shows either was bought through WEXMAC-TITUS; the purchase agreements are unread.
 
 ## Significance
 
@@ -133,7 +138,7 @@ This is the developer-layer case of the warehouse-fungibility-and-the-detention-
 - **Hosting** ModCorr's modular-prison-cell factory at Allenwood ([[2025-07-29--modcorr-leases-pnk-allenwood-modular-prison-factory]])
 - **Proposing** an AI data center at Allenwood (198 Enterprise Blvd) on the same campus as the ModCorr factory
 
-The Sharkov / Russian-origin / Monaco-residence background adds a foreign-national-ownership layer to the conflict, and the four-day closing adds a procurement-bypass layer. The scale ($38B national program, 92,600 target beds) makes the Social Circle transaction a single data point in a national buildout.
+The Sharkov / Russian-origin / Monaco-residence background adds a foreign-national-ownership layer to the conflict, and the reported four-day closing, which is unverified, raises a procurement question. The scale ($38B national program, 92,600 target beds) makes the Social Circle transaction a single data point in a national buildout.
 
 ## Related Entries
 

@@ -46,6 +46,12 @@ capture_lanes:
 coverage:
   - url: https://theramm.substack.com/p/the-blue-owl-system-the-1195-million
     title: "The Blue Owl System: The $119.5 Million Rescue"
+corrections:
+- date: '2026-12-23'
+  was: "DHS purchased the Tremont warehouse under the WEXMAC-TITUS procurement vehicle, at exactly double the assessed value."
+  now: "DHS purchased it; no record we hold shows the purchase went through WEXMAC-TITUS. The price is roughly double the county's 2026 figure."
+  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
 In March 2025, a $425 million CMBS loan secured against a 42-property net-leased portfolio owned by a Blue Owl Capital affiliate was transferred to **SitusAMC** as special servicer, triggered by "imminent default" after portfolio occupancy collapsed from 100% to approximately 36% following the 2024 bankruptcies of Blue Owl's two largest tenants, Big Lots and Conn's Inc./Badcock. The transfer placed the loan in pre-default workout status; Blue Owl remained current on debt service payments at the time of transfer.
@@ -70,7 +76,7 @@ Blue Owl did not walk away from the loan. In October 2025, it injected additiona
 
 Subsequently, two of the three largest vacancy-generating properties were sold:
 
-- **Tremont, PA** (former Big Lots DC): DHS purchased for **$119.5M** on January 29, 2026 — exactly double the county-certified assessed value of $59.6M — under the WEXMAC-TITUS procurement vehicle. The property was held by LLC entity BIGTRPA001, a subsidiary of Blue Owl Real Estate Net Lease Property Fund.
+- **Tremont, PA** (former Big Lots DC): DHS purchased for **$119.5M** on January 29, 2026 — roughly double the county's 2026 market value figure of $59.7M. No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread. The property was held by LLC entity BIGTRPA001, a subsidiary of Blue Owl Real Estate Net Lease Property Fund.
 - **Durant, OK** (former Big Lots DC): The **Choctaw Nation** purchased the facility in late March 2026 at an undisclosed price, preempting federal acquisition and blocking conversion to an ICE detention facility that would have held an estimated 8,500 detainees.
 
 Whether the proceeds from these sales were applied against the CMBS loan balance — and whether the property releases triggered structural modifications to the securitization — is not confirmed in public sources as of this research.

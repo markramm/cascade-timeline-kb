@@ -22,7 +22,7 @@ tags:
 - wexmac-titus
 - bankers-trust-pension
 - epstein-adjacent-bank
-- largest-wexmac-titus-transaction
+- largest-warehouse-transaction
 sources:
 - title: "ICE's $38B Warehouse Buying Spree Enriches Developers As Outcry Grows"
   url: https://www.bisnow.com/national/news/industrial/ice-warehouses-38-billion-trammell-crow-blue-owl-rockefeller-group-133346
@@ -44,9 +44,15 @@ capture_lanes:
 - Detention Industrial Complex
 - Foreign-Bank Seller
 - Legacy-Pension Conflict
+corrections:
+- date: '2026-12-23'
+  was: "Salt Lake City was a WEXMAC-TITUS acquisition executed through the Navy vehicle."
+  now: "Title passed by warranty deed; no record we hold shows the purchase went through WEXMAC-TITUS."
+  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
-On or about March 11, 2026, **Deutsche Bank AG**'s asset-management subsidiary — operating through DWS Group and its real-estate arm **RREEF America** (the former Rosenberg Real Estate Equity Funds, acquired by Deutsche Bank in 2002) — sold a warehouse in Salt Lake City, Utah to the U.S. Department of Homeland Security for **$145.4 million**. The sale represented a **~49% markup** over the property's assessed valuation. The Salt Lake City transaction is the **single largest** of the eleven documented WEXMAC-TITUS warehouse acquisitions by dollar amount, and closes roughly six weeks later than the initial January 2026 cluster of Surprise/Williamsport/Tremont/Social Circle.
+On or about March 11, 2026, **Deutsche Bank AG**'s asset-management subsidiary — operating through DWS Group and its real-estate arm **RREEF America** (the former Rosenberg Real Estate Equity Funds, acquired by Deutsche Bank in 2002) — sold a warehouse in Salt Lake City, Utah to the U.S. Department of Homeland Security for **$145.4 million**. The sale represented a **~49% markup** over the property's assessed valuation. The Salt Lake City transaction is the **single largest** of the eleven documented warehouse acquisitions by dollar amount, and closes roughly six weeks later than the initial January 2026 cluster of Surprise/Williamsport/Tremont/Social Circle.
 
 ## Transaction Details
 
@@ -57,7 +63,7 @@ On or about March 11, 2026, **Deutsche Bank AG**'s asset-management subsidiary �
 - **Markup over assessment**: ~49% (parcel 1); ~28% over combined market value
 - **Pre-sale appraisal**: Reported at ~$130M by NYT/DNYUZ (April 7, 2026) — unconfirmed by primary source
 - **RREEF 2022 acquisition**: RREEF CPIF purchased 6020 W 300 S in 2022; cost basis not publicly documented
-- **Procurement vehicle**: WEXMAC-TITUS (Navy WEXMAC 2.1 multiple-award vehicle, TITUS designation)
+- **Acquisition instrument**: warranty deed, recorded March 11, 2026 per the county recorder's list (deed not read). No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread.
 - **Planned capacity**: 7,500 detention beds (reported); not yet confirmed by ICE
 - **Retrofit contractor**: Not publicly identified as of May 2026
 
@@ -73,13 +79,13 @@ The Salt Lake City transaction is therefore the **second direct-seller conflict*
 
 ## The Stephen Feinberg Conflict
 
-**Stephen Feinberg** (Deputy Secretary of Defense) holds **multiple Deutsche Bank AG assets and Deutsche Bank commercial mortgage-backed securities** per his ProPublica disclosure. DOD administers WEXMAC-TITUS. Feinberg is therefore a ranking official at the department that runs the contracting vehicle through which Deutsche Bank's DWS/RREEF subsidiary executed a $145.4M sale to DHS.
+**Stephen Feinberg** (Deputy Secretary of Defense) holds **multiple Deutsche Bank AG assets and Deutsche Bank commercial mortgage-backed securities** per his ProPublica disclosure. DOD administers WEXMAC-TITUS, the Navy vehicle under which some warehouse conversion orders were placed. No record we hold shows this $145.4M sale went through it.
 
 Feinberg is separately documented as a private equity principal (founder of Cerberus Capital Management) — the intersection of his personal PE portfolio with Deutsche Bank-structured instruments is an open research question.
 
 ## The Atkins Triple Exposure
 
-**Paul Atkins** (SEC Chairman, $324M net worth) holds financial ties to **three** of the eleven WEXMAC-TITUS warehouse sellers:
+**Paul Atkins** (SEC Chairman, $324M net worth) holds financial ties to **three** of the eleven warehouse sellers:
 
 - **Goldman Sachs compensation** (Roxbury NJ seller, Williamsport MD lender)
 - **Carlyle Finance LLC bonds** (Oakwood GA seller)
@@ -93,20 +99,20 @@ As SEC Chairman, Atkins is the top securities regulator. The Goldman, Carlyle, a
 
 ## The Deutsche Bank–Epstein Context
 
-The detention-industrial KB's Forst profile notes the **Deutsche Bank / Epstein connection**: Deutsche Bank maintained 40 Epstein accounts consolidated at $319 million in assets and was fined $225 million by New York regulators for the relationship. The same institution that maintained the Epstein accounts is now a direct WEXMAC-TITUS seller at the largest dollar amount in the program. The administration officials with Deutsche Bank exposure (Forst pension, Feinberg assets, Atkins compensation, Gould regulatory relationship) therefore sit in financial relation to an institution with a regulatory and moral record already under scrutiny.
+The detention-industrial KB's Forst profile notes the **Deutsche Bank / Epstein connection**: Deutsche Bank maintained 40 Epstein accounts consolidated at $319 million in assets and was fined $225 million by New York regulators for the relationship. The same institution that maintained the Epstein accounts is now a direct warehouse seller at the largest dollar amount in the program. The administration officials with Deutsche Bank exposure (Forst pension, Feinberg assets, Atkins compensation, Gould regulatory relationship) therefore sit in financial relation to an institution with a regulatory and moral record already under scrutiny.
 
 ## The Foreign-Bank-Seller Dimension
 
-Deutsche Bank AG is a German-headquartered global banking institution (Frankfurt). The Salt Lake City transaction is therefore the **second foreign-parent warehouse-seller case** in the WEXMAC-TITUS eleven-transaction cluster (after Rockefeller Group / Mitsubishi Estate at Surprise AZ — see [[2026-01-23--dhs-purchases-rockefeller-surprise-az-warehouse]]). Combined foreign-parent transaction total: **$215.4 million** ($70M Surprise + $145.4M SLC).
+Deutsche Bank AG is a German-headquartered global banking institution (Frankfurt). The Salt Lake City transaction is therefore the **second foreign-parent warehouse-seller case** in the eleven-warehouse cluster (after Rockefeller Group / Mitsubishi Estate at Surprise AZ — see [[2026-01-23--dhs-purchases-rockefeller-surprise-az-warehouse]]). Combined foreign-parent transaction total: **$215.4 million** ($70M Surprise + $145.4M SLC).
 
-The third foreign-origin seller in the cluster is PNK / Sharkov at Social Circle ($128.5M) — a Russian-founded firm whose corporate severance from Russia in 2023 is documented but whose owner maintains Moscow residence (see [[sharkov-andrey]]). Combined foreign-origin-seller total across the WEXMAC-TITUS program: **$343.9 million**, or ~32% of the $1.074 billion program total to date.
+The third foreign-origin seller in the cluster is PNK / Sharkov at Social Circle ($128.5M) — a Russian-founded firm whose corporate severance from Russia in 2023 is documented but whose owner maintains Moscow residence (see [[sharkov-andrey]]). Combined foreign-origin-seller total across the warehouse program: **$343.9 million**, or ~32% of the $1.074 billion program total to date.
 
 ## Significance
 
-The Salt Lake City transaction closes the initial phase of the WEXMAC-TITUS buildout at the largest single dollar amount. The conflict architecture is the most multi-point of any single transaction:
+The Salt Lake City transaction closes the initial phase of the warehouse buildout at the largest single dollar amount. The conflict architecture is the most multi-point of any single transaction:
 
 1. **Forst (GSA)** — legacy pension from seller's 1999-acquired predecessor
-2. **Feinberg (DOD Deputy Sec)** — Deutsche Bank AG assets, DOD administers procurement vehicle
+2. **Feinberg (DOD Deputy Sec)** — Deutsche Bank AG assets, DOD administers WEXMAC-TITUS (no record we hold ties this sale to it)
 3. **Atkins (SEC Chairman)** — Deutsche Bank compensation (plus Goldman and Carlyle exposure)
 4. **Gould (OCC)** — regulator of Deutsche Bank's U.S. banking subsidiaries
 
@@ -120,7 +126,7 @@ Four named administration officials, each in a different oversight or regulatory
 - [ ] Whether the Salt Lake City property was part of a larger RREEF CPIF portfolio purchase or a discrete acquisition
 - [ ] Planned detention-capacity for the converted facility (reported as 7,500 beds; not yet confirmed by ICE)
 - [ ] The operating-contract award status — no retrofit contractor publicly named as of May 2026
-- [ ] Whether Feinberg or Atkins filed any specific recusal on Deutsche Bank WEXMAC-TITUS matters
+- [ ] Whether Feinberg or Atkins filed any specific recusal on Deutsche Bank warehouse matters
 - [ ] The ~$130M pre-sale appraisal figure (NYT/DNYUZ April 7, 2026): unconfirmed by primary source; FOIA to DHS/GSA could resolve
 - [ ] LP investor identities in RREEF CPIF — whether any government pension funds (LACERS, Florida SBA documented in other DWS industrial fund commitments) received proceeds from the $145.4M sale
 - [ ] Whether RREEF Property Trust 10-K FY2025 (filed March 6, 2026; accession 0001542447-26-000020) mentions the CPIF sale in any footnote or related-party disclosure

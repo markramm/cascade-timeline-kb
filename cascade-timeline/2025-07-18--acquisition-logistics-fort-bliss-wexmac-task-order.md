@@ -112,6 +112,11 @@ corrections:
   now: Task order ceiling $1,218,233,067.52 at signing, $1,342,742,059.48 after modifications (base and all options); $253,178,228.81 obligated; parent IDIQ N0002325D0004 ceiling $67,850,000,500 shared across awardees
   why: https://api.usaspending.gov/api/v2/awards/CONT_AWD_W9124J25FA075_9700_N0002325D0004_9700/ and https://api.usaspending.gov/api/v2/awards/CONT_IDV_N0002325D0004_9700/ ; no source found for $2.7 billion or $1,238,567,966
   found_by: task-correct-canon-camp-east-montana-1-24b-ceiling-and-incumbency-claims 2026-11-16
+- date: '2026-12-23'
+  was: "WEXMAC underlies the 11 warehouse detention sites; vendors could receive task orders without new solicitation."
+  now: "The warehouses passed by deed; WEXMAC orders bought conversion or operating work. Task orders are competed among vehicle holders; the Fort Bliss order drew 11 offers."
+  why: "USAspending award CONT_AWD_W9124J25FA075_9700_N0002325D0004_9700: 11 offers, full and open competition after exclusion of sources, fair opportunity given. No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
 ## Opening Paragraph
@@ -129,7 +134,7 @@ The Army issued a solicitation June 9, 2025, restricted to small disadvantaged b
 - Ordering period: July 19, 2025 – September 30, 2027
 - Contract type: Firm-fixed-price delivery order under WEXMAC
 
-**The WEXMAC mechanism**: The Army used NAVSUP's WEXMAC vehicle under its multi-agency use provision. The N0002325 contract prefix is Navy (NAVSUP Mechanicsburg); the Army's MICC Fort Sam Houston issued the delivery order against Acquisition Logistics' pre-qualified WEXMAC seat. This is the same IDIQ vehicle — now amended as WEXMAC 2.1/TITUS — that underlies the 11 warehouse detention sites. Fort Bliss is the only confirmed military-base soft-sided facility issued as a WEXMAC task order.
+**The WEXMAC mechanism**: The Army used NAVSUP's WEXMAC vehicle under its multi-agency use provision. The N0002325 contract prefix is Navy (NAVSUP Mechanicsburg); the Army's MICC Fort Sam Houston issued the delivery order against Acquisition Logistics' pre-qualified WEXMAC seat. This is the same IDIQ vehicle — now amended as WEXMAC 2.1/TITUS — under which later orders bought conversion work at some of the warehouses DHS bought by deed. Fort Bliss is the only confirmed military-base soft-sided facility issued as a WEXMAC task order.
 
 **Protest** (updated 2026-10-20): Gemini Tech Services (Willow Park, TX) protested the award at GAO (B-423775.1, filed July 28, 2025), raising its objections to the awardee there. Its Court of Federal Claims suit (No. 25-1337C) challenged only the Army's override of the automatic stay. The court denied a preliminary injunction and dismissed the complaint in an opinion issued under seal on September 8, 2025 and published September 18; it found the Army had "violated the statute" by proceeding before its written override but held the override determination rational ([opinion, govinfo](https://www.govinfo.gov/content/pkg/USCOURTS-cofc-1_25-cv-01337/pdf/USCOURTS-cofc-1_25-cv-01337-0.pdf)). Gemini withdrew the GAO protest on September 9, 2025. No forum ruled on the merits of the award.
 
@@ -137,9 +142,9 @@ The task order was administratively transferred from DOD to DHS/ICE in November 
 
 ## Why This Event Matters
 
-This task order is the founding procurement event for the largest immigration detention facility in U.S. history. It establishes that Fort Bliss is procured through WEXMAC — the same vehicle as the warehouse sites — not a separate Army IDIQ. This collapses the "parallel track" framing: there is one IDIQ vehicle (WEXMAC) with two facility types (warehouses and the one tent camp).
+This task order is the founding procurement event for the largest immigration detention facility in U.S. history. It establishes that Fort Bliss was procured through WEXMAC — the same vehicle as the warehouse conversion orders — not a separate Army IDIQ. This collapses the "parallel track" framing: there is one IDIQ vehicle (WEXMAC) with two kinds of work (conversion orders at warehouses and the one tent camp).
 
-The Army's use of WEXMAC cross-agency authority also demonstrates the vehicle's design for exactly this kind of rapid, multi-service deployment. The 135+ pre-qualified WEXMAC vendors — including GEO Group, CoreCivic, Parsons, KBR, Amentum — could receive similar task orders for additional soft-sided military-base facilities without new solicitation. The vehicle enables the "1,000 sites" scenario; the task orders were not issued.
+The Army's use of WEXMAC cross-agency authority also demonstrates the vehicle's design for exactly this kind of rapid, multi-service deployment. The 135+ pre-qualified WEXMAC vendors — including GEO Group, CoreCivic, Parsons, KBR, Amentum — could compete for similar task orders for additional soft-sided military-base facilities without an open-market solicitation. The Fort Bliss order was itself competed among vehicle holders, with 11 offers under a small-business set-aside. The vehicle enables the "1,000 sites" scenario; the task orders were not issued.
 
 ## Broader Context
 

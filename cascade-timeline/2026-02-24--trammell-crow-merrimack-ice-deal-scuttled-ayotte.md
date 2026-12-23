@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-02-24--trammell-crow-merrimack-ice-deal-scuttled-ayotte
 date: '2026-02-24'
-title: "Trammell Crow's Merrimack NH ICE Detention Deal Scuttled After Pressure From Residents, ACLU, and Governor Ayotte — First Documented Successful Community Block of a WEXMAC-TITUS Transaction"
+title: "Trammell Crow's Merrimack NH ICE Detention Deal Scuttled After Pressure From Residents, ACLU, and Governor Ayotte — First Documented Successful Community Block of a Planned DHS Detention-Warehouse Purchase"
 importance: 8
 actors:
 - Trammell Crow Company
@@ -67,12 +67,18 @@ status: confirmed
 capture_lanes:
 - Detention Industrial Complex
 - Community Resistance
-- Successful Procurement Bypass Block
+- Successful Procurement Block
+corrections:
+- date: '2026-12-23'
+  was: "Title and body: the planned Merrimack purchase was a WEXMAC-TITUS transaction."
+  now: "A planned DHS warehouse purchase; no cited source we could read ties it to WEXMAC-TITUS."
+  why: "The cited pages we could read do not mention WEXMAC. No record we hold shows a warehouse purchase placed through it."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
-On February 24, 2026, New Hampshire Republican Governor **Kelly Ayotte** announced on Facebook that **the Department of Homeland Security would not move forward with the proposed ICE detention facility in Merrimack, New Hampshire**. The deal — between Trammell Crow Company / Diamond Realty Investments (the building's joint-venture owners) and DHS — would have converted a 324,000-square-foot industrial warehouse into a 400-to-600-bed immigration detention facility under the Navy's WEXMAC-TITUS procurement vehicle.
+On February 24, 2026, New Hampshire Republican Governor **Kelly Ayotte** announced on Facebook that **the Department of Homeland Security would not move forward with the proposed ICE detention facility in Merrimack, New Hampshire**. The deal — between Trammell Crow Company / Diamond Realty Investments (the building's joint-venture owners) and DHS — would have converted a 324,000-square-foot industrial warehouse into a 400-to-600-bed immigration detention facility. No cited source we could read ties the planned purchase to WEXMAC-TITUS.
 
-This is the **first publicly documented WEXMAC-TITUS transaction that was halted by combined community, ACLU, and state-level intervention** before the deed closed.
+This is the **first publicly documented planned DHS detention-warehouse purchase that was halted by combined community, ACLU, and state-level intervention** before the deed closed.
 
 ## Transaction Details
 
@@ -80,7 +86,7 @@ This is the **first publicly documented WEXMAC-TITUS transaction that was halted
 - **Size**: 324,000 sqft
 - **Owners**: Joint venture of **Trammell Crow Company and Diamond Realty Investments**
 - **Proposed use**: 400–600 bed immigration detention facility
-- **Procurement mechanism**: WEXMAC-TITUS (Navy contracting vehicle bypassing GSA competitive bidding)
+- **Procurement mechanism**: not established
 - **Program context**: Part of DHS's Detention Reengineering Initiative, target 92,600 beds by November 2026, $38.3B total program budget
 
 ## Timeline
@@ -112,11 +118,11 @@ Unlike Social Circle (which had industrial zoning permitting the use and no loca
 
 The Merrimack case is significant in three ways:
 
-1. **Proof-of-concept for community resistance.** The combination of ACLU documentary exposure + local resident organizing + Republican-governor intervention successfully blocked a WEXMAC-TITUS transaction. This is the model other communities (Social Circle GA, Tremont PA, Allenwood PA) can reference.
+1. **Proof-of-concept for community resistance.** The combination of ACLU documentary exposure + local resident organizing + Republican-governor intervention successfully blocked a planned DHS warehouse purchase. This is the model other communities (Social Circle GA, Tremont PA, Allenwood PA) can reference.
 
-2. **Donor-conflict political mechanics.** The Granite Post News documentary thread about the Ayotte-donor connection illustrates that WEXMAC-TITUS buildouts create donor/political-conflict exposure at the state level, not just the federal level. State governors whose donors benefit from WEXMAC-TITUS sales face pressure that can either shelter or expose the transactions.
+2. **Donor-conflict political mechanics.** The Granite Post News documentary thread about the Ayotte-donor connection illustrates that detention-warehouse buildouts create donor/political-conflict exposure at the state level, not just the federal level. State governors whose donors benefit from warehouse sales face pressure that can either shelter or expose the transactions.
 
-3. **Trammell Crow's first documented WEXMAC-TITUS deal failure.** Per Bisnow, the Merrimack deal was the first documented failure for the Trammell Crow / WEXMAC-TITUS relationship — though ICE subsequently bought two other warehouses from other sellers in the same timeframe, maintaining program momentum.
+3. **One deal lost while the program kept buying.** Bisnow reported the Merrimack deal's collapse alongside two other ICE warehouse purchases.
 
 ## Contrast With Contemporaneous Transactions That Closed
 
@@ -143,6 +149,6 @@ The differentiating factor was not the community's opposition — residents at e
 - [[2026-01-09--pnk-social-circle-dhs-detention-sale]]
 - [[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]
 - [[warehouse-fungibility-and-the-detention-hedge]]
-- [[forst-edward]] — GSA Administrator during the entire WEXMAC-TITUS program
+- [[forst-edward]] — GSA Administrator during the warehouse program
 - *(Trammell Crow Company actor/organization entry needed)*
 - *(Diamond Realty Investments entry needed)*

@@ -39,6 +39,12 @@ sources:
 capture_lanes:
   - Military-Industrial Complex
 coverage: []
+corrections:
+- date: '2026-12-23'
+  was: "Flint and Blue Owl described as WEXMAC-TITUS sellers."
+  now: "Detention-warehouse sellers; no record we hold shows either sale went through WEXMAC-TITUS."
+  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
 Beale Infrastructure — a portfolio company of Blue Owl Capital's Real Assets platform — broke ground on April 29, 2026 on a $3.1 billion hyperscale data center campus at Flint Commerce Center, De Soto, KS (northwest corner of 103rd Street and Edgerton Road). The project, developed through the project entity **Mount Sunflower Properties LLC**, sits on land within the 285–370-acre Flint Commerce Center site where Flint Development serves as master developer. The unnamed technology company tenant is described by the project attorney as among "the strongest, most financially profitable companies in the world."
@@ -57,7 +63,7 @@ Legal representation for the De Soto project: Polsinelli Law Firm.
 
 This groundbreaking is the structural completion of the Flint Development dual-overlap pattern: the same master developer (Flint, founded 2020, Devin Schuster ex-Newmark Zimmer) whose Kansas City–area industrial portfolio supplied a DHS detention warehouse in January 2026 now hosts a Blue Owl hyperscale datacenter campus on its Kansas land.
 
-More significantly, the event creates a **Flint ∩ Blue Owl overlap at the site level**: Blue Owl sold the Tremont PA warehouse to DHS for $119.5M on January 29, 2026 (7,500-bed ICE conversion, WEXMAC-TITUS) AND through its portfolio company Beale is co-developing the De Soto datacenter site that Flint controls. Two confirmed WEXMAC-TITUS sellers (Flint and Blue Owl) are therefore co-present on the same real estate campus within the same fiscal quarter as their respective detention warehouse dispositions.
+More significantly, the event creates a **Flint ∩ Blue Owl overlap at the site level**: Blue Owl sold the Tremont PA warehouse to DHS for $119.5M on January 29, 2026 (7,500-bed ICE conversion) AND through its portfolio company Beale is co-developing the De Soto datacenter site that Flint controls. Two confirmed detention-warehouse sellers (Flint and Blue Owl) are therefore co-present on the same real estate campus within the same fiscal quarter as their respective detention warehouse dispositions.
 
 This is distinct from the Blue Owl asset-layer pattern documented elsewhere (Blue Owl's own Real Assets / Digital Infrastructure Fund III holding detention and datacenter assets in different vehicles) — here the connection is at the project-partner level: Blue Owl's portfolio company is the tenant-side developer on Flint's master-developer land.
 

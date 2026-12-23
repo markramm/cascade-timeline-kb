@@ -50,6 +50,11 @@ corrections:
   now: The sale is dated Feb. 18, 2026 (the entry's date field, id and filename still read 2026-02-03 because eight files link the id; a rename to 2026-02-18 is left for a pass that can update them). Atlanta News First reports the warranty deed shows the federal government agreed to buy the land for $68,162,500 on Feb. 18; FOX 5 Atlanta reports the sale was finalized on Feb. 18 for $68,162,500, according to Hall County property records.
   why: Atlanta News First, Feb. 24, 2026 (fetched 2026-11-18); FOX 5 Atlanta (fetched 2026-11-18). Both are press accounts of the deed and county record; the Hall County deed itself is behind GSCCCA login and was not read.
   found_by: "recheck task, 2026-11-18"
+- date: '2026-12-23'
+  was: "The Oakwood warehouse was purchased through, and would operate under, the WEXMAC-TITUS vehicle."
+  now: "Title passed by deed; no record we hold shows the purchase went through WEXMAC-TITUS."
+  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 status: confirmed
 capture_lanes:
 - Detention Industrial Complex
@@ -57,7 +62,7 @@ capture_lanes:
 - Distributed Personnel Conflict
 ---
 
-On February 18, 2026, a Delaware entity called **CRP/AI Oakwood Owner LLC** — a joint venture of **The Carlyle Group** (the Washington, DC-based private equity firm, NASDAQ: CG) and **Alliance Industrial** — sold a warehouse in Oakwood, Hall County, Georgia to the U.S. Department of Homeland Security for **$68.2 million**. The property is projected to become an approximately 1,500-bed ICE detention facility under the WEXMAC-TITUS procurement vehicle. It is the second of two Georgia detention warehouse acquisitions that closed in early 2026 (the other being PNK/Sharkov's $128.5M Social Circle transaction — see [[2026-01-09--pnk-social-circle-dhs-detention-sale]]). Together, the two Georgia transactions total approximately $200 million.
+On February 18, 2026, a Delaware entity called **CRP/AI Oakwood Owner LLC** — a joint venture of **The Carlyle Group** (the Washington, DC-based private equity firm, NASDAQ: CG) and **Alliance Industrial** — sold a warehouse in Oakwood, Hall County, Georgia to the U.S. Department of Homeland Security for **$68.2 million**. The property is projected to become an approximately 1,500-bed ICE detention facility. Title passed by deed. No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread. It is the second of two Georgia detention warehouse acquisitions that closed in early 2026 (the other being PNK/Sharkov's $128.5M Social Circle transaction — see [[2026-01-09--pnk-social-circle-dhs-detention-sale]]). Together, the two Georgia transactions total approximately $200 million.
 
 ## Transaction Details
 
@@ -67,7 +72,7 @@ On February 18, 2026, a Delaware entity called **CRP/AI Oakwood Owner LLC** — 
 - **Pre-sale valuation**: Not yet publicly documented
 - **Markup**: Unknown (requires county-assessor record pull)
 - **Planned capacity**: ~1,500 ICE detention beds
-- **Procurement vehicle**: WEXMAC-TITUS
+- **Acquisition instrument**: warranty deed, as reported by Atlanta News First (deed not read)
 
 ## The 22 Carlyle-Connected Trump Administration Officials
 
@@ -84,7 +89,7 @@ Per the detention-industrial KB's comprehensive conflict map ([[comprehensive-co
 **Elbridge A. Colby** (Under Secretary for Defense Policy, DOD, $8.9M)
 - Holds **Carlyle Partners V** fund
 - Under Secretary for Policy — oversees DOD's role in immigration enforcement
-- **DOD administers WEXMAC-TITUS**, the contract vehicle through which Oakwood was purchased
+- **DOD administers WEXMAC-TITUS**, the Navy vehicle under which ICE placed warehouse conversion orders; no record we hold shows Oakwood was bought through it
 
 ### Other Named Carlyle Fund Holders
 
@@ -120,7 +125,7 @@ Alliance Industrial is Carlyle's joint-venture partner on the Oakwood deal. Alli
 
 ## The Double-Exposure Cluster
 
-The Oakwood transaction is significant not primarily for its dollar amount (at $68.2M it is below-median for the 11 WEXMAC-TITUS warehouses) but for the **scale of administration-official financial exposure to the selling firm**. Twenty-two officials hold Carlyle investments. Multiple hold both Carlyle AND Blue Owl positions simultaneously: Joseph Popolo, David R. Fitzgerald, Arjun Mody, Benjamin Black, and Somers Farkas all appear in both firms' conflict maps.
+The Oakwood transaction is significant not primarily for its dollar amount (at $68.2M it is below-median for the 11 detention warehouses) but for the **scale of administration-official financial exposure to the selling firm**. Twenty-two officials hold Carlyle investments. Multiple hold both Carlyle AND Blue Owl positions simultaneously: Joseph Popolo, David R. Fitzgerald, Arjun Mody, Benjamin Black, and Somers Farkas all appear in both firms' conflict maps.
 
 The double-exposure pattern matters because it suggests the conflict is not transaction-specific but **portfolio-structural**: administration officials consistently hold positions in the private-credit and PE firms that are selling warehouses to their government. These are not disparate individual conflicts — they are the same pattern replicated across the portfolio class.
 

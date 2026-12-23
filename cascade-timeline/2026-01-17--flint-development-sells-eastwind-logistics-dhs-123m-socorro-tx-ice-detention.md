@@ -44,13 +44,19 @@ sources:
 capture_lanes:
   - Military-Industrial Complex
 coverage: []
+corrections:
+- date: '2026-12-23'
+  was: "The deed transfer was a WEXMAC-TITUS acquisition accelerated through a Navy Other Transaction Authority bypass without competitive bidding or congressional notification."
+  now: "The buildings passed by warranty deed; no record we hold shows the purchase went through WEXMAC-TITUS. WEXMAC is an indefinite-delivery contract, not an Other Transaction Authority."
+  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
 El Paso Logistics II LLC — the Delaware entity controlled by Flint Development (Prairie Village, KS) — transferred the Eastwind Logistics Center in Socorro, El Paso County, TX to the U.S. Department of Homeland Security by a general warranty deed that El Paso Matters reports was "executed Jan. 17" (execution date; recording date not read). The Associated Press reported that the deed showed DHS had "inked a $122.8 million deal for the 826,000-square-foot" warehouses; El Paso Matters reported "nearly $123 million… according to newly filed deeds." The deed itself has not been read by us. The complex comprises "three reinforced concrete warehouses of about 296,000 square feet each" according to a CBRE brochure cited by El Paso Matters; reported total square footage therefore varies by source, and which buildings the deed conveys is not confirmed. It sits off Gateway Boulevard East and is planned for conversion to an 8,500-bed ICE mega-detention facility — one of the largest in the country.
 
 ## What Happened / Key Facts
 
-The deed transfer was a WEXMAC-TITUS acquisition — part of DHS's "Detention Reengineering Initiative" accelerated through a Navy Other Transaction Authority procurement bypass that enabled multi-hundred-million-dollar property acquisitions without standard GSA competitive bidding or congressional notification. The El Paso transaction closed within the same January 2026 window as nine of the other ten WEXMAC-TITUS acquisitions.
+El Paso Logistics II LLC passed the buildings to the United States by warranty deed, as part of DHS's "Detention Reengineering Initiative." No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread.
 
 Flint Development had constructed the Eastwind Logistics Center as a speculative three-building Class A industrial park, with Harvey Cleary Builders as general contractor and Davidson Architecture & Engineering as the architect. ZTEX Construction performed site civil work beginning in 2021. A LinkedIn milestone post from Flint showed slab pours and tilt-panel work progressing toward a Q2 2025 scheduled completion. The property was listed for lease via CBRE with brokers Jacob Quinn and William R. Caparis. It was sold to DHS rather than leased commercially.
 
@@ -62,13 +68,13 @@ Flint Development simultaneously retained the position of master developer for a
 
 The Eastwind sale makes Flint Development the third confirmed developer-level entity in the procurement-overlap between the ICE detention-warehouse buildout and the AI-datacenter buildout (after Blue Owl Capital and PNK Group). Unlike Blue Owl (a large publicly-traded alternative asset manager) and PNK Group (a Russian-founded developer), Flint is a five-year-old private startup founded by two Kansas City–area real estate professionals with Newmark Zimmer career backgrounds — illustrating that the overlap extends below the institutional investor tier to local speculative developers who identified the federal detention program as a liquidity event.
 
-The event is also structurally significant because Flint's De Soto datacenter partner, Beale Infrastructure, is a portfolio company of Blue Owl Capital — the same Blue Owl that sold the Tremont PA warehouse to DHS for $119.5M on January 29, 2026. Two WEXMAC-TITUS sellers (Flint and Blue Owl) are therefore co-present on the same De Soto datacenter campus within the same fiscal quarter as their detention warehouse sales.
+The event is also structurally significant because Flint's De Soto datacenter partner, Beale Infrastructure, is a portfolio company of Blue Owl Capital — the same Blue Owl that sold the Tremont PA warehouse to DHS for $119.5M on January 29, 2026. Two detention-warehouse sellers (Flint and Blue Owl) are therefore co-present on the same De Soto datacenter campus within the same fiscal quarter as their detention warehouse sales.
 
 ## Broader Context
 
 Socorro City Council raised objections to the conversion, citing the 8,500-bed capacity and stormwater/drainage infrastructure concerns. The Lower Valley Water District service area presented water supply adequacy questions for housing thousands of detainees. An adjacent plot under Flint's control remained available for further expansion.
 
-Flint had also negotiated an OKC ICE deal (2800 S. Council Road, Oklahoma City) but withdrew on January 29, 2026 after public pressure and city council opposition — making Flint unique in the WEXMAC-TITUS cohort as the only firm to complete one acquisition and withdraw from a second.
+Flint had also negotiated an OKC ICE deal (2800 S. Council Road, Oklahoma City) but withdrew on January 29, 2026 after public pressure and city council opposition — making Flint unique in the warehouse-seller cohort as the only firm to complete one acquisition and withdraw from a second.
 
 **Update (2026-07-27):** The planned 8,500-bed facility was quietly scaled back to a smaller ICE training campus and offices between February and June 2026, following talks Rep. Veronica Escobar brokered with acting ICE director David Venturella on June 12. Three Catholic parishes, coordinated by 82-year-old organizer Maria Estella Padilla — who won running water for the area in the 1980s — are the resistance infrastructure opposing the facility. On May 18, water pressure dropped enough to force a local dialysis center to close for the day, an early sign of the infrastructure strain the buildout imposes on the surrounding community. Venturella, who spent 10+ years at GEO Group before becoming acting ICE director, was unable to give Escobar a detainee count when pressed. Source: [Religion News Service — Inside the parish-led fight against a $123M ICE facility in Texas](https://religionnews.com/?p=4270170).
 

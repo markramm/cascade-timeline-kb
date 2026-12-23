@@ -51,6 +51,21 @@ sources:
   outlet: CoStar
   date: '2026'
   tier: 1
+- title: "An obscure contracting method allowed ICE to secretly buy a warehouse in Maryland"
+  url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
+  publisher: WYPR
+  date: '2026-04-20'
+  tier: 1
+- title: "USAspending award record, ICE definitive contract 70CMSW26C00000002 (SK2)"
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CMSW26C00000002_7012_-NONE-_-NONE-/
+  publisher: USAspending.gov
+  date: '2026-12-23'
+  tier: 1
+- title: "USAspending award record, KVG order 70CDCR26FR0000035"
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000035_7012_N0002325D0048_9700/
+  publisher: USAspending.gov
+  date: '2026-12-23'
+  tier: 1
 status: confirmed
 capture_lanes:
 - Detention Industrial Complex
@@ -62,6 +77,11 @@ corrections:
   now: "825,620 square feet, per the Maryland SDAT record quoted in the state's complaint"
   why: "Maryland v. Noem (now captioned State of Maryland v. Mullin), D. Md. 1:26-cv-00733, ECF 1 (complaint filed 2026-02-23), para. 57, quoting the Maryland Department of Assessments and Taxation record: \"MEGA WAREHOUSE\" with \"an above grade area of 825,620 square feet\"; para. 62 quotes a Washington County permit (Aug. 2021) for an \"825,620 sq. ft. one story shell building\"; para. 63 notes the prior owners' brochure says \"825,000 square foot\" (a marketing round figure). RECAP: https://www.courtlistener.com/recap/gov.uscourts.mdd.600507/gov.uscourts.mdd.600507.1.0.pdf. The complaint's quotation of SDAT was read; the SDAT page itself was not separately fetched."
   found_by: "correction-williamsport-warehouse-square-footage task 2026-10-26"
+- date: '2026-12-23'
+  was: "Procurement vehicle: WEXMAC-TITUS; other sellers described as WEXMAC-TITUS sellers."
+  now: "Title passed by deed. WYPR's account that WEXMAC 'allowed DHS to buy' the warehouse is attributed to WYPR, with what the award records show."
+  why: "WYPR, April 20, 2026; USAspending awards 70CMSW26C00000002 (no parent vehicle, not competed, FAR 6.302-1) and 70CDCR26FR0000035 (N0002325D0048, 4 offers)."
+  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
 ---
 
 > **Correction, 2026-08-27**: This entry's filename/id originally carried the January 27 date (the date the transaction was first *publicly reported*); on 2026-10-17 the filename and id were corrected to 2026-01-16 and the old id kept in `previous_ids`, so published links still resolve. The actual **purchase/deed date is January 16, 2026** — the deed was recorded January 22 and reported January 27. Canon's `date:` field above has been corrected to 2026-01-16 to match. Source: signed memorandum opinion, *State of Maryland v. Mullin*, 1:26-cv-00733-BAH (D. Md.), ECF 43 at 2 ("On January 16, 2026, DHS and ICE purchased the Williamsport Warehouse... for $102.4 million"), corroborated by the deed's January 15, 2026 notarization and the REC's January 15 signature timestamp (after 4:00 p.m.). Planned capacity is also corrected below: ICE's own Record of Environmental Consideration states the facility is "designed to accommodate up to **542** detainees" — not the 1,500 previously stated here, which is the *ceiling* figure from a separate, later-stage internal comment ("could ultimately house 1,500 detainees") rather than the REC's operative design capacity.
@@ -79,7 +99,7 @@ A judge has since **extended a restraining order against ICE detention operation
 - **Purchase price**: $102.4 million
 - **Markup**: ~33% over valuation
 - **Planned capacity**: 542 detainees per ICE's Record of Environmental Consideration (design figure); up to 1,500 cited elsewhere as an unfinalized expansion ceiling
-- **Procurement vehicle**: WEXMAC-TITUS
+- **Acquisition instrument**: deed dated January 16, 2026. WYPR reported that WEXMAC "allowed DHS to buy" the warehouse and that DHS hired the brokerage SK2 through it. The award record does not show that for SK2's acquisition-services contract: ICE signed it itself (70CMSW26C00000002), with no parent vehicle, and did not compete it. KVG's renovation order was a WEXMAC order and drew four offers. No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread.
 - **Status**: Contested — judicial restraining order in place; NEPA construction halt
 
 ## The Three-Layer Goldman Exposure
@@ -90,11 +110,11 @@ Williamsport is the transaction that **combines three distinct Goldman-related c
 
 2. **Edward Forst (GSA Administrator) Goldman alumni exposure.** Forst is a Goldman Sachs alumnus (partner 1998, CAO 2004, co-head Goldman Sachs Asset Management 2007) with $1.8M–$6.1M+ in retained Goldman exposure (see [[forst-edward]]). Williamsport closed under his tenure as GSA Administrator, while his former employer was the seller's refinancing lender.
 
-3. **Edward Forst CBRE stock holding.** Forst holds **$15K–$50K in CBRE Group stock**. CBRE brokered the Williamsport sale. The GSA Administrator holds equity in the brokerage firm that brokered an ICE warehouse sale. He also holds **$100K–$250K in CoStar Group stock** — the data provider whose reporting documents the 11–13% average ICE warehouse overpayments across the WEXMAC-TITUS program.
+3. **Edward Forst CBRE stock holding.** Forst holds **$15K–$50K in CBRE Group stock**. CBRE brokered the Williamsport sale. The GSA Administrator holds equity in the brokerage firm that brokered an ICE warehouse sale. He also holds **$100K–$250K in CoStar Group stock** — the data provider whose reporting documents the 11–13% average ICE warehouse overpayments across the warehouse program.
 
 ## The Fundrise Retail-Investor Dimension
 
-Fundrise is distinct from the other WEXMAC-TITUS sellers in one important respect: **it is a retail-facing real-estate crowdfunding platform**, meaning ordinary individual investors (not sophisticated institutional LPs) provided the capital that purchased the Williamsport property. The $102.4M sale to DHS therefore represents a **retail-investor profit** generated by:
+Fundrise is distinct from the other warehouse sellers in one important respect: **it is a retail-facing real-estate crowdfunding platform**, meaning ordinary individual investors (not sophisticated institutional LPs) provided the capital that purchased the Williamsport property. The $102.4M sale to DHS therefore represents a **retail-investor profit** generated by:
 
 1. Retail investors contributing capital to Fundrise real-estate funds
 2. Fundrise acquiring Williamsport (and 11 similar warehouses)
@@ -102,7 +122,7 @@ Fundrise is distinct from the other WEXMAC-TITUS sellers in one important respec
 4. Federal purchase by DHS at premium
 5. Realized profit distributed to Fundrise's retail investor base
 
-The Williamsport sale is consequently the closest thing in the WEXMAC-TITUS program to a **taxpayer-to-retail-investor wealth transfer** — rather than a taxpayer-to-institutional-PE or taxpayer-to-foreign-parent transfer. The beneficiaries are dispersed across Fundrise's platform users rather than concentrated in a few identified principals.
+The Williamsport sale is consequently the closest thing in the warehouse program to a **taxpayer-to-retail-investor wealth transfer** — rather than a taxpayer-to-institutional-PE or taxpayer-to-foreign-parent transfer. The beneficiaries are dispersed across Fundrise's platform users rather than concentrated in a few identified principals.
 
 This creates a political dynamic distinct from the other transactions: an ordinary investor who owns Fundrise shares has a direct economic interest in the Williamsport sale closing at premium, which diffuses the moral objection.
 
@@ -112,20 +132,20 @@ Maryland has been the most aggressive state government in resisting the Williams
 
 - Maryland state officials publicly opposed the ICE facility conversion
 - A judge **extended a restraining order** against ICE detention operations at Williamsport
-- Maryland Attorney General Anthony Brown has participated in the state-AG coalition challenging related aspects of the WEXMAC-TITUS program
+- Maryland Attorney General Anthony Brown has participated in the state-AG coalition challenging related aspects of the detention program
 - The April 15, 2026 NEPA-based construction halt ([[2026-04-15--judge-halts-williamsport-ice-construction-nepa]]) was won in federal court
 
-Williamsport, along with Merrimack NH ([[2026-02-24--trammell-crow-merrimack-ice-deal-scuttled-ayotte]]), is one of the two WEXMAC-TITUS transactions where state-level intervention has materially disrupted the conversion timeline.
+Williamsport, along with Merrimack NH ([[2026-02-24--trammell-crow-merrimack-ice-deal-scuttled-ayotte]]), is one of the two warehouse transactions where state-level intervention has materially disrupted the conversion timeline.
 
 ## The Warren-Raskin Letter
 
-The March 29, 2026 Warren-Raskin 52-lawmaker investigation letter ([[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]) specifically cites the **$102.4M Williamsport, MD warehouse** as a documented example of federal overpayment in the program. **Newmark Group** (a CBRE competitor in commercial real estate brokerage) was one of the six letter recipients; CBRE (which brokered Williamsport) was not named as a recipient, despite its direct brokerage role. Newmark's inclusion rather than CBRE may reflect the specific scope of the investigators' focus on Newmark's separate involvement in other WEXMAC-TITUS transactions.
+The March 29, 2026 Warren-Raskin 52-lawmaker investigation letter ([[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]) specifically cites the **$102.4M Williamsport, MD warehouse** as a documented example of federal overpayment in the program. **Newmark Group** (a CBRE competitor in commercial real estate brokerage) was one of the six letter recipients; CBRE (which brokered Williamsport) was not named as a recipient, despite its direct brokerage role. Newmark's inclusion rather than CBRE may reflect the specific scope of the investigators' focus on Newmark's separate involvement in other warehouse transactions.
 
 ## Significance
 
 The Williamsport transaction is the single most structurally visible example of **the investment-bank-lender-recovery pattern** in the detention pipeline. Goldman Sachs did not directly sell a warehouse in Williamsport (as it did in Roxbury, NJ via DG Roxbury Property Owner LP — see [[2026-02--dhs-purchases-goldman-dalfen-roxbury-nj-warehouse]]). Instead, Goldman was the creditor whose refinancing made the sale possible, positioned its retail-investor borrower to realize premium, and thereby recovered lending exposure through a federal buyer of last resort.
 
-For an investment bank, this is a structurally attractive pattern: the federal buyer provides certainty of repayment at premium pricing, insulating the lender from tenant-credit risk, construction risk, or operational risk. Goldman's $352.7M Fundrise loan portfolio is an early case study of what the full WEXMAC-TITUS program could become if replicated across the detention-industrial lender universe.
+For an investment bank, this is a structurally attractive pattern: the federal buyer provides certainty of repayment at premium pricing, insulating the lender from tenant-credit risk, construction risk, or operational risk. Goldman's $352.7M Fundrise loan portfolio is an early case study of what the full warehouse program could become if replicated across the detention-industrial lender universe.
 
 ## Research Gaps
 
