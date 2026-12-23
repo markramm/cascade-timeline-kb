@@ -20,7 +20,6 @@ sources:
   - title: "EPA Proposal Could Ease Permitting for Portable Turbines Used in Temporary Power"
     url: https://trinityconsultants.com/resources/epa-proposal-could-ease-permitting-for-portable-turbines-used-in-temporary-power/
     publisher: "Trinity Consultants"
-    date: '2026-10-20'
     tier: 2
   - title: "Aggreko memorandum to OIRA, Suggested Improvements to Nonroad Combustion Turbines Rule in Development (Dec. 3, 2026)"
     url: https://www.reginfo.gov/public/do/eoDownloadDocument?pubId=&eodoc=true&documentID=1491842

@@ -21,11 +21,6 @@ sources:
     publisher: "San Angelo LIVE!"
     date: '2026-12-22'
     tier: 2
-  - title: "TCEQ Notice of Receipt, Air Quality Permit 182126 (Crusoe Energy Systems LLC)"
-    url: https://www.tceq.texas.gov/downloads/permitting/air/bilingual/pending-permit-notices/182126-nori-english.pdf
-    publisher: "Texas Commission on Environmental Quality"
-    date: '2025-11-01'
-    tier: 1
 claims:
 - id: c1
   type: date
