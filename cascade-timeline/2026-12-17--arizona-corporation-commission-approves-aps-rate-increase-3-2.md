@@ -48,6 +48,31 @@ sources:
   publisher: AZFamily
   date: '2026-12-18'
   tier: 2
+- title: Recommended Opinion and Order, Docket E-01345A-25-0105
+  url: https://docket.images.azcc.gov/E000056014.pdf
+  publisher: Arizona Corporation Commission
+  date: '2026-11-27'
+  tier: 1
+- title: Reporter's transcript, Special Open Meeting of December 17, 2026, Docket E-01345A-25-0105
+  url: https://docket.images.azcc.gov/E000056651.pdf
+  publisher: Arizona Corporation Commission
+  date: '2026-12-21'
+  tier: 1
+- title: Hearing Division Proposed Amendment No. 3, Docket E-01345A-25-0105
+  url: https://docket.images.azcc.gov/E000056424.pdf
+  publisher: Arizona Corporation Commission
+  date: '2026-12-14'
+  tier: 1
+- title: Commissioner Marquez Peterson Proposed Amendment No. 10, Docket E-01345A-25-0105
+  url: https://docket.images.azcc.gov/E000056539.pdf
+  publisher: Arizona Corporation Commission
+  date: '2026-12-16'
+  tier: 1
+- title: Letter from Commissioner Rene Lopez requesting reconsideration, Docket E-01345A-25-0105
+  url: https://docket.images.azcc.gov/E000056676.pdf
+  publisher: Arizona Corporation Commission
+  date: '2026-12-22'
+  tier: 1
 event_date_claim: c1
 claims:
 - id: c1
@@ -200,6 +225,166 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-22'
+- id: c17
+  type: date
+  value: "January 1, 2027"
+  qualifier: "APS expects"
+  span: "APS expects the new rates to become effective on and after January 1, 2027."
+  url: https://www.sec.gov/Archives/edgar/data/764622/000076462226000059/pnw-20261217.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c18
+  type: figure
+  value: "$608.7 million"
+  qualifier: "net revenue increase"
+  span: "resulting in a net revenue increase of $608.7 million"
+  url: https://docket.images.azcc.gov/E000056014.pdf
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-23'
+- id: c19
+  type: figure
+  value: "$476.498 million"
+  qualifier: "overall retail revenue increase"
+  span: "resulting in an overall retail revenue increase of$476.498 million or 11.15%"
+  url: https://docket.images.azcc.gov/E000056014.pdf
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-23'
+- id: c20
+  type: figure
+  value: "10.2 percent"
+  qualifier: "from between"
+  span: "from between 10.2 percent up to as much as"
+  url: https://docket.images.azcc.gov/E000056651.pdf
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-23'
+- id: c21
+  type: figure
+  value: "20 years"
+  qualifier: "minimum"
+  span: "a baseline minimum initial contract term of 20 years"
+  url: https://docket.images.azcc.gov/E000056424.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c22
+  type: quote
+  value: "subscription agreements"
+  qualifier: "allocations among classes"
+  span: "allocations among classes, third parties, subscription agreements, and subclasses"
+  url: https://docket.images.azcc.gov/E000056539.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c23
+  type: quote
+  value: "reopen this matter"
+  qualifier: "formally request"
+  span: "I hereby formally request to reopen this matter for reconsideration and potential referral to the Hearing Division"
+  url: https://docket.images.azcc.gov/E000056676.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c24
+  type: date
+  value: "December 22"
+  qualifier: "2026"
+  span: "December 22, 2026 Arizona Public Service Company (E-01345A-25-0105) Recommended Opinion and"
+  url: https://docket.images.azcc.gov/E000056676.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c25
+  type: figure
+  value: "11.15%"
+  qualifier: "overall retail revenue increase"
+  span: "resulting in an overall retail revenue increase of$476.498 million or 11.15%"
+  url: https://docket.images.azcc.gov/E000056014.pdf
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-23'
+- id: c26
+  type: figure
+  value: "14.69%"
+  qualifier: "net revenue increase"
+  span: "resulting in a net revenue increase of $608.7 million, or 14.69%"
+  url: https://docket.images.azcc.gov/E000056014.pdf
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-23'
+- id: c27
+  type: figure
+  value: "13.1 percent"
+  qualifier: "from between"
+  span: "increase from between 10.2 percent up to as much as 13.1 percent without applicable adjustors, taxes, fees or surcharges"
+  url: https://docket.images.azcc.gov/E000056651.pdf
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-23'
+- id: c28
+  type: figure
+  value: "$32"
+  qualifier: "Translating to"
+  span: "Translating to between $9 up to $32 per month depending on usage and rate plan"
+  url: https://docket.images.azcc.gov/E000056651.pdf
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-23'
+- id: c29
+  type: figure
+  value: "five years"
+  qualifier: "collateral"
+  span: "five years of liquid financial collateral"
+  url: https://docket.images.azcc.gov/E000056651.pdf
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-23'
+- id: c30
+  type: figure
+  value: "five ayes, zero nays"
+  qualifier: "Hearing 3 has passed"
+  span: "five ayes, zero nays, Hearing 3 has passed"
+  url: https://docket.images.azcc.gov/E000056651.pdf
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-23'
+- id: c31
+  type: quote
+  value: "the disproportional impact to residential ratepayers"
+  qualifier: "concerned"
+  span: "I am concerned about the disproportional impact to residential ratepayers"
+  url: https://docket.images.azcc.gov/E000056676.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c32
+  type: quote
+  value: "several consumer protections"
+  qualifier: "amended"
+  span: "While the amended Recommended Opinion & Order (\"ROO\") contains several consumer protections, many of which l proposed or supported"
+  url: https://docket.images.azcc.gov/E000056676.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 verification: source-verified
 captured_by: investigation-research
 cluster: ai-industry-data-colonialism
@@ -211,10 +396,16 @@ The commissioners voted 3-2, according to the Arizona Capitol Times. Vice Chair 
 
 The approved order includes an approximately $453.4 million increase in the annual base rate revenue requirement, according to the filing. APS expects a total net annual revenue increase of approximately $370.4 million. The return on equity is 9.50%.
 
-APS said the decision results in a roughly 9% net change to total retail revenue. The sources read do not give final percentages for residential customers or for data centers. APS said it had proposed a rate increase of more than 45% for extra-large energy users such as data centers; that is the company's proposal, not a published final figure.
+APS had asked for a net revenue increase of $608.7 million, or 14.69%, as its final position, according to the administrative law judge's recommended order. The judge recommended $476.498 million, or 11.15%. The adopted figures, after amendments, are the $453.4 million and $370.4 million above. APS expects the new rates to take effect on and after January 1, 2027.
+
+APS said the decision results in a roughly 9% net change to total retail revenue. The sources read do not give final percentages for residential customers or for data centers. At the meeting, the judge said typical residential monthly bills would rise 10.2 percent to 13.1 percent, or $9 to $32, before adjustors, taxes, fees and surcharges. Those figures predate the amendments. APS said it had proposed a rate increase of more than 45% for extra-large energy users such as data centers. No final figure for those users has been published in the sources read.
 
 The filing lists growth-based cost allocation and additional protections against cost shifts from large, high load factor customers among the things adopted. APS said the decision helps protect existing customers from the costs of growth. Walden said her burden of proof had not been met that there was no cost shifting.
+
+A Hearing Division amendment, which passed with five votes and none against, sets required terms for new large loads. They include a contract of at least 20 years and collateral covering five years of minimum bills, which only the Commission can waive or change. The commissioners also voted five to none for a Márquez Peterson amendment letting the Commission change rate design, including for subscription agreements, in an annual rate adjustment proceeding.
 
 An amendment by Walden removing a separate return on the fair value increment passed 3-2.
 
 Attorney General Kris Mayes said she was "deeply disappointed" in the decision. She argued that incoming commissioners could revisit it, saying it has "the shelf life on about four weeks on it." At the meeting, an attorney for AARP warned of "horror stories" with formula rates in Illinois and California.
+
+On December 22, Commissioner René Lopez, who had voted for the increase, formally asked to reopen the matter for reconsideration. He wrote that the amended order contains several consumer protections, but that he was concerned about "the disproportional impact to residential ratepayers." The docket showed no issued written decision when this entry was updated.
