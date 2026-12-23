@@ -491,8 +491,6 @@ event_date_claim: d1
 verification: source-verified
 ---
 
-## Opening
-
 The Texas Tribune reported on Sept. 29, 2026 that federal prosecutors had charged **Wilber Rafael Garces Perez**, whom an ICE officer shot in Austin on Sept. 20, with a single count of resisting and assaulting a federal officer. It reported that he faced up to 20 years in prison if convicted.
 
 ## The government's account and his
@@ -501,7 +499,7 @@ Special Agent Rick Bazan testified that officers were running license plates thr
 
 ## Immigration status
 
-DHS alleges he entered the country without authorization during the Biden administration. The Texas Tribune reports he entered legally in December 2023 and applied for asylum via the CBPOne app. The AP reports that he entered in 2024. His attorney said his work permit expired in December 2025. The Texas Tribune also reports a removal order in August 2025, which his attorney says was sent to the wrong address. DHS also said he slept in a bed in detention and is receiving pain medication.
+DHS alleges he entered the country without authorization during the Biden administration. The Texas Tribune reports he entered legally in December 2023 and applied for asylum via the CBPOne app. The AP reports that he entered in 2024. His attorney said his work permit expired in December 2025. The Texas Tribune also reports a removal order in August 2025, which his attorney says was sent to the wrong address.
 
 ## Bond
 
