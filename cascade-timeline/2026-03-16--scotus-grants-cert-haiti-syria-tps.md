@@ -35,15 +35,20 @@ sources:
   outlet: Morgan Lewis
   date: '2026-03-16'
   tier: 2
+- title: Noem v. Doe, stay application with the Second Circuit's Feb. 17, 2026 order in the appendix
+  url: https://www.supremecourt.gov/DocketPDF/25/25-1083/397345/20260226084504693_Noem%20v.%20Doe%20Application_final.pdf
+  outlet: Supreme Court docket
+  date: '2026-02-26'
+  tier: 1
 status: confirmed
 capture_lanes:
 - Immigration System Capture
 - Judicial Capture
 ---
 
-The Supreme Court on March 16, 2026, took the unusual step of granting certiorari before judgment in two consolidated cases challenging the Trump administration's termination of Temporary Protected Status for nationals of Haiti and Syria. The Haiti case alone affected approximately 352,000 TPS holders, many of whom had lived in the United States for over a decade, while the Syria designation covered tens of thousands more. The grant of cert before the appeals courts had ruled signaled the justices' recognition of the cases' extraordinary urgency and national significance.
+The Supreme Court on March 16, 2026, took the unusual step of granting certiorari before judgment in two consolidated cases challenging the Trump administration's termination of Temporary Protected Status for nationals of Haiti and Syria. The Haiti case alone affected approximately 352,000 TPS holders, many of whom had lived in the United States for over a decade, while the Syria case concerned about 6,100 holders, by the Second Circuit's count. The grant of cert before the appeals courts had ruled signaled the justices' recognition of the cases' extraordinary urgency and national significance.
 
-Critically, the Court left in place the lower court injunctions that had blocked the TPS terminations from taking effect. Judge Ana Reyes of the U.S. District Court for the District of Columbia had issued the most sweeping of these orders, finding that the administration's termination decisions were likely motivated by racial animus and that the government had failed to conduct the country-conditions review required by the TPS statute. The decision to maintain the injunctions meant that TPS holders could continue to live and work legally in the United States while the case proceeded.
+The Court left in place the lower-court orders that had postponed the TPS terminations. On June 25, 2026, it reversed those orders ([[2026-06-25--scotus-mullin-v-doe-ends-haiti-syria-tps-judicial-review-barred]]). Judge Ana Reyes of the U.S. District Court for the District of Columbia had issued the most sweeping of these orders, finding that the administration's termination decisions were likely motivated by racial animus and that the government had failed to conduct the country-conditions review required by the TPS statute. Leaving the orders in place meant that TPS holders could continue to live and work legally in the United States while the case proceeded.
 
 Oral arguments were scheduled for late April, with a decision expected by the end of the Court's term in late June. The administration's brief argued that TPS designations were discretionary executive decisions unreviewable by courts, a position that, if adopted, would effectively eliminate judicial oversight of TPS terminations. Immigrant advocacy groups countered that the statute imposed mandatory procedural requirements the administration had ignored.
 

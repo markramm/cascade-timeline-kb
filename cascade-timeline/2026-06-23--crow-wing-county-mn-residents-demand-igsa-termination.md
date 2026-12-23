@@ -28,9 +28,14 @@ sources:
     publisher: KAXE
     date: '2026-06-24'
     tier: 2
+  - title: "Crow Wing County Board minutes, Aug. 12, 2025 (scanned)"
+    url: https://crowwingcountymn.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=21650&Inline=True
+    publisher: Crow Wing County
+    date: '2025-08-12'
+    tier: 1
 ---
 
-At a packed **June 23, 2026** county board meeting in Brainerd, Minnesota, **seven of eight residents** demanded that Crow Wing County commissioners withdraw from their ICE agreements: an intergovernmental agreement with the **U.S. Marshals Service** authorizing ICE use of the Crow Wing County Jail (passed unanimously on the consent agenda in August 2025, at **$102/day per detainee**), plus **two 287(g) agreements** — one task-force model and one warrant-service-officer model. The **ACLU** mobilized community attendance. Commissioners have not voted to change the agreements; the pressure remained live with continued coverage on June 25.
+At a packed **June 23, 2026** county board meeting in Brainerd, Minnesota, **seven of eight residents** demanded that Crow Wing County commissioners withdraw from their ICE agreements: an intergovernmental agreement with the **U.S. Marshals Service** authorizing ICE use of the Crow Wing County Jail (approved on the board's Aug. 12, 2025 consent agenda for three years; the minute does not name ICE; at **$102/day per detainee**), plus **two 287(g) agreements** — one task-force model and one warrant-service-officer model. The **ACLU** mobilized community attendance. Commissioners have not voted to change the agreements; the pressure remained live with continued coverage on June 25.
 
 This is a characteristic local IGSA/287(g) resistance fight in the detention-pipeline lane: exposure that accumulated quietly (a consent-agenda vote with no substantive debate) now drawing organized public pushback toward a possible formal termination resolution. The task-force 287(g) agreement is the higher-risk instrument (broader ICE cross-designation of local officers). Part of the broader 2026 wave of county-level IGSA/287(g) contests (Bradford County FL, Orange County FL, the Tennessee HB2219 mandate, the NJ/NY 287(g) bans).
 
