@@ -27,13 +27,23 @@ sources:
   outlet: Kyiv Independent
   date: '2024-11-18'
   tier: 2
+- title: Biden administration commits to procuring a variety of additional drones for Ukraine on anniversary of Russian invasion
+  url: https://defensescoop.com/2023/02/24/biden-administration-commits-to-procuring-a-variety-of-additional-drones-for-ukraine-on-anniversary-of-russian-invasion/
+  outlet: DefenseScoop
+  date: '2023-02-24'
+  tier: 2
+- title: Marking one year of Ukraine war, US pledges $2B in weapons, including new drone types
+  url: https://breakingdefense.com/2023/02/marking-one-year-of-ukraine-war-us-pledges-2b-in-weapons-including-new-drone-types/
+  outlet: Breaking Defense
+  date: '2023-02-24'
+  tier: 2
 capture_lanes:
 - Digital and Tech Capture
 - Environmental Capture
 - Military-Industrial Complex
 ---
 
-The Ukrainian military began operating Anduril Industries' Ghost-X autonomous drones in 2022, shortly after Russia's February invasion, making Ukraine a testing ground for Silicon Valley's AI-powered weapons systems. How well they worked is disputed. Defense Express, drawing on American reporting, said experience in Ukraine helped the company build a control system that holds up under heavy electronic warfare. The Kyiv Independent reported that none of five Ukrainian drone pilots and builders it spoke with had seen an Anduril product at the front; Anduril did not respond to its requests for comment. By 2023, Ukraine received Anduril's Altius 600M drones as part of U.S. military assistance packages, including a $2 billion aid package announced in late February 2023. The Altius 600M is a 12kg tube-launched drone with 400km range and 4-hour flight endurance, capable of launching from ground, vehicles, watercraft, and aircraft. U.S. drone makers, including Anduril, began using 'battle-tested in Ukraine' as a marketing tagline to sell their autonomous weapons systems to Western militaries, turning the war into a real-world demonstration for the defense tech industry.
+The Ukrainian military began operating Anduril Industries' Ghost-X autonomous drones in 2022, shortly after Russia's February invasion, Defense Express reported. How well they worked is disputed. Defense Express, drawing on American reporting, said experience in Ukraine helped the company build a control system that holds up under heavy electronic warfare. The Kyiv Independent reported that none of five Ukrainian drone pilots and builders it spoke with had seen an Anduril product at the front; Anduril did not respond to its requests for comment. On Feb. 24, 2023, the Pentagon announced a $2 billion aid package that included an unspecified number of Altius-600 drones, DefenseScoop reported. The Altius-600 is a tube-launched drone made by an Anduril subsidiary; the company says it can be launched from the ground, the air or the sea. U.S. drone makers, including Anduril, began using 'battle-tested in Ukraine' as a marketing tagline to sell their autonomous weapons systems to Western militaries.
 
 See also [[2025-11-27--wsj-reports-sbu-soldiers-stopped-using-anduril-altius-drones]] for the November 2025 Wall Street Journal report on SBU use of Altius drones.
 
