@@ -22,6 +22,11 @@ tags:
 - spacex
 - investigation-4
 sources:
+- title: "Putin's envoy tempted Trump negotiators with post-war cooperation benefits (Ukrainska Pravda relay of WSJ)"
+  url: https://www.yahoo.com/news/articles/putins-envoy-tempted-trump-negotiators-161600320.html
+  publisher: Ukrainska Pravda via Yahoo
+  date: '2025-11-29'
+  tier: 2
 - title: "WSJ, russia-u-s-peace-business-ties (paywalled; fetch refused; NOT read)"
   url: https://www.wsj.com/world/russia/russia-u-s-peace-business-ties-4db9b290
   publisher: Wall Street Journal
@@ -32,91 +37,94 @@ sources:
   publisher: Mediaite via Yahoo News
   date: '2025-11-29'
   tier: 2
-- title: "Trump officials' meeting with Russian in Miami spurs questions about latest Ukraine proposal (Reuters)"
-  url: https://cyprus-mail.com/2025/11/22/trump-officials-meeting-with-russian-in-miami-spurs-questions-about-latest-ukraine-proposal
-  publisher: Reuters via Cyprus Mail
-  date: '2025-11-22'
+- title: "Putin's Sanctioned Envoy Pushes for US-Russia Deals at G20"
+  url: https://www.kyivpost.com/post/92973
+  publisher: Kyiv Post
+  date: '2026-12-15'
   tier: 2
+verification: source-verified
 claims:
 - id: c1
-  type: quote
-  value: roughly $300 billion of Russian central bank assets, frozen in Europe
-  qualifier: WSJ as quoted by Mediaite; what Dmitriev was "pushing" for U.S. companies to tap
-  span: "Dmitriev was pushing a plan to \"tap the roughly $300 billion of Russian central bank assets, frozen in Europe\" for U.S.-Russian investment and U.S.-led reconstruction of Ukraine."
+  type: figure
+  value: $300 billion
+  qualifier: roughly
+  span: Dmitriev was pushing a plan for U.S. companies to tap the roughly $300 billion of Russian central bank assets, frozen in Europe, for U.S.-Russian investment projects and a U.S.-led reconstruction of Ukraine.
   url: https://www.yahoo.com/news/articles/wsj-bombshell-trump-chiefs-met-152624452.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c2
   type: quote
-  value: U.S. and Russian companies could join to exploit the vast mineral wealth in the Arctic
-  qualifier: WSJ as relayed by Mediaite
-  span: "U.S. and Russian companies could join to exploit the vast mineral wealth in the Arctic."
+  value: exploit the vast mineral wealth in the Arctic
+  qualifier: Arctic
+  span: U.S. and Russian companies could join to exploit the vast mineral wealth in the Arctic.
   url: https://www.yahoo.com/news/articles/wsj-bombshell-trump-chiefs-met-152624452.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c3
   type: quote
-  value: could even pursue a joint mission to Mars with Elon Musk's SpaceX
-  qualifier: WSJ's account of Dmitriev's argument, as relayed
-  span: "the two countries' space industries \"could even pursue a joint mission to Mars with Elon Musk's SpaceX.\""
+  value: a joint mission to Mars with Elon Musk's SpaceX
+  qualifier: could
+  span: Their rival space industries, which raced one another during the Cold War, could even pursue a joint mission to Mars with Elon Musk's SpaceX.
   url: https://www.yahoo.com/news/articles/wsj-bombshell-trump-chiefs-met-152624452.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c4
   type: quote
-  value: Nothing shows Musk agreed to anything
-  qualifier: Andreasen's own statement (Oct 14, 2026), not WSJ's; the relay of WSJ contains no Musk response
-  span: "Nothing shows Musk agreed to anything."
-  url: https://monicaandreasen.substack.com/p/never-a-bargaining-chip
+  value: no evidence to suggest
+  qualifier: WSJ
+  span: the WSJ stresses that there is no evidence to suggest that Witkoff, the White House, or Kushner had any knowledge of or involvement in these interactions.
+  url: https://www.yahoo.com/news/articles/putins-envoy-tempted-trump-negotiators-161600320.html
   read: fetched
   source_kind: secondary
-- id: c5
-  type: quote
-  value: The meeting resulted in a 28-point plan for ending the war
-  qualifier: Reuters, two unnamed sources; meeting at end of October 2025
-  span: "The meeting resulted in a 28-point plan for ending the war, two people familiar with the situation said."
-  url: https://cyprus-mail.com/2025/11/22/trump-officials-meeting-with-russian-in-miami-spurs-questions-about-latest-ukraine-proposal
-  read: fetched
-  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: quote
-  value: Dmitriev and his fund were blacklisted by the US government in 2022
-  qualifier: Reuters; entry into the U.S. required a special waiver per one senior U.S. official
-  span: "Dmitriev and his fund were blacklisted by the US government in 2022 following Russia's full-scale invasion of Ukraine."
-  url: https://cyprus-mail.com/2025/11/22/trump-officials-meeting-with-russian-in-miami-spurs-questions-about-latest-ukraine-proposal
+  value: sanctions imposed on Feb. 28, 2022
+  qualifier: Dmitriev
+  span: Despite his growing diplomatic profile, Dmitriev and the RDIF remain subject to US sanctions imposed on Feb. 28, 2022
+  url: https://www.kyivpost.com/post/92973
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: date
+  value: November 29, 2025
+  qualifier: Sat
+  span: Sat, November 29, 2025 at 3:26 PM UTC
+  url: https://www.yahoo.com/news/articles/wsj-bombshell-trump-chiefs-met-152624452.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+date_is_publication_date: true
+event_date_claim: c7
 capture_lanes:
 - Foreign Enrichment
 coverage: []
 ---
 
-The Wall Street Journal reported (relayed Nov 29, 2025; the WSJ page itself could not be fetched, so the original date and text are unread) that Kirill Dmitriev, the Russian Direct Investment Fund chief the WSJ calls Putin's handpicked negotiator, pushed a plan under which U.S. companies could tap about $300 billion of Russian central-bank assets frozen in Europe, partner on Arctic mineral extraction, and pursue a joint Mars mission with SpaceX. The reporting concerns talks with Steve Witkoff and Jared Kushner in Miami.
+The Wall Street Journal reported that Dmitriev was pushing a plan for U.S. companies to tap roughly $300 billion of Russian central bank assets frozen in Europe. The WSJ page was not fetched.
 
-## Date correction
+The Journal account, as relayed, also describes joint Arctic mineral work and a possible joint mission to Mars with SpaceX. It is an account of a pitch, not of an agreement.
 
-A 2026-10-14 Substack post (Andreasen) cites this as current reporting. The WSJ story relayed here dates to late November 2025, about 10.5 months earlier. It is background to the Oct 2026 talks, not new.
+One relay says the WSJ stresses there is no evidence that Witkoff, the White House or Kushner knew of or took part in contacts it described between Russian business figures and American companies.
 
-## What was reported
+Dmitriev and the Russian Direct Investment Fund have been under US sanctions imposed on Feb. 28, 2022.
 
-- **The pitch.** Three elements, all as WSJ is quoted by Mediaite (claims c1-c3): frozen-asset investment vehicles, Arctic minerals, a joint Mars mission with SpaceX.
-- **The setting.** Reuters (Nov 22, 2025) places a Witkoff-Kushner-Dmitriev meeting in Miami at the end of October 2025, producing a 28-point plan per two sources (c5). Dmitriev and RDIF were sanctioned in 2022; a special waiver allowed entry (c6). Reuters did not say whether Russian demands were incorporated.
-- **Dmitriev's own pattern.** He announced on Mar 18, 2025 that he expected talks with Musk about Mars (Moscow Times; see [[2025-03-18--russia-will-undoubtedly-discuss-future-mars-flights-with-mus]]). Bloomberg (Feb 27, 2025) reported a Dmitriev video of a joint US-Saudi Mars mission using a rocket resembling a SpaceX vehicle. The SpaceX idea predates the Miami talks.
+No response from SpaceX or Musk was located. That is not a finding that none exists.
 
-## SpaceX and Musk
+## Related record (added 2026-12-23)
 
-Nothing read shows Musk or SpaceX responded to or accepted any of this. The Moscow Times (Mar 18, 2025) reported Musk had not commented on the earlier Mars remarks. The WSJ relay quotes only Dmitriev's side. Absence of a response in these sources is not a finding that none exists; no Musk statement was located in a targeted search.
-
-## Frozen assets: related, not the same
-
-Ukraine's foreign-intelligence chief said in May 2025 (Kyiv Independent) that Dmitriev's "main task is to get Russia's frozen assets out" at about $280B. That is one official's characterization and is not evidence of purpose. Frozen assets were also the subject of EU reparation-loan debate.
-
-## Not claimed
-
-No motive, coordination or personal-benefit claim is made. Pitching is not agreement. The Lukoil asset-sale thread is a separate channel: see [[2026-10-03--nyt-reports-us-russia-ukraine-talks-expanded-to-lukoil-foreign-assets-sale-boehly-led-bid-two-unnamed-middle-eastern-groups]]. For the Starlink/Starshield question see [[starshield-control-authority-ukraine-what-the-record-shows-2026-10-15]]; nothing links this pitch to the Oct 2026 speed limit.
-
-## Research Gaps
-
-- [ ] Read the WSJ original (byline per Mediaite: Hinshaw, Faucon, Ballhaus, Grove, Parkinson) for exact date and wording, esp. whether SpaceX comment was sought.
-- [ ] RDIF/Kremlin primary statements and Dmitriev's X posts were not retrieved (X blocked to fetch tool); locate the Feb 2025 video post.
-- [ ] Whether a Musk/SpaceX response exists after Nov 2025.
+- [[2025-11-21--28-point-draft-peace-plan-puts-100bn-frozen-russian-assets-in-us-led-fund]]
+- [[2026-01-21--putin-offers-1bn-of-us-frozen-russian-assets-to-board-of-peace-rest-for-reconstruction]]
+- [[2026-10-15--ft-witkoff-kushner-proposed-europe-unfreeze-russian-assets-into-us-overseen-vehicle-europeans-reject]]
+- [[2026-12-13--dmitriev-proposes-joint-rdif-us-reconstruction-fund-in-miami-no-us-answer-reported]]
+- [[2025-03-18--russia-will-undoubtedly-discuss-future-mars-flights-with-mus]]
