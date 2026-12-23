@@ -17,6 +17,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c2
   type: quote
   value: The government’s screenshot is a fabrication.
@@ -24,6 +26,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c3
   type: quote
   value: this ICE agent is either grossly incompetent or lying.
@@ -31,6 +35,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c4
   type: figure
   value: no less than seventy times
@@ -38,6 +44,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c5
   type: figure
   value: 12:55 p.m.
@@ -45,6 +53,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c6
   type: figure
   value: 12:57 p.m.
@@ -52,6 +62,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c7
   type: figure
   value: 1:12 p.m.
@@ -59,6 +71,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c8
   type: quote
   value: maintained that Respondents did not violate the Status Quo Order
@@ -66,6 +80,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c9
   type: quote
   value: ordered the immediate transfer and release of Petitioner
@@ -73,6 +89,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c10
   type: date
   value: Oct. 23
@@ -80,6 +98,8 @@ claims:
   url: https://lookouteugene-springfield.com/story/latest-news/2026/12/09/ice-pattern-of-behavior-implies-blatant-attempt-to-skirt-orders-to-keep-detainees-in-oregon-judge-says-in-ruling/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c11
   type: quote
   value: ICE complies with all court orders when it receives sufficient notice to do so.
@@ -87,6 +107,8 @@ claims:
   url: https://lookouteugene-springfield.com/story/latest-news/2026/12/09/ice-pattern-of-behavior-implies-blatant-attempt-to-skirt-orders-to-keep-detainees-in-oregon-judge-says-in-ruling/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c12
   type: quote
   value: I don’t know
@@ -94,6 +116,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c13
   type: quote
   value: I don’t remember
@@ -101,6 +125,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c14
   type: quote
   value: he claimed that the bridge was in Vancouver
@@ -108,6 +134,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c15
   type: quote
   value: at or around 1:12 p.m.
@@ -115,6 +143,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c16
   type: quote
   value: A federal Department of Homeland Security spokesperson denied Kasubhai’s allegation
@@ -122,6 +152,8 @@ claims:
   url: https://lookouteugene-springfield.com/story/latest-news/2026/12/09/ice-pattern-of-behavior-implies-blatant-attempt-to-skirt-orders-to-keep-detainees-in-oregon-judge-says-in-ruling/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c17
   type: figure
   value: 3:26-cv-02284
@@ -129,6 +161,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 - id: c18
   type: quote
   value: does not credit Officer R-H’s alleged memory of the Vancouver bridge
@@ -136,6 +170,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ord.197451/gov.uscourts.ord.197451.28.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 tags:
 - ice
 - dhs
@@ -160,6 +196,7 @@ sources:
   tier: 2
 related_events:
 - 2026-11-02--judge-kasubhai-finds-ice-violated-oregon-warrantless-arrest-order-officer-lied-in-i-213
+verification: source-verified
 ---
 
 In an opinion filed 12/08/26 in *VSA v. Hernandez* (D. Or. No. 3:26-cv-02284), U.S. District Judge Mustafa Kasubhai found that the government violated his order barring the petitioner's removal from Oregon without notice. The court issued that order at 12:57 p.m. on Oct. 17.
