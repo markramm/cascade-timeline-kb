@@ -31,6 +31,23 @@ sources:
     publisher: "Stateline"
     date: '2026-03-13'
     tier: 1
+  - title: "Federal appeals court blocks DOJ push to seize Michigan voter info before midterms"
+    url: https://minnesotareformer.com/2026/06/24/federal-appeals-court-blocks-doj-push-to-seize-michigan-voter-info-before-midterms/
+    publisher: Minnesota Reformer
+    date: '2026-06-24'
+    tier: 2
+  - title: "Democratic states scramble to prevent potential Trump administration interference in their elections"
+    url: https://www.cnn.com/2026/06/20/politics/democratic-states-federal-elections-trump-administration
+    publisher: CNN
+    date: '2026-06-20'
+    tier: 1
+  - title: "Opinion, United States v. Benson, No. 26-1225 (6th Cir.)"
+    url: https://drive.google.com/file/d/1GPeN3TDefE8SaMBC7tPLVNZOBRnXDrwf/view
+    publisher: "U.S. Court of Appeals for the Sixth Circuit"
+    date: '2026-06-24'
+    tier: 1
+previous_ids:
+  - 2026-06-24--appeals-court-blocks-doj-michigan-voter-data-seizure
 ---
 
 On June 24, 2026, the Sixth Circuit Court of Appeals affirmed the dismissal of the DOJ's lawsuit against Michigan Secretary of State Jocelyn Benson, handing the Trump Justice Department its first appellate-court loss in its campaign to force states to surrender unredacted voter rolls — including Social Security and driver's license data. The DOJ has now lost every voter-roll case at both district and appellate levels, a 0-10 record. Its stated goal was to cross-reference rolls against DHS's SAVE database to purge alleged noncitizens.
