@@ -41,6 +41,11 @@ sources:
   publisher: "SEC EDGAR (acc. 0001096906-26-000697)"
   date: "2026-05-05"
   tier: 1
+- title: GD Culture Group press release on Nasdaq delinquency notice (8-K, Exhibit 99.1)
+  url: https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/ea031471401ex99-1.htm
+  publisher: SEC EDGAR
+  date: '2026-12-07'
+  tier: 1
 capture_lanes:
 - "International Kleptocracy"
 - "Financial Capture"
@@ -175,7 +180,56 @@ claims:
   url: "https://www.sec.gov/Archives/edgar/data/1641398/000109690626000697/primary_doc.xml"
   read: "fetched"
   source_kind: "primary"
+- type: date
+  value: December 1, 2026
+  span: announced today that on December 1, 2026, the Company received a written notice (the “Notice”) from the Listing Qualifications staff (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”), notifying the Company that it currently does not satisfy Listing Rule 5250(c)(1), as a result of not having timely filed with the U.S. Securities and Exchange Commission (the “Commission”) its Form 10-Q for the period ended September 30, 2026 (the “Form 10-Q”).
+  url: https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/ea031471401ex99-1.htm
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: September 30, 2026
+  span: announced today that on December 1, 2026, the Company received a written notice (the “Notice”) from the Listing Qualifications staff (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”), notifying the Company that it currently does not satisfy Listing Rule 5250(c)(1), as a result of not having timely filed with the U.S. Securities and Exchange Commission (the “Commission”) its Form 10-Q for the period ended September 30, 2026 (the “Form 10-Q”).
+  url: https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/ea031471401ex99-1.htm
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: 5250(c)(1)
+  span: announced today that on December 1, 2026, the Company received a written notice (the “Notice”) from the Listing Qualifications staff (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”), notifying the Company that it currently does not satisfy Listing Rule 5250(c)(1), as a result of not having timely filed with the U.S. Securities and Exchange Commission (the “Commission”) its Form 10-Q for the period ended September 30, 2026 (the “Form 10-Q”).
+  url: https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/ea031471401ex99-1.htm
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: 10-Q
+  span: announced today that on December 1, 2026, the Company received a written notice (the “Notice”) from the Listing Qualifications staff (the “Staff”) of The Nasdaq Stock Market LLC (“Nasdaq”), notifying the Company that it currently does not satisfy Listing Rule 5250(c)(1), as a result of not having timely filed with the U.S. Securities and Exchange Commission (the “Commission”) its Form 10-Q for the period ended September 30, 2026 (the “Form 10-Q”).
+  url: https://www.sec.gov/Archives/edgar/data/1641398/000121390026127306/ea031471401ex99-1.htm
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-23'
 coverage:
+updates:
+- date: '2026-12-01'
+  date_kind: notice date
+  heading: GD Culture Group receives a Nasdaq late-filing notice
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: none
 ---
 GD Culture Group Limited (Nasdaq: GDC), a Nevada corporation, closed its acquisition of Pallas Capital Holding Ltd, "a British Virgin Islands company," in exchange for 39,189,344 newly issued GDC shares, equal to 233.33% of the shares outstanding before the deal. The annual report says Pallas holds 7,500 Bitcoin, "valued at approximately $842 million at the time of acquisition."
 
@@ -208,3 +262,7 @@ The same filing reports a proposal delivered on May 1, 2026 to acquire the share
 ## Corrected 2026-10-20
 
 The title and body previously framed the deal as the end of a Trump-coin plan, named individual sellers as existing GDC shareholders, and gave a different Bitcoin valuation and an incorporation date for Pallas. The text was rewritten, and unverified statements were removed.
+
+## Update (2026-12-01, notice date): GD Culture Group receives a Nasdaq late-filing notice
+
+On December 1, 2026, Nasdaq notified GD Culture Group that it did not satisfy Listing Rule 5250(c)(1) because it had not filed its Form 10-Q for the period ended September 30, 2026, the company said.
