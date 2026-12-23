@@ -20,12 +20,12 @@ sources:
 - title: Ukraine's Forces Secretly Use American Ghost-X UAVs with Artificial Intelligence Since 2022
   url: https://en.defence-ua.com/analysis/ukraines_forces_secretly_use_american_ghost_x_uavs_with_artificial_intelligence_since_2022-12530.html
   outlet: Defense Express
-  date: '2024-09-15'
+  date: '2024-11-14'
   tier: 3
 - title: '''Battle-tested in Ukraine'' — How US drone makers turned Ukraine into a tagline to sell west'
   url: https://kyivindependent.com/battle-tested-in-ukraine-how-us-drone-makers-turned-ukraine-into-a-tagline-to-sell-west/
   outlet: Kyiv Independent
-  date: '2024-08-20'
+  date: '2024-11-18'
   tier: 2
 capture_lanes:
 - Digital and Tech Capture
