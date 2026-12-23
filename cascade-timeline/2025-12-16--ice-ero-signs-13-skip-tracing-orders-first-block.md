@@ -568,6 +568,95 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-23'
+- id: c57
+  type: quote
+  value: 70CDCR26FR0000032
+  qualifier: piid
+  span: '{"id":124701932,"generated_unique_award_id":"CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012","piid":"70CDCR26FR0000032","category":"contract","type":"C","type_description":"DELIVERY ORDER","description":"THE PURPOSE OF THIS TASK ORDER IS TO OBTAIN SKIP TRACING SERVICES FOR ENFORCEMENT AND REMOVAL OPERATIONS (ERO)."'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c58
+  type: date
+  value: '2026-01-16'
+  qualifier: date_signed
+  span: '"type_description":"DELIVERY ORDER","description":"THE PURPOSE OF THIS TASK ORDER IS TO OBTAIN SKIP TRACING SERVICES FOR ENFORCEMENT AND REMOVAL OPERATIONS (ERO).","total_obligation":2812500.0,"subaward_count":0,"total_subaward_amount":null,"date_signed":"2026-01-16","base_exercised_options":2812500.0,"base_and_all_options":2812500.0,"total_account_outlay":1659989.29,"total_account_obligation":2812500.0'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c59
+  type: figure
+  value: '2812500.0'
+  qualifier: total_obligation
+  span: '"piid":"70CDCR26FR0000032","category":"contract","type":"C","type_description":"DELIVERY ORDER","description":"THE PURPOSE OF THIS TASK ORDER IS TO OBTAIN SKIP TRACING SERVICES FOR ENFORCEMENT AND REMOVAL OPERATIONS (ERO).","total_obligation":2812500.0,"subaward_count":0,"total_subaward_amount":null,"date_signed":"2026-01-16","base_exercised_options":2812500.0,"base_and_all_options":2812500.0'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c60
+  type: figure
+  value: '2812500.0'
+  qualifier: base_and_all_options
+  span: '"description":"THE PURPOSE OF THIS TASK ORDER IS TO OBTAIN SKIP TRACING SERVICES FOR ENFORCEMENT AND REMOVAL OPERATIONS (ERO).","total_obligation":2812500.0,"subaward_count":0,"total_subaward_amount":null,"date_signed":"2026-01-16","base_exercised_options":2812500.0,"base_and_all_options":2812500.0,"total_account_outlay":1659989.29,"total_account_obligation":2812500.0,"account_outlays_by_defc":[{"code":"Q","amount":1659989.29}]'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c61
+  type: date
+  value: '2026-01-16'
+  qualifier: start_date
+  span: '"slug":"department-of-homeland-security"},"subtier_agency":{"name":"U.S. Immigration and Customs Enforcement","code":"7012","abbreviation":"ICE"},"office_agency_name":"DETENTION COMPLIANCE AND REMOVALS"},"period_of_performance":{"start_date":"2026-01-16","end_date":"2026-04-16","last_modified_date":"2026-09-14","potential_end_date":"2026-10-14 00:00:00"},"recipient":{"recipient_hash":"bcacd27b-20c7-13a2-0335-37eff1d8eacc-C"'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c62
+  type: date
+  value: '2026-04-16'
+  qualifier: end_date
+  span: '"slug":"department-of-homeland-security"},"subtier_agency":{"name":"U.S. Immigration and Customs Enforcement","code":"7012","abbreviation":"ICE"},"office_agency_name":"DETENTION COMPLIANCE AND REMOVALS"},"period_of_performance":{"start_date":"2026-01-16","end_date":"2026-04-16","last_modified_date":"2026-09-14","potential_end_date":"2026-10-14 00:00:00"},"recipient":{"recipient_hash":"bcacd27b-20c7-13a2-0335-37eff1d8eacc-C"'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c63
+  type: date
+  value: '2026-10-14'
+  qualifier: potential_end_date
+  span: '"subtier_agency":{"name":"U.S. Immigration and Customs Enforcement","code":"7012","abbreviation":"ICE"},"office_agency_name":"DETENTION COMPLIANCE AND REMOVALS"},"period_of_performance":{"start_date":"2026-01-16","end_date":"2026-04-16","last_modified_date":"2026-09-14","potential_end_date":"2026-10-14 00:00:00"},"recipient":{"recipient_hash":"bcacd27b-20c7-13a2-0335-37eff1d8eacc-C","recipient_name":"GLOBAL RECOVERY GROUP, LLC","recipient_uei":"PDG7UND3CWN8"'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c64
+  type: quote
+  value: THE PURPOSE OF THIS TASK ORDER IS TO OBTAIN SKIP TRACING SERVICES FOR ENFORCEMENT AND REMOVAL OPERATIONS (ERO).
+  qualifier: description
+  span: '{"id":124701932,"generated_unique_award_id":"CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012","piid":"70CDCR26FR0000032","category":"contract","type":"C","type_description":"DELIVERY ORDER","description":"THE PURPOSE OF THIS TASK ORDER IS TO OBTAIN SKIP TRACING SERVICES FOR ENFORCEMENT AND REMOVAL OPERATIONS (ERO).","total_obligation":2812500.0,"subaward_count":0,"total_subaward_amount":null,"date_signed":"2026-01-16","base_exercised_options":2812500.0'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c65
+  type: quote
+  value: FULL AND OPEN COMPETITION
+  span: '"multi_year_contract":"N","consolidated_contract":"D","type_of_contract_pricing":"J","national_interest_action":null,"multiple_or_single_award_description":null,"solicitation_procedures_description":"NEGOTIATED PROPOSAL/QUOTE","extent_competed_description":"FULL AND OPEN COMPETITION","other_than_full_and_open":null,"other_than_full_and_open_description":null,"commercial_item_acquisition":"A","commercial_item_acquisition_description":"COMMERCIAL PRODUCTS/SERVICES"'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 tags:
 - surveillance-apparatus
 - procurement
@@ -720,6 +809,11 @@ sources:
   publisher: USAspending.gov (U.S. Treasury)
   date: '2025-12-16'
   tier: 1
+- title: USAspending award record 70CDCR26FR0000032
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012/
+  publisher: USAspending.gov (U.S. Treasury)
+  date: '2026-01-16'
+  tier: 1
 related_events:
 - 2026-08-26--ice-ero-skip-tracing-orders-second-block-eleven-vendors
 ---
@@ -750,4 +844,4 @@ The orders, by amount obligated:
 
 The records show the services as skip tracing for Enforcement and Removal Operations. They do not say which data sources the vendors search.
 
-A further order to Global Recovery Group was signed in January 2026 and is not listed here.
+A further order to Global Recovery Group, [70CDCR26FR0000032](https://www.usaspending.gov/award/CONT_AWD_70CDCR26FR0000032_7012_70CDCR26D00000014_7012), was signed on 01/16/2026: $2,812,500 obligated, equal to the order ceiling; period 01/16/2026 to 04/16/2026, with a potential end of 10/14/2026; description "THE PURPOSE OF THIS TASK ORDER IS TO OBTAIN SKIP TRACING SERVICES FOR ENFORCEMENT AND REMOVAL OPERATIONS (ERO)."; "FULL AND OPEN COMPETITION".
