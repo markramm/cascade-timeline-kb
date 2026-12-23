@@ -301,6 +301,76 @@ claims:
   id: c28
   outcome: verified
   checked: '2026-12-15'
+- type: figure
+  value: '$18000000.00'
+  qualifier: 'CONTRIBUTION REFUND'
+  span: 'AUSTIN TX 78734 20261106 18000000.00 CONTRIBUTION REFUND'
+  url: https://docquery.fec.gov/dcdev/posted/2057405.fec
+  read: fetched
+  source_kind: primary
+  id: c29
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: '20261106'
+  qualifier: 'CONTRIBUTION REFUND'
+  span: 'AUSTIN TX 78734 20261106 18000000.00 CONTRIBUTION REFUND'
+  url: https://docquery.fec.gov/dcdev/posted/2057405.fec
+  read: fetched
+  source_kind: primary
+  id: c30
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: '$2300000.00'
+  qualifier: 'CONTRIBUTION REFUND'
+  span: 'AUSTIN TX 78734 20261117 2300000.00 CONTRIBUTION REFUND'
+  url: https://docquery.fec.gov/dcdev/posted/2057405.fec
+  read: fetched
+  source_kind: primary
+  id: c31
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: '20261117'
+  qualifier: 'CONTRIBUTION REFUND'
+  span: 'AUSTIN TX 78734 20261117 2300000.00 CONTRIBUTION REFUND'
+  url: https://docquery.fec.gov/dcdev/posted/2057405.fec
+  read: fetched
+  source_kind: primary
+  id: c32
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: '$20300000.00'
+  qualifier: '20300000.00'
+  span: '35382147.57 0.00 0.00 0.00 20300000.00 0.00 0.00 20300000.00 988635.13'
+  url: https://docquery.fec.gov/dcdev/posted/2057405.fec
+  read: fetched
+  source_kind: primary
+  id: c35
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: 'MUSK ELON'
+  qualifier: 'SB28A'
+  span: 'SB28A C00879510 SB.92 IND MUSK ELON'
+  url: https://docquery.fec.gov/dcdev/posted/2057405.fec
+  read: fetched
+  source_kind: primary
+  id: c33
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: 'MUSK ELON'
+  qualifier: 'SB28A'
+  span: 'SB28A C00879510 SB.93 IND MUSK ELON'
+  url: https://docquery.fec.gov/dcdev/posted/2057405.fec
+  read: fetched
+  source_kind: primary
+  id: c34
+  outcome: verified
+  checked: '2026-12-23'
 sources:
 - title: FEC 2026 pre- and post-general reporting dates
   url: https://www.fec.gov/help-candidates-and-committees/dates-and-deadlines/2026-reporting-dates/pre-and-post-general-reports-2026/
@@ -327,7 +397,7 @@ verification: source-verified
 
 The due date for the Post-General report is 12/03/2026 [[#c1]].
 
-**Dates, by kind.** The filing date for each committee is given in its own paragraph. A "date field" is the receipt date as filed on the Schedule A line, in the form YYYYMMDD.
+**Dates, by kind.** The filing date for each committee is given in its own paragraph. A "date field" is the receipt date as filed on the Schedule A line, or the refund date on the Schedule B line, in the form YYYYMMDD.
 
 ### Texas PAC
 
@@ -340,3 +410,5 @@ This committee filed a post-general report on 12/03/2026 [[#c7]]. Schedule A ite
 ### America PAC
 
 This committee filed a post-general report on 12/03/2026 [[#c21]]. Schedule A itemizes MUSK ELON [[#c22]], entered as an individual, at $19,800,000 [[#c23]] with a date field of "20261023" [[#c24]]. Schedule A itemizes MUSK ELON [[#c25]], entered as an individual, at $18,000,000 [[#c26]] with a date field of "20261030" [[#c27]]. The line carries a cumulative field of $208,646,422.03, as filed [[#c28]].
+
+Schedule B itemizes MUSK ELON [[#c33]], with the purpose "CONTRIBUTION REFUND", at $18,000,000 [[#c29]] with a date field of "20261106" [[#c30]]. Schedule B itemizes MUSK ELON [[#c34]], with the same purpose, at $2,300,000 [[#c31]] with a date field of "20261117" [[#c32]]. Refunds to individuals for the period total $20,300,000 [[#c35]].

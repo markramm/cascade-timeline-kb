@@ -36,6 +36,8 @@ participants:
 - Tamarack Aspen Inc
 - Conservative Americans PAC
 - Government That Works PAC
+- GLCF, Inc.
+- United Democracy Project
 event_date_claim: c2
 claims:
 - type: date
@@ -1138,6 +1140,156 @@ claims:
   id: c110
   outcome: verified
   checked: '2026-12-04'
+- type: date
+  value: '20261203'
+  qualifier: '20261203'
+  span: '20261203 7107261.58 22050054.83 29157316.41 28902787.53 254528.88 0.00'
+  url: https://docquery.fec.gov/dcdev/posted/2058134.fec
+  read: fetched
+  source_kind: primary
+  id: c111
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: '20261203'
+  qualifier: '20261203'
+  span: '20261203 56566332.96 1100175.51 57666508.47 14203218.61 43463289.86 0.00'
+  url: https://docquery.fec.gov/dcdev/posted/2057564.fec
+  read: fetched
+  source_kind: primary
+  id: c112
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: '20261015 20261123'
+  qualifier: '30G'
+  span: '30G G2026 20261103 MI 20261015 20261123'
+  url: https://docquery.fec.gov/dcdev/posted/2058134.fec
+  read: fetched
+  source_kind: primary
+  id: c113
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: '20261015 20261123'
+  qualifier: '30G'
+  span: '30G G2026 20261103 DC 20261015 20261123'
+  url: https://docquery.fec.gov/dcdev/posted/2057564.fec
+  read: fetched
+  source_kind: primary
+  id: c114
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: '$3000000.00'
+  qualifier: 'SA11C'
+  span: 'SA11C C00853861 SA11C.582 PAC UNITED DEMOCRACY PROJECT (''UDP'') 712 H ST NE STE 2691 WASHINGTON DC 200023627 20261015 3000000.00 8000000.00'
+  url: https://docquery.fec.gov/dcdev/posted/2058134.fec
+  read: fetched
+  source_kind: primary
+  id: c115
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: '20261015'
+  qualifier: 'SA11C'
+  span: 'SA11C C00853861 SA11C.582 PAC UNITED DEMOCRACY PROJECT (''UDP'') 712 H ST NE STE 2691 WASHINGTON DC 200023627 20261015 3000000.00 8000000.00'
+  url: https://docquery.fec.gov/dcdev/posted/2058134.fec
+  read: fetched
+  source_kind: primary
+  id: c116
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: '$3000000.00'
+  qualifier: 'SB23'
+  span: 'SB23 C00799031 B9680AFD005B948FF954 PAC GLCF, INC. PO BOX 36 PORTAGE MI 490810036 O2026 ANNUAL 20261015 3000000.00 POLITICAL CONTRIBUTION'
+  url: https://docquery.fec.gov/dcdev/posted/2057564.fec
+  read: fetched
+  source_kind: primary
+  id: c117
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: '$5000000.00'
+  qualifier: 'SA11C'
+  span: 'SA11C C00853861 SA11C.685 PAC UNITED DEMOCRACY PROJECT (''UDP'') 712 H ST NE STE 2691 WASHINGTON DC 200023627 20261022 5000000.00 8000000.00'
+  url: https://docquery.fec.gov/dcdev/posted/2058134.fec
+  read: fetched
+  source_kind: primary
+  id: c118
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: '20261022'
+  qualifier: 'SA11C'
+  span: 'SA11C C00853861 SA11C.685 PAC UNITED DEMOCRACY PROJECT (''UDP'') 712 H ST NE STE 2691 WASHINGTON DC 200023627 20261022 5000000.00 8000000.00'
+  url: https://docquery.fec.gov/dcdev/posted/2058134.fec
+  read: fetched
+  source_kind: primary
+  id: c119
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: '$5000000.00'
+  qualifier: 'SB23'
+  span: 'SB23 C00799031 BCAC5C10B80BA49BE8EC PAC GLCF, INC. PO BOX 36 PORTAGE MI 490810036 O2026 ANNUAL 20261022 5000000.00 POLITICAL CONTRIBUTION'
+  url: https://docquery.fec.gov/dcdev/posted/2057564.fec
+  read: fetched
+  source_kind: primary
+  id: c120
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: '$4000000.00'
+  qualifier: 'SA11C'
+  span: 'SA11C C00853861 SA11C.697 PAC UNITED DEMOCRACY PROJECT (''UDP'') 712 H ST NE STE 2691 WASHINGTON DC 200023627 20261026 4000000.00 4000000.00'
+  url: https://docquery.fec.gov/dcdev/posted/2058134.fec
+  read: fetched
+  source_kind: primary
+  id: c121
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: '20261026'
+  qualifier: 'SA11C'
+  span: 'SA11C C00853861 SA11C.697 PAC UNITED DEMOCRACY PROJECT (''UDP'') 712 H ST NE STE 2691 WASHINGTON DC 200023627 20261026 4000000.00 4000000.00'
+  url: https://docquery.fec.gov/dcdev/posted/2058134.fec
+  read: fetched
+  source_kind: primary
+  id: c122
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: '$4000000.00'
+  qualifier: 'SB23'
+  span: 'SB23 C00799031 B1D6747055D664685A0E PAC GLCF, INC. PO BOX 36 PORTAGE MI 490810036 O2026 ANNUAL 20261026 4000000.00 POLITICAL CONTRIBUTION'
+  url: https://docquery.fec.gov/dcdev/posted/2057564.fec
+  read: fetched
+  source_kind: primary
+  id: c123
+  outcome: verified
+  checked: '2026-12-23'
+- type: figure
+  value: '$12000000.00'
+  qualifier: '12000000.00'
+  span: '1100175.51 1100175.51 0.00 0.00 1564533.17 1564533.17 0.00 12000000.00 638685.44'
+  url: https://docquery.fec.gov/dcdev/posted/2057564.fec
+  read: fetched
+  source_kind: primary
+  id: c124
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: '20261103'
+  qualifier: 'G2026'
+  span: '30G G2026 20261103 MI 20261015 20261123'
+  url: https://docquery.fec.gov/dcdev/posted/2058134.fec
+  read: fetched
+  source_kind: primary
+  id: c125
+  outcome: verified
+  checked: '2026-12-23'
 verification: source-verified
 sources:
 - title: FEC 2026 pre- and post-general reporting dates
@@ -1245,6 +1397,16 @@ sources:
   publisher: Federal Election Commission
   date: '2026-12-03'
   tier: 1
+- title: FEC Form 3X Post-General 2026, GLCF, Inc., raw e-filing 2058134.fec
+  url: https://docquery.fec.gov/dcdev/posted/2058134.fec
+  publisher: Federal Election Commission
+  date: '2026-12-03'
+  tier: 1
+- title: FEC Form 3X Post-General 2026, United Democracy Project, raw e-filing 2057564.fec
+  url: https://docquery.fec.gov/dcdev/posted/2057564.fec
+  publisher: Federal Election Commission
+  date: '2026-12-03'
+  tier: 1
 ---
 
 Ten super PACs each filed a post-general report on 12/03/2026. The due date for the Post-General report is 12/03/2026 ([[#c1]]). Each report itemizes its funders. Every itemized funder is an organization or a political committee; none is an individual.
@@ -1290,6 +1452,10 @@ This committee filed a post-general report on 12/03/2026 ([[#c91]]). It covers 1
 ### Real American Values PAC
 
 This committee filed a post-general report on 12/03/2026 ([[#c103]]). It covers 10/15/2026 through 11/23/2026 ([[#c104]]). The report shows total receipts of $500,000 ([[#c105]]). It shows total disbursements of $446,607.13 and cash on hand of $53,552.87 at the close ([[#c106]][[#c107]]). Schedule A itemizes GOVERNMENT THAT WORKS PAC, entered as a political committee, at $500,000 with a date field of "20261026" ([[#c108]][[#c109]][[#c110]]).
+
+### Also filed: GLCF, Inc. and United Democracy Project
+
+These committees are separate from the ten above. The GLCF, Inc. post-general report is dated 12/03/2026 ([[#c111]]). The United Democracy Project (UDP) post-general report is dated 12/03/2026 ([[#c112]]). Both cover 10/15/2026 through 11/23/2026 ([[#c113]][[#c114]]). GLCF's Schedule A itemizes UDP at $3,000,000 with a date field of "20261015" ([[#c115]][[#c116]]). It itemizes UDP at $5,000,000 with a date field of "20261022" ([[#c118]][[#c119]]). It itemizes UDP at $4,000,000 with a date field of "20261026" ([[#c121]][[#c122]]). UDP's Schedule B itemizes the same amounts to GLCF with the same dates ([[#c117]][[#c120]][[#c123]]). UDP's contributions to other committees for the period total $12,000,000 ([[#c124]]). The general election was on 11/03/2026 ([[#c125]]). The transfers were in no FEC filing before the vote; these filings, dated 12/03/2026, cover the period they fall in ([[#c111]][[#c112]][[#c113]][[#c114]]).
 
 **What the filings do not say.** Entity type in the filings is the filer's own entry (organization or committee). The filings do not state a funder's tax status or who funds it.
 
