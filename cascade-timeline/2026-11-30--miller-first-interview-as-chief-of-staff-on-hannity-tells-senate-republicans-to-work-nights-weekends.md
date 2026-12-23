@@ -30,6 +30,8 @@ sources:
   publisher: Daily Caller
   date: '2026-12-01'
   tier: 3
+verification_note: Fox News, which aired the interview, and the Daily Caller both quote him; the video itself was not watched. The entry's date was Dec. 1 until Dec. 23, when the Fox News article showed the broadcast was Monday, Nov. 30. It records no act beyond the statement.
+summary: "Miller's first interview as chief of staff, on Fox News' Hannity, broadcast on Monday. He said the White House is in daily touch with the Senate leadership team and told Republicans to work through year-end."
 verification: source-verified
 claims:
 - id: c1
@@ -41,7 +43,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-23'
 - id: c2
   type: attribution
   value: Miller appeared on Fox News’ Hannity, with host Sean Hannity, in his first interview since taking the position
@@ -51,7 +53,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-23'
 - id: c3
   type: quote
   value: the entire Senate leadership team
@@ -61,7 +63,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-23'
 - id: c4
   type: quote
   value: Our message to Senators is clear. To all Republicans, work nights, work weekends, work every day to get the mission achieved before the end of the year.
@@ -71,7 +73,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-08'
+  checked: '2026-12-23'
 - id: c5
   type: date
   value: Monday
@@ -80,6 +82,8 @@ claims:
   url: https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: date
   value: December 1, 2026
@@ -88,8 +92,8 @@ claims:
   url: https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year
   read: fetched
   source_kind: primary
-verification_note: Fox News, which aired the interview, and the Daily Caller both quote him; the video itself was not watched. The entry's date was Dec. 1 until Dec. 23, when the Fox News article showed the broadcast was Monday, Nov. 30. It records no act beyond the statement.
-summary: "Miller's first interview as chief of staff, on Fox News' Hannity, broadcast on Monday. He said the White House is in daily touch with the Senate leadership team and told Republicans to work through year-end."
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 White House chief of staff Stephen Miller appeared on Fox News' Hannity on Monday, according to Fox News.
