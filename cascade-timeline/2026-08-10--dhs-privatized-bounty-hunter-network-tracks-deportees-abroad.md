@@ -27,7 +27,7 @@ sources:
     tier: 2
 related:
   - 2026-02-12--dhs-palantir-department-wide-software-bpa-1-billion-ceiling
-  - 2026-05-29--ice-bi2-iris-scanner-25m-no-bid-contract-biometric-database
+  - 2026-05-22--ice-bi2-iris-scanner-25m-no-bid-contract-biometric-database
   - 2026-04-01--immigrationos-palantir-tracking-us-citizens-medicaid-irs-dmv
 ---
 

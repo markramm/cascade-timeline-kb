@@ -1,8 +1,11 @@
 ---
 type: timeline_event
-id: 2026-05-29--ice-bi2-iris-scanner-25m-no-bid-contract-biometric-database
-date: '2026-05-29'
-title: "ICE Awards $25M Sole-Source Contract to Bi2 for 1,570 Iris Scanners with Access to 5M-Record Private Database"
+id: 2026-05-22--ice-bi2-iris-scanner-25m-no-bid-contract-biometric-database
+previous_ids:
+- 2026-05-29--ice-bi2-iris-scanner-25m-no-bid-contract-biometric-database
+date: '2026-05-22'
+event_date_claim: c2
+title: "ICE awards BI2 Technologies a $25 million no-bid contract for iris scanners"
 importance: 8
 status: reported
 verification: captured
@@ -29,6 +32,41 @@ sources:
     date: '2026-12-21'
     tier: 1
 claims:
+- id: n5
+  type: quote
+  value: BI2 Technologies
+  span: awarded a $25 million no-bid contract last week to BI2 Technologies
+  url: https://www.npr.org/2026/05/27/nx-s1-5822429/ice-buys-iris-scanners-tech-tools
+  read: fetched
+  source_kind: secondary
+- id: n1
+  type: figure
+  value: '$25 million'
+  span: 'awarded a $25 million no-bid contract last week to BI2 Technologies'
+  url: https://www.npr.org/2026/05/27/nx-s1-5822429/ice-buys-iris-scanners-tech-tools
+  read: fetched
+  source_kind: secondary
+- id: n2
+  type: figure
+  value: 'more than five times'
+  span: 'more than five times the amount of the company''s last DHS contract'
+  url: https://www.npr.org/2026/05/27/nx-s1-5822429/ice-buys-iris-scanners-tech-tools
+  read: fetched
+  source_kind: secondary
+- id: n3
+  type: figure
+  value: 'more than 1,500'
+  span: 'DHS requested more than 1,500 iris scanners, as well as access to the company''s mobile app, including a database where iris scans are stored'
+  url: https://www.npr.org/2026/05/27/nx-s1-5822429/ice-buys-iris-scanners-tech-tools
+  read: fetched
+  source_kind: secondary
+- id: n4
+  type: quote
+  value: 'to assist in accurately identifying individuals encountered during immigration enforcement and removal operations'
+  span: 'to assist in accurately identifying individuals encountered during immigration enforcement and removal operations'
+  url: https://www.npr.org/2026/05/27/nx-s1-5822429/ice-buys-iris-scanners-tech-tools
+  read: fetched
+  source_kind: secondary
 - id: c1
   type: quote
   value: 70CTD026C00000006
@@ -150,16 +188,12 @@ claims:
   checked: '2026-12-23'
 ---
 
-ICE awarded a sole-source $25.1 million contract to Bi2 Technologies for 1,570 mobile iris-biometric scanners for field agents and 287(g) partners — roughly five times the prior contract. The award includes access to a private database of approximately 5 million iris records, extending field-deployable biometric identification into the 287(g) deputization network.
+ICE awarded BI2 Technologies a $25 million no-bid contract for iris scanners in May 2026, more than five times the amount of the company's last contract with the Department of Homeland Security, NPR reported.
 
-The contract is one node in the surveillance-procurement buildout the [[trump-2-surveillance-procurement-chronology-2025-2026]] chronology tracks, and a field-level companion to the consolidated biometric backbone documented in the [[surveillance-mega-database-lineage-connector-1966-2026-dossier-consolidation-cointelpro-to-palantir|surveillance lineage connector]] (HART/IDENT → DHS unified matching engine). The no-bid structure recurs across this buildout — the same non-competitive procurement signature seen in the Palantir awards — and the 5M-record private-database access folds commercial biometric data into ICE's operational reach under the third-party-doctrine framework.
+In its proposal to the company, DHS requested more than 1,500 iris scanners, along with access to the company's mobile app and a database where iris scans are stored, according to NPR. DHS told NPR that officers use the technology "to assist in accurately identifying individuals encountered during immigration enforcement and removal operations." The company did not respond to NPR.
 
-**Sourcing note (2026-08-28 audit):** the $25.1M figure and sole-source/no-bid characterization are both independently confirmed against the primary federal contracting record (USAspending award 358621347: `total_obligation` $25,112,150; `extent_competed_description` "NOT COMPETED"; `solicitation_procedures_description` "ONLY ONE SOURCE"; `number_of_offers_received` 1) — stronger confirmation than the cited NPR article itself provides (NPR rounds to "$25 million" and doesn't state a competition type). The prior-contract comparison also checks out: USAspending shows the prior Bi2/DHS contract at $4,575,000, a 5.49x jump, matching NPR's "more than five times" language. However, the specific **"1,570" scanner count and "5 million iris records" database-size figure are not in the cited NPR article** (which says only "more than 1,500 iris scanners" and describes an unquantified "database where iris scans are stored," with zero matches for "5 million"/"1,570"/"287" anywhere in a full 39,468-token read). This is a single-source entry with no second citation to cross-check those specific numbers. Status held at `confirmed` because the load-bearing dollar figure and no-bid claim — the two things a drafter would lift from the title — are both correct and, in fact, more precisely confirmed by the primary record than by the press source. The exact scanner count and database-record figure should be treated as unconfirmed pending a second source.
+The federal spending record for [contract 70CTD026C00000006](https://www.usaspending.gov/award/CONT_AWD_70CTD026C00000006_7012_-NONE-_-NONE-) lists it as "NOT COMPETED." It was signed on 05/22/2026 (month/day/year), with $25,112,150 obligated at signing. A modification with an action date of 12/21/2026 added $917,333.6, bringing the total obligation to $26,029,483.6. The contract runs from 06/01/2026 to 05/31/2027.
 
-**Update from USAspending:** contract [70CTD026C00000006](https://www.usaspending.gov/award/CONT_AWD_70CTD026C00000006_7012_-NONE-_-NONE-) was signed on 05/22/2026 (month/day/year), with $25,112,150 obligated at signing.
+An earlier version of this entry gave an exact scanner count and a size for the database. Both have been removed because we could not confirm them. It was also dated a week later; it now carries the signing date.
 
-A later modification, with an action date of 12/21/2026, obligated $917,333.6 more; its description reads "THIS MODIFICATION PROVIDES AN UNLIMITED LICENSE TO A BIOMETRIC INFORMATION SYSTEM TO ALLOW ICE AGENTS TO QUICKLY AUTHENTICATE THE IDENTITY OF SUBJECTS DURING FIELD OPERATIONS."
-
-Total obligation and ceiling on the record are both $26,029,483.6.
-
-The period runs from 06/01/2026 to 05/31/2027.
+See also: [[trump-2-surveillance-procurement-chronology-2025-2026]]
