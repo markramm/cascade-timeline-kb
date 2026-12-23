@@ -395,7 +395,7 @@ Secretary of State Brad Raffensperger called the ruling a win for elections offi
 
 ## Corrections (2026-12-23)
 
-- The earlier title joined exact match to a purge of voters. Exact match held applications.
+- The earlier title joined exact match to a purge of voters. Exact match flagged registrations whose details did not match state or federal records; it did not remove voters from the rolls.
 - The earlier purge total is dropped.
 - The earlier racial share is cut as unsupported.
 - New title and filename: this date is the filing of the lawsuit.
