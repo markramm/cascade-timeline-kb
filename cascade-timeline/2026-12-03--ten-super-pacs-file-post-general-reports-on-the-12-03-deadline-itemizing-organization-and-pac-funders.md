@@ -1455,7 +1455,7 @@ This committee filed a post-general report on 12/03/2026 ([[#c103]]). It covers 
 
 ### Also filed: GLCF, Inc. and United Democracy Project
 
-These committees are separate from the ten above. The GLCF, Inc. post-general report is dated 12/03/2026 ([[#c111]]). The United Democracy Project (UDP) post-general report is dated 12/03/2026 ([[#c112]]). Both cover 10/15/2026 through 11/23/2026 ([[#c113]][[#c114]]). GLCF's Schedule A itemizes UDP at $3,000,000 with a date field of "20261015" ([[#c115]][[#c116]]). It itemizes UDP at $5,000,000 with a date field of "20261022" ([[#c118]][[#c119]]). It itemizes UDP at $4,000,000 with a date field of "20261026" ([[#c121]][[#c122]]). UDP's Schedule B itemizes the same amounts to GLCF with the same dates ([[#c117]][[#c120]][[#c123]]). UDP's contributions to other committees for the period total $12,000,000 ([[#c124]]). The general election was on 11/03/2026 ([[#c125]]). The transfers were in no FEC filing before the vote; these filings, dated 12/03/2026, cover the period they fall in ([[#c111]][[#c112]][[#c113]][[#c114]]).
+These committees are separate from the ten above. The post-general reports of GLCF, Inc. and United Democracy Project (UDP), both dated 12/03/2026 ([[#c111]][[#c112]]), cover 10/15/2026 through 11/23/2026 ([[#c113]][[#c114]]). UDP gave GLCF $12,000,000 ([[#c124]]): $3,000,000 on "20261015" ([[#c115]][[#c116]][[#c117]]), $5,000,000 on "20261022" ([[#c118]][[#c119]][[#c120]]) and $4,000,000 on "20261026" ([[#c121]][[#c122]][[#c123]]). The general election was on 11/03/2026 ([[#c125]]).
 
 **What the filings do not say.** Entity type in the filings is the filer's own entry (organization or committee). The filings do not state a funder's tax status or who funds it.
 
