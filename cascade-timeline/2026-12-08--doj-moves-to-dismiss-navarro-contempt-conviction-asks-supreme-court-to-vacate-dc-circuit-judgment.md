@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-12-08--doj-moves-to-dismiss-navarro-contempt-conviction-asks-supreme-court-to-vacate-dc-circuit-judgment
 date: '2026-12-08'
-title: Justice Department Moves to Dismiss Peter K. Navarro's Contempt Conviction and Asks the Supreme Court to Vacate the D.C. Circuit Judgment; Navarro Asks for Full Review
+title: Justice Department Moves to Erase Peter K. Navarro's Contempt Conviction and Dismiss the Case, Asks the Supreme Court to Vacate the D.C. Circuit Judgment; Navarro Asks for Full Review
 importance: 7
 status: confirmed
 event_date_claim: c1
