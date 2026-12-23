@@ -257,7 +257,7 @@ In July 1996 the General Accounting Office put the estimated direct and indirect
 
 ## Correction (2026-11-16)
 
-This entry was filed under the title that named a dollar figure for a taxpayer bailout, described as an amount the Act authorized, with a share said to come directly from taxpayers. Neither figure appears in the CRS report or the Federal Reserve History essay read for this correction, and the earlier text is replaced with what those sources give: the initial funding, the later total, and cost estimates with their basis. The entry was renamed from its earlier id, kept in `previous_ids`.
+An earlier version of this entry gave a dollar figure for what the Act authorized. We did not find that figure in the sources read for this correction, and the text above replaces it. The entry was renamed; its earlier id is kept in `previous_ids`.
 
 ## Correction (2026-12-23)
 
