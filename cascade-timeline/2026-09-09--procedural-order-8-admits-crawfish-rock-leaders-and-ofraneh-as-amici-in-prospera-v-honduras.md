@@ -100,6 +100,55 @@ claims:
   url: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS21900_En.pdf
   read: fetched
   source_kind: primary
+- id: c15
+  type: attribution
+  value: "ante la CIDH"
+  span: "ante la CIDH (15 de noviembre de 2024)"
+  url: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS21900_Sp.pdf
+  read: fetched
+  source_kind: primary
+- id: c16
+  type: figure
+  value: "60 requests"
+  span: "Respondent filed 60 requests, more than half of them drafted in extremely broad terms, and in several instances amounting to fishing expeditions"
+  url: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS22180_En.pdf
+  read: fetched
+  source_kind: primary
+- id: c17
+  type: attribution
+  value: "the State has access to all its organs"
+  span: "The Tribunal therefore assumes that the State has access to all its organs unless shown otherwise"
+  url: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS22180_En.pdf
+  read: fetched
+  source_kind: primary
+- id: c19
+  type: attribution
+  value: "no decision is necessary"
+  span: "the Tribunal understands that no decision is necessary"
+  url: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS22182_En.pdf
+  read: fetched
+  source_kind: primary
+- id: c20
+  type: attribution
+  value: "Request No. 19 is partially accepted"
+  span: "Request No. 19 is partially accepted."
+  url: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS22182_En.pdf
+  read: fetched
+  source_kind: primary
+- id: c21
+  type: date
+  value: "October 26, 2026 - October 27, 2026"
+  span: "October 26, 2026 - October 27, 2026 The Tribunal and the parties visit the places connected with the dispute"
+  url: https://icsid.worldbank.org/cases/case-database/case-detail?CaseNo=ARB/23/2
+  read: fetched
+  source_kind: primary
+- id: c22
+  type: quote
+  value: "not an opportunity for the Parties to present their cases"
+  span: "The Visit is not an opportunity for the Parties to present their cases."
+  url: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS22183_En.pdf
+  read: fetched
+  source_kind: primary
 - type: date
   value: October 7, 2026
   span: Amicus Curiae submission from the Crawfish Rock Indigenous Community (October 7, 2026)
@@ -238,6 +287,26 @@ sources:
   publisher: OFRANEH
   date: '2026-10-07'
   tier: 1
+- title: "IACHR hearing video, 191st period of sessions"
+  url: https://www.youtube.com/watch?v=otcH4rQA54g
+  publisher: Inter-American Commission on Human Rights
+  date: '2024-11-15'
+  tier: 1
+- title: "Procedural Order No. 9"
+  url: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS22180_En.pdf
+  publisher: ICSID tribunal
+  date: '2026-10-21'
+  tier: 1
+- title: "Procedural Order No. 9, annex on Honduras document requests"
+  url: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS22182_En.pdf
+  publisher: ICSID tribunal
+  date: '2026-10-21'
+  tier: 1
+- title: "Procedural Order No. 10"
+  url: https://icsidfiles.worldbank.org/icsid/ICSIDBLOBS/OnlineAwards/C11037/DS22183_En.pdf
+  publisher: ICSID tribunal
+  date: '2026-10-22'
+  tier: 1
 updates:
 - date: '2026-10-07'
   date_kind: filing date
@@ -262,9 +331,13 @@ updates:
 ---
 The tribunal in the Próspera arbitration against Honduras admitted the Crawfish Rock Petitioners, who are community leaders represented by Cornell Law School counsel, and OFRANEH as amici, alongside Cato and an independent researcher. CYA’s participation as amicus is denied. The tribunal says amicus statements do not carry the evidentiary weight of witness evidence.
 
-The case page does not post the residents' briefs, so their account is not yet on the public record in their own words. In its Counter-Memorial, Honduras says public complaints and residents' testimony describe Próspera taking the community's water reserve, says residents who protested were threatened and attacked, and says the record holds no formal consultation at Crawfish Rock. The Claimants' Memorial says Próspera built the community's first running-water well system in 2019, and cites a local news report whose headline says the community appears divided.
+Residents of Crawfish Rock testified in their own words in November 2024 at an [Inter-American Commission on Human Rights hearing](https://www.youtube.com/watch?v=otcH4rQA54g). In its Counter-Memorial, Honduras says public complaints and residents' testimony describe Próspera taking the community's water reserve, says residents who protested were threatened and attacked, and says the record holds no formal consultation at Crawfish Rock. The Claimants' Memorial says Próspera built the community's first running-water well system in 2019, and cites a local news report whose headline says the community appears divided.
 
-The parties ask for opposite outcomes. The Claimants ask for restitution or damages of US$ 1.63 billion, and Honduras asks the tribunal to dismiss all the claims. The case page lists an order on a site visit, which is not posted.
+The parties ask for opposite outcomes. The Claimants ask for restitution or damages of US$ 1.63 billion, and Honduras asks the tribunal to dismiss all the claims. Procedural Orders 9 and 10 are now posted.
+
+Procedural Order 9 decides both sides' requests for documents. The tribunal found that Honduras filed 60 requests against its directions, several amounting to fishing expeditions. It assumed Honduras has access to the documents of all its state organs unless shown otherwise. The Claimants had offered to produce documents on their consultations with Crawfish Rock, so the tribunal found no decision necessary on that request. It partly accepted a Honduran request that covers records of benefits to Crawfish Rock residents.
+
+Procedural Order 10 sets the protocol for the tribunal's visit of October 26, 2026 to October 27, 2026. The order says the visit is not an opportunity for the parties to present their cases.
 
 ## Update (2026-10-07, filing date): Crawfish Rock leaders' and OFRANEH's amicus briefs are posted
 
