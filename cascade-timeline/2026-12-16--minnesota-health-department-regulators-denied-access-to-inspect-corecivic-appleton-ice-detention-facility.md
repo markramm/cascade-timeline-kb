@@ -32,6 +32,21 @@ sources:
   publisher: Minnesota Department of Health
   date: '2026-12-16'
   tier: 1
+- title: Minnesota Department of Health says its inspectors were turned away from ICE facility in Appleton
+  url: https://www.mprnews.org/story/2026/12/17/minnesota-department-of-health-inspectors-turned-away-ice-facility-appleton
+  publisher: MPR News
+  date: '2026-12-17'
+  tier: 2
+- title: '''Standard Practice'': MN Defends Surprise Inspection Attempt At ICE Detention Center'
+  url: https://patch.com/minnesota/across-mn/standard-practice-mn-defends-surprise-inspection-attempt-ice-detention-center
+  publisher: Patch
+  date: '2026-12-17'
+  tier: 2
+- title: Minnesota health regulators say they were denied inspection access at Appleton ICE detention facility
+  url: https://www.cbsnews.com/minnesota/news/regulators-denied-inspection-access-at-appleton-ice-detention-facility/
+  publisher: CBS News Minnesota
+  date: '2026-12-17'
+  tier: 2
 summary: The Minnesota Department of Health says its regulators made an unannounced visit to CoreCivic's Appleton Detention Facility on Dec. 16, 2026, were escorted out and denied the opportunity to inspect, and have sent a letter demanding full access.
 verification: source-verified
 claims:
@@ -98,10 +113,48 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-17'
+- id: c8
+  type: quote
+  value: did NOT follow the visitation requirements
+  span: The Minnesota Department of Health did NOT follow the visitation requirements.
+  url: https://www.mprnews.org/story/2026/12/17/minnesota-department-of-health-inspectors-turned-away-ice-facility-appleton
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c9
+  type: quote
+  value: set up a compliant visit
+  span: ICE is currently working with the Minnesota Department of Health to set up a compliant visit.
+  url: https://www.mprnews.org/story/2026/12/17/minnesota-department-of-health-inspectors-turned-away-ice-facility-appleton
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c10
+  type: quote
+  value: requires approval and coordination through our government partners at ICE
+  span: requires approval and coordination through our government partners at ICE
+  url: https://patch.com/minnesota/across-mn/standard-practice-mn-defends-surprise-inspection-attempt-ice-detention-center
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c11
+  type: attribution
+  value: explore all available legal options
+  span: MDH said it would explore all available legal options if CoreCivic continues to deny regulators timely entry
+  url: https://www.cbsnews.com/minnesota/news/regulators-denied-inspection-access-at-appleton-ice-detention-facility/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
 ---
 
 On Dec. 16, 2026, the Minnesota Department of Health (MDH) sent regulators to the Appleton Detention Facility, which CoreCivic operates and manages, for an unannounced visit. The department says its staff were initially permitted entry into a conference room at the facility but then escorted out and denied the opportunity to conduct an inspection. MDH has issued a letter demanding full access and is engaged in further discussion with CoreCivic and U.S. Immigration and Customs Enforcement.
 
 The department says that in denying full access, CoreCivic is impeding the ability of MDH to fulfill its statutory duties, including checks of fire and safety codes and of water and septic systems. Because regulators were not permitted full access, MDH says it has not been able to determine whether the facility, or CoreCivic as its manager, is operating in a manner that requires state licensure or certification, and it is evaluating available options.
+
+A DHS spokesperson said the department "did NOT follow the visitation requirements" and that ICE was working with it to set up a compliant visit. CoreCivic told Patch that access "requires approval and coordination through our government partners at ICE." CBS reports that the department's letter to ICE said it would explore all available legal options if CoreCivic continued to deny timely entry.
 
 Related: [[2026-12-04--smith-and-omar-tour-appleton-ice-detention-facility-question-495m-corecivic-sale-dirty-water-94-detainees]], [[2026-11-11--hassan-asks-dhs-preserve-records-appleton-mn-prairie-correctional-purchase-corecivic-496-million]]
