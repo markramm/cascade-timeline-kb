@@ -19,6 +19,11 @@ sources:
   outlet: govinfo (court opinion)
   date: '2026-08-13'
   tier: 1
+- title: Amended Complaint, ECF 38, United States v. President and Fellows of Harvard College, No. 1:26-cv-11352-RGS (D. Mass.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.297801/gov.uscourts.mad.297801.38.0.pdf
+  outlet: CourtListener RECAP (court filing)
+  date: '2026-06-08'
+  tier: 1
 - title: Justice Department Appeals Dismissal of Antisemitism Lawsuit against Harvard
   url: https://www.thecrimson.com/article/2026/8/28/doj-harvard-antisemitism-appeal/
   outlet: The Harvard Crimson
@@ -26,6 +31,7 @@ sources:
   tier: 2
 status: confirmed
 event_date_claim: c1
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -81,10 +87,51 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-23'
-verification: source-verified
+- id: c7
+  type: quote
+  value: restitution of all grant payments made to Harvard during the time of Harvard’s noncompliance with Title VI
+  span: Rescind and award the United States restitution of all grant payments made to Harvard during the time of Harvard’s noncompliance with Title VI;
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.297801/gov.uscourts.mad.297801.38.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: quote
+  value: Appoint an independent outside monitor
+  span: Appoint an independent outside monitor, subject to approval and in collaboration with the United States
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.297801/gov.uscourts.mad.297801.38.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: quote
+  value: Fed. R. Civ. P. 12(b)(6)
+  span: Harvard moves to dismiss the enforcement action for failure to state a claim under Fed. R. Civ. P. 12(b)(6).
+  url: https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_26-cv-11352/pdf/USCOURTS-mad-1_26-cv-11352-0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: date
+  value: June 8th, 2026
+  span: Respectfully submitted, June 8th, 2026 HARMEET K. DHILLON
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.297801/gov.uscourts.mad.297801.38.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 Judge Richard G. Stearns of the District of Massachusetts dismissed the Justice Department's Title VI suit against Harvard on August 13, 2026.
+
+The government's amended complaint of June 8 asked for "restitution of all grant payments made to Harvard during the time of Harvard’s noncompliance with Title VI."
+
+It also asked the court to "Appoint an independent outside monitor."
+
+Harvard moved to dismiss for failure to state a claim under "Fed. R. Civ. P. 12(b)(6)," and the court allowed the motion.
 
 The court held that the later incidents the government alleged were "too isolated and episodic to support a plausible inference that any institutionalized noncompliance with Title VI persists at Harvard to this day."
 
