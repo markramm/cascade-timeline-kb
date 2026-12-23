@@ -2,43 +2,146 @@
 type: timeline_event
 id: 2026-03-18--project-homecoming-self-deportation-72000
 date: '2026-03-18'
-title: "Internal DHS Document Reveals 'Project Homecoming' Self-Deportation Numbers Far Below Administration Claims"
+title: 'CNN: Internal DHS Document Shows Project Homecoming Had Helped 72,000 People Leave as DHS Credited 2.2 Million Self-Deportations'
 importance: 8
+status: confirmed
+event_date_claim: c1
+date_is_publication_date: true
 actors:
 - U.S. Department of Homeland Security
-- U.S. Immigration and Customs Enforcement
-- U.S. Citizenship and Immigration Services
+- Salus Worldwide Solutions
 tags:
 - immigration-enforcement
 - self-deportation
-- inflated-data
-- taxpayer-waste
-sources:
-- title: DHS internal data shows self-deportation program fell far short of claims
-  url: https://www.cnn.com/2026/03/18/politics/project-homecoming-self-deportation-data
-  outlet: CNN
-  date: '2026-03-18'
-  tier: 1
-- title: Project Homecoming cost nearly $1 billion with fraction of claimed departures
-  url: https://www.krdo.com/news/national/project-homecoming-self-deportation-cost/
-  outlet: KRDO
-  date: '2026-03-18'
-  tier: 2
-- title: Self-deportation program numbers don't add up, leaked documents show
-  url: https://www.washingtonpost.com/immigration/2026/03/18/project-homecoming-self-deportation-inflated/
-  outlet: Washington Post
-  date: '2026-03-18'
-  tier: 1
-status: confirmed
+- project-homecoming
+- enforcement-statistics
+- salus
 capture_lanes:
 - Immigration System Capture
 - Systematic Corruption
+sources:
+- title: "Exclusive: Here's how many immigrants have signed on to DHS's nearly billion-dollar 'self-deportation' plan"
+  url: https://www.cnn.com/2026/03/18/us/dhs-self-deport-project-homecoming-invs
+  publisher: CNN
+  date: '2026-03-18'
+  tier: 1
+- title: Declaration of Benjamine C. Huffman, CSI Aviation v. United States, Fed. Cl. 25-1338C, Doc. 35-1
+  url: https://storage.courtlistener.com/recap/gov.uscourts.uscfc.52685/gov.uscourts.uscfc.52685.35.1.pdf
+  publisher: U.S. Court of Federal Claims
+  date: '2025-12-19'
+  tier: 1
+- title: Declaration of Salus Worldwide Solutions' Chief Financial Officer, CSI Aviation v. United States, Fed. Cl. 25-1338C, Doc. 34-1
+  url: https://storage.courtlistener.com/recap/gov.uscourts.uscfc.52685/gov.uscourts.uscfc.52685.34.1.pdf
+  publisher: U.S. Court of Federal Claims
+  date: '2025-12-17'
+  tier: 1
+claims:
+- id: c1
+  type: date
+  value: '2026-03-18'
+  span: 'Published: 2026-03-18 (article:published_time)'
+  url: https://www.cnn.com/2026/03/18/us/dhs-self-deport-project-homecoming-invs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c2
+  type: figure
+  value: '72,000'
+  span: 'a new document shared internally within DHS and reviewed by CNN shows that the program has helped 72,000 leave the US as of this month.'
+  url: https://www.cnn.com/2026/03/18/us/dhs-self-deport-project-homecoming-invs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c3
+  type: figure
+  value: '37,281'
+  span: 'The document shows that 37,281 of those who have self-deported through the program were already in ICE detention at the time.'
+  url: https://www.cnn.com/2026/03/18/us/dhs-self-deport-project-homecoming-invs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c4
+  type: figure
+  value: '2.2 million'
+  span: 'his administration credits with getting 2.2 million people to “self-deport.”'
+  url: https://www.cnn.com/2026/03/18/us/dhs-self-deport-project-homecoming-invs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c5
+  type: figure
+  value: '$915 million'
+  span: 'President Donald Trump has heralded a $915 million incentive program and app'
+  url: https://www.cnn.com/2026/03/18/us/dhs-self-deport-project-homecoming-invs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c6
+  type: quote
+  value: 'are but a fraction of the those who have voluntarily left the country'
+  span: 'those who have used the CBP Home app and utilized Project Homecoming are but a fraction of the those who have voluntarily left the country'
+  url: https://www.cnn.com/2026/03/18/us/dhs-self-deport-project-homecoming-invs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c7
+  type: figure
+  value: '38,380'
+  span: 'To date, the CSRO contract has facilitated the voluntary return of 38,380 individuals'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.uscfc.52685/gov.uscourts.uscfc.52685.35.1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c8
+  type: figure
+  value: '17,406'
+  span: 'and (6) completion of 17,406 stipend collections.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.uscfc.52685/gov.uscourts.uscfc.52685.34.1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c9
+  type: figure
+  value: '34,738'
+  span: '(5) initiation of 34,738 stipends; and (6) completion'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.uscfc.52685/gov.uscourts.uscfc.52685.34.1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c10
+  type: attribution
+  value: 'Chief Financial Officer'
+  span: 'am the Chief Financial Officer of Salus Worldwide Solutions Corporation'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.uscfc.52685/gov.uscourts.uscfc.52685.34.1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c11
+  type: date
+  value: 'December 1, 2025'
+  span: 'As of December 1, 2025, Salus’ performance of the CSRO TO1 involved:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.uscfc.52685/gov.uscourts.uscfc.52685.34.1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+verification: source-verified
 ---
 
-An internal DHS document obtained by CNN on March 18, 2026, revealed that the administration's signature "Project Homecoming" self-deportation program had produced results dramatically below the numbers publicly touted by the White House. According to the document, only 72,000 individuals had signed up for the voluntary departure program since its launch, and of those, just 38,380 had actually left the country. The program had cost approximately $1 billion, translating to roughly $26,000 per departure.
+CNN reported that an internal DHS document showed Project Homecoming had helped 72,000 people leave the United States as of March 2026. According to the document, 37,281 of them were already in ICE detention.
 
-The figures directly contradicted the administration's repeated claim that 2.2 million people had "self-deported" since President Trump took office — a number that administration officials had cited in press conferences, social media posts, and congressional testimony. The leaked document revealed that the vast majority of those counted in the 2.2 million figure were people who had been denied entry at the border, individuals whose visas expired and were not renewed, and people already in ICE detention who accepted voluntary departure orders rather than fighting removal proceedings.
+The administration credited its broader push with 2.2 million people who "self-deport." DHS told CNN that people who used the CBP Home app and Project Homecoming "are but a fraction of the those who have voluntarily left the country." CNN put the program's size at $915 million.
 
-Immigration researchers noted that most of those who actually enrolled in Project Homecoming were already in ICE custody and chose the program as an alternative to prolonged detention, not as a genuine voluntary decision to leave the country. The program offered a $2,000 travel stipend and a one-year bar on reentry rather than the standard five- or ten-year bars that come with formal deportation orders, creating an incentive structure that immigration attorneys described as "coercion dressed up as choice."
+In a sworn statement filed in a bid protest, DHS acting Under Secretary for Management Benjamine Huffman declared that the contract had facilitated the voluntary return of 38,380 people. Salus's Chief Financial Officer declared that as of Dec. 1, 2025 the company had initiated 34,738 stipends. She said 17,406 stipend collections had been completed.
 
-The disclosure added to a growing pattern of the administration inflating immigration enforcement statistics to justify its spending priorities. Just days earlier, an AP investigation had found that DHS had provided three different deportation numbers in three days. Congressional Democrats called for a GAO audit of the program's costs and outcomes, while Republican appropriators privately expressed frustration that the program had consumed significant resources with limited results.
+Related: [[2025-10-10--dhs-915-million-self-deportation-contract-challenged]], [[2026-12-21--free-press-salus-told-dhs-193565-confirmed-departures-dhs-estimates-2-2-million]].
