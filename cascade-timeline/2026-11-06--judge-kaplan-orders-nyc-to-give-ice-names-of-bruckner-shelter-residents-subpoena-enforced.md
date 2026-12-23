@@ -4,7 +4,7 @@ id: 2026-11-06--judge-kaplan-orders-nyc-to-give-ice-names-of-bruckner-shelter-re
 date: '2026-11-06'
 date_kind: order date
 source_published_date: '2026-11-07'
-title: 'Judge Lewis Kaplan Orders New York City to Give ICE the Names and Birthdates of Residents of the Bruckner Boulevard Shelter, Enforcing an ICE Subpoena'
+title: Judge Lewis Kaplan Orders New York City to Give ICE the Names and Birthdates of Residents of the Bruckner Boulevard Shelter, Enforcing an ICE Subpoena
 importance: 7
 status: reported
 captured_by: capture-watch
@@ -19,6 +19,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.654411/gov.uscourts.nysd.654411.49.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c2
   type: quote
   value: The City has not shown that producing this list would be unduly burdensome,
@@ -27,7 +29,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-13'
+  checked: '2026-12-23'
 - id: c3
   type: quote
   value: Under the applicable case law, the Court therefore has no choice but to compel the subpoena’s enforcement.
@@ -36,7 +38,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-13'
+  checked: '2026-12-23'
 - id: c4
   type: attribution
   value: turn over a list of certain male residents that live in a shelter on Bruckner Boulevard along with their birthdays
@@ -45,7 +47,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-13'
+  checked: '2026-12-23'
 - id: c5
   type: quote
   value: serious criminal histories
@@ -54,6 +56,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.654411/gov.uscourts.nysd.654411.49.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: figure
   value: sleeps more than 2,000 and is the city’s last emergency migrant housing facility
@@ -62,7 +66,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-13'
+  checked: '2026-12-23'
 - id: c7
   type: figure
   value: Beginning in August 2025, ICE submitted four separate subpoena requests
@@ -71,7 +75,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-13'
+  checked: '2026-12-23'
 - id: c8
   type: quote
   value: fishing expedition lacking any legitimate investigative purpose
@@ -80,7 +84,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-13'
+  checked: '2026-12-23'
 - id: c9
   type: quote
   value: so long as it is not obviously wrong
@@ -90,7 +94,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-13'
+  checked: '2026-12-23'
 - id: c10
   type: quote
   value: extremely limited
@@ -100,7 +104,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-13'
+  checked: '2026-12-23'
 - id: c11
   type: quote
   value: as modified by the appointment and role of a special master
@@ -110,7 +114,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-13'
+  checked: '2026-12-23'
 - id: c12
   type: figure
   value: 14 days
@@ -119,8 +123,8 @@ claims:
   url: https://www.courtlistener.com/docket/72010979/united-states-v-the-city-of-new-york/
   read: fetched
   source_kind: primary
-  outcome: unreachable
-  checked: '2026-11-13'
+  outcome: verified
+  checked: '2026-12-23'
 - id: c13
   type: quote
   value: has appointed a special master
@@ -128,6 +132,8 @@ claims:
   url: https://gothamist.com/news/federal-judge-rules-mamdani-administration-must-give-ice-names-of-bronx-shelter-residents
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c14
   type: quote
   value: the agency has consented to the appointment of a special master
@@ -135,11 +141,36 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.654411/gov.uscourts.nysd.654411.49.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c15
+  type: quote
+  value: The petition is dismissed on the ground that it is moot.
+  span: The petition is dismissed on the ground that it is moot.
+  url: https://app.midpage.ai/document/united-states-v-the-city--cac26913-f1e7-4e85-a0c2-98abdf2fc9c5
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c16
+  type: date
+  value: December 8, 2026
+  span: 'Dated: December 8, 2026 Lewis A. Kaplan United States District Judge'
+  url: https://app.midpage.ai/document/united-states-v-the-city--cac26913-f1e7-4e85-a0c2-98abdf2fc9c5
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 sources:
 - title: 'Gothamist: Federal judge rules Mamdani administration must give ICE names of Bronx shelter residents'
   url: https://gothamist.com/news/federal-judge-rules-mamdani-administration-must-give-ice-names-of-bronx-shelter-residents
   publisher: Gothamist (WNYC)
   date: '2026-11-07'
+  tier: 2
+- title: United States v. City of New York (text of the Dec. 8 order, Dkt. 54)
+  url: https://app.midpage.ai/document/united-states-v-the-city--cac26913-f1e7-4e85-a0c2-98abdf2fc9c5
+  publisher: Midpage
+  date: '2026-12-08'
   tier: 2
 tags:
 - ice
@@ -148,8 +179,8 @@ tags:
 - sanctuary
 - shelters
 - data
-summary: On Friday, Nov. 6, 2026, U.S. District Judge Lewis Kaplan enforced an ICE subpoena ordering New York City to turn over the names and birthdates of certain male residents of the Bruckner Boulevard shelter in the Bronx, which sleeps more than 2,000, with a special master, once the court appoints one, to identify only residents with "serious criminal histories"; it was ICE's fourth subpoena for city shelter data since August 2025.
-verification: captured
+summary: On Friday, Nov. 6, 2026, U.S. District Judge Lewis Kaplan enforced an ICE subpoena ordering New York City to turn over the names and birthdates of certain male residents of the Bruckner Boulevard shelter in the Bronx, which sleeps more than 2,000, with a special master, once the court appoints one, to identify only residents with "serious criminal histories"; it was ICE's fourth subpoena for city shelter data since August 2025; he dismissed the petition on December 8, 2026.
+verification: source-verified
 ---
 
 U.S. District Judge Lewis Kaplan ruled Friday that New York City must comply with an ICE subpoena and turn over a list of certain male residents that live in a shelter on Bruckner Boulevard along with their birthdays, Gothamist reported. "The City has not shown that producing this list would be unduly burdensome," the ruling reads. "Under the applicable case law, the Court therefore has no choice but to compel the subpoena's enforcement." ICE had asked for the names of all residents; the ruling enforces the subpoena as modified by a special master who is to identify only residents with "serious criminal histories" (no master has been appointed yet; see the correction below).
@@ -163,3 +194,7 @@ The converted South Bronx warehouse sleeps more than 2,000 and is the city's las
 - Gothamist wrote that ICE "has appointed a special master", and the entry's event-date and "serious criminal histories" claims were bound to that sentence. They are now bound to the opinion. The opinion says the agency "has consented to the appointment of a special master" and enforces the subpoena "as modified by the appointment and role of a special master". The court, not ICE, would appoint. The order gives the parties 14 days to submit a proposed order on appointment and compensation, counted from the order's filing date.
 - A docket check on the day of this correction found RECAP's copy ending at the order itself.
 - Gothamist remains the source for what it reported directly: the shelter's size, the four subpoenas since August 2025, the city's characterization of a request, and the burden quote.
+
+## Update: dismissed
+
+Kaplan dismissed the petition on December 8, 2026. "The petition is dismissed on the ground that it is moot," the later order says. See [[2026-12-08--judge-kaplan-dismisses-ice-subpoena-petition-against-new-york-city-as-moot-after-bronx-shelter-closes]].
