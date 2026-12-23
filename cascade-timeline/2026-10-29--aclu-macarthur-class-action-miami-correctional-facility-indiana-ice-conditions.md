@@ -344,6 +344,96 @@ claims:
   id: u32
   outcome: verified
   checked: '2026-12-15'
+- type: date
+  value: 12/15/26
+  span: USDC IN/ND case 3:26-cv-01582-DRL-SJF document 102 filed 12/15/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.102.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u33
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: detained immigrants spend 22 to 24 hours per day in small, filthy cells
+  span: detained immigrants spend 22 to 24 hours per day in small, filthy cells
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.102.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u34
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: unjustified and lengthy lockdowns of entire units
+  span: unjustified and lengthy lockdowns of entire units
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.102.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u35
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: denial of basic needs, including adequate food, water, weather-appropriate clothing and bedding, and sanitation and hygiene products
+  span: denial of basic needs, including adequate food, water, weather-appropriate clothing and bedding, and sanitation and hygiene products
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.102.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u36
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: found five violations of its solitary confinement standards
+  span: found five violations of its solitary confinement standards
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.102.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u37
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: September
+  span: during a recent site inspection of Miami Correctional. See Ex. 56, ODO, Miami Corr. Ctr. Inspection 2026-001-150 (Sept. 15–17, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.102.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u38
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: The state and federal government agencies have repeatedly denied detainees claims and say the facility meets standards.
+  span: The state and federal government agencies have repeatedly denied detainees claims and say the facility meets standards.
+  url: https://www.wfyi.org/statewide/2026-12-14/volunteers-offer-to-take-ice-detainees-places-at-indiana-prison-citing-condition
+  read: fetched
+  source_kind: secondary
+  id: u39
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: 12/22/26
+  span: USDC IN/ND case 3:26-cv-01582-DRL-SJF document 113 filed 12/22/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.113.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u40
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: includes a host of other facility conditions
+  span: includes a host of other facility conditions
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.113.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u41
+  outcome: verified
+  checked: '2026-12-23'
+- type: attribution
+  value: strike
+  span: the Court should strike these portions from Plaintiffs’ filings
+  url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.113.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u42
+  outcome: verified
+  checked: '2026-12-23'
 tags:
   - detention
   - litigation
@@ -379,6 +469,21 @@ sources:
     url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.95.0.pdf
     publisher: U.S. District Court, N.D. Indiana (RECAP)
     date: '2026-12-11'
+    tier: 1
+  - title: Memorandum in support of second motion for preliminary injunction, Vasenin v. Mullin, No. 3:26-cv-01582, Dkt. 102
+    url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.102.0.pdf
+    publisher: U.S. District Court, N.D. Ind. (RECAP)
+    date: '2026-12-15'
+    tier: 1
+  - title: Volunteers offer to take ICE detainees' places at Indiana prison, citing conditions
+    url: https://www.wfyi.org/statewide/2026-12-14/volunteers-offer-to-take-ice-detainees-places-at-indiana-prison-citing-condition
+    publisher: WFYI
+    date: '2026-12-14'
+    tier: 2
+  - title: Defendants' motion to strike improper portions of plaintiffs' second motion for preliminary injunction, Vasenin v. Mullin, Dkt. 113
+    url: https://storage.courtlistener.com/recap/gov.uscourts.innd.130580/gov.uscourts.innd.130580.113.0.pdf
+    publisher: U.S. District Court, N.D. Ind. (RECAP)
+    date: '2026-12-22'
     tier: 1
 updates:
 - date: '2026-10-29'
@@ -445,6 +550,32 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-detention-litigation
+- date: '2026-12-15'
+  date_kind: filing date
+  heading: Second injunction motion targets solitary confinement, lockdowns and basic needs
+  claims:
+  - u33
+  - u34
+  - u35
+  - u36
+  - u37
+  - u38
+  - u39
+  event_date_claim: u33
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: miami-correctional-ice-detention
+- date: '2026-12-22'
+  date_kind: filing date
+  heading: Federal and state defendants move to strike non-solitary parts of the second motion
+  claims:
+  - u40
+  - u41
+  - u42
+  event_date_claim: u40
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: miami-correctional-ice-detention
 ---
 
 Civil rights attorneys from Illinois and Indiana filed a federal lawsuit Thursday over conditions at Miami Correctional Facility in Bunker Hill, Indiana, which DHS is expanding for ICE use by 1,000 beds in partnership with the state. Since 2025, at least two immigrants have died in custody there, the Sun-Times reported. ACLU of Illinois staff attorney Kathleen Hickey said: "People are suffering, people have died, and more people will suffer and die if those continue." DHS denied the allegations.
@@ -470,3 +601,15 @@ On 11/25/26 Indiana Deputy Attorney General Timothy M. Hamilton filed a notice f
 Judge Damon R. Leichty ordered on December 11, 2026 that the first preliminary injunction motion be decided only on "access to and adequacy of medical care" at Miami Correctional. He denied it in part as premature as to solitary confinement. He ordered the detainees to file a second preliminary injunction motion on solitary confinement by December 15, 2026, and said it would be the last such motion.
 
 Discovery on the first motion and on class certification must be complete by December 31, 2026. The federal and state defendants' responses are due January 11, 2027, and the detainees' reply January 18, 2027. For the second motion, the defendants' response is due February 8, 2027 and the reply February 15, 2027. The order notes that 37 detainees or others gave declarations for the first motion.
+
+## Update (2026-12-15, filing date): Second injunction motion targets solitary confinement, lockdowns and basic needs
+
+The detainees' memorandum supporting their second preliminary injunction motion was filed 12/15/26. It alleges that in the solitary confinement units, "detained immigrants spend 22 to 24 hours per day in small, filthy cells." It also alleges "unjustified and lengthy lockdowns of entire units" and a "denial of basic needs, including adequate food, water, weather-appropriate clothing and bedding, and sanitation and hygiene products."
+
+The memorandum says ICE's Office of Detention Oversight, inspecting the facility in September, "found five violations of its solitary confinement standards."
+
+These are the detainees' allegations. WFYI reported that "The state and federal government agencies have repeatedly denied detainees claims and say the facility meets standards."
+
+## Update (2026-12-22, filing date): Federal and state defendants move to strike non-solitary parts of the second motion
+
+On 12/22/26 the federal and state defendants moved to strike parts of the detainees' second preliminary injunction motion. They argue that the court authorized a motion about solitary confinement only, and that the detainees' filing "includes a host of other facility conditions." They ask the court to strike the portions that exceed that authorization.
