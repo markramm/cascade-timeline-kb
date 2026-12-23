@@ -20,10 +20,9 @@ claims:
   outcome: verified
   checked: '2026-12-15'
 - id: c2
-  type: figure
-  value: six
-  qualifier: ICE officers summoned
-  span: U.S. District Judge Vince Chhabria summoned six ICE officers and the agency's top local administrator to court after discovering conflicting records about the arrests.
+  type: quote
+  value: ordered the officers to appear in court Monday
+  span: U.S. District Judge Vince Chhabria ordered the officers to appear in court Monday over his concerns about potential racial profiling and how immigration enforcement officials were issuing arrest warrants.
   url: https://www.nbcbayarea.com/news/local/ice-officers-testify-bay-area-arrests-without-warrants-san-francisco/4191287/
   read: fetched
   source_kind: secondary
@@ -51,9 +50,9 @@ claims:
   checked: '2026-12-15'
 - id: c5
   type: quote
-  value: Officers testified that warrants were issued shortly after the arrests in both incidents.
+  value: agents acknowledged they made arrests before a warrant was ever issued.
   speaker: NBC Bay Area
-  span: Officers testified that warrants were issued shortly after the arrests in both incidents.
+  span: agents acknowledged they made arrests before a warrant was ever issued.
   url: https://www.nbcbayarea.com/news/local/ice-officers-testify-bay-area-arrests-without-warrants-san-francisco/4191287/
   read: fetched
   source_kind: secondary
@@ -81,8 +80,8 @@ claims:
 - id: c8
   type: figure
   value: five
-  qualifier: people arrested in November
-  span: The hearing focused on five people arrested during traffic stops in November.
+  qualifier: Bay Area immigrants
+  span: Monday’s hearing stems from two recent habeas petitions that allege the November arrests of five Bay Area immigrants were illegal.
   url: https://www.nbcbayarea.com/news/local/ice-officers-testify-bay-area-arrests-without-warrants-san-francisco/4191287/
   read: fetched
   source_kind: secondary
@@ -240,7 +239,7 @@ updates:
 
 ICE officers testified Monday in federal court in San Francisco that they made immigration arrests in the Bay Area before they had arrest orders, the Associated Press reports. A supervisor's heart emoji in a Microsoft Teams chat, not an arrest order, was enough to detain people stopped in vehicles, the officers said.
 
-U.S. District Judge Vince Chhabria had summoned six ICE officers and the agency's top local administrator, NBC Bay Area reports. The hearing covers two cases brought by five people arrested in November. NBC Bay Area reports that officers testified that warrants were issued shortly after the arrests in both incidents it describes, in Millbrae.
+U.S. District Judge Vince Chhabria had ordered the officers to appear over concerns about racial profiling and how arrest warrants were issued, NBC Bay Area reports. The hearing covers two cases brought by five people arrested in November. NBC Bay Area reports that in some cases, including a San Rafael arrest and the arrest of two men in Millbrae, agents acknowledged making the arrest before a warrant was issued.
 
 The Associated Press reports that Monday's testimony indicated officers picked people up randomly, then backdated the arrest order to make it appear they were targeted all along. That is the AP's reading of the testimony, not a finding by the court. The officers also testified that about two weeks ago they began waiting for electronic copies of administrative warrants before arresting people, the AP reports. Julio Hernandez, acting head of ICE's San Francisco field office, is expected to testify Wednesday, NBC Bay Area reports.
 

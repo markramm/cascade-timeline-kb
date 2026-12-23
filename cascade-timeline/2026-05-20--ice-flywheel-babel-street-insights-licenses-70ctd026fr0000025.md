@@ -109,7 +109,7 @@ coverage:
   title: "ICE's Leaked Tools List Is a Before Picture. Its Contracts Show the After."
 ---
 
-USAspending lists order 70CTD026FR0000025 to Flywheel Data LLC, a reseller ordering under a GSA schedule vehicle, as signed on 05/20/2026 (month/day/year). Its one-year performance period runs from 05/20/2026 to 05/19/2027. Total obligation on the award is $10,300,000.
+USAspending lists order 70CTD026FR0000025 to Flywheel Data LLC, a reseller, under a NASA governmentwide contract that other agencies can order from, as signed on 05/20/2026 (month/day/year). Its one-year performance period runs from 05/20/2026 to 05/19/2027. Total obligation on the award is $10,300,000.
 
 The description reads "THIS REQUIREMENT IS FOR 25 BABEL STREET INSIGHTS LICENSES, LOCATION AND IDENTITY APPLICATION PROGRAMMING INTERFACES FOR USE IN ICE CASE MANAGEMENT AND ANALYTICS SYSTEMS." The competition fields read "FULL AND OPEN COMPETITION AFTER EXCLUSION OF SOURCES".
 
