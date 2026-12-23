@@ -10,6 +10,11 @@ actors:
 - Adam Schiff
 - World Liberty Financial
 sources:
+- url: https://abcnews.com/US/steve-witkoff-earned-107m-trump-affiliated-crypto-venture/story?id=136307300
+  title: Steve Witkoff earned nearly $107M from Trump-affiliated crypto venture, disclosures show
+  date: '2026-09-09'
+  tier: 2
+  outlet: ABC News
 - url: https://www.whitehouse.gov/wp-content/uploads/2025/12/Witkoff-Steven.pdf
   title: Witkoff, Steven C, OGE Form 278e, New Entrant Report (revised 2025/12, certified 12/12/2025)
   date: '2025-12-12'
@@ -126,14 +131,39 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-15'
+- id: c9
+  type: quote
+  value: "fully divested from World Liberty Financial"
+  qualifier: "White House spokesperson"
+  span: "Anna Kelly, a White House spokesperson, told ABC News on Wednesday that Witkoff has now \"fully divested from World Liberty Financial, and his prior commercial activities are completely unrelated to his efforts to end global conflicts on the President's behalf.\""
+  url: https://abcnews.com/US/steve-witkoff-earned-107m-trump-affiliated-crypto-venture/story?id=136307300
+  read: fetched
+  source_kind: secondary
+- id: c10
+  type: "date"
+  value: "07/29/2026"
+  qualifier: signed
+  span: "electronically signed on 07/29/2026 by Witkoff, Steven C in Integrity.gov"
+  url: https://www.whitehouse.gov/wp-content/uploads/2026/09/Witkoff-Steven-2026-Annual.pdf
+  read: fetched
+  source_kind: primary
+- id: c11
+  type: date
+  value: "12/12/2025"
+  qualifier: "Certifying Official"
+  span: "Certifying Official [electronically signed on 12/12/2025"
+  url: https://www.whitehouse.gov/wp-content/uploads/2025/12/Witkoff-Steven.pdf
+  read: fetched
+  source_kind: primary
 ---
 
-Steve Witkoff's OGE financial disclosure form reports $120,000,000 in "Proceeds from the sale of an interest in the company as part of divestiture planning" from The Witkoff Group LLC, a real estate management company. The form calls it the sale of an interest, not of his whole stake. The disclosure became public in mid-September 2025, and the trade outlet TRD reported that Witkoff "disclosed assets worth at least $350 million, likely well short of his true net worth." Those assets include stakes in SpaceX, Cisco Systems, Reddit, Uber Technologies, hedge funds, airplanes, motorboats, and digital assets. World Liberty Financial, the cryptocurrency company he co-founded with members of the Trump family, was not divested: his 2026 annual report still lists "World Liberty Financial (cryptocurrency)" under WC Digital Fi LLC. Senate Democrats led by Adam Schiff demanded answers about Witkoff's failure to divest these Trump-linked crypto assets while serving as a key diplomatic envoy. The divestiture is partial.
+Steve Witkoff's OGE financial disclosure form reports $120,000,000 in "Proceeds from the sale of an interest in the company as part of divestiture planning" from The Witkoff Group LLC, a real estate management company. The form calls it the sale of an interest, not of his whole stake. The disclosure became public in mid-September 2025, and the trade outlet TRD reported that Witkoff "disclosed assets worth at least $350 million, likely well short of his true net worth." Those assets include stakes in SpaceX, Cisco Systems, Reddit, Uber Technologies, hedge funds, airplanes, motorboats, and digital assets. His 2026 annual report, which covers an earlier reporting period, lists "World Liberty Financial (cryptocurrency)" under WC Digital Fi LLC. A White House spokesperson told ABC News that Witkoff has now "fully divested from World Liberty Financial." Senate Democrats led by Adam Schiff demanded answers about Witkoff's failure to divest these Trump-linked crypto assets while serving as a key diplomatic envoy.
 
-Witkoff files as non-career executive branch personnel ("Non-Career"), not as a volunteer outside the disclosure system. The initial posting carried no agency signature, and Senators Murphy and Warren wrote that "no agency ethics officials have signed the form"; a revised posting was signed by the "Certifying Official" on 12/12/2025. Whether he is a special government employee is not stated on the form and is not established here.
+Witkoff files as non-career executive branch personnel ("Non-Career"), not as a volunteer outside the disclosure system. The initial posting carried no agency signature, and Senators Murphy and Warren wrote that "no agency ethics officials have signed the form"; a revised posting was signed by the "Certifying Official" on 12/12/2025. His status as a special government employee is unconfirmed.
 
 ## Corrections (2026-11-16)
 
-- The earlier text said he sold his whole stake in the Witkoff Group. His disclosure form reports the proceeds as coming from the sale of an interest in the company as part of divestiture planning. The title and body now say so.
+- An earlier version had him selling his whole stake in the Witkoff Group. His disclosure form reports the proceeds as coming from the sale of an interest in the company as part of divestiture planning. The title and body now say so.
 - The earlier title called the sale a stake sale; the title now names the sale of an interest and the World Liberty Financial listing, which the 2026 annual report still shows.
-- Added the December 2025 certified disclosure form and the 2026 annual report as Tier 1 sources. Added his filing status (non-career, files a disclosure form) and that special-government-employee status is unproven.
+- Added the December 2025 certified disclosure form and the 2026 annual report as primary sources. Added his filing status (non-career, files a disclosure form) and that special-government-employee status is unproven.
+- The World Liberty Financial sentence now gives the 2026 annual report listing and the White House statement of divestment.
