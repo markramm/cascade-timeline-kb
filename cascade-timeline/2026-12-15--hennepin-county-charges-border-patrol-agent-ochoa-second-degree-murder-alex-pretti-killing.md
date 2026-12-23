@@ -11,6 +11,7 @@ lane: immigration-detention
 captured_by: capture-watch
 cluster: ice-use-of-force
 event_date_claim: c1
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -19,6 +20,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c2
   type: quote
   value: "Murder - 2nd Degree - With Intent-Not Premeditated"
@@ -26,6 +29,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c3
   type: quote
   value: "Murder - 2nd Degree - Without Intent - While Committing a Felony"
@@ -33,6 +38,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c4
   type: quote
   value: "Maximum Sentence: 40 YEARS"
@@ -40,6 +47,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c5
   type: quote
   value: "assault in the second degree while using a firearm"
@@ -47,6 +56,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: quote
   value: "STATE OF MINNESOTA DISTRICT COURT COUNTY OF HENNEPIN FOURTH JUDICIAL DISTRICT"
@@ -54,6 +65,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c7
   type: quote
   value: "Defendant is a Border Patrol (BP) Agent employed by U.S. Customs and Border Protection (CBP), a law enforcement agency within the Department of Homeland Security (DHS)"
@@ -61,6 +74,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c8
   type: figure
   value: since 2018
@@ -68,6 +83,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c9
   type: quote
   value: "Ochoa, 44, is not in custody, and the complaint says his whereabouts are unknown."
@@ -75,6 +92,8 @@ claims:
   url: https://www.cbsnews.com/minnesota/news/border-patrol-officer-charged-murder-alex-pretti-killing-minneapolis/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c10
   type: figure
   value: $1 million
@@ -82,6 +101,8 @@ claims:
   url: https://www.cbsnews.com/minnesota/news/border-patrol-officer-charged-murder-alex-pretti-killing-minneapolis/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c11
   type: quote
   value: "Surrender Passport; Waiver of Extradition"
@@ -89,6 +110,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c12
   type: quote
   value: "The Hennepin County Attorney's office charged Customs and Border Protection agent Jesus Ochoa with murder on Tuesday"
@@ -96,6 +119,8 @@ claims:
   url: https://www.startribune.com/alex-pretti-murder-complaint/601945220
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c13
   type: quote
   value: "Assistant Attorney General"
@@ -103,6 +128,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c14
   type: quote
   value: "Prosecutors did not charge other federal agents involved in the fatal shooting."
@@ -110,13 +137,17 @@ claims:
   url: https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c15
   type: quote
-  value: "The Department of Homeland Security and U.S. Customs and Border Protection, which employs Ochoa, did not immediately respond to an email message seeking comment."
-  span: "The Department of Homeland Security and U.S. Customs and Border Protection, which employs Ochoa, did not immediately respond to an email message seeking comment."
-  url: https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d
+  value: "The Department of Homeland Security and US Customs and Border Protection, which employs Ochoa, did not immediately respond to an email message seeking comment."
+  span: "The Department of Homeland Security and US Customs and Border Protection, which employs Ochoa, did not immediately respond to an email message seeking comment."
+  url: https://www.bostonglobe.com/2026/12/15/nation/alex-pretti-ice-shooting-minneapolis-charged/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c16
   type: quote
   value: "the Department of Homeland Security said in a statement that Pretti was armed with a handgun, that a struggle ensued as agents tried to subdue him and that an agent \"fired defensive shots.\" But video and eyewitness testimony disputed that account."
@@ -124,6 +155,8 @@ claims:
   url: https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c17
   type: quote
   value: "The U.S. Department of Justice says it has opened a federal civil rights investigation into Pretti's death"
@@ -131,6 +164,8 @@ claims:
   url: https://www.startribune.com/pretti-murder-charges/601945185
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c18
   type: quote
   value: "Hennepin County prosecutors expect the agent's legal team to request to move the case to federal court."
@@ -138,6 +173,8 @@ claims:
   url: https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c19
   type: quote
   value: "Federal agents enjoy broad, though not total, immunity from state prosecution for their actions on the job"
@@ -145,6 +182,8 @@ claims:
   url: https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c20
   type: quote
   value: "In early July 2026, state investigators received additional evidence, including a set of interviews conducted by federal investigators and recordings from officers' body-worn cameras"
@@ -152,6 +191,8 @@ claims:
   url: https://kstp.com/wp-content/uploads/2026/12/MCRO_27-CR-26-32816_Complaint-Warrant_2026-12-15_20261215133043.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c21
   type: quote
   value: "they allege in a federal lawsuit that they still do not have all of the evidence the federal government collected"
@@ -159,6 +200,8 @@ claims:
   url: https://www.startribune.com/pretti-murder-charges/601945185
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - type: date
   value: December 15, 2026
   span: — Gregory K Bovino (@GregoryKBovino) December 15, 2026
@@ -249,6 +292,26 @@ claims:
   id: u10
   outcome: verified
   checked: '2026-12-17'
+- id: c23
+  type: quote
+  value: 'Texas Democratic Gov.-elect Gina Hinojosa told NBC News that she’ll assist with an extradition request if Ochoa is arrested there.'
+  qualifier: 'told'
+  span: 'Texas Democratic Gov.-elect Gina Hinojosa told NBC News that she’ll assist with an extradition request if Ochoa is arrested there.'
+  url: 'https://www.mprnews.org/story/2026/12/18/texas-gov-gina-hinojosa-says-she-would-extradite-jesus-ochoa-in-alex-pretti-case'
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c22
+  type: quote
+  value: 'We will cooperate with other states'
+  qualifier: 'will'
+  span: 'We will cooperate with other states.'
+  url: 'https://www.mprnews.org/story/2026/12/18/texas-gov-gina-hinojosa-says-she-would-extradite-jesus-ochoa-in-alex-pretti-case'
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 tags:
 - ice-violence
 - border-patrol
@@ -324,6 +387,16 @@ sources:
   publisher: NBC News
   date: '2026-12-16'
   tier: 1
+- title: 'Associated Press report on the charge, as carried by The Boston Globe'
+  url: 'https://www.bostonglobe.com/2026/12/15/nation/alex-pretti-ice-shooting-minneapolis-charged/'
+  outlet: 'The Boston Globe'
+  date: '2026-12-15'
+  tier: 2
+- title: 'Incoming Texas governor says she would extradite Alex Pretti murder suspect'
+  url: 'https://www.mprnews.org/story/2026/12/18/texas-gov-gina-hinojosa-says-she-would-extradite-jesus-ochoa-in-alex-pretti-case'
+  outlet: 'MPR News'
+  date: '2026-12-18'
+  tier: 2
 coverage:
   - url: https://theramm.transparencycascade.org/p/one-second-after-the-gun-was-gone
     title: "One Second After the Gun Was Gone"
@@ -367,7 +440,7 @@ Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa on 12/15/202
 
 **Custody.** CBS Minnesota reports: "Ochoa, 44, is not in custody, and the complaint says his whereabouts are unknown." The warrant is nationwide, with bail at $1 million, and the complaint lists conditions of release including "Surrender Passport; Waiver of Extradition".
 
-**Federal response and the removal question.** AP reports that "The Department of Homeland Security and U.S. Customs and Border Protection, which employs Ochoa, did not immediately respond to an email message seeking comment"; no DHS or DOJ statement on the charge was found in the sources read. The earlier DHS account stands in the record: on the day of the killing, "the Department of Homeland Security said in a statement that Pretti was armed with a handgun, that a struggle ensued as agents tried to subdue him and that an agent 'fired defensive shots.' But video and eyewitness testimony disputed that account." The Star Tribune reports the "U.S. Department of Justice says it has opened a federal civil rights investigation into Pretti's death." Axios writes that "Federal agents enjoy broad, though not total, immunity from state prosecution for their actions on the job," and that "Hennepin County prosecutors expect the agent's legal team to request to move the case to federal court."
+**Federal response and the removal question.** AP reports that "The Department of Homeland Security and US Customs and Border Protection, which employs Ochoa, did not immediately respond to an email message seeking comment"; no DHS or DOJ statement on the charge was found in the sources read. The earlier DHS account stands in the record: on the day of the killing, "the Department of Homeland Security said in a statement that Pretti was armed with a handgun, that a struggle ensued as agents tried to subdue him and that an agent 'fired defensive shots.' But video and eyewitness testimony disputed that account." The Star Tribune reports the "U.S. Department of Justice says it has opened a federal civil rights investigation into Pretti's death." Axios writes that "Federal agents enjoy broad, though not total, immunity from state prosecution for their actions on the job," and that "Hennepin County prosecutors expect the agent's legal team to request to move the case to federal court."
 
 **The evidence dispute.** The complaint says "In early July 2026, state investigators received additional evidence, including a set of interviews conducted by federal investigators and recordings from officers' body-worn cameras." The Star Tribune reports prosecutors "allege in a federal lawsuit that they still do not have all of the evidence the federal government collected." So the evidence fight ([[2026-03-24--ellison-moriarty-evans-sue-doj-dhs-evidence-blockade-good-pretti]], [[2026-10-13--minnesota-sworn-filings-doj-usao-stopped-evidence-sharing-good-pretti-after-july-13-indefinite-sept-10]]) was not resolved; it was charged around.
 
@@ -380,3 +453,7 @@ The Department of Homeland Security said on social media: “This is nothing mor
 ## Update (2026-12-17, report date): Ochoa remains out of custody, his counsel is unknown, and no extradition request has reached Texas
 
 Texas Governor Greg Abbott's office said Thursday it had not received an extradition request for the Border Patrol agent. The Associated Press reports that spokespersons for the local sheriff's office and McAllen police said Wednesday that Ochoa was not in their custody. The AP also reports: "It was unknown if Ochoa had an attorney." No federal removal notice or Supremacy Clause filing was found in CourtListener or in the news read for this update. The National Border Patrol Council, the union that represents Border Patrol workers, wrote in a post on X that its members "stand with and will continue to defend our member, Border Patrol Agent Jesus Ochoa" against the charges. That is a union's public statement; no source read reports who represents Ochoa in court.
+
+## Update (2026-12-18, report date): Texas governor-elect says she would cooperate on extradition
+
+MPR News reports: "Texas Democratic Gov.-elect Gina Hinojosa told NBC News that she’ll assist with an extradition request if Ochoa is arrested there." It quotes her: "We will cooperate with other states."

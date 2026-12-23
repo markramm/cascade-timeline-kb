@@ -17,6 +17,8 @@ claims:
   url: https://www.hennepinattorney.org/news/news/2026/may/castro-charges
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c2
   type: figure
   value: four counts of second-degree assault and one count of falsely reporting a crime
@@ -24,6 +26,8 @@ claims:
   url: https://www.hennepinattorney.org/news/news/2026/may/castro-charges
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c3
   type: quote
   value: Mr. Castro was not hit with any shovels, brooms, or weapons of any kind at any time during this incident
@@ -31,6 +35,8 @@ claims:
   url: https://www.hennepinattorney.org/news/news/2026/may/castro-charges
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c4
   type: figure
   value: 27-CR-26-12537
@@ -38,6 +44,8 @@ claims:
   url: https://www.hennepinattorney.org/news/news/2026/may/castro-charges
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c5
   type: quote
   value: discharged his weapon through the front door of a home knowing there were people who had just run inside
@@ -45,6 +53,8 @@ claims:
   url: https://www.hennepinattorney.org/news/news/2026/may/castro-charges
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: quote
   value: remains on the DHS website
@@ -52,6 +62,8 @@ claims:
   url: https://www.hennepinattorney.org/news/news/2026/may/castro-charges
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c7
   type: quote
   value: second federal agent to be criminally charged
@@ -59,6 +71,8 @@ claims:
   url: https://www.hennepinattorney.org/news/news/2026/may/castro-charges
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c8
   type: quote
   value: should a judge grant removal, it will still be prosecuted by HCAO attorneys, under Minnesota Statute
@@ -66,6 +80,8 @@ claims:
   url: https://www.hennepinattorney.org/news/news/2026/may/castro-charges
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c9
   type: quote
   value: ineligible for presidential pardon
@@ -73,6 +89,8 @@ claims:
   url: https://www.hennepinattorney.org/news/news/2026/may/castro-charges
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c10
   type: quote
   value: knowing it was occupied by multiple individuals
@@ -80,6 +98,8 @@ claims:
   url: https://www.fox9.com/news/ice-agent-charged-january-shooting-venezuelan-man-minneapolis
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c11
   type: quote
   value: provided false accounts of the confrontation to fellow ICE agents, medical staff and the FBI
@@ -87,6 +107,8 @@ claims:
   url: https://www.fox9.com/news/ice-agent-charged-january-shooting-venezuelan-man-minneapolis
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c13
   type: date
   value: January 15
@@ -94,6 +116,8 @@ claims:
   url: https://www.hennepinattorney.org/news/news/2026/may/castro-charges
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c12
   type: date
   value: Jan. 14
@@ -101,6 +125,28 @@ claims:
   url: https://www.fox9.com/news/ice-agent-charged-january-shooting-venezuelan-man-minneapolis
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c15
+  type: quote
+  value: 'is asking to move his state criminal case into federal court'
+  qualifier: 'asking'
+  span: 'An ICE agent charged in a Minneapolis shooting is asking to move his state criminal case into federal court.'
+  url: 'https://www.kaaltv.com/news/ice-agent-christian-castro-seeks-to-move-minneapolis-shooting-case-to-federal-court/'
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c14
+  type: quote
+  value: 'His lawyers argue Castro was acting under federal authority during Operation Metro Surge and is protected by Supremacy Clause immunity.'
+  qualifier: 'argue'
+  span: 'His lawyers argue Castro was acting under federal authority during Operation Metro Surge and is protected by Supremacy Clause immunity.'
+  url: 'https://www.kaaltv.com/news/ice-agent-christian-castro-seeks-to-move-minneapolis-shooting-case-to-federal-court/'
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 tags:
   - immigration-enforcement
   - ice
@@ -131,6 +177,11 @@ sources:
     publisher: PBS NewsHour (Associated Press)
     date: '2026-05-18'
     tier: 1
+  - title: 'ICE agent Christian Castro seeks to move Minneapolis shooting case to federal court'
+    url: 'https://www.kaaltv.com/news/ice-agent-christian-castro-seeks-to-move-minneapolis-shooting-case-to-federal-court/'
+    outlet: 'KAAL-TV (ABC 6 News)'
+    date: '2026-10-22'
+    tier: 2
 related_events:
   - 2026-01-14--ice-agent-shoots-julio-sosa-celis-north-minneapolis-dhs-says-three-attackers-partner-says-nothing-grabbed
   - 2026-02-13--prosecutors-drop-charges-against-sosa-celis-and-aljorna-materially-inconsistent-dhs-says-two-agents-untruthful
@@ -151,3 +202,7 @@ The county frames this as the "second federal agent to be criminally charged" fo
 Context: the shooting ([[2026-01-14--ice-agent-shoots-julio-sosa-celis-north-minneapolis-dhs-says-three-attackers-partner-says-nothing-grabbed]]), the dismissal of the federal charges against Sosa-Celis ([[2026-02-13--prosecutors-drop-charges-against-sosa-celis-and-aljorna-materially-inconsistent-dhs-says-two-agents-untruthful]]), the arrest ([[2026-05-29--ice-agent-castro-arrested-by-texas-rangers-harlingen-hennepin-warrant]]), and the later extradition stall ([[2026-08-27--ice-agent-castro-released-texas-90-day-limit-no-governor-decision-minnesota-extradition]]) and federal indictment ([[2026-09-04--ice-officer-castro-pleads-not-guilty-six-false-statement-counts-minneapolis-shooting]]).
 
 **Sourcing note.** Charges, case number and quotes are from the county release (fetched). Complaint contents appear only as relayed by Fox Twin Cities. Sosa-Celis is a named harm-subject approved under Mark's Amnesty ruling.
+
+## Update (2026-10-22, report date): Castro asks to move the state case to federal court
+
+KAAL-TV reported that the agent "is asking to move his state criminal case into federal court." According to the station, "His lawyers argue Castro was acting under federal authority during Operation Metro Surge and is protected by Supremacy Clause immunity." The filing itself was not read for this update, and no ruling on the request was found.
