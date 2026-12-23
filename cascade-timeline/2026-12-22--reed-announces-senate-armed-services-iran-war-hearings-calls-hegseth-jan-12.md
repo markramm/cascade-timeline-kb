@@ -8,7 +8,6 @@ importance: 7
 status: confirmed
 event_date_claim: c1
 source_published_date: '2026-12-22'
-verification: source-verified
 tags:
 - congress
 - oversight
@@ -32,16 +31,28 @@ sources:
   publisher: Associated Press (via WRAL)
   date: '2026-12-22'
   tier: 2
+- title: Democratic Sen. Jack Reed, the incoming Armed Services chairman, calls Hegseth to testify on Iran war
+  url: https://abcnews.com/Politics/democratic-sen-jack-reed-incoming-armed-services-chairman/story?id=139121433
+  publisher: ABC News
+  date: '2026-12-22'
+  tier: 2
+- title: Top Senate Democrat summons Hegseth to testify about Iran war on Jan. 12
+  url: https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/
+  publisher: CBS News
+  date: '2026-12-22'
+  tier: 2
+verification: source-verified
 claims:
 - id: c1
   type: date
   value: Tuesday
   qualifier: announced
-
   span: The incoming chairman of the Senate Armed Services Committee on Tuesday announced a series of hearings next month on the handling of the Iran war.
   url: https://www.stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c2
   type: date
   value: Jan. 12
@@ -50,6 +61,8 @@ claims:
   url: https://www.stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c3
   type: date
   value: Jan. 14
@@ -58,6 +71,8 @@ claims:
   url: https://www.stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c4
   type: quote
   value: Congress has not held a single public hearing on its rationale, costs, conduct or end state
@@ -66,6 +81,8 @@ claims:
   url: https://www.stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c5
   type: quote
   value: the department will respond directly to the authors
@@ -74,6 +91,8 @@ claims:
   url: https://www.stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: quote
   value: open and closed sessions
@@ -82,6 +101,28 @@ claims:
   url: https://www.stripes.com/theaters/us/2026-12-22/senate-hearings-iran-war-23833458.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: date
+  value: Jan. 28
+  qualifier: has been asked to appear
+  span: Under Secretary of Defense Stephen Feinberg has been asked to appear on Jan. 28, along with other top Defense Department officials for a third hearing on Pentagon business practices.
+  url: https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: quote
+  value: Director of the Office of Strategic Capital David Lorch
+  qualifier: summoned
+  span: Reed has also summoned Undersecretary of Defense Stephen Feinberg, Director of the Office of Strategic Capital David Lorch and Director of the Economic Defense Unit George Kollitides for a hearing on Pentagon business practices.
+  url: https://abcnews.com/Politics/democratic-sen-jack-reed-incoming-armed-services-chairman/story?id=139121433
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 Sen. Jack Reed, the incoming chairman of the Senate Armed Services Committee, announced a series of January hearings on the handling of the Iran war.
@@ -89,6 +130,10 @@ Sen. Jack Reed, the incoming chairman of the Senate Armed Services Committee, an
 The first hearing is scheduled for Jan. 12 with Defense Secretary Pete Hegseth. The hearing will include "open and closed sessions," according to a letter sent Monday to Hegseth.
 
 Requests to testify also went to Elbridge Colby, the under secretary of defense for policy, and Adm. Brad Cooper, head of U.S. Central Command. That hearing is scheduled for Jan. 14.
+
+Reed also asked for a Jan. 28 hearing on Pentagon business practices, with Stephen Feinberg and other officials.
+
+David Lorch, director of the Office of Strategic Capital, is among those asked to appear at the business-practices hearing.
 
 Reed said in a statement that "Congress has not held a single public hearing on its rationale, costs, conduct or end state."
 
