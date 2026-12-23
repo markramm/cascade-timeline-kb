@@ -56,11 +56,219 @@ sources:
     publisher: Austin American-Statesman
     date: '2026-11-17'
     tier: 2
+  - title: Venezuelan man shot by ICE officer in Austin pleads guilty, gets no additional jail time
+    url: https://www.ksat.com/news/texas/2026/12/16/venezuelan-delivery-driver-shot-by-ice-officer-in-austin-pleads-guilty-to-assault/
+    publisher: KSAT (AP / Texas Tribune)
+    date: '2026-12-16'
+    tier: 2
 related_events:
   - 2026-09-20--ice-agent-shoots-venezuelan-delivery-driver-austin-hsi-fbi-investigate
 coverage: []
 approved_names: ["Wilber Rafael Garces Perez", "Garces Perez"]
 claims:
+- type: date
+  value: Sept. 29, 2026
+  span: Sept. 29, 2026, 11:28 a.m. Central
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d1
+- type: attribution
+  value: a single count of resisting and assaulting a federal officer
+  span: Federal prosecutors have charged the Austin man an ICE agent shot earlier this month with a single count of resisting and assaulting a federal officer, according to court documents.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d2
+- type: date
+  value: Sept. 20
+  span: was shot by an ICE officer in Austin on Sept. 20.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d3
+- type: figure
+  value: 20 years
+  span: If convicted, he faces up to 20 years in prison, according to the Department of Justice.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d4
+- type: attribution
+  value: running license plates through a database
+  span: Homeland Security Investigations Special Agent Rick Bazan testified Wednesday that the officers were running license plates through a database and saw Garces Perez’s final order of removal.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d5
+- type: attribution
+  value: conflicting statements
+  span: The officers and Garces Perez give conflicting statements over when emergency lights were activated and if the officers struck Garces Perez’s vehicle.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d6
+- type: attribution
+  value: mirror hit one of the officers in the torso
+  span: As he pulled away from the scene, his driver’s side mirror hit one of the officers in the torso, according to the criminal complaint.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d7
+- type: attribution
+  value: attempted to strike him with his car
+  span: After a brief vehicle chase, one ICE officer claims that Garces Perez attempted to strike him with his car, which is when the officer, standing outside the vehicle, shot into the car and struck Garces Perez in the back.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d8
+- type: attribution
+  value: struck by a law enforcement SUV
+  span: Garces Perez said he was struck by a law enforcement SUV and spun around before he was shot.
+  url: https://www.news4jax.com/news/national/2026/09/30/judge-keeps-venezuelan-delivery-driver-shot-by-ice-in-custody-for-alleged-assault/
+  read: fetched
+  source_kind: secondary
+  id: d9
+- type: attribution
+  value: was not wearing a camera
+  span: The other officer, the one that eventually shot Garces Perez, was not wearing a camera.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d10
+- type: attribution
+  value: initials “L.G.” and “D.F.”
+  span: The court documents outlining the criminal case against Garces Perez do not name the two agents involved, but refer to them by the initials “L.G.” and “D.F.”
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d11
+- type: attribution
+  value: was not captured
+  span: The shooting itself was not captured on the footage shared in court.
+  url: https://www.news4jax.com/news/national/2026/09/30/judge-keeps-venezuelan-delivery-driver-shot-by-ice-in-custody-for-alleged-assault/
+  read: fetched
+  source_kind: secondary
+  id: d12
+- type: date
+  value: December 2025
+  span: The attorney added that his work permit expired in December 2025.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d13
+- type: date
+  value: '2024'
+  span: Garces Perez entered the U.S. in 2024 using CBP One, a program begun under President Joe Biden that allowed migrants to schdule appointments with U.S. authorities to be considered for asylum.
+  url: https://www.news4jax.com/news/national/2026/09/30/judge-keeps-venezuelan-delivery-driver-shot-by-ice-in-custody-for-alleged-assault/
+  read: fetched
+  source_kind: secondary
+  id: d14
+- type: attribution
+  value: entered the country without authorization
+  span: The department said Garcés Pérez was in the United States without lawful status, alleging he entered the country without authorization during the Biden administration, that his work authorization expired in 2025 and that a final order of removal was issued after he failed to appear for immigration proceedings.
+  url: https://www.statesman.com/news/local/article/austin-ice-shooting-new-police-video-dhs-response-22444465.php
+  read: fetched
+  source_kind: secondary
+  id: d15
+- type: date
+  value: December 2023
+  span: Garces Perez entered the U.S. legally through a port of entry in San Ysidro, California, in December 2023 and applied for asylum via the CBPOne app.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d16
+- type: date
+  value: August 2025
+  span: Records show that he had received a removal order in August 2025, which Lincoln-Goldfinch says was sent to the wrong address. A motion to reconsider was denied in July 2026.
+  url: https://www.texastribune.org/2026/09/29/ice-texas-shooting-wilber-rafael-garces-perez-criminal-complaint/
+  read: fetched
+  source_kind: secondary
+  id: d17
+- type: attribution
+  value: slept in a bed
+  span: The department also disputed Garcés Pérez’s claim that he slept on the floor during his first night in detention, saying he slept in a bed.
+  url: https://www.statesman.com/news/local/article/austin-ice-shooting-new-police-video-dhs-response-22444465.php
+  read: fetched
+  source_kind: secondary
+  id: d18
+- type: attribution
+  value: is receiving pain medication
+  span: is receiving pain medication and that ICE did not advise doctors to leave the bullet in place.
+  url: https://www.statesman.com/news/local/article/austin-ice-shooting-new-police-video-dhs-response-22444465.php
+  read: fetched
+  source_kind: secondary
+  id: d19
+- type: date
+  value: Sept. 30
+  span: appeared in federal court on Sept. 30
+  url: https://www.fox7austin.com/news/austin-ice-shooting-bond-denied-for-wilber-perez-austin-tx
+  read: fetched
+  source_kind: secondary
+  id: d20
+- type: attribution
+  value: flight risk
+  span: Garces Perez was not deemed a danger to the public but was a flight risk due to his family ties outside of the country.
+  url: https://www.fox7austin.com/news/austin-ice-shooting-bond-denied-for-wilber-perez-austin-tx
+  read: fetched
+  source_kind: secondary
+  id: d21
+- type: attribution
+  value: federal criminal custody
+  span: Garces Perez is now held in federal criminal custody instead of federal immigration custody.
+  url: https://www.fox7austin.com/news/austin-ice-shooting-bond-denied-for-wilber-perez-austin-tx
+  read: fetched
+  source_kind: secondary
+  id: d22
+- type: figure
+  value: 10 days
+  span: They say the bullet fired by an ICE agent into his back still remains after 10 days in detention.
+  url: https://www.fox7austin.com/news/austin-ice-shooting-bond-denied-for-wilber-perez-austin-tx
+  read: fetched
+  source_kind: secondary
+  id: d23
+- type: date
+  value: December 16, 2026
+  span: December 16, 2026 at 12:40 PM
+  url: https://www.ksat.com/news/texas/2026/12/16/venezuelan-delivery-driver-shot-by-ice-officer-in-austin-pleads-guilty-to-assault/
+  read: fetched
+  source_kind: secondary
+  id: d24
+- type: attribution
+  value: sentenced to time served with no fine
+  span: was sentenced to time served with no fine after he pleaded guilty Wednesday to a misdemeanor assault charge alleging that he struck the officer while driving away from a traffic stop.
+  url: https://www.ksat.com/news/texas/2026/12/16/venezuelan-delivery-driver-shot-by-ice-officer-in-austin-pleads-guilty-to-assault/
+  read: fetched
+  source_kind: secondary
+  id: d25
+- type: attribution
+  value: simple assault of a federal officer, a Class A misdemeanor
+  span: was charged with simple assault of a federal officer, a Class A misdemeanor, in the Sept. 20 traffic stop and shooting.
+  url: https://www.ksat.com/news/texas/2026/12/16/venezuelan-delivery-driver-shot-by-ice-officer-in-austin-pleads-guilty-to-assault/
+  read: fetched
+  source_kind: secondary
+  id: d26
+- type: attribution
+  value: deported
+  span: He will have no time under supervised release, Howell said, due to the likelihood that Garces Perez would be deported.
+  url: https://www.ksat.com/news/texas/2026/12/16/venezuelan-delivery-driver-shot-by-ice-officer-in-austin-pleads-guilty-to-assault/
+  read: fetched
+  source_kind: secondary
+  id: d27
+- type: quote
+  value: I really regret everything that happened and everything I caused
+  span: “I really regret everything that happened and everything I caused,” Garces Perez said in Spanish through an interpreter.
+  url: https://www.ksat.com/news/texas/2026/12/16/venezuelan-delivery-driver-shot-by-ice-officer-in-austin-pleads-guilty-to-assault/
+  read: fetched
+  source_kind: secondary
+  id: d28
+- type: attribution
+  value: shot after a law enforcement SUV struck his vehicle
+  span: Garces Perez said he was shot after a law enforcement SUV struck his vehicle, causing it to spin.
+  url: https://www.ksat.com/news/texas/2026/12/16/venezuelan-delivery-driver-shot-by-ice-officer-in-austin-pleads-guilty-to-assault/
+  read: fetched
+  source_kind: secondary
+  id: d29
 - type: date
   value: Tuesday
   span: Wilber Rafael Garces Perez entered the not guilty plea in a court filing Tuesday, a week after a grand jury indicted him on one count of assaulting, resisting, impeding and obstructing a federal officer.
@@ -224,6 +432,19 @@ claims:
   outcome: verified
   checked: '2026-11-25'
 updates:
+- date: '2026-12-16'
+  date_kind: publication date of the report; plea and sentencing that Wednesday
+  heading: Garces Perez pleads guilty to misdemeanor assault and is sentenced to time served
+  claims:
+  - d24
+  - d25
+  - d26
+  - d27
+  - d28
+  - d29
+  event_date_claim: d24
+  verification: source-verified
+  cluster: ice-use-of-force
 - date: '2026-10-27'
   date_kind: court filing date, per the Texas Tribune
   heading: Garces Perez pleads not guilty; agent testified the body camera was turned off
@@ -266,43 +487,34 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+event_date_claim: d1
+verification: source-verified
 ---
 
 ## Opening
 
-On **September 29, 2026**, the U.S. Attorney's Office for the Western District of Texas filed a federal criminal complaint charging **Wilber Rafael Garces Perez** — the man ICE shot in the back on September 20 — with one count of assaulting, resisting, interfering with, and impeding a federal officer, punishable by up to 20 years in prison. The complaint and accompanying testimony are the first detailed, sourced account of DHS's version of the stop, including the warrant basis, removal-order status, and a direct dispute with the CBP One asylum-entry claim his attorney has made publicly.
+The Texas Tribune reported on Sept. 29, 2026 that federal prosecutors had charged **Wilber Rafael Garces Perez**, whom an ICE officer shot in Austin on Sept. 20, with a single count of resisting and assaulting a federal officer. It reported that he faced up to 20 years in prison if convicted.
 
-## What Happened / Key Facts
+## The government's account and his
 
-**This was a civil-immigration enforcement stop triggered by a database hit on a prior removal order, not an arrest on a judicial criminal warrant.** Homeland Security Investigations Special Agent **Rick Bazan**, the complaint's author, testified that HSI officers were "running license plates through a database" as part of a targeted operation and matched Garces Perez's vehicle to **a final order of removal** already in ICE's system. No reporting reviewed describes a judicial arrest warrant; the stop was an administrative-immigration apprehension following a license-plate-reader/database match, consistent with DHS's own public claim that officers "confirmed a final order of removal had been issued by an immigration judge" before approaching him. **This is DHS's and the complaint's characterization — it is not independently verified in this research pass against the underlying immigration-court record**, and is reported here as the agency's own account, typed as such.
+Special Agent Rick Bazan testified that officers were running license plates through a database and saw a final order of removal. According to the complaint, the driver's side mirror hit one of the officers in the torso as he pulled away. One ICE officer claims that Garces Perez then attempted to strike him with his car, and the officer shot him in the back. Garces Perez said he was struck by a law enforcement SUV and spun around before he was shot. Their accounts conflict on the emergency lights and about whether officers struck his vehicle. The officer who shot him was not wearing a camera. Court documents identify the agents only by the initials “L.G.” and “D.F.” The AP reported that the shooting itself was not captured on the footage shared in court.
 
-**Officers waited for him to leave a restaurant before approaching.** Per Bazan's testimony, agents located Garces Perez's vehicle at a restaurant in a North Austin shopping center and deliberately waited until he left and got into his car to make contact "away from the business." Garces Perez handed officers his Texas driver's license on contact. The complaint itself records a dispute between the officers' and Garces Perez's accounts over when emergency lights were activated and whether an ICE vehicle struck his car before the shooting — i.e., the central contested fact is **not resolved by the charging document**, only restated as contested.
+## Immigration status
 
-**DHS's official statement, attributed to Secretary Mullin, directly disputes the CBP One / lawful-entry and work-permit claims his attorney has made.** DHS said Garces Perez "entered the country illegally under the Biden Administration," "had no valid work permit, had no protective status, and had a final order of removal from a Department of Justice (DOJ) Immigration Judge." The Texas Tribune's review of the removal-order timeline reports Garces Perez received a removal order in **August 2025** that his attorney, **Kate Lincoln-Goldfinch**, says "was sent to the wrong address," and that a motion to reconsider was denied in **July 2026**. Separately, reporting establishes Garces Perez entered the United States legally through the San Ysidro, California port of entry in **December 2023** and applied for asylum via the **CBP One** app — the claim his attorney has publicized — and that his work permit **expired in December 2025**. These two sets of facts are not mutually exclusive: a person can have entered lawfully via CBP One, held a now-expired work permit, and separately accrued a final removal order after a 2025 immigration-court proceeding he says he never received notice of. **DHS's public framing ("entered... illegally," omitting the CBP One entry and the contested-notice removal order) and the attorney's framing ("entered... legally," omitting the subsequent removal order) are both selectively incomplete relative to the fuller timeline reported by the Texas Tribune.** This entry states both agency and attorney positions as attributed claims, not as resolved fact.
+DHS alleges he entered the country without authorization during the Biden administration. The Texas Tribune reports he entered legally in December 2023 and applied for asylum via the CBPOne app. The AP reports that he entered in 2024. His attorney said his work permit expired in December 2025. The Texas Tribune also reports a removal order in August 2025, which his attorney says was sent to the wrong address. DHS also said he slept in a bed in detention and is receiving pain medication.
 
-**DHS disputed the medical-neglect narrative in the same statement.** DHS said it "does not and would not advise, nor be the authority on, a medical procedure for an illegal alien at a hospital," and asserted Garces Perez is "receiving medical care around the clock, including pain medication," having "slept on a bed a few hours after arriving at ICE's detention facility" — disputing his legal team's account (via the September 22 and 24 congressional letters) that he slept on the floor without pain medication.
+## Bond
 
-**No ICE incident report has been made public.** Despite the task's premise, no public DHS/ICE "incident report" document was located via search as of 2026-09-30; the public record instead consists of the federal criminal complaint against Garces Perez himself (which describes the encounter from the government's investigative perspective), Bazan's sworn testimony, and DHS's press statement. **This is recorded as a verified absence of a public incident report, not a research failure** — consistent with the skill's sourcing guidance that an ICE incident report on a shooting is unlikely to surface publicly.
-
-**Body-camera gap confirmed under oath.** Bazan testified he did not interview the ICE agent who fired the shots — identified in court documents only by the initials **"L.G."** — and could not explain to the defense why that agent was not wearing a body camera. This bears on ICE body-camera policy for this incident, which is not covered here.
-
-**Bond denied; custody status changed.** U.S. Magistrate Judge Dustin Howell ruled on September 30 that the government has probable cause to pursue the charge and that Garces Perez is a flight risk given family ties outside the country; bond was denied. He is now held in **federal criminal custody** rather than federal immigration/ICE detention, though his attorney said she was not informed which facility. Ten days after the shooting, the bullet remained lodged near his spine; his legal team says he faces risk of "permanent immobility and sepsis," and that he was "wincing in pain" during the hearing.
-
-## Why This Matters
-
-The federal charge against Garces Perez himself — filed the same week two separate congressional letters demanded his release and independent investigation — means the "accountability" track and the "prosecution" track are now running against each other: DOJ is prosecuting the shooting victim for resisting the agent who shot him, while Congress is demanding the shooting itself be investigated. DHS's own statement supplies the government's warrant/removal-order position in detail for the first time; it does not resolve, and in several places sharpens, the contested-fact dispute over what happened in the seconds before the shooting.
-
-## Research Gaps
-
-- [ ] The underlying immigration-court record establishing exactly when and how the August 2025 removal order was entered and whether proper notice was given — not located via public search
-- [ ] The identity of shooting agent "L.G." beyond initials
-- [ ] Outcome of the October 2, 2026 detention-related proceeding referenced in contemporaneous reporting
-- [ ] Any confirmed DHS OIG or FBI/HSI-independent investigation status update
+At a Sept. 30 hearing, the judge found him a flight risk and denied bond, and he went into federal criminal custody. His lawyers said the bullet remained in his back after 10 days.
 
 ## Related Entries
 
 - [[2026-09-20--ice-agent-shoots-venezuelan-delivery-driver-austin-hsi-fbi-investigate]]
 - [[2026-09-24--house-homeland-security-democrats-letter-mullin-garces-perez]]
+
+## Update (2026-12-16, publication date of the report; plea and sentencing that Wednesday): Garces Perez pleads guilty to misdemeanor assault and is sentenced to time served
+
+KSAT, carrying an AP and Texas Tribune report dated Dec. 16, 2026, says Garces Perez was sentenced to time served with no fine after pleading guilty to a misdemeanor, simple assault of a federal officer. The charge alleged that he struck the officer while driving away from a traffic stop. The judge said there would be no supervised release because he was likely to be deported. Garces Perez told the court: "I really regret everything that happened and everything I caused." The report says the circumstances of the shooting remain in dispute; he has said he was shot after a law enforcement SUV struck his vehicle.
 
 ## Update (2026-10-27, court filing date, per the Texas Tribune): Garces Perez pleads not guilty; agent testified the body camera was turned off
 
