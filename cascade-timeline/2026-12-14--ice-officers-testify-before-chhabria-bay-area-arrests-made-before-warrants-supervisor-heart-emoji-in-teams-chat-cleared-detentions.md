@@ -147,6 +147,42 @@ claims:
   id: u6
   outcome: verified
   checked: '2026-12-17'
+- id: c9
+  type: quote
+  value: "Field Coordination Center"
+  span: "Hernandez said after he arrived in San Francisco he received instructions from headquarters to establish a Field Coordination Center (FCC)."
+  url: https://www.nbcbayarea.com/news/local/sf-ice-director-preceded-warrants-license-plate-check-unit/4192373/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: posture
+  value: "license plate checks"
+  span: "Its main purpose is to perform license plate checks to help field officers identify targets and perform more vehicle arrests, according to his testimony."
+  url: https://www.nbcbayarea.com/news/local/sf-ice-director-preceded-warrants-license-plate-check-unit/4192373/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: quote
+  value: "live targets"
+  span: "Officers there cross-reference California DMV records with federal immigration databases to identify “live targets”."
+  url: https://www.nbcbayarea.com/news/local/sf-ice-director-preceded-warrants-license-plate-check-unit/4192373/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c12
+  type: figure
+  value: "more than 90%"
+  span: "But at least one officer said that more than 90% of the license plates they check come back with no match, meaning no data for an immigration violator."
+  url: https://www.nbcbayarea.com/news/local/sf-ice-director-preceded-warrants-license-plate-check-unit/4192373/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 tags:
 - ice
 - arrest-warrants
@@ -215,3 +251,8 @@ This is the hearing set in [[2026-12-02--chhabria-order-ice-may-have-backdated-a
 Julio Hernandez, acting director of ICE's San Francisco field office, testified Wednesday that he learned some officers were arresting people before having an arrest order, the Associated Press reports. NBC Bay Area reports that Hernandez said he directed his deputy in late November to assess the practice and that officers have since moved toward waiting for warrants before making arrests. KTVU reports that Hernandez acknowledged the change was made because the old practice was wrong, and that the new policy was never put into writing.
 
 The five petitioners' challenges remain pending, NBC Bay Area reports. KTVU reports that Chhabria has yet to issue an order after the officers' testimony and will wait for closing briefs.
+
+## Update (2026-12-17, coordination center testimony): a unit set up on headquarters instruction runs the plate checks
+
+Julio Hernandez testified that headquarters instructed him to establish a Field Coordination Center after he arrived in San Francisco, NBC Bay Area reports. Its main purpose, according to his testimony, is license plate checks to help officers identify targets and make more vehicle arrests. Officers there check California DMV records against federal immigration databases to identify what NBC Bay Area quotes as "live targets." At least one officer said more than 90% of the plates checked come back with no match.
+
