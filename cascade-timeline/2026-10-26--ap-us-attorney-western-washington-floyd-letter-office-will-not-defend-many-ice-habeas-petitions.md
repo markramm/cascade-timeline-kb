@@ -180,6 +180,51 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-11-16'
+- type: date
+  value: Nov. 17
+  span: On Nov. 17 after this story published, Acting U.S. Attorney Neil Floyd further updated his office’s approach after meeting with federal district judges.
+  url: https://www.kuow.org/immigration/2026-11-16/immigration-lawyers-say-pullback-by-seattles-u-s-attorney-could-help-people-in-detention
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-23'
+- type: posture
+  value: after meeting with federal district judges
+  span: On Nov. 17 after this story published, Acting U.S. Attorney Neil Floyd further updated his office’s approach after meeting with federal district judges.
+  url: https://www.kuow.org/immigration/2026-11-16/immigration-lawyers-say-pullback-by-seattles-u-s-attorney-could-help-people-in-detention
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-23'
+- type: posture
+  value: his office will still designate an attorney for every petition
+  span: In a statement, he said rather than not responding to certain petitions entirely, his office will still designate an attorney for every petition “to facilitate communications” between the court and the Department of Homeland Security.
+  url: https://www.kuow.org/immigration/2026-11-16/immigration-lawyers-say-pullback-by-seattles-u-s-attorney-could-help-people-in-detention
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: to facilitate communications
+  span: In a statement, he said rather than not responding to certain petitions entirely, his office will still designate an attorney for every petition “to facilitate communications” between the court and the Department of Homeland Security.
+  url: https://www.kuow.org/immigration/2026-11-16/immigration-lawyers-say-pullback-by-seattles-u-s-attorney-could-help-people-in-detention
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: a more streamlined process
+  span: Floyd’s statement said this change will still allow “a more streamlined process” without as much back and forth as before, which should conserve efforts for all parties.
+  url: https://www.kuow.org/immigration/2026-11-16/immigration-lawyers-say-pullback-by-seattles-u-s-attorney-could-help-people-in-detention
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-23'
 tags:
 - civil-rights-suppression
 - general-order-08-26
@@ -233,6 +278,25 @@ sources:
   publisher: W.D. Wash. via CourtListener RECAP
   date: '2026-11-13'
   tier: 1
+- title: Immigration lawyers say pullback by Seattle's U.S. attorney could help people in detention (updated Nov. 18)
+  url: https://www.kuow.org/immigration/2026-11-16/immigration-lawyers-say-pullback-by-seattles-u-s-attorney-could-help-people-in-detention
+  publisher: KUOW
+  date: '2026-11-16'
+  tier: 2
+updates:
+- date: '2026-11-17'
+  date_kind: statement date
+  heading: Floyd says his office will still designate an attorney for every petition
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: none
 ---
 
 Acting U.S. Attorney Charles Floyd said in a letter to U.S. District Judge David Estudillo that "there will be many habeas cases in which the USAO will no longer assume responsibility for providing a defense on behalf of the respondents." The letter is dated October 26 and is on the public docket as an exhibit to a court order. It tells the court that the "Court may assume that the USAO will not be filing a response to the Petition and the Court may proceed to rule on the merits of the petition based on the papers filed by the petitioner." Since then judges in the district have begun granting petitions the government did not answer: one wrote that "the Court construes the habeas petition as intentionally unopposed," another that the government "offered no factual or legal basis to rebut his petition." A later order calls the position one that "appears to be inconsistent with the federal statute setting out the duties of the USAO." The letter does not say how many cases are affected. Related entries on Tacoma and the Northwest ICE Processing Center: [[2026-07-10--tacoma-geo-group-federal-judge-orders-state-health-inspection]], [[2026-10-28--ice-awards-geo-group-1-5-billion-10-year-contract-tacoma-northwest-ice-processing-center-single-offer]].
@@ -240,3 +304,7 @@ Acting U.S. Attorney Charles Floyd said in a letter to U.S. District Judge David
 ## Correction (2026-11-16)
 
 This entry was dated to the day AP's story ran on OPB. The event is Acting U.S. Attorney Floyd's letter to Chief Judge Estudillo, which the court's own order says it received on October 26. The entry is re-dated to the letter; the orders granting petitions as unopposed came after it.
+
+## Update (2026-11-17, statement date): Floyd says his office will still designate an attorney for every petition
+
+On November 17, after meeting with federal district judges, Floyd said that rather than not responding to certain petitions entirely, his office will still designate an attorney for every petition "to facilitate communications" between the court and the Department of Homeland Security. KUOW reported that his statement said the change will still allow "a more streamlined process" than before.
