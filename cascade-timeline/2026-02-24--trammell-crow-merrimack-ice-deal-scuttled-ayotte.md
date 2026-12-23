@@ -100,7 +100,7 @@ Ayotte's initial public posture — saying she had "zero details" about the Trum
 
 ## The Scuttle Mechanism
 
-Unlike the Social Circle, GA deal (which closed before the community learned of it) or the Tremont, PA deal (where Schuylkill County commissioners learned from the recorded deed), Merrimack's transaction was disclosed before closing. Three factors made the Merrimack block possible:
+Unlike the Tremont, PA deal (where Schuylkill County commissioners learned from the recorded deed), Merrimack's transaction was disclosed before closing. Three factors made the Merrimack block possible:
 
 1. **ACLU-NH obtained and published state documents** confirming ICE's site plans on February 3, weeks before the deed could close
 2. **Boston Globe coverage** made the address public, enabling resident organizing
