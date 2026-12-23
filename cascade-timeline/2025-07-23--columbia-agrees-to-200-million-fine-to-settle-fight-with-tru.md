@@ -74,7 +74,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c2
   type: figure
   value: $21 million
@@ -83,7 +83,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c3
   type: figure
   value: $400 million
@@ -92,7 +92,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c4
   type: date
   value: in March
@@ -101,7 +101,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c5
   type: figure
   value: three years
@@ -110,7 +110,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c6
   type: quote
   value: payable in equal installments
@@ -119,7 +119,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c7
   type: quote
   value: restore to Columbia those Terminated Grants by HHS or NIH
@@ -128,7 +128,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - type: date
   value: Wednesday
   span: Columbia University agreed Wednesday to pay a $200 million fine to resolve a Trump administration investigation
@@ -137,7 +137,7 @@ claims:
   source_kind: primary
   id: u1
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - type: attribution
   value: Attorney General Pamela Bondi
   span: 'Attorney General Pamela Bondi Secretary Linda E. McMahon For: The Department of Justice For: The Department of Education'
@@ -146,7 +146,7 @@ claims:
   source_kind: primary
   id: u2
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - type: attribution
   value: Secretary Robert F. Kennedy, Jr.
   span: 'Secretary Robert F. Kennedy, Jr. University in the City of New York For: The Department of Health and Human Services'
@@ -155,7 +155,7 @@ claims:
   source_kind: primary
   id: u3
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - type: quote
   value: those inquiries opened by HHS OCR, Ed. OCR, and the United States Department of Justice
   span: “Investigations” means those inquiries opened by HHS OCR, Ed. OCR, and the United States Department of Justice.
@@ -164,7 +164,34 @@ claims:
   source_kind: primary
   id: u4
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
+- id: c12
+  type: quote
+  value: Columbia expressly denies liability
+  span: This Agreement is not an admission in whole or in part by either party, and Columbia expressly denies liability regarding the United States’ allegations or findings.
+  url: https://president.columbia.edu/sites/president.columbia.edu/files/content/July%202025%20Announcement/Columbia%20University%20Resolution%20Agreement.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c13
+  type: quote
+  value: is not an admission in whole or in part by either party
+  span: This Agreement is not an admission in whole or in part by either party, and Columbia expressly denies liability regarding the United States’ allegations or findings.
+  url: https://president.columbia.edu/sites/president.columbia.edu/files/content/July%202025%20Announcement/Columbia%20University%20Resolution%20Agreement.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c14
+  type: quote
+  value: Columbia expressly denies liability regarding the United States’ allegations or findings
+  span: This Agreement is not an admission in whole or in part by either party, and Columbia expressly denies liability regarding the United States’ allegations or findings.
+  url: https://president.columbia.edu/sites/president.columbia.edu/files/content/July%202025%20Announcement/Columbia%20University%20Resolution%20Agreement.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 updates:
 - date: '2025-07-23'
   date_kind: agreement date, as reported
@@ -189,3 +216,9 @@ The administration had pulled about $400 million in federal grants and contracts
 The posted agreement's signature page lists Attorney General Pamela Bondi for the Department of Justice, Secretary Linda E. McMahon for the Department of Education and Secretary Robert F. Kennedy, Jr. for the Department of Health and Human Services.
 
 The agreement defines "Investigations" as "those inquiries opened by HHS OCR, Ed. OCR, and the United States Department of Justice."
+
+## Update (agreement text): Columbia denies liability
+
+The agreement says it "is not an admission in whole or in part by either party" and that "Columbia expressly denies liability regarding the United States’ allegations or findings."
+
+The HHS and Education civil rights offices had issued findings in a notice of violation. See [[2025-05-22--hhs-and-education-civil-rights-offices-notice-of-violation-columbia-title-vi]].

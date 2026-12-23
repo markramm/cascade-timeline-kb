@@ -16,7 +16,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-10-19'
+  checked: '2026-12-23'
 - id: c2
   type: posture
   value: outcome-driven approach
@@ -25,7 +25,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-10-19'
+  checked: '2026-12-23'
 - id: c3
   type: posture
   value: predetermined, without regard to the evidence
@@ -34,7 +34,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-10-19'
+  checked: '2026-12-23'
 - id: c4
   type: figure
   value: 45 days
@@ -44,7 +44,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-10-19'
+  checked: '2026-12-23'
 - id: c5
   type: posture
   value: did not find any violations of Title VI
@@ -53,7 +53,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-10-19'
+  checked: '2026-12-23'
 - id: c6
   type: figure
   value: more than $220 million
@@ -63,7 +63,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-10-19'
+  checked: '2026-12-23'
 - id: c7
   type: figure
   value: $50 million
@@ -73,7 +73,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-10-19'
+  checked: '2026-12-23'
 - id: c8
   type: quote
   value: subordinate to political priorities
@@ -82,7 +82,34 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-10-19'
+  checked: '2026-12-23'
+- id: c9
+  type: quote
+  value: reviewing the disclosure
+  span: The D.O.J.’s Office of the Inspector General responded by saying that the department was reviewing the disclosure.
+  url: https://www.newyorker.com/news/the-lede/a-whistle-blower-speaks-out-about-trumps-crackdown-on-campus-antisemitism
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: quote
+  value: should be handled by H.H.S.
+  span: In a subsequent letter, M. Sean O’Neill, the Assistant Inspector General in the Oversight and Review Division, indicated that the complaint should be handled by H.H.S.
+  url: https://www.newyorker.com/news/the-lede/a-whistle-blower-speaks-out-about-trumps-crackdown-on-campus-antisemitism
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: quote
+  value: the Department stands behind the integrity of these investigations
+  span: and for all matters, the Department stands behind the integrity of these investigations.
+  url: https://www.newyorker.com/news/the-lede/a-whistle-blower-speaks-out-about-trumps-crackdown-on-campus-antisemitism
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 tags:
 - civil-rights
 - doj
@@ -103,6 +130,11 @@ sources:
   publisher: NOTUS
   date: '2026-08-18'
   tier: 2
+- title: A Whistle-Blower Speaks Out About Trump’s Crackdown on Campus Antisemitism
+  url: https://www.newyorker.com/news/the-lede/a-whistle-blower-speaks-out-about-trumps-crackdown-on-campus-antisemitism
+  publisher: The New Yorker
+  date: '2026-11-13'
+  tier: 2
 related_events:
 - 2026-03-20--doj-sues-harvard-antisemitism-billions
 - 2026-01-13--doj-civil-rights-division-mass-resignations-renee-good
@@ -113,3 +145,11 @@ coverage:
 NOTUS reported on August 18, 2026 on a whistleblower complaint in which former attorney Haley Van Erem and other career civil rights attorneys describe an "outcome-driven approach" by a multiagency task force that was "subordinate to political priorities," alleging that people who raised disagreements were sidelined or faced reprimands. The complaint says they believe, based on HHS officials' actions, that the outcomes of the antisemitism investigations at Harvard, Brown and Columbia were predetermined, without regard to the evidence. The investigators were pushed to complete their investigations in 45 days, despite their objections to that timeline. At Brown University, investigators did not find any violations of Title VI, but an HHS official said higher-ups would never accept that result, the complaint says. Columbia agreed to pay more than $220 million to restore its research funding; Brown agreed to give $50 million to workforce development organizations in Rhode Island.
 
 See also [[2026-03-20--doj-sues-harvard-antisemitism-billions]].
+
+## Update (reported by The New Yorker): The Justice Department inspector general pointed the complaint to HHS
+
+The New Yorker reported that the Justice Department's Office of the Inspector General said it was "reviewing the disclosure."
+
+The magazine reported that a later letter from Assistant Inspector General M. Sean O'Neill indicated the complaint "should be handled by H.H.S." Neither letter is quoted at length, and neither was read here.
+
+A Justice Department spokesperson told the magazine that "the Department stands behind the integrity of these investigations."

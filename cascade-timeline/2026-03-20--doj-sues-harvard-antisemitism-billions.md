@@ -31,7 +31,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c2
   type: posture
   value: 1:26-cv-11352
@@ -40,7 +40,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c3
   type: posture
   value: HARMEET K. DHILLON Assistant Attorney General
@@ -49,7 +49,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c4
   type: quote
   value: brings this action to compel Harvard to comply with Title VI, and to recover billions of dollars of taxpayer subsidies awarded to a discriminatory institution
@@ -58,7 +58,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c5
   type: quote
   value: this lawsuit does not involve racial preferences in admissions.
@@ -67,7 +67,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c6
   type: date
   value: June 30, 2025
@@ -77,7 +77,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c7
   type: quote
   value: Rescind and award the United States restitution of all grant payments made to Harvard during the time of Harvard’s noncompliance with Title VI.
@@ -86,7 +86,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 - id: c8
   type: posture
   value: intentional discriminatory conduct
@@ -95,7 +95,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-23'
 ---
 
 The Justice Department's Civil Rights Division sued Harvard in the U.S. District Court for the District of Massachusetts. The case number is 1:26-cv-11352, and the complaint carries the filing stamp Filed 03/20/26. The signature block lists Assistant Attorney General Harmeet K. Dhillon.
@@ -103,3 +103,5 @@ The Justice Department's Civil Rights Division sued Harvard in the U.S. District
 The complaint says the United States "brings this action to compel Harvard to comply with Title VI, and to recover billions of dollars of taxpayer subsidies awarded to a discriminatory institution." The complaint pleads Harvard’s intentional discriminatory conduct or its deliberate indifference toward Jewish and Israeli students. Its footnote says "this lawsuit does not involve racial preferences in admissions."
 
 The complaint pleads that HHS gave Harvard written notice of its finding on June 30, 2025. Its prayer for relief asks the court to "Rescind and award the United States restitution of all grant payments made to Harvard during the time of Harvard’s noncompliance with Title VI."
+
+A district judge later dismissed the suit. See [[2026-08-13--judge-stearns-dismisses-doj-title-vi-antisemitism-suit-against-harvard]].
