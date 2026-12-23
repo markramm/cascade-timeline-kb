@@ -223,7 +223,7 @@ claims:
   checked: '2026-12-10'
 - type: posture
   value: It remained unclear on Thursday morning who might be behind the suspected cyberattacks or whether they have been coordinated
-  span: It remained unclear on Thursday morning who might be behind the suspected cyberattacks or whether they have been coordinated, but the Labor Department said a criminal investigation was underway.
+  span: It remained unclear on Thursday morning who might be behind the suspected cyberattacks or whether they have been coordinated.
   url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
   read: fetched
   source_kind: secondary
@@ -231,8 +231,8 @@ claims:
   outcome: verified
   checked: '2026-12-10'
 - type: attribution
-  value: the Labor Department said a criminal investigation was underway
-  span: It remained unclear on Thursday morning who might be behind the suspected cyberattacks or whether they have been coordinated, but the Labor Department said a criminal investigation was underway.
+  value: open criminal investigation
+  span: 'A Labor Department spokesperson said in a statement Thursday that an "open criminal investigation" was underway, and referred CBS News to the department''s Office of Inspector General.'
   url: https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/
   read: fetched
   source_kind: secondary
@@ -491,7 +491,7 @@ The Washington Post reported, citing a Labor Department call with state official
 
 CBS reported that a government official told the AP that AI attacks had hit the unemployment systems of at least 17 states. CBS reported that an official in an affected state, who was not authorized to speak publicly, said the attacks began Dec. 4. The official described spikes in unemployment insurance claims from deceased people. The official also described an unusual number of changes to claimants' email and banking information.
 
-In Wisconsin, Gov. Tony Evers's spokesperson, Britt Cudaback, said officials took the portal offline to protect claimants' information. The Kansas Department of Labor wrote that its portal was dealing with a "technical incident". CBS reported that it remained unclear who might be behind the suspected attacks or whether they were coordinated. CBS reported that the Labor Department said a criminal investigation was underway.
+In Wisconsin, Gov. Tony Evers's spokesperson, Britt Cudaback, said officials took the portal offline to protect claimants' information. The Kansas Department of Labor wrote that its portal was dealing with a "technical incident". CBS reported that it remained unclear who might be behind the suspected attacks or whether they were coordinated. A Labor Department spokesperson said in a statement Thursday that an "open criminal investigation" was underway and referred CBS News to the department's Office of Inspector General.
 
 ## Update (2026-12-09, statement date (Labor Department inspector general, late Wednesday)): Labor Department inspector general investigating AI-assisted attack; vendor CGI takes down payment sites; South Carolina reports wage data accessed
 

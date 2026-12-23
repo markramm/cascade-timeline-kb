@@ -25,6 +25,11 @@ sources:
   publisher: House Foreign Affairs Committee (Republican majority press release)
   date: '2026-12-02'
   tier: 1
+- title: Transcribed interview of Timothy Teter, Dec. 2, 2026
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  publisher: House Select Committee on the Chinese Communist Party
+  date: '2026-12-02'
+  tier: 1
 verification: source-verified
 claims:
 - id: c1
@@ -137,9 +142,129 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-14'
+- id: c13
+  type: quote
+  value: 'No'
+  speaker: Tim Teter
+  span: 'No. KYC for shorthand. Is that accurate?'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c14
+  type: quote
+  value: 'It wasn''t the case that there were rules and we were working to weaken them.'
+  speaker: Tim Teter
+  span: 'It wasn''t the case that there were rules and we were working to weaken them.'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c15
+  type: quote
+  value: 'I wouldn''t put it that way'
+  speaker: Tim Teter
+  span: 'I wouldn''t put it that way.'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c16
+  type: quote
+  value: 'one set of license terms'
+  speaker: Tim Teter
+  span: 'Secretary Kessler said he wanted one set of license terms that could apply to everybody, not just'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c17
+  type: quote
+  value: 'they gave feedback'
+  speaker: Tim Teter
+  span: 'And we did talk to customers and they gave feedback, and we aggregated the feedback and'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c18
+  type: quote
+  value: 'to be the point person'
+  speaker: Tim Teter
+  span: 'person, and Jensen had instructed me to be the point person'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c19
+  type: quote
+  value: 'I don''t know whether he included that or didn''t include it'
+  speaker: Tim Teter
+  span: 'But I don''t know whether he included that or didn''t include it.'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c22
+  type: quote
+  value: 'H20 license terms'
+  speaker: Tim Teter
+  span: 'H20 license terms, I think those ones -- we worked on those -- I gave him a dra of what I thought'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c23
+  type: posture
+  value: 'reported you inserted notes'
+  speaker: the questioner
+  span: 'H200 chips to China, it was reported you inserted notes that had the poten al to weaken rules that'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c24
+  type: posture
+  value: 'acceded to your'
+  speaker: the questioner
+  span: 'But it is a fair statement that the administra on acceded to your request to water down'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c20
+  type: quote
+  value: 'the Chinese companies weren''t'
+  speaker: Tim Teter
+  span: 'AMD wasn''t, and the Chinese companies weren''t.'
+  url: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
+- id: c21
+  type: quote
+  value: 'Chinese Military Companies Helped Write U.S. National Security Conditions'
+  speaker: the committee majority
+  span: 'Chinese Military Companies Helped Write U.S. National Security Conditions for H200 Sales to China'
+  url: https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-22'
 ---
 
-Nvidia general counsel Tim Teter sat for a transcribed interview with the House Foreign Affairs Committee. The committee's Republican majority published a short summary of it the same day. This entry rests on that summary alone.
+Nvidia general counsel Tim Teter sat for a transcribed interview with the House Foreign Affairs Committee. The committee's Republican majority published a short summary of it the same day. A transcript of the interview has since been published on the House China select committee's site.
 
 According to the majority, Mr. Teter admitted that he has questions over Mr. Huang's motives on Megaspeed. Asked whether Huang wanted him to engage the U.S. government on Megaspeed as a favor to Alice Huang, Teter said one "must consider the possibility."
 
@@ -149,6 +274,12 @@ According to the summary, Teter spoke with BIS Under Secretary Kessler about a s
 
 The summary also gives an account of Teter on the H200 chip. According to the summary, "around early 2026, he received proposed national security conditions for the transfer of H200 AI chips to China from BIS Under Secretary Jeffrey Kessler." The summary says: "To assist Kessler, Teter then shared these conditions with Chinese companies, including Alibaba and ByteDance and perhaps Tencent and Baidu, who provided edits." It adds: "At Kessler’s request, Teter joined a U.S. government interagency call to communicate the position of these Chinese companies."
 
-The summary carries no response from Kessler or the Commerce Department on this item, and no transcript of the interview has been published.
+The majority heads that item "Chinese Military Companies Helped Write U.S. National Security Conditions" for H200 sales. The wording of that heading is the majority's, not Teter's. The summary carries no response from Kessler or the Commerce Department on this item.
+
+In the transcript, Teter was asked about a report that he had inserted notes that could weaken rules requiring companies to know their customers. He answered "No." He said: "It wasn't the case that there were rules and we were working to weaken them." He described an initial set of license terms from an interagency process that he said would not fly with customers. Asked whether the administration acceded to his request to water down the terms or require less information, he said "I wouldn't put it that way," and that the administration negotiated to find terms Chinese customers would accept.
+
+Teter testified that Kessler wanted "one set of license terms" covering Nvidia and AMD and asked for his help. He said Nvidia talked to customers, who "gave feedback," combined it and sent it back to the administration. He said Jensen Huang had instructed him "to be the point person" for Nvidia. On the separate H20 terms, he said he gave Kessler a draft, and "I don't know whether he included that or didn't include it."
+
+Teter said Kessler set up one interagency conference call, on which Teter said what he thought would work. He said AMD was not on it and "the Chinese companies weren't."
 
 The summary also says Alice Huang approached a group of NVIDIA employees to request a job in government affairs in China, and did not get it.
