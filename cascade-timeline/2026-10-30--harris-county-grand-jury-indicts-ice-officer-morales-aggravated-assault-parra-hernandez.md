@@ -373,6 +373,51 @@ claims:
   id: u33
   outcome: verified
   checked: '2026-12-03'
+- type: date
+  value: December 18, 2026
+  span: December 18, 2026 Honorable Lee H. Rosenthal United States District Judge (Senior)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.8.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u34
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: Plaintiff State of Texas intends to file a response
+  span: Plaintiff State of Texas intends to file a response.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.8.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u35
+  outcome: verified
+  checked: '2026-12-23'
+- type: quote
+  value: no statutory or court-imposed deadline
+  span: There is no statutory or court-imposed deadline by which Plaintiff must file its response.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.8.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u36
+  outcome: verified
+  checked: '2026-12-23'
+- type: date
+  value: January 8, 2027
+  span: The parties have conferred and agreed that Plaintiff will file its response by January 8, 2027.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.8.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u37
+  outcome: verified
+  checked: '2026-12-23'
+- type: attribution
+  value: Lee H. Rosenthal
+  span: December 18, 2026 Honorable Lee H. Rosenthal United States District Judge (Senior) 515 Rusk Street Houston, Texas 77002
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.8.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u38
+  outcome: verified
+  checked: '2026-12-23'
 sources:
 - title: ICE agent indicted for striking, injuring immigrant with vehicle in Houston (NBC News)
   url: https://www.nbcnews.com/news/us-news/ice-agent-indicted-striking-injuring-immigrant-vehicle-houston-rcna606370
@@ -414,6 +459,11 @@ sources:
   publisher: KPRC
   date: '2026-12-02'
   tier: 2
+- title: State's Advisory on Timing of Response to Notice of Removal, State of Texas v. Morales, No. 4:26-cv-10399 (S.D. Tex.), ECF 8
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.8.0.pdf
+  publisher: U.S. District Court, S.D. Tex. (RECAP)
+  date: '2026-12-18'
+  tier: 1
 tags:
 - ice
 - use-of-force
@@ -493,6 +543,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-detention
+- date: '2026-12-18'
+  date_kind: filing date
+  heading: Prosecutors tell the federal judge they will respond to the removal notice by January 8
+  claims:
+  - u34
+  - u35
+  - u36
+  - u37
+  - u38
+  event_date_claim: u34
+  verification: source-verified
+  captured_by: investigation-research
+  cluster: ice-use-of-force
 ---
 
 A Texas grand jury indicted ICE officer Mario Alberto Morales on a charge of aggravated assault with a deadly weapon, alleging he drove his vehicle into Miguel Parra Hernandez, who was on foot, earlier in October in Houston. The indictment was returned by a Harris County grand jury Friday morning, District Attorney Sean Teare said ([NBC News](https://www.nbcnews.com/news/us-news/ice-agent-indicted-striking-injuring-immigrant-vehicle-houston-rcna606370)). An indictment is an accusation.
@@ -522,3 +585,7 @@ Houston Public Media reported on December 1, 2026 that lawyers for the indicted 
 The notice of removal, filed December 1, 2026 in the Southern District of Texas as case 4:26-cv-10399, says the state court "has not arraigned him or set the case for trial", and that the case was next set for a pretrial conference on December 2. It says "Officer Morales will assert immunity under the Supremacy Clause." That is a statement of intent, not a filed immunity motion. It says "Morales denies that he intended to strike Mr. Parra-Hernandez." It asks the federal court to "set a prompt evidentiary hearing".
 
 Among the state-court papers attached as exhibits is "the State's Application to Take Deposition of Material Witness". KPRC reports prosecutors are concerned "some witnesses could be deported before the matter is resolved".
+
+## Update (2026-12-18, filing date): Prosecutors tell the federal judge they will respond to the removal notice by January 8
+
+On December 18, 2026, the Harris County District Attorney's office, appearing for the State of Texas, filed a letter addressed to U.S. District Judge Lee H. Rosenthal in case 4:26-cv-10399 ([ECF 8](https://storage.courtlistener.com/recap/gov.uscourts.txsd.2125460/gov.uscourts.txsd.2125460.8.0.pdf)). It says "Plaintiff State of Texas intends to file a response." It says no statute or court order sets a deadline for that response, and that the parties agreed the State will file by January 8, 2027, unless the court orders otherwise. The letter is not a court order or a ruling on removal. The officer's notice says he denies that he intended to strike Parra-Hernandez and will assert immunity under the Supremacy Clause. An indictment is an accusation.
