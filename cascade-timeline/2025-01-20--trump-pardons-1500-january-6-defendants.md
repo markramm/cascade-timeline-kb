@@ -20,6 +20,11 @@ capture_lanes:
 - Institutional Capture
 - Executive Power
 sources:
+- title: Memorandum, United States v. Nordean, ECF 1098
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.228299/gov.uscourts.dcd.228299.1098.0.pdf
+  outlet: D.D.C. via RECAP
+  date: '2026-07-10'
+  tier: 1
 - title: Proclamation 10887, 90 FR 8331
   url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-01950.htm
   outlet: Federal Register (govinfo)
@@ -128,6 +133,16 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-24'
+- id: c10
+  type: quote
+  value: granted
+  qualifier: ''
+  span: commuted the sentences of Nordean, Biggs, Rehl, and Pezzola and granted “a full, complete and unconditional pardon” to their co-defendant Enrique Tarrio
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.228299/gov.uscourts.dcd.228299.1098.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 corrections:
 - date: '2026-12-24'
   was: The entry listed firings of prosecutors, a scrubbed database, 300 dismissed cases and later prosecutions of critics as part of this event.
@@ -138,6 +153,8 @@ verification: source-verified
 ---
 
 On January 20, 2025, President Trump signed Proclamation 10887. It commuted to time served the sentences of 14 named people convicted of offenses related to the January 6, 2021 events at the Capitol. It granted "a full, complete and unconditional pardon" to all other people convicted of such offenses, and directed the Attorney General to seek dismissal with prejudice of pending indictments.
+
+A July 2026 court memorandum says the President commuted the sentences of Proud Boys defendants Nordean, Biggs, Rehl and Pezzola and granted their co-defendant Enrique Tarrio a pardon.
 
 NPR reported pardons for some 1,500 defendants. The proclamation says it "ends a grave national injustice."
 

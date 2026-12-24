@@ -1,85 +1,204 @@
 ---
+type: timeline_event
 id: 2025-01-21--executive-order-14173-ending-illegal-discrimination-dei
 date: '2025-01-21'
-type: timeline_event
-title: "Trump Signs EO 14173 'Ending Illegal Discrimination' — Foundational Anti-DEI Order Requiring Federal Contractor Certification"
+title: Trump signs Executive Order 14173, revoking the 1965 contractor equal-opportunity order
 importance: 9
 actors:
 - Donald Trump
-- Office of Federal Contract Compliance Programs
 tags:
 - dei
 - executive-order
 - federal-contractors
 - civil-rights
 - executive-order-11246
-- diversity
-- universities
 - higher-education
-- merit-based
-sources:
-- title: "Ending Illegal Discrimination And Restoring Merit-Based Opportunity"
-  url: https://www.whitehouse.gov/presidential-actions/2025/01/ending-illegal-discrimination-and-restoring-merit-based-opportunity/
-  outlet: White House
-  date: '2025-01-21'
-  tier: 1
-- title: Executive Order 14173
-  url: https://en.wikipedia.org/wiki/Executive_Order_14173
-  outlet: Wikipedia
-  date: '2025-01-21'
-  tier: 3
-- title: "President Trump's Executive Order on 'Ending Illegal Discrimination' — Overview, Open Issues, and Implications for Higher Education"
-  url: https://www.saul.com/insights/alert/president-trumps-executive-order-ending-illegal-discrimination-and-restoring-merit
-  outlet: Saul Ewing LLP
-  date: '2025-01-21'
-  tier: 3
-- title: "Executive Order 14173: How Public Companies' DEI Initiatives May Be Targeted"
-  url: https://www.ebglaw.com/insights/publications/executive-order-14173-how-public-companies-dei-initiatives-may-be-targeted-and-key-actions-to-take-now
-  outlet: Epstein Becker Green
-  date: '2025-01-21'
-  tier: 3
-- title: "Rescission of Executive Order 11246: Legal Implications"
-  url: https://www.congress.gov/crs-product/LSB11268
-  outlet: Congressional Research Service
-  date: '2025-02-01'
-  tier: 1
-- title: "Summary of the Executive Order 14173: Ending Illegal Discrimination"
-  url: https://ofccp.com/regulations/summary-of-the-executive-order-14173-ending-illegal-discrimination
-  outlet: OFCCP
-  date: '2025-01-21'
-  tier: 2
-status: confirmed
 capture_lanes:
 - Civil Rights Suppression
 - Education System Capture
 - Corporate Capture
+sources:
+- title: Executive Order 14173, 90 FR 8633
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-31/html/2025-02097.htm
+  outlet: Federal Register (govinfo)
+  date: '2025-01-31'
+  tier: 1
+- title: National Association of Diversity Officers in Higher Education v. Trump, No. 25-1189
+  url: https://www.jacksonlewis.com/sites/default/files/2026-02/4thCir-Natl-Assoc-Diversity-Officers-Higher-Educ-251189.P.pdf
+  outlet: U.S. Court of Appeals for the Fourth Circuit (copy posted by Jackson Lewis)
+  date: '2026-02-06'
+  tier: 1
+- title: 'Still No Answers: Seventh Circuit Oral Argument Leaves DEI Questions Unresolved'
+  url: https://natlawreview.com/article/still-no-answers-seventh-circuit-oral-argument-leaves-dei-questions-unresolved
+  outlet: The National Law Review (Ogletree Deakins)
+  date: 2026-02
+  tier: 2
+- title: Executive Order 14398, 91 FR 16147
+  url: https://www.govinfo.gov/content/pkg/FR-2026-03-31/html/2026-06286.htm
+  outlet: Federal Register (govinfo)
+  date: '2026-03-31'
+  tier: 1
+- title: Court Declines to Enjoin EO 14398 DEI Contract Clause
+  url: https://www.schwabe.com/publication/court-declines-to-enjoin-eo-14398-dei-contract-clause/
+  outlet: Schwabe
+  date: 2026-10
+  tier: 2
+status: confirmed
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: January 21, 2025
+  qualifier: ''
+  span: Executive Order 14173 of January 21, 2025
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-31/html/2025-02097.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: '14173'
+  qualifier: ''
+  span: Executive Order 14173 of January 21, 2025
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-31/html/2025-02097.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: figure
+  value: '11246'
+  qualifier: ''
+  span: Executive Order 11246 of September 24, 1965 (Equal Employment Opportunity), is hereby revoked.
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-31/html/2025-02097.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: figure
+  value: 90 days
+  qualifier: for
+  span: For 90 days from the date of this order, Federal contractors may continue to comply with the regulatory scheme in effect on January 20, 2025.
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-31/html/2025-02097.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: does not operate any programs promoting DEI that violate any applicable Federal anti-discrimination laws
+  qualifier: ''
+  span: to certify that it does not operate any programs promoting DEI that violate any applicable Federal anti-discrimination laws
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-31/html/2025-02097.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: figure
+  value: nine
+  qualifier: up to
+  span: each agency shall identify up to nine potential civil compliance investigations
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-31/html/2025-02097.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: date
+  value: February 6, 2026
+  qualifier: ''
+  span: 'Argued: September 11, 2025 Decided: February 6, 2026'
+  url: https://www.jacksonlewis.com/sites/default/files/2026-02/4thCir-Natl-Assoc-Diversity-Officers-Higher-Educ-251189.P.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: quote
+  value: We now vacate the district court’s injunction and remand.
+  qualifier: ''
+  span: We now vacate the district court’s injunction and remand.
+  url: https://www.jacksonlewis.com/sites/default/files/2026-02/4thCir-Natl-Assoc-Diversity-Officers-Higher-Educ-251189.P.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: posture
+  value: certification provision
+  qualifier: preliminary
+  span: The U.S. District Court for the Northern District of Illinois issued a preliminary injunction blocking enforcement of the certification provision. The government appealed.
+  url: https://natlawreview.com/article/still-no-answers-seventh-circuit-oral-argument-leaves-dei-questions-unresolved
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: date
+  value: January 30, 2026
+  qualifier: ''
+  span: On January 30, 2026, the U.S. Court of Appeals for the Seventh Circuit heard oral argument
+  url: https://natlawreview.com/article/still-no-answers-seventh-circuit-oral-argument-leaves-dei-questions-unresolved
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: figure
+  value: '14398'
+  qualifier: ''
+  span: Executive Order 14398 of March 26, 2026
+  url: https://www.govinfo.gov/content/pkg/FR-2026-03-31/html/2026-06286.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: date
+  value: October 14, 2026
+  qualifier: ''
+  span: On October 14, 2026, the U.S. District Court for the District of Maryland denied a preliminary injunction against Executive Order 14398
+  url: https://www.schwabe.com/publication/court-declines-to-enjoin-eo-14398-dei-contract-clause/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c13
+  type: posture
+  value: racially discriminatory DEI activities
+  qualifier: ''
+  span: The contractor will not engage in any racially discriminatory DEI activities, as defined in section 2 of the Executive Order of March 26, 2026
+  url: https://www.govinfo.gov/content/pkg/FR-2026-03-31/html/2026-06286.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+corrections:
+- date: '2026-12-24'
+  was: The entry said contractors had until April 21, 2025 to eliminate all DEIA practices or risk losing federal funding.
+  now: The order let contractors keep following the old regulatory scheme for 90 days. It set no deadline to end all DEI practices.
+  why: https://www.govinfo.gov/content/pkg/FR-2025-01-31/html/2025-02097.htm
+  found_by: cascade-research order-text check, 2026-12-24
+- date: '2026-12-24'
+  was: The entry said a judge blocked the certification requirement in February 2025, and did not say what happened after.
+  now: The Fourth Circuit stayed and then vacated the Maryland injunction. A separate Illinois injunction was appealed.
+  why: https://www.jacksonlewis.com/sites/default/files/2026-02/4thCir-Natl-Assoc-Diversity-Officers-Higher-Educ-251189.P.pdf
+  found_by: cascade-research order-text check, 2026-12-24
+- date: '2026-12-24'
+  was: The entry carried claims about university and company responses and the order's effects.
+  now: Those statements had no claims tied to them and were cut; none is called false here.
+  why: https://www.govinfo.gov/content/pkg/FR-2025-01-31/html/2025-02097.htm
+  found_by: cascade-research order-text check, 2026-12-24
+verification: source-verified
 ---
 
-On January 21, 2025 -- Day 2 of the Trump presidency -- the administration signed Executive Order 14173, "Ending Illegal Discrimination and Restoring Merit-Based Opportunity." This foundational order became the legal mechanism driving nearly every downstream anti-DEI action across federal agencies, universities, and the private sector throughout 2025-2026. It reframed diversity, equity, and inclusion programs as themselves constituting illegal discrimination, inverting decades of civil rights law.
+On January 21, 2025, President Trump signed Executive Order 14173. It revoked Executive Order 11246 of 1965 on equal employment opportunity by federal contractors. It let contractors keep following the old regulatory scheme for 90 days.
 
-## Key Provisions
+It required every federal contract or grant award to include a certification that the recipient "does not operate any programs promoting DEI that violate any applicable Federal anti-discrimination laws." It told each agency to identify up to nine potential civil compliance investigations.
 
-**Revocation of EO 11246:** The order revoked Executive Order 11246, originally signed by Lyndon Johnson in 1965 and subsequently amended by seven additional executive orders. EO 11246 had required federal contractors and subcontractors with contracts exceeding $10,000 to refrain from discrimination based on race, color, religion, sex, sexual orientation, gender identity, or national origin. Its revocation eliminated the legal framework for affirmative action in federal contracting that had been in place for 60 years.
+What courts have since done: the Fourth Circuit stayed a Maryland preliminary injunction and on February 6, 2026 wrote, "We now vacate the district court’s injunction and remand." A federal court in Illinois separately blocked enforcement of the certification provision. The government appealed, and the Seventh Circuit heard argument on January 30, 2026.
 
-**Federal Agency Directive:** All executive departments and agencies were directed to terminate any "discriminatory and illegal preferences, mandates, policies, programs, activities, guidance, regulations, enforcement actions, consent orders, and requirements" based on race or sex -- language broad enough to encompass virtually any program designed to address historical discrimination.
-
-**Federal Contractor Certification Requirement:** The order's most consequential provision required all federal contracts to include terms requiring contractors to certify that they "do not operate any programs promoting DEI that violate any applicable Federal anti-discrimination laws." This certification requirement extended the order's reach far beyond the federal workforce to every company, university, and organization with federal contracts or grants.
-
-**90-Day Compliance Window:** Federal contractors were given until April 21, 2025, to eliminate all DEIA practices or risk losing federal funding. This deadline created a wave of preemptive compliance across industries.
-
-## Downstream Effects
-
-EO 14173 functioned as the headwater event for a cascade of institutional changes:
-
-- **Universities:** Institutions dependent on federal research grants and student financial aid faced existential pressure to dismantle DEI offices, diversity hiring programs, and equity initiatives. The certification requirement made participation in federal funding contingent on abandoning diversity commitments.
-- **Federal Contractors:** Major defense contractors, technology companies, healthcare organizations, and consulting firms preemptively dismantled DEI programs rather than risk losing federal contracts worth billions.
-- **Federal Agencies:** The order provided legal cover for purging DEI offices across the federal government, including at EPA, DoD, HHS, and the Department of Education.
-- **Private Sector Chilling Effect:** Even companies without direct federal contracts scaled back diversity initiatives out of concern about enforcement actions under the order's broad language.
-
-## Legal Challenges
-
-Multiple lawsuits challenged the order's constitutionality, arguing it violated First Amendment protections and exceeded executive authority. A federal judge temporarily blocked the contractor certification requirement in February 2025, but enforcement continued through other provisions.
-
-## Capture Significance
-
-EO 14173 represents the administrative machinery through which ideological goals became institutional reality. By making federal funding contingent on the elimination of diversity programs, the order weaponized the government's purchasing power to reshape private institutions. The certification requirement -- forcing organizations to affirmatively declare they do not operate DEI programs -- functioned as a loyalty oath, requiring not just compliance but public ideological alignment. This mechanism was particularly effective against universities, which depend on federal research grants and student aid, creating leverage to reshape higher education without passing a single law.
+What happened next: Executive Order 14398, signed March 26, 2026, added a contract clause against what it calls racially discriminatory DEI activities. A Maryland court declined on October 14, 2026 to block it.
