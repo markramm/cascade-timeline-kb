@@ -2,115 +2,300 @@
 type: timeline_event
 id: 2025-03-15--hsi-agent-fatally-shoots-ruben-ray-martinez-south-padre-island
 date: '2025-03-15'
-title: "HSI Supervisory Agent Fatally Shoots US Citizen Ruben Ray Martinez at South Padre Island Traffic Scene; ICE Involvement Concealed for 11 Months"
+title: HSI Agent Fatally Shoots US Citizen Ruben Ray Martinez at South Padre Island Crash Scene; ICE Role Became Public 11 Months Later
 importance: 9
 status: confirmed
 tags:
-  - ice-lethal-force
-  - homeland-security-investigations
-  - deaths-in-custody
-  - disclosure-suppression
-  - cover-up-architecture
-  - texas
-  - bodycam-contradiction
-  - accountability
-  - civil-rights
+- ice-lethal-force
+- homeland-security-investigations
+- disclosure-suppression
+- texas
+- bodycam-contradiction
+- accountability
+- civil-rights
 actors:
-  - Ruben Ray Martinez
-  - Jack Stevens
-  - Homeland Security Investigations
-  - Immigration and Customs Enforcement
-  - Department of Homeland Security
-  - Rachel Reyes Lopez
-  - Ray Lopez
-  - Cole Hefner
-  - American Oversight
+- Ruben Ray Martinez
+- Jack Stevens
+- Homeland Security Investigations
+- Immigration and Customs Enforcement
+- Department of Homeland Security
+- American Oversight
 sources:
-  - title: "Records show ICE agent fatally shot U.S. citizen nearly a year ago in Texas, as lawmaker seeks public hearing"
-    url: https://www.cbsnews.com/news/ice-agent-fatally-shot-u-s-citizen-nearly-one-year-ago-texas-ruben-ray-martinez/
-    publisher: CBS News
-    date: '2026-02-20'
-    tier: 1
-  - title: "Records: Texan killed by ICE months before Minneapolis woman"
-    url: https://www.texastribune.org/2026/02/20/texas-ice-fatal-shooting-south-padre-island/
-    publisher: Texas Tribune
-    date: '2026-02-20'
-    tier: 1
-  - title: "Bodycam video contradicts ICE claims in fatal shooting of U.S. citizen Ruben Ray Martinez in Texas"
-    url: https://www.cbsnews.com/news/bodycam-video-ice-fatal-shooting-ruben-ray-martinez-texas/
-    publisher: CBS News
-    date: '2026-03-07'
-    tier: 1
-  - title: "Footage shows the run-up to immigration officer's fatal shooting of Texas man"
-    url: https://www.tpr.org/news/2026-03-07/footage-shows-the-run-up-to-immigration-officers-fatal-shooting-of-texas-man
-    publisher: Texas Public Radio
-    date: '2026-03-07'
-    tier: 1
-  - title: "Bodycam video raises questions in fatal shooting of US citizen by DHS agent"
-    url: https://www.scrippsnews.com/us-news/new-video-questions-dhs-account-of-fatal-shooting-by-immigration-agent
-    publisher: Scripps News
-    date: '2026-03-07'
-    tier: 2
-  - title: "House Oversight Democrats Demand Investigation into Death of Ruben Ray Martinez"
-    url: https://casar.house.gov/media/press-releases/house-oversight-democrats-demand-investigation-death-ruben-ray-martinez
-    publisher: US House of Representatives (Rep. Greg Casar)
-    date: '2026-03-24'
-    tier: 1
-  - title: "Footage, new records show what led to ICE shooting of San Antonio man on South Padre Island last year"
-    url: https://www.ksat.com/news/ksat-investigates/2026/03/07/footage-new-records-show-what-led-to-ice-shooting-a-san-antonio-man-in-south-padre-island-last-year/
-    publisher: KSAT (ABC San Antonio)
-    date: '2026-03-07'
-    tier: 2
+- title: Videos show US citizen's shooting death in Texas last year by federal immigration agent
+  url: https://wtop.com/national/2026/03/videos-show-us-citizens-shooting-death-in-texas-last-year-by-federal-immigration-agent/
+  publisher: Associated Press (WTOP)
+  date: '2026-03-07'
+  tier: 1
+- title: Footage, new records show what led to ICE shooting of San Antonio man on South Padre Island last year
+  url: https://www.ksat.com/news/ksat-investigates/2026/03/07/footage-new-records-show-what-led-to-ice-shooting-a-san-antonio-man-in-south-padre-island-last-year/
+  publisher: KSAT
+  date: '2026-03-06'
+  tier: 2
+- title: Records show ICE agent fatally shot U.S. citizen nearly a year ago in Texas
+  url: https://www.cbsnews.com/news/ice-agent-fatally-shot-u-s-citizen-nearly-one-year-ago-texas-ruben-ray-martinez/
+  publisher: CBS News
+  date: '2026-02-21'
+  tier: 1
+- title: Bodycam video contradicts ICE claims in fatal shooting of U.S. citizen Ruben Ray Martinez in Texas
+  url: https://www.cbsnews.com/news/bodycam-video-ice-fatal-shooting-ruben-ray-martinez-texas/
+  publisher: CBS News
+  date: '2026-03-07'
+  tier: 1
+- title: '34 seconds: How a South Padre traffic stop escalated into the first fatal ICE shooting in Trump''s second term'
+  url: https://www.texastribune.org/2026/12/03/texas-ice-shooting-vehicle-deaths-south-padre/
+  publisher: Texas Tribune
+  date: '2026-12-03'
+  tier: 1
+- title: Texas grand jury won't indict in 2025 fatal shooting of U.S. citizen by ICE agent
+  url: https://www.texastribune.org/2026/02/25/texas-ice-shooting-death-grand-jury-no-bill/
+  publisher: Texas Tribune
+  date: '2026-02-25'
+  tier: 1
+- title: House Oversight Democrats Demand Investigation into Death of Ruben Ray Martinez
+  url: https://casar.house.gov/media/press-releases/house-oversight-democrats-demand-investigation-death-ruben-ray-martinez
+  publisher: Office of Rep. Greg Casar
+  date: '2026-03-24'
+  tier: 1
 capture_lanes:
-  - Civil Rights Suppression
+- Civil Rights Suppression
 coverage: []
 approved_names:
-  - Anastasio Hernández Rojas
-  - Hernández Rojas
+- Anastasio Hernández Rojas
+- Hernández Rojas
+verification: source-verified
+claims:
+- id: c1
+  type: quote
+  value: Supervisory Special Agent Jack Stevens, who fired the fatal shots
+  span: Homeland Security Investigations Supervisory Special Agent Jack Stevens, who fired the fatal shots, according to records released by the Texas Department of Public Safety.
+  url: https://wtop.com/national/2026/03/videos-show-us-citizens-shooting-death-in-texas-last-year-by-federal-immigration-agent/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: three shots
+  span: Stevens pulls his weapon and rapidly fires three shots through the window before quickly backing away.
+  url: https://wtop.com/national/2026/03/videos-show-us-citizens-shooting-death-in-texas-last-year-by-federal-immigration-agent/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: figure
+  value: two-car collision
+  span: shortly after midnight, they came upon the scene where South Padre police officers were directing traffic around a two-car collision at a busy intersection. Also at the scene were three HSI agents
+  url: https://wtop.com/national/2026/03/videos-show-us-citizens-shooting-death-in-texas-last-year-by-federal-immigration-agent/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: figure
+  value: Brownsville
+  span: Ruben Ray Martinez, 23, died at a Brownsville hospital in March 2025
+  url: https://www.ksat.com/news/ksat-investigates/2026/03/07/footage-new-records-show-what-led-to-ice-shooting-a-san-antonio-man-in-south-padre-island-last-year/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: intentionally ran over
+  span: alleging that the driver "intentionally ran over a Homeland Security Investigation special agent resulting in him being on the hood of the vehicle.
+  url: https://www.cbsnews.com/news/ice-agent-fatally-shot-u-s-citizen-nearly-one-year-ago-texas-ruben-ray-martinez/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: accelerated forward
+  span: The driver then "accelerated forward" and struck one of the ICE agents, according to the report
+  url: https://www.cbsnews.com/news/ice-agent-fatally-shot-u-s-citizen-nearly-one-year-ago-texas-ruben-ray-martinez/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: quote
+  value: knee injury
+  span: The agent who was struck by the vehicle was taken to an area hospital with a knee injury, where they were treated and released, ICE said in its report.
+  url: https://www.cbsnews.com/news/ice-agent-fatally-shot-u-s-citizen-nearly-one-year-ago-texas-ruben-ray-martinez/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: quote
+  value: potential terrorist attack
+  span: Stevens said he fired to protect his fellow agents, police officers and the public from what he feared was a potential terrorist attack intended to cause mass casualties.
+  url: https://wtop.com/national/2026/03/videos-show-us-citizens-shooting-death-in-texas-last-year-by-federal-immigration-agent/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: quote
+  value: do not clearly show the vehicle striking an agent
+  span: The newly released body camera videos, taken from behind Martinez's car, do not clearly show the vehicle striking an agent.
+  url: https://wtop.com/national/2026/03/videos-show-us-citizens-shooting-death-in-texas-last-year-by-federal-immigration-agent/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: quote
+  value: stationary or going at a very low rate of speed
+  span: shows that Martinez's vehicle, a blue Ford Fusion, was stationary or going at a very low rate of speed when he was fatally shot. When gunshots are heard in the video, the brake lights of Martinez' vehicle appear to be on.
+  url: https://www.cbsnews.com/news/bodycam-video-ice-fatal-shooting-ruben-ray-martinez-texas/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: figure
+  value: 34 seconds
+  span: Martinez was shot 34 seconds after the first officer told him to stop, according to the footage.
+  url: https://www.texastribune.org/2026/12/03/texas-ice-shooting-vehicle-deaths-south-padre/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: figure
+  value: 0.12%
+  span: The autopsy report also showed that Martinez's blood alcohol level was 0.12%, well above the legal limit to drive in Texas of 0.08%.
+  url: https://wtop.com/national/2026/03/videos-show-us-citizens-shooting-death-in-texas-last-year-by-federal-immigration-agent/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c13
+  type: figure
+  value: all three shots
+  span: An autopsy report shows all three shots fired by Stevens hit Martinez
+  url: https://wtop.com/national/2026/03/videos-show-us-citizens-shooting-death-in-texas-last-year-by-federal-immigration-agent/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c14
+  type: quote
+  value: got on the hood a little bit
+  span: An officer "got on the hood a little bit" after his feet may have gotten caught, though he said he didn't think Martinez hit the officer.
+  url: https://www.cbsnews.com/news/bodycam-video-ice-fatal-shooting-ruben-ray-martinez-texas/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c15
+  type: quote
+  value: as if something had recently contacted the hood
+  span: the Rangers included photographs showing a marking on Martinez's vehicle where dust resettled "as if something had recently contacted the hood,"
+  url: https://www.texastribune.org/2026/12/03/texas-ice-shooting-vehicle-deaths-south-padre/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c16
+  type: quote
+  value: appears to move as if he were on the vehicles hood
+  span: The agent then 'appears to move as if he were on the vehicles hood.'
+  url: https://www.cbsnews.com/news/bodycam-video-ice-fatal-shooting-ruben-ray-martinez-texas/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c17
+  type: figure
+  value: 11 months
+  span: it was not until February of this year, nearly 11 months later, that ICE confirmed one of its agents had fatally shot Martinez.
+  url: https://www.cbsnews.com/news/bodycam-video-ice-fatal-shooting-ruben-ray-martinez-texas/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c18
+  type: quote
+  value: American Oversight
+  span: records released by American Oversight, a nonprofit government watchdog, show.
+  url: https://www.texastribune.org/2026/02/25/texas-ice-shooting-death-grand-jury-no-bill/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c19
+  type: quote
+  value: no bill
+  span: said his office presented the case on Wednesday and the jury issued a no bill.
+  url: https://www.texastribune.org/2026/02/25/texas-ice-shooting-death-grand-jury-no-bill/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c20
+  type: quote
+  value: independent investigation
+  span: demanded an independent investigation into the death of Ruben Ray Martinez
+  url: https://casar.house.gov/media/press-releases/house-oversight-democrats-demand-investigation-death-ruben-ray-martinez
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c21
+  type: date
+  value: March 15, 2025
+  span: in South Padre Island, Texas, on March 15, 2025.
+  url: https://www.cbsnews.com/news/ice-agent-fatally-shot-u-s-citizen-nearly-one-year-ago-texas-ruben-ray-martinez/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c22
+  type: figure
+  value: 23-year-old
+  span: fatally shot 23-year-old Ruben Ray Martinez of San Antonio
+  url: https://www.texastribune.org/2026/02/25/texas-ice-shooting-death-grand-jury-no-bill/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c23
+  type: quote
+  value: wrongful death lawsuit
+  span: Her attorneys said they plan to file a wrongful death lawsuit against the government early next year.
+  url: https://www.texastribune.org/2026/12/03/texas-ice-shooting-vehicle-deaths-south-padre/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+event_date_claim: c21
+corrections:
+- date: '2026-12-24'
+  was: ICE said an investigation was underway and "We have no further information to provide."
+  now: Removed.
+  why: The statement was made by a Texas Department of Public Safety spokesperson, not ICE (CBS News, Feb. 21, 2026).
+  applied_to_substack: false
+- date: '2026-12-24'
+  was: Title said ICE involvement was "concealed"; an analysis section called this the earliest confirmed killing in a wider pattern and drew comparisons with other cases.
+  now: Title states when the ICE role became public. The analysis section is removed; the entry is rebuilt with bound claims.
+  why: Intent to conceal is an allegation (made by House Democrats), and the comparisons had no sources on this entry.
+  applied_to_substack: false
+- date: '2026-11-29'
+  was: DHS was paraphrased as saying Martinez "intentionally rammed" an agent.
+  now: DHS's words were "intentionally ran over"; ICE's internal report says "accelerated forward".
+  why: CBS News quotation of the DHS statement.
+  applied_to_substack: false
 ---
 
-## Opening
+Homeland Security Investigations Supervisory Special Agent Jack Stevens fatally shot Ruben Ray Martinez on South Padre Island, Texas, in the early hours of March 15, 2025. Stevens fired three shots through the window of Martinez's car. Martinez, a 23-year-old U.S. citizen from San Antonio, died at a Brownsville hospital. South Padre police were directing traffic around a two-car collision, and HSI agents were also at the scene.
 
-Shortly after midnight on March 15, 2025, Homeland Security Investigations Supervisory Special Agent Jack Stevens fired three shots through the driver's-side window of a blue Ford sedan on South Padre Island, Texas. All three struck the driver, Ruben Ray Martinez, a 23-year-old US citizen from San Antonio. He died at a Brownsville hospital. The entire encounter lasted roughly fifteen seconds.
+**The agency account.** DHS said Martinez "intentionally ran over" an HSI agent, and that another agent then fired. ICE's internal report says he "accelerated forward" and struck an agent. The report says that agent was treated for a knee injury and released. Stevens wrote that he fired to protect others from what he feared was a potential terrorist attack.
 
-Federal immigration agents' involvement in the killing was not publicly disclosed for **more than eleven months** — and when it was, the disclosure came from documents released to a nonprofit watchdog under public-records law, not from any government announcement.
+**The video.** According to the Associated Press, the body camera videos released in March 2026 were taken from behind the car and do not clearly show it striking an agent. CBS News reported that the car was stationary or going at a very low rate of speed when Martinez was shot, with its brake lights appearing to be on. The Texas Tribune timed the shooting at 34 seconds after the first officer told him to stop.
 
-## What Happened / Key Facts
+**The state records.** The autopsy report shows all three shots hit Martinez. It put his blood alcohol level at 0.12%, above the Texas driving limit. His passenger told the Texas Rangers that an officer "got on the hood a little bit" after his feet may have caught, and that he did not think Martinez hit the officer. The Rangers' file includes photographs of a mark on the car where dust resettled "as if something had recently contacted the hood." ICE's acting director quoted the Rangers' report as saying the agent in front of the car "appears to move as if he were on the vehicles hood."
 
-**The scene was not an immigration operation.** South Padre Island police were directing traffic around a two-car collision at a busy intersection. Three HSI agents from a maritime border-security task force — redirected to immigration enforcement duty — were present and assisting with traffic control. Martinez, driving home, encountered the roadblock.
-
-**What the body-camera footage shows.** Video released in March 2026 shows Martinez's car approaching the intersection slowly, appearing to continue straight where vehicles were being directed to turn left. The car slows to a crawl — nearly a full stop — for pedestrians in the crosswalk. Martinez is seen driving slowly past officers, at times interacting with them, brake lights illuminated. Then gunshots.
-
-**The claim the footage does not support.** DHS said in a statement that an ICE agent fired "defensive shots" after Martinez "intentionally ran over" another agent; ICE's internal report says he "accelerated forward" and struck an agent (CBS News). The body-camera videos, recorded from behind Martinez's car, do not clearly show the vehicle striking anyone. Reporting across CBS News, Scripps News, Texas Public Radio, and Straight Arrow News converged on the same conclusion: the footage does not corroborate the government's account.
-
-**The eleven-month concealment.** Local Texas outlets reported the shooting when it happened in March 2025 — as a shooting. The involvement of federal immigration agents was first revealed in February 2026 by Newsweek, which connected the death to an internal ICE report obtained by **American Oversight**, a nonprofit ethics watchdog, through public-records litigation. The internal ICE report redacts Martinez's name. Texas state Rep. Ray Lopez said the family learned of the federal agent's role **through news reports** (CBS News). A Cameron County grand jury later declined to indict the agent ([[2026-02-25--cameron-county-grand-jury-no-bill-ruben-ray-martinez-ice-shooting]]); the Texas Rangers report cites a whiskey bottle, and the passenger said they had been drinking (CBS). Those facts travel with the bodycam finding.
-
-**The mother's account.** Rachel Reyes, Martinez's mother, told CBS News: "Since Ruben's death a year ago, all we have wanted is justice for him." She described a son who "wasn't a violent person at all" and for whom the trip to South Padre Island "was his first time getting to go out of town."
-
-**Legislative response.** Texas state Rep. Ray Lopez (D), vice chair of the Texas House Committee on Homeland Security and Public Safety, formally exercised authority under Rule 4, Section 6A of the Texas House Rules to compel Republican Committee Chairman Cole Hefner to schedule a hearing on the death, demanding a response by February 23, 2026. On March 24, 2026, House Oversight Democrats demanded a federal investigation. ICE said an investigation was underway and "We have no further information to provide."
-
-## Why It Matters
-
-This is the earliest confirmed killing of a US citizen by a federal immigration agent in the current enforcement expansion, and it establishes that the pattern visible in Minneapolis in January 2026 did not begin there. Renee Good was killed on 2026-01-07 and Alex Pretti on 2026-01-24 — nearly ten months after Martinez. Treating Minneapolis as the origin frames federal lethal force as an aberration; Martinez establishes it as a continuation.
-
-The case is also the cleanest available demonstration of the **disclosure layer** of the evidence-control pattern documented across these killings. Each has its own mechanism for controlling the record afterward:
-
-- **Martinez (South Padre Island, 2025-03-15)** — federal involvement concealed for 11+ months; surfaced only via [[american-oversight]] public-records work
-- **[[2025-10-04--border-patrol-shoots-marimar-martinez-chicago]]** — the shooter's vehicle released from FBI custody, driven ~1,100 miles to Maine, and buffed with brake cleaner before a judge ordered it returned by flatbed
-- **[[2026-01-08--fbi-blocks-state-investigation-renee-good-shooting]]** — FBI revoked Minnesota BCA access to evidence, blocking the state investigation
-- **Camp East Montana, El Paso (2026-01)** — after the county medical examiner ruled [[geraldo-lunas-campos]]'s death a homicide, the next body went to William Beaumont Army Medical Center, which does not release autopsy reports publicly
-
-Four killings, four different layers of the record controlled: disclosure, physical evidence, investigative jurisdiction, forensic determination. The mechanism is not one cover-up repeated but a repertoire.
-
-Martinez also sits against [[2010-05-28--anastasio-hernandez-rojas-beaten-tasered-death-border-patrol]], where the same architecture operated fifteen years earlier and drew an IACHR finding of US responsibility in 2025. The pattern predates this administration.
-
-Finally, the scene matters. HSI agents assigned to maritime border security had been redirected to immigration enforcement and were standing at a traffic accident. A US citizen driving through a police-directed intersection was shot three times in fifteen seconds. Whatever else this was, it was not an immigration enforcement encounter.
-
-## Open Questions
-
-- Status of the ICE internal investigation and whether Stevens faced discipline or charges
-- Whether the Texas House Homeland Security Committee hearing was ever scheduled
-- Whether DOJ opened any civil-rights review
-- The full American Oversight document set and what else it contains
-
-**Correction (2026-11-29):** an earlier version paraphrased DHS as saying Martinez "intentionally rammed" an agent. DHS's words, per CBS News, were "intentionally ran over"; ICE's internal report says "accelerated forward".
+**Disclosure and aftermath.** ICE's role became public in February 2026, nearly 11 months later, through records released to the watchdog American Oversight. A Cameron County grand jury returned a no bill in February 2026 ([[2026-02-25--cameron-county-grand-jury-no-bill-ruben-ray-martinez-ice-shooting]]). In March 2026, House Oversight Democrats demanded an independent investigation. In December, the Tribune reported that the family's attorneys plan to file a wrongful death lawsuit early in 2027.

@@ -11,6 +11,21 @@ corrections:
   now: Indictment filed 2026-09-02, unsealed 2026-09-04 (D. Minn., No. 0:26-cr-00152-DWF-ECW, Dkt 1, Dkt 7). The 2026-09-04 McAllen appearance was an out-of-district appearance; the docket entry for the arraignment reads 'Not Guilty Plea Entered' on 2026-09-18 (Dkt 18, hearing date), in Minnesota. The indictment (read in full) identifies the people involved by initials only.
   why: Plea date and court taken from press reports of the 09-04 appearance; docket shows otherwise. Verified against the indictment and docket on the CourtListener storage host (RECAP dockets 74751204, 74752892). Entry title and date field left at 2026-09-04 (the unsealing) so the id and links hold.
   applied_to_substack: false
+- date: '2026-12-24'
+  was: Texas Governor Abbott refused Minnesota's extradition request on August 27, and the state that wants to try the shooting cannot reach him.
+  now: Removed. Castro appeared in Minnesota state court Sept. 17 and signed a waiver of extradition.
+  why: A federal judge wrote the Governor had "neither agreed nor refused" (CBS News Minnesota, Aug. 27); Minnesota AG release, Sept. 17.
+  applied_to_substack: false
+- date: '2026-12-24'
+  was: This is the first criminal accountability to reach an individual officer from that operation.
+  now: Removed.
+  why: Hennepin County had already charged another federal officer from the operation in April 2026 (see the Morgan entry). CBS News Minnesota calls the Castro case the first Justice Department prosecution for actions during the operation.
+  applied_to_substack: false
+- date: '2026-12-24'
+  was: Sosa-Celis's age was given as 24, with some early reporting saying 26 (unresolved).
+  now: Removed.
+  why: CBS News Minnesota gives 26 as the age of the driver, a different man.
+  applied_to_substack: false
 location: McAllen, Texas / Minneapolis, Minnesota
 lane: immigration-detention
 tags:
@@ -32,21 +47,31 @@ sources:
   publisher: CBS News Minnesota
   date: '2026-09-04'
   tier: 1
-- title: Feds charge ICE officer with lying to investigators in the shooting of a Venezuelan immigrant
-  url: https://www.nbcnews.com/news/us-news/federal-prosecutors-charge-ice-officer-lying-investigators-shooting-ve-rcna595975
-  publisher: NBC News
-  date: '2026-09-03'
-  tier: 1
-- title: ICE officer pleads not guilty to lying about shooting and is ordered released from custody
-  url: https://www.pbs.org/newshour/nation/ice-officer-pleads-not-guilty-to-lying-about-shooting-and-is-ordered-released-from-custody
-  publisher: PBS NewsHour (Associated Press)
+- title: ICE agent indictment includes new details of shooting that wounded Venezuelan man
+  url: https://mprnews.org/story/2026/09/04/ice-agent-indictment-includes-new-details-of-shooting-that-wounded-venezuelan-man
+  publisher: MPR News
   date: '2026-09-04'
   tier: 1
-- title: ICE agent pleads not guilty to lying about Minneapolis shooting, indictment unsealed
-  url: https://kstp.com/kstp-news/top-news/ice-agent-pleads-not-guilty-to-lying-about-minneapolis-shooting/
-  publisher: KSTP
-  date: '2026-09-04'
-  tier: 2
+- title: Christian Castro makes first appearance in Minnesota state court
+  url: https://ag.state.mn.us/Office/Communications/2026/09/17_Castro.asp
+  publisher: Minnesota Attorney General
+  date: '2026-09-17'
+  tier: 1
+- title: State of Minnesota v. Castro, No. 0:26-cr-00189, Doc. 16, Pre-Hearing Briefing Scheduling Order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.236945/gov.uscourts.mnd.236945.16.0.pdf
+  publisher: U.S. District Court, District of Minnesota
+  date: '2026-12-15'
+  tier: 1
+- title: United States v. Castro, No. 0:26-cr-00152 (D. Minn.), docket entry 18
+  url: https://www.courtlistener.com/docket/74752892/
+  publisher: CourtListener docket
+  date: '2026-09-18'
+  tier: 1
+- title: State of Minnesota v. Castro, No. 0:26-cr-00189, Doc. 13, Order Setting Evidentiary Hearing
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.236945/gov.uscourts.mnd.236945.13.0.pdf
+  publisher: U.S. District Court, District of Minnesota
+  date: '2026-11-20'
+  tier: 1
 related_events:
 - 2026-08-27--ice-agent-castro-released-texas-90-day-limit-no-governor-decision-minnesota-extradition
 - 2026-01-07--ice-agent-kills-legal-observer-minneapolis-operation-metro-surge
@@ -58,20 +83,168 @@ approved_names:
 - Julio Cesar Sosa-Celis
 - Christian Castro
 name_approval: 'Mark 2026-10-27: name the shooting victim'
+verification: source-verified
+claims:
+- id: c1
+  type: figure
+  value: six counts
+  span: Castro was indicted on six counts of knowingly and willfully making materially false statements to the FBI.
+  url: https://www.cbsnews.com/minnesota/news/ice-agent-christian-castro-minneapolis-shooting-unsealed-indictment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: 11 seconds
+  span: for just 11 seconds, and Castro is seen shooting at the door from a standing position.
+  url: https://mprnews.org/story/2026/09/04/ice-agent-indictment-includes-new-details-of-shooting-that-wounded-venezuelan-man
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: fired a single shot through the door
+  span: As the two men ran back inside and began closing the front door, Castro stood up and fired a single shot through the door, striking Sosa-Celis in the leg
+  url: https://www.cbsnews.com/minnesota/news/ice-agent-christian-castro-minneapolis-shooting-unsealed-indictment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: figure
+  value: three minutes
+  span: He also allegedly stretched the roughly 11-second struggle into an account lasting about three minutes.
+  url: https://www.cbsnews.com/minnesota/news/ice-agent-christian-castro-minneapolis-shooting-unsealed-indictment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: claiming he was on his back
+  span: including his own position when he fired, claiming he was on his back, and a claim that he was attacked by multiple assailants wielding a broom and a snow shovel.
+  url: https://www.cbsnews.com/minnesota/news/ice-agent-christian-castro-minneapolis-shooting-unsealed-indictment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: no persons wielded the broom and snow shovel as he described
+  span: no persons wielded the broom and snow shovel as he described.
+  url: https://www.cbsnews.com/minnesota/news/ice-agent-christian-castro-minneapolis-shooting-unsealed-indictment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: figure
+  value: $75,000
+  span: The judge ordered him released on a $75,000 unsecured bond with a GPS ankle monitor.
+  url: https://www.cbsnews.com/minnesota/news/ice-agent-christian-castro-minneapolis-shooting-unsealed-indictment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: quote
+  value: suspended without pay
+  span: Castro has been suspended without pay by the U.S. Department of Homeland Security since February
+  url: https://www.cbsnews.com/minnesota/news/ice-agent-christian-castro-minneapolis-shooting-unsealed-indictment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: quote
+  value: have his day in court
+  span: urged the public not to rush to judgment without learning all the facts and to let his client "have his day in court."
+  url: https://www.cbsnews.com/minnesota/news/ice-agent-christian-castro-minneapolis-shooting-unsealed-indictment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: figure
+  value: four counts
+  span: charged Castro, an Immigration and Customs Enforcement agent, with four counts of felony 2nd-degree assault with a dangerous weapon and one misdemeanor count of falsely reporting a crime
+  url: https://ag.state.mn.us/Office/Communications/2026/09/17_Castro.asp
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: figure
+  value: $200K
+  span: Bail set for Castro at $200K
+  url: https://ag.state.mn.us/Office/Communications/2026/09/17_Castro.asp
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: quote
+  value: waiver of extradition
+  span: Now that Castro has returned to Minnesota and has signed a waiver of extradition
+  url: https://ag.state.mn.us/Office/Communications/2026/09/17_Castro.asp
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c13
+  type: date
+  value: January 25, 2027
+  span: will be held before the undersigned on January 25, 2027 at 9:00 a.m.,
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.236945/gov.uscourts.mnd.236945.16.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c14
+  type: quote
+  value: tried to stop a vehicle
+  span: tried to stop a vehicle driven by a then-26-year-old Venezuelan citizen, then pursued him on foot and tackled him in the front yard of a north Minneapolis duplex.
+  url: https://www.cbsnews.com/minnesota/news/ice-agent-christian-castro-minneapolis-shooting-unsealed-indictment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c15
+  type: quote
+  value: Not Guilty Plea Entered
+  span: held on 9/18/2026. Reading of Indictment Waived. Not Guilty Plea Entered.
+  url: https://www.courtlistener.com/docket/74752892/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c16
+  type: quote
+  value: removed the case to this Court
+  span: Castro removed the case to this Court.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mnd.236945/gov.uscourts.mnd.236945.13.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c17
+  type: date
+  value: September 4
+  span: on September 4, the U.S. Attorney’s Office for the District of Minnesota charged Castro with six counts of making materially false statements to the FBI
+  url: https://ag.state.mn.us/Office/Communications/2026/09/17_Castro.asp
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+event_date_claim: c17
 ---
 
-ICE officer **Christian Castro** was charged in an indictment filed September 2, 2026 and unsealed September 4, 2026, appeared in federal court in **McAllen, Texas** that day, and had a **not guilty plea entered at his September 18, 2026 arraignment in the District of Minnesota** (*United States v. Castro*, No. 0:26-cr-00152, Judge Donovan W. Frank, Dkt 18) to **six counts of knowingly and willfully making materially false statements to the FBI** about a shooting during Operation Metro Surge. He was released on a **$75,000 unsecured bond with a GPS ankle monitor**.
+A federal indictment unsealed in September 2026 charges ICE officer **Christian Castro** with six counts of making materially false statements to the FBI about a January 2026 shooting in Minneapolis. A not guilty plea was entered at his arraignment in the District of Minnesota. The charges are allegations.
 
-The unsealed indictment supplies what the record previously lacked. On **January 14, 2026**, Castro and a partner tried to stop a vehicle driven by a Venezuelan citizen in north Minneapolis, pursued the driver on foot, and tackled him in the front yard of a duplex. **Julio Cesar Sosa-Celis**, 24, who lived there, came out to help during a struggle that lasted roughly **11 seconds**. As the two men ran back inside and began **closing the front door**, Castro stood up and **fired a single shot through the door**, striking Sosa-Celis in the leg.
+**What the indictment alleges.** Castro and his partner tried to stop a vehicle, pursued the driver and tackled him outside a duplex. Julio Cesar Sosa-Celis, who lived there, came out to help. As the men ran inside and began closing the door, Castro stood up and fired a single shot through it, striking Sosa-Celis in the leg. Castro told the FBI that he was on his back when he fired and was attacked with a broom and a snow shovel. The indictment alleges he stretched the roughly 11-second struggle into an account lasting about three minutes. The indictment says no persons wielded the broom and snow shovel as he described.
 
-**What the charges are actually about is the account, not the shot.** Castro is not charged federally with the shooting. He is charged with what he told investigators about it: that he was **on his back** when he fired; that he was attacked by multiple assailants wielding a **broom and snow shovel**; and that the encounter lasted about **three minutes** rather than eleven seconds. The indictment states flatly that **no person struck him with a broom as he described, and no persons wielded the broom and snow shovel as he described.**
+**Custody and defense.** After an appearance in McAllen, Texas, a judge ordered him released on a $75,000 unsecured bond with a GPS ankle monitor. His attorney asked the public to let him "have his day in court." CBS News Minnesota reported that DHS had suspended him without pay since February.
 
-Each of those three claims does the same work: it converts a shot fired at a door that was closing into a shot fired by a man pinned and under attack. The eleven-seconds-to-three-minutes stretch is the one that shows the mechanism most plainly — duration is what makes a struggle a siege, and it is the detail a reviewer cannot check without the video.
-
-**Why the charge is the false statement rather than the shooting.** This is the structural point and it cuts both ways. Prosecuting the account is prosecuting the thing the paper record can prove — it requires no jury finding about whether force was reasonable, only that the officer's description was false. It also means the shooting itself remains federally unadjudicated. **Minnesota charged Castro separately with assault and false reporting of a crime**, which is where the use-of-force question actually sits; this corpus records Texas Governor Abbott **refusing Minnesota's extradition request** on August 27. The state that wants to try the shooting cannot reach him; the federal government charged what it could.
-
-Castro has been **suspended without pay by DHS since February**.
-
-Read against the rest of Operation Metro Surge in this timeline — a legal observer killed by an ICE agent on January 7, 1,300 collateral arrests, 578 of 4,000 claimed arrests documented — this is the first criminal accountability to reach an individual officer from that operation. It arrived eight months later, in another state, and charges the report rather than the act.
-
-**Sourcing note.** The plea, the six counts and their statutory description, the McAllen venue, the $75,000 unsecured bond and ankle monitor, the January 14 shooting, the 11-second struggle, the shot through the closing door, Sosa-Celis's age and leg wound, the three enumerated false statements, the separate Minnesota charges, and the February suspension are carried by CBS News Minnesota from the unsealed indictment and corroborated by NBC News and the AP via PBS. The indictment itself was read in the 2026-10-27 correction pass (see corrections); the plea date above is from the docket entry, not press. The ledger's framing that Castro is the "**first ICE agent criminally charged**" in a surge-era shooting is **not carried** — the ledger's own fact-check flagged it as unverified against primary text, and a superlative of that kind needs a survey, not a wire adjective. Sosa-Celis's age is given as 24 at the time of the incident; some early reporting described him as 26, and that discrepancy is unresolved. **Named harm-subject:** Julio Cesar Sosa-Celis is recorded in the victim-story deployment index as **documented-act** — the indictment establishes what happened to him, and his attorney has spoken on his behalf, but no first-person account by him or his family appears in these sources.
+**The state case.** Minnesota separately charges Castro with four counts of second-degree assault and one count of falsely reporting a crime. In September he appeared in state court, where bail was set at $200K, and the Minnesota Attorney General said he had signed a waiver of extradition. Castro has removed the state case to federal court. An evidentiary hearing on whether it stays there is set for January 25, 2027, in St. Paul.
