@@ -16,27 +16,23 @@ tags:
 - evangelical-leverage
 - culture-war
 sources:
-- title: "The G.O.P. Mantra: Keep Dobson Happy"
+- title: 'The G.O.P. Mantra: Keep Dobson Happy'
   url: https://www.cnn.com/ALLPOLITICS/1998/05/04/time/dobson.html
   outlet: Time, posted by CNN
   date: '1998-05-04'
   tier: 1
   note: The earlier row gave a CNN headline ("Dobson threatens to bolt GOP") and no URL. This Time piece on CNN's site, read on 2026-12-14, says Dobson's threat to bolt the party is being taken seriously by House Republican leaders. It does not carry the Feb 7 CNP date or the March 24 DeLay letter.
-- title: "The Power of James Dobson"
+- title: The Power of James Dobson
   outlet: Time Magazine
   tier: 1
   note: No URL, and no Time article with this title turned up in a Brave search on 2026-12-14. Not read.
-status: confirmed
+status: reported
 capture_lanes:
 - Electoral Manipulation
 - Regulatory Capture
 - Legislative Capture
+superseded_by: 1998-03-24--dobson-letter-gop-evangelical-exodus-threat-moral-failure
+gate_note: Same episode as the 1998-03-24 entry; the Feb. 7 day is unsourced. Body cut 2026-12-24.
 ---
 
-James Dobson, founder of Focus on the Family and the most influential evangelical broadcaster in America — his daily radio program reaches an estimated 200 million listeners in 164 countries — delivers an ultimatum to the Republican Party at a CNP meeting, followed by a March 24, 1998 letter to his "Congressional Friends" in which he excoriates House Majority Whip Tom DeLay as "argumentative, defensive and accusatory" and threatens to lead an evangelical exodus from the GOP if Republicans continue to treat social conservatives as a vehicle for electoral victory while delivering nothing on social issues.
-
-The threat is credible. Focus on the Family's annual budget exceeds $100 million. Dobson's mailing list reaches millions of evangelical households. His voter guides, distributed through tens of thousands of churches, can shift turnout in competitive races. When Dobson says he will walk, Republican strategists calculate the electoral math: without evangelical turnout, the GOP cannot win national elections.
-
-The episode reveals the structural dynamic of the evangelical-GOP alliance. Evangelicals provide the votes — the grassroots enthusiasm, door-knocking, and turnout that a party of corporate interests and military hawks cannot generate on its own. In exchange, they expect policy delivery on abortion, school prayer, and LGBTQ issues. When delivery stalls — as it had through six years of Republican congressional majorities that produced no major pro-life legislation — the alliance's transactional nature becomes visible.
-
-Dobson's ultimatum accelerates the GOP's rightward shift on social issues through the 2000s: the Federal Marriage Amendment push (2004), state-level anti-gay-marriage ballot initiatives timed to boost evangelical turnout in the Bush reelection, and the escalating judicial confirmation wars that culminate in the Federalist Society's capture of the Supreme Court. The evangelical movement learns that threatening to leave is more effective than actually leaving — and the GOP learns that the social conservative base must be fed constantly or it will devour the party from within.
+Superseded. See [[1998-03-24--dobson-letter-gop-evangelical-exodus-threat-moral-failure]].

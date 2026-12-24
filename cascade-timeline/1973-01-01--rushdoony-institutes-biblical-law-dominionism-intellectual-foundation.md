@@ -1,8 +1,8 @@
 ---
 type: timeline_event
 id: 1973-01-01--rushdoony-institutes-biblical-law-dominionism-intellectual-foundation
-date: 1973-01-01
-title: 'R.J. Rushdoony Publishes "The Institutes of Biblical Law": Intellectual Foundation for Christian Dominionism'
+date: '1973-01-01'
+title: R.J. Rushdoony Publishes The Institutes of Biblical Law, a Text of Christian Reconstruction
 importance: 8
 actors:
 - Rousas John Rushdoony
@@ -16,26 +16,100 @@ tags:
 - religious-right
 - seven-mountains
 sources:
-- title: "The Institutes of Biblical Law"
-  outlet: Craig Press
+- title: The Chalcedon Problem (Molly Worthen)
+  outlet: Church History
+  url: https://resolve.cambridge.org/core/journals/church-history/article/chalcedon-problem-rousas-john-rushdoony-and-the-origins-of-christian-reconstructionism/A9152307D9168755AF357DA827FA3B89
+  tier: 1
+- title: Rousas John Rushdoony
+  outlet: Chalcedon Foundation
+  url: https://chalcedon.edu/founder
   tier: 2
-- title: "Kingdom Coming: The Rise of Christian Nationalism"
-  outlet: Michelle Goldberg / W.W. Norton
-  tier: 1
-- title: "Building God's Kingdom: Inside the World of Christian Reconstruction"
-  outlet: Julie Ingersoll / Oxford University Press
-  tier: 1
+- title: The Men and Movements Behind Reconstruction
+  outlet: Christianity Today
+  url: https://christianitytoday.com/1987/02/men-and-movements-behind-reconstruction
+  tier: 2
 status: confirmed
 capture_lanes:
 - Regulatory Capture
 - Legislative Capture
 - Judicial Capture
+date_precision: year
+claims:
+- id: c1
+  type: date
+  value: '1973'
+  span: 'Rushdoony, The Institutes of Biblical Law (Nutley, N.J.: Craig, 1973)'
+  url: https://resolve.cambridge.org/core/journals/church-history/article/chalcedon-problem-rousas-john-rushdoony-and-the-origins-of-christian-reconstructionism/A9152307D9168755AF357DA827FA3B89
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: date
+  value: '1965'
+  span: Rushdoony started Chalcedon (aka The Chalcedon Foundation®) in 1965
+  url: https://chalcedon.edu/founder
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: attribution
+  value: theonomy
+  span: He is best known for leadership role in Christian education (day and homeschool), his revival of theonomy (Biblical law), and Christian Reconstruction
+  url: https://chalcedon.edu/founder
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: attribution
+  value: in court
+  span: Rush was just as likely to appear in court to defend the Constitutional rights of parents and churches
+  url: https://chalcedon.edu/founder
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: figure
+  value: 1,600
+  span: The two published volumes of his magnum opus, The Institutes of Biblical Law, weigh in at over 1,600 pages.
+  url: https://christianitytoday.com/1987/02/men-and-movements-behind-reconstruction
+  read: fetched
+  source_kind: secondary
+  qualifier: over
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: attribution
+  value: son-in-law
+  span: Although North is Rushdoony’s son-in-law, the two are not on speaking terms.
+  url: https://christianitytoday.com/1987/02/men-and-movements-behind-reconstruction
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: quote
+  value: be subject to capital punishment
+  span: Once, when asked what would happen to a practicing Hindu under a Christian reconstructionist regime, Rushdoony replied, “He'd be guilty of violating the laws of the state … and be subject to capital punishment”
+  url: https://resolve.cambridge.org/core/journals/church-history/article/chalcedon-problem-rousas-john-rushdoony-and-the-origins-of-christian-reconstructionism/A9152307D9168755AF357DA827FA3B89
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+event_date_claim: c1
+corrections:
+- '2026-12-24: cut, as unbound (no source read): the 890-page count, the list of offences said to carry Old Testament penalties, the expert-witness role establishing a legal right to homeschool, and the line from Rushdoony through the Moral Majority, the Council for National Policy and Project 2025.'
+- '2026-12-24: cut, as contradicted: that Francis Schaeffer acknowledged Rushdoony''s influence and brought his ideas to a mass audience. Sources read say Schaeffer opposed Rushdoony''s system and was reluctant to acknowledge any influence.'
+verification: source-verified
 ---
 
-Rousas John Rushdoony publishes *The Institutes of Biblical Law*, an 890-page work arguing that Old Testament Mosaic law should form the basis of civil governance in all nations. The book — whose title deliberately echoes John Calvin's *Institutes of the Christian Religion* — contends that secular law is inherently illegitimate and that Christians have a duty to reconstruct civil society according to biblical principles, including the reinstatement of Old Testament penalties for offenses ranging from blasphemy to homosexuality to "unchastity."
+R.J. Rushdoony's The Institutes of Biblical Law was published by Craig Press in 1973. Rushdoony had started the Chalcedon Foundation in 1965.
 
-Rushdoony, an Armenian-American Presbyterian minister, founded the Chalcedon Foundation in 1965 as the institutional vehicle for Christian Reconstruction theology. His son-in-law Gary North extends the project through prolific writing on "biblical economics" — applying Old Testament law to capitalist free-market theory, creating an intellectual bridge between libertarian economics and theocratic governance that proves enormously influential in the emerging religious right.
+The foundation says he is best known for his work in Christian day and home schooling, his revival of theonomy (Biblical law) and Christian Reconstruction. It says he appeared in court to defend the rights of parents and churches.
 
-The direct political influence of Christian Reconstruction operates through two channels. First, the theological framework: Rushdoony's argument that Christians have a *mandate* to establish godly governance — not merely to evangelize individuals but to capture institutions — provides the intellectual architecture for what later becomes the Seven Mountains Mandate and the broader dominionist movement. Second, the institutional network: Rushdoony serves as an expert witness in homeschooling court cases across the country, helping establish the legal right to religious homeschooling that becomes a cornerstone of the Christian right's educational infrastructure.
+Christianity Today reported that the published volumes of the Institutes ran to over 1,600 pages. It reported that Gary North, a leading Reconstructionist writer, was Rushdoony's son-in-law and that they were not on speaking terms.
 
-Francis Schaeffer, who brings Rushdoony's ideas to a mass evangelical audience in the late 1970s, acknowledges Rushdoony's influence while softening the theocratic edges for broader consumption. The Moral Majority (1979), the Council for National Policy (1981), and ultimately Project 2025 (2023) all operate within a framework of institutional capture that Rushdoony articulated first: the goal is not to withdraw from secular society but to *reconstruct* it according to biblical law, institution by institution.
+In an exchange quoted in a footnote in the journal Church History, asked what would happen to a practicing Hindu under a Reconstructionist regime, Rushdoony replied that the Hindu would "be subject to capital punishment".

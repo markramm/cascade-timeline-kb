@@ -2,7 +2,7 @@
 type: timeline_event
 id: 1998-03-24--dobson-letter-gop-evangelical-exodus-threat-moral-failure
 date: 1998-03-24
-title: 'Dobson Letter to GOP: Evangelical Base Demonstrates Veto Power Over Republican Agenda'
+title: Dobson Letter to Friends in Congress Attacks Republican Leaders and Renews His Threat to Leave the Party
 importance: 8
 actors:
 - James Dobson
@@ -19,28 +19,39 @@ tags:
 - evangelical-veto-power
 - transactional-politics
 sources:
-- title: "Dobson threatens to bolt GOP"
-  outlet: CNN
+- title: Focus on a family feud
+  outlet: WORLD
+  url: https://wng.org/articles/focus-on-a-family-feud-1617644863
+  tier: 2
+  note: 'Quotes Dobson at the Council for National Policy meeting in Phoenix: ''I will do everything I can to take as many people with me as possible.'''
+- title: Tom, Dick, and harried
+  outlet: WORLD
+  url: https://wng.org/articles/tom-dick-and-harried-1617699151
+  tier: 2
+  note: Dates the threat to February; reports the Armey-DeLay meeting and the open letter calling DeLay 'argumentative, defensive, and accusatory'; DeLay's reply; the later patch-up.
+- title: Dobson's Choice
+  outlet: Slate
+  url: https://slate.com/news-and-politics/1998/05/dobson-s-choice.html
+  tier: 2
+  note: Dates the delivery to House Republicans to March 18.
+- title: 'The G.O.P. Mantra: Keep Dobson Happy'
+  outlet: Time, posted by CNN
+  url: https://www.cnn.com/ALLPOLITICS/1998/05/04/time/dobson.html
   tier: 1
-- title: "The Power of James Dobson"
-  outlet: Time Magazine
-  tier: 1
-- title: "Dobson letter to Congressional Friends March 1998"
-  outlet: Primary source / Congressional Record context
-  tier: 1
-status: confirmed
+  note: House agenda moved toward social-conservative votes, much of it expected to die in the Senate or be vetoed.
+status: reported
 capture_lanes:
 - Electoral Manipulation
 - Legislative Capture
 - Captured-Pulpits Genealogy
+corrections:
+- '2026-12-24: the title said the letter demonstrated evangelical veto power over the Republican agenda. No source read shows a veto.'
+- '2026-12-24: cut, as unbound (no source read): an audience of 200 million in 164 countries, a budget over $100 million, and the line from this episode to the 2004 marriage amendments and ''values voter'' campaign.'
+- '2026-12-24: no source read dates the letter; the March 24 date is carried from the earlier text and is unconfirmed.'
 ---
 
-James Dobson delivers an ultimatum to the Republican Party at a Council for National Policy (CNP) meeting, followed on March 24, 1998 by a letter to his "Congressional Friends" — an indictment of the Republican Congress for moral failure. Dobson excoriates House Majority Whip Tom DeLay as "argumentative, defensive and accusatory" when confronted with the social conservative movement's frustrations, and warns that he will lead evangelical Christians out of the Republican Party if GOP leaders continue to treat them as a vote-delivery vehicle while delivering nothing on social issues.
+In February 1998 James Dobson, head of Focus on the Family, threatened at a Council for National Policy meeting in Phoenix to leave the Republican Party. He said that if he went, "I will do everything I can to take as many people with me as possible."
 
-The context: Republicans had controlled both chambers since the 1994 revolution, yet had produced no significant pro-life legislation, no school prayer amendment, and no meaningful restriction on pornography. The Clinton-Lewinsky scandal had dominated political oxygen while the social conservative agenda stalled. Dobson's letter is a precise articulation of the structural complaint that has defined the evangelical-GOP alliance ever since: the Republican Party needs evangelical turnout to win elections but does not need to govern according to evangelical priorities once in office.
+On March 18 he took the demand to House Republicans in the Capitol. He then met Majority Leader Dick Armey and Majority Whip Tom DeLay. In an open letter to friends in Congress he called DeLay "argumentative, defensive, and accusatory." DeLay said the letter "deeply hurt my feelings". By April Dobson said he had patched up relations with both men.
 
-**The threat is credible.** Dobson's daily radio program reaches an estimated 200 million listeners in 164 countries. Focus on the Family's annual budget exceeds $100 million. His mailing list reaches millions of evangelical households. His voter-guide operation — coordinated with the Family Research Council — can shift turnout in competitive districts. When Dobson says he will walk, Republican strategists run the electoral math: without evangelical turnout at 1994-1996 levels, the GOP cannot maintain its congressional majority.
-
-**What the ultimatum produces:** Rather than calling Dobson's bluff, Republican leadership accommodates. The Federal Marriage Amendment push (2003-2004), the 11-state anti-gay-marriage ballot initiative strategy (2004), and the explicit "values voter" reelection framing of the Bush campaign all follow from this structural dynamic — the Republican Party learns that social conservative demands must be fed constantly or the base will defect. Dobson's 1998 ultimatum is thus load-bearing for everything that follows in the 2000s: it demonstrates that threatening to leave is more effective than actually leaving, and it teaches Republican strategists that the evangelical base must be given symbolic victories on culture-war issues even when substantive policy delivery is absent.
-
-The episode also reveals the asymmetric nature of the alliance: evangelicals provide votes the GOP cannot generate without them; the GOP provides legislative power evangelicals cannot achieve without it. The mutual dependency is the coalition's structural stability and its structural vulnerability. Dobson's 1998 letter is the clearest articulation of that dynamic in the entire middle-period record.
+Time reported in May that House leaders had filled the agenda with votes aimed at Dobson's constituency, though much of it would die in the Senate or be vetoed by President Clinton.
