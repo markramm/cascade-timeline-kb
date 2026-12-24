@@ -2,106 +2,128 @@
 type: timeline_event
 id: 2026-08-04--el-sayed-defeats-stevens-michigan-democratic-senate-primary-record-turnout
 date: '2026-08-04'
-title: "El-Sayed Defeats Stevens in Michigan's Democratic Senate Primary by 1 Point, on Record Turnout, Despite $30M+ AIPAC Onslaught"
+title: El-Sayed Wins Michigan's Democratic Senate Primary, 744,952 Votes to Stevens' 731,160, After AIPAC's Super PAC Spent Heavily on the Race
 importance: 8
 status: reported
 tags:
-  - electoral-politics
-  - michigan
-  - el-sayed
-  - haley-stevens
-  - aipac
-  - united-democracy-project
-  - dark-money
-  - data-colonialism
-  - community-resistance
+- electoral-politics
+- michigan
+- el-sayed
+- haley-stevens
+- aipac
+- united-democracy-project
 actors:
-  - Abdul El-Sayed
-  - Haley Stevens
-  - Mike Rogers
+- Abdul El-Sayed
+- Haley Stevens
+- Mike Rogers
 sources:
-  - title: "Progressive Abdul El-Sayed wins Michigan's Democratic Senate primary"
-    url: https://www.cnn.com/2026/08/04/politics/live-news/primary-election-michigan-virginia
-    publisher: CNN
-    date: '2026-08-04'
-    tier: 1
-  - title: "Abdul El-Sayed wins Michigan Democratic Senate primary as voters pivot to the left"
-    url: https://www.cnbc.com/2026/08/04/abdul-el-sayed-haley-stevens-michigan-primary.html
-    publisher: CNBC
-    date: '2026-08-04'
-    tier: 1
-  - title: "Abdul El-Sayed wins Michigan Senate primary in progressive 'shockwave'"
-    url: https://bridgemi.com/michigan-government/michigan-democratic-senate-primary-results-abdul-el-sayed-haley-stevens/
-    publisher: Bridge Michigan
-    date: '2026-08-04'
-    tier: 1
-  - title: "Abdul El-Sayed wins Michigan's Democratic Senate primary, notching a Midwest victory for the left"
-    url: https://www.nbcnews.com/politics/2026-election/abdul-el-sayed-wins-michigans-democratic-senate-primary-notching-midwe-rcna589750
-    publisher: NBC News
-    date: '2026-08-04'
-    tier: 1
-  - title: "Abdul El-Sayed prevails over Haley Stevens in US Senate race"
-    url: https://www.detroitnews.com/story/news/politics/2026/08/04/michigan-senate-election-results/91144752007/
-    publisher: Detroit News
-    date: '2026-08-04'
-    tier: 1
-  - title: "How Abdul El-Sayed won Michigan: Big turnout, liberal towns, walkup votes"
-    url: https://bridgemi.com/michigan-government/how-abdul-el-sayed-won-michigan-big-turnout-liberal-towns-walkup-votes/
-    publisher: Bridge Michigan
-    date: '2026-08-05'
-    tier: 1
-  - title: "Abdul El-Sayed rides record-high turnout for Senate primary win"
-    url: https://www.detroitnews.com/story/news/politics/elections/2026/08/05/michigan-senate-primary-election-turnout-abdul-el-sayed-haley-stevens/91181149007/
-    publisher: Detroit News
-    date: '2026-08-05'
-    tier: 1
-  - title: "Abdul El-Sayed wins Michigan Democratic primary for Senate in blow to AIPAC"
-    url: https://www.aljazeera.com/news/2026/8/5/abdul-el-sayed-wins-michigan-democratic-primary-for-senate-in-blow-to-aipac
-    publisher: Al Jazeera
-    date: '2026-08-05'
-    tier: 1
-  - title: "Abdul El-Sayed Beats the Democratic Establishment and AIPAC in Michigan"
-    url: https://theintercept.com/2026/08/05/michigan-primary-results-el-sayed-stevens-aipac/
-    publisher: The Intercept
-    date: '2026-08-05'
-    tier: 1
-  - title: "General Election Fight Looms After Abdul El-Sayed's Narrow Win in Michigan"
-    url: https://jewishcurrents.org/general-election-fight-looms-after-abdul-el-sayeds-narrow-win-in-michigan
-    publisher: Jewish Currents
-    date: '2026-08-05'
-    tier: 1
-  - title: "How Abdul El-Sayed won in Michigan — and how the results illustrate his challenges ahead"
-    url: https://www.nbcnews.com/politics/2026-election/abdul-el-sayed-won-michigan-results-illustrate-challenges-ahead-rcna591052
-    publisher: NBC News
-    date: '2026-08-05'
-    tier: 1
-  - title: "Will El-Sayed play in Pontiac come November?"
-    url: https://rollcall.com/2026/08/05/will-el-sayed-play-in-pontiac-come-november/
-    publisher: Roll Call
-    date: '2026-08-05'
-    tier: 1
-  - title: "AIPAC's 2026 Spending Tops $100 Million—Including $30 Million Against El-Sayed in Michigan"
-    url: https://www.commondreams.org/news/aipac-2026-midterm-spending
-    publisher: Common Dreams
-    date: '2026-08'
-    tier: 2
+- title: August 4, 2026 State Primary, official results
+  url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
+  publisher: Michigan Department of State
+  date: '2026-08-04'
+  tier: 1
+- title: How much has AIPAC spent against Michigan's Abdul El-Sayed and why?
+  url: https://www.aljazeera.com/news/2026/8/2/how-much-has-aipac-spent-against-michigans-abdul-el-sayed-and-why
+  publisher: Al Jazeera
+  date: '2026-08-02'
+  tier: 2
+- title: 2026 independent expenditures (bulk file, read Dec. 24, 2026)
+  url: https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv
+  publisher: Federal Election Commission
+  date: '2026-12-24'
+  tier: 1
 coverage:
-  - url: https://theramm.transparencycascade.org/p/michigan-the-primary-data-centers
-    title: "The Data Center Wedge. The Michigan Primary Data Centers Built"
+- url: https://theramm.transparencycascade.org/p/michigan-the-primary-data-centers
+  title: The Data Center Wedge. The Michigan Primary Data Centers Built
+event_date_claim: c1
+corrections:
+- date: '2026-12-24'
+  was: The margin was 14,893 votes, roughly one percentage point, out of more than 1.5 million ballots cast statewide.
+  now: Official results give El-Sayed 744,952 and Stevens 731,160, a margin of 13,792 votes (0.9 point) out of 1,537,628 Democratic Senate votes.
+  why: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The Democratic primary drew roughly 1.2 million voters.
+  now: The official Democratic Senate candidate votes total 1,537,628.
+  why: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: Outside and campaign spending favoring Stevens exceeded $61 million against roughly $15 million for El-Sayed, and the title called it an onslaught that the result came despite.
+  now: Those totals are removed as unbound. Spending is now stated by spender from FEC records and Al Jazeera.
+  why: https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv
+  found_by: editorial verification, 2026-12-24
+verification: captured
+claims:
+- id: c1
+  type: date
+  value: 8/4/2026
+  qualifier: STATE PRIMARY, OFFICIAL
+  span: 'Date: 8/4/2026 Type: STATE PRIMARY, OFFICIAL'
+  url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: 744,952
+  qualifier: EL-SAYED
+  span: 'DEMOCRATIC
+
+    EL-SAYED, ABDUL
+
+    744,952
+
+    48.45%'
+  url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-24'
+- id: c3
+  type: figure
+  value: 731,160
+  qualifier: STEVENS
+  span: 'DEMOCRATIC
+
+    STEVENS, HALEY
+
+    731,160
+
+    47.55%'
+  url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-24'
+- id: c4
+  type: figure
+  value: 61,516
+  qualifier: MCMORROW
+  span: 'DEMOCRATIC
+
+    MCMORROW, MALLORY
+
+    61,516
+
+    4.00%'
+  url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-24'
+- id: c5
+  type: figure
+  value: $30,638,639.63
+  qualifier: as of Saturday evening
+  span: has spent north of $30m on the race – $30,638,639.63 to be exact – as of Saturday evening.
+  url: https://www.aljazeera.com/news/2026/8/2/how-much-has-aipac-spent-against-michigans-abdul-el-sayed-and-why
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 ---
 
-Abdul El-Sayed, the former Michigan health director, defeated Rep. Haley Stevens in Michigan's Democratic U.S. Senate primary on August 4, 2026, by a margin of roughly one percentage point — 14,893 votes out of more than 1.5 million ballots cast statewide. The Associated Press called the race for El-Sayed on the morning of August 5, once nearly all ballots were counted; the outcome was not certain on election night itself. El-Sayed advances to face Republican former Rep. Mike Rogers, who ran unopposed, in the November general election.
+Abdul El-Sayed defeated Rep. Haley Stevens in Michigan's Democratic U.S. Senate primary on Aug. 4, 2026. Official state results give El-Sayed 744,952 votes (48.45%), Stevens 731,160 (47.55%) and state Sen. Mallory McMorrow 61,516 (4%).
 
-Turnout was historic. Per Bridge Michigan, the Democratic Senate primary drew more than 1.5 million ballots statewide and is being described as the highest-turnout primary contest in Michigan's history for a state summer primary; over 1.3 million of those ballots were cast before Election Day, the large majority absentee. Bridge Michigan's separate turnout analysis put the Democratic primary specifically at roughly 1.2 million voters, up from about 933,000 in the 2024 Democratic primary — a 29 percent increase.
-
-El-Sayed's win was concentrated rather than broad. He carried 30 of Michigan's 83 counties, drawing close to 60 percent support in college-town counties (Washtenaw, Ingham, Kalamazoo, Isabella, Kent), topping 70 percent in some Ann Arbor precincts and 80 percent in parts of Grand Rapids, and winning nine counties in the Upper Peninsula plus nine north of Grand Rapids. He lost all of metro Detroit and underperformed in the state's traditional Black-population strongholds — Stevens won seven of twelve majority-Black counties by an average 8.5-point margin. Election Day same-day voters were decisive in metro Detroit specifically, where El-Sayed took 59 percent of same-day ballots to Stevens' 37.9 percent, according to Bridge Michigan's precinct analysis. State Sen. Mallory McMorrow, who suspended her campaign in early July but remained on the ballot, drew about 4 percent of the statewide vote — more than El-Sayed's full margin of victory over Stevens.
-
-The result came despite a historic outside-spending imbalance. The American Israel Public Affairs Committee's super PAC, United Democracy Project (UDP), spent roughly $30.6 million opposing El-Sayed and supporting Stevens — AIPAC's largest single-race investment on record — and total spending favoring Stevens (campaign plus outside groups) exceeded $61 million against roughly $15 million for El-Sayed, a combined disadvantage of better than four to one. El-Sayed had modestly outraised Stevens on candidate-committee fundraising alone (about $14.5 million to $11.9 million through mid-July, per FEC filings) before the outside-money gap opened.
-
-Post-election coverage from The Intercept, Al Jazeera, and Jewish Currents frames the result as a setback for AIPAC's spending model and connects it to the candidates' sharply divergent positions on Israel and Gaza — El-Sayed opposed U.S. military aid to Israel, Stevens supported it — with The Intercept reporting El-Sayed "turned those millions of dollars into a key campaign issue," using UDP's spending itself as evidence of the "danger of lobby spending and corporate money in politics." Former Rep. Andy Levin, quoted in the same coverage, argued primary voters read a candidate's refusal to criticize Israel's conduct in Gaza as a marker of being "bought and paid," tying that judgment to broader anti-corporate, cost-of-living messaging rather than treating Israel/Palestine as a stand-alone issue.
-
-El-Sayed's campaign also relied on an on-the-ground volunteer operation described in multiple outlets as roughly 12,000 door-knocking volunteers, run alongside a Medicare for All and cost-of-living-focused message.
-
-**Note on the data-center wedge-issue framing** (see also [[2026-07-29--michigan-data-centers-divide-democratic-primary-el-sayed-stevens]]): data-center siting and utility-cost-shift policy remained a live, tier-1-documented point of disagreement between the candidates through election day, and El-Sayed's position (utility-style regulation, "terms of engagement") was more aggressive than Stevens'. But none of the post-election coverage surveyed for this entry — CNN, CNBC, Bridge Michigan, NBC News, Detroit News, The Intercept, Al Jazeera, Jewish Currents, Roll Call, or E&E News/POLITICO — credits data-center opposition as a decisive or even clearly-measurable factor in the outcome. No exit poll was conducted in the Senate primary, so no outlet has demographic or issue-attribution data to isolate the data-center effect from turnout, geography, or the Israel/Gaza divide. E&E News/POLITICO's pre-election framing (University of Michigan's Tyler Simko) had already flagged that data centers would "matter to some voters much more than others" and would compete with Gaza, Medicare, and corporate-spending messaging rather than stand alone — a caveat post-election reporting has not resolved either way. See the forthcoming postmortem note for a fuller assessment.
-
-**Open leads**: Garfield Township's board vote on its data-center moratorium-enabling ordinance is scheduled for August 11, 2026, a week after this primary — track separately. Confirm whether any post-election precinct-level analysis (e.g., a future academic or think-tank study) attempts to isolate the data-center issue's electoral effect, since no outlet has done so as of this writing.
+United Democracy Project, the super PAC that AIPAC directs, had spent $30,638,639.63 on the race as of the evening of Aug. 1, Al Jazeera reported from FEC data. A second super PAC, A Stronger Michigan, also reported spending to support Stevens.
