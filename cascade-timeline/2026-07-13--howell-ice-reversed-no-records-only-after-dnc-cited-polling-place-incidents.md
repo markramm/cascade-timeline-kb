@@ -12,7 +12,7 @@ claims:
   value: July 13, 2026
   qualifier: Signed by Judge Beryl A. Howell on
   span: Signed by Judge Beryl A. Howell on July 13, 2026.
-  url: https://www.courtlistener.com/api/rest/v4/search/?type=rd&q=id:485986612
+  url: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/?order_by=desc
   read: fetched
   source_kind: primary
   outcome: verified
@@ -22,7 +22,7 @@ claims:
   value: has now reversed its position only after plaintiff pointed out
   qualifier: ICE had previously represented that no responsive records were found
   span: ICE had previously represented that no responsive records were found, JSR at 8, but has now reversed its position only after plaintiff pointed out that
-  url: https://www.courtlistener.com/api/rest/v4/search/?type=rd&q=id:485986612
+  url: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/?order_by=desc
   read: fetched
   source_kind: primary
   outcome: verified
@@ -32,7 +32,7 @@ claims:
   value: 1,000 pages per month
   qualifier: at least
   span: at a rate of at least 1,000 pages per month, including the month of July
-  url: https://www.courtlistener.com/api/rest/v4/search/?type=rd&q=id:485986612
+  url: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/?order_by=desc
   read: fetched
   source_kind: primary
   outcome: verified
@@ -42,7 +42,7 @@ claims:
   value: 11,103
   qualifier: potentially responsive pages
   span: Now, ICE reports 11,103 potentially responsive pages
-  url: https://www.courtlistener.com/api/rest/v4/search/?type=rd&q=id:485986612
+  url: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/?order_by=desc
   read: fetched
   source_kind: primary
   outcome: verified
@@ -72,7 +72,7 @@ claims:
   value: appear to be noncompliant
   qualifier: with the Court's order
   span: appear to be noncompliant with the Court's order
-  url: https://www.courtlistener.com/api/rest/v4/search/?type=rd&q=id:485986612
+  url: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/?order_by=desc
   read: fetched
   source_kind: primary
   outcome: verified
@@ -102,7 +102,7 @@ claims:
   value: Secretary of Homeland Security Mullin has testified
   qualifier: and that
   span: and that Secretary of Homeland Security Mullin has testified on
-  url: https://www.courtlistener.com/api/rest/v4/search/?type=rd&q=id:485986612
+  url: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/?order_by=desc
   read: fetched
   source_kind: primary
   outcome: verified
@@ -233,6 +233,56 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-15'
+- id: u15
+  type: quote
+  value: "at least 500 pages per month"
+  qualifier: ''
+  span: "thereby VACATING the requirement that defendants process records that are potentially responsive to plaintiff's requests at a rate of at least 500 pages per month"
+  url: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/?order_by=desc
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: u16
+  type: date
+  value: "May 26, 2026"
+  qualifier: ''
+  span: "see Min. Order (May 26, 2026); Min. Order (July 13, 2026)"
+  url: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/?order_by=desc
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: u17
+  type: figure
+  value: "more than 20,000 pages"
+  qualifier: ''
+  span: "remaining deprioritized records, which comprise more than 20,000 pages"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.290191/gov.uscourts.dcd.290191.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: u18
+  type: quote
+  value: "best directed to other requests at this time"
+  qualifier: ''
+  span: "resources are best directed to other requests at this time"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.290191/gov.uscourts.dcd.290191.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: u19
+  type: posture
+  value: "Plaintiff consents"
+  qualifier: ''
+  span: "Plaintiff’s counsel advised that Plaintiff consents to the relief"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.290191/gov.uscourts.dcd.290191.32.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 event_date_claim: c1
 tags:
   - foia
@@ -246,7 +296,7 @@ actors:
   - Democratic National Committee
 sources:
   - title: "DNC v. DOJ, 1:26-cv-00825-BAH, Minute Order (July 13, 2026), docket text via CourtListener RECAP"
-    url: https://www.courtlistener.com/api/rest/v4/search/?type=rd&q=id:485986612
+    url: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/?order_by=desc
     publisher: "U.S. District Court, D.D.C."
     date: '2026-07-13'
     tier: 1
@@ -264,6 +314,11 @@ sources:
     url: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/
     publisher: CourtListener
     date: '2026-10-08'
+    tier: 1
+  - title: DNC v. DOJ, Doc. 32, consent motion to modify the minute orders
+    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.290191/gov.uscourts.dcd.290191.32.0.pdf
+    publisher: D.D.C. (RECAP copy)
+    date: '2026-10-30'
     tier: 1
   - title: DNC v. DOJ, Doc. 30, joint status report
     url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.290191/gov.uscourts.dcd.290191.30.0.pdf
@@ -283,10 +338,16 @@ sources:
 related_events:
   - 2026-08-22--howell-orders-ice-1000-pages-monthly-dnc-foia-polling-place-records
   - 2026-07-15--blanche-tells-klobuchar-he-will-follow-the-law-on-ice-agents-at-polling-places
+corrections:
+- date: '2026-12-24'
+  was: The update said a November 2, 2026 minute order set joint status reports every 28 days, and did not say the order also ended the monthly processing requirement.
+  now: The November 2 order granted the government's consent motion and vacated the requirement.
+  why: https://www.courtlistener.com/docket/72384565/democratic-national-committee-v-us-department-of-justice/?order_by=desc
+  found_by: cascade-research verification, 2026-12-24
 updates:
 - date: '2026-11-02'
   date_kind: order date
-  heading: Two ICE HOT TOPIC documents produced elsewhere but not here; defendants move to end the monthly floor
+  heading: Howell grants the government's consent motion and vacates the monthly processing requirement
   claims:
   - u1
   - u2
@@ -302,6 +363,11 @@ updates:
   - u12
   - u13
   - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
   event_date_claim: u1
   verification: source-verified
   captured_by: capture-watch
@@ -312,8 +378,10 @@ In the DNC's Freedom of Information Act suit over federal agents at polling plac
 
 The New York encounter reached the order in the DNC's words: "ICE agents also entered an active polling place in New York to confront a poll worker over a months-old Instagram post addressing the killing of Renee Good." The court quoted that description and made no finding about the encounter itself. AP, the source the DNC cited, reported that the poll worker returned the call to ask the officers to come into the polling place, where she felt safer meeting them.
 
-## Update (2026-11-02, order date): Two ICE HOT TOPIC documents produced elsewhere but not here; defendants move to end the monthly floor
+## Update (2026-11-02, order date): Howell grants the government's consent motion and vacates the monthly processing requirement
 
-In an October 16, 2026 joint status report, the Democratic National Committee told the court that ICE had produced two documents entitled “HOT TOPIC, 15 – ICE’s Role in Elections and at Polling Places” and “HOT TOPIC, 14 – ICE’s Role in Elections and at Polling Places” in another FOIA case that were not produced in this one. A minute order of October 19, 2026 directed a further report by October 30, 2026.
+On November 2, 2026, Howell granted the government's motion, to which the DNC consented, and vacated the monthly processing requirement. Her minute order describes the rate as "at least 500 pages per month" and cites both her May 26, 2026 order and her July 13 order.
 
-In the October 30, 2026 report, the defendants said the DNC's concerns were misplaced because the requests differ, and said they would provide a fuller explanation of why the two records were not produced. The same day, with the DNC's consent, they moved to be relieved of the obligation to process “1,000 pages per month” of potentially responsive records. A November 2, 2026 minute order set joint status reports every 28 days. In the November 30, 2026 report, ICE anticipates providing additional information to the DNC by December 14, 2026, and the next report is due December 28, 2026.
+The government had said that going on would require Customs and Border Protection to work through deprioritized records of more than 20,000 pages, and that its time and resources were "best directed to other requests at this time."
+
+The case stayed open. The next joint status report was due December 28, 2026.
