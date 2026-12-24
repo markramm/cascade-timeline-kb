@@ -186,7 +186,7 @@ related_events:
   - "2026-06-22--archer-county-tx-denies-project-raptor-google-abatement-2800-acres"
   - "2026-07-28--columbia-county-ga-google-datacenter-tax-relief-referendum"
   - "2026-08-24--carlton-county-mn-unanimous-one-year-data-center-moratorium-google-hermantown"
-  - "2025-09-01--saline-township-denies-then-sued-into-settlement-datacenter-rezoning"
+  - "2025-09-10--saline-township-denies-then-sued-into-settlement-datacenter-rezoning"
   - "2026-08-18--brazos-county-tx-transfers-rellis-abatement-thisway-global-half-back-on-tax-rolls"
   - "2026-08-09--fulton-county-ga-votes-5-0-oppose-data-center-abatements-microsoft-unwinds"
 ---

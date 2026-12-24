@@ -420,7 +420,7 @@ The order's own notice says appeals go to the appropriate court within 30 days u
 
 ## Why it matters
 
-The protection rests on DTE's representation that other customers will not pay. The 2035-2038 net-cost years and the aggregate-over-the-term standard are where that representation is hardest to test. The Saline approval is on appeal in the Court of Appeals ([[2026-08-10--nessel-earthjustice-appeal-mpsc-dte-stargate-contracts-474m-rate-case]]). This docket has so far reached only a rehearing petition.
+The protection rests on DTE's representation that other customers will not pay. The 2035-2038 net-cost years and the aggregate-over-the-term standard are where that representation is hardest to test. The Saline approval is on appeal in the Court of Appeals ([[2026-08-07--nessel-earthjustice-appeal-mpsc-dte-stargate-contracts-474m-rate-case]]). This docket has so far reached only a rehearing petition.
 
 ## Research Gaps
 
@@ -431,5 +431,5 @@ The protection rests on DTE's representation that other customers will not pay. 
 
 ## Related Entries
 
-- [[2026-08-10--nessel-earthjustice-appeal-mpsc-dte-stargate-contracts-474m-rate-case]]
+- [[2026-08-07--nessel-earthjustice-appeal-mpsc-dte-stargate-contracts-474m-rate-case]]
 - [[2026-04-24--nessel-calls-dte-rate-hike-pause-offer-ransom-note]]
