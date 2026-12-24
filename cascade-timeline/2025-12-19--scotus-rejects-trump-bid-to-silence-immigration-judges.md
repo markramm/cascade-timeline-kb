@@ -187,4 +187,4 @@ The case concerns a policy the Executive Office for Immigration Review issued on
 
 In June 2025, the Fourth Circuit had vacated a dismissal and sent the case back for fact-finding. Law professor Stephen Vladeck called the December order the administration's "first real loss" at the Court since April.
 
-What happened next: on May 26, 2026, the Supreme Court reversed the Fourth Circuit and remanded. It held that the appeals court violated the principle of party presentation by deciding an issue the parties had not raised.
+What happened next: on May 26, 2026, the Supreme Court reversed the Fourth Circuit and remanded ([[2026-05-26--supreme-court-reverses-fourth-circuit-immigration-judges-speech-policy]]). It held that the appeals court violated the principle of party presentation by deciding an issue the parties had not raised.
