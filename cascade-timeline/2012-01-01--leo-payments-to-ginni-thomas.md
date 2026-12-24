@@ -73,6 +73,8 @@ claims:
   url: https://www.alternet.org/activist-arranged-thomas-wife-payouts/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c2
   type: quote
   value: another $25K
@@ -81,6 +83,8 @@ claims:
   url: https://www.alternet.org/activist-arranged-thomas-wife-payouts/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c11
   type: figure
   value: $25,000
@@ -89,6 +93,8 @@ claims:
   url: https://www.pbs.org/newshour/show/payments-made-to-justice-thomas-wife-raise-more-ethical-questions-about-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c3
   type: quote
   value: No mention of Ginni, of course
@@ -97,6 +103,8 @@ claims:
   url: https://www.alternet.org/activist-arranged-thomas-wife-payouts/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c4
   type: figure
   value: $80,000
@@ -105,6 +113,8 @@ claims:
   url: https://www.abajournal.com/news/article/no-mention-of-ginni-judicial-activist-directed-consulting-payment-to-wife-of-justice-thomas
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c5
   type: date
   value: December 2012
@@ -113,6 +123,8 @@ claims:
   url: https://www.abajournal.com/news/article/no-mention-of-ginni-judicial-activist-directed-consulting-payment-to-wife-of-justice-thomas
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c6
   type: date
   value: June 25, 2013
@@ -121,6 +133,8 @@ claims:
   url: https://www.law.cornell.edu/supremecourt/text/12-96
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c7
   type: posture
   value: no holding on §5
@@ -129,6 +143,8 @@ claims:
   url: https://www.law.cornell.edu/supremecourt/text/12-96
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c8
   type: quote
   value: I would find §5 of the Voting Rights Act unconstitutional as well
@@ -137,6 +153,8 @@ claims:
   url: https://www.law.cornell.edu/supremecourt/text/12-96
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c9
   type: quote
   value: did not involve anything connected with either the court’s business or with other legal issues
@@ -145,6 +163,9 @@ claims:
   url: https://www.abajournal.com/news/article/no-mention-of-ginni-judicial-activist-directed-consulting-payment-to-wife-of-justice-thomas
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+verification: source-verified
 ---
 
 In January 2012, Leonard Leo instructed Republican pollster Kellyanne Conway to bill the Judicial Education Project, a nonprofit he advised, and use the money to pay Ginni Thomas, the wife of Justice Clarence Thomas, the Washington Post reported in May 2023.

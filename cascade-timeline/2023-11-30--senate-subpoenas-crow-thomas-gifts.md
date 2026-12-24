@@ -19,7 +19,7 @@ tags:
 - judicial-ethics
 capture_lanes:
 - Judicial Capture
-status: confirmed
+status: reported
 sources:
 - title: Results of Executive Business Meeting, November 30, 2023
   url: https://www.judiciary.senate.gov/download/2023-11-30-ebm-results
@@ -41,6 +41,11 @@ sources:
   outlet: Senate Judiciary Committee
   date: '2024-12-21'
   tier: 1
+- title: Conservative activist rejects Senate subpoena from committee probing gifts to Supreme Court justices
+  url: https://www.adn.com/nation-world/2024/04/12/conservative-activist-rejects-senate-subpoena-from-committee-probing-gifts-to-supreme-court-justices
+  outlet: Anchorage Daily News (Washington Post)
+  date: '2024-04-12'
+  tier: 2
 corrections:
 - date: '2026-12-24'
   was: Dated November 9, 2023, as the day the committee voted to issue subpoenas.
@@ -67,6 +72,8 @@ claims:
   url: https://www.judiciary.senate.gov/download/2023-11-30-ebm-results
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c2
   type: figure
   value: 11-0
@@ -75,6 +82,8 @@ claims:
   url: https://www.judiciary.senate.gov/download/2023-11-30-ebm-results
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c3
   type: posture
   value: walked out
@@ -83,6 +92,8 @@ claims:
   url: https://www.pbs.org/newshour/politics/senate-democrats-authorize-subpoenas-in-supreme-court-ethics-probe-as-republicans-stage-walkout
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c4
   type: quote
   value: central players in this crisis
@@ -91,14 +102,18 @@ claims:
   url: https://www.pbs.org/newshour/politics/senate-democrats-authorize-subpoenas-in-supreme-court-ethics-probe-as-republicans-stage-walkout
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c5
   type: date
   value: April 11, 2024
   qualifier: ''
-  span: Durbin to subpoena Mr. Leo for the requested documents and records on April 11, 2024
+  span: Mr. Leo continued to reject the Committee’s requests, prompting Chair Durbin to subpoena Mr. Leo for the requested documents and records on April 11, 2024
   url: https://drive.google.com/uc?export=download&id=1xeGy1q-cEB_TbjbMCTaBNWLjVvwjxtuK
   read: fetched
   source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-24'
 - id: c6
   type: date
   value: June 6, 2024
@@ -107,6 +122,8 @@ claims:
   url: https://drive.google.com/uc?export=download&id=1xeGy1q-cEB_TbjbMCTaBNWLjVvwjxtuK
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c7
   type: quote
   value: unlawful and politically motivated
@@ -115,6 +132,9 @@ claims:
   url: https://www.cbsnews.com/news/leonard-leo-subpoena-supreme-court-senate-democrats-judiciary-committee/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+verification: captured
 ---
 
 On November 30, 2023, the Senate Judiciary Committee voted 11-0 to authorize subpoenas in its Supreme Court ethics investigation.

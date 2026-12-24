@@ -76,6 +76,8 @@ claims:
   url: https://drive.google.com/uc?export=download&id=1xeGy1q-cEB_TbjbMCTaBNWLjVvwjxtuK
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c2
   type: figure
   value: more than two decades
@@ -84,6 +86,8 @@ claims:
   url: https://www.propublica.org/article/clarence-thomas-scotus-undisclosed-luxury-travel-gifts-crow
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c3
   type: quote
   value: We have never sought to influence
@@ -92,6 +96,8 @@ claims:
   url: https://www.propublica.org/article/clarence-thomas-scotus-undisclosed-luxury-travel-gifts-crow
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c4
   type: quote
   value: was not reportable
@@ -100,6 +106,8 @@ claims:
   url: https://abc7.com/post/justice-clarence-thomas-propublica-report-ginni-harlan-crow/13099008/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c5
   type: date
   value: '2014'
@@ -108,6 +116,8 @@ claims:
   url: https://www.scotusblog.com/2023/08/thomas-and-alito-file-2022-financial-disclosures/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c6
   type: quote
   value: inadvertently omitted
@@ -116,6 +126,8 @@ claims:
   url: https://www.texastribune.org/2024/06/07/clarence-thomas-harlan-crow/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c7
   type: quote
   value: due to confusion arising from past guidance
@@ -124,6 +136,8 @@ claims:
   url: https://www.whitehouse.senate.gov/wp-content/uploads/2025/01/Whitehouse-Final.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c8
   type: quote
   value: no longer any cognizable basis
@@ -132,6 +146,8 @@ claims:
   url: https://www.whitehouse.senate.gov/wp-content/uploads/2025/01/Whitehouse-Final.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c9
   type: posture
   value: violation of federal law
@@ -140,6 +156,8 @@ claims:
   url: https://drive.google.com/uc?export=download&id=1xeGy1q-cEB_TbjbMCTaBNWLjVvwjxtuK
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c11
   type: date
   value: January 2, 2025
@@ -148,6 +166,8 @@ claims:
   url: https://www.whitehouse.senate.gov/wp-content/uploads/2025/01/Whitehouse-Final.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c12
   type: quote
   value: have never sought to influence Justice Thomas on any legal or political issue
@@ -156,6 +176,8 @@ claims:
   url: https://www.propublica.org/article/clarence-thomas-scotus-undisclosed-luxury-travel-gifts-crow
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c13
   type: quote
   value: who did not have business before the Court, was not reportable
@@ -164,6 +186,9 @@ claims:
   url: https://abc7.com/post/justice-clarence-thomas-propublica-report-ginni-harlan-crow/13099008/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+verification: source-verified
 ---
 
 On April 6, 2023, ProPublica reported that Justice Clarence Thomas had for more than two decades accepted luxury trips from Dallas real estate developer Harlan Crow without disclosing them.

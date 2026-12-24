@@ -37,6 +37,16 @@ sources:
   outlet: Cornell Legal Information Institute
   date: '2014-06-16'
   tier: 1
+- title: Justice Alito disputes ProPublica report he should have disclosed luxury trip
+  url: https://www.npr.org/2023/06/21/1183456911/justice-alito-propublica-singer
+  outlet: NPR
+  date: '2023-06-21'
+  tier: 2
+- title: Justice Alito disputes ProPublica report (NPR)
+  url: https://www.michiganpublic.org/2023-06-21/justice-alito-disputes-propublica-report-he-should-have-disclosed-luxury-trip
+  outlet: Michigan Public (NPR)
+  date: '2023-06-21'
+  tier: 2
 corrections:
 - date: '2026-12-24'
   was: Dated July 1, 2008.
@@ -63,6 +73,8 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c2
   type: attribution
   value: helped organize
@@ -71,6 +83,8 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c3
   type: figure
   value: at least 10 times
@@ -79,6 +93,8 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c4
   type: figure
   value: $2.4 billion
@@ -87,6 +103,8 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c5
   type: figure
   value: 7-1
@@ -95,6 +113,8 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c6
   type: date
   value: June 16, 2014
@@ -103,6 +123,8 @@ claims:
   url: https://www.law.cornell.edu/supremecourt/text/12-842
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c7
   type: figure
   value: $23,776.11
@@ -111,6 +133,8 @@ claims:
   url: https://drive.google.com/uc?export=download&id=1xeGy1q-cEB_TbjbMCTaBNWLjVvwjxtuK
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c8
   type: quote
   value: would have otherwise been vacant
@@ -119,6 +143,8 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c10
   type: posture
   value: Arkley covered
@@ -127,6 +153,8 @@ claims:
   url: https://drive.google.com/uc?export=download&id=1xeGy1q-cEB_TbjbMCTaBNWLjVvwjxtuK
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c11
   type: posture
   value: did not disclose
@@ -135,6 +163,8 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c12
   type: posture
   value: spokesperson for Singer
@@ -143,14 +173,18 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c14
   type: attribution
-  value: founder
+  value: Founder
   qualifier: ''
-  span: ProPublica, however, noted that Singer is the founder, president and co-CEO of the hedge fund in these cases, and that Singer's name was repeatedly linked to the hedge fund and stories about the litigation.
-  url: https://www.npr.org/2023/06/22/1183653522/samuel-alito-is-the-latest-supreme-court-justice-to-face-ethics-questions
+  span: Founder and President, Elliot Management Corporation Paul Singer speaks onstage during The New York Times DealBook Conference in 2014 in New York City.
+  url: https://www.michiganpublic.org/2023-06-21/justice-alito-disputes-propublica-report-he-should-have-disclosed-luxury-trip
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c15
   type: attribution
   value: mortgage company
@@ -159,6 +193,8 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c13
   type: quote
   value: what to do
@@ -167,6 +203,8 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c9
   type: quote
   value: would never presume to tell
@@ -175,6 +213,9 @@ claims:
   url: https://www.propublica.org/article/samuel-alito-luxury-fishing-trip-paul-singer-scotus-supreme-court
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+verification: source-verified
 ---
 
 Justice Samuel Alito's trip to King Salmon, Alaska, began July 8, 2008.
