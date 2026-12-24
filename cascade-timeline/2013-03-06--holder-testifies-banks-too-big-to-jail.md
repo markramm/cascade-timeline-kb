@@ -1,17 +1,15 @@
 ---
 type: timeline_event
 id: 2013-03-06--holder-testifies-banks-too-big-to-jail
-date: 2013-03-06
-title: Holder Testifies Some Banks Are Too Big to Jail
+date: '2013-03-06'
+title: Holder Testifies That the Size of Some Banks Makes It 'Difficult' to Prosecute Them
 importance: 10
 actors:
 - Eric Holder
 - Department of Justice
-- JPMorgan Chase
-- Bank of America
-- Citigroup
 - Chuck Grassley
 - Sherrod Brown
+- HSBC
 tags:
 - institutional-capture
 - regulatory-capture
@@ -31,37 +29,130 @@ capture_lanes:
 - Financial Capture
 - Intelligence Penetration
 sources:
-- date: '2013-03-06'
-  outlet: American Banker
-  title: 'Transcript: Attorney General Eric Holder on ''Too Big to Jail'''
-  url: https://www.americanbanker.com/news/transcript-attorney-general-eric-holder-on-too-big-to-jail
-  tier: 2
-  verified: true
-- date: '2013-03-07'
-  outlet: The Washington Post
-  title: Holder concerned megabanks too big to jail
-  url: https://www.washingtonpost.com/business/economy/holder-concerned-megabanks-too-big-to-jail/2013/03/06/6fa2b07a-869e-11e2-999e-5f8e0410cb9d_story.html
-  tier: 2
-  verified: true
-- date: '2013-03-06'
-  outlet: Nonprofit Quarterly
-  title: '"Shocking" Testimony: Attorney General on "Too Big to Jail" Banks'
+- title: Oversight of the U.S. Department of Justice, S. Hrg. 113-871 (Senate Judiciary, March 6, 2013)
+  url: https://www.govinfo.gov/content/pkg/CHRG-113shrg26145/html/CHRG-113shrg26145.htm
+  outlet: Government Publishing Office
+  date: '2013-03-06'
+  tier: 1
+- title: Oversight of the United States Department of Justice (House Judiciary, May 15, 2013)
+  url: https://www.govinfo.gov/content/pkg/CHRG-113hhrg80973/html/CHRG-113hhrg80973.htm
+  outlet: Government Publishing Office
+  date: '2013-05-15'
+  tier: 1
+- title: '"Shocking" Testimony: Attorney General on "Too Big to Jail" Banks'
   url: https://nonprofitquarterly.org/shocking-testimony-attorney-general-on-too-big-to-jail-banks/
+  outlet: Nonprofit Quarterly
+  date: '2013-03-07'
   tier: 2
-  verified: true
 status: confirmed
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: March 6, 2013
+  qualifier: ''
+  span: WEDNESDAY, MARCH 6, 2013 9:40 A.M.
+  url: https://www.govinfo.gov/content/pkg/CHRG-113shrg26145/html/CHRG-113shrg26145.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: quote
+  value: I am concerned that we have a mentality of 'too big to jail' in the financial sector
+  qualifier: ''
+  span: I am concerned that we have a mentality of ``too big to jail'' in the financial sector
+  url: https://www.govinfo.gov/content/pkg/CHRG-113shrg26145/html/CHRG-113shrg26145.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+  speaker: Sen. Chuck Grassley
+- id: c3
+  type: quote
+  value: I am concerned that the size of some of these institutions becomes so large that it does become difficult for us to prosecute them when we are hit with indications that if you do prosecute, if you do bring a criminal charge, it will have a negative impact on the national economy, perhaps even the world economy
+  qualifier: ''
+  span: I am concerned that the size of some of these institutions becomes so large that it does become difficult for us to prosecute them when we are hit with indications that if you do prosecute, if you do bring a criminal charge, it will have a negative impact on the national economy, perhaps even the world economy
+  url: https://www.govinfo.gov/content/pkg/CHRG-113shrg26145/html/CHRG-113shrg26145.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+  speaker: Eric Holder
+- id: c4
+  type: quote
+  value: Again, I am not talking about HSBC. This is just a more general comment.
+  qualifier: ''
+  span: Again, I am not talking about HSBC. This is just a more general comment.
+  url: https://www.govinfo.gov/content/pkg/CHRG-113shrg26145/html/CHRG-113shrg26145.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+  speaker: Eric Holder
+- id: c5
+  type: quote
+  value: shocking
+  qualifier: ''
+  span: Sen. Sherrod Brown (D-Ohio) called Holder’s testimony “shocking”
+  url: https://nonprofitquarterly.org/shocking-testimony-attorney-general-on-too-big-to-jail-banks/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: date
+  value: May 15, 2013
+  qualifier: ''
+  span: WEDNESDAY, MAY 15, 2013 House of Representatives
+  url: https://www.govinfo.gov/content/pkg/CHRG-113hhrg80973/html/CHRG-113hhrg80973.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: quote
+  value: has been misconstrued
+  qualifier: ''
+  span: I made a statement in a Senate hearing that I think has been misconstrued.
+  url: https://www.govinfo.gov/content/pkg/CHRG-113hhrg80973/html/CHRG-113hhrg80973.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+  speaker: Eric Holder
+- id: c8
+  type: quote
+  value: But let me be very, very, very clear. Banks are not too big to jail.
+  qualifier: ''
+  span: But let me be very, very, very clear. Banks are not too big to jail.
+  url: https://www.govinfo.gov/content/pkg/CHRG-113hhrg80973/html/CHRG-113hhrg80973.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+  speaker: Eric Holder
+corrections:
+- date: '2026-12-24'
+  was: Holder was quoted as saying "if we do prosecute"; the entry said he revealed a Justice Department doctrine, and that as of May 2013 no Wall Street executive had been prosecuted for fraud over the crisis. It listed JPMorgan, Bank of America and Citigroup as actors.
+  now: 'The official transcript reads "if you do prosecute." The doctrine framing is removed. The no-prosecution sentence is removed: two Bear Stearns fund managers were tried for fraud and acquitted in 2009. The three banks are removed from actors.'
+  why: 'Hearing record: https://www.govinfo.gov/content/pkg/CHRG-113shrg26145/html/CHRG-113shrg26145.htm ; NPR, 2009: https://www.npr.org/2009/11/11/120300303/effort-to-prosecute-bear-stearns-execs-fails'
+  found_by: investigation-research, 2026-12-24
+verification: source-verified
 ---
 
-During a critical congressional testimony before the Senate Judiciary Committee on March 6, 2013, Attorney General Eric Holder revealed the Department of Justice's emerging doctrine of 'too big to jail', acknowledging that prosecuting certain financial institutions could potentially destabilize the national and global economy. This testimony marked a pivotal moment in post-financial crisis regulatory approach, where massive banks were effectively shielded from criminal prosecution due to their systemic economic importance.
+Attorney General Eric Holder testified before the Senate Judiciary Committee on March 6, 2013.
 
-## Testimony Details
+Sen. Chuck Grassley said, "I am concerned that we have a mentality of 'too big to jail' in the financial sector."
 
-In response to Senator Chuck Grassley (R-Iowa), who expressed concern about a "mentality of 'too big to jail' in the financial sector, spreading from fraud cases to terrorist financing to money laundering cases," Holder stated: "I am concerned that the size of some of these institutions becomes so large that it does become difficult for us to prosecute them when we are hit with indications that if we do prosecute — if we do bring a criminal charge — it will have a negative impact on the national economy, perhaps even the world economy. I think that is a function of the fact that some of these institutions have become too large."
+Holder answered, "I am concerned that the size of some of these institutions becomes so large that it does become difficult for us to prosecute them when we are hit with indications that if you do prosecute, if you do bring a criminal charge, it will have a negative impact on the national economy, perhaps even the world economy."
 
-## Reactions and Context
+He added, "Again, I am not talking about HSBC. This is just a more general comment."
 
-Senator Charles Grassley described Holder's remarks as "Stunning," saying "After hearing today's testimony, big bankers know that if they commit financial crimes, they can expect a passive response from the Justice Department." Senator Sherrod Brown (D-Ohio) tweeted that he was "shocked by AG Holder's statement that megabanks are too big to jail."
+Sen. Sherrod Brown called the testimony "shocking," Nonprofit Quarterly reported.
 
-Holder's comments followed news of the Justice Department's $1.9 billion settlement with HSBC concerning charges of money laundering related to terrorist financing and drug trafficking; the Justice Department chose not to prosecute the bank or any of its employees.
+At a House Judiciary hearing on May 15, 2013, Holder said his Senate statement "has been misconstrued."
 
-In May 2013, Holder sought to walk back his comments, telling lawmakers: "Let me be very, very, very clear. Banks are not too big to jail." However, to that date, no Wall Street executive had been prosecuted for fraud in connection with the financial crisis.
+He told that committee, "But let me be very, very, very clear. Banks are not too big to jail."
+
+Related: [[2012-12-11--hsbc-pays-9b-for-money-laundering-no-executives-ja]].
