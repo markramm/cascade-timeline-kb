@@ -28,6 +28,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.1.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c2
   type: figure
   value: fifteen
@@ -35,6 +37,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.23.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c3
   type: attribution
   value: FEDERATION FOR AMERICAN
@@ -42,6 +46,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.23.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c4
   type: date
   value: 287(g)
@@ -49,6 +55,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.1.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c5
   type: date
   value: November 25, 2026
@@ -56,6 +64,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.1.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: attribution
   value: Home Rule
@@ -63,6 +73,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.1.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c7
   type: attribution
   value: preliminary injunctive relief
@@ -70,6 +82,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.23.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c8
   type: attribution
   value: merits
@@ -77,6 +91,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.23.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c9
   type: date
   value: 11/04/26
@@ -84,6 +100,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.23.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 sources:
 - title: Complaint, Bourgault v. Hochul, No. 1:26-cv-01637 (N.D.N.Y.), Doc. 1
   url: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.1.0.pdf
@@ -106,6 +124,7 @@ corrections:
   now: Cut to the filing and the Nov. 4 ruling.
   why: https://storage.courtlistener.com/recap/gov.uscourts.nynd.155616/gov.uscourts.nynd.155616.23.0.pdf
   found_by: book source-note check, 2026-12-23
+verification: source-verified
 ---
 
 Fifteen New York county sheriffs sued Gov. Kathy Hochul, Attorney General Letitia James and the state in the Northern District of New York. The complaint is stamped filed 08/25/26. The Federation for American Immigration Reform is attorney for the plaintiffs.

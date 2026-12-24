@@ -164,7 +164,7 @@ termination paperwork may not yet have reached ICE. None of these is verified.
 
 ## Connects to
 
-[[2026-08-28--ice-own-roster-confirms-nine-ny-agencies-terminated-287g-docket-26cv1360-identified]]
+[[2026-08-25--ice-roster-lists-three-new-york-287g-agreements-at-state-deadline]]
 (prior pass — the docket number 26-cv-1360 it identified is confirmed correct by number, but its
 case-name attribution and Local Cops, Local Crimes Act characterization are corrected here)
 

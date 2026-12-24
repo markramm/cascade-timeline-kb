@@ -31,6 +31,8 @@ claims:
   url: https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-announce-lawsuit-against-rensselaer
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c3
   type: figure
   value: '12'
@@ -38,6 +40,8 @@ claims:
   url: https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-announce-lawsuit-against-rensselaer
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c4
   type: attribution
   value: only one
@@ -45,6 +49,8 @@ claims:
   url: https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-announce-lawsuit-against-rensselaer
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c5
   type: date
   value: July 24, 2026
@@ -52,6 +58,8 @@ claims:
   url: https://ag.ny.gov/sites/default/files/court-filings/new-york-v-kyle-bourgault-summons-2026.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: date
   value: August 27, 2026
@@ -59,6 +67,8 @@ claims:
   url: https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-announce-lawsuit-against-rensselaer
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 sources:
 - title: 287(g) Participating Agencies, ICE spreadsheet stamped 08252026pm (Internet Archive copy of Aug. 27)
   url: http://web.archive.org/web/20260827170608id_/https://www.ice.gov/file-download/download/public/208496
@@ -102,6 +112,7 @@ corrections:
   why: https://storage.courtlistener.com/recap/gov.uscourts.nynd.154967/gov.uscourts.nynd.154967.53.0_1.pdf
   found_by: book source-note check, 2026-12-23
 verification_note: The three New York rows and the nine absences are parsed from ICE's spreadsheet, which the claim gate cannot read; checked by hand 2026-12-23.
+verification: captured
 ---
 
 ICE's participating-agencies spreadsheet stamped August 25, 2026, lists three New York 287(g) agreements. Nassau County Police Department has a task force agreement, the Nassau County Sheriff's Office a warrant service officer agreement, and the Rensselaer County Sheriff's Office a jail enforcement agreement.

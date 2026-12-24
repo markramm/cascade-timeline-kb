@@ -2,39 +2,139 @@
 type: timeline_event
 id: 2026-05-20--new-mexico-immigrant-safety-act-hb9-takes-effect-bans-ice-detention-contracts
 date: '2026-05-20'
-title: "New Mexico Immigrant Safety Act HB9 Takes Effect, Barring Every Public Entity From ICE Detention Contracts"
+title: New Mexico's Immigrant Safety Act Takes Effect, Barring Public Bodies From ICE Detention Agreements
 importance: 8
 status: confirmed
 tags:
-  - detention-igsa
-  - state-resistance
-  - state-preemption-fight
-  - new-mexico
-  - detention-industrial-complex
+- detention-igsa
+- state-resistance
+- state-preemption-fight
+- new-mexico
+- detention-industrial-complex
 actors:
-  - New Mexico Legislature
-  - Torrance County Commission
-  - Cibola County
-  - CoreCivic
-  - U.S. Immigration and Customs Enforcement
-  - Department of Homeland Security
+- New Mexico Legislature
+- Torrance County Commission
+- Cibola County
+- CoreCivic
+- U.S. Immigration and Customs Enforcement
+- Department of Homeland Security
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: May 20, 2026
+  span: The Immigrant Safety Act took effect on May 20, 2026.
+  url: https://www.aclu-nm.org/app/uploads/2026/10/1.pdf
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: date
+  value: February 5, 2026
+  span: Governor Michelle Lujan Grisham signed the Immigrant Safety Act into law on February 5, 2026.
+  url: https://www.aclu-nm.org/app/uploads/2026/10/1.pdf
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: attribution
+  value: terminate
+  span: civil immigration violations shall, upon the effective date 15 of the Immigrant Safety Act, terminate the agreement upon the 16 earliest date permissible under the terms of the agreement,
+  url: https://www.nmlegis.gov/Sessions/26%20Regular/final/HB0009.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: attribution
+  value: 1357(g)
+  span: investigate, apprehend, detain or transport individuals 11 pursuant to 8 U.S.C. Section 1357(g) or 8 C.F.R. Section 12 287.7.
+  url: https://www.nmlegis.gov/Sessions/26%20Regular/final/HB0009.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: date
+  value: May 8, 2026
+  span: on May 8, 2026, the United States brought this
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nmd.556255/gov.uscourts.nmd.556255.117.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: attribution
+  value: pending
+  span: That motion is fully briefed and pending a
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nmd.556255/gov.uscourts.nmd.556255.117.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: attribution
+  value: denied
+  span: the state Supreme Court denied a New Mexico Department of Justice request to intervene and stop Otero County from contracting
+  url: https://www.ksfr.org/news/2026-04-17/nm-supreme-court-declines-ags-request-to-intervene-in-otero-county-ice-detention-contract
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: date
+  value: March 26, 2026
+  span: On March 26, 2026, the Cibola County Board of Commissioners approved letters
+  url: https://www.aclu-nm.org/app/uploads/2026/10/1.pdf
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: date
+  value: April 16, 2026
+  span: The New Mexico Supreme Court on April 16, 2026, denied the state Department of Justice’s request to prevent Otero County from executing a federal immigrant detention contract.
+  url: https://www.ksfr.org/news/2026-04-17/nm-supreme-court-declines-ags-request-to-intervene-in-otero-county-ice-detention-contract
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 sources:
-  - title: "Torrance County extends ICE detention contract day after Legislature votes to ban such agreements"
-    url: "https://sourcenm.com/2026/02/04/torrance-county-extends-ice-detention-contract-day-after-legislature-votes-to-ban-such-agreements/"
-    publisher: Source New Mexico
-    date: '2026-02-04'
-    tier: 2
-  - title: "Torrance County votes to extend ICE contract, potentially for last time"
-    url: "https://sourcenm.com/briefs/torrance-county-votes-to-extend-ice-contract-potentially-for-last-time/"
-    publisher: Source New Mexico
-    date: '2026-02-04'
-    tier: 2
+- title: House Bill 9 (2026), Immigrant Safety Act, final text
+  url: https://www.nmlegis.gov/Sessions/26%20Regular/final/HB0009.pdf
+  outlet: New Mexico Legislature
+  date: '2026-02-05'
+  tier: 1
+- title: New Mexico Immigrant Law Center v. ICE, complaint
+  url: https://www.aclu-nm.org/app/uploads/2026/10/1.pdf
+  outlet: ACLU of New Mexico (court filing)
+  date: '2026-10-16'
+  tier: 1
+- title: United States v. New Mexico, Doc. 117 (D.N.M. 1:26-cv-01471)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nmd.556255/gov.uscourts.nmd.556255.117.0.pdf
+  outlet: D.N.M. via CourtListener
+  date: '2026-12-23'
+  tier: 1
+- title: NM Supreme Court declines AG's request to intervene in Otero County ICE detention contract
+  url: https://www.ksfr.org/news/2026-04-17/nm-supreme-court-declines-ags-request-to-intervene-in-otero-county-ice-detention-contract
+  outlet: KSFR / Source New Mexico
+  date: '2026-04-17'
+  tier: 2
+corrections:
+- date: '2026-12-23'
+  was: '"As of reporting, DHS had not filed a preemption challenge to the statute" and no court had been asked whether HB9 reaches active contracts.'
+  now: The United States sued on May 8, 2026, before the effective date, and the state Supreme Court denied the AG's petition on Otero County on April 16.
+  why: https://storage.courtlistener.com/recap/gov.uscourts.nmd.556255/gov.uscourts.nmd.556255.117.0.pdf
+  found_by: book source-note check, 2026-12-23
+verification: source-verified
 ---
 
-New Mexico's Immigrant Safety Act, HB9, took effect on May 20, 2026, prohibiting all public entities in the state — counties, municipalities, and sheriffs — from contracting with ICE to detain immigrants. The law converts a state policy position into an operative bar on intergovernmental service agreements at the level of government that actually signs them, and it is the mechanism the corpus has watched counties elsewhere race to get ahead of. Cibola County began formal withdrawal from its ICE detention contract. As of reporting, DHS had not filed a preemption challenge to the statute.
+New Mexico's Immigrant Safety Act took effect on May 20, 2026. Gov. Michelle Lujan Grisham had signed it on February 5, 2026.
 
-The effective date is a separate occurrence from the legislative fight that produced it. Canon already records the Torrance County Commission's February 4, 2026 vote to extend its CoreCivic-operated IGSA twelve hours after the New Mexico Senate passed the bill ([[2026-02-04--torrance-county-nm-corecivic-igsa-extension-12-hours-after-ban]]) — a lock-in move whose validity is exactly what May 20 puts in question. Whether HB9 grandfathers active contracts, which is Torrance's position, or bars enforcement of existing ones remains an open question on the record rather than a resolved one; nothing in the reporting settles it, and no court has yet been asked to.
+The law requires public bodies to terminate existing agreements to detain people for federal civil immigration violations at the earliest date their terms permit. It also bars agreements under 8 U.S.C. 1357(g). It binds public bodies, not private companies. ICE's direct CoreCivic contract for Torrance and Cibola was already in effect ([[2026-05-01--corecivic-direct-federal-contract-torrance-cibola-bypasses-nm-hb9]]). Cibola County had approved termination letters on March 26, 2026.
 
-New Mexico is now the test case for whether a state can foreclose county-level ICE detention outright, and the corpus records counties on both sides of the line — Otero County renewed its IGSA in defiance of the state ban ([[2026-07-01--otero-county-nm-renews-igsa-defies-state-detention-ban]]), while Cumberland County, Maine terminated its own agreement without a state mandate ([[2026-04-21--cumberland-county-me-terminates-ice-igsa]]). The absence of a federal preemption filing is itself the thing to watch: it is a gap in the record as of reporting, not evidence that DHS accepts the statute.
+On April 16, 2026, the New Mexico Supreme Court denied the state Justice Department's request to stop Otero County from contracting with federal immigration authorities.
 
-**2026-08-27 correction:** Two claims above are now superseded by verified primary sourcing. First, for Torrance and Cibola specifically, "whether HB9 grandfathers active contracts... remains an open question" is resolved — it was never tested, because ICE and CoreCivic executed a direct sole-source federal contract effective 2026-05-01 (nineteen days before this entry's date) that removed both counties as contracting parties entirely, mooting the grandfather question for these two facilities. See [[2026-05-01--corecivic-direct-federal-contract-torrance-cibola-bypasses-nm-hb9]] (USAspending PIID `70CDCR26D00000029`, primary source). Second, "DHS had not filed a preemption challenge" is outdated: the detention-pipeline site's research (last updated 2026-08-19) documents DOJ suing New Mexico over HB9 on 2026-05-08. That suit and the direct-contract bypass are two distinct mechanisms — the lawsuit targeted the statute broadly and enabled Otero County's continued defiance; the direct contract mooted the statute's reach for Torrance/Cibola without needing a court ruling.
+The United States brought a lawsuit over the law on May 8, 2026. As of late December, the state's motion to dismiss the amended complaint was pending.
