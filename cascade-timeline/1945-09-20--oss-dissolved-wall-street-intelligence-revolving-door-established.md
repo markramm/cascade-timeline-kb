@@ -1,45 +1,169 @@
 ---
 type: timeline_event
-id: 1945-10-01--oss-dissolved-wall-street-intelligence-revolving-door-established
-date: 1945-09-20
-title: 'Truman Signs Executive Order 9621 Dissolving OSS: Wall Street Intelligence Elite Returns to Private Sector'
-importance: 9
-actors:
-- Harry Truman
-- William Donovan
-- Allen Dulles
-- William Casey
-capture_lanes:
-- Intelligence Penetration
-- Corporate Capture
-- Regulatory Capture
+id: 1945-09-20--oss-dissolved-wall-street-intelligence-revolving-door-established
+date: '1945-09-20'
+title: Truman Orders the Office of Strategic Services Terminated
+importance: 7
 status: confirmed
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: September 20, 1945
+  qualifier: abolishing
+  span: President Truman issued an Executive Order abolishing the OSS on September 20, 1945.
+  url: https://archive.org/details/pdfy-UM4X5C4pdvn8FqLd
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: figure
+  value: '9621'
+  qualifier: Executive Order
+  span: On 20 September 1945, Truman signed Executive Order 9621, dissolving the OSS effective 1 October 1945.
+  url: https://www.nps.gov/articles/postwar-period-end-of-the-oss-and-return-to-the-park-service.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: date
+  value: October 1, 1945
+  qualifier: effective
+  span: effective as of the opening of business October 1, 1945
+  url: https://history.state.gov/historicaldocuments/frus1945-50Intel/d14
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: date
+  value: December 31, 1945
+  qualifier: abolished
+  span: The Interim Research and Intelligence Service shall be abolished as of the close of business December 31, 1945
+  url: https://history.state.gov/historicaldocuments/frus1945-50Intel/d14
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: attribution
+  value: Department of War
+  qualifier: All functions
+  span: All functions of the Office not transferred by paragraph 1 of this order, together with all personnel, records, property, and funds of the Office not so transferred, are transferred to the Department of War
+  url: https://history.state.gov/historicaldocuments/frus1945-50Intel/d14
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: attribution
+  value: Strategic Services Unit
+  qualifier: remnant
+  span: the remnant of OSS's clandestine collection capability rested with the Strategic Services Unit (SSU) , then in the War Department
+  url: https://archive.org/details/pdfy-UM4X5C4pdvn8FqLd
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: American Gestapo
+  qualifier: warned
+  span: warned that it could become an “American Gestapo.”
+  url: https://www.nps.gov/articles/postwar-period-end-of-the-oss-and-return-to-the-park-service.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: attribution
+  value: FBI and military intelligence agencies
+  qualifier: leaked
+  span: as intended by the FBI and military intelligence agencies that leaked it to the press, prevented any chance of the President immediately supporting Donovan’s proposal
+  url: https://www.nps.gov/articles/postwar-period-end-of-the-oss-and-return-to-the-park-service.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: date
+  value: January 22, 1946
+  qualifier: President Truman
+  span: on January 22, 1946, President Truman issued an Executive Order creating the Central Intelligence Group (CIG)
+  url: https://archive.org/details/pdfy-UM4X5C4pdvn8FqLd
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: figure
+  value: one-third
+  qualifier: approximately
+  span: in 1947, the year of the CIA's establishment, approximately one-third of the CIA's personnel were OSS velterans
+  url: https://archive.org/details/pdfy-UM4X5C4pdvn8FqLd
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+actors:
+- Harry S. Truman
+- Office of Strategic Services
 sources:
-- title: "Executive Order 9621 — Termination of the Office of Strategic Services"
-  outlet: Federal Register
+- title: 'Executive Order 9621: Termination of the Office of Strategic Services and Disposition of Its Functions'
+  url: https://history.state.gov/historicaldocuments/frus1945-50Intel/d14
+  outlet: FRUS 1945-1950, Emergence of the Intelligence Establishment, Document 14, U.S. Department of State
   tier: 1
-- title: "Legacy of Ashes: The History of the CIA"
-  outlet: Tim Weiner / Doubleday
+  date: '1945-09-20'
+- title: 'Church Committee Final Report, Book I: Foreign and Military Intelligence (scanned full text)'
+  url: https://archive.org/details/pdfy-UM4X5C4pdvn8FqLd
+  outlet: U.S. Senate, via Internet Archive
   tier: 1
-- title: "The Very Best Men: The Daring Early Years of the CIA"
-  outlet: Evan Thomas / Simon & Schuster
-  tier: 1
+  date: '1976-04-26'
+- title: 'Postwar Period: End of the OSS and Return to the Park Service'
+  url: https://www.nps.gov/articles/postwar-period-end-of-the-oss-and-return-to-the-park-service.htm
+  outlet: National Park Service
+  tier: 2
+  date: null
 tags:
 - oss
-- cia
-- revolving-door
-- wall-street
+- intelligence-founding
 - donovan
-- dulles
-- intelligence-privatization
+capture_lanes:
+- Intelligence Penetration
+previous_ids:
+- 1945-10-01--oss-dissolved-wall-street-intelligence-revolving-door-established
+corrections:
+- date: '2026-12-24'
+  was: The Times-Herald article appeared February 19, 1945, and was leaked by Hoover.
+  now: The National Park Service history dates the story to February 9, 1945, and says the FBI and military intelligence agencies leaked it; the claim that Hoover handed it over personally is one officer's report there.
+  why: https://www.nps.gov/articles/postwar-period-end-of-the-oss-and-return-to-the-park-service.htm
+  found_by: research tick 1224a, checked against the record
+- date: '2026-12-24'
+  was: The proposal memo was said to compare the proposed service to a "Gestapo".
+  now: The comparison was made by the newspaper story, not the memo.
+  why: https://www.nps.gov/articles/postwar-period-end-of-the-oss-and-return-to-the-park-service.htm
+  found_by: research tick 1224a, checked against the record
+- date: '2026-12-24'
+  was: The entry said the OSS dispersal created the original intelligence revolving door, that Allen Dulles gathered a group of Wall Street bankers and lawyers to design the CIA, that the OSS director and William Casey moved through private firms, and that the OSS had 13,000 personnel.
+  now: Removed; no source read for this entry states them. The title no longer says a revolving door was established.
+  why: https://archive.org/details/pdfy-UM4X5C4pdvn8FqLd
+  found_by: research tick 1224a, checked against the record
+- date: '2026-12-24'
+  was: The research branch became the State Department Bureau of Intelligence and Research.
+  now: The order moved it to an Interim Research and Intelligence Service to be abolished December 31, 1945.
+  why: https://history.state.gov/historicaldocuments/frus1945-50Intel/d14
+  found_by: research tick 1224a, checked against the record
 ---
 
-On September 20, 1945, President Truman signs Executive Order 9621, dissolving the Office of Strategic Services effective October 1, 1945 — giving the agency just ten days to wind down. Intelligence functions are scattered: the Research and Analysis Branch transfers to the State Department (becoming the Bureau of Intelligence and Research), while clandestine intelligence and covert action elements move to the War Department's newly created Strategic Services Unit (SSU) under Brigadier General John Magruder. The OSS's 13,000 personnel are rapidly demobilized.
+On September 20, 1945, President Truman signed Executive Order 9621, terminating the Office of Strategic Services, effective October 1, 1945.
 
-Truman had been fed disinformation about the OSS by J. Edgar Hoover. A February 19, 1945 article in the *Washington Times-Herald* — leaked by Hoover — published Donovan's secret November 18, 1944 memo to FDR proposing a permanent centralized civilian intelligence service, comparing it to a "Gestapo." The leak torpedoed public support, and after FDR's death Donovan's political position weakened further.
+The order moved the Research and Analysis and Presentation branches to a new Interim Research and Intelligence Service at the State Department, to be abolished December 31, 1945. The rest of the OSS went to the War Department. There the remaining clandestine collection capability sat with the Strategic Services Unit.
 
-The dissolution creates the original intelligence revolving door. William "Wild Bill" Donovan — who built the OSS from his position as a Wall Street lawyer at Donovan, Leisure, Newton & Irvine — returns to his firm and immediately lobbies for a permanent civilian intelligence agency. Truman, wary of the Gestapo comparison, initially rejected the concept, creating the interim Central Intelligence Group in January 1946. But the institutional momentum Donovan and his allies created proves irresistible: by February 1947, Truman asks Congress to approve plans for a CIA "along the lines Donovan had proposed."
+In February 1945 the Washington Times-Herald reported on the OSS director's proposal for a postwar intelligence service and warned that it could become an "American Gestapo." A National Park Service history says the FBI and military intelligence agencies leaked the proposal to the press.
 
-The OSS alumni network that disperses into the private sector in 1945-1947 will shape American intelligence for the next four decades. Allen Dulles returns to Sullivan & Cromwell (Wall Street's premier international law firm) before becoming CIA Director (1953-1961). William Casey moves between law, finance, and government before becoming CIA Director under Reagan (1981-1987). The pattern Donovan establishes — elite professionals moving from prestigious private-sector positions into intelligence, building the apparatus, returning to the private sector, then re-entering government at higher levels — becomes the permanent operating model of the intelligence community.
+The Church Committee reported that on January 22, 1946, Truman issued an order creating the Central Intelligence Group. It also reported that in 1947 approximately one-third of the CIA's personnel were OSS veterans.
 
-When the National Security Act of 1947 creates the CIA — signed by Truman on July 26, 1947, with the agency officially standing up on September 18 — the agency's culture, personnel networks, and institutional assumptions are shaped by OSS alumni who maintained their connections through Wall Street law firms, social clubs, and corporate boards during the two-year interregnum. A third of the CIA's initial personnel are OSS veterans. When Allen Dulles is assigned to draft the organizational proposal, he creates an advisory group of half a dozen men — all Wall Street investment bankers and lawyers. The CIA is not built from scratch — it is reassembled from a network that never fully dissolved, one that moved fluidly between government service and private-sector positions. This fluidity, initially a feature of elite patriotic service, becomes the structural foundation for the intelligence-industrial complex that emerges after the Cold War.
+See [[1947-09-18--cia-founded-national-security-act-implementation]].
