@@ -1,88 +1,261 @@
 ---
 type: timeline_event
 id: 2020-02-20--stone-sentencing-controversy
-date: 2020-02-20
-title: DOJ Overrules Prosecutors' Roger Stone Sentencing Recommendation After Trump Tweet
+date: '2020-02-20'
+title: Roger Stone gets 40 months after the Justice Department replaces prosecutors' 7-to-9-year filing hours after a Trump tweet
 importance: 8
-status: confirmed
-tags:
-- doj-corruption
-- mueller-investigation
-- roger-stone
-- sentencing
-- barr-obstruction
-- prosecutorial-independence
-- trump-interference
 actors:
 - Roger Stone
 - Donald Trump
 - William Barr
-- Aaron Zelinsky
-- Jonathan Kravis
 - Amy Berman Jackson
-- Adam Jed
-- Michael Marando
-sources:
-- url: https://www.npr.org/2020/02/11/804888522/doj-to-revise-sentencing-request-for-roger-stone-following-trump-tweet
-  title: Prosecutors Quit After DOJ Seeks 'Less' Prison Time For Trump Ally Roger Stone
-  date: 2020-02-11
-  tier: 1
-  outlet: NPR
-- url: https://www.npr.org/2020/02/20/807099176/roger-stone-sentenced-to-3-years-amid-furor-over-trump-involvement-in-doj-cases
-  title: Roger Stone Sentenced To More Than 3 Years Amid Furor Over Trump And DOJ
-  date: 2020-02-20
-  tier: 1
-  outlet: NPR
-- url: https://www.nbcnews.com/politics/politics-news/doj-backpedalling-sentencing-recommendation-trump-ally-roger-stone-n1134961
-  title: All four Roger Stone prosecutors resign from case after DOJ backpedals on sentencing recommendation
-  date: 2020-02-11
-  tier: 2
-  outlet: NBC News
-- url: https://www.cnn.com/2020/02/11/politics/roger-stone-sentencing-justice-department/index.html
-  title: All 4 federal prosecutors quit Stone case after DOJ overrules prosecutors on sentencing request
-  date: 2020-02-11
-  tier: 2
-  outlet: CNN
+tags:
+- doj
+- roger-stone
+- sentencing
+- mueller-investigation
+- prosecutorial-independence
 capture_lanes:
 - Regulatory Capture
 - Systematic Corruption
 - Intelligence Penetration
+sources:
+- title: Investigation of the Department's handling of the sentencing recommendation in United States v. Roger Stone, Report 24-081
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  outlet: DOJ Office of the Inspector General
+  date: '2024-07-24'
+  tier: 1
+- title: Trump associate Roger Stone sentenced to 3 years, 4 months in prison
+  url: https://www.nbcnews.com/politics/justice-department/trump-associate-roger-stone-sentenced-3-years-4-months-prison-n1138516
+  outlet: NBC News
+  date: '2020-02-20'
+  tier: 2
+- title: Statement from the Press Secretary Regarding Executive Grant of Clemency for Roger Stone, Jr.
+  url: https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-regarding-executive-grant-clemency-roger-stone-jr/
+  outlet: The White House
+  date: '2020-07-10'
+  tier: 1
+- title: Statement from the Press Secretary Regarding Executive Grants of Clemency
+  url: https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-regarding-executive-grants-clemency-122320/
+  outlet: The White House
+  date: '2020-12-23'
+  tier: 1
+status: confirmed
+corrections:
+- date: '2026-12-24'
+  was: Senior Justice Department officials ordered a revised memorandum within hours of, and in response to, Trump's tweet.
+  now: Barr said the recommendation needed to be fixed the evening of Feb. 10, before the tweets; the second memorandum was filed at his direction hours after them.
+  why: 'Inspector General Report 24-081: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The inspector general acknowledged the appearance of impropriety was severe.
+  now: The report calls the handling "highly unusual" and reports no evidence of improper political influence.
+  why: 'Inspector General Report 24-081: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: A pardon erased the conviction, and unbound commentary on corruption, motives, Zelinsky's testimony and Jackson's "the truth still matters" remark.
+  now: Cut as unbound or commentary.
+  why: 'Rebuilt from the record: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf'
+  found_by: editorial verification, 2026-12-24
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: February 20, 2020
+  qualifier: ''
+  span: Stone’s sentencing hearing occurred on February 20, 2020.
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: 87 to 108
+  qualifier: ''
+  span: Guidelines or USSG), which the government submitted yielded a Guidelines range of 87 to 108 months of incarceration.
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: horrible and very unfair situation
+  qualifier: ''
+  span: This is a horrible and very unfair situation. The real crimes
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: attribution
+  value: Barr expressed
+  qualifier: ''
+  span: Barr expressed to members of his staff that the recommendation reported in the media did not reflect what he and Shea discussed earlier that day
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: attribution
+  value: shortly after midnight
+  qualifier: ''
+  span: Several hours later, shortly after midnight on February 11, then President Trump issued tweets
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: attribution
+  value: at the direction of
+  qualifier: ''
+  span: Hours later, at the direction of then Attorney General William Barr, the DC USAO filed a “supplemental and amended” sentencing memorandum
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: figure
+  value: all four
+  qualifier: ''
+  span: all four members of the government’s trial team withdrew their appearances in the Stone case, and one of them resigned from the Department.
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: figure
+  value: 40 months
+  qualifier: ''
+  span: The court sentenced Stone to 40 months of incarceration.
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: quote
+  value: He was prosecuted for covering up for the president
+  qualifier: ''
+  span: He was prosecuted for covering up for the president
+  url: https://www.nbcnews.com/politics/justice-department/trump-associate-roger-stone-sentenced-3-years-4-months-prison-n1138516
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: attribution
+  value: did not identify documentary
+  qualifier: ''
+  span: did not identify documentary or testimonial evidence that the actions and decisions of those involved in the preparation and filing of the first and second sentencing memoranda were affected by improper political considerations or influence.
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: attribution
+  value: highly unusual
+  qualifier: ''
+  span: We recognize that the Department’s handling of the sentencing in the Stone case was highly unusual
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: quote
+  value: for taking charge of a case that was totally out of control
+  qualifier: ''
+  span: Attorney General Bill Barr for taking charge of a case that was totally out of control
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c13
+  type: date
+  value: July 10, 2020
+  qualifier: ''
+  span: On July 10, 2020, before Stone surrendered to begin service of this sentence
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c14
+  type: quote
+  value: There was never any collusion
+  qualifier: ''
+  span: There was never any collusion between the Trump Campaign, or the Trump Administration, with Russia.
+  url: https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-regarding-executive-grant-clemency-roger-stone-jr/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c15
+  type: date
+  value: December 23, 2020
+  qualifier: ''
+  span: 'Issued on: December 23, 2020 Today, President Donald J. Trump'
+  url: https://trumpwhitehouse.archives.gov/briefings-statements/statement-press-secretary-regarding-executive-grants-clemency-122320/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c16
+  type: date
+  value: February 10
+  qualifier: ''
+  span: Then, on February 10, 2020, the day the DC
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c17
+  type: quote
+  value: fixed
+  qualifier: ''
+  span: and his view that it needed to be “fixed.”
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c18
+  type: figure
+  value: 7 to 9
+  qualifier: ''
+  span: the prosecutors calculated the guidelines range as 7 to 9 years
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c19
+  type: quote
+  value: a horrible and very unfair situation
+  qualifier: ''
+  span: This is a horrible and very unfair situation.
+  url: https://www.oversight.gov/sites/default/files/documents/reports/2024-07/24-081.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+verification: source-verified
 ---
 
-On February 20, 2020, federal Judge Amy Berman Jackson sentenced Roger Stone, longtime Trump adviser and political operative, to 40 months in prison for lying to Congress, witness tampering, and obstruction of justice. The sentencing came at the conclusion of an unprecedented political controversy that exposed deep corruption within the Department of Justice under Attorney General William Barr. Just days before sentencing, DOJ leadership overruled career prosecutors' sentencing recommendation hours after President Trump tweeted his displeasure, prompting all four prosecutors on the case to withdraw in protest—an extraordinary rebuke of political interference in criminal justice.
+On February 20, 2020, Judge Amy Berman Jackson sentenced Roger Stone to 40 months in prison for obstruction, false statements to Congress and witness tampering. "He was prosecuted for covering up for the president," she said.
 
-## The Original Sentencing Recommendation
+Career prosecutors had filed a memorandum on February 10 pointing to a guidelines range of 87 to 108 months. Attorney General William Barr told his staff that evening that it needed to be "fixed." Shortly after midnight, Trump tweeted that it was "a horrible and very unfair situation." Hours later, at Barr's direction, the U.S. Attorney's Office filed a second memorandum calling a sentence in that range excessive. All four trial prosecutors withdrew from the case, and one resigned from the Justice Department. Trump then tweeted congratulations to Barr "for taking charge of a case that was totally out of control."
 
-On February 10, 2020, federal prosecutors filed a sentencing memorandum recommending that Stone serve between seven and nine years in prison based on federal sentencing guidelines. The recommendation reflected Stone's conviction on seven felony counts: one count of obstruction of a congressional proceeding, five counts of making false statements to Congress, and one count of witness tampering. The prosecutors—Aaron Zelinsky, Jonathan Kravis, Adam Jed, and Michael Marando, several of whom had served on Robert Mueller's Special Counsel team—detailed how Stone had threatened radio host Randy Credico (a potential witness) using Godfather references and instructions to "do a Frank Pentangeli," referencing a character who lies to Congress.
+**What the inquiry did not establish.** In July 2024 the Justice Department's inspector general reported that it did not identify evidence that improper political considerations affected either memorandum. It found that Barr stated his position before Trump's tweets, and it called the department's handling "highly unusual." Barr declined an interview.
 
-The recommendation followed standard DOJ guidelines and reflected the seriousness of Stone's obstruction of the House Intelligence Committee's investigation into Russian interference in the 2016 election. Stone had lied about his role as an intermediary between the Trump campaign and WikiLeaks regarding stolen Democratic emails.
-
-## Trump's Public Intervention
-
-On February 11, 2020, President Trump tweeted: "This is a horrible and very unfair situation. The real crimes were on the other side, as nothing happens to them. Cannot allow this miscarriage of justice!" Trump attacked the prosecutors' recommendation as a "miscarriage of justice" and called for intervention. Within hours of Trump's tweet, senior DOJ officials ordered the submission of a revised sentencing memorandum calling for a substantially reduced sentence.
-
-While DOJ officials claimed the decision was made before Trump's tweet, the timing—and the fact that the reversal came just hours after the president's public demand—created unmistakable appearances of corruption. Trump later tweeted congratulations to Attorney General Barr "for taking charge of a case that was totally out of control."
-
-## Mass Prosecutor Withdrawal
-
-In an extraordinary protest, all four prosecutors on the Stone case withdrew on February 11, 2020. Aaron Zelinsky, who had been a senior Mueller prosecutor, withdrew from the case and resigned from his position at the U.S. Attorney's Office for the District of Columbia, returning to his permanent post in Maryland. Jonathan Kravis, a career prosecutor, resigned from the Justice Department entirely. Adam Jed and Michael Marando also withdrew from the case. The mass withdrawal was unprecedented in modern DOJ history and sent a clear message that career prosecutors viewed the intervention as corrupt political interference.
-
-Zelinsky later testified before the House Judiciary Committee that he was told the acting U.S. Attorney for D.C. was receiving pressure from the "highest levels" of the DOJ to reduce Stone's sentence and that prosecutors were instructed to give Stone favorable treatment due to his relationship with the president.
-
-## Judge Jackson's Sentencing Decision
-
-On February 20, 2020, Judge Jackson sentenced Stone to 40 months (3 years and 4 months) in prison, a $20,000 fine, and two years of supervised release. In her remarks from the bench, Jackson directly addressed the political controversy, stating: "The truth still exists. The truth still matters." She noted that Stone "was not prosecuted, as some have complained, for standing up for the president. He was prosecuted for covering up for the president."
-
-Jackson agreed that the original 7-9 year recommendation was higher than necessary but also rejected the defense's request for probation. Her sentence fell between the two recommendations but was closer to the revised DOJ position. Notably, Jackson criticized the public discourse around the case, implicitly rebuking both Trump's interference and Barr's intervention while maintaining the independence of the judiciary.
-
-## Commutation and Pardon
-
-Stone never served his prison sentence. On July 10, 2020, just days before he was scheduled to report to prison, President Trump commuted Stone's sentence, eliminating the prison time while leaving the conviction in place. Trump cited Stone's age, health, and the "Russia hoax" as justifications. On December 23, 2020, Trump granted Stone a full pardon, erasing his conviction entirely.
-
-## Accountability Implications
-
-The Roger Stone sentencing controversy represented one of the clearest examples of presidential and DOJ corruption in modern American history. The sequence of events—Trump's public demand for leniency, DOJ's immediate reversal, and the mass prosecutor withdrawal—demonstrated that under Barr's leadership, the Justice Department had become an instrument of presidential will rather than an independent arbiter of justice.
-
-The case exposed how Attorney General Barr systematically intervened in cases involving Trump allies, including Stone, Michael Flynn, and Paul Manafort, undermining prosecutorial independence and the rule of law. The mass resignation of career prosecutors was a historic act of professional resistance, but it ultimately failed to prevent the corrupt outcome. Stone received special treatment solely because of his relationship with Trump, got his sentence commuted before serving a day, and was ultimately pardoned entirely—a complete corruption of the criminal justice system.
-
-The DOJ Inspector General later investigated whether the sentencing recommendation reversal was influenced by improper considerations but found no direct evidence of misconduct, though the report acknowledged the appearance of impropriety was severe. Critics noted that the investigation was limited in scope and did not address the broader pattern of Barr's interventions in cases involving Trump associates. The Stone sentencing remains a case study in how presidential corruption can penetrate and undermine the independence of federal law enforcement.
+**Later.** Trump commuted the sentence on July 10, 2020, before Stone reported to prison; the White House said "There was never any collusion" and that Stone maintained his innocence. Trump pardoned him on December 23, 2020.
