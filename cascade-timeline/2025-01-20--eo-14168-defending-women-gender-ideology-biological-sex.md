@@ -148,7 +148,7 @@ corrections:
 verification: source-verified
 ---
 
-On January 20, 2025, President Trump signed Executive Order 14168,. It states that it is federal policy "to recognize two sexes, male and female," and defines female and male by the reproductive cell a person's sex produces, as of conception.
+On January 20, 2025, President Trump signed Executive Order 14168. It states that it is federal policy "to recognize two sexes, male and female," and defines female and male by the reproductive cell a person's sex produces, as of conception.
 
 The order directs that identification documents, including passports and visas, reflect sex as so defined. It tells agencies to stop requesting gender identity on forms. It directs the Attorney General and the Secretary of Homeland Security to ensure that "males are not detained in women's prisons or housed in women's detention centers." It bars Bureau of Prisons spending on medical treatment to change an inmate's appearance to that of the opposite sex. The order's text gives its reason as defending women's rights and freedom of conscience.
 
