@@ -72,7 +72,6 @@ claims:
 actors:
 - J.D. Vance
 - Peter Thiel
-- Eric Schmidt
 - Marc Andreessen
 - Scott Dorsey
 - Colin Greenspon
@@ -117,6 +116,10 @@ connections:
 - 2016-01-01--vance-joins-mithril-capital
 - 2022-04-25--thiel-gives-protect-ohio-values-pac-15-million-in-three-contributions
 - 2024-07-15--vance-vp-nomination
+event_date_claim: c7
+date_precision: year
 ---
 
-J.D. Vance's venture firm, Narya Capital, is based in Cincinnati. By January 2020 it had raised $93 million in commitments for its debut fund, short of a $125 million goal. The fund counted 38 investors, among them Peter Thiel, Marc Andreessen, Eric Schmidt and Scott Dorsey. A former Mithril colleague joined Vance as co-founder and partner.
+J.D. Vance's venture firm, Narya Capital, is based in Cincinnati. By January 2020 it had raised $93 million in commitments for its debut fund, short of a $125 million goal. The fund counted 38 investors, among them Peter Thiel, Marc Andreessen and ExactTarget co-founder Scott Dorsey. A former Mithril colleague joined Vance as co-founder and partner.
+
+The fund's Form D, filed in January 2020, gives 2019 as the year the fund entity was organized.
