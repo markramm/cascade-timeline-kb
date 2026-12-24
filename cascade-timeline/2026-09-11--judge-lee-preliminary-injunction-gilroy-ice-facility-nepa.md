@@ -40,7 +40,7 @@ sources:
   publisher: N.D. Cal. (RECAP)
   date: '2026-10-14'
   tier: 1
-verification: captured
+verification: source-verified
 event_date_claim: c1
 claims:
 - id: c1
@@ -50,6 +50,8 @@ claims:
   url: https://oag.ca.gov/system/files/attachments/press-docs/pi-order_0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c2
   type: quote
   value: shall pause construction, demolition, and development activities, except for
@@ -57,6 +59,8 @@ claims:
   url: https://oag.ca.gov/system/files/attachments/press-docs/pi-order_0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c3
   type: quote
   value: activities necessary to address immediate safety concerns
@@ -64,6 +68,8 @@ claims:
   url: https://oag.ca.gov/system/files/attachments/press-docs/pi-order_0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c4
   type: quote
   value: not enjoined from engaging in the preparation
@@ -71,6 +77,8 @@ claims:
   url: https://oag.ca.gov/system/files/attachments/press-docs/pi-order_0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c5
   type: quote
   value: pending further order of this Court
@@ -78,6 +86,8 @@ claims:
   url: https://oag.ca.gov/system/files/attachments/press-docs/pi-order_0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: quote
   value: facially implausible that the categorical exclusion applies
@@ -85,6 +95,8 @@ claims:
   url: https://oag.ca.gov/system/files/attachments/press-docs/pi-order_0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c7
   type: quote
   value: invoked an inapposite categorical exclusion
@@ -92,6 +104,8 @@ claims:
   url: https://oag.ca.gov/system/files/attachments/press-docs/pi-order_0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c8
   type: date
   value: 30, 2026
@@ -99,6 +113,8 @@ claims:
   url: https://oag.ca.gov/system/files/attachments/press-docs/pi-order_0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c9
   type: figure
   value: $1,000
@@ -106,6 +122,8 @@ claims:
   url: https://oag.ca.gov/system/files/attachments/press-docs/pi-order_0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c10
   type: quote
   value: properly confined to the portion of the property covered by the federal lease
@@ -113,6 +131,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.cand.471901/gov.uscourts.cand.471901.81.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c11
   type: figure
   value: ECG6
@@ -120,6 +140,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.cand.471901/gov.uscourts.cand.471901.81.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 corrections:
 - date: '2026-12-23'
   was: Dated September 12, 2026.

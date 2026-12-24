@@ -38,7 +38,7 @@ related_events:
   - 2026-07-01--arizona-ag-stipulation-pauses-surprise-warehouse-ice-conversion
   - 2026-03-06--ice-awards-gardaworld-313m-surprise-arizona-contract
   - 2026-01-23--dhs-purchases-rockefeller-surprise-az-warehouse
-  - 2026-09-12--judge-lee-preliminary-injunction-gilroy-ice-facility-nepa
+  - 2026-09-11--judge-lee-preliminary-injunction-gilroy-ice-facility-nepa
 coverage:
   - daily-capture-reports/detention/2026-09-06--surprise-az-ice-warehouse-env-review-deal-sept-2026.md
 ---
