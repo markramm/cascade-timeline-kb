@@ -45,6 +45,13 @@ coverage:
   title: Why I'm Digging Into Data Colonialism
 previous_ids:
 - 2025-09-01--saline-township-denies-then-sued-into-settlement-datacenter-rezoning
+event_date_claim: c1
+corrections:
+- date: '2026-12-24'
+  was: The entry was dated Sept. 1, 2025, and said the consent judgment was filed Oct. 15 without saying a judge signed it.
+  now: The board voted on Sept. 10; the suit was filed Sept. 12; Judge Julia Owdziej signed the consent judgment on Oct. 15.
+  why: https://salinetownship.org/wp-content/uploads/2026/09/SalineDataCenterConsentJudgmentFinalExecutionCopy492124804975v1.pdf
+  found_by: editorial verification, 2026-12-24
 verification: captured
 claims:
 - id: c1
