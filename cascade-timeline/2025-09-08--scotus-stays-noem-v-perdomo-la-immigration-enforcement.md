@@ -51,6 +51,16 @@ sources:
   outlet: ACLU of Southern California
   date: '2026-10-29'
   tier: 2
+- title: Order, No. 26-7277 (administrative stay), filed as Doc. 850
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.975351/gov.uscourts.cacd.975351.850.0_2.pdf
+  outlet: U.S. Court of Appeals for the Ninth Circuit (RECAP copy)
+  date: '2026-11-06'
+  tier: 1
+- title: Order, No. 26-7277, DktEntry 17
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01.17.0.pdf
+  outlet: U.S. Court of Appeals for the Ninth Circuit (RECAP copy)
+  date: '2026-11-13'
+  tier: 1
 capture_lanes:
 - Judicial Capture
 - Detention Industrial Complex
@@ -191,6 +201,46 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-23'
+- id: c13
+  type: quote
+  value: temporarily administratively stayed
+  qualifier: ''
+  span: on October 23, 2026, is temporarily administratively stayed
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.975351/gov.uscourts.cacd.975351.850.0_2.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c14
+  type: date
+  value: November 6, 2026
+  qualifier: ''
+  span: The briefing schedule entered on November 6, 2026 in Case No. 26-7277
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01.17.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c15
+  type: date
+  value: NOV 13 2026
+  qualifier: ''
+  span: NOV 13 2026 MOLLY C. DWYER, CLERK U.S. COURT OF APPEALS
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01.17.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c16
+  type: quote
+  value: 14 days after
+  qualifier: ''
+  span: will extend to 14 days after the Court’s issuance of its opinion in Case No. 26-7277
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01.17.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 verification: source-verified
 corrections:
 - date: '2026-12-23'
@@ -201,10 +251,17 @@ corrections:
     injunction followed in October 2026.
   why: 'Order in No. 25A169: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf'
   found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The entry said it recorded no ruling on the government's motion to stay the October 23, 2026 injunction.
+  now: The Ninth Circuit administratively stayed the injunction on November 6, 2026, and extended the
+    stay on November 13 until 14 days after its opinion.
+  why: 'Orders in No. 26-7277: https://storage.courtlistener.com/recap/gov.uscourts.cacd.975351/gov.uscourts.cacd.975351.850.0_2.pdf
+    and https://storage.courtlistener.com/recap/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01.17.0.pdf'
+  found_by: investigation-research, 2026-12-23
 ---
 
 On September 8, 2025, the Supreme Court granted the government's application to stay a July 11 temporary restraining order in Vasquez Perdomo v. Noem. That order had limited immigration stops in the Central District of California. The stay was to last while the government appealed to the Ninth Circuit and sought certiorari. The Court's order gave no reasons.
 
 Justice Kavanaugh concurred, writing only for himself. He wrote that "apparent ethnicity alone cannot furnish reasonable suspicion" but can be a "relevant factor" with others. Justice Sotomayor, joined by Justices Kagan and Jackson, dissented. She wrote that people should not have to live where the government can "seize anyone who looks Latino," speaks Spanish and appears to work a low-wage job.
 
-What happened next: the district court later dissolved the stayed restraining order, and the Ninth Circuit dismissed that appeal as moot on November 21, 2025. The district court granted a new preliminary injunction on October 23, 2026. It says officers "may not rely solely on apparent status as low-income or working-class and Latino," as quoted by the ACLU, which represents plaintiffs. The government appealed and filed an emergency motion for a stay. This entry records no ruling on that motion.
+What happened next: the district court later dissolved the stayed restraining order, and the Ninth Circuit dismissed that appeal as moot on November 21, 2025. The district court granted a new preliminary injunction on October 23, 2026. It says officers "may not rely solely on apparent status as low-income or working-class and Latino," as quoted by the ACLU, which represents plaintiffs. The government appealed. The Ninth Circuit temporarily stayed that injunction on November 6, 2026, and on November 13 extended the stay until 14 days after its opinion in the appeal.
