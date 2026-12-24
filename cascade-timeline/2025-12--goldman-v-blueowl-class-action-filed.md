@@ -59,11 +59,17 @@ sources:
   outlet: InvestmentNews
   date: '2025-12'
   tier: 1
-status: confirmed
+status: reported
 capture_lanes:
 - Securities Fraud
 - Private Credit Crisis
 - Financial System Risk
+corrections:
+- date: '2026-12-24'
+  was: "The Significance section said 33 Trump administration officials with Blue Owl positions retained them during the February to November 2025 class period, and that Blue Owl's fund was preparing the Tremont warehouse for sale to DHS in that window."
+  now: "Both are removed. No source was shown for either. Filings show at least some officials sold in that window: Phelan in June 2025, and Trump's $500,001 to $1,000,000 Class A holding on September 15, 2025, though he also bought small lots."
+  why: "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf"
+  found_by: research task where-else-do-our-pages-say-trump-or-his-officials-hold-blue-owl-stock
 ---
 
 On or about December 3, 2025, **Goldman v. Blue Owl Capital Inc., et al., Case No. 1:25-cv-10047** was filed in the United States District Court for the Southern District of New York, alleging federal securities fraud against Blue Owl Capital and its senior officers. The lead-plaintiff deadline was set for February 2, 2026. Multiple plaintiff-side firms — Robbins Geller Rudman & Dowd LLP (ranked top securities-class-action firm by recovery in four of the last five years), Glancy Prongay & Murray LLP, Rosen Law Firm, Kessler Topaz Meltzer Check, Howard G. Smith, and Zhang/Levi Korsinsky — subsequently competed for lead plaintiff designation.
@@ -107,23 +113,13 @@ Separately documented in Bloomberg reporting (February 9, 2026; April 17, 2026):
 - Co-CEOs Doug Ostrover and Marc Lipschultz had pledged approximately $1.9B in combined Blue Owl share collateral against personal loans
 - The pledges were disclosed in Blue Owl's April 2025 proxy statement
 - On April 17, 2026, the executives filed an 8-K removing all firm shares as collateral, reportedly driven by concerns about imminent margin calls
-- The founders' personal derisking occurred during the same window as the Tremont liquidity event (January 29, 2026) and the OCIC/OTIC redemption caps (April 2, 2026)
+- The founders' personal derisking occurred during the same window as the Tremont sale (January 29, 2026) and the OCIC/OTIC redemption caps (April 2, 2026)
 
 The class action as filed does not name the founders' personal pledged-shares disclosures as a separate count. However, the sequence — insider awareness of liquidity stress during a period when public statements characterized the firm as fundamentally sound — is the structural argument the complaint advances on the company-level disclosures.
 
 ## Plaintiff-Firm Field
 
 Six firms have competed or pre-positioned for lead-plaintiff designation, signaling substantial claimed damages. Robbins Geller Rudman & Dowd LLP's press release noted the firm's top-recovery ranking in four of the last five years — standard positioning but indicative of plaintiffs' counsel's view of the case's seriousness.
-
-## Significance
-
-The December 3, 2025 filing formalized, as a matter of federal court record, the argument that the private-credit BDC redemption crisis that Blue Owl was managing through the OBDC/OBDC II merger was not an isolated operational matter but a company-level disclosure failure. The specific period identified — Q1 through November 16, 2025 — is the same period during which:
-
-1. Blue Owl's Real Estate Net Lease Property Fund was preparing the Tremont, PA warehouse for DHS sale
-2. The Navy's WEXMAC-TITUS procurement vehicle was activated (July 2025) and began awarding contracts (September 2025)
-3. Multiple Trump administration officials (33 with Blue Owl positions, 144 with Palantir positions per ProPublica disclosure database) retained equity exposure during the class period
-
-The federal detention-buildout and the BDC liquidity crisis are documented in the same nine-month window that the class action identifies as the period of alleged concealment. See [[warehouse-fungibility-and-the-detention-hedge]] for the structural synthesis.
 
 ## Research Gaps
 
