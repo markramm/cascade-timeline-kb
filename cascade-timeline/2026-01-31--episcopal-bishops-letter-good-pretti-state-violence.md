@@ -2,43 +2,125 @@
 type: timeline_event
 id: 2026-01-31--episcopal-bishops-letter-good-pretti-state-violence
 date: '2026-01-31'
-title: "154 Episcopal bishops sign 'Whose Dignity Matters?' letter naming Renee Good and Alex Pretti as victims of state-sanctioned violence"
+title: 154 Episcopal bishops sign 'Whose Dignity Matters?' letter naming Renee Good and Alex Pretti as victims of state-sanctioned violence
 importance: 6
 status: confirmed
 tags:
-  - operation-metro-surge
-  - clergy
-  - episcopal-church
-  - christian-resistance
+- operation-metro-surge
+- clergy
+- episcopal-church
+- christian-resistance
 actors:
-  - The Episcopal Church
-  - Mariann Budde
-  - Renée Good
-  - Alex Pretti
+- The Episcopal Church
+- Mariann Budde
+- Renée Good
+- Alex Pretti
 sources:
-  - title: "A Joint Letter from 154 Bishops of The Episcopal Church: Whose Dignity Matters?"
-    url: "https://cathedral.org/about/news-media/joint-letter-episcopal-bishops-dignity-matters/"
-    outlet: Washington National Cathedral
-    date: "2026-01-31"
-    tier: 1
-  - title: "154 Episcopal bishops issue message calling for immigration policies respecting the dignity of all"
-    url: "https://episcopalnewsservice.org/2026/02/02/154-episcopal-bishops-issue-message-calling-for-immigration-policies-respecting-the-dignity-of-all/"
-    outlet: Episcopal News Service
-    date: "2026-02-02"
-    tier: 1
-  - title: "154 Bishops Call for End to ICE Raids"
-    url: "https://livingchurch.org/news/news-episcopal-church/154-bishops-call-for-end-to-ice-raids/"
-    outlet: The Living Church
-    date: "2026-01-31"
-    tier: 1
+- title: 'A Joint Letter from 154 Bishops of The Episcopal Church: Whose Dignity Matters?'
+  url: https://cathedral.org/about/news-media/joint-letter-episcopal-bishops-dignity-matters/
+  outlet: Washington National Cathedral
+  date: '2026-02-03'
+  tier: 1
+- title: 154 Bishops Call for End to ICE Raids
+  url: https://livingchurch.org/news/news-episcopal-church/154-bishops-call-for-end-to-ice-raids/
+  outlet: The Living Church
+  date: '2026-02-01'
+  tier: 2
+- title: 154 Episcopal bishops issue message calling for immigration policies respecting the dignity of all
+  url: https://episcopalnewsservice.org/2026/02/02/154-episcopal-bishops-issue-message-calling-for-immigration-policies-respecting-the-dignity-of-all/
+  outlet: Episcopal News Service
+  date: '2026-02-02'
+  tier: 1
 capture_lanes:
-  - Democratic Erosion
+- Democratic Erosion
 approved_names:
-  - Renee Nicole
+- Renee Nicole
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: January 31
+  span: released as both a statement and a video on January 31
+  url: https://livingchurch.org/news/news-episcopal-church/154-bishops-call-for-end-to-ice-raids/
+  read: fetched
+  source_kind: secondary
+  qualifier: video
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: figure
+  value: '154'
+  span: Watch the video for the letter read by the Bishops of the Episcopal Church, or skip below for the text of the full joint letter followed by the 154 signatories.
+  url: https://cathedral.org/about/news-media/joint-letter-episcopal-bishops-dignity-matters/
+  read: fetched
+  source_kind: primary
+  qualifier: signatories
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: quote
+  value: two precious lives lost to state-sanctioned violence
+  span: we join Minnesotans and people across the nation in mourning two precious lives lost to state-sanctioned violence.
+  url: https://cathedral.org/about/news-media/joint-letter-episcopal-bishops-dignity-matters/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: quote
+  value: runs counter to God’s vision of justice and peace
+  span: What happened a week ago in Minnesota and is happening in communities across the country runs counter to God’s vision of justice and peace.
+  url: https://cathedral.org/about/news-media/joint-letter-episcopal-bishops-dignity-matters/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: quote
+  value: We urge the immediate suspension of ICE and Border Patrol operations in Minnesota and in any community where enforcement has eroded public trust.
+  span: We urge the immediate suspension of ICE and Border Patrol operations in Minnesota and in any community where enforcement has eroded public trust.
+  url: https://cathedral.org/about/news-media/joint-letter-episcopal-bishops-dignity-matters/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: quote
+  value: any community where militarized enforcement has endangered residents or destroyed public trust
+  span: “any community where militarized enforcement has endangered residents or destroyed public trust.”
+  url: https://livingchurch.org/news/news-episcopal-church/154-bishops-call-for-end-to-ice-raids/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: figure
+  value: '20'
+  span: Around 20 bishops based in the United States and currently in office had not signed the statement at the time it was published
+  url: https://livingchurch.org/news/news-episcopal-church/154-bishops-call-for-end-to-ice-raids/
+  read: fetched
+  source_kind: secondary
+  qualifier: Around
+  outcome: verified
+  checked: '2026-12-23'
+event_date_claim: c1
+corrections:
+- date: '2026-12-23'
+  was: The entry quoted the call for suspension with the words "militarized enforcement has endangered residents or destroyed public trust".
+  now: The cathedral's published copy says "where enforcement has eroded public trust"; the other wording is as The Living Church reported it. Both are shown.
+  why: https://cathedral.org/about/news-media/joint-letter-episcopal-bishops-dignity-matters/
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The body described the signers as drawn from every U.S. region and said the letter marked a defection of legitimating institutions.
+  now: 'Removed: unbound description and interpretation.'
+  why: https://cathedral.org/about/news-media/joint-letter-episcopal-bishops-dignity-matters/
+  found_by: editorial verification, 2026-12-23
 ---
 
-On January 31, 2026, 154 bishops of The Episcopal Church released a joint letter — and an accompanying video, with bishops reading the text aloud on camera — titled "Whose Dignity Matters? A Letter to Our Fellow Americans." The letter mourned Renée Good and Alex Pretti, two US citizens killed by federal agents during Operation Metro Surge in Minneapolis, naming them by name as "two precious lives lost to state-sanctioned violence." Renée Nicole Macklin Good, a mother of three, was shot three times after an encounter with ICE agents on January 7; Alex Pretti, a 37-year-old ICU nurse at a Minneapolis VA hospital, was pinned to the ground and shot in the back during a confrontation with federal immigration officers, his killing captured on video.
+On January 31, 2026, bishops of The Episcopal Church released a letter and a video titled "Whose Dignity Matters?" The published letter carries the names of 154 bishops, serving and retired.
 
-The bishops declared that what happened in Minnesota "runs counter to God's vision of justice and peace" and called for "the immediate suspension of ICE and Border Patrol operations in Minnesota and in any community where militarized enforcement has endangered residents or destroyed public trust." The signatories spanned diocesan bishops, suffragans, and retired bishops from every US region and the church's Latin American dioceses — a broad institutional cross-section rather than a factional subset.
+The letter mourned Alex Pretti and Renee Good as "two precious lives lost to state-sanctioned violence." It said that what happened in Minnesota "runs counter to God's vision of justice and peace."
 
-The structural read is the breach of a captured-pulpit threshold. Mainline denominational leadership rarely speaks with one voice on a live federal enforcement action, and rarer still does it name specific victims and demand the operation's suspension. Where the Minnesota CEOs' letter six days earlier hedged on naming the actor responsible, the bishops did the opposite: they identified the violence as state-sanctioned and located moral responsibility in the operation itself. That a hierarchy as institutionally cautious as the Episcopal episcopate moved to explicit, named, collective condemnation marks the same defection dynamic visible in the corporate letter — legitimating institutions withdrawing cover from the operation — but carried further, into the moral register the regime most needs to keep on its side.
+The copy published by Washington National Cathedral says: "We urge the immediate suspension of ICE and Border Patrol operations in Minnesota and in any community where enforcement has eroded public trust." The Living Church quoted different words for the second half, "any community where militarized enforcement has endangered residents or destroyed public trust."
+
+The Living Church reported that around 20 U.S. bishops then in office had not signed when it published, including the church's presiding bishop.
