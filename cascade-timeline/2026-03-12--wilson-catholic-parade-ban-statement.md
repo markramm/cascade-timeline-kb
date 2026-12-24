@@ -2,90 +2,150 @@
 type: timeline_event
 id: 2026-03-12--wilson-catholic-parade-ban-statement
 date: '2026-03-12'
-title: "Doug Wilson States Catholic Parades Would Be Banned as \"Public Idolatry\" in His Ideal Protestant Republic, Exposing Catholic-Reformed Fault Line in MAGA Coalition"
 importance: 7
-status: confirmed
-tags:
-  - christian-nationalism
-  - catholic-reformed-fault-line
-  - doug-wilson
-  - crec
-  - jd-vance
-  - religious-liberty
-  - maga-coalition
-  - hegseth
+title: 'Doug Wilson''s remarks draw notice: a Protestant republic, which he places centuries from now, would not allow Catholic parades'
 actors:
-  - Doug Wilson
-  - J.D. Vance
-  - Thomas Massie
-  - Carrie Prejean Boller
-  - Pete Hegseth
-sources:
-  - title: "In Doug Wilson's Christian Nation, Catholic Parades Would Be Banned"
-    url: https://www.peoplefor.org/rightwingwatch/doug-wilsons-christian-nation-catholic-parades-would-be-banned
-    publisher: People For the American Way / Right Wing Watch
-    date: '2026-03-12'
-    tier: 2
-  - title: "Virgin Mary Parades in the Year 2526"
-    url: https://dougwils.com/books-and-culture/books/virgin-mary-parades-in-a-free-republic.html
-    publisher: Blog & Mablog (Doug Wilson)
-    date: '2026-03-16'
-    tier: 3
-  - title: "Hegseth mentor's anti-Catholic remarks expose divide in MAGA world"
-    url: https://www.yahoo.com/news/articles/hegseth-mentor-anti-catholic-remarks-223341397.html
-    publisher: MSNBC (via Yahoo News)
-    date: '2026-03-13'
-    tier: 2
-  - title: "Minister invited to preach at the Pentagon calls for US ban on Marian processions"
-    url: https://thecatholicherald.com/article/minister-invited-to-preach-at-the-pentagon-calls-for-us-ban-on-marian-processions
-    publisher: The Catholic Herald
-    date: '2026-03-17'
-    tier: 2
+- Doug Wilson
+- John Papola
+tags:
+- christian-nationalism
+- catholic-reformed-fault-line
+- doug-wilson
+- crec
+- religious-liberty
 capture_lanes:
-  - Theological Legitimation
-  - coalition-fracture
-coverage: []
+- Theological Legitimation
+- coalition-fracture
+sources:
+- title: Virgin Mary Parades in the Year 2526
+  url: https://dougwils.com/books-and-culture/books/virgin-mary-parades-in-a-free-republic.html
+  outlet: Blog & Mablog (Doug Wilson)
+  date: '2026-03-16'
+  tier: 1
+- title: In Doug Wilson's Christian Nation, Catholic Parades Would Be Banned
+  url: https://www.peoplefor.org/rightwingwatch/doug-wilsons-christian-nation-catholic-parades-would-be-banned
+  outlet: Right Wing Watch
+  date: '2026-03-12'
+  tier: 2
+- title: Minister invited to preach at the Pentagon calls for US ban on Marian processions
+  url: https://thecatholicherald.com/article/minister-invited-to-preach-at-the-pentagon-calls-for-us-ban-on-marian-processions
+  outlet: The Catholic Herald
+  date: '2026-03-17'
+  tier: 2
+status: confirmed
+corrections:
+- date: '2026-12-24'
+  was: The body said Rep. Thomas Massie's letter on Carrie Prejean Boller was a reaction to Wilson's statement, and ran her removal as part of this event.
+  now: Boller was removed in February 2026 after an antisemitism hearing. No link between the Massie letter and Wilson's remarks was found.
+  why: https://www.ncregister.com/cna/breaking-u-s-religious-liberty-commissioner-booted-from-post
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The body called it 'Wilson's April 2026 statement'.
+  now: The remarks circulated in March 2026; Wilson answered on March 16.
+  why: 'Wilson''s post: https://dougwils.com/books-and-culture/books/virgin-mary-parades-in-a-free-republic.html'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: 'Unbound lines: the Eucharistic-procession answer, the reactions of named Catholics, ''covenantal rebellion'', ''never publicly softened'', and commentary on Vance and Hegseth.'
+  now: Cut. No source was read for them in this check; they were not found false.
+  why: Rebuild from the sources listed. The podcast video was not checked.
+  found_by: editorial verification, 2026-12-24
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: 03/12/2026
+  qualifier: ''
+  span: Extremist video 03/12/2026 by
+  url: https://www.peoplefor.org/rightwingwatch/doug-wilsons-christian-nation-catholic-parades-would-be-banned
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: quote
+  value: centuries from now
+  qualifier: ''
+  span: John Papola and I were talking about a hypothetical situation, centuries from now, in order to weigh the principles involved.
+  url: https://dougwils.com/books-and-culture/books/virgin-mary-parades-in-a-free-republic.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: At the end of the day, the reason a stout Protestant republic could not allow a Virgin Mary parade is because it would be public idolatry
+  qualifier: ''
+  span: At the end of the day, the reason a stout Protestant republic could not allow a Virgin Mary parade is because it would be public idolatry.
+  url: https://dougwils.com/books-and-culture/books/virgin-mary-parades-in-a-free-republic.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: quote
+  value: not the same thing as proposing legislation
+  qualifier: ''
+  span: This is not the same thing as proposing legislation that will deal with those groups in a completely different context, starting this coming fall.
+  url: https://dougwils.com/books-and-culture/books/virgin-mary-parades-in-a-free-republic.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: absolutely free to write editorials
+  qualifier: ''
+  span: Hindus, Jews, Catholics, and Mormons would be absolutely free to write editorials
+  url: https://dougwils.com/books-and-culture/books/virgin-mary-parades-in-a-free-republic.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: Catholic church bells would not be
+  qualifier: ''
+  span: Pride parades would be long gone. Catholic church bells would not be.
+  url: https://dougwils.com/books-and-culture/books/virgin-mary-parades-in-a-free-republic.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: date
+  value: March 16, 2026
+  qualifier: ''
+  span: Posted on Monday, March 16, 2026
+  url: https://dougwils.com/books-and-culture/books/virgin-mary-parades-in-a-free-republic.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: attribution
+  value: John Papola
+  qualifier: ''
+  span: John Papola, a Catholic and host of the podcast
+  url: https://thecatholicherald.com/article/minister-invited-to-preach-at-the-pentagon-calls-for-us-ban-on-marian-processions
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: posture
+  value: would be banned, including Catholic parades
+  qualifier: ''
+  span: Doug Wilson says that in his preferred Christian nation, anything that Protestants consider to be a "public displays of idolatry" would be banned, including Catholic parades.
+  url: https://www.peoplefor.org/rightwingwatch/doug-wilsons-christian-nation-catholic-parades-would-be-banned
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+verification: source-verified
 ---
 
-## Opening
+In March 2026 a clip circulated of pastor Doug Wilson on "Dad Saves America," a show whose Catholic podcast host John Papola conducted the interview. Right Wing Watch reported that Wilson said Catholic parades would be banned in his preferred Christian nation. Wilson was discussing how a Protestant republic would treat other religions.
 
-In early March 2026, Doug Wilson — pastor of Christ Church Moscow, Idaho; co-founder of the Communion of Reformed Evangelical Churches (CREC); and acknowledged mentor to Defense Secretary Pete Hegseth — stated on the "Dad Saves America" podcast, hosted by Catholic John Papola, that Marian processions, Corpus Christi devotions, and Catholic parades would be prohibited as "public displays of idolatry" in his preferred Protestant republic. The remarks broke into broader coverage on March 12–17, 2026, and drew rebuke from conservative Catholics inside the MAGA coalition, exposing the doctrinal seam between Wilson's Reformed-exclusivist program and the Catholic-integralist faction embodied by Vice President JD Vance.
+Wilson answered in a blog post dated March 16, 2026. He wrote that he and Papola had been discussing a hypothetical situation "centuries from now." He wrote that this was "not the same thing as proposing legislation" to take effect that fall.
 
-## What Happened / Key Facts
-
-Wilson appeared on the "Dad Saves America" podcast hosted by Catholic commentator John Papola in early March 2026. When asked about religious freedom in the theocratic republic he advocates, Wilson drew an explicit distinction between private and public religious expression: "The public spaces belong to Christ," he stated. A Virgin Mary parade would not be permitted "because it would be public idolatry. Sorry, but there it is. You guys shouldn't be doing that." When asked about Eucharistic processions specifically, Wilson replied: "That's a new one. I would say probably not." On equal application of the principle: "The Jews couldn't have Virgin Mary parades either." Wilson characterized his framework as protecting a Protestant civilization from ideologies hostile to liberty itself, framing "absolute religious toleration" as "insane."
-
-On March 16, 2026, Wilson published "Virgin Mary Parades in the Year 2526" on his Blog & Mablog, offering a clarifying defense: he framed any Catholic parade ban as a distant future outcome of slow cultural change rather than an immediate policy proposal. People For the American Way / Right Wing Watch covered the original podcast remarks on March 12 under the headline "In Doug Wilson's Christian Nation, Catholic Parades Would Be Banned." The Catholic Herald (March 17) reported on reactions from Christopher Hale, who documented that Wilson's framework would outlaw Corpus Christi processions and rosary walks, and from Joshua Charles, who called the stance "a fundamentally antichristic position."
-
-The statement drew direct political reaction: Rep. Thomas Massie (R-KY) sent a letter to House oversight and judiciary committees requesting review of Carrie Prejean Boller's expulsion from Trump's Religious Liberty Commission — an expulsion Massie characterized as punishment for "expressing Catholic religious viewpoints." MSNBC framed Wilson's remarks alongside Boller's expulsion as evidence of widening rifts between right-wing Catholics and Protestant Christian nationalists within the MAGA coalition.
-
-## Why This Event Matters
-
-Wilson's April 2026 statement is the clearest public articulation of the Catholic-Reformed fault line within the MAGA coalition. The coalition operationally suppresses this tension through shared political objectives — anti-abortion policy, opposition to DEI, immigration restriction — but the underlying doctrinal conflict is irreducible. Wilson's Reformed-exclusivist theology categorizes Catholic Marian devotion as idolatry. Vance is a Catholic convert. Both operate within the same Trump-2 administration and, through the Anti-Christian-Bias Task Force, within the same government-sponsored religious-liberty infrastructure.
-
-The event documents a pattern visible elsewhere in the coalition: shared political instrumentality coexisting with doctrinally incompatible theological frameworks. Wilson had elsewhere described Vance as "shrewd" and "very smart." He has never publicly softened his theological characterization of Catholic sacramental practice as "covenantal rebellion." The March 2026 podcast appearance made that incompatibility operational-scale visible at precisely the moment both factions had reached maximum proximity to federal power.
-
-The Hegseth connection amplifies the stakes: Wilson preached at the Pentagon on February 17, 2026, less than four weeks before the Catholic parade ban remarks. Hegseth, who publicly praised Wilson as mentor, has not commented on the controversy. The Defense Secretary's silence in the face of his acknowledged theological mentor calling Catholic religious practice idolatrous — while Catholics constitute a significant portion of the U.S. military — reflects the operational logic of the coalition's fault-line suppression.
-
-## Broader Context
-
-Wilson's anti-Catholic posture is not new. His Reformed-exclusivist theology has consistently characterized the Mass, Marian devotion, the papacy, and the Catholic sacramental system as "covenantal rebellion" against God. What changed in March 2026 is that Wilson made this position explicit in public dialogue with a Catholic host, at a moment when Wilson's network occupies unprecedented proximity to federal power and when the Vice President of the United States is a Catholic.
-
-The Carrie Prejean Boller episode runs in parallel: her removal from Trump's Religious Liberty Commission — which Rep. Massie attributed to Catholic religious viewpoints — illustrates the same coalition fault line at the institutional level. The commission tasked with defending religious liberty was itself operating as a site of intra-coalition religious contestation.
-
-Wilson's Blog & Mablog framing that the ban would arrive "in the year 2526" — a distant eschatological future — is consistent with his long-documented 250-year horizon for Christian nationalist cultural transformation. His followers are trained to hear "centuries from now" as serious policy trajectory, not as concession. The short-term political message was tactical reassurance; the theological commitment remained unchanged.
-
-## Research Gaps
-
-- [ ] Exact date of the "Dad Saves America" podcast appearance where Wilson made original remarks (reported as early March 2026; specific episode date not confirmed)
-- [ ] Whether Hegseth made any public or private response to Wilson's Catholic parade ban statement
-- [ ] Whether the Anti-Christian-Bias Task Force addressed the controversy internally
-- [ ] Full text of Massie's letter to House oversight and judiciary committees
-
-## Related Entries
-
-- [[wilson-doug]] — actor profile
-- [[2026-02-17--hegseth-invites-doug-wilson-pentagon-prayer-service]] — Wilson preaches at Pentagon, 24 days earlier
-- [[vance-reformed-evangelical-bridge]] — *needs entry* — structural analysis of the three Wilson-Vance bridge events
-- [[cn-wn-cabinet-faction]] — *needs entry* — Anti-Christian-Bias Task Force mechanism that operationally suppresses the Catholic-Reformed fault line
-- [[hegseth-pete]] — actor profile
+He also restated the position. "At the end of the day, the reason a stout Protestant republic could not allow a Virgin Mary parade is because it would be public idolatry," Wilson wrote. He added that Catholic church bells would not be gone. He wrote that Catholics, among others, would remain free to write editorials criticizing the Protestant president.

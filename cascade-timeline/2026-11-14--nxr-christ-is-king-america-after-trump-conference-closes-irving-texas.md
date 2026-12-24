@@ -185,4 +185,4 @@ Webbon: "We’re done with equality." Webbon: "Christianity is American. Islam i
 
 The organizer's program names no current official or agency employee. Carlson had earlier worked for the Vice President.
 
-Context: [[2024-11-07--wolfe-webbon-livestream-vance-separation-quote]] records Webbon hosting Stephen Wolfe on election night 2024.
+Context: [[2024-11-05--wolfe-webbon-livestream-vance-separation-quote]] records Webbon hosting Stephen Wolfe on election night 2024.
