@@ -77,233 +77,305 @@ date_kind: "signing date; the deal was first reported by the Wall Street Journal
 coverage:
   - url: https://theramm.transparencycascade.org/p/what-washington-wont-say-about-the
     title: "What Washington Won't Say About the Emirates and Sudan"
+verification: source-verified
 claims:
 - id: c1
   type: date
-  value: "January 16, 2025"
-  qualifier: "signed"
-  span: "Weeks later, on January 16, 2025, Aryam's representatives signed the $500 million deal with Trump and Witkoff's World Liberty Financial."
+  value: January 16, 2025
+  qualifier: signed
+  span: Weeks later, on January 16, 2025, Aryam's representatives signed the $500 million deal with Trump and Witkoff's World Liberty Financial.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c2
   type: figure
-  value: "$500 million"
-  qualifier: "acquire a 49% stake"
-  span: "an aide to a member of the Abu Dhabi royal family secretly signed an agreement with the Trump family to acquire a 49% stake in their cryptocurrency startup for $500 million."
+  value: $500 million
+  qualifier: acquire a 49% stake
+  span: an aide to a member of the Abu Dhabi royal family secretly signed an agreement with the Trump family to acquire a 49% stake in their cryptocurrency startup for $500 million.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c3
   type: figure
-  value: "49%"
-  qualifier: "acquire a 49% stake"
-  span: "an aide to a member of the Abu Dhabi royal family secretly signed an agreement with the Trump family to acquire a 49% stake in their cryptocurrency startup for $500 million."
+  value: 49%
+  qualifier: acquire a 49% stake
+  span: an aide to a member of the Abu Dhabi royal family secretly signed an agreement with the Trump family to acquire a 49% stake in their cryptocurrency startup for $500 million.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c4
   type: figure
-  value: "$250 million"
-  qualifier: "initial"
-  span: "Documents show that of the initial $250 million payment from Aryam Investment 1, a company backed by Tahnoon, $187 million was directly transferred to DT Marks DEFI LLC and DT Marks SC LLC, entities owned by the Trump family."
+  value: $250 million
+  qualifier: initial
+  span: Documents show that of the initial $250 million payment from Aryam Investment 1, a company backed by Tahnoon, $187 million was directly transferred to DT Marks DEFI LLC and DT Marks SC LLC, entities owned by the Trump family.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c5
   type: figure
-  value: "$187 million"
-  qualifier: "directly transferred"
-  span: "Documents show that of the initial $250 million payment from Aryam Investment 1, a company backed by Tahnoon, $187 million was directly transferred to DT Marks DEFI LLC and DT Marks SC LLC, entities owned by the Trump family."
+  value: $187 million
+  qualifier: directly transferred
+  span: Documents show that of the initial $250 million payment from Aryam Investment 1, a company backed by Tahnoon, $187 million was directly transferred to DT Marks DEFI LLC and DT Marks SC LLC, entities owned by the Trump family.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c6
   type: figure
-  value: "$31 million"
-  qualifier: "at least"
-  span: "paid up front, with $187 million going to Trump family entities and at least $31 million going to Witkoff family entities."
+  value: $31 million
+  qualifier: at least
+  span: paid up front, with $187 million going to Trump family entities and at least $31 million going to Witkoff family entities.
   url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c7
   type: figure
-  value: "$31 million"
-  qualifier: "another"
-  span: "In addition to the funds flowing to Witkoff family entities, another $31 million was transferred to entities associated with co-founders Zak Folkman and Chase Herro."
+  value: $31 million
+  qualifier: another
+  span: In addition to the funds flowing to Witkoff family entities, another $31 million was transferred to entities associated with co-founders Zak Folkman and Chase Herro.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c8
   type: date
-  value: "July 15, 2025"
-  qualifier: "has not yet determined"
-  span: "The Wall Street Journal has not yet determined the specific allocation of the remaining $250 million investment that Aryam is due to pay by July 15, 2025."
+  value: July 15, 2025
+  qualifier: has not yet determined
+  span: The Wall Street Journal has not yet determined the specific allocation of the remaining $250 million investment that Aryam is due to pay by July 15, 2025.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c10
   type: attribution
-  value: "Sheikh Tahnoon bin Zayed Al Nahyan"
-  qualifier: "Sources familiar with the matter"
-  span: "Sources familiar with the matter say the investment is backed by Sheikh Tahnoon bin Zayed Al Nahyan, an Abu Dhabi royal who has been lobbying the United States for access to tightly controlled artificial intelligence chips."
+  value: Sheikh Tahnoon bin Zayed Al Nahyan
+  qualifier: Sources familiar with the matter
+  span: Sources familiar with the matter say the investment is backed by Sheikh Tahnoon bin Zayed Al Nahyan, an Abu Dhabi royal who has been lobbying the United States for access to tightly controlled artificial intelligence chips.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c11
   type: attribution
-  value: "national security adviser"
-  qualifier: "national security adviser"
-  span: "the buyers — lieutenants of Sheikh Tahnoon bin Zayed Al Nahyan, a United Arab Emirates royal, the country’s national security adviser and manager of its largest wealth fund"
+  value: national security adviser
+  qualifier: national security adviser
+  span: the buyers — lieutenants of Sheikh Tahnoon bin Zayed Al Nahyan, a United Arab Emirates royal, the country’s national security adviser and manager of its largest wealth fund
   url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c12
   type: attribution
-  value: "Eric Trump"
-  qualifier: "signed by"
-  span: "The deal, signed by the president’s son Eric Trump, gave the Emirati-backed firm a 49% stake in World Liberty Financial"
+  value: Eric Trump
+  qualifier: signed by
+  span: The deal, signed by the president’s son Eric Trump, gave the Emirati-backed firm a 49% stake in World Liberty Financial
   url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c13
   type: attribution
-  value: "Aryam Investment 1"
-  qualifier: "registered"
-  span: "About a week after Witkoff's trip, two entities were registered in Delaware and Abu Dhabi within two days of each other. No ownership information was disclosed, and the two companies shared the same name: Aryam Investment 1."
+  value: Aryam Investment 1
+  qualifier: registered
+  span: 'About a week after Witkoff''s trip, two entities were registered in Delaware and Abu Dhabi within two days of each other. No ownership information was disclosed, and the two companies shared the same name: Aryam Investment 1.'
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c14
   type: attribution
-  value: "G42"
-  qualifier: "managed by"
-  span: "According to company records reviewed by The Wall Street Journal, the Delaware-based Aryam is managed by executives from Tahnoon’s G42; the Abu Dhabi entity shares an office address in the UAE with several other companies within the Emirates’ business empire."
+  value: G42
+  qualifier: managed by
+  span: According to company records reviewed by The Wall Street Journal, the Delaware-based Aryam is managed by executives from Tahnoon’s G42; the Abu Dhabi entity shares an office address in the UAE with several other companies within the Emirates’ business empire.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c16
   type: figure
-  value: "two seats"
-  qualifier: "five-member"
-  span: "Documents show the deal secured two seats on World Liberty Financial's five-member board of directors."
+  value: two seats
+  qualifier: five-member
+  span: Documents show the deal secured two seats on World Liberty Financial's five-member board of directors.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c17
   type: quote
-  value: "didn’t give it the rights to future WLFI token sales"
-  qualifier: "Is it accurate"
-  span: "Is it accurate that “Aryam’s investment . . . didn’t give it the rights to future WLFI token sales, leaving the Tahnoon-backed entity out of what was then the company’s only source of revenue,” and if so"
+  value: didn’t give it the rights to future WLFI token sales
+  qualifier: Is it accurate
+  span: Is it accurate that “Aryam’s investment . . . didn’t give it the rights to future WLFI token sales, leaving the Tahnoon-backed entity out of what was then the company’s only source of revenue,” and if so
   url: https://democrats-selectcommitteeontheccp.house.gov/sites/evo-subsites/democrats-selectcommitteeontheccp.house.gov/files/evo-media-document/2-4-26-scc-letter-to-wlf.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c19
   type: figure
-  value: "500,000"
-  qualifier: "pledged"
-  span: "Two months after their March meeting, the Trump administration pledged to provide the Gulf nation with approximately 500,000 state-of-the-art AI chips annually—enough to build one of the world's largest AI data center clusters."
+  value: 500,000
+  qualifier: pledged
+  span: Two months after their March meeting, the Trump administration pledged to provide the Gulf nation with approximately 500,000 state-of-the-art AI chips annually—enough to build one of the world's largest AI data center clusters.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c20
   type: attribution
-  value: "about one-fifth"
-  qualifier: "previously reported"
-  span: "The Wall Street Journal previously reported that the framework agreement stipulated that about one-fifth of these chips would go to G42."
+  value: about one-fifth
+  qualifier: previously reported
+  span: The Wall Street Journal previously reported that the framework agreement stipulated that about one-fifth of these chips would go to G42.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c21
   type: quote
-  value: "Any claim that this deal had anything to do with the Administration’s actions on chips is 100% false"
-  qualifier: "100% false"
-  span: "“Any claim that this deal had anything to do with the Administration’s actions on chips is 100% false,” Wachsman said in a statement to CNN."
+  value: Any claim that this deal had anything to do with the Administration’s actions on chips is 100% false
+  qualifier: 100% false
+  span: “Any claim that this deal had anything to do with the Administration’s actions on chips is 100% false,” Wachsman said in a statement to CNN.
   url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c22
   type: quote
-  value: "Neither President Trump nor Steve Witkoff had any involvement whatsoever in this transaction"
-  qualifier: "Wachsman"
-  span: "“Neither President Trump nor Steve Witkoff had any involvement whatsoever in this transaction and have had no involvement in World Liberty Financial since taking office,” the spokesperson, David Wachsman, told CNN in a statement."
+  value: Neither President Trump nor Steve Witkoff had any involvement whatsoever in this transaction
+  qualifier: Wachsman
+  span: “Neither President Trump nor Steve Witkoff had any involvement whatsoever in this transaction and have had no involvement in World Liberty Financial since taking office,” the spokesperson, David Wachsman, told CNN in a statement.
   url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c23
   type: quote
-  value: "There are no conflicts of interest"
-  qualifier: "White House spokesperson Anna Kelly"
-  span: "President Trump’s assets are in a trust managed by his children. There are no conflicts of interest,” White House spokesperson Anna Kelly said in a statement Sunday."
+  value: There are no conflicts of interest
+  qualifier: White House spokesperson Anna Kelly
+  span: President Trump’s assets are in a trust managed by his children. There are no conflicts of interest,” White House spokesperson Anna Kelly said in a statement Sunday.
   url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c24
   type: quote
-  value: "This investment was not discussed with President Trump at any stage of due diligence or at any subsequent stage"
-  qualifier: "the person said"
-  span: "\"This investment was not discussed with President Trump at any stage of due diligence or at any subsequent stage,\" the person said, adding that Tahnoon is a \"significant investor\" in the cryptocurrency business."
+  value: This investment was not discussed with President Trump at any stage of due diligence or at any subsequent stage
+  qualifier: the person said
+  span: '"This investment was not discussed with President Trump at any stage of due diligence or at any subsequent stage," the person said, adding that Tahnoon is a "significant investor" in the cryptocurrency business.'
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c25
   type: quote
-  value: "Corruption, plain and simple"
-  qualifier: "wrote"
-  span: "“Corruption, plain and simple,” the Massachusetts Democrat wrote."
+  value: Corruption, plain and simple
+  qualifier: wrote
+  span: “Corruption, plain and simple,” the Massachusetts Democrat wrote.
   url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c26
   type: date
-  value: "March 1, 2026"
-  qualifier: "no later than"
-  span: "and communications by no later than March 1, 2026."
+  value: March 1, 2026
+  qualifier: no later than
+  span: and communications by no later than March 1, 2026.
   url: https://democrats-selectcommitteeontheccp.house.gov/sites/evo-subsites/democrats-selectcommitteeontheccp.house.gov/files/evo-media-document/2-4-26-scc-letter-to-wlf.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c27
   type: quote
-  value: "how the second half of Aryam’s investment, which was due by July 15, 2025, may have been distributed"
-  qualifier: "unable to determine"
-  span: "The Wall Street Journal was unable to determine “how the second half of Aryam’s investment, which was due by July 15, 2025, may have been distributed.”"
+  value: how the second half of Aryam’s investment, which was due by July 15, 2025, may have been distributed
+  qualifier: unable to determine
+  span: The Wall Street Journal was unable to determine “how the second half of Aryam’s investment, which was due by July 15, 2025, may have been distributed.”
   url: https://democrats-selectcommitteeontheccp.house.gov/sites/evo-subsites/democrats-selectcommitteeontheccp.house.gov/files/evo-media-document/2-4-26-scc-letter-to-wlf.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c28
   type: figure
-  value: "$2 billion"
-  qualifier: "will be the vehicle"
-  span: "At a crypto conference in the United Arab Emirates, Eric Trump and Zach Witkoff announced that the Trump family’s stablecoin — World Liberty Financial’s USD1 — will be the vehicle for the state-backed Emirati investment firm MGX to invest $2 billion into Binance, the world’s largest crypto exchange."
+  value: $2 billion
+  qualifier: will be the vehicle
+  span: At a crypto conference in the United Arab Emirates, Eric Trump and Zach Witkoff announced that the Trump family’s stablecoin — World Liberty Financial’s USD1 — will be the vehicle for the state-backed Emirati investment firm MGX to invest $2 billion into Binance, the world’s largest crypto exchange.
   url: https://www.rollingstone.com/politics/politics-news/trump-crypto-corruption-abu-dhabi-deal-1235329793/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c29
   type: attribution
-  value: "confirmed the investment"
-  qualifier: "a World Liberty spokesperson confirmed the investment to CNN"
-  span: "A spokesperson for World Liberty Financial confirmed the investment to CNN on Sunday, stressing that neither Trump nor Witkoff was involved in the transaction."
+  value: confirmed the investment
+  qualifier: a World Liberty spokesperson confirmed the investment to CNN
+  span: A spokesperson for World Liberty Financial confirmed the investment to CNN on Sunday, stressing that neither Trump nor Witkoff was involved in the transaction.
   url: https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c30
   type: figure
-  value: "75% last year to 38%"
-  qualifier: "decreased"
-  span: "Information disclosed on World Liberty Financial's official website shows that the Trump family's stake has decreased from 75% last year to 38%, indicating that an external party has purchased shares, but the company has never disclosed the identity of the buyer."
+  value: 75% last year to 38%
+  qualifier: decreased
+  span: Information disclosed on World Liberty Financial's official website shows that the Trump family's stake has decreased from 75% last year to 38%, indicating that an external party has purchased shares, but the company has never disclosed the identity of the buyer.
   url: https://www.panewslab.com/en/articles/85f1686d-d5a8-4922-8f90-d8569f116699
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c33
   type: quote
-  value: "Just four days before"
-  qualifier: "signed"
-  span: "Just four days before President Donald Trump took office in January 2025, two lieutenants to a member of the Abu Dhabi royal family signed a contract to funnel $500 million into a Trump family crypto company."
+  value: Just four days before
+  qualifier: signed
+  span: Just four days before President Donald Trump took office in January 2025, two lieutenants to a member of the Abu Dhabi royal family signed a contract to funnel $500 million into a Trump family crypto company.
   url: https://fortune.com/2026/02/02/world-liberty-financial-spy-sheikh-500-million-trump-family-conflicts-of-interest/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c34
+  type: date
+  value: December 23
+  qualifier: reported on
+  span: The Wall Street Journal reported on December 23 that an entity backed by Sheikh Tahnoon bin Zayed Al Nahyan, the UAE’s national security adviser, transferred its ownership interest to the newly established U.S. Health and Education Trust.
+  url: https://crypto.news/uae-royal-donates-world-liberty-financial-stake
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 ---
 The Wall Street Journal reported that Aryam Investment 1 signed an agreement with World Liberty Financial on January 16, 2025. Per the Journal, the agreement was to buy 49% of World Liberty for $500 million. The Journal reported that sources familiar with the matter say Sheikh Tahnoon bin Zayed Al Nahyan backs the investment. CNN, citing the Journal, describes Tahnoon as a United Arab Emirates royal and the country's national security adviser. CNN reported that Eric Trump signed the deal. A World Liberty spokesperson confirmed the investment to CNN.
+
+
+## Later: the stake is donated (December 2026)
+
+The Wall Street Journal reported on December 23 that the Tahnoon-backed buyer had transferred its interest to a new trust, crypto.news reported. See [[2026-12-23--uae-says-investors-donated-world-liberty-stake-to-harkin-trust]].
 
 ## What the reporting says was paid
 
