@@ -63,7 +63,7 @@ sources:
     tier: 2
 related_events:
   - 2026-04-28--fcc-media-bureau-da-26-416-calls-in-abc-eight-station-licenses-for-early-renewal
-  - 2026-02-19--fcc-investigates-abc-the-view-equal-time-violations
+  - 2026-02-18--fcc-investigates-abc-the-view-equal-time-violations
   - 2025-09-17--fcc-carr-threatens-abc-kimmel-suspension
   - 2026-09-09--kimmel-moves-talarico-interview-to-youtube-citing-fcc-threats
 verification: source-verified
@@ -546,7 +546,7 @@ On August 18, 2026 (filing date), ABC, Disney and ABC's eight owned stations sue
 
 **What ABC alleges about the renewal order.** The complaint says the Commission issued the order "the day after the President objected to additional on-air comments by Mr. Kimmel," and that the Commission "had not called for a renewal application ahead of schedule in more than half a century." It dates the President's demand that Disney fire Kimmel to April 27, 2026 and the FCC order to the next day (see [[2026-04-28--fcc-media-bureau-da-26-416-calls-in-abc-eight-station-licenses-for-early-renewal]]). On licence timing the complaint pleads that "the earliest expiration is not until 2028 (WTVD), and the latest are not until 2031," so the call-in came years before ordinary renewal. It also describes a Bureau letter of inquiry dated July 2, 2026, issued while the renewal applications were pending, seeking internal communications of *The View*'s booking staff.
 
-**The admissions about *The View*** (from the filed complaint): ABC pleads "No candidate for public office has appeared on The View since the Bureau’s February 2026 inquiry regarding Mr. Talarico’s appearance on February 2, 2026" (see [[2026-02-19--fcc-investigates-abc-the-view-equal-time-violations]]); that the pressure led it to be "more circumspect in booking political candidates" and to pass on several candidates; and that it chose not to air clips it otherwise would have aired in the *Hot Topics* segment and the cold open. The same paragraph says the program's editorial standards have not changed. These are the plaintiffs' own statements about their own booking and clip decisions; the paragraph does not name the candidates passed over.
+**The admissions about *The View*** (from the filed complaint): ABC pleads "No candidate for public office has appeared on The View since the Bureau’s February 2026 inquiry regarding Mr. Talarico’s appearance on February 2, 2026" (see [[2026-02-18--fcc-investigates-abc-the-view-equal-time-violations]]); that the pressure led it to be "more circumspect in booking political candidates" and to pass on several candidates; and that it chose not to air clips it otherwise would have aired in the *Hot Topics* segment and the cold open. The same paragraph says the program's editorial standards have not changed. These are the plaintiffs' own statements about their own booking and clip decisions; the paragraph does not name the candidates passed over.
 
 **The FCC's position.** In its combined motion to dismiss, dated September 3, 2026, the government says the case "arises from an investigation of the FCC’s Enforcement Bureau into allegations of unlawful discrimination" by Disney, and that Disney's responses to information requests "were deficient and nonresponsive." The Media Bureau's own public notice describes the investigation as concerning hiring, promotion and compensation practices (see the April 28 entry). The motion also contests the court's jurisdiction and the plaintiffs' showing of irreparable harm (headings in its table of contents).
 

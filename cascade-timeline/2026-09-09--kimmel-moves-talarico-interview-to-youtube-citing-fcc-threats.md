@@ -36,7 +36,7 @@ sources:
 source_published_date: '2026-09-10'
 related_events:
   - 2026-08-18--abc-disney-sue-fcc-first-amendment-retaliation-complaint-says-no-candidate-on-the-view-since-february
-  - 2026-02-19--fcc-investigates-abc-the-view-equal-time-violations
+  - 2026-02-18--fcc-investigates-abc-the-view-equal-time-violations
   - 2026-04-28--fcc-media-bureau-da-26-416-calls-in-abc-eight-station-licenses-for-early-renewal
   - 2025-09-17--fcc-carr-threatens-abc-kimmel-suspension
 verification: source-verified

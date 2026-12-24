@@ -43,7 +43,7 @@ sources:
     date: '2026-10-07'
     tier: 2
 related_events:
-  - 2026-02-19--fcc-investigates-abc-the-view-equal-time-violations
+  - 2026-02-18--fcc-investigates-abc-the-view-equal-time-violations
   - 2026-08-18--abc-disney-sue-fcc-first-amendment-retaliation-complaint-says-no-candidate-on-the-view-since-february
 verification: source-verified
 claims:
@@ -185,6 +185,8 @@ claims:
   url: https://barrettmedia.com/2026/03/05/cbs-news-town-hall-with-jd-vance-postponed/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c15
   type: date
   value: March 5, 2026
@@ -193,6 +195,8 @@ claims:
   url: https://barrettmedia.com/2026/03/05/cbs-news-town-hall-with-jd-vance-postponed/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c16
   type: quote
   value: aired on Saturday evening
@@ -201,6 +205,8 @@ claims:
   url: https://www.cbsnews.com/news/vance-town-hall-dokoupil-selling-access-white-house/
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c17
   type: quote
   value: selling access to the White House
@@ -209,6 +215,8 @@ claims:
   url: https://www.cbsnews.com/news/vance-town-hall-dokoupil-selling-access-white-house/
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c18
   type: date
   value: October 17, 2026
@@ -217,6 +225,8 @@ claims:
   url: https://www.cbsnews.com/news/vance-town-hall-dokoupil-selling-access-white-house/
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c19
   type: date
   value: Saturday night
@@ -225,6 +235,8 @@ claims:
   url: https://www.cnbc.com/2026/10/18/jd-vance-town-hall-interview.html
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c20
   type: quote
   value: if somebody's selling access to the White House, that's disgusting and despicable and they should suffer consequences
@@ -233,6 +245,8 @@ claims:
   url: https://tommyxtopher.substack.com/p/mini-me-jd-vances-town-hall-debacle
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 event_date_claim: c1
 ---
 
@@ -242,7 +256,7 @@ CBS News announced on October 7, 2026 that a primetime town hall with Vice Presi
 - CBS's series page also lists an earlier Vance special in *Things That Matter*, scheduled for Saturday, March 14, also with Dokoupil. On March 5, 2026, CBS News said (as quoted by Barrett Media, https://barrettmedia.com/2026/03/05/cbs-news-town-hall-with-jd-vance-postponed/) that event was "postponed by the vice president due to the war" and promised "a new date." CBS's October 7 announcement does not mention March or call this a rescheduling; Poynter wrote that the October event could be read as a makeup date, a hedged inference. Whether this is the rebooked March event or a second one is therefore not established by CBS; the venue and framing also changed.
 - CBS News published excerpts from the hour ahead of air, which was taped in Michigan on a Thursday before the Saturday slot (Vance on "selling access to the White House"; a question about complying with congressional subpoenas). The same CBS page now says the hour "aired on Saturday evening".
 - The same page lists a town hall with Democratic Maryland Governor Wes Moore (Sunday, Feb. 15, with Norah O'Donnell) and one with former Sen. Ben Sasse (Sunday, April 26, with Scott Pelley).
-- Vance is not a candidate in this fall's election. The equal-opportunities rule, as ABC's complaint describes it, applies to "equal opportunity to all legally qualified candidates for an office" when a station lets one candidate use its facilities, so the rule is not engaged by this appearance on its face (see [[2026-02-19--fcc-investigates-abc-the-view-equal-time-violations]] for the rule's use against ABC).
+- Vance is not a candidate in this fall's election. The equal-opportunities rule, as ABC's complaint describes it, applies to "equal opportunity to all legally qualified candidates for an office" when a station lets one candidate use its facilities, so the rule is not engaged by this appearance on its face (see [[2026-02-18--fcc-investigates-abc-the-view-equal-time-violations]] for the rule's use against ABC).
 - The Hollywood Reporter links the special to "Bari Weiss' desire to hold more town halls and buzzy events that include newsmakers." That is the trade outlet's characterization, not CBS's.
 
 **Why it is on the timeline.** A primetime town hall with a sitting vice president, weeks before the midterms, on a news division whose editor-in-chief is Bari Weiss, per the Hollywood Reporter, is a data point for the media-capture ledger alongside the pressure on ABC (see [[2026-08-18--abc-disney-sue-fcc-first-amendment-retaliation-complaint-says-no-candidate-on-the-view-since-february]]). A town hall is not itself evidence of editorial capture, and whether the questioning was adversarial can only be judged after the broadcast.

@@ -38,7 +38,7 @@ sources:
     tier: 1
 related_events:
   - 2026-08-18--abc-disney-sue-fcc-first-amendment-retaliation-complaint-says-no-candidate-on-the-view-since-february
-  - 2026-02-19--fcc-investigates-abc-the-view-equal-time-violations
+  - 2026-02-18--fcc-investigates-abc-the-view-equal-time-violations
   - 2025-09-17--fcc-carr-threatens-abc-kimmel-suspension
 verification: source-verified
 claims:
@@ -244,7 +244,7 @@ On **April 28, 2026** (adopted and released the same day), the Chief of the FCC 
 
 **What ABC alleges.** In its later federal complaint (see [[2026-08-18--abc-disney-sue-fcc-first-amendment-retaliation-complaint-says-no-candidate-on-the-view-since-february]]), ABC alleges the order issued "the day after the President objected to additional on-air comments by Mr. Kimmel" and that the Commission "had not called for a renewal application ahead of schedule in more than half a century." Those are ABC's allegations, not findings; the FCC's filings in that case give the discrimination investigation as the reason. This entry records the order's text and the sequence and draws no inference about motive.
 
-**Pattern context.** An early-renewal call-in puts all eight stations' licences before the Commission in a public petition-to-deny process, years before ordinary expiry (ABC pleads that the earliest expiration is 2028 and the latest 2031). It followed the February 2026 equal-time inquiry into *The View* (see [[2026-02-19--fcc-investigates-abc-the-view-equal-time-violations]]) and the September 2025 Kimmel suspension (see [[2025-09-17--fcc-carr-threatens-abc-kimmel-suspension]]).
+**Pattern context.** An early-renewal call-in puts all eight stations' licences before the Commission in a public petition-to-deny process, years before ordinary expiry (ABC pleads that the earliest expiration is 2028 and the latest 2031). It followed the February 2026 equal-time inquiry into *The View* (see [[2026-02-18--fcc-investigates-abc-the-view-equal-time-violations]]) and the September 2025 Kimmel suspension (see [[2025-09-17--fcc-carr-threatens-abc-kimmel-suspension]]).
 
 ## Research Gaps
 
