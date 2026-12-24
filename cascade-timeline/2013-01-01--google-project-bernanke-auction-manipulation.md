@@ -23,9 +23,9 @@ claims:
   checked: '2026-12-24'
 - id: c2
   type: quote
-  value: a secret scheme to manipulate the bids that Google Ads submitted into Google’s ad exchange, AdX
+  value: a secret scheme to manipulate the bids
   qualifier: ''
-  span: a secret scheme to manipulate the bids that Google Ads submitted into Google’s ad exchange, AdX
+  span: a secret scheme to manipulate the bids
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.533508/gov.uscourts.vaed.533508.1.0.pdf
   read: fetched
   source_kind: primary
@@ -45,7 +45,7 @@ claims:
   type: figure
   value: 20%
   qualifier: ''
-  span: increasing Google Ads’ spend by 20% and profits by 30%
+  span: spend by 20% and profits by 30%
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.533508/gov.uscourts.vaed.533508.1.0.pdf
   read: fetched
   source_kind: primary
@@ -65,7 +65,7 @@ claims:
   type: attribution
   value: second-highest bid
   qualifier: ''
-  span: Bernanke dropped the second-highest bid from the AdX auction when the two highest bids were above the floor and from Google Ads advertisers.
+  span: Bernanke dropped the second-highest bid from the AdX auction when the two highest bids were above the floor
   url: https://www.texasattorneygeneral.gov/sites/default/files/images/child-support/20220114_195_0_States%20Third%20Amended%20Complaint.pdf
   read: fetched
   source_kind: primary
@@ -105,7 +105,7 @@ claims:
   type: figure
   value: 30%
   qualifier: ''
-  span: increasing Google Ads’ spend by 20% and profits by 30%
+  span: spend by 20% and profits by 30%
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.533508/gov.uscourts.vaed.533508.1.0.pdf
   read: fetched
   source_kind: primary
@@ -205,7 +205,7 @@ corrections:
   found_by: editorial verification, 2026-12-24
 - date: '2026-12-24'
   was: The entry said Bernanke dropped the second-highest bid when it came from a competing ad-buying platform, with a worked example to match.
-  now: The states alleged the dropped bid was one of two from Google Ads advertisers.
+  now: The states alleged the dropped bid was one of two from advertisers using Google's own buying tool.
   why: 'States'' Third Amended Complaint: https://www.texasattorneygeneral.gov/sites/default/files/images/child-support/20220114_195_0_States%20Third%20Amended%20Complaint.pdf'
   found_by: editorial verification, 2026-12-24
 - date: '2026-12-24'
@@ -220,9 +220,9 @@ corrections:
   found_by: editorial verification, 2026-12-24
 ---
 
-The Justice Department's complaint, filed in 2023, alleges that in 2013 Google launched Project Bernanke. Google Ads is Google's advertiser buying tool, and AdX is its ad exchange. The complaint calls Bernanke "a secret scheme to manipulate the bids that Google Ads submitted into Google’s ad exchange, AdX". It alleges that Google subsidized bids on competitive impressions and made up the loss with fees of 50% or more where Google Ads faced no competition. It alleges the program raised Google Ads' spend by 20% and its profits by 30%. It also alleges that Google Ads passed added revenue to publishers on Google's platforms, but unevenly, favoring some publishers over others.
+The Justice Department's complaint, filed in 2023, alleges that in 2013 Google launched Project Bernanke. Google runs both a buying tool for advertisers and an ad exchange, AdX. The complaint calls Bernanke "a secret scheme to manipulate the bids" that tool submitted into AdX. It alleges that Google subsidized bids on competitive impressions and made up the loss with fees of 50% or more where its buying tool faced no competition. It alleges the program raised the buying tool's spend by 20% and its profits by 30%. It also alleges that the tool passed added revenue to publishers on Google's platforms, but unevenly, favoring some publishers over others.
 
-Texas and other states alleged, in an amended complaint filed in 2022, that Bernanke dropped the second-highest bid from the AdX auction when both of the top bids came from Google Ads advertisers. The states alleged that Google's own examination found the program cut a publisher's revenue "by upwards of 40 percent."
+Texas and other states alleged, in an amended complaint filed in 2022, that Bernanke dropped the second-highest bid from the AdX auction when both of the top bids came from advertisers using Google's buying tool. The states alleged that Google's own examination found the program cut a publisher's revenue "by upwards of 40 percent."
 
 Google disputed the case. It maintained that the data it used was comparable to data available through other ad buying tools. A Google spokesperson said the states' complaint "is still full of inaccuracies and lacks legal merit".
 
