@@ -47,7 +47,7 @@ claims:
 - id: c1
   type: date
   value: September 14
-  span: 'September 14, 1970 MEMORANDUM FOR H.R. FR: HERBERT G. RE: Proposal HALDEMAN KLEIN for a Mobile TV Unit'
+  span: 'September 14, 1970 MEMORANDUM FOR H.R. FR: HERBERT G. RE: Proposal'
   url: https://archive.org/download/59037838TheAilesFilesComplete/59037838-The-Ailes-Files-Complete_text.pdf
   read: fetched
   source_kind: primary
@@ -137,11 +137,10 @@ claims:
 - id: c11
   type: attribution
   value: cost of this mobile project is too high
-  span: including Lyn Nofziger. The concensus is that the idea of doing more with local is good; that the cost of this mobile project is too high and perhaps we should try some pilot projects with existing facilities.
+  span: The concensus is that the idea of doing more with local is good; that the cost of this mobile project is too high and perhaps we should try some pilot projects with existing facilities.
   url: https://archive.org/download/59037838TheAilesFilesComplete/59037838-The-Ailes-Files-Complete_text.pdf
   read: fetched
   source_kind: primary
-  qualifier: Nofziger
   outcome: verified
   checked: '2026-12-24'
 - id: c12
@@ -209,6 +208,6 @@ An unsigned, undated memo titled "A Plan For Putting the GOP on TV News" is amon
 
 According to Cook, the copy carries Roger Ailes's handwriting. One margin note reads "Basically a very good idea." Another said his company would "like to bid on packaging the entire project."
 
-On September 14, 1970, Herbert G. Klein wrote to H.R. Haldeman about a proposal for a Mobile TV Unit. Klein wrote that it would be "impossible to organize at this time and be able to influence November." He reported that a group he had consulted thought the cost of the mobile project was too high and suggested pilot projects with existing facilities.
+On September 14, 1970, White House Communications Director Herbert G. Klein wrote to White House Chief of Staff H.R. Haldeman about a proposal for a Mobile TV Unit. Klein wrote that it would be "impossible to organize at this time and be able to influence November." He reported that a group he had consulted thought the cost of the mobile project was too high and suggested pilot projects with existing facilities.
 
 A November 1970 memo records that Haldeman suggested the name "Capitol News Service." Cook wrote that the idea as initially envisioned "doesn't appear to have gotten off the ground." He called the plan the "intellectual forerunner for Fox News," which Ailes launched in 1996.
