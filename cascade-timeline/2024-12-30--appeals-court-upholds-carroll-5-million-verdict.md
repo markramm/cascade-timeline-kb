@@ -1,68 +1,219 @@
 ---
 type: timeline_event
 id: 2024-12-30--appeals-court-upholds-carroll-5-million-verdict
-date: 2024-12-30
+date: '2024-12-30'
 title: Federal Appeals Court Upholds $5 Million Carroll Verdict Against Trump
-importance: 7
+status: confirmed
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: December 30, 2024
+  span: '(Argued: September 6, 2024 Decided: December 30, 2024)'
+  url: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-23-00793/pdf/USCOURTS-ca2-23-00793-0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: attribution
+  value: CHIN, CARNEY
+  span: CHIN, CARNEY, and PÉREZ, Circuit Judges.
+  url: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-23-00793/pdf/USCOURTS-ca2-23-00793-0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: figure
+  value: $5 million
+  span: awarded Ms. Carroll a total of $5 million in compensatory and punitive damages.
+  url: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-23-00793/pdf/USCOURTS-ca2-23-00793-0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: date
+  value: '1996'
+  span: a jury found that plaintiff-appellee E. Jean Carroll was sexually abused by defendant-appellant Donald J. Trump at the Bergdorf Goodman department store in Manhattan in 1996.
+  url: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-23-00793/pdf/USCOURTS-ca2-23-00793-0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: date
+  value: '2022'
+  span: The jury also found that Mr. Trump defamed her in statements he made in 2022.
+  url: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-23-00793/pdf/USCOURTS-ca2-23-00793-0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: attribution
+  value: raped
+  span: The jury also found that Ms. Carroll had not shown that Mr. Trump "raped" her.
+  url: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-23-00793/pdf/USCOURTS-ca2-23-00793-0.pdf
+  read: fetched
+  source_kind: primary
+  qualifier: not shown
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: quote
+  value: he has not carried his burden to show that any claimed error or combination of claimed errors affected his substantial rights
+  span: Further, he has not carried his burden to show that any claimed error or combination of claimed errors affected his substantial rights
+  url: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-23-00793/pdf/USCOURTS-ca2-23-00793-0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: attribution
+  value: Access Hollywood
+  span: The judge also had allowed the jury to view the infamous "Access Hollywood" tape
+  url: https://www.pbs.org/newshour/politics/5-million-verdict-in-sexual-abuse-case-against-president-elect-donald-trump-upheld-by-appeals-court
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: attribution
+  value: two
+  span: including by permitting two other women who had accused Trump of sexually abusing them to testify.
+  url: https://www.pbs.org/newshour/politics/5-million-verdict-in-sexual-abuse-case-against-president-elect-donald-trump-upheld-by-appeals-court
+  read: fetched
+  source_kind: secondary
+  qualifier: other women
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: quote
+  value: will continue to be appealed
+  span: which will continue to be appealed.
+  url: https://www.pbs.org/newshour/politics/5-million-verdict-in-sexual-abuse-case-against-president-elect-donald-trump-upheld-by-appeals-court
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: date
+  value: June 13, 2025
+  span: 'Decision Date: December 30, 2024 Rehearing Denied: June 13, 2025'
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-573.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c12
+  type: date
+  value: Jun 29 2026
+  span: DISTRIBUTED for Conference of 6/25/2026. Jun 29 2026 Petition DENIED.
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-573.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c13
+  type: date
+  value: Aug 17 2026
+  span: Jul 23 2026 DISTRIBUTED. Aug 17 2026 Rehearing DENIED.
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-573.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c14
+  type: figure
+  value: $5.6 million
+  span: has collected over $5.6 million that a jury awarded
+  url: https://www.pbs.org/newshour/politics/e-jean-carroll-has-been-paid-5-8-million-three-years-after-trump-sex-abuse-and-defamation-verdict
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c15
+  type: attribution
+  value: appeal
+  span: Trump's attorneys have since filed another appeal seeking to stop or reverse the payment.
+  url: https://www.pbs.org/newshour/politics/e-jean-carroll-has-been-paid-5-8-million-three-years-after-trump-sex-abuse-and-defamation-verdict
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c16
+  type: date
+  value: Nov 10 2025
+  span: Nov 10 2025 Petition for a writ of certiorari filed. (Response due December 15, 2025)
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-573.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+actors:
+- E. Jean Carroll
+- Donald Trump
+- Second Circuit Court of Appeals
+- Judge Lewis Kaplan
+sources:
+- title: Per curiam opinion, Carroll v. Trump, No. 23-793 (2d Cir. Dec. 30, 2024)
+  url: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-23-00793/pdf/USCOURTS-ca2-23-00793-0.pdf
+  outlet: U.S. Court of Appeals, Second Circuit (govinfo)
+  date: '2024-12-30'
+  tier: 1
+- title: $5 million verdict in sexual abuse case against President-elect Donald Trump upheld by appeals court
+  url: https://www.pbs.org/newshour/politics/5-million-verdict-in-sexual-abuse-case-against-president-elect-donald-trump-upheld-by-appeals-court
+  outlet: PBS NewsHour (AP)
+  date: '2024-12-30'
+  tier: 2
+- title: Docket No. 25-573, Trump v. Carroll
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25-573.html
+  outlet: U.S. Supreme Court
+  date: '2026-08-17'
+  tier: 1
+- title: E. Jean Carroll has been paid $5.8 million, three years after Trump sex abuse and defamation verdict
+  url: https://www.pbs.org/newshour/politics/e-jean-carroll-has-been-paid-5-8-million-three-years-after-trump-sex-abuse-and-defamation-verdict
+  outlet: PBS NewsHour (AP)
+  date: '2026-07-14'
+  tier: 2
 tags:
 - appeals-court
 - e.-jean-carroll
 - sexual-abuse
 - defamation
-- legal-victory
-actors:
-- E. Jean Carroll
-- Donald Trump
-- Second Circuit Court of Appeals
-sources:
-- url: https://www.pbs.org/newshour/politics/5-million-verdict-in-sexual-abuse-case-against-president-elect-donald-trump-upheld-by-appeals-court
-  title: $5 million verdict in sexual abuse case against President-elect Donald Trump upheld by appeals court
-  date: '2024-12-30'
-  tier: 1
-  outlet: PBS
-- url: https://www.cnn.com/2024/12/30/politics/federal-appeals-court-upholds-sexual-abuse-case-against-trump
-  title: Federal appeals court upholds sexual abuse verdict against Trump
-  date: '2024-12-30'
-  tier: 1
-  outlet: CNN
-- url: https://www.nbcnews.com/politics/donald-trump/appeals-court-upholds-5-million-e-jean-carroll-verdict-trump-rcna185745
-  title: Appeals court upholds $5 million E. Jean Carroll verdict against Trump
-  date: '2024-12-30'
-  tier: 1
-  outlet: NBC News
-- url: https://www.jurist.org/news/2024/12/us-appeals-court-upholds-5m-e-jean-carroll-sexual-assault-and-defamation-verdict-against-trump/
-  title: US appeals court upholds $5M E. Jean Carroll sexual assault and defamation verdict against Trump
-  date: '2024-12-30'
-  tier: 2
-  outlet: JURIST
-status: confirmed
+importance: 7
 capture_lanes:
 - Judicial Capture
-- Digital and Tech Capture
+corrections:
+- date: '2026-12-23'
+  was: The entry said Trump argued on appeal that the jury instructions were wrong, the damages excessive, the judge biased and his statements protected opinion, and that the court rejected each argument.
+  now: The opinion says the appeal focused on evidentiary rulings.
+  why: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-23-00793/pdf/USCOURTS-ca2-23-00793-0.pdf
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The entry described an opinion by three judges and referred to 'Trump's conviction'.
+  now: The opinion is per curiam, and this was a civil verdict, not a conviction.
+  why: https://www.govinfo.gov/content/pkg/USCOURTS-ca2-23-00793/pdf/USCOURTS-ca2-23-00793-0.pdf
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The entry said that as of December 2024 both the $5 million and the $83.3 million verdicts had been affirmed by a federal appeals court.
+  now: The $83.3 million verdict had not yet been decided on appeal on Dec. 30, 2024.
+  why: https://www.pbs.org/newshour/politics/5-million-verdict-in-sexual-abuse-case-against-president-elect-donald-trump-upheld-by-appeals-court
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The entry ended with the Supreme Court option open and predicted the outcome.
+  now: 'Updated: certiorari was denied June 29, 2026, rehearing Aug. 17, 2026, and Carroll was paid in July 2026.'
+  why: https://www.supremecourt.gov/docket/docketfiles/html/public/25-573.html
+  found_by: editorial verification, 2026-12-23
 ---
 
-A three-judge panel of the U.S. Court of Appeals for the Second Circuit unanimously upheld the $5 million jury verdict finding Donald Trump liable for sexually abusing and defaming E. Jean Carroll, rejecting all of Trump's arguments that trial errors warranted overturning the May 2023 verdict or ordering a new trial. The December 30, 2024 decision came just weeks before Trump was scheduled to be inaugurated as president for a second term, ensuring that he would begin his presidency as the only U.S. president found civilly liable for sexual abuse. The appeals court's ruling comprehensively addressed and dismissed Trump's numerous appellate claims, including arguments that U.S. District Judge Lewis A. Kaplan had improperly allowed testimony from two other women who accused Trump of sexual assault, that the jury instructions were flawed, that evidentiary rulings were erroneous, and that the damages award was excessive.
+The U.S. Court of Appeals for the Second Circuit affirmed the $5 million judgment for E. Jean Carroll against Donald Trump on December 30, 2024. The opinion was per curiam, by Judges Chin, Carney and Pérez.
 
-The Second Circuit panel—composed of Judges Denny Chin, Susan L. Carney, and Myrna Pérez—issued a detailed opinion concluding that "Mr. Trump has not demonstrated that the district court erred in any of the challenged rulings" and that "he has not carried his burden to show that any claimed error or combination of claimed errors affected his substantial rights as required to warrant a new trial." The court specifically upheld Judge Kaplan's decision to allow testimony from Jessica Leeds and Natasha Stoynoff, two women who testified about their own allegations of sexual assault by Trump, finding this evidence admissible under Federal Rule of Evidence 415 which permits propensity evidence in sexual assault cases. The appeals court rejected Trump's argument that this testimony was unfairly prejudicial, noting that the similarities between the incidents—Trump's use of positions of power, sudden physical force, and the locations of the assaults—made the evidence probative of his propensity to commit sexual assault.
+A jury had found that Trump sexually abused Carroll in 1996 and defamed her in statements he made in 2022. It also found that she had not shown that he "raped" her.
 
-## Rejection of Trump's Legal Arguments
+Trump's appeal focused on evidentiary rulings, including the testimony of two other women who accused him of sexual abuse and the "Access Hollywood" tape. The court said "he has not carried his burden to show that any claimed error or combination of claimed errors affected his substantial rights." A Trump spokesperson said the case "will continue to be appealed."
 
-The appeals court systematically dismantled each of Trump's appellate arguments. Trump had claimed Judge Kaplan improperly excluded certain defense evidence, but the Second Circuit found these evidentiary rulings were within the trial judge's discretion and did not deprive Trump of a fair trial. Trump argued the jury instructions incorrectly defined sexual abuse and failed to properly explain burden of proof, but the appeals court found the instructions were legally accurate and appropriately conveyed the law. Trump contended the $5 million damages award was excessive and not supported by evidence, but the Second Circuit concluded the award was reasonable given Carroll's testimony about harassment, death threats, and reputational damage she suffered after Trump's defamatory statements.
-
-Significantly, the appeals court rejected Trump's argument that Judge Kaplan was biased against him, finding no evidence that the judge's management of the contentious trial reflected anything other than appropriate judicial control of the proceedings. The court also dismissed Trump's claim that his statements about Carroll were protected opinion rather than defamatory assertions of fact, noting that Trump's categorical denials that the assault "never happened" and that Carroll was lying to sell books were statements of fact that the jury found to be false and defamatory. The comprehensive nature of the Second Circuit's rejection of Trump's arguments—addressing and dismissing every claim of trial error—left Trump with limited options for further appeal.
-
-## Political and Legal Timing
-
-The December 30, 2024 timing of the decision was politically significant because it came during the transition period between Trump's election victory in November 2024 and his scheduled inauguration on January 20, 2025. The ruling ensured that Trump would be sworn in as president while owing Carroll $5 million (plus the separate $83.3 million from the second defamation verdict), with both verdicts now affirmed by a federal appeals court. The decision foreclosed Trump's hope that the appeals court might overturn the verdict before he assumed office, eliminating any possibility that he could enter his second term without the civil liability for sexual abuse hanging over him.
-
-The appeals court's decision also came amid Trump's transition planning and cabinet appointments, creating an awkward juxtaposition: while Trump was preparing to return to the presidency with broad claims about restoring law and order, a federal appeals court was affirming findings that he had sexually abused a woman and then lied about it. The ruling reinforced that Trump's legal troubles would continue into his second term, with the Carroll verdicts representing established legal facts that could not be dismissed as partisan persecution or procedural irregularities—the findings had now been reviewed and affirmed by federal appellate judges who found no trial errors warranting reversal.
-
-## Significance
-
-The Second Circuit's affirmation of the $5 million verdict eliminated any legal ambiguity about whether Trump had sexually abused Carroll, as the verdict had now survived the scrutiny of appellate review. The decision validated Judge Kaplan's trial management, the jury's credibility determinations, and the evidentiary foundation for finding Trump liable. By comprehensively rejecting all of Trump's appellate arguments, the Second Circuit sent a clear message that the trial had been conducted fairly and that Trump's conviction was based on solid evidence properly evaluated by a jury.
-
-The ruling meant that calling Trump a sexual abuser was no longer just a jury finding from a single trial—it was an appellate-court-affirmed legal fact. This distinction mattered because it foreclosed arguments that the verdict might be overturned on appeal due to trial errors, and it established the sexual abuse finding as settled law unless the Supreme Court intervened. The decision also validated the testimony of Trump's other accusers (Leeds and Stoynoff) as relevant evidence in sexual assault cases, potentially encouraging other survivors to come forward and creating precedent for using pattern evidence in civil sexual assault litigation.
-
-Trump's remaining legal option was to petition the Supreme Court for review, but the Court accepts only a small fraction of appeals and typically requires some significant legal question or circuit split to warrant review. The Second Circuit's thorough analysis of Trump's claims made it unlikely the Supreme Court would find grounds for reversal, especially given that most of Trump's arguments involved fact-intensive challenges to evidentiary rulings that appellate courts typically defer to trial judges on. The affirmation of the verdict thus effectively finalized the legal finding that Trump sexually abused Carroll, establishing this as a permanent part of his historical record.
-
-Most significantly, the decision meant Trump would begin his second presidency with federal court findings—now affirmed on appeal—that he committed sexual violence and then defamed his victim. This created unprecedented territory for American democracy: a president with judicial findings of sexual abuse and defamation, owing nearly $90 million to his victim across two separate verdicts. The appeals court's comprehensive rejection of Trump's claims eliminated any credible argument that the verdicts resulted from a flawed process, instead establishing that Trump's liability was determined through fair proceedings that withstood appellate scrutiny. The ruling reinforced that even the presidency could not shield Trump from legal accountability for sexual abuse and defamation, and that the federal courts would continue to enforce civil judgments against him regardless of his political status.
+The Second Circuit denied rehearing on June 13, 2025. Trump filed a petition for certiorari on November 10, 2025. The petition was denied on June 29, 2026, and rehearing on August 17, 2026. In July 2026 Carroll collected over $5.6 million, the award plus interest. Trump's lawyers then filed another appeal seeking to stop or reverse the payment.
