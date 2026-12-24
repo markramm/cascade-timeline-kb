@@ -142,6 +142,15 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-17'
+- id: c4
+  type: attribution
+  value: multiple pastors have said they were unaware
+  span: Multiple pastors have said they were unaware of the DHS actions inside their buildings until news broke last week.
+  url: https://wordandway.org/2026/08/17/in-worship-and-in-court-churches-respond-to-dhs-spying-in-their-buildings/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 editorial_note: 'Edited 2026-11-17: names of line-level agents removed at the editor''s decision; they appear in the cited filings.'
 approved_names:
 - Isaac Sant
@@ -201,7 +210,7 @@ The weekly protest this attendee advertised was, on the available evidence, dire
 
 **Zion Lutheran is one of at least five churches entered.** Per Word&Way's account of the defense filings (RNS reports DHS agents surveilled five churches in Minnesota and Michigan since December): First Universalist, Minneapolis (Dec 13); Prince of Peace Lutheran, Roseville MN (Feb 1); **Zion Lutheran, Ann Arbor (Apr 8)**; St. John the Evangelist Episcopal (Apr 14); University Baptist (May 28). Lutheran, Baptist, Episcopal, Unitarian Universalist. Ann Arbor is the only one outside Minnesota.
 
-**The pastors did not know.** Zion Lutheran is led by Pastors Jim Debner and Greer Cherney. Multiple pastors across the affected congregations said they learned of DHS presence in their buildings only when the filings were reported in August 2026.
+**What pastors have said.** Word&Way reported that multiple pastors have said they were unaware of the DHS actions inside their buildings until news broke. Its report quotes no one from Zion Lutheran saying so.
 
 ## Why It Matters
 
