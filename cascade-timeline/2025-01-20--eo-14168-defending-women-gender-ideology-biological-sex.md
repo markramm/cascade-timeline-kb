@@ -1,8 +1,8 @@
 ---
 type: timeline_event
 id: 2025-01-20--eo-14168-defending-women-gender-ideology-biological-sex
-date: 2025-01-20
-title: "Trump Signs EO 14168: 'Defending Women from Gender Ideology Extremism,' Mandating Federal Recognition of Only Two Sexes"
+date: '2025-01-20'
+title: Executive Order 14168 directs federal agencies to recognize two sexes, fixed at conception
 importance: 8
 location: Washington, DC
 actors:
@@ -25,50 +25,131 @@ capture_lanes:
 - Civil Rights Suppression
 - Executive Power Expansion
 - Education System Capture
-status: confirmed
 sources:
-- title: "Defending Women From Gender Ideology Extremism And Restoring Biological Truth To The Federal Government"
-  url: https://www.whitehouse.gov/presidential-actions/2025/01/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal-government/
-  outlet: The White House
-  date: '2025-01-20'
-  tier: 1
-- title: "Executive Order 14168"
-  url: https://en.wikipedia.org/wiki/Executive_Order_14168
-  outlet: Wikipedia
-  date: '2025-01-20'
-  tier: 3
-- title: "Executive Order: Defending Women From Gender Ideology Extremism"
-  url: https://www.hklaw.com/en/insights/publications/2025/01/executive-order-defending-women-from-gender-ideology-extremism
-  outlet: Holland & Knight
-  date: '2025-01-25'
-  tier: 2
-- title: "Federal Register: Defending Women From Gender Ideology Extremism"
-  url: https://www.federalregister.gov/documents/2025/01/30/2025-02090/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal
-  outlet: Federal Register
+- title: Executive Order 14168, 90 FR 8615
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02090.htm
+  outlet: Federal Register (govinfo)
   date: '2025-01-30'
   tier: 1
-- title: "Some federal web pages still down as agencies implement order 'defending women'"
-  url: https://www.npr.org/2025/01/31/g-s1-45887/trump-opm-gender-ideology-defending-women-websites-transgender
-  outlet: NPR
-  date: '2025-01-31'
+- title: Docket 25A319, Trump v. Orr
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25a319.html
+  outlet: Supreme Court of the United States
+  date: '2025-11-06'
   tier: 1
-- title: "Updated Guidance Regarding Executive Order 14168"
-  url: https://www.dcpas.osd.mil/sites/default/files/2025-07/Updated%20Guidance%20Regarding%20Executive%20Order%2014168-%20Defending%20Women%20from%20Gender%20Ideology%20Extremism%207-10-2025.pdf
-  outlet: Defense Civilian Personnel Advisory Service
-  date: '2025-07-10'
+- title: Trump v. Orr, No. 25A319
+  url: https://www.supremecourt.gov/opinions/25pdf/25a319_i4dj.pdf
+  outlet: Supreme Court of the United States
+  date: '2025-11-06'
   tier: 1
-notes: >
-  Signed on Day 1 alongside a barrage of other executive orders, EO 14168 was one of
-  Trump's 37 Project 2025-aligned Day One executive orders. The order uses the language
-  of protecting women to establish a federal framework for erasing transgender identity
-  from government recognition, with cascading effects through Title IX, federal employment,
-  prisons, healthcare, and vital records.
+status: confirmed
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: January 20, 2025
+  qualifier: ''
+  span: Executive Order 14168 of January 20, 2025
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02090.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: '14168'
+  qualifier: ''
+  span: Executive Order 14168 of January 20, 2025
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02090.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: to recognize two sexes, male and female
+  qualifier: ''
+  span: It is the policy of the United States to recognize two sexes, male and female.
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02090.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: posture
+  value: at conception
+  qualifier: ''
+  span: means a person belonging, at conception, to the sex that produces the large reproductive cell
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02090.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: males are not detained in women's prisons or housed in women's detention centers
+  qualifier: ''
+  span: shall ensure that males are not detained in women's prisons or housed in women's detention centers
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02090.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: posture
+  value: medical procedure
+  qualifier: ''
+  span: no Federal funds are expended for any medical procedure, treatment, or drug for the purpose of conforming an inmate's appearance to that of the opposite sex
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02090.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: quote
+  value: defend women's rights and protect freedom of conscience
+  qualifier: ''
+  span: my Administration will defend women's rights and protect freedom of conscience
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02090.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: date
+  value: Nov 06 2025
+  qualifier: ''
+  span: Nov 06 2025 Application (25A319) referred to the Court.
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/25a319.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: posture
+  value: stayed
+  qualifier: ''
+  span: is stayed pending the disposition of the appeal
+  url: https://www.supremecourt.gov/opinions/25pdf/25a319_i4dj.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+corrections:
+- date: '2026-12-24'
+  was: The entry said the order directed the Education Department to bar transgender students from sports.
+  now: The order does not address school sports. It lists Education guidance documents to be rescinded.
+  why: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02090.htm
+  found_by: cascade-research order-text check, 2026-12-24
+- date: '2026-12-24'
+  was: The entry and notes called it one of 37 first-day executive orders.
+  now: The Federal Register lists 26 executive orders signed Jan. 20, 2025.
+  why: https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bsigning_date%5D%5Bis%5D=2025-01-20&per_page=1&fields%5B%5D=title
+  found_by: cascade-research order-text check, 2026-12-24
+verification: source-verified
 ---
 
-On January 20, 2025 -- his first day in office -- President Trump signed Executive Order 14168, "Defending Women from Gender Ideology Extremism and Restoring Biological Truth to the Federal Government." The order directed all federal agencies to recognize only two sexes -- male and female -- as an "immutable biological classification" determined at conception, and to enforce this definition across all federal programs, policies, and documents.
+On January 20, 2025, President Trump signed Executive Order 14168,. It states that it is federal policy "to recognize two sexes, male and female," and defines female and male by the reproductive cell a person's sex produces, as of conception.
 
-The order's key provisions included: defining "sex" as exclusively biological and binary for all federal purposes; directing the Department of Education to revise Title IX guidance to eliminate protections for gender identity, effectively barring transgender students from participating in sports and using facilities consistent with their gender identity; requiring the State Department to issue passports reflecting only biological sex; directing federal prisons to house inmates based on biological sex; requiring all federal agencies to remove references to "gender identity" from official documents and websites; and mandating that federally funded programs, including healthcare, conform to the binary sex definition.
+The order directs that identification documents, including passports and visas, reflect sex as so defined. It tells agencies to stop requesting gender identity on forms. It directs the Attorney General and the Secretary of Homeland Security to ensure that "males are not detained in women's prisons or housed in women's detention centers." It bars Bureau of Prisons spending on medical treatment to change an inmate's appearance to that of the opposite sex. The order's text gives its reason as defending women's rights and freedom of conscience.
 
-OPM issued initial implementation guidance on January 29, 2025, and agencies began immediately removing web pages and resources related to gender identity. NPR reported that federal web pages remained down as agencies scrambled to comply, affecting access to health information and services for transgender individuals. The Defense Department issued updated guidance on July 10, 2025, implementing the order across military and civilian personnel systems.
-
-The order represented the administrative foundation for a comprehensive federal campaign against transgender rights, using the language of biological science and women's protection to justify the erasure of gender identity from federal recognition. Its effects cascaded through every agency and every federally funded institution, from public schools to hospitals to prisons, establishing the legal framework for dozens of subsequent anti-transgender policies throughout 2025-2026. Multiple legal challenges were filed, with courts issuing mixed rulings on various provisions.
+What a court has since done: on November 6, 2025, the Supreme Court stayed a lower court's injunction against the passport policy while the appeal proceeds.

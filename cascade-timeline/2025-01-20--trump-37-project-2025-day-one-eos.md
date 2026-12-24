@@ -1,6 +1,6 @@
 ---
 type: timeline_event
-date: 2025-01-20
+date: '2025-01-20'
 title: Trump Implements Unprecedented Wave of Project 2025 Executive Orders
 description: In a coordinated effort matching the Heritage Foundation's Project 2025 blueprint, President Trump signed 37 executive orders on January 20, 2025, representing a radical restructuring of federal governance. Key actions included withdrawing from international agreements, establishing the Department of Government Efficiency (DOGE), stripping civil service protections via Schedule F reclassification, and systematically dismantling diversity, equity, and inclusion (DEI) programs across federal agencies.
 actors:
@@ -35,7 +35,7 @@ tags:
 - blueprint-execution
 - administrative-capture
 - governance-transformation
-status: confirmed
+status: reported
 id: 2025-01-20--trump-37-project-2025-day-one-eos
 priority_id: project-2025-implementation-1757456630
 capture_lanes:
@@ -60,6 +60,14 @@ implementation_details:
   - Emergency Powers Expansion
   - Federal Workforce Restructuring
   implementation_rate_by_june_2025: 41%
+superseded_by: 2025-01-20--37-executive-orders-first-day
+gate_note: 'Same event: the first-day orders. Nothing here was moved.'
+corrections:
+- date: '2026-12-24'
+  was: The entry said the administration signed 37 executive orders on Jan. 20, 2025.
+  now: The Federal Register lists 26.
+  why: https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpresidential_document_type%5D%5B%5D=executive_order&conditions%5Bsigning_date%5D%5Bis%5D=2025-01-20&per_page=1&fields%5B%5D=title
+  found_by: cascade-research order-text check, 2026-12-24
 ---
 
-On Inauguration Day, the Trump administration signed 37 executive orders implementing core Project 2025 priorities, systematically transforming federal governance. Orders targeted climate policy, international organizations, federal workforce, diversity programs, and national emergency declarations, marking a comprehensive reengineering of administrative infrastructure.
+Superseded. See [[2025-01-20--37-executive-orders-first-day]].

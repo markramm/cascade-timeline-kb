@@ -1,7 +1,9 @@
 ---
-id: 2025-01-27--trump-signs-transgender-military-ban
-title: "Trump Signs Executive Order Banning Transgender Military Service, Reversing Biden Policy"
 type: timeline_event
+id: 2025-01-27--trump-signs-transgender-military-ban
+date: '2025-01-27'
+title: Executive Order 14183 sets a military policy against service by transgender people
+importance: 8
 tags:
 - transgender-ban
 - military-policy
@@ -9,24 +11,120 @@ tags:
 - civil-rights
 - dei
 sources:
-- title: "Trump signs executive order barring transgender people from military service"
-  url: https://www.nbcnews.com/nbc-out/out-politics-and-policy/trump-executive-order-transgender-military-dei-rcna189470
-  outlet: NBC News
-  date: '2025-01-27'
+- title: Executive Order 14183, 90 FR 8757
+  url: https://www.govinfo.gov/content/pkg/FR-2025-02-03/html/2025-02178.htm
+  outlet: Federal Register (govinfo)
+  date: '2025-02-03'
   tier: 1
-- title: "Trump signs executive orders to reshape the military, including banning transgender troops"
-  url: https://www.cnn.com/2025/01/27/politics/donald-trump-military-executive-orders/index.html
-  outlet: CNN
-  date: '2025-01-27'
+- title: Docket 24A1030, United States v. Shilling
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/24a1030.html
+  outlet: Supreme Court of the United States
+  date: '2025-05-06'
+  tier: 1
+- title: Pentagon policy illegally banned transgender troops from military, appeals court rules
+  url: https://www.npr.org/2026/06/02/g-s1-125323/pentagon-transgender-troops
+  outlet: NPR (AP)
+  date: '2026-06-02'
   tier: 2
-importance: 8
-date: '2025-01-27'
 status: confirmed
-participants:
-- Donald Trump
-- Pete Hegseth
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: January 27, 2025
+  qualifier: ''
+  span: Executive Order 14183 of January 27, 2025
+  url: https://www.govinfo.gov/content/pkg/FR-2025-02-03/html/2025-02178.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: '14183'
+  qualifier: ''
+  span: Executive Order 14183 of January 27, 2025
+  url: https://www.govinfo.gov/content/pkg/FR-2025-02-03/html/2025-02178.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: cannot satisfy the rigorous standards necessary for military service
+  qualifier: ''
+  span: divergent from an individual's sex cannot satisfy the rigorous standards necessary for military service
+  url: https://www.govinfo.gov/content/pkg/FR-2025-02-03/html/2025-02178.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: figure
+  value: 60 days
+  qualifier: ''
+  span: Within 60 days of the date of this order, the Secretary of Defense (Secretary) shall update
+  url: https://www.govinfo.gov/content/pkg/FR-2025-02-03/html/2025-02178.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: posture
+  value: cohesion
+  qualifier: ''
+  span: It is the policy of the United States Government to establish high standards for troop readiness, lethality, cohesion
+  url: https://www.govinfo.gov/content/pkg/FR-2025-02-03/html/2025-02178.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: figure
+  value: '14004'
+  qualifier: ''
+  span: Executive Order 14004 of January 25, 2021 (Enabling All Qualified Americans To Serve Their Country in Uniform), has been revoked.
+  url: https://www.govinfo.gov/content/pkg/FR-2025-02-03/html/2025-02178.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: date
+  value: May 06 2025
+  qualifier: ''
+  span: May 06 2025 Application (24A1030) referred to the Court.
+  url: https://www.supremecourt.gov/docket/docketfiles/html/public/24a1030.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: posture
+  value: illegally banned
+  qualifier: ''
+  span: A divided panel of appeals court judges has ruled that a Trump administration policy illegally banned transgender troops from military service.
+  url: https://www.npr.org/2026/06/02/g-s1-125323/pentagon-transgender-troops
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+corrections:
+- date: '2026-12-24'
+  was: The entry said this order rescinded the Biden-era order allowing transgender service.
+  now: The Jan. 20 rescissions order (14148) revoked Executive Order 14004; this order recites that.
+  why: https://www.govinfo.gov/content/pkg/FR-2025-02-03/html/2025-02178.htm
+  found_by: cascade-research order-text check, 2026-12-24
+- date: '2026-12-24'
+  was: The title said the order itself banned transgender people from service.
+  now: The order declares the policy and directs the Defense Department to rewrite its medical standards.
+  why: https://www.govinfo.gov/content/pkg/FR-2025-02-03/html/2025-02178.htm
+  found_by: cascade-research order-text check, 2026-12-24
+verification: source-verified
 ---
 
-President Trump signed Executive Order 14183, "Prioritizing Military Excellence and Readiness," banning transgender people from military service and rescinding the Biden-era order that had allowed transgender individuals to enlist and receive transition-related medical care. The order declared that identifying as a gender different from one's assigned sex "conflicts with a soldier's commitment to an honorable, truthful, and disciplined lifestyle."
+On January 27, 2025, President Trump signed Executive Order 14183 on military readiness. It states that a gender identity differing from a person's sex "cannot satisfy the rigorous standards necessary for military service." It gave the Secretary of Defense 60 days to update the medical standards for service.
 
-The Department of Defense subsequently issued implementation guidance on March 21, 2025, calling for medical record reviews and self-assessment questionnaires designed to identify individuals with gender dysphoria. A federal judge blocked the order on March 18, ruling the ban likely violated constitutional rights, but the Supreme Court in May 2025 allowed the administration to reinstate the ban while legal challenges continued in the Ninth Circuit. The order affected an estimated 15,000 currently serving transgender troops and signaled the broader ideological reshaping of the military under Defense Secretary Pete Hegseth.
+The order's stated reason is troop readiness, lethality and unit cohesion. It bars, absent extraordinary operational necessity, shared sleeping, changing and bathing facilities across the sexes. It recites that the earlier rescissions order had already revoked the Biden order on service (14004).
+
+What courts have since done: on May 6, 2025, the Supreme Court stayed one district court's injunction while the appeal proceeds. A divided D.C. Circuit panel later held in a separate case that the Pentagon policy was illegal, keeping protection for current service members named in the suit but not for new recruits.
