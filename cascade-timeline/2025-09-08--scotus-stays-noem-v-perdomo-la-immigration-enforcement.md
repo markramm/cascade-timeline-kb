@@ -2,77 +2,209 @@
 type: timeline_event
 id: 2025-09-08--scotus-stays-noem-v-perdomo-la-immigration-enforcement
 date: '2025-09-08'
-title: "SCOTUS shadow-docket stay in Noem v. Vasquez Perdomo permits ICE to use ethnicity, Spanish fluency, location, and occupation as reasonable-suspicion factors"
+title: Supreme Court stays order limiting Los Angeles immigration stops in Noem v. Vasquez Perdomo
 importance: 9
 status: confirmed
 tags:
-  - supreme-court
-  - shadow-docket
-  - noem-v-perdomo
-  - ice-enforcement
-  - operation-at-large
-  - los-angeles
-  - reasonable-suspicion
-  - racial-profiling
-  - fourth-amendment
-  - ethnicity
-  - spanish-language
-  - kavanaugh-brett
-  - sotomayor-sonia
-  - kagan-elena
-  - jackson-ketanji-brown
-  - ninth-circuit
-  - trump-2-shadow-docket
-  - kantor-liptak-leak-relevant
+- supreme-court
+- shadow-docket
+- noem-v-perdomo
+- ice-enforcement
+- operation-at-large
+- los-angeles
+- reasonable-suspicion
+- racial-profiling
+- fourth-amendment
+- ethnicity
+- spanish-language
+- kavanaugh-brett
+- sotomayor-sonia
+- kagan-elena
+- jackson-ketanji-brown
+- ninth-circuit
 participants:
-  - Supreme Court of the United States
-  - Kristi Noem (DHS Secretary)
-  - Brett Kavanaugh (concurrence)
-  - Sonia Sotomayor (dissent)
-  - Elena Kagan (dissent)
-  - Ketanji Brown Jackson (dissent)
+- Supreme Court of the United States
+- Kristi Noem (DHS Secretary)
+- Brett Kavanaugh (concurrence)
+- Sonia Sotomayor (dissent)
+- Elena Kagan (dissent)
+- Ketanji Brown Jackson (dissent)
 sources:
-  - title: "25A169 Noem v. Vasquez Perdomo (09/08/2025)"
-    url: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf
-    publisher: Supreme Court of the United States
-    date: '2025-09-08'
-    tier: 1
-  - title: "Noem v. Perdomo — case page"
-    url: https://www.scotusblog.com/cases/case-files/noem-v-perdomo/
-    publisher: SCOTUSblog
-    date: '2025-09'
-    tier: 1
-  - title: "Whose Common Sense? Some Reflections on Noem v. Vazquez Perdomo"
-    url: https://law.stanford.edu/2025/09/24/whose-common-sense-some-reflections-on-noem-v-vazquez-perdomo/
-    publisher: Stanford Law School Legal Aggregate
-    date: '2025-09-24'
-    tier: 2
+- title: 'Noem v. Vasquez Perdomo, No. 25A169: order, concurrence and dissent'
+  url: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf
+  outlet: Supreme Court of the United States
+  date: '2025-09-08'
+  tier: 1
+- title: Vasquez Perdomo v. Noem case summary
+  url: https://clearinghouse.net/case/46758/
+  outlet: Civil Rights Litigation Clearinghouse
+  date: '2026-02-19'
+  tier: 2
+- title: Emergency motion for stay pending appeal, No. 26-7277, Dkt. 5.1 (government filing)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01.5.0.pdf
+  outlet: U.S. Court of Appeals for the Ninth Circuit (RECAP copy)
+  date: '2026-11-03'
+  tier: 1
+- title: Federal Court Blocks Unlawful Suspicionless, Racially Discriminatory Immigration Stops in Southern
+    California (plaintiffs' counsel)
+  url: https://www.aclusocal.org/press-releases/federal-court-blocks-unlawful-suspicionless-racially-discriminatory-immigration-stops-in-southern-california/
+  outlet: ACLU of Southern California
+  date: '2026-10-29'
+  tier: 2
 capture_lanes:
-  - Judicial Capture
-  - Detention Industrial Complex
-  - Executive Power Expansion
+- Judicial Capture
+- Detention Industrial Complex
+- Executive Power Expansion
 coverage: []
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: September 8, 2025
+  qualifier: ''
+  span: On September 8, 2025, the Supreme Court granted the government’s application for a stay of the
+    district court’s July 11 injunction, leaving it suspended pending appeal.
+  url: https://clearinghouse.net/case/46758/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c12
+  type: date
+  value: July 11, 2025
+  qualifier: ''
+  span: 'The July 11, 2025
+
+    order entered by the United States District Court for the
+
+    Central District of California'
+  url: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: quote
+  value: stayed pending the disposition of the appeal
+  qualifier: ''
+  span: 'stayed pending the disposition of the appeal in the United
+
+    States Court of Appeals for the Ninth Circuit'
+  url: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: attribution
+  value: JUSTICE KAVANAUGH, concurring
+  qualifier: ''
+  span: 'JUSTICE KAVANAUGH, concurring in the grant of the
+
+    application for stay.'
+  url: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: quote
+  value: apparent ethnicity alone cannot furnish reasonable suspicion
+  qualifier: ''
+  span: To be clear, apparent ethnicity alone cannot furnish reasonable suspicion;
+  url: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: quote
+  value: relevant factor
+  qualifier: ''
+  span: “relevant factor” when considered along with other salient
+  url: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: attribution
+  value: SOTOMAYOR
+  qualifier: ''
+  span: 'JUSTICE SOTOMAYOR, with whom JUSTICE KAGAN and
+
+    JUSTICE JACKSON join, dissenting.'
+  url: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: quote
+  value: seize anyone who looks Latino
+  qualifier: ''
+  span: We should not have to live in a country where the Government can seize anyone who looks Latino,
+    speaks Spanish, and appears to work a low wage job.
+  url: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: date
+  value: November 21, 2025
+  qualifier: ''
+  span: The Ninth Circuit dismissed the appeal of the TRO as moot on November 21, 2025, because the Fourth
+    Amendment TRO was dissolved
+  url: https://clearinghouse.net/case/46758/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: date
+  value: October 23, 2026
+  qualifier: ''
+  span: The district court granted the preliminary injunction on October 23, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01.5.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: quote
+  value: may not rely solely on apparent status as low-income or working-class and Latino
+  qualifier: ''
+  span: may not rely solely on apparent status as low-income or working-class and Latino
+  url: https://www.aclusocal.org/press-releases/federal-court-blocks-unlawful-suspicionless-racially-discriminatory-immigration-stops-in-southern-california/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: quote
+  value: EMERGENCY MOTION UNDER CIRCUIT RULE 27-3
+  qualifier: ''
+  span: EMERGENCY MOTION UNDER CIRCUIT RULE 27-3
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01/gov.uscourts.ca9.258b9c56-86eb-4d35-8eb4-6b6c34800a01.5.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+verification: source-verified
+corrections:
+- date: '2026-12-23'
+  was: The entry said the stayed order was a preliminary injunction, gave a 6-3 vote, and called the order
+    the one that "cleared the constitutional question" and enabled the Chicago and Charlotte operations.
+  now: The stayed July 11 order was a temporary restraining order. The majority gave no reasons and decided
+    nothing finally; the reasoning is Justice Kavanaugh's alone. The order states no vote count. A new
+    injunction followed in October 2026.
+  why: 'Order in No. 25A169: https://www.supremecourt.gov/opinions/24pdf/25a169_5h25.pdf'
+  found_by: editorial verification, 2026-12-23
 ---
 
-## Opening paragraph
+On September 8, 2025, the Supreme Court granted the government's application to stay a July 11 temporary restraining order in Vasquez Perdomo v. Noem. That order had limited immigration stops in the Central District of California. The stay was to last while the government appealed to the Ninth Circuit and sought certiorari. The Court's order gave no reasons.
 
-On September 8, 2025, the U.S. Supreme Court in *Noem v. Vasquez Perdomo* (No. 25A169) granted an emergency stay of a Central District of California preliminary injunction that had prohibited ICE from relying on apparent race or ethnicity, Spanish fluency or accented English, presence at specific locations (bus stops, car washes, day-labor sites), and type of work as the sole bases for Fourth Amendment "reasonable suspicion" during Operation At Large in Los Angeles. Justice Kavanaugh wrote a concurrence articulating the factors-in-combination framework; Sotomayor, Kagan, and Jackson dissented.
+Justice Kavanaugh concurred, writing only for himself. He wrote that "apparent ethnicity alone cannot furnish reasonable suspicion" but can be a "relevant factor" with others. Justice Sotomayor, joined by Justices Kagan and Jackson, dissented. She wrote that people should not have to live where the government can "seize anyone who looks Latino," speaks Spanish and appears to work a low-wage job.
 
-## What Happened / Key Facts
-
-- **Docket**: No. 25A169, application for stay directed to the Ninth Circuit
-- **Vote**: 6-3 with Kavanaugh concurrence; Sotomayor/Kagan/Jackson dissent. Majority unsigned
-- **Underlying enforcement operation**: "Operation At Large" launched by DHS in Los Angeles in June 2025; armed and masked ICE agents raided bus stops, car washes, farms, and day-labor sites
-- **Lower court finding**: Judge Maame E. Frimpong (C.D. Cal.) had held that ICE may not rely solely on apparent race/ethnicity, Spanish/accented-English speech, presence at targeted locations, or type of work to form reasonable suspicion
-- **Kavanaugh concurrence**: apparent ethnicity alone cannot form reasonable suspicion, but may be "a relevant factor" among others including location and English fluency — creating a combination-of-factors standard that critics characterize as license for racial profiling in dense immigrant-population areas
-
-## Why This Event Matters
-
-The Perdomo stay is the shadow-docket order that cleared the constitutional question on ICE's "factors-in-combination" profiling standard, enabling the escalation of Operation At Large and analogous operations in Chicago (Operation Midway Blitz, launched the same day — see [[2025-09-08--operation-midway-blitz-launch-bovino-chicago]]) and Charlotte. The unsigned-majority + Kavanaugh-concurrence structure left the Fourth Amendment question unresolved at the merits level while clearing the practical field for aggressive immigration-enforcement raids in Latino-majority neighborhoods.
-
-## Related Entries
-
-- [[2025-09-08--operation-midway-blitz-launch-bovino-chicago]]
-- [[2025-06-01--miller-noem-directive-3000-daily-arrests]]
-- [[2026-04-18--kantor-liptak-nyt-shadow-docket-leak-clean-power-plan-memos]]
-- [[investigation-map-april-2026]]
+What happened next: the district court later dissolved the stayed restraining order, and the Ninth Circuit dismissed that appeal as moot on November 21, 2025. The district court granted a new preliminary injunction on October 23, 2026. It says officers "may not rely solely on apparent status as low-income or working-class and Latino," as quoted by the ACLU, which represents plaintiffs. The government appealed and filed an emergency motion for a stay. This entry records no ruling on that motion.
