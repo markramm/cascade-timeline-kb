@@ -1,75 +1,193 @@
 ---
 type: timeline_event
 date: '2025-09-19'
-title: "ICE Agents Fire Pepper Balls at Presbyterian Pastor Rev. David Black During Altar Call at Broadview"
+title: Federal agents fire pepper balls at Presbyterian pastor David Black outside Broadview ICE facility
 importance: 7
 status: confirmed
 tags:
-  - clergy-presence
-  - ice-enforcement
-  - broadview
-  - illinois
-  - pepper-ball
-  - resistance
-  - religious-witness
-  - operation-midway-blitz
-  - first-amendment
+- clergy-presence
+- ice-enforcement
+- broadview
+- illinois
+- pepper-ball
+- resistance
+- religious-witness
+- operation-midway-blitz
+- first-amendment
 actors:
-  - Rev. David Black
-  - Immigration and Customs Enforcement (ICE)
-  - Kelly Hayes
+- Rev. David Black
+- Immigration and Customs Enforcement (ICE)
+- Kelly Hayes
 location: Broadview ICE Processing Center, Broadview, Illinois
 capture_lanes:
-  - Theological Legitimation
-verification_status: confirmed
+- Theological Legitimation
 sources:
-  - url: https://wgntv.com/news/video-ice-agents-shoot-chicago-pastor-in-head-with-pepper-ball-outside-broadview-facility/
-    outlet: WGN-TV
-    date: '2025-09-19'
-    tier: 1
-  - url: https://www.fox32chicago.com/news/video-federal-agent-shoot-chicago-pastor-head-pepper-ball-broadview-ice-protest
-    outlet: Fox 32 Chicago
-    date: '2025-09-19'
-    tier: 1
-  - url: https://www.cnn.com/2025/10/10/us/illinois-judge-ruling-ice-protests-pastor-chicago-hnk
-    outlet: CNN
-    date: '2025-10-10'
-    tier: 1
-  - url: https://pcusa.org/news-storytelling/news/2025/12/1/rev-david-black-first-church-chicago-recounts-his-pepper-ball-shooting-ice-detention-center
-    outlet: Presbyterian Church (U.S.A.)
-    date: '2025-12-01'
-    tier: 2
-  - url: https://truthout.org/articles/video-shows-ice-agents-shooting-protesting-pastor-with-pepper-ball-from-rooftop/
-    outlet: Truthout
-    date: '2025-09-19'
-    tier: 2
+- title: Clergy say religious rights are under attack inside and outside the Broadview ICE facility
+  url: https://www.wbez.org/immigration/2025/10/23/clergy-say-religious-rights-are-under-attack-inside-and-outside-the-broadview-ice-facility
+  outlet: WBEZ Chicago
+  date: '2025-10-23'
+  tier: 1
+- title: The Rev. David Black recounts his pepper ball shooting at an ICE detention center
+  url: https://pcusa.org/news-storytelling/news/2025/12/1/rev-david-black-first-church-chicago-recounts-his-pepper-ball-shooting-ice-detention-center
+  outlet: Presbyterian News Service
+  date: '2025-12-01'
+  tier: 2
+- title: Video shows federal agent shoot Chicago pastor in head with pepper ball
+  url: https://www.ktvu.com/news/video-federal-agent-shoot-chicago-pastor-head-pepper-ball-broadview-ice-protest
+  outlet: FOX 32 Chicago via KTVU
+  date: '2025-10-08'
+  tier: 2
+- title: Top DHS official defends ICE officer who shot pastor with pepper ball
+  url: https://www.aol.com/articles/top-dhs-official-defends-ice-151757899.html
+  outlet: The Hill via AOL
+  date: '2025-10-09'
+  tier: 2
+- title: Judge orders restrictions on federal tactics against ICE protesters
+  url: https://www.cnn.com/2025/10/10/us/illinois-judge-ruling-ice-protests-pastor-chicago-hnk
+  outlet: CNN
+  date: '2025-10-10'
+  tier: 2
 id: ice-agents-fire-pepper-balls-at-presbyterian-pastor-rev-david-black-during
+claims:
+- id: c1
+  type: date
+  value: Sept. 19, 2025
+  qualifier: ''
+  span: outside the ICE facility in Broadview, Friday, Sept. 19, 2025.
+  url: https://www.wbez.org/immigration/2025/10/23/clergy-say-religious-rights-are-under-attack-inside-and-outside-the-broadview-ice-facility
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: at least seven times
+  qualifier: ''
+  span: striking him at least seven times, including twice in the head and once in the face.
+  url: https://pcusa.org/news-storytelling/news/2025/12/1/rev-david-black-first-church-chicago-recounts-his-pepper-ball-shooting-ice-detention-center
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: figure
+  value: twice
+  qualifier: ''
+  span: striking him at least seven times, including twice in the head and once in the face.
+  url: https://pcusa.org/news-storytelling/news/2025/12/1/rev-david-black-first-church-chicago-recounts-his-pepper-ball-shooting-ice-detention-center
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: quote
+  value: Repent and believe the good news, that the kingdom of God has come near
+  qualifier: ''
+  span: Repent and believe the good news, that the kingdom of God has come near.
+  url: https://pcusa.org/news-storytelling/news/2025/12/1/rev-david-black-first-church-chicago-recounts-his-pepper-ball-shooting-ice-detention-center
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: figure
+  value: three
+  qualifier: ''
+  span: moved toward three ICE officers standing on a roof
+  url: https://pcusa.org/news-storytelling/news/2025/12/1/rev-david-black-first-church-chicago-recounts-his-pepper-ball-shooting-ice-detention-center
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: attribution
+  value: begins firing pepper balls
+  qualifier: ''
+  span: One of the agents begins firing pepper balls and one of them hits Pastor David Black
+  url: https://www.ktvu.com/news/video-federal-agent-shoot-chicago-pastor-head-pepper-ball-broadview-ice-protest
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: quote
+  value: these agitators were blocking an ICE vehicle from leaving the federal facility
+  qualifier: ''
+  span: What this clipped video doesn't show is that these agitators were blocking an ICE vehicle from leaving the federal facility
+  url: https://www.aol.com/articles/top-dhs-official-defends-ice-151757899.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: quote
+  value: Law enforcement verbally warned these agitators that they would use force
+  qualifier: ''
+  span: Law enforcement verbally warned these agitators that they would use force if they did not move
+  url: https://www.aol.com/articles/top-dhs-official-defends-ice-151757899.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: attribution
+  value: no warning
+  qualifier: ''
+  span: Black said he was not obstructing any vehicles and that there was no warning before he was hit in the head with a pepper ball.
+  url: https://www.wbez.org/immigration/2025/10/23/clergy-say-religious-rights-are-under-attack-inside-and-outside-the-broadview-ice-facility
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: date
+  value: Oct. 9
+  qualifier: ''
+  span: A federal judge ruled on Oct. 9 that federal agents cannot deploy chemical irritants at people practicing their First Amendment rights.
+  url: https://www.wbez.org/immigration/2025/10/23/clergy-say-religious-rights-are-under-attack-inside-and-outside-the-broadview-ice-facility
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: attribution
+  value: temporary restraining order
+  qualifier: ''
+  span: A federal judge granted a temporary restraining order Thursday in the lawsuit filed Monday by the Chicago Headline Club
+  url: https://www.cnn.com/2025/10/10/us/illinois-judge-ruling-ice-protests-pastor-chicago-hnk
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: attribution
+  value: plaintiffs
+  qualifier: ''
+  span: a complaint on behalf of multiple plaintiffs, including a Presbyterian pastor who was struck in the head by pepper balls
+  url: https://www.cnn.com/2025/10/10/us/illinois-judge-ruling-ice-protests-pastor-chicago-hnk
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+event_date_claim: c1
+corrections:
+- date: '2026-12-24'
+  was: No documented DHS statement addressing the Sept. 19 incident had been located.
+  now: DHS Assistant Secretary Tricia McLaughlin defended the agents publicly in October 2025.
+  why: https://www.aol.com/articles/top-dhs-official-defends-ice-151757899.html
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: Unsourced statements about the start of Operation Midway Blitz, a "deliberate" shutdown of clergy access, a "first documented instance" of force against clergy, and commentary on the administration.
+  now: Cut.
+  why: https://www.wbez.org/immigration/2025/10/23/clergy-say-religious-rights-are-under-attack-inside-and-outside-the-broadview-ice-facility
+  found_by: editorial verification, 2026-12-24
+verification: source-verified
 ---
 
-# ICE Agents Fire Pepper Balls at Presbyterian Pastor Rev. David Black During Altar Call at Broadview
+On Sept. 19, 2025, federal agents on the roof of the ICE facility in Broadview, Illinois, fired pepper balls that struck the Rev. David Black, pastor of First Presbyterian Church of Chicago. A Chicago Fox station reported that video shows one of the agents firing and a pepper ball hitting Black.
 
-On September 19, 2025, Rev. David Black, senior pastor of First Presbyterian Church of Chicago, was struck by at least seven pepper balls — twice in the head, once in the face — while standing with arms outstretched at the perimeter fence of the Broadview ICE Processing Center in Broadview, Illinois. Black was participating in a peaceful protest vigil and had moved toward the fence to address masked ICE agents stationed on the facility's rooftop. He was offering what he described as an altar call, quoting Jesus: "Repent and believe the good news, that the kingdom of God has come near" — and inviting agents to receive salvation. ICE agents positioned above him fired downward. Black collapsed to his knees, coughing and holding the spots where he had been struck. Fellow protesters rushed to help rinse his face; agents continued firing as others came to his aid. The incident was captured on video by protest organizer Kelly Hayes and subsequently broadcast by WGN-TV, Fox 32 Chicago, and CNN. The footage — a pastor in prayer posture with arms outstretched being shot from a rooftop — became one of the defining images of the Broadview confrontation. As of October 13, 2025, Black reported still suffering respiratory effects from the strikes. He stated he heard agents laughing during and after the attack: "I wonder about their intentions." The November 19, 2025 *Coalition for Spiritual and Public Leadership et al. v. Noem et al.* (1:25-cv-14168, N.D. Ill.) lawsuit followed in the broader Broadview clergy-encounter arc and produced the Gettleman injunctions (Feb 12 / Mar 31 / Apr 7 2026) and the May 19, 2026 negotiated DHS/ICE agreement — but per tier-1 plaintiff-slate sourcing (Civil Rights Litigation Clearinghouse, CSPL press statements, RNS, NCR), Rev. Black is **not** among the named plaintiffs (correction applied 2026-05-28 per [[2025-11-19--clergy-plaintiffs-constitutional-lawsuit-trump-administration-broadview]]; prior wording overstated his role from substrate-pack-level documentation; PACER docket review would be the definitive resolution). No documented DHS statement addressing the specific September 19 incident has been located.
+Black later said he had moved toward three ICE officers on the roof and quoted Jesus to them: "Repent and believe the good news, that the kingdom of God has come near." Presbyterian News Service reported that he was struck at least seven times, including twice in the head.
 
-**Note on projectile type**: Pepper balls are pneumatically launched impact projectiles — not pepper spray applied at close range. Fired from a rooftop onto a standing person below, they cause both kinetic impact injury (head strikes, bruising) and capsaicin-based respiratory and eye irritation. The rooftop distance delivery distinguishes this from close-contact crowd-control; the visual and injury profile is materially different and editorially significant.
+The Department of Homeland Security defended the agents. Assistant Secretary Tricia McLaughlin wrote that "these agitators were blocking an ICE vehicle from leaving the federal facility" and that "Law enforcement verbally warned these agitators that they would use force." Black said he was not obstructing any vehicle and that there was no warning.
 
-## Context: Broadview and the Clergy-Encounters Arc
-
-The September 19 attack on Rev. Black is the opening incident of a sustained, documented confrontation between the federal enforcement apparatus and Christian clergy at the Broadview ICE Processing Center — a confrontation that ran from September through at least February 2026 and ultimately produced a federal court injunction. The Broadview facility sits within the Chicago Archdiocese's geographic territory, a fact that would become operationally significant as the confrontation escalated.
-
-The facility became the primary physical flashpoint of [[Operation Midway Blitz]] — DHS's multi-agency immigration enforcement surge announced September 8, 2025, and operational from September 6. Until fall 2025, priests and nuns had routine access to minister inside Broadview. The shutdown of that access was deliberate, coinciding with Operation Midway Blitz's launch. Throughout the confrontation, DHS characterized Broadview as "a field office, not a detention facility" — a bureaucratic distinction used repeatedly to justify excluding clergy, on the theory that RLUIPA's detainee religious-access protections apply only to formally designated detention facilities.
-
-The Rev. Black pepper-ball incident is the first documented instance of state force used against a clergy member at Broadview. It established the opening pattern: the administration that claimed to defend Christian expression under its Anti-Christian Bias Task Force and NSPM-7 framework was using rooftop-mounted agents to shoot a Presbyterian pastor in the head during an altar call.
-
-The Broadview clergy-encounter arc escalated through the fall and winter of 2025:
-
-- **October 11, 2025** — Eucharistic procession of approximately 1,000 people led by Catholic priests carrying the consecrated Host was turned away at the gate; the relay message stated the delegation could not bring "compassion, prayer, solace or the love of God into this place."
-- **October 17, 2025** — [[Rev. Hannah Kardon]] (United Methodist) arrested at a Broadview demonstration; officers allegedly struck her leg with batons.
-- **November 1, 2025** — Chicago Auxiliary Bishop José María García-Maldonado led a formal delegation for All Saints Day that was barred; more than 2,000 gathered for outdoor Mass.
-- **November 7, 2025** — Federal officials announced "there is no more prayer in front of building or inside the building because this is the state." See [[2025-11-07--ice-broadview-prayer-ban-first-amendment]].
-- **November 14, 2025** — More than 100 clergy gathered; seven faith leaders arrested in a single morning. Sister JoAnn Persch (Sisters of Mercy, age 91) died the same day. See [[2025-11-14--seven-clergy-arrested-at-broadview-sister-joann-persch-dies-same-day]].
-- **November 19, 2025** — Coalition for Spiritual and Public Leadership filed federal lawsuit (N.D. Ill.) alleging First Amendment, RFRA, and RLUIPA violations.
-- **February 12, 2026** — Judge Robert W. Gettleman issued a preliminary injunction, finding the government had "substantially burdened the religious exercise of the clergy" with no compelling government interest.
-
-The Rev. Black incident also connects to the broader clergy-at-ICE-facilities arc: [[2025-11-04--pope-leo-xiv-ice-clergy-access]], in which Pope Leo XIV (the first American pope, ordained from the Chicago Archdiocese's territory) issued a direct challenge to ICE from Castel Gandolfo to allow pastoral workers access to detained migrants.
-
-**Structural significance**: The apparatus performing as the nation's Christian protector used a rooftop-positioned agent to fire kinetic projectiles at a Presbyterian pastor offering an altar call. The visual and the claim cannot be reconciled. Broadview is where the contradiction becomes documented fact.
+What happened next: Black was among the plaintiffs in a lawsuit brought by the Chicago Headline Club and others. On Oct. 9, a federal judge granted a temporary restraining order limiting federal agents' use of force.

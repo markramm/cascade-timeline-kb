@@ -1,71 +1,191 @@
 ---
 type: timeline_event
 date: '2025-11-01'
-title: "All Saints Day: Auxiliary Bishop García-Maldonado's Formal Delegation Barred at Broadview Gate; 2,000+ Gather for Outdoor Mass; State-Police-Relay Denial Mechanism Used Again"
+title: 'All Saints Day: ICE again refuses Communion at Broadview, turning back bishop''s delegation'
 importance: 7
 status: confirmed
 tags:
-  - clergy-presence
-  - ice-enforcement
-  - broadview
-  - illinois
-  - operation-midway-blitz
-  - resistance
-  - religious-witness
-  - all-saints-day
-  - auxiliary-bishop
-  - catholic-witness
+- clergy-presence
+- ice-enforcement
+- broadview
+- illinois
+- operation-midway-blitz
+- resistance
+- religious-witness
+- all-saints-day
+- auxiliary-bishop
+- catholic-witness
 actors:
-  - Auxiliary Bishop José María García-Maldonado (Archdiocese of Chicago)
-  - Sr. JoAnn Persch RSM (Sisters of Mercy)
-  - Coalition for Spiritual and Public Leadership (CSPL)
-  - Illinois State Police
-  - Immigration and Customs Enforcement (ICE)
+- Auxiliary Bishop José María García-Maldonado (Archdiocese of Chicago)
+- Sr. JoAnn Persch RSM (Sisters of Mercy)
+- Coalition for Spiritual and Public Leadership (CSPL)
+- Illinois State Police
+- Immigration and Customs Enforcement (ICE)
 location: Broadview ICE Processing Center, Broadview, Illinois
 capture_lanes:
-  - Theological Legitimation
-verification_status: confirmed
+- Theological Legitimation
 sources:
-  - url: https://www.cbsnews.com/chicago/news/religious-leaders-turned-away-broadview-ice-facility/
-    outlet: CBS Chicago
-    date: '2025-11-01'
-    tier: 1
-  - url: https://www.ncronline.org/news/ice-again-prevents-chicago-catholics-bringing-eucharist-immigrant-detainees
-    outlet: National Catholic Reporter
-    date: '2025-11-02'
-    tier: 2
-  - url: https://www.wbez.org/immigration/2025/10/23/clergy-say-religious-rights-are-under-attack-inside-and-outside-the-broadview-ice-facility
-    outlet: WBEZ Chicago
-    date: '2025-10-23'
-    tier: 1
+- title: Complaint, Coalition for Spiritual and Public Leadership v. Noem, No. 1:25-cv-14168 (Doc. 1)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.490229/gov.uscourts.ilnd.490229.1.0.pdf
+  outlet: N.D. Ill. (RECAP)
+  date: '2025-11-19'
+  tier: 1
+- title: ICE again prevents Chicago Catholics from bringing Eucharist to immigrant detainees
+  url: https://www.ncronline.org/news/ice-again-prevents-chicago-catholics-bringing-eucharist-immigrant-detainees
+  outlet: National Catholic Reporter
+  date: '2025-11-02'
+  tier: 2
+- title: ICE bars Chicago bishop from giving detained Catholics holy Communion on All Saints
+  url: https://catholicreview.org/ice-bars-chicago-bishop-from-giving-detained-catholics-holy-communion-on-all-saints/
+  outlet: OSV News via Catholic Review
+  date: '2025-11-03'
+  tier: 2
+- title: Faith leaders blocked by ICE from delivering Communion to immigrants speak out
+  url: https://www.goodmorningamerica.com/news/story/faith-leaders-blocked-ice-delivering-communion-immigrants-speak-127148684
+  outlet: ABC News
+  date: '2025-11-03'
+  tier: 2
+- title: Federal officials encourage clergy to reach out on pastoral care for detainees
+  url: https://www.catholicworldreport.com/2025/11/18/federal-officials-encourage-clergy-to-reach-out-on-pastoral-care-for-detainees/
+  outlet: Catholic World Report
+  date: '2025-11-18'
+  tier: 2
 id: all-saints-day-auxiliary-bishop-garcia-maldonado-s-formal-delegation-barred-at
+claims:
+- id: c1
+  type: date
+  value: November 1, 2025
+  qualifier: ''
+  span: On November 1, 2025, Plaintiffs held a Mass down the block from the ICE facility
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.490229/gov.uscourts.ilnd.490229.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: more than 2,000
+  qualifier: ''
+  span: even as more than 2,000 faithful gathered outside the facility on Saturday morning, Nov. 1
+  url: https://www.ncronline.org/news/ice-again-prevents-chicago-catholics-bringing-eucharist-immigrant-detainees
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: attribution
+  value: small delegation
+  qualifier: ''
+  span: Chicago Auxiliary Bishop José María Garcia-Maldonado and Mercy Sr. JoAnn Persch led a small delegation toward the detention center's main checkpoint
+  url: https://www.ncronline.org/news/ice-again-prevents-chicago-catholics-bringing-eucharist-immigrant-detainees
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: date
+  value: October 24, 2025
+  qualifier: ''
+  span: including a formal letter on October 24, 2025
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.490229/gov.uscourts.ilnd.490229.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: safety and security concerns
+  qualifier: ''
+  span: ICE stated that the denial was based on “safety and security concerns,” without further explanation.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.490229/gov.uscourts.ilnd.490229.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: the transitory nature
+  qualifier: ''
+  span: citing "safety and security concerns" and "the transitory nature" of the Broadview facility
+  url: https://www.ncronline.org/news/ice-again-prevents-chicago-catholics-bringing-eucharist-immigrant-detainees
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: date
+  value: Oct. 28
+  qualifier: ''
+  span: Instead, on Oct. 28, ICE officials sent a written denial
+  url: https://www.ncronline.org/news/ice-again-prevents-chicago-catholics-bringing-eucharist-immigrant-detainees
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: attribution
+  value: safety reasons
+  qualifier: ''
+  span: an officer called a supervisor of the Broadview Center, who said they could not come in due to safety reasons, Persch told ABC News.
+  url: https://www.goodmorningamerica.com/news/story/faith-leaders-blocked-ice-delivering-communion-immigrants-speak-127148684
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: quote
+  value: With no additional reasons given over the phone
+  qualifier: ''
+  span: With no additional reasons given over the phone
+  url: https://catholicreview.org/ice-bars-chicago-bishop-from-giving-detained-catholics-holy-communion-on-all-saints/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: quote
+  value: not within standard operating procedure
+  qualifier: ''
+  span: The DHS statement said it was “not within standard operating procedure” for religious services to be held at Broadview
+  url: https://www.catholicworldreport.com/2025/11/18/federal-officials-encourage-clergy-to-reach-out-on-pastoral-care-for-detainees/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: quote
+  value: field office
+  qualifier: ''
+  span: DHS said Broadview is not a detention facility but rather a field office and ICE cannot accommodate those requests.
+  url: https://www.catholicworldreport.com/2025/11/18/federal-officials-encourage-clergy-to-reach-out-on-pastoral-care-for-detainees/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+event_date_claim: c1
+corrections:
+- date: '2026-12-24'
+  was: ICE gave no stated reason for the denial, and no rationale was offered at the time.
+  now: ICE refused in writing before the Mass, citing safety and security concerns, and a safety reason was relayed at the gate.
+  why: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.490229/gov.uscourts.ilnd.490229.1.0.pdf
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The coalition submitted formal written requests on Oct. 28, 30 and 31, more than 72 hours in advance.
+  now: The formal letter was dated Oct. 24; later messages followed, including on Oct. 30 and 31.
+  why: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.490229/gov.uscourts.ilnd.490229.1.0.pdf
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: Characterizations of a documented "standard operating procedure" of denial and a quotation of Sister Persch, "It breaks my heart", with no source.
+  now: Cut.
+  why: https://www.ncronline.org/news/ice-again-prevents-chicago-catholics-bringing-eucharist-immigrant-detainees
+  found_by: editorial verification, 2026-12-24
+verification: source-verified
 ---
 
-# All Saints Day: Auxiliary Bishop García-Maldonado's Formal Delegation Barred at Broadview Gate; 2,000+ Gather for Outdoor Mass; State-Police-Relay Denial Mechanism Used Again
+On November 1, 2025, the Coalition for Spiritual and Public Leadership held a Mass down the block from the ICE facility in Broadview, Illinois. More than 2,000 people gathered for it. Chicago Auxiliary Bishop José María García-Maldonado and Sister JoAnn Persch led a small delegation toward the facility to ask to bring Communion to detainees. The answer was no.
 
-On November 1, 2025 — All Saints Day in the Catholic liturgical calendar — a formal delegation led by Chicago Auxiliary Bishop José María García-Maldonado was denied entry to the Broadview ICE Processing Center. The delegation represented the Archdiocese of Chicago's highest-ranking official to appear at the Broadview gate in the arc to date. The Coalition for Spiritual and Public Leadership (CSPL) had submitted formal written requests on October 28, October 30, and October 31, 2025 — prepared under DHS's stated protocols, submitted more than 72 hours in advance — seeking pastoral access for All Saints Day and Dia de los Muertos. ICE gave no stated reason for the denial. No ICE or DHS representative appeared at the facility perimeter. The denial was relayed through Illinois State Police intermediaries — the same structural mechanism used on October 11 when the Eucharistic procession of approximately 1,000 was turned away. More than 2,000 faithful had gathered at the facility for an outdoor Mass organized by CSPL. Sister JoAnn Persch (Sisters of Mercy, age 91) — who had ministered to migrants at ICE facilities for decades and was among the founding figures of ICE detention religious access — was present. She announced the denial to the assembled crowd, stating: "It breaks my heart." Persch died on November 14, 2025 — the same day as the largest clergy protest at the facility.
+The coalition had sent a formal letter on October 24, 2025. ICE refused in writing before the Mass, on Oct. 28 according to NCR, citing "safety and security concerns" and "the transitory nature" of the facility. On the day, an officer relayed that the delegation could not come in for safety reasons, Persch told ABC News. OSV News reported the coalition director's account: "With no additional reasons given over the phone."
 
-**Denial mechanism explicitly reproducible — not improvisational**: The November 1 All Saints Day denial used the identical structural mechanism documented on October 11: (1) no federal official appeared at the perimeter; (2) Illinois State Police acted as relay intermediary; (3) denial was communicated post-hoc without direct engagement from ICE or DHS; (4) no specific rationale was offered at the time. This is the second confirmed instance of the state-police-relay mechanism at Broadview — applied once to a Eucharistic procession of approximately 1,000 lay faithful and priests, and again to a formal episcopal delegation led by an auxiliary bishop with weeks of advance notice. The mechanism was not improvised situational crowd management; it is the documented standard operating procedure for clergy access denial at Broadview during Operation Midway Blitz. The CSPL's October 28-31 written advance requests (three separate submissions) eliminate the DHS "insufficient notice" retroactive justification that had been offered after October 11.
+In a later statement, DHS said Broadview is a field office and not a detention facility, and that religious services there were "not within standard operating procedure."
 
-**Sourcing note on Garcia-Maldonado's full name and title**: The substrate-pack documentation identifies him as "Auxiliary Bishop José María García-Maldonado" of the Archdiocese of Chicago. The NCR's November 2 coverage and CBS Chicago's November 1 reporting both confirm the delegation was episcopal-led. Full diacritical spelling (José María García-Maldonado) is drawn from the research substrate; primary-source press bylines should be checked to confirm against any alternative anglicized spellings used in publication.
-
-**What the delegation carried / procession form**: The November 1 event is documented as a formal episcopal delegation organized by CSPL, with 2,000+ faithful gathering for outdoor Mass. The substrate-pack documentation does not specify whether Bishop García-Maldonado's delegation carried the consecrated Eucharist to the gate in the manner of the October 11 monstrance procession, or presented as a pastoral access delegation without the monstrance. CBS Chicago's reporting and NCR's reporting characterize it as a delegation seeking pastoral access on All Saints Day, with the outdoor Mass organized in response to denial. This distinction (Eucharistic procession vs. episcopal delegation) is editorially meaningful; the October 11 entry's specific framing centered on the Eucharist as load-bearing. Both forms represent formal institutional Catholic ministry; the episcopal rank of the November 1 delegation leader is itself escalatory.
-
-## Context: The Broadview Clergy-Encounter Arc
-
-The November 1 All Saints Day denial is the fourth documented major confrontation in the Broadview clergy-encounter arc, and the second instance of the state-police-relay mechanism:
-
-- **September 19, 2025** — ICE agents on the rooftop fired pepper balls at Rev. David Black (First Presbyterian Church of Chicago) while he offered an altar call — see [[2025-09-19--rev-david-black-pepper-ball-pastor-at-broadview-ice-processing-center]].
-- **October 11, 2025** — Eucharistic procession of ~1,000 denied entry; state police relayed the denial from federal officials who declined to appear at the gate; message: the delegation could not bring "compassion, prayer, solace or the love of God into this place" — see [[2025-10-11--eucharistic-procession-denied-broadview-ice-operation-midway-blitz]].
-- **October 17, 2025** — Rev. Hannah Kardon (United Methodist) arrested at a Broadview demonstration; officers struck her leg with batons — see [[2025-10-17--rev-hannah-kardon-arrest-broadview-ice-processing-center]].
-
-The November 1 denial escalates the arc in two structural directions: (1) the Archdiocese of Chicago deployed its auxiliary bishop — elevating the institutional rank of the access request to the highest level short of the Cardinal himself; and (2) the CSPL demonstrated procedural compliance with DHS's own stated protocols (72+ hours advance notice, multiple written requests), foreclosing the post-hoc "insufficient notice" justification DHS had applied after October 11. Both escalations were met with the same relay denial.
-
-The arc continued to intensify after November 1:
-
-- **November 4, 2025** — Pope Leo XIV (first American pope, ordained from Chicago Archdiocese territory) issued a direct challenge to ICE from Castel Gandolfo: "I would certainly invite the authorities to allow pastoral workers to attend to the needs" of detained migrants — see [[2025-11-04--pope-leo-xiv-ice-clergy-access]].
-- **November 7, 2025** — Federal officials declared "there is no more prayer in front of building or inside the building because this is the state" — see [[2025-11-07--ice-broadview-prayer-ban-first-amendment]].
-- **November 14, 2025** — More than 100 clergy; seven faith leaders arrested in a single morning. Sister JoAnn Persch died the same day — see [[2025-11-14--seven-clergy-arrested-at-broadview-sister-joann-persch-dies-same-day]].
-- **November 19, 2025** — Federal lawsuit filed: RFRA, RLUIPA, First Amendment — see [[2025-11-19--clergy-plaintiffs-constitutional-lawsuit-trump-administration-broadview]].
-
-Judge Robert W. Gettleman issued a preliminary injunction on February 12, 2026, finding the government had "substantially burdened the religious exercise of the clergy" with no compelling government interest — the legal resolution of an arc that the November 1 denial helped establish as systemic rather than situational. The three written advance requests CSPL submitted before November 1 appear in the CSPL v. DHS complaint as documented evidence of systematic, process-compliant denial.
+What happened next: the coalition sued ([[2025-11-19--clergy-plaintiffs-constitutional-lawsuit-trump-administration-broadview]]).
