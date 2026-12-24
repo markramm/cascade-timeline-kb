@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-01-20--immigration-executive-orders-day-one-package
 date: '2025-01-20'
-title: "Trump Signs Comprehensive Immigration Executive Orders Package: Ends Asylum, Reinstates Remain in Mexico, Kills Parole Programs, Declares Border 'Invasion'"
+title: 'Trump signs day-one immigration orders: border emergency, asylum bar, detention, Remain in Mexico, refugee suspension'
 importance: 8
 status: confirmed
 actors:
@@ -26,70 +26,228 @@ capture_lanes:
 - Executive Power Expansion
 - Civil Rights Suppression
 sources:
-- title: "Protecting The American People Against Invasion"
-  url: https://www.whitehouse.gov/presidential-actions/2025/01/protecting-the-american-people-against-invasion/
-  outlet: White House
-  date: '2025-01-20'
+- title: Executive Order 14159, Protecting the American People Against Invasion (90 FR 8443)
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-02006.htm
+  outlet: Federal Register
+  date: '2025-01-29'
   tier: 1
-- title: "Forum Analysis: President Trump's Executive Actions on Border Security"
-  url: https://forumtogether.org/article/u-s-southern-border-president-trumps-executive-actions-on-border-security/
-  outlet: National Immigration Forum
-  date: '2025-01-21'
-  tier: 2
-- title: "Recent White House Actions on Immigration"
-  url: https://www.congress.gov/crs-product/LSB11265
-  outlet: Congressional Research Service
-  date: '2025-01-22'
+- title: Executive Order 14165, Securing Our Borders (90 FR 8467)
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02015.htm
+  outlet: Federal Register
+  date: '2025-01-30'
   tier: 1
-- title: "Border security, birthright citizenship, asylum: How Trump's moves could overhaul immigration"
-  url: https://www.texastribune.org/2025/01/20/donald-trump-immigration-border-executive-orders/
-  outlet: Texas Tribune
-  date: '2025-01-20'
+- title: Executive Order 14163, Realigning the U.S. Refugee Admissions Program (90 FR 8459)
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02011.htm
+  outlet: Federal Register
+  date: '2025-01-30'
   tier: 1
-- title: "Trump says he's bringing back his 'Remain in Mexico' policy"
-  url: https://www.npr.org/2025/01/20/g-s1-43802/trump-immigration-border-remain-in-mexico-policy
-  outlet: NPR
-  date: '2025-01-20'
+- title: Executive Order 14157, cartel designations (90 FR 8439)
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-02004.htm
+  outlet: Federal Register
+  date: '2025-01-29'
   tier: 1
-- title: "A Summary of President Trump's Immigration-Related Executive Orders"
-  url: https://www.jw.com/news/insights-trump-immigration-executive-orders/
-  outlet: Jackson Walker LLP
-  date: '2025-01-22'
-  tier: 3
-- title: "Trump's actions on immigration explained"
-  url: https://afsc.org/news/trumps-executive-orders-immigration-explained
-  outlet: American Friends Service Committee
-  date: '2025-01-22'
-  tier: 2
-- title: "Trump Administration Executive Orders"
-  url: https://rcusa.org/policy-center/tracking-trump-administrations-executive-orders/
-  outlet: Refugee Council USA
-  date: '2025-01-22'
-  tier: 2
-notes: "This entry consolidates the immigration-specific executive orders from Day 1. The border emergency declaration is also covered in 2025-01-21--border-emergency. The broader 37 EOs are in 2025-01-20--37-executive-orders-first-day."
+- title: Proclamation 10886, national emergency at the southern border (90 FR 8327)
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-01948.htm
+  outlet: Federal Register
+  date: '2025-01-29'
+  tier: 1
+- title: Proclamation 10888, Guaranteeing the States Protection Against Invasion (90 FR 8333)
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-01951.htm
+  outlet: Federal Register
+  date: '2025-01-29'
+  tier: 1
+- title: Termination of the CHNV parole processes (90 FR 13611)
+  url: https://www.govinfo.gov/content/pkg/FR-2025-03-25/html/2025-05128.htm
+  outlet: Federal Register
+  date: '2025-03-25'
+  tier: 1
+- title: Foreign Terrorist Organization designations (90 FR 10030)
+  url: https://www.govinfo.gov/content/pkg/FR-2025-02-20/html/2025-02873.htm
+  outlet: Federal Register
+  date: '2025-02-20'
+  tier: 1
+notes: This entry consolidates the immigration-specific executive orders from Day 1. The border emergency declaration is also covered in 2025-01-21--border-emergency. The broader 37 EOs are in 2025-01-20--37-executive-orders-first-day.
 related_events:
 - 2025-01-20--37-executive-orders-first-day
 - 2025-01-21--border-emergency
 - 2025-01-20--birthright-citizenship-order
 - 2025-01-20--cartels-designated-terrorists
+claims:
+- id: c1
+  type: date
+  value: January 20, 2025
+  qualifier: January 20, 2025
+  span: Executive Order 14159 of January 20, 2025
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-02006.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: quote
+  value: a national emergency exists at the southern border
+  qualifier: hereby declare
+  span: hereby declare that a national emergency exists at the southern border of the United States
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-01948.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: restricted from invoking provisions of the INA
+  qualifier: are restricted
+  span: aliens engaged in the invasion across the southern border of the United States on or after the date of this proclamation are restricted from invoking provisions of the INA that would permit their continued presence in the United States, including, but not limited to, section 208 of the INA, 8 U.S.C. 1158,
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-01951.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: quote
+  value: resume the Migrant Protection Protocols
+  qualifier: As soon as practicable
+  span: As soon as practicable, the Secretary of Homeland Security, in coordination with the Secretary of State and the Attorney General, shall take all appropriate action to resume the Migrant Protection Protocols
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02015.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: Cease using the ``CBP One'' application
+  qualifier: Cease using
+  span: Cease using the ``CBP One'' application as a method of paroling or facilitating the entry of otherwise inadmissible aliens into the United States;
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02015.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: Terminate all categorical parole programs
+  qualifier: Terminate
+  span: Terminate all categorical parole programs that are contrary to the policies of the United States established in my Executive Orders, including the program known as the ``Processes for Cubans, Haitians, Nicaraguans, and Venezuelans.''
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02015.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: date
+  value: March 25, 2025
+  qualifier: as of
+  span: DHS is terminating the CHNV parole programs as of March 25, 2025.
+  url: https://www.govinfo.gov/content/pkg/FR-2025-03-25/html/2025-05128.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: quote
+  value: detain, to the fullest extent permitted by law
+  qualifier: to the fullest extent permitted by law
+  span: The Secretary of Homeland Security shall take all appropriate actions to detain, to the fullest extent permitted by law, aliens apprehended for violations of immigration law until their successful removal from the United States.
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02015.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: date
+  value: January 27, 2025
+  qualifier: take effect
+  span: This suspension shall take effect at 12:01 a.m. eastern standard time on January 27, 2025.
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-30/html/2025-02011.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: quote
+  value: make a recommendation regarding the designation
+  qualifier: Within 14 days
+  span: Within 14 days of the date of this order, the Secretary of State shall take all appropriate action, in consultation with the Secretary of the Treasury, the Attorney General, the Secretary of Homeland Security, and the Director of National Intelligence, to make a recommendation regarding the designation of any cartel or other organization described in section 1 of this order as a Foreign Terrorist Organization
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-02004.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: quote
+  value: hereby designate the aforementioned organizations
+  qualifier: hereby designate
+  span: hereby designate the aforementioned organizations and their respective aliases as Foreign Terrorist Organizations
+  url: https://www.govinfo.gov/content/pkg/FR-2025-02-20/html/2025-02873.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: quote
+  value: are hereby revoked
+  qualifier: are hereby revoked
+  span: Executive Order 14011 of February 2, 2021 (Establishment of Interagency Task Force on the Reunification of Families), and Executive Order 14012 of February 2, 2021 (Restoring Faith in Our Legal Immigration Systems and Strengthening Integration and Inclusion Efforts for New Americans) are hereby revoked;
+  url: https://www.govinfo.gov/content/pkg/FR-2025-01-29/html/2025-02006.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c13
+  type: date
+  value: Feb. 20, 2025
+  qualifier: February 20, 2025
+  span: '[Federal Register Volume 90, Number 33 (Thursday, February 20, 2025)]'
+  url: https://www.govinfo.gov/content/pkg/FR-2025-02-20/html/2025-02873.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+corrections:
+- date: '2026-12-24'
+  was: Cartels including MS-13 were designated on Jan. 20.
+  now: The Jan. 20 order directed a recommendation; the designations were published Feb. 20, 2025.
+  why: https://www.federalregister.gov/documents/full_text/text/2025/02/20/2025-02873.txt
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The order immediately terminated the CHNV parole programs.
+  now: The order directed their termination; DHS terminated them as of March 25, 2025.
+  why: https://www.federalregister.gov/documents/full_text/text/2025/03/25/2025-05128.txt
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The national emergency declaration invoked Article IV, Section 4 to call migration an invasion.
+  now: 'Two documents: Proclamation 10886 declared the emergency; Proclamation 10888 declared the invasion.'
+  why: https://www.federalregister.gov/documents/full_text/text/2025/01/29/2025-01951.txt
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: Unbound lines on 30,000 cancelled CBP One appointments, detention rising from 40,000 to 68,000, abuses under MPP, and commentary.
+  now: Cut; not shown by the sources read for this check.
+  why: https://www.federalregister.gov/documents/full_text/text/2025/01/30/2025-02015.txt
+  found_by: editorial verification, 2026-12-24
+event_date_claim: c1
+verification: source-verified
 ---
 
-On January 20, 2025, President Trump signed a package of executive orders that collectively represented the most sweeping single-day transformation of U.S. immigration policy in modern history. While buried within the broader package of 37 inauguration-day executive orders, the immigration actions constituted a coordinated assault on the legal immigration system, asylum protections, and refugee resettlement that had been built over decades of legislation and court rulings.
+On January 20, 2025, President Trump signed a set of immigration orders and proclamations.
 
-**National Emergency and "Invasion" Declaration:** Trump declared a national emergency at the southern border, invoking Article IV, Section 4 of the Constitution to characterize migration as an "invasion" -- a legal framing that unlocked military authorities and emergency powers far beyond normal immigration enforcement.
+A proclamation declared a national emergency at the southern border.
 
-**Ending Asylum Processing:** Beginning January 21, border agents were instructed to summarily deport migrants crossing the border without allowing them to request humanitarian protection. This effectively suspended the right to seek asylum guaranteed under the Refugee Act of 1980 and the 1951 Refugee Convention.
+A second proclamation declared an invasion and barred people it covered from invoking the asylum statute.
 
-**Reinstating "Remain in Mexico" (MPP):** DHS immediately restarted the Migrant Protection Protocols, requiring asylum seekers to wait in Mexico during their immigration court proceedings -- a policy that had resulted in documented kidnappings, rapes, and murders of waiting migrants during Trump's first term.
+An executive order, Securing Our Borders, ordered detention of apprehended immigrants to the fullest extent the law permits.
 
-**Killing CBP One and Parole Programs:** The order immediately terminated the CBP One mobile application and the CHNV (Cuba, Haiti, Nicaragua, Venezuela) parole programs that the Biden administration had created as legal alternatives to irregular border crossing. Approximately 30,000 scheduled CBP One appointments for the following month were cancelled overnight, stranding migrants who had been following the legal process.
+The same order directed officials to resume the Migrant Protection Protocols, known as Remain in Mexico, as soon as practicable.
 
-**Ending Catch and Release:** The orders mandated detention of all apprehended migrants rather than release with monitoring -- a policy that would drive the detained population from 40,000 to over 68,000 by December 2025.
+It also ordered an end to the use of the CBP One app for parole and directed termination of categorical parole programs.
 
-**Birthright Citizenship Order:** Trump signed an executive order purporting to end birthright citizenship for children born to parents who were not U.S. citizens or permanent residents -- directly contradicting the 14th Amendment. Federal courts immediately blocked this order.
+DHS ended the parole programs for Cubans, Haitians, Nicaraguans and Venezuelans as of March 25, 2025.
 
-**Refugee Admissions Suspension:** Nearly all refugee admissions to the United States were suspended, effectively closing the door on the U.S. refugee resettlement program that had operated since 1980.
+Another order suspended refugee admissions, effective January 27, 2025, with case-by-case exceptions.
 
-**Cartel Terrorist Designations:** Cartels including Tren de Aragua and MS-13 were designated as foreign terrorist organizations, unlocking additional legal authorities including potential military action.
+Another directed the secretary of state to recommend cartel designations. The designations were published Feb. 20, 2025.
 
-The combined effect was to shut down virtually every legal pathway for migration to the United States in a single day: asylum was suspended, parole programs were terminated, refugee admissions were frozen, and the CBP One appointment system was killed. The message was not merely that illegal immigration would be curtailed, but that legal immigration itself was being dismantled. The orders created the legal architecture for the mass detention, family separation, and enforcement operations -- including Operation Metro Surge -- that would follow throughout 2025 and into 2026.
+Protecting the American People Against Invasion expanded enforcement and revoked, among other orders, the one that created the family reunification task force.
+
+A separate order addressed birthright citizenship.
+
+Court challenges to these orders are not covered here.

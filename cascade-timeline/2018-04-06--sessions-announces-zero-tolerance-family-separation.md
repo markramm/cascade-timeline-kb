@@ -2,83 +2,141 @@
 type: timeline_event
 id: 2018-04-06--sessions-announces-zero-tolerance-family-separation
 date: 2018-04-06
-title: Jeff Sessions Announces "Zero Tolerance" Policy Designed to Separate Families
+title: Sessions orders 'zero tolerance' prosecution of illegal entry; family separations follow from May 2018
 importance: 9
 actors:
 - Jeff Sessions
-- Donald Trump
-- Stephen Miller
 - DHS (Department of Homeland Security)
-- Immigration and Customs Enforcement (ICE)
+- U.S. Department of Justice
 tags:
 - family-separation
-- human-rights
-- child-abuse
 - immigration
-- crimes-against-humanity
+- zero-tolerance
 status: confirmed
 sources:
-- url: https://www.npr.org/sections/thetwo-way/2018/05/07/609225537/sessions-says-zero-tolerance-for-illegal-border-crossers-vows-to-divide-families
-  title: Sessions Says 'Zero Tolerance' For Illegal Border Crossers, Vows To Divide Families
-  date: '2018-05-07'
+- title: 'DOJ press release: zero-tolerance policy for criminal illegal entry'
+  url: https://www.justice.gov/archives/opa/pr/attorney-general-announces-zero-tolerance-policy-criminal-illegal-entry
+  outlet: U.S. Department of Justice
+  date: '2018-04-06'
   tier: 1
-  outlet: NPR
-- url: https://www.hrw.org/news/2018/08/16/qa-trump-administrations-zero-tolerance-immigration-policy
-  title: 'Q&A: Trump Administration''s ''Zero-Tolerance'' Immigration Policy'
-  date: '2018-08-16'
-  tier: 1
-  outlet: Human Rights Watch
-- url: https://www.npr.org/2021/01/14/957011268/justice-department-knew-2018-border-policy-would-separate-families
-  title: Justice Department Knew 2018 Border Policy Would Separate Children From Families
+- title: DOJ Office of the Inspector General, report 21-028 (January 2021)
+  url: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  outlet: DOJ OIG
   date: '2021-01-14'
   tier: 1
-  outlet: NPR
-- url: https://www.americanimmigrationcouncil.org/report/family-separation-policy/
-  title: 'A Look Back at the Family Separation Policy: The Struggle to Uncover the Truth Behind the Trump Administration''s Wrongdoings'
-  date: '2024-06-18'
-  tier: 1
-  outlet: American Immigration Council
 capture_lanes:
 - Judicial Capture
 - Regulatory Capture
 - Intelligence Penetration
+claims:
+- id: c1
+  type: date
+  value: April 6, 2018
+  qualifier: issued
+  span: On April 6, 2018, then Attorney General Jeff Sessions issued a memorandum to federal prosecutors along the Southwest border
+  url: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: quote
+  value: to the extent practicable
+  qualifier: to the extent practicable
+  span: The new policy directed that Southwest border U.S. Attorneys, “to the extent practicable,” immediately adopt a zero tolerance policy for all illegal entry offenses referred by the U.S. Department of Homeland Security (DHS) to the U.S. Attorneys for criminal prosecution.
+  url: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: did not address how DHS immigration arrests involving family unit adults
+  qualifier: did not address
+  span: The policy did not address how DHS immigration arrests involving family unit adults traveling with children should be handled.
+  url: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: date
+  value: May 4, 2018
+  qualifier: May 4, 2018
+  span: On May 4, 2018, with the urging of Sessions, DHS changed its policy of not referring family unit adults and began referring them to Southwest border USAOs for criminal prosecution.
+  url: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: If you are smuggling a child, then we will prosecute you and that child will be separated from you as required by law.
+  qualifier: May 7, 2018
+  span: A month later, during a May 7, 2018 speech in San Diego, California, Sessions stated, “I have put in place a ‘zero tolerance’ policy for illegal entry on our Southwest border. If you cross this border unlawfully, then we will prosecute you. It’s that simple. If you are smuggling a child, then we will prosecute you and that child will be separated from you as required by law.
+  url: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: would result in children being separated
+  qualifier: understood
+  span: Sessions and a small number of other DOJ officials understood that DHS would change its policy in response to the zero tolerance policy and begin referring to DOJ for criminal prosecution adults who entered the country illegally with children and that prosecution of these family unit adults would result in children being separated from them, at least temporarily.
+  url: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: figure
+  value: 3,000
+  qualifier: from May to June 2018
+  span: under the zero tolerance policy, from May to June 2018, an estimated 3,000 children were separated from their families when the family unit adult was referred to DOJ for prosecution
+  url: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+corrections:
+- date: '2026-12-24'
+  was: The April 6 announcement was 'explicitly designed to separate children from their parents'.
+  now: The memorandum ordered prosecution and did not address families. The separations followed DHS's May 4 change, and the inspector general found Sessions understood they would.
+  why: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The DOJ inspector general report was quoted as saying Sessions 'knew his zero tolerance policy ... would separate children'.
+  now: That wording is not in the report; it was taken from a news account. The report's own finding is now quoted.
+  why: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The HHS inspector general revealed separations began in summer 2017 'as a pilot program'.
+  now: The HHS report describes a steep increase in summer 2017 and names no pilot program.
+  why: https://oig.hhs.gov/documents/evaluation/3207/OEI-BL-18-00511-Complete%20Report.pdf
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: Unbound lines on universal separation, four-month-old children, mocking guards, the Stephen Miller motive, 35 prosecutors sent to separate families, and legal characterizations.
+  now: Cut; not shown by the sources read for this check.
+  why: https://oig.justice.gov/sites/default/files/reports/21-028_0.pdf
+  found_by: editorial verification, 2026-12-24
+event_date_claim: c1
+verification: source-verified
 ---
 
-On April 6, 2018, Attorney General Jeff Sessions announced a "zero tolerance" policy for unauthorized border crossings that was explicitly designed to separate children from their parents as a deterrent to asylum seekers and migrants. The policy marked a deliberate escalation from targeted enforcement to systematic family separation, implementing what the president of the American Academy of Pediatrics, Dr. Colleen Kraft, would call "government-sanctioned child abuse" on CNN in June 2018 (The Hill, June 18, 2018).
+On April 6, 2018, Attorney General Jeff Sessions issued a memorandum to federal prosecutors along the Southwest border. It directed them to adopt a zero-tolerance policy, "to the extent practicable," for illegal entry cases referred by the Department of Homeland Security.
 
-## The Policy Announcement
+The memorandum did not say how arrests of adults traveling with children should be handled.
 
-Sessions signed a memorandum directing federal prosecutors to "adopt immediately a zero-tolerance policy for all offenses" related to improper entry into the United States, stating that "this zero-tolerance policy shall supersede any existing policies." The directive mandated criminal prosecution of all adults who crossed the border without authorization, regardless of whether they were traveling with children or seeking asylum.
+On May 4, 2018, at Sessions's urging, DHS began referring those adults for prosecution.
 
-In speeches to law enforcement in Arizona and California on May 7, 2018, Sessions made the family separation intent explicit: "If you cross this border unlawfully, then we will prosecute you. It's that simple... If you are smuggling a child, then we will prosecute you and that child will be separated from you as required by law."
+On May 7, Sessions said in San Diego: "If you are smuggling a child, then we will prosecute you and that child will be separated from you as required by law."
 
-He later stated the deterrence goal directly: "Because we send a message, a bad message to those crossing illegally if you bring children you can avoid prosecution and deportation."
+The Justice Department's inspector general found that Sessions and a small number of department officials understood that prosecuting these adults would separate children from them, at least temporarily.
 
-## Systematic Separation as Policy
-
-Unlike previous administrations that separated families only in exceptional circumstances (such as when adults faced serious criminal charges or when parentage was in doubt), the Trump administration's zero-tolerance policy made separation automatic and universal. Sessions deployed 35 additional prosecutors and 18 immigration judges to the southwest border specifically to implement mass family separations.
-
-The Department of Justice Inspector General later confirmed that Sessions and other officials knew the policy would result in widespread family separations. According to a 2021 DOJ IG report, "former U.S. Attorney General Jeff Sessions knew his 'zero tolerance' policy on illegal entry along the Southwest border in 2018 would separate children from their parents."
-
-## The Cruelty Was the Point
-
-The policy's architects, particularly senior adviser Stephen Miller, viewed deliberate cruelty to children as an effective deterrent to asylum seekers fleeing violence in Central America. By making the act of seeking protection in the United States result in traumatic separation from children—including infants and toddlers—the administration hoped to discourage migration.
-
-Children as young as four months old were forcibly taken from parents, with no system in place to track families or facilitate reunification. Audio recordings later revealed children crying for their parents in detention facilities while guards mocked them. Medical professionals documented psychological trauma to separated children equivalent to torture under international law.
-
-## Legal and Moral Condemnation
-
-The policy violated international human rights law, including the UN Convention on the Rights of the Child and international prohibitions on torture. Dr. Colleen Kraft of the American Academy of Pediatrics called it "government-sanctioned child abuse." Physicians for Human Rights documented lasting psychological trauma to separated children equivalent to torture.
-
-During the two and a half months the policy remained officially in effect (April-June 2018), more than 3,000 children were separated from their families. However, a later HHS Inspector General report revealed that separations had actually begun in summer 2017 as a pilot program, affecting thousands more children than publicly disclosed.
-
-The zero-tolerance policy became one of the Trump administration's most internationally condemned actions, drawing comparisons to historical atrocities and demonstrating the administration's willingness to weaponize child welfare for immigration enforcement.
+The inspector general put the number of children separated from May to June 2018 under the policy at an estimated 3,000.
 
 ## Coverage
 
-- [Stephen Miller Screamed 'Quantity Over Quality': The Machinery Behind the Shooting](https://theramm.substack.com/p/stephen-miller-screamed-quantity) — The RAMM (2026-01-13): Contextualizes family separation within Miller's full career arc — from his Sessions apprenticeship through the SPLC email revelations to the Vanity Fair adviser quote that Miller "actually enjoys seeing those pictures at the border."
-- [Tom Homan: The Commander](https://theramm.substack.com/p/tom-homan-the-commander) — The RAMM (2026-02-02): Homan co-authored Zero Tolerance with CBP Commissioner McAleenan; as of April 2025, 1,401 children remain without confirmed reunification.
-
-## Corrections (2026-11-15)
-
-The phrase "government-sanctioned child abuse" was credited to the UN Human Rights Office and to unnamed human rights organizations; it is Dr. Colleen Kraft's, as AAP president, on CNN. Bound span (fetched 2026-11-15): "Kraft stated that Trump’s policy amounts to “government-sanctioned child abuse” when asked by CNN host Kate Bolduan" (https://digital-release.thehill.com/?p=392790, The Hill, June 18, 2018).
+- [The RAMM on Stephen Miller and the 2025 arrest quota](https://theramm.substack.com/p/stephen-miller-screamed-quantity), The RAMM.
+- [Tom Homan: The Commander](https://theramm.substack.com/p/tom-homan-the-commander), The RAMM.
