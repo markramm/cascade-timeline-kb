@@ -90,5 +90,5 @@ By 2025-2026, SSCI's oversight capacity has weakened substantially. Trump-2 appo
 - [[1975-01-27--church-committee-begins]]
 - [[1975-04-22--church-committee-democratic-resistance-framework]]
 - [[1975-04-26--church-committee-cia-operations]]
-- [[1975-07-16--pike-committee-house-intelligence-investigation-findings-suppressed]]
+- [[1975-07-17--pike-committee-house-intelligence-investigation-findings-suppressed]]
 - [[1978-10-25--foreign-intelligence-surveillance-act-signed]]

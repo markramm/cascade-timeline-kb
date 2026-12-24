@@ -89,4 +89,4 @@ Phoenix's successor programs are never formally authorized — the operational m
 - [[1967-08-15--cia-operation-chaos-begins-domestic-surveillance]] — *needs entry*
 - [[1973-05-09--colby-orders-family-jewels-inventory]] — *needs entry*
 - [[1975-01-27--church-committee-begins]]
-- [[1975-07-16--pike-committee-house-intelligence-investigation-findings-suppressed]]
+- [[1975-07-17--pike-committee-house-intelligence-investigation-findings-suppressed]]

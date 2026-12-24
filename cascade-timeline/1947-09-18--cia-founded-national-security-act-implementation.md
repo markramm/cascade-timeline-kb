@@ -68,8 +68,8 @@ The National Security Act of 1947 is a single statute creating: the Department o
 
 Early domestic boundary violations:
 
-- **Operation Mockingbird** (~1948): CIA cultivates U.S. journalists — documented at [[1953-01-01--operation-mockingbird-cia-cultivates-journalists-media-capture]]. Clear domestic operation.
-- **CIA academic funding** (1951): [[1951-01-01--cia-university-funding-front-foundations-academic-capture]]. Clear domestic operation.
+- **Operation Mockingbird** (~1948): CIA cultivates U.S. journalists — documented at [[1976-04-26--church-committee-reports-cia-covert-relationships-with-american-journalists]]. Clear domestic operation.
+- **CIA academic funding** (1951): [[1976-04-26--church-committee-reports-cia-foundation-funding-and-academic-ties]]. Clear domestic operation.
 - **Civil Air Transport acquisition** (1950): [[1950-08-23--cia-acquires-civil-air-transport-proprietary-airline-template]] — proprietary-corporation template, later extended to multiple CIA front companies operating on U.S. soil.
 - **HTLINGUAL mail-opening program** (1952-1973): CIA opens 215,000 pieces of first-class mail of U.S. citizens — pure domestic surveillance, flatly prohibited by 1947 statute.
 - **Operation CHAOS** (1967-1974): systematic domestic political surveillance — [[1967-08-15--cia-operation-chaos-begins-domestic-surveillance]].
@@ -95,6 +95,6 @@ The 1975 Church Committee documents the domestic-operations violations and recom
 - [[1942-06-13--office-strategic-services-created-elite-intelligence]]
 - [[1945-09-20--oss-dissolved-wall-street-intelligence-revolving-door-established]]
 - [[1947-07-26--national-security-act-creates-permanent-warfare-state]]
-- [[1953-01-01--operation-mockingbird-cia-cultivates-journalists-media-capture]]
+- [[1976-04-26--church-committee-reports-cia-covert-relationships-with-american-journalists]]
 - [[1967-08-15--cia-operation-chaos-begins-domestic-surveillance]] — *needs entry*
 - [[1975-01-27--church-committee-begins]]

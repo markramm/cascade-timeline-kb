@@ -1,13 +1,136 @@
 ---
 type: timeline_event
 id: 1976-02-18--ford-executive-order-11905-assassination-ban-intelligence-reform
-date: 1976-02-18
-title: 'Ford Executive Order 11905 Bans Political Assassination: Executive Self-Regulation Substitutes for Legislative Reform'
+date: '1976-02-18'
+title: Ford's Executive Order 11905 Bans Political Assassination by U.S. Government Employees
 importance: 8
+status: confirmed
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: February 18, 1976
+  qualifier: '11905'
+  span: 'Executive Order 11905: United States Foreign Intelligence Activities February 18, 1976'
+  url: https://irp.fas.org/offdocs/eo11905.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: figure
+  value: '11905'
+  qualifier: Executive Order
+  span: 'Executive Order 11905: United States Foreign Intelligence Activities February 18, 1976'
+  url: https://irp.fas.org/offdocs/eo11905.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: figure
+  value: '12333'
+  qualifier: Executive Order
+  span: The provisions of Executive Order 12333 of Dec. 4, 1981
+  url: https://www.archives.gov/federal-register/codification/executive-order/12333.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: quote
+  value: No employee of the United States Government shall engage in, or conspire to engage in, political assassination.
+  span: (g) Prohibition of Assassination. No employee of the United States Government shall engage in, or conspire to engage in, political assassination.
+  url: https://irp.fas.org/offdocs/eo11905.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: figure
+  value: three members
+  qualifier: appointed by the President
+  span: The Oversight Board shall have three members who shall be appointed by the President and who shall be from outside the Government
+  url: https://irp.fas.org/offdocs/eo11905.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: attribution
+  value: academic institutions
+  qualifier: known to
+  span: entering into similar arrangements with academic institutions, provided CIA sponsorship is known to the appropriate senior officials of the academic institutions and to senior project officials.
+  url: https://irp.fas.org/offdocs/eo11905.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: attribution
+  value: Lumumba
+  qualifier: Castro
+  span: The poisons intended for use against Patrice Lumumba were never administered to him, and there is no evidence that the United States was in any way involved in Lumumba’s death at the hands of his Congolese enemies. The efforts to assassinate Castro failed.
+  url: https://www.aarclibrary.org/publib/church/reports/ir/pdf/ChurchIR_4_Findings.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: attribution
+  value: statute
+  qualifier: recommends
+  span: Hence, for the reasons set forth below, the Committee recommends the prompt enactment of a statute making it a Federal crime to commit or attempt an assassination, or to conspire to do so.
+  url: https://www.aarclibrary.org/publib/church/reports/ir/pdf/ChurchIR_5_Recommend.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: date
+  value: '1981'
+  qualifier: '12333'
+  span: The provisions of Executive Order 12333 of Dec. 4, 1981
+  url: https://www.archives.gov/federal-register/codification/executive-order/12333.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: quote
+  value: No person employed by or acting on behalf of the United States Government shall engage in, or conspire to engage in, assassination.
+  span: 2.11 Prohibition on Assassination. No person employed by or acting on behalf of the United States Government shall engage in, or conspire to engage in, assassination.
+  url: https://www.archives.gov/federal-register/codification/executive-order/12333.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 actors:
 - Gerald Ford
 - CIA
 - Church Committee
+sources:
+- title: Executive Order 11905, United States Foreign Intelligence Activities
+  url: https://irp.fas.org/offdocs/eo11905.htm
+  outlet: Weekly Compilation of Presidential Documents, via FAS
+  tier: 1
+  date: '1976-02-18'
+- title: Executive Order 12333
+  url: https://www.archives.gov/federal-register/codification/executive-order/12333.html
+  outlet: National Archives
+  tier: 1
+  date: '1981-12-04'
+- title: Alleged Assassination Plots Involving Foreign Leaders, Findings and Conclusions
+  url: https://www.aarclibrary.org/publib/church/reports/ir/pdf/ChurchIR_4_Findings.pdf
+  outlet: U.S. Senate (Church Committee), via AARC
+  tier: 1
+  date: '1975-11-20'
+- title: Alleged Assassination Plots Involving Foreign Leaders, Recommendations
+  url: https://www.aarclibrary.org/publib/church/reports/ir/pdf/ChurchIR_5_Recommend.pdf
+  outlet: U.S. Senate (Church Committee), via AARC
+  tier: 1
+  date: '1975-11-20'
 tags:
 - executive-order-11905
 - assassination-ban
@@ -15,33 +138,27 @@ tags:
 - church-committee
 - executive-power
 - covert-operations
-sources:
-- title: "Executive Order 11905: United States Foreign Intelligence Activities"
-  outlet: Federal Register / White House
-  tier: 1
-- title: "Legacy of Ashes: The History of the CIA"
-  outlet: Tim Weiner / Doubleday
-  tier: 1
-- title: "The CIA assassination ban and the War on Terror"
-  outlet: Journal of National Security Law & Policy
-  tier: 2
-status: confirmed
 capture_lanes:
 - Intelligence Penetration
 - Regulatory Capture
 - Legislative Capture
+corrections:
+- date: '2026-12-23'
+  was: The entry said the Church report documented that the CIA planned or attempted to kill at least five foreign leaders.
+  now: The Committee found no foreign leader was killed as a result of plots initiated by U.S. officials; for Trujillo, Diem and Schneider it found encouragement of or knowledge of coup plots.
+  why: https://www.aarclibrary.org/publib/church/reports/ir/pdf/ChurchIR_4_Findings.pdf
+  found_by: research tick 1223y, checked against the record
+- date: '2026-12-23'
+  was: The entry drew conclusions about drone targeting and the ban's later interpretation.
+  now: Removed; unsourced.
+  why: https://www.archives.gov/federal-register/codification/executive-order/12333.html
+  found_by: research tick 1223y, checked against the record
 ---
 
-On February 18, 1976, President Gerald Ford issues Executive Order 11905, which includes the provision: "No employee of the United States Government shall engage in, or conspire to engage in, political assassination." The order comes in direct response to the Church Committee's revelations about CIA assassination plots against foreign leaders including Fidel Castro (Cuba), Patrice Lumumba (Congo), Rafael Trujillo (Dominican Republic), Ngo Dinh Diem (South Vietnam), and René Schneider (Chile). Ford acts through executive order rather than waiting for Congress to legislate — a choice that proves decisive for the history of intelligence accountability.
+President Gerald Ford signed Executive Order 11905 on February 18, 1976. Its ban reads: "No employee of the United States Government shall engage in, or conspire to engage in, political assassination."
 
-The Church Committee's "Alleged Assassination Plots Involving Foreign Leaders" report, published in November 1975, documents a systematic pattern: the CIA developed assassination capabilities, planned or attempted to kill at least five foreign leaders, and operated with varying degrees of presidential knowledge and authorization. The report reveals the "plausible deniability" doctrine — the practice of insulating presidents from direct knowledge of assassination orders so they could truthfully deny involvement — as a structural feature of the intelligence system rather than an aberration.
+The order also set up an Intelligence Oversight Board of three members appointed by the President from outside the government. It allowed intelligence research arrangements with academic institutions only where CIA sponsorship was known to senior officials of the institution.
 
-Ford's executive order establishes the ban, but its form is as significant as its content. By acting through executive order rather than statute, Ford ensures that the assassination ban is executive self-regulation — revocable by any future president with a stroke of a pen — rather than a binding law enacted by Congress with enforcement mechanisms, penalties, and judicial review. Congress never passes a statutory assassination ban, despite multiple attempts. The intelligence community and its executive branch allies successfully resist legislative action by arguing that an executive order is sufficient and that a statute would create legal complications in ambiguous operational situations.
+The Church Committee's assassination report, issued in November 1975, found that the poisons intended for Patrice Lumumba were never administered and that efforts to assassinate Fidel Castro failed. It recommended a statute making assassination of a foreign official a federal crime. Ford acted by executive order.
 
-The order's careful wording also creates interpretive space. It bans "political assassination" without defining the term. Does a military strike targeting a specific individual constitute assassination? Does supporting a coup that results in a leader's death? Does providing intelligence to allies who conduct their own targeted killings? These ambiguities are not accidental — they preserve operational flexibility while satisfying the public demand for reform.
-
-The assassination ban survives in modified form through subsequent administrations. Carter's Executive Order 12036 (1978) strengthens it slightly; Reagan's Executive Order 12333 (1981) reformulates it as: "No person employed by or acting on behalf of the United States Government shall engage in, or conspire to engage in, assassination." But the ban's executive-order status means it exists at the pleasure of the president. After September 11, 2001, the Bush administration interprets the ban as inapplicable to "enemy combatants" in the War on Terror, enabling the targeted killing program that expands dramatically under Obama's drone warfare and continues through subsequent administrations.
-
-The larger pattern EO 11905 establishes is intelligence reform through executive self-regulation rather than democratic accountability. The president who controls the intelligence agencies also controls the rules governing them. This is the inverse of democratic oversight: instead of the people's representatives setting boundaries that the executive must obey, the executive sets its own boundaries and can change them at will. The Foreign Intelligence Surveillance Act (FISA, 1978), the Intelligence Oversight Act (1980), and the creation of congressional intelligence committees partially address this problem — but the assassination ban remains, to this day, an executive order rather than a law.
-
-The episode demonstrates a recurring dynamic in post-scandal reform: the intelligence community concedes the principle (assassination is wrong) while capturing the mechanism (the ban is self-imposed and revocable), ensuring that the substance of reform remains permanently under executive control.
+Executive Order 12333, issued December 4, 1981, replaced the wording: "No person employed by or acting on behalf of the United States Government shall engage in, or conspire to engage in, assassination."

@@ -114,4 +114,4 @@ Hersh had won the 1970 Pulitzer for My Lai Massacre reporting ([[1969-11-12--sey
 - [[1973-05-09--colby-orders-family-jewels-inventory]]
 - [[1975-01-04--rockefeller-commission-established-by-ford]] — *needs entry*
 - [[1975-01-27--church-committee-begins]]
-- [[1975-07-16--pike-committee-house-intelligence-investigation-findings-suppressed]]
+- [[1975-07-17--pike-committee-house-intelligence-investigation-findings-suppressed]]

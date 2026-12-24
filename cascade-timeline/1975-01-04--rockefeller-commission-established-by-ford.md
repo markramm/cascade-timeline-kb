@@ -88,5 +88,5 @@ The Rockefeller Commission's June 1975 report is overshadowed by the Church Comm
 
 - [[1974-12-22--hersh-nyt-cia-domestic-surveillance-expose]]
 - [[1975-01-27--church-committee-begins]]
-- [[1975-07-16--pike-committee-house-intelligence-investigation-findings-suppressed]]
+- [[1975-07-17--pike-committee-house-intelligence-investigation-findings-suppressed]]
 - [[1976-02-18--ford-executive-order-11905-assassination-ban-intelligence-reform]]

@@ -132,6 +132,6 @@ The post-Watergate Hughes-Ryan Amendment (1974) and Intelligence Oversight Act (
 - [[1947-07-26--national-security-act-creates-permanent-warfare-state]]
 - [[1947-09-18--cia-founded-national-security-act-implementation]]
 - [[1950-08-23--cia-acquires-civil-air-transport-proprietary-airline-template]]
-- [[1953-01-01--operation-mockingbird-cia-cultivates-journalists-media-capture]]
+- [[1976-04-26--church-committee-reports-cia-covert-relationships-with-american-journalists]]
 - [[1953-08-19--cia-iran-coup-operation-ajax-overthrows-mosaddegh]]
 - [[1954-06-27--cia-guatemala-coup-operation-pbsuccess-overthrows-arbenz]]
