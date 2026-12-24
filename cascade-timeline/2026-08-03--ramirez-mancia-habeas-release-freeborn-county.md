@@ -137,7 +137,7 @@ On Aug. 3, 2026, U.S. District Judge Katherine Menendez accepted a magistrate ju
 
 Kevin Ramirez Mancia had filed for habeas corpus on June 26, 2026. In May 2024, USCIS had granted a Bona Fide Determination on his U visa petition, and then deferred action.
 
-A Montevideo police officer arrested him in early April 2026. The court record says the arrest was for driving while impaired, possessing a pistol without a permit and carrying a pistol while under the influence.
+A Montevideo police officer arrested him in early April 2026. The court record says the arrest was for driving while impaired, possessing a pistol without a permit and carrying a pistol while under the influence. Those were grounds for an arrest, not findings of guilt.
 
 ICE arrested him at the county jail on April 7, 2026. He was held in county jails in Kandiyohi and then Freeborn.
 
