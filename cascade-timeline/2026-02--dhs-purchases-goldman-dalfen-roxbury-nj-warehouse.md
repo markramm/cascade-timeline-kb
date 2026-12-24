@@ -1,153 +1,214 @@
 ---
 type: timeline_event
 id: 2026-02--dhs-purchases-goldman-dalfen-roxbury-nj-warehouse
-date: '2026-02-15'
-title: 'DHS Pays Goldman Sachs / Dalfen Industrial $129.3M for Roxbury, NJ Warehouse, 108% Above Its 2026 Assessed Value; GSA Administrator Forst Holds $1.8M–$6.1M+ in Ongoing Goldman Exposure'
-importance: 9
+date: '2026-02-19'
+title: ICE Bought a Roxbury, NJ Warehouse From a Goldman Sachs and Dalfen Venture for $129.3 Million, 108% Above Its 2026 Assessed Value
+importance: 8
 actors:
-- Goldman Sachs Group
-- Goldman Sachs Asset Management
-- Dalfen Industrial
-- DG Roxbury Property Owner LP
+- U.S. Immigration and Customs Enforcement
 - Department of Homeland Security
-- ICE
-- Edward Forst
-- Jonathan Gould
+- Goldman Sachs
+- Dalfen Industrial
 tags:
 - goldman-sachs
 - dalfen-industrial
 - roxbury-nj
-- wexmac-titus
-- forst-goldman-alumni
-- goldman-double-exposure
-- private-equity-seller
+- warehouse-detention
+- federal-procurement
 sources:
-- title: 'GAO-27-108665, Immigration Detention, Appendix V, Table 8 (November 2026)'
-  url: https://www.gao.gov/assets/gao-27-108665.pdf
+- title: GAO-27-108665, Immigration Detention, Tables 2 and 8 (November 2026)
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
   outlet: U.S. Government Accountability Office
-  date: '2026-11'
+  date: 2026-11
   tier: 1
-- title: "ICE's $38B Warehouse Buying Spree Enriches Developers As Outcry Grows"
-  url: https://www.bisnow.com/national/news/industrial/ice-warehouses-38-billion-trammell-crow-blue-owl-rockefeller-group-133346
-  outlet: Bisnow
-  date: '2026-02'
+- title: State of New Jersey v. ICE, No. 2:26-cv-2884 (D.N.J.), Complaint, ECF 1
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.1.0.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-03-20'
   tier: 1
-- title: "Here's Where ICE Is Locating Its Massive Warehouse Jails"
-  url: https://www.bloomberg.com/news/features/2026-02-26/where-ice-s-38-billion-plan-is-turning-warehouses-into-immigration-mega-jails
-  outlet: Bloomberg
-  date: '2026-02-26'
-  tier: 1
-- title: "Banks Benefiting from ICE Warehouse Craze"
-  url: https://substack.perfectunion.us/p/the-worlds-biggest-banks-may-be-benefiting
-  outlet: More Perfect Union
-  date: '2026'
+- title: For many in New Jersey, ICE detention center is another black mark for Goldman Sachs
+  url: https://gothamist.com/news/for-many-in-new-jersey-ice-detention-center-is-another-black-mark-for-goldman-sachs
+  outlet: Gothamist
+  date: 2026-03
   tier: 2
-- title: "Sellers cash in on ICE's revamp of national detention center network"
-  url: https://www.costar.com/article/1306766767/sellers-cash-in-on-ices-revamp-of-national-detention-center-network
-  outlet: CoStar
-  date: '2026'
+- title: State of New Jersey v. ICE, Joint Status Report, ECF 42
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.42.0.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-06-29'
   tier: 1
-status: reported
+- title: State of New Jersey v. ICE, Doc. 51 (copy hosted by Project Salt Box)
+  url: https://www.projectsaltbox.com/api/v1/file/3d3ae24b-5248-4184-9b79-b61537a6fd27.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-11-06'
+  tier: 1
+status: confirmed
 capture_lanes:
 - Detention Industrial Complex
-- Alumni-Firm Procurement Capture
-- Investment Bank Warehouse Seller
 corrections:
 - date: '2026-12-23'
   was: 'Title and body: ''137% Markup Over Value''.'
-  now: '108% above the 2026 assessed value, per GAO.'
-  why: 'GAO-27-108665 Table 8. The baseline for the earlier 137% figure was not established.'
+  now: 108% above the 2026 assessed value, per GAO.
+  why: GAO-27-108665 Table 8. The baseline for the earlier 137% figure was not established.
   found_by: research task do-our-warehouse-prices-and-markups-match-gao-s-november-2026-table
 - date: '2026-12-23'
-  was: "Procurement routed through WEXMAC-TITUS rather than GSA, so Forst's agency was bypassed."
-  now: "Title passed by deed; no record we hold shows the purchase went through WEXMAC-TITUS or what part GSA had."
-  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
-  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
-verification: captured
+  was: Procurement routed through WEXMAC-TITUS rather than GSA, so Forst's agency was bypassed.
+  now: Title passed by deed; no record we hold shows the purchase went through WEXMAC-TITUS or what part GSA had.
+  why: No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread.
+  found_by: research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac
+- date: '2026-12-24'
+  was: Entry said GSA Administrator Edward Forst, Comptroller Jonathan Gould and others had financial exposure to the seller or to Blue Owl, computed combined totals, and dated the event February 15. Comptroller of the Currency Jonathan Gould holds a Blue Owl fund (Blue Owl RE NLP Fund P LP).
+  now: Officials' holdings removed. Date is February 19.
+  why: GAO says ICE bought the warehouses; no record read gives any of those officials a part in the purchase. His amended ethics agreement required him to sell it within 120 days of his July 10, 2025 confirmation (https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/48AC39ABDA80E4F885258C4C002C8C13/$FILE/Gould%2C%20Jonathan%20%20AMENDEDfinalEA.pdf), and his final certification, signed November 3, 2026, answers yes to completing all divestitures on time (https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/129BCC70722CB96E85258EA60032F34E/$FILE/Gould%2C%20Jonathan%20-%20Final%20EA%20Certification%20(2).pdf). The other officials' holdings are removed as not bound to a filing read for this entry, not as shown false. February 15 was a placeholder.
+  found_by: research task rebuild-the-roxbury-and-salt-lake-city-warehouse-entries-from-bound-sources
+verification: source-verified
+event_date_claim: c1
 claims:
-- id: gao1
-  type: figure
-  value: 108%
+- id: c1
+  type: date
+  value: February 19, 2026
   qualifier: ''
-  span: Roxbury, New Jersey 62,232,249 — 129,300,000 108%
-  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  span: On information and belief, the warehouse was purchased on February 19, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.1.0.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-23'
+  checked: '2026-12-24'
+- id: c2
+  type: date
+  value: between January and March 2026
+  qualifier: ''
+  span: ICE purchased 11 warehouse facilities between January and March 2026
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: figure
+  value: $129,300,000
+  qualifier: ''
+  span: Roxbury, New Jersey 62,232,249 (2026) — 129,300,000 108%
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: figure
+  value: 108%
+  qualifier: ''
+  span: Roxbury, New Jersey 62,232,249 (2026) — 129,300,000 108%
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: attribution
+  value: Goldman Sachs and its partner, Dalfen Industrial
+  qualifier: ''
+  span: Goldman Sachs and its partner, Dalfen Industrial, sold the facility to the federal government
+  url: https://gothamist.com/news/for-many-in-new-jersey-ice-detention-center-is-another-black-mark-for-goldman-sachs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: attribution
+  value: obligation to its investors
+  qualifier: ''
+  span: the property had sat vacant for two years and that it had an obligation to its investors to sell it
+  url: https://gothamist.com/news/for-many-in-new-jersey-ice-detention-center-is-another-black-mark-for-goldman-sachs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: quote
+  value: no longer intend to convert the Roxbury Warehouse
+  qualifier: ''
+  span: Defendants no longer intend to convert the Roxbury Warehouse into an immigration detention facility and intend to sell the warehouse.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.42.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: date
+  value: 06/29/26
+  qualifier: ''
+  span: Case 2:26-cv-02884-JKS-JBC Document 42 Filed 06/29/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.42.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: quote
+  value: decided to proceed with pursuing a detention facility
+  qualifier: ''
+  span: counsel for DHS, who advised Plaintiffs for the first time that DHS had decided to proceed with pursuing a detention facility at the Roxbury site.
+  url: https://www.projectsaltbox.com/api/v1/file/3d3ae24b-5248-4184-9b79-b61537a6fd27.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: date
+  value: 11/06/26
+  qualifier: ''
+  span: Case 2:26-cv-02884-JKS-JBC Document 51 Filed 11/06/26
+  url: https://www.projectsaltbox.com/api/v1/file/3d3ae24b-5248-4184-9b79-b61537a6fd27.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: figure
+  value: $62,232,249
+  qualifier: ''
+  span: Roxbury, New Jersey 62,232,249 (2026) — 129,300,000 108%
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: date
+  value: June 29, 2026
+  qualifier: ''
+  span: On June 29, 2026, the parties submitted a joint status report representing that
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.44.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c14
+  type: figure
+  value: two
+  qualifier: ''
+  span: the property had sat vacant for two years
+  url: https://gothamist.com/news/for-many-in-new-jersey-ice-detention-center-is-another-black-mark-for-goldman-sachs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c13
+  type: attribution
+  value: not always a reliable indicator
+  qualifier: ''
+  span: Although tax assessment data is not always a reliable indicator of fair market value
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 ---
 
-In mid- to late-February 2026, a Delaware entity called **DG Roxbury Property Owner LP** — a joint venture of **Goldman Sachs Asset Management** and **Dalfen Industrial** — sold a 470,000-square-foot vacant industrial warehouse in Roxbury, New Jersey to the U.S. Department of Homeland Security for **$129.3 million**. The price was 108% above the 2026 assessed value GAO reports. Earlier accounts gave about 137%, on a baseline we have not established. The property was one of the eleven warehouses in the initial buildout.
+According to New Jersey's complaint, the warehouse at Roxbury was bought on February 19, 2026. GAO reports that ICE bought 11 warehouses between January and March 2026.
 
-## Transaction Details
+GAO gives ICE's price for Roxbury as $129,300,000. That is 108% above the 2026 assessed value of $62,232,249. GAO says assessment data is not always a reliable guide to market value.
 
-- **Property**: 470,000 sqft vacant industrial warehouse, Roxbury, NJ
-- **Seller**: DG Roxbury Property Owner LP (Goldman Sachs Asset Management + Dalfen Industrial JV)
-- **Purchase price**: $129.3 million
-- **Above assessed value (GAO, tax year 2026)**: 108%
-- **Acquisition instrument**: deed made February 19, 2026 and recorded February 25. No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread.
+The sellers were Goldman Sachs and its partner, Dalfen Industrial, Gothamist reported. Goldman said the property had sat vacant for two years and that it had an obligation to its investors to sell it.
 
-## The Forst Alumni Conflict
-
-**Edward Forst**, the GSA Administrator sworn in December 24, 2025 (see [[forst-edward]]), was a Goldman Sachs partner (1998) and Management Committee member who served as:
-
-- **Chief Administrative Officer** (2004)
-- **Co-head of Goldman Sachs Asset Management** (2007, managing $1 trillion+) — **the exact division whose subsidiary sold Roxbury**
-- Removed from Goldman in December 2010
-
-Per his ProPublica disclosure, Forst retains approximately **$1.8M–$6.1M+ in ongoing Goldman exposure**:
-
-- **Goldman Sachs Group Inc (GS) common stock**: $65K–$150K across two managed accounts
-- **West Street Capital Partners VII, LP**: $250K–$500K (two tranches, Goldman's flagship PE fund)
-- **GS Vintage Fund VII, LP**: $1M–$5M (per detention-industrial KB's verified Forst entry)
-- **GS Capital Partners VI PMD QP Fund, LP**: $250K–$500K
-- **Healthcare coverage** ongoing since December 2011 for Forst and spouse
-
-The Roxbury transaction closed **under Forst's GSA tenure** while Goldman Sachs Asset Management — the division he formerly co-led — was the selling party. His alumni firm was the seller and his direct financial exposure was material. No record we hold shows the purchase went through WEXMAC-TITUS or what part GSA had in it.
-
-## The Dalfen Industrial Partner
-
-Dalfen Industrial is a Dallas-based industrial real-estate investment firm founded by Sean Dalfen that focuses specifically on last-mile urban infill industrial properties. The Roxbury JV with Goldman Sachs Asset Management appears to follow Dalfen's standard institutional co-investment structure. Dalfen Industrial also holds other industrial properties that have been named in Bisnow's broader coverage of the $38B ICE warehouse-buying wave — a pattern that warrants its own organization-level KB entry.
-
-## The Additional Gould Conflict
-
-**Jonathan Gould** (Comptroller of the Currency) holds:
-- Blue Owl RE NLP Fund P LP (primary Blue Owl exposure)
-- **Former Goldman Sachs compensation**
-
-As OCC, Gould regulates national banks including **Goldman Sachs Bank USA** — one of the banking subsidiaries through which Goldman Sachs Asset Management operates. Gould thus sits in a regulator-regulated relationship with the selling institution on Roxbury, while his own portfolio holds a Blue Owl fund that executed the parallel Tremont transaction ([[2026-01-29--dhs-purchases-blue-owl-tremont-warehouse]]).
-
-## The Williamsport Financing Parallel
-
-Goldman's Roxbury role is one half of a double-exposure pattern. The other half is **Williamsport, MD**, where **DHS paid Fundrise / RREEF $102.4M** for an 830,000-square-foot warehouse that **Goldman Sachs had refinanced with a $352.7M loan portfolio** (per detention-industrial KB at [[goldman-352m-loan-portfolio]] and [[goldman-sachs-detention]]). Goldman was the lender on Williamsport and the direct seller on Roxbury.
-
-Combined Goldman direct-seller and lender exposure across just these two transactions: **$481.7 million**. The total administration-official count with Goldman compensation / stock / bond / PE exposure in the ProPublica database exceeds **206 results** (per the comprehensive conflict map).
-
-## Significance
-
-The Roxbury transaction is the case study for the **alumni-firm procurement capture** pattern. A GSA Administrator retains material financial exposure to a major investment bank that previously employed him — and whose asset-management division he formerly co-led. Who negotiated the purchase for the government is not established: the purchase agreement is unread.
-
-This is the cleanest single-transaction illustration of the Forst-specific conflict structure documented in the research record.
-
-## Research Gaps
-
-- [ ] Specific deed date — sources indicate late February 2026 but the exact date is not yet pinned down
-- [ ] DG Roxbury Property Owner LP's complete ownership structure and the Goldman Sachs Asset Management fund vehicle
-- [ ] Dalfen Industrial's full U.S. industrial portfolio and its overlap with Carlyle, Blue Owl, or Rockefeller-adjacent properties
-- [ ] Whether Forst filed any specific recusal on Goldman-related warehouse matters
-- [ ] The acquisition date and purchase price of the Roxbury property by the Goldman/Dalfen JV (needed to compute the markup multiple)
-- [ ] The operating-contract status for Roxbury — who will run the detention facility?
-
-## Related Entries
-
-- [[forst-edward]] — GSA Administrator Goldman-alumni conflict
-- [[goldman-sachs-detention]] (detention-industrial KB organization profile — $352M Williamsport loan + Roxbury seller role)
-- [[goldman-352m-loan-portfolio]] (detention-industrial KB analysis)
-- [[comprehensive-conflict-of-interest-map]] (detention-industrial KB)
-- [[2026-01-29--dhs-purchases-blue-owl-tremont-warehouse]] — parallel transaction
-- [[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]
-- [[warehouse-fungibility-and-the-detention-hedge]]
-
-## GAO comparison (added 2026-12-23)
-
-According to GAO-27-108665, Table 8, the assessed value for tax year 2026 was $62,232,249. ICE's reported price of $129,300,000 was 108% above that assessed value. GAO lists no previous buyer's purchase price. GAO says tax assessment data is not always a reliable indicator of fair market value.
+On June 29, 2026, DHS told the court it no longer intended to convert the building and intended to sell it. New Jersey later told the court that DHS had decided to pursue a detention facility there.

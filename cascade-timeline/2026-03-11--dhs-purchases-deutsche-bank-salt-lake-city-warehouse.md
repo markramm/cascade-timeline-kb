@@ -2,168 +2,233 @@
 type: timeline_event
 id: 2026-03-11--dhs-purchases-deutsche-bank-salt-lake-city-warehouse
 date: '2026-03-11'
-title: 'DHS Pays Deutsche Bank / DWS / RREEF $145.4M for Salt Lake City, UT Warehouse, 49% Above Its 2025 Assessed Value; Two Cabinet Officials Hold Deutsche Bank Exposure Through Legacy Pensions and Assets'
+title: ICE Bought a Salt Lake City Warehouse From a Deutsche Bank-Linked Owner for $145.44 Million, 49% Above Its 2025 Assessed Value
 importance: 8
 actors:
-- Deutsche Bank AG
-- DWS Group
-- RREEF America
+- U.S. Immigration and Customs Enforcement
 - Department of Homeland Security
-- ICE
-- Edward Forst
-- Stephen Feinberg
-- Paul Atkins
-- Jonathan Gould
+- RREEF CPIF 6020 W 300 S LLC
+- Deutsche Bank
 tags:
 - deutsche-bank
-- dws
 - rreef
 - salt-lake-city
-- wexmac-titus
-- bankers-trust-pension
-- epstein-adjacent-bank
-- largest-warehouse-transaction
+- warehouse-detention
+- federal-procurement
 sources:
-- title: 'GAO-27-108665, Immigration Detention, Appendix V, Table 8 (November 2026)'
-  url: https://www.gao.gov/assets/gao-27-108665.pdf
+- title: GAO-27-108665, Immigration Detention, Tables 2 and 8 (November 2026)
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
   outlet: U.S. Government Accountability Office
-  date: '2026-11'
+  date: 2026-11
   tier: 1
-- title: "ICE's $38B Warehouse Buying Spree Enriches Developers As Outcry Grows"
-  url: https://www.bisnow.com/national/news/industrial/ice-warehouses-38-billion-trammell-crow-blue-owl-rockefeller-group-133346
-  outlet: Bisnow
-  date: '2026-02'
+- title: DHS finalizes ownership of massive ICE warehouse property in Salt Lake City
+  url: https://www.ksl.com/article/news/politics/dhs-finalizes-ownership-of-massive-ice-warehouse-property-in-salt-lake-city/51485108
+  outlet: KSL
+  date: 2026-04
+  tier: 2
+- title: DHS paid $145M for Salt Lake ICE facility, but may own only half the land
+  url: https://www.ksl.com/article/51482243/dhs-paid-145m-for-salt-lake-ice-facility--but-may-own-only-half-the-land
+  outlet: KSL
+  date: 2026-04
+  tier: 2
+- title: Salt Lake City Corp. v. Mullin, No. 2:26-cv-528 (D. Utah), Complaint, ECF 1
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  outlet: U.S. District Court, D. Utah
+  date: '2026-06-08'
   tier: 1
-- title: "Here's Where ICE Is Locating Its Massive Warehouse Jails"
-  url: https://www.bloomberg.com/news/features/2026-02-26/where-ice-s-38-billion-plan-is-turning-warehouses-into-immigration-mega-jails
-  outlet: Bloomberg
-  date: '2026-02-26'
+- title: Salt Lake City Corp. v. Mullin, Joint Stipulated Motion to Stay Proceedings, ECF 27
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.27.0.pdf
+  outlet: U.S. District Court, D. Utah
+  date: '2026-08-19'
   tier: 1
-- title: "Sellers cash in on ICE's revamp of national detention center network"
-  url: https://www.costar.com/article/1306766767/sellers-cash-in-on-ices-revamp-of-national-detention-center-network
-  outlet: CoStar
-  date: '2026'
-  tier: 1
-status: reported
+status: confirmed
 capture_lanes:
 - Detention Industrial Complex
-- Foreign-Bank Seller
-- Legacy-Pension Conflict
 corrections:
 - date: '2026-12-23'
   was: 'Title: ''49% Markup'', with no baseline.'
   now: 'The title names the baseline: 2025 assessed value.'
-  why: 'GAO-27-108665 Table 8 agrees with the 49% figure.'
+  why: GAO-27-108665 Table 8 agrees with the 49% figure.
   found_by: research task do-our-warehouse-prices-and-markups-match-gao-s-november-2026-table
 - date: '2026-12-23'
-  was: "Salt Lake City was a WEXMAC-TITUS acquisition executed through the Navy vehicle."
-  now: "Title passed by warranty deed; no record we hold shows the purchase went through WEXMAC-TITUS."
-  why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
-  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
-verification: captured
+  was: Salt Lake City was a WEXMAC-TITUS acquisition executed through the Navy vehicle.
+  now: Title passed by warranty deed; no record we hold shows the purchase went through WEXMAC-TITUS.
+  why: No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread.
+  found_by: research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac
+- date: '2026-12-24'
+  was: Entry said Edward Forst, Stephen Feinberg, Paul Atkins and Jonathan Gould had financial exposure to the seller or other sellers, computed combined totals, and gave a planned capacity of 7,500 beds. Comptroller of the Currency Jonathan Gould holds a Blue Owl fund (Blue Owl RE NLP Fund P LP).
+  now: Officials' holdings, combined totals and the bed figure removed.
+  why: GAO says ICE bought the warehouses; no record read gives any of those officials a part in the purchase. His amended ethics agreement required him to sell it within 120 days of his July 10, 2025 confirmation (https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/48AC39ABDA80E4F885258C4C002C8C13/$FILE/Gould%2C%20Jonathan%20%20AMENDEDfinalEA.pdf), and his final certification, signed November 3, 2026, answers yes to completing all divestitures on time (https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/129BCC70722CB96E85258EA60032F34E/$FILE/Gould%2C%20Jonathan%20-%20Final%20EA%20Certification%20(2).pdf). The other holdings and the bed figure are removed as not bound to a source read for this entry, not as shown false.
+  found_by: research task rebuild-the-roxbury-and-salt-lake-city-warehouse-entries-from-bound-sources
+verification: source-verified
+event_date_claim: c1
 claims:
-- id: gao1
-  type: figure
-  value: 49%
+- id: c1
+  type: date
+  value: March 11
   qualifier: ''
-  span: Salt Lake City, Utah 97,369,800 — 145,440,000 49%
-  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  span: The first deed was signed and recorded on March 11.
+  url: https://www.ksl.com/article/news/politics/dhs-finalizes-ownership-of-massive-ice-warehouse-property-in-salt-lake-city/51485108
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: date
+  value: between January and March 2026
+  qualifier: ''
+  span: ICE purchased 11 warehouse facilities between January and March 2026
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-23'
+  checked: '2026-12-24'
+- id: c3
+  type: figure
+  value: $145.44 million
+  qualifier: ''
+  span: the first deed, which listed the full sum of $145.44 million "cash in hand paid,"
+  url: https://www.ksl.com/article/news/politics/dhs-finalizes-ownership-of-massive-ice-warehouse-property-in-salt-lake-city/51485108
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: figure
+  value: $145,440,000
+  qualifier: ''
+  span: Salt Lake City, Utah 97,369,800 (2025) — 145,440,000 49%
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: figure
+  value: 49%
+  qualifier: ''
+  span: Salt Lake City, Utah 97,369,800 (2025) — 145,440,000 49%
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: attribution
+  value: tied to Deutsche Bank
+  qualifier: ''
+  span: '"RREEF CPIF 6020 W 300 S," a limited liability company tied to Deutsche Bank'
+  url: https://www.ksl.com/article/51482243/dhs-paid-145m-for-salt-lake-ice-facility--but-may-own-only-half-the-land
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: figure
+  value: $114 million
+  qualifier: ''
+  span: combined market value of the two parcels and the warehouse is approximately $114 million
+  url: https://www.ksl.com/article/51482243/dhs-paid-145m-for-salt-lake-ice-facility--but-may-own-only-half-the-land
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: figure
+  value: $10
+  qualifier: ''
+  span: the newly recorded deed lists a nominal payment of $10
+  url: https://www.ksl.com/article/news/politics/dhs-finalizes-ownership-of-massive-ice-warehouse-property-in-salt-lake-city/51485108
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: date
+  value: April 13
+  qualifier: ''
+  span: the new deed was received by the recorder's office on Monday afternoon, April 13
+  url: https://www.ksl.com/article/news/politics/dhs-finalizes-ownership-of-massive-ice-warehouse-property-in-salt-lake-city/51485108
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: figure
+  value: 6020 West 300 South
+  qualifier: ''
+  span: located on 45 acres of land at 6020 West 300 South, Salt Lake City, Utah
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: date
+  value: July 17, 2026
+  qualifier: ''
+  span: On July 17, 2026, Defendants, through counsel, informed Plaintiffs that they no longer intend to convert the Salt Lake Warehouse into an immigration detention facility and instead intend to designate the Salt Lake Facility as excess property for disposition by the General Services Administration
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.27.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: figure
+  value: two
+  qualifier: ''
+  span: combined market value of the two parcels and the warehouse is approximately $114 million
+  url: https://www.ksl.com/article/51482243/dhs-paid-145m-for-salt-lake-ice-facility--but-may-own-only-half-the-land
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c13
+  type: attribution
+  value: not always a reliable indicator
+  qualifier: ''
+  span: Although tax assessment data is not always a reliable indicator of fair market value
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c14
+  type: figure
+  value: $97,369,800
+  qualifier: ''
+  span: Salt Lake City, Utah 97,369,800 (2025) — 145,440,000 49%
+  url: https://files.gao.gov/reports/GAO-27-108665/index.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c15
+  type: figure
+  value: '21.85'
+  qualifier: ''
+  span: The second parcel, spanning 21.85 acres
+  url: https://www.ksl.com/article/news/politics/dhs-finalizes-ownership-of-massive-ice-warehouse-property-in-salt-lake-city/51485108
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c16
+  type: quote
+  value: cash in hand paid
+  qualifier: ''
+  span: the first deed, which listed the full sum of $145.44 million "cash in hand paid,"
+  url: https://www.ksl.com/article/news/politics/dhs-finalizes-ownership-of-massive-ice-warehouse-property-in-salt-lake-city/51485108
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 ---
 
-On or about March 11, 2026, **Deutsche Bank AG**'s asset-management subsidiary — operating through DWS Group and its real-estate arm **RREEF America** (the former Rosenberg Real Estate Equity Funds, acquired by Deutsche Bank in 2002) — sold a warehouse in Salt Lake City, Utah to the U.S. Department of Homeland Security for **$145.4 million**. The sale represented a **~49% markup** over the property's assessed valuation. The Salt Lake City transaction is the **single largest** of the eleven documented warehouse acquisitions by dollar amount, and closes roughly six weeks later than the initial January 2026 cluster of Surprise/Williamsport/Tremont/Social Circle.
+On March 11, 2026, the first deed for the warehouse at 6020 West 300 South was signed and recorded, KSL reported. GAO reports that ICE bought 11 warehouses between January and March 2026.
 
-## Transaction Details
+The deed listed $145.44 million "cash in hand paid," according to KSL. GAO puts that price 49% above the 2025 assessed value of $97,369,800, and says assessment data is not always a reliable guide to market value. KSL reported that county records showed a combined market value of about $114 million for two parcels and the building.
 
-- **Property**: 6020 W 300 S, Salt Lake City, UT (Mountain View Industrial Park, Gardner Logistics Center) — 833,280 sq ft on 47 acres (two parcels)
-- **Seller entity**: **RREEF CPIF 6020 W 300 S LLC** (Delaware LLC; 222 S. Riverside Plaza, 26th Floor, Chicago IL 60606); property-holding subsidiary of **RREEF Core Plus Industrial Fund L.P.** (CPIF; ~$2.37B private fund, now liquidated), managed by RREEF America L.L.C. → DWS Group GmbH & Co. KGaA → Deutsche Bank AG (~75–80% owner)
-- **Purchase price**: $145.44 million ($145.4M on deed for parcel 1; $10 nominal on April 13, 2026 deed for parcel 2)
-- **2025 assessed value**: $97.37M (parcel 1); combined market value ~$114M (both parcels)
-- **Markup over assessment**: ~49% (parcel 1); ~28% over combined market value
-- **Pre-sale appraisal**: Reported at ~$130M by NYT/DNYUZ (April 7, 2026) — unconfirmed by primary source
-- **RREEF 2022 acquisition**: RREEF CPIF purchased 6020 W 300 S in 2022; cost basis not publicly documented
-- **Acquisition instrument**: warranty deed, recorded March 11, 2026 per the county recorder's list (deed not read). No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread.
-- **Planned capacity**: 7,500 detention beds (reported); not yet confirmed by ICE
-- **Retrofit contractor**: Not publicly identified as of May 2026
+The seller was RREEF CPIF 6020 W 300 S, a company KSL described as tied to Deutsche Bank. A second deed, covering a 21.85-acre parcel for a nominal $10, reached the county recorder on April 13.
 
-## The Forst Legacy-Pension Conflict
-
-**Edward Forst**, the GSA Administrator during the Salt Lake City transaction, holds a **Deutsche Bank defined-benefit pension plan** dating to his September 1, 1982 start date at **Bankers Trust**. Bankers Trust was acquired by Deutsche Bank in June 1999; the pension obligations transferred. Per his ProPublica disclosure:
-
-- Estimated pension payment: **$1,644/month at age 65**
-- Forst's spouse also holds a Deutsche Bank defined-benefit plan (from the same Bankers Trust lineage)
-- Forst did not work at Deutsche Bank directly, but maintains an ongoing financial relationship through the inherited pension
-
-The Salt Lake City transaction is therefore the **second direct-seller conflict** on Forst's GSA watch: his Goldman Sachs alumni and retained PE exposure ties to the Roxbury, NJ transaction ([[2026-02--dhs-purchases-goldman-dalfen-roxbury-nj-warehouse]]); his Deutsche Bank legacy pension ties to Salt Lake City. Combined former-employer proceeds from both transactions: **$274.7 million**.
-
-## The Stephen Feinberg Conflict
-
-**Stephen Feinberg** (Deputy Secretary of Defense) holds **multiple Deutsche Bank AG assets and Deutsche Bank commercial mortgage-backed securities** per his ProPublica disclosure. DOD administers WEXMAC-TITUS, the Navy vehicle under which some warehouse conversion orders were placed. No record we hold shows this $145.4M sale went through it.
-
-Feinberg is separately documented as a private equity principal (founder of Cerberus Capital Management) — the intersection of his personal PE portfolio with Deutsche Bank-structured instruments is an open research question.
-
-## The Atkins Triple Exposure
-
-**Paul Atkins** (SEC Chairman, $324M net worth) holds financial ties to **three** of the eleven warehouse sellers:
-
-- **Goldman Sachs compensation** (Roxbury NJ seller, Williamsport MD lender)
-- **Carlyle Finance LLC bonds** (Oakwood GA seller)
-- **Deutsche Bank AG compensation** (Salt Lake City UT seller)
-
-As SEC Chairman, Atkins is the top securities regulator. The Goldman, Carlyle, and Deutsche Bank banking subsidiaries and public-equity reporting fall under SEC jurisdiction in various respects. Atkins' triple exposure to three of the eleven warehouse sellers — while overseeing the securities regulator that would receive any disclosure-related complaints about the transactions — is the most concentrated single-individual conflict in the detention-industrial conflict map.
-
-## The Gould Regulatory-Regulated Relationship
-
-**Jonathan Gould** (Comptroller of the Currency) regulates national banks including Deutsche Bank's U.S. subsidiaries. Gould separately holds Blue Owl Real Estate Net Lease Property Fund positions (Blue Owl executed Tremont) and has former Goldman Sachs compensation. Gould's OCC portfolio therefore spans the banking-subsidiary regulators for three of the eleven warehouse sellers while his personal financial exposure ties to Blue Owl's and Goldman's transactions.
-
-## The Deutsche Bank–Epstein Context
-
-The detention-industrial KB's Forst profile notes the **Deutsche Bank / Epstein connection**: Deutsche Bank maintained 40 Epstein accounts consolidated at $319 million in assets and was fined $225 million by New York regulators for the relationship. The same institution that maintained the Epstein accounts is now a direct warehouse seller at the largest dollar amount in the program. The administration officials with Deutsche Bank exposure (Forst pension, Feinberg assets, Atkins compensation, Gould regulatory relationship) therefore sit in financial relation to an institution with a regulatory and moral record already under scrutiny.
-
-## The Foreign-Bank-Seller Dimension
-
-Deutsche Bank AG is a German-headquartered global banking institution (Frankfurt). The Salt Lake City transaction is therefore the **second foreign-parent warehouse-seller case** in the eleven-warehouse cluster (after Rockefeller Group / Mitsubishi Estate at Surprise AZ — see [[2026-01-23--dhs-purchases-rockefeller-surprise-az-warehouse]]). Combined foreign-parent transaction total: **$215.4 million** ($70M Surprise + $145.4M SLC).
-
-The third foreign-origin seller in the cluster is PNK / Sharkov at Social Circle ($128.5M) — a Russian-founded firm whose corporate severance from Russia in 2023 is documented but whose owner maintains Moscow residence (see [[sharkov-andrey]]). Combined foreign-origin-seller total across the warehouse program: **$343.9 million**, or ~32% of the $1.074 billion program total to date.
-
-## Significance
-
-The Salt Lake City transaction closes the initial phase of the warehouse buildout at the largest single dollar amount. The conflict architecture is the most multi-point of any single transaction:
-
-1. **Forst (GSA)** — legacy pension from seller's 1999-acquired predecessor
-2. **Feinberg (DOD Deputy Sec)** — Deutsche Bank AG assets, DOD administers WEXMAC-TITUS (no record we hold ties this sale to it)
-3. **Atkins (SEC Chairman)** — Deutsche Bank compensation (plus Goldman and Carlyle exposure)
-4. **Gould (OCC)** — regulator of Deutsche Bank's U.S. banking subsidiaries
-
-Four named administration officials, each in a different oversight or regulatory relation to the selling institution, each with documented personal financial exposure. No single conflict is individually large enough to stop a transaction, but the cumulative pattern means no administration official with cross-cutting authority over Deutsche Bank was in a position to raise the conflict issue without implicating their own exposure.
-
-## Research Gaps
-
-- [x] ~~Specific DWS / RREEF LLC entity that executed the sale~~ — **Resolved**: Seller is **RREEF CPIF 6020 W 300 S LLC** (Delaware LLC; 222 S. Riverside Plaza, Chicago), a property-holding entity of **RREEF Core Plus Industrial Fund L.P.** (CIK 1707229; ~$2.37B fund; now liquidated), managed by **RREEF America L.L.C.**, a DWS Group subsidiary. See [[dws-rreef-slc-sec-edgar-disclosure-audit]].
-- [x] ~~Whether any Utah state or Salt Lake County official has opposed the conversion~~ — **Resolved**: SLC Mayor Erin Mendenhall publicly opposed the purchase; County Assessor Chris Stavros stated the $145.4M price appeared to be an overpayment ("absolutely they overpaid"). A second deed transferring the adjacent 21.85-acre parcel was recorded April 13, 2026 for $10, completing ownership (see KSL April 2026).
-- [ ] The property's 2022 acquisition cost basis by RREEF CPIF (to compute seller profit multiple beyond the assessment-vs-sale comparison)
-- [ ] Whether the Salt Lake City property was part of a larger RREEF CPIF portfolio purchase or a discrete acquisition
-- [ ] Planned detention-capacity for the converted facility (reported as 7,500 beds; not yet confirmed by ICE)
-- [ ] The operating-contract award status — no retrofit contractor publicly named as of May 2026
-- [ ] Whether Feinberg or Atkins filed any specific recusal on Deutsche Bank warehouse matters
-- [ ] The ~$130M pre-sale appraisal figure (NYT/DNYUZ April 7, 2026): unconfirmed by primary source; FOIA to DHS/GSA could resolve
-- [ ] LP investor identities in RREEF CPIF — whether any government pension funds (LACERS, Florida SBA documented in other DWS industrial fund commitments) received proceeds from the $145.4M sale
-- [ ] Whether RREEF Property Trust 10-K FY2025 (filed March 6, 2026; accession 0001542447-26-000020) mentions the CPIF sale in any footnote or related-party disclosure
-
-## Related Entries
-
-- [[dws-rreef-slc-sec-edgar-disclosure-audit]] — full SEC EDGAR disclosure audit (research note, May 2026)
-- [[forst-edward]] — GSA Administrator pension conflict
-- [[goldman-sachs-detention]] (detention-industrial KB)
-- [[comprehensive-conflict-of-interest-map]] (detention-industrial KB)
-- [[2026-02--dhs-purchases-goldman-dalfen-roxbury-nj-warehouse]] — companion Forst-alumni conflict
-- [[2026-01-23--dhs-purchases-rockefeller-surprise-az-warehouse]] — companion foreign-parent seller
-- [[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]
-- [[warehouse-fungibility-and-the-detention-hedge]]
-
-## GAO comparison (added 2026-12-23)
-
-According to GAO-27-108665, Table 8, the assessed value for tax year 2025 was $97,369,800. ICE's reported price of $145,440,000 was 49% above that assessed value. GAO lists no previous buyer's purchase price. GAO says tax assessment data is not always a reliable indicator of fair market value.
+Salt Lake City and Salt Lake County later sued. On July 17, 2026, the government told them it no longer intended to convert the building and intended to make it excess property for GSA to dispose of.
