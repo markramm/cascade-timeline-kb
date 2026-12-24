@@ -2,91 +2,165 @@
 type: timeline_event
 id: 2026-01-15--kansas-city-council-moratorium-ice-detention-platform-ventures
 date: '2026-01-15'
-title: "Kansas City Council Passes 5-Year Moratorium on Non-Municipal Detention Facilities Same Day ICE Tours Platform Ventures Warehouse; Port KC Severs Ties Feb. 9; Developer Withdraws Feb. 12"
+title: Kansas City Council Bars City Approvals for Detention Centers Hours After ICE Tours a Warehouse; the Owner Says on Feb. 12 It Will Not Sell to the Government
 importance: 8
 status: confirmed
 tags:
-  - detention-industrial
-  - wexmac-titus
-  - kansas-city
-  - missouri
-  - municipal-moratorium
-  - community-resistance
-  - platform-ventures
-  - port-kc
-  - warehouse-resistance
+- detention-industrial
+- wexmac-titus
+- kansas-city
+- missouri
+- municipal-moratorium
+- community-resistance
+- platform-ventures
+- port-kc
+- warehouse-resistance
 actors:
-  - Quinton Lucas
-  - Platform Ventures
-  - Port KC
-  - Decarcerate KC
-  - Stand Up KC
-  - Missouri Workers Center
+- Quinton Lucas
+- Platform Ventures
+- Port KC
+- Decarcerate KC
+- Stand Up KC
+- Missouri Workers Center
 sources:
-  - title: "Hours after ICE toured a Kansas City warehouse, council blocks federal detention center permits"
-    url: https://www.kcur.org/politics-elections-and-government/2026-01-15/hours-after-ice-toured-kansas-city-warehouse-council-blocks-federal-detention-center-permits
-    publisher: KCUR
-    date: '2026-01-15'
-    tier: 1
-  - title: "Kansas City developers halt sale of warehouse for ICE detention center as public pressure mounts"
-    url: https://www.kcur.org/news/2026-02-12/kansas-city-developers-halt-sale-of-warehouse-for-ice-detention-center-as-public-pressure-mounts
-    publisher: KCUR
-    date: '2026-02-12'
-    tier: 1
-  - title: "Kansas City agency cuts ties with company selling warehouse for ICE detention center"
-    url: https://www.kcur.org/politics-elections-and-government/2026-02-09/kansas-city-agency-cuts-ties-with-company-selling-warehouse-for-ice-detention-center
-    publisher: KCUR
-    date: '2026-02-09'
-    tier: 1
-  - title: "BREAKING: Platform Ventures Backs Down From ICE Detention Center Sale After Weeks of Mass Organizing and Protest"
-    url: https://kansascitydefender.com/justice/platform-ventures-backs-down/
-    publisher: Kansas City Defender
-    date: '2026-02-12'
-    tier: 2
+- title: Kansas City agency cuts ties with company selling warehouse for ICE detention center
+  url: https://www.kcur.org/politics-elections-and-government/2026-02-09/kansas-city-agency-cuts-ties-with-company-selling-warehouse-for-ice-detention-center
+  outlet: KCUR
+  date: '2026-02-09'
+  tier: 2
+- title: Hours after ICE toured a Kansas City warehouse, council blocks federal detention center permits
+  url: https://www.kcur.org/politics-elections-and-government/2026-01-15/hours-after-ice-toured-kansas-city-warehouse-council-blocks-federal-detention-center-permits
+  outlet: KCUR
+  date: '2026-01-15'
+  tier: 2
+- title: Platform Ventures Backs Down From ICE Detention Center Sale
+  url: https://kansascitydefender.com/justice/platform-ventures-backs-down/
+  outlet: The Kansas City Defender
+  date: '2026-02-12'
+  tier: 2
+- title: Kansas City developers halt sale of warehouse for ICE detention center as public pressure mounts
+  url: https://www.kcur.org/news/2026-02-12/kansas-city-developers-halt-sale-of-warehouse-for-ice-detention-center-as-public-pressure-mounts
+  outlet: KCUR
+  date: '2026-02-12'
+  tier: 2
 capture_lanes:
-  - Detention Industrial Complex
+- Detention Industrial Complex
 relocated_lanes:
-  - Community Resistance Infrastructure
-  - Local Government Resistance
+- Community Resistance Infrastructure
+- Local Government Resistance
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: Jan. 15
+  qualifier: ''
+  span: ICE and DHS agents toured the warehouse on Jan. 15, where they were confronted by Jackson County Legislator Manny Abarca IV, who joined the tour.
+  url: https://www.kcur.org/politics-elections-and-government/2026-02-09/kansas-city-agency-cuts-ties-with-company-selling-warehouse-for-ice-detention-center
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: figure
+  value: '14901'
+  qualifier: ''
+  span: Several federal agents appeared at the warehouse at 14901 Botts Road on Thursday morning
+  url: https://www.kcur.org/politics-elections-and-government/2026-01-15/hours-after-ice-toured-kansas-city-warehouse-council-blocks-federal-detention-center-permits
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: figure
+  value: 12-1
+  qualifier: ''
+  span: The vote was 12-1, with Northland council member Nathan Willett as the only vote against.
+  url: https://www.kcur.org/politics-elections-and-government/2026-01-15/hours-after-ice-toured-kansas-city-warehouse-council-blocks-federal-detention-center-permits
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: date
+  value: Jan. 15, 2031
+  qualifier: ''
+  span: The moratorium is in effect until Jan. 15, 2031, and applies to any permits, zoning applications, project plans, or development plans that would need city approval
+  url: https://www.kcur.org/politics-elections-and-government/2026-01-15/hours-after-ice-toured-kansas-city-warehouse-council-blocks-federal-detention-center-permits
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: attribution
+  value: unclear
+  qualifier: ''
+  span: Still, it's still unclear Kansas City's moratorium would be enough to stop the federal government from building an immigration detention facility in Kansas City.
+  url: https://www.kcur.org/politics-elections-and-government/2026-01-15/hours-after-ice-toured-kansas-city-warehouse-council-blocks-federal-detention-center-permits
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: date
+  value: February 9
+  qualifier: ''
+  span: Port KC voted to sever all ties with Platform Ventures on February 9.
+  url: https://kansascitydefender.com/justice/platform-ventures-backs-down/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: attribution
+  value: unanimously
+  qualifier: ''
+  span: The board of commissioners of Port KC approved a resolution unanimously on Monday to terminate and refrain from any negotiations with Platform Ventures
+  url: https://www.kcur.org/politics-elections-and-government/2026-02-09/kansas-city-agency-cuts-ties-with-company-selling-warehouse-for-ice-detention-center
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: date
+  value: February 12
+  qualifier: ''
+  span: In a statement released February 12, Platform Ventures claimed it
+  url: https://kansascitydefender.com/justice/platform-ventures-backs-down/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: quote
+  value: no longer met our fiduciary requirements for a timely closing
+  qualifier: ''
+  span: Over the course of the building sale process, we determined that the terms no longer met our fiduciary requirements for a timely closing. Therefore, we chose not to move forward.
+  url: https://www.kcur.org/news/2026-02-12/kansas-city-developers-halt-sale-of-warehouse-for-ice-detention-center-as-public-pressure-mounts
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: quote
+  value: baseless speculation, inaccurate narratives, and serious threats
+  qualifier: ''
+  span: baseless speculation, inaccurate narratives, and serious threats toward our leadership, our employees and our families have prompted us to issue this statement
+  url: https://www.kcur.org/news/2026-02-12/kansas-city-developers-halt-sale-of-warehouse-for-ice-detention-center-as-public-pressure-mounts
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+corrections:
+- date: '2026-12-23'
+  was: Title said Port KC "severs ties" and called the Feb. 12 step a developer "withdrawal"; the body said Port KC stripped a public-authority relationship and tax-exempt structure, and that this was the proximate cause of the withdrawal.
+  now: The entry states the vote (to end negotiations) and the company's own stated reasons. No cause is asserted.
+  why: 'KCUR Feb. 9 and Feb. 12, 2026. Removed as unbound, not shown false: the abatement being stripped, the proximate-cause reading, the mayor requesting the moratorium, the 920,400 square feet, the Jan. 20 walkouts and the "earliest documented municipal resistance" ranking.'
+  found_by: research task book-source-entries-8-roxbury-salt-lake-city-and-other-warehouses
 ---
 
-On January 15, 2026, the Kansas City City Council voted **12-1** — at Mayor Quinton Lucas's request — to pass a five-year moratorium prohibiting non-municipal detention facilities within city limits, effective until January 15, 2031. The vote occurred the same day ICE agents toured the target warehouse at 14901 Botts Road (I-49 Industrial Center Building 7), a 920,400-square-foot facility owned by Platform Ventures that DHS was seeking to acquire for approximately 7,500 detention beds. The lone dissenting vote was Northland council member Nathan Willett.
+On Jan. 15, 2026, agents of the Department of Homeland Security and ICE toured a large warehouse at 14901 Botts Road in south Kansas City, Missouri, as a possible detention site. Platform Ventures, a Kansas City company, was selling the building.
 
-## The Transaction
+That afternoon the City Council voted 12-1 to stop approving nonmunicipal detention facilities. Council member Nathan Willett cast the only no vote. The moratorium runs until Jan. 15, 2031. KCUR reported that it was unclear whether it would be enough to stop the federal government.
 
-Platform Ventures had developed the I-49 warehouse under a deal with Port KC, the city's port authority, including a **95% property tax exemption through 2032**. The public subsidy arrangement made the intended ICE sale particularly charged politically: a warehousing facility built with public tax incentives was poised to become a federally-operated detention center without city consent or notification.
-
-## Organizing Sequence
-
-The Kansas City resistance was rapid and layered:
-
-- **January 15**: ICE agents toured the warehouse. Protesters were present at the site; Jackson County Legislature Chair Manny Abarca drove to the property and was confronted by ICE officers who told him he was not permitted on the publicly-subsidized facility. That same day, the council passed the moratorium 12-1.
-- **January 20**: Student walkouts across multiple Kansas City schools.
-- **January 24**: Hundreds marched downtown in a national shutdown; dozens of Kansas City businesses closed or donated proceeds to immigration defense organizations.
-- **February 9**: Port KC voted to sever its partnership with Platform Ventures, stripping the developer of its public-authority relationship.
-- **February 12**: Platform Ventures announced it was "not moving forward" with the sale, citing "the terms no longer met our fiduciary requirements for a timely closing" and objecting to "baseless speculation, inaccurate narratives and serious threats toward leadership." The company did not foreswear future sales.
-
-## Why This Matters
-
-1. **Same-day council action as the earliest documented municipal resistance to WEXMAC-TITUS.** The January 15 moratorium preceded any state-level legal challenge and was activated concurrently with ICE's site visit — establishing that municipal legislative action can outpace federal real estate acquisition if local governments move fast enough.
-
-2. **The moratorium's enforceability limit.** The five-year ordinance blocks city-issued permits, zoning, and development approvals. Against a completed federal purchase, its legal force is limited — federal preemption would foreclose enforcement of city zoning against an operating federal facility. What the moratorium effectively closed was the transactional window: Platform Ventures needed the city's cooperation to operate; once the moratorium passed, the deal's conditions changed.
-
-3. **Port KC leverage as the decisive mechanism.** The February 9 Port KC vote to sever ties removed the public-authority partnership that had given Platform Ventures a tax-exempt operating structure through 2032. Combined with the community pressure documented by Decarcerate KC, Stand Up KC, and the Missouri Workers Center, the institutional divestiture appears to have been the proximate cause of the February 12 withdrawal.
-
-4. **$80M caution.** Reporting has cited an $80 million figure in connection with this warehouse. Per freshness verification (opacity-machine-substrate-five-case-studies-freshness-2026-05-30): the $80 million refers to the construction cost and public incentive package, NOT a disclosed ICE purchase price. The actual transaction price was never made public. Do not characterize $80M as the sale price.
-
-## Related Entries
-
-- [[warehouse-resistance-network]] — coalition geography and tactics overview
-- [[2026-03-20--nj-roxbury-sue-ice-dhs-detention-warehouse]]
-- [[2026-03-24--michigan-romulus-sue-ice-dhs-detention-warehouse]]
-- [[2026-04-25--communities-not-cages-national-day-of-action-ice-warehouse-detention]]
-- [[wexmac-titus-warehouse-census]]
-
-## Research Gaps
-
-- [ ] ICE's actual offered purchase price for the I-49 Building 7 warehouse — never publicly disclosed
-- [ ] Whether Platform Ventures subsequently sold the warehouse for non-detention use
-- [ ] Whether the moratorium was legally challenged by the federal government or its contractors
-- [ ] Exact vote count breakdown beyond the 12-1 tally (who voted for, in addition to Willett's no)
+On Feb. 9, the board of Port KC, the city's port authority, voted unanimously to end and refuse negotiations with Platform Ventures. On Feb. 12, Platform Ventures said it would not move forward with the sale. The company said the terms "no longer met our fiduciary requirements for a timely closing." It also cited "baseless speculation, inaccurate narratives, and serious threats" toward its leadership, employees and families.

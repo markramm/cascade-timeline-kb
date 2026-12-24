@@ -2,58 +2,185 @@
 type: timeline_event
 id: 2026-06-08--salt-lake-city-county-sue-dhs-ice-warehouse-detention-conversion
 date: '2026-06-08'
-title: "Salt Lake City and County Sue DHS/ICE to Block $145M Warehouse Conversion to Mega-Detention (Up to 10,000 Beds)"
+title: Salt Lake City and Salt Lake County Sue DHS and ICE to Stop Conversion of a $145.4 Million Warehouse Into a Detention Center
 importance: 9
 status: confirmed
 tags:
-  - detention-industrial
-  - warehouse-conversion
-  - local-government-resistance
-  - apa-litigation
-  - nepa
-  - utah
+- detention-industrial
+- warehouse-conversion
+- local-government-resistance
+- apa-litigation
+- nepa
+- utah
 actors:
-  - Salt Lake City
-  - Salt Lake County
-  - U.S. Department of Homeland Security
-  - U.S. Immigration and Customs Enforcement
+- Salt Lake City
+- Salt Lake County
+- U.S. Department of Homeland Security
+- U.S. Immigration and Customs Enforcement
 sources:
-  - title: "Salt Lake City and Salt Lake County sue DHS/ICE over warehouse conversion to mega immigration detention facility"
-    url: https://www.slc.gov/blog/2026/06/08/salt-lake-city-and-salt-lake-county-sue-dhs-ice-over-warehouse-conversion-to-mega-immigration-detention-facility/
-    publisher: Salt Lake City (official)
-    date: '2026-06-08'
-    tier: 1
-  - title: "Salt Lake City, county sue over ICE detention center"
-    url: https://www.sltrib.com/news/2026/06/08/ice-detention-center-salt-lake/
-    publisher: The Salt Lake Tribune
-    date: '2026-06-08'
-    tier: 1
-  - title: "Salt Lake City, county file ICE lawsuit"
-    url: https://www.abc4.com/news/wasatch-front/salt-lake-city-county-ice-lawsuit/
-    publisher: ABC4 Utah
-    date: '2026-06-08'
-    tier: 2
-  - title: "Salt Lake City and County sue DHS, ICE to halt 13,000-bed warehouse detention conversion"
-    url: "https://www.slc.gov/blog/2026/06/08/salt-lake-city-and-salt-lake-county-sue-dhs-ice-over-warehouse-conversion-to-mega-immigration-detention-facility/"
-    publisher: "Salt Lake City"
-    date: '2026-06-08'
-    tier: 2
-    note: "coverage duplicate — see correction note below; this was the highest bed-count figure reported at filing"
-  - title: "ICE's Warehouse Jails Could Overwhelm the Towns Forced to Accept Them — Bloomberg"
-    url: "https://www.bloomberg.com/features/2026-dhs-pennsylvania-warehouse-ice-detention-center/"
-    publisher: "Bloomberg"
-    date: '2026-06-01'
-    tier: 1
-  - title: "ICE confirms it is abandoning its Salt Lake City warehouse detention plans"
-    url: "https://www.kuer.org/politics-government/2026-08-19/salt-lake-city-ice-warehouse-court-docs-general-service-administration"
-    publisher: KUER
-    date: '2026-08-19'
-    tier: 1
-    note: "later court filing gives the up-to-10,000 figure used in this entry's title/body"
+- title: Salt Lake City Corp. v. Mullin, No. 2:26-cv-528 (D. Utah), Complaint, ECF 1
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  outlet: U.S. District Court, D. Utah
+  date: '2026-06-08'
+  tier: 1
+- title: GAO-27-108665, Immigration Detention (November 2026)
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  outlet: U.S. Government Accountability Office
+  date: 2026-11
+  tier: 1
+- title: Salt Lake City Corp. v. Mullin, Joint Stipulated Motion to Stay Proceedings, ECF 27
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.27.0.pdf
+  outlet: U.S. District Court, D. Utah
+  date: '2026-08-19'
+  tier: 1
+- title: Salt Lake City Corp. v. Mullin, Stipulated Order Staying Case, ECF 31
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.31.0.pdf
+  outlet: U.S. District Court, D. Utah
+  date: '2026-10-19'
+  tier: 1
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: 06/08/26
+  qualifier: ''
+  span: Case 2:26-cv-00528 Document 1 Filed 06/08/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: figure
+  value: 6020 West 300 South
+  qualifier: ''
+  span: warehouse located on 45 acres of land at 6020 West 300 South, Salt Lake City, Utah, for $145.4 million
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: figure
+  value: $145.4 million
+  qualifier: ''
+  span: warehouse located on 45 acres of land at 6020 West 300 South, Salt Lake City, Utah, for $145.4 million
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: figure
+  value: $145,440,000
+  qualifier: ''
+  span: Salt Lake City, Utah 97,369,800 — 145,440,000 49%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: figure
+  value: 49%
+  qualifier: ''
+  span: Salt Lake City, Utah 97,369,800 — 145,440,000 49%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: figure
+  value: 7,500 to 10,000
+  qualifier: ''
+  span: to house anywhere from 7,500 to 10,000 detainees
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: figure
+  value: 13,000
+  qualifier: ''
+  span: the daily water consumption needs of up to 13,000 people
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: attribution
+  value: did not consult
+  qualifier: ''
+  span: Defendants did not consult with the City or the County to address any of these concerns.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: attribution
+  value: public NEPA review
+  qualifier: ''
+  span: Defendants failed to conduct a public NEPA review (if any NEPA review was done at all) prior to purchasing the Salt Lake Warehouse.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: attribution
+  value: Vacate and set aside
+  qualifier: ''
+  span: Vacate and set aside Defendants’ decision to purchase the Salt Lake Warehouse for the
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: date
+  value: July 17, 2026
+  qualifier: ''
+  span: On July 17, 2026, Defendants, through counsel, informed Plaintiffs that they no longer intend to convert the Salt Lake Warehouse into an immigration detention facility
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.27.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c12
+  type: attribution
+  value: SHALL NOT take any action
+  qualifier: ''
+  span: Defendants SHALL NOT take any action to convert the Salt Lake Facility into an immigration detention center during the stay.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.utd.164877/gov.uscourts.utd.164877.31.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+corrections:
+- date: '2026-12-23'
+  was: A 2026-08-27 correction note said the 13,000 and 7,500 figures came from early press estimates and not the complaint.
+  now: 'Both are in the complaint: 7,500 to 10,000 detainees, and water for up to 13,000 people.'
+  why: Complaint, ECF 1, paragraphs 3 and 6.
+  found_by: research task book-source-entries-8-roxbury-salt-lake-city-and-other-warehouses
+- date: '2026-12-23'
+  was: Body said the facility would be more than twice the capacity of the neighboring Utah State Prison.
+  now: 'Removed. The complaint compares sewage flow, not capacity: it estimates peak flows of about twice what the prison already generates.'
+  why: Complaint, ECF 1, paragraph 7.
+  found_by: research task book-source-entries-8-roxbury-salt-lake-city-and-other-warehouses
+- date: '2026-12-23'
+  was: Body said combined pressure from seven jurisdictions produced the June 21 offload announcement.
+  now: Removed.
+  why: 'Unbound: no source shown for the cause.'
+  found_by: research task book-source-entries-8-roxbury-salt-lake-city-and-other-warehouses
 ---
 
-> **Correction, 2026-08-27**: This entry is the merged canonical record of Salt Lake City/County's June 8, 2026 lawsuit against DHS/ICE, consolidating three near-duplicate captures of the same filing that had accumulated three different bed-count figures in canon: this entry originally said "7,500-Bed" in its title while hedging "7,500–10,000" in the body; a sibling entry (`2026-06-08--salt-lake-city-county-sue-dhs-ice-13000-bed-warehouse.md`) said 13,000; a third (`2026-06-08--salt-lake-city-county-sue-dhs-145m-warehouse-mega-detention.md`) stated no bed count at all. **The surviving figure is "up to 10,000,"** matching the later August 2026 court filings reported by KUER and Utah Public Radio (both tier-1, reporting directly on court documents) and already used in this corpus's `2026-08-19--ice-abandons-salt-lake-city-warehouse-conversion-gsa-excess-property.md` entry, which links to this file as its primary Salt Lake litigation reference. The original June 8 filing complaint itself is PACER-gated and was not independently reread for this correction; the 13,000 and 7,500 figures both appear to derive from early press estimates at filing time rather than the complaint's own operative language. The two duplicate entries have been converted to stub/coverage records pointing here; their distinct sources are preserved as `sources:` entries above per corpus discipline (preserve every distinct source even when entries duplicate).
+In June 2026, Salt Lake City and Salt Lake County sued DHS and ICE in federal court to stop them from converting a warehouse at 6020 West 300 South into a detention center. ICE paid $145,440,000 for it, 49% above its 2025 assessed value.
 
-Salt Lake City and Salt Lake County filed a joint federal lawsuit on June 8, 2026 seeking a temporary restraining order against DHS's plan to convert an 833,000-sq-ft (833,280 sq ft per the deed) warehouse — purchased for $145.4 million in March 2026 — into a mega-detention facility with capacity for **up to 10,000 detainees** at 6020 W. 300 South, more than twice the capacity of the neighboring Utah State Prison. Early press coverage at filing time reported figures ranging from 7,500 to 13,000 beds; the up-to-10,000 figure reflects later court filings (as of August 2026) and is the figure this corpus now treats as canonical. The suit alleges Administrative Procedure Act violations for failure to consult local government and NEPA violations for the absence of environmental review before the conversion, and represents the full combined legal weight of both a municipal and a county government opposing a single facility — a more aggressive posture than the single-jurisdiction NEPA and permit challenges documented elsewhere in the warehouse-conversion pipeline.
+The complaint said the government planned to house anywhere from 7,500 to 10,000 detainees there, with daily water consumption needs of up to 13,000 people. It alleged that DHS had not consulted the city or county and had not done a public environmental review before buying the building. It asked the court to vacate the decision to buy the warehouse for detention and to block the conversion.
 
-This is the litigation stage following the warehouse's acquisition ([[2026-03-11--dhs-purchases-deutsche-bank-salt-lake-city-warehouse]], the $145.4M purchase from Deutsche Bank/DWS/RREEF at a 49% markup). It joins a documented wave of local-government suits against warehouse-to-detention conversions: Romulus, Michigan ([[2026-03-24--michigan-romulus-sue-ice-dhs-detention-warehouse]]) and Roxbury, New Jersey ([[2026-03-20--nj-roxbury-sue-ice-dhs-detention-warehouse]]), plus municipal ordinance counter-moves like San Antonio ([[2026-04-17--san-antonio-restricts-detention-facilities-ordinance]]). The APA/NEPA failure-to-consult pattern is the recurring legal hook across these suits — the warehouse-conversion buildout outruns the administrative process that would normally gate it. The suit is one node in a coordinated wave of seven jurisdictions whose combined litigation pressure produced ICE's June 21, 2026 announcement that it would offload seven of its eleven purchased warehouses ([[2026-06-21--ice-offloads-seven-of-eleven-warehouses-detention-reengineering]]), with Salt Lake City among the sites ultimately abandoned ([[2026-08-19--ice-abandons-salt-lake-city-warehouse-conversion-gsa-excess-property]]).
+On July 17, the government told the plaintiffs it no longer intended to convert the warehouse. The case is stayed, and an October order bars the government from taking any action to convert the building during the stay.

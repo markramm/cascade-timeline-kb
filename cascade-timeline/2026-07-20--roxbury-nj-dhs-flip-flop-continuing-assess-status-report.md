@@ -2,54 +2,125 @@
 type: timeline_event
 id: 2026-07-20--roxbury-nj-dhs-flip-flop-continuing-assess-status-report
 date: '2026-07-20'
-title: "Roxbury NJ Warehouse Detention Saga: DHS Reverses to Proceed July 13, Then Walks Back to 'Continuing to Assess' in July 20 Court Filing"
-importance: 8
+title: DHS Tells Court It Is Still Weighing Whether to Convert the Roxbury Warehouse
+importance: 6
 status: confirmed
 tags:
-  - detention-industrial-complex
-  - new-jersey
-  - litigation
-  - warehouse-detention
+- detention-industrial-complex
+- new-jersey
+- litigation
+- warehouse-detention
 actors:
-  - Department of Homeland Security
-  - ICE
-  - Mikie Sherrill
-  - Jennifer Davenport
-  - Roxbury Township
-  - Dalfen Industrial
-  - Goldman Sachs
+- Department of Homeland Security
+- ICE
+- Roxbury Township
 sources:
-  - title: "DHS to Move Ahead With Warehouse Immigration Jail in Roxbury, New Jersey"
-    url: "https://www.bloomberg.com/news/articles/2026-07-13/dhs-to-move-ahead-with-new-jersey-warehouse-jail-in-reversal"
-    publisher: Bloomberg
-    date: '2026-07-13'
-    tier: 1
-  - title: "New court filing raises questions about DHS plans for Roxbury ICE detention center"
-    url: "https://jerseyvindicator.org/2026/07/20/new-court-filing-raises-questions-about-dhs-plans-for-roxbury-ice-detention-center/"
-    publisher: Jersey Vindicator
-    date: '2026-07-20'
-    tier: 2
-  - title: "Governor Sherrill, Attorney General Davenport, Roxbury Township Sue ICE, DHS Over Plans to Convert Warehouse into Mass Detention Facility"
-    url: "https://www.njoag.gov/governor-sherrill-attorney-general-davenport-roxbury-township-sue-ice-dhs-over-plans-to-convert-warehouse-into-mass-detention-facility/"
-    publisher: NJ Office of the Attorney General
-    date: '2026-07-20'
-    tier: 1
+- title: State of New Jersey v. ICE, Defendants' Status Report, ECF 46
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.46.0.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-07-20'
+  tier: 1
+- title: State of New Jersey v. ICE, Defendants' Notice, ECF 44
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.44.0.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-07-10'
+  tier: 1
+- title: State of New Jersey v. ICE, Joint Status Report, ECF 50
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.50.0.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-09-15'
+  tier: 1
+- title: State of New Jersey v. ICE, Joint Status Report, ECF 55
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.55.0.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-11-16'
+  tier: 1
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: 07/20/26
+  qualifier: ''
+  span: Document 46 Filed 07/20/26 Page 1 of 2
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.46.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: quote
+  value: continue to assess whether to proceed with plans to convert the Roxbury Warehouse into a detention facility
+  qualifier: ''
+  span: Defendants continue to assess whether to proceed with plans to convert the Roxbury Warehouse into a detention facility.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.46.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: date
+  value: July 10
+  qualifier: ''
+  span: DHS officials further informed counsel that as of July 10, agency deliberations remain ongoing.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.44.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: date
+  value: June 29, 2026
+  qualifier: ''
+  span: On June 29, 2026, the parties submitted a joint status report representing that
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.44.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: attribution
+  value: no timeline
+  qualifier: ''
+  span: At present, there is no timeline for reaching that decision.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.50.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: date
+  value: November 16
+  qualifier: ''
+  span: While Defendants finally indicated today (November 16) that they are willing to produce the contract in question
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.55.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: attribution
+  value: decided to retain
+  qualifier: ''
+  span: Defendants decided to retain the Roxbury facility.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.55.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+corrections:
+- date: '2026-12-23'
+  was: Title said DHS "Reverses to Proceed July 13" and then "Walks Back" on July 20; the body said DHS told the court on July 10 it was restarting conversion, and counted three reversals.
+  now: The July 10 notice said DHS intended to move forward with plans to consider retrofitting and that deliberations were ongoing. July 13 was the date of a Bloomberg report. The July 20 report restated that no decision was made.
+  why: ECF 44 and ECF 46.
+  found_by: research task book-source-entries-8-roxbury-salt-lake-city-and-other-warehouses
+- date: '2026-12-23'
+  was: Body said the price made resale difficult and gave DHS an incentive to proceed, and that Morris County had no prior detention infrastructure.
+  now: Removed.
+  why: 'Unbound: no source shown.'
+  found_by: research task book-source-entries-8-roxbury-salt-lake-city-and-other-warehouses
 ---
 
-DHS notified a federal court on July 10 that it was restarting conversion of its $129.3M, 470,000-square-foot Roxbury Township (Morris County, NJ) warehouse into an immigration detention facility — reversing an earlier June 29 decision to abandon the plan ([[2026-06-29--dhs-abandons-roxbury-nj-warehouse-ice-detention-after-lawsuit]]). Bloomberg reported the reversal July 13. Then a July 20 joint status report to the court said DHS is "continuing to assess whether to proceed" — an apparent walk-back of the July 8/13 reversal-to-proceed, producing a three-reversal chronology within roughly six weeks. New Jersey Governor Mikie Sherrill, Attorney General Jennifer Davenport, and Roxbury Township are the plaintiffs in the underlying suit ([[2026-03-20--nj-roxbury-sue-ice-dhs-detention-warehouse]]).
+In a status report, the federal defendants told the court that they "continue to assess whether to proceed with plans to convert the Roxbury Warehouse into a detention facility."
 
-The oscillating DHS posture suggests active internal and litigation pressure rather than a settled outcome: the $129.3M purchase from a Dalfen Industrial/Goldman Sachs joint venture anchors the asset financially, making resale difficult and giving DHS incentive to eventually proceed despite the litigation. Morris County (FIPS 34027) has no prior detention infrastructure and is roughly 40 miles west of Manhattan. This saga sits alongside other 2026 warehouse-detention fights the state/local resistance corpus tracks, including Salt Lake City/County ([[2026-06-08--salt-lake-city-county-sue-dhs-ice-warehouse-detention-conversion]]) and the Pennsylvania Berks/Schuylkill withdrawal ([[2026-07-22--shapiro-administration-ice-withdraws-berks-schuylkill-pa-warehouses]]).
-
-**CORRECTION, 2026-08-30 — New Jersey's Attorney General.** This entry named **Matthew Platkin** as
-NJ Attorney General in both its `actors` list and its body, six months after he left office. **The
-entry's own cited source title names Davenport**: *"Governor Sherrill, Attorney General Davenport,
-Roxbury Township Sue ICE, DHS…"* — so the file contradicted itself, and the correct name was sitting
-in its own frontmatter.
-
-Corrected to **Jennifer Davenport** in both places. This is not a succession-boundary judgment call
-(where an entry legitimately names whoever held the office on the event date); the events here are
-July 2026, well after the transition. It is a stale name carried forward.
-
-**Caught by a brief-writing worker that refused to import it.** A prior "fix canon defects" pass
-missed it — worth noting that a defect can survive a dedicated cleanup task and still be caught by
-the next worker who actually has to *use* the fact.
+The statement followed a July 10 notice saying DHS had reconsidered its June 29 position and intended to move forward with plans to consider a retrofit, with deliberations still going on. A September status report said there was no timeline for a decision. On Nov. 16, it said it had decided to retain the building.

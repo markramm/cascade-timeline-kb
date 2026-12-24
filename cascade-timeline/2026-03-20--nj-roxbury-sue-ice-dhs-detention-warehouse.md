@@ -2,112 +2,267 @@
 type: timeline_event
 id: 2026-03-20--nj-roxbury-sue-ice-dhs-detention-warehouse
 date: '2026-03-20'
-title: "New Jersey Governor Sherrill and Attorney General Davenport Sue DHS Over $129M Roxbury Warehouse Detention Conversion, April 8 Emergency Injunction Motion Cites State-Easement Violation"
+title: New Jersey and Roxbury Township Sue DHS and ICE to Stop a $129.3 Million Warehouse From Becoming a Detention Center
 importance: 8
 status: confirmed
 tags:
-  - detention-industrial
-  - wexmac-titus
-  - roxbury-nj
-  - new-jersey
-  - state-litigation
-  - state-resistance
-  - easement-law
-  - goldman-sachs
+- detention-industrial
+- wexmac-titus
+- roxbury-nj
+- new-jersey
+- state-litigation
+- state-resistance
+- easement-law
+- goldman-sachs
 actors:
-  - Mikie Sherrill
-  - Matthew Platkin
-  - Roxbury Township
-  - New Jersey Department of Environmental Protection
-  - Department of Homeland Security
-  - ICE
-  - Goldman Sachs
+- Mikie Sherrill
+- Jennifer Davenport
+- Roxbury Township
+- Department of Homeland Security
+- ICE
 sources:
-  - title: "Governor Sherrill, Attorney General Davenport, Roxbury Township Sue ICE, DHS Over Plans to Convert Warehouse into Mass Detention Facility"
-    url: https://www.njoag.gov/governor-sherrill-attorney-general-davenport-roxbury-township-sue-ice-dhs-over-plans-to-convert-warehouse-into-mass-detention-facility/
-    publisher: New Jersey Office of Attorney General
-    date: '2026-03-20'
-    tier: 1
-  - title: "NJ, Roxbury sue Trump administration to halt new ICE facility"
-    url: https://newjerseymonitor.com/2026/03/20/nj-roxbury-sue-trump-ice-warehouse/
-    publisher: New Jersey Monitor
-    date: '2026-03-20'
-    tier: 1
-  - title: "New Jersey, Roxbury Township Seek Injunction to Block ICE Detention Facility"
-    url: https://www.njoag.gov/new-jersey-roxbury-township-seek-injunction-to-block-ice-detention-facility/
-    publisher: New Jersey Office of Attorney General
-    date: '2026-04-08'
-    tier: 1
-  - title: "ICE buys warehouse for migrant detention, Roxbury officials say"
-    url: https://newjerseymonitor.com/2026/02/20/ice-warehouse-migrant-detention-roxbury/
-    publisher: New Jersey Monitor
-    date: '2026-02-20'
-    tier: 1
-  - title: "New Jersey officials seek injunction to halt planned ICE detention camp in Roxbury"
-    url: https://jerseyvindicator.org/2026/04/08/new-jersey-officials-seek-injunction-to-halt-planned-ice-detention-camp-in-roxbury/
-    publisher: The Jersey Vindicator
-    date: '2026-04-08'
-    tier: 2
-  - title: "ICE Warehouse Information"
-    url: https://www.roxburynj.us/902/ICE-Warehouse-Information
-    publisher: Township of Roxbury (official)
-    date: '2026'
-    tier: 1
+- title: State of New Jersey v. ICE, No. 2:26-cv-2884 (D.N.J.), Complaint, ECF 1
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.1.0.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-03-20'
+  tier: 1
+- title: State of New Jersey v. ICE, Joint Stipulation to Stay, ECF 35
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.35.0.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-05-12'
+  tier: 1
+- title: GAO-27-108665, Immigration Detention (November 2026)
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  outlet: U.S. Government Accountability Office
+  date: 2026-11
+  tier: 1
+- title: State of New Jersey v. ICE, ICE environmental record (Exhibit 1 to opposition), ECF 26-3
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.26.3.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-04-23'
+  tier: 1
+- title: State of New Jersey v. ICE, Joint Status Report, ECF 55
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.55.0.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-11-16'
+  tier: 1
+- title: State of New Jersey v. ICE, Notice of Motion to Enforce the May 12 Order, ECF 62
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.0.pdf
+  outlet: U.S. District Court, D.N.J.
+  date: '2026-11-23'
+  tier: 1
+- title: ICE denies violating court order over proposed Roxbury detention center
+  url: https://jerseyvindicator.org/2026/12/10/ice-denies-violating-court-order-over-proposed-roxbury-detention-center/
+  outlet: The Jersey Vindicator
+  date: '2026-12-10'
+  tier: 2
 capture_lanes:
-  - Detention Industrial Complex
-  - Military-Industrial Complex
+- Detention Industrial Complex
+- Military-Industrial Complex
 relocated_lanes:
-  - State-Level Resistance
+- State-Level Resistance
 coverage:
-  - url: https://theramm.substack.com/p/detention-pipeline-the-may-inflection
-    title: "Detention Pipeline: The May Inflection"
-    date: '2026-05-05'
-    publication: theramm
-  - url: https://theramm.substack.com/p/surprise
-    title: "Surprise"
-    date: '2026-05-07'
-    publication: theramm
+- url: https://theramm.substack.com/p/detention-pipeline-the-may-inflection
+  title: 'Detention Pipeline: The May Inflection'
+  date: '2026-05-05'
+  publication: theramm
+- url: https://theramm.substack.com/p/surprise
+  title: Surprise
+  date: '2026-05-07'
+  publication: theramm
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: 03/20/26
+  qualifier: ''
+  span: Case 2:26-cv-02884 Document 1 Filed 03/20/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: figure
+  value: 1879 Route 46
+  qualifier: ''
+  span: immigration detention facility at 1879 Route 46, Roxbury, New Jersey, currently the site of a vacant
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.35.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: date
+  value: March 20, 2026
+  qualifier: ''
+  span: WHEREAS, Plaintiffs filed the Complaint in this action (ECF No. 1) on March 20, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.35.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: figure
+  value: $129,300,000
+  qualifier: ''
+  span: Roxbury, New Jersey 62,232,249 — 129,300,000 108%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: figure
+  value: 108%
+  qualifier: ''
+  span: Roxbury, New Jersey 62,232,249 — 129,300,000 108%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: figure
+  value: 1,500
+  qualifier: ''
+  span: despite the planned influx of up to 1,500 detainees
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: figure
+  value: four
+  qualifier: ''
+  span: it currently has a total of four toilets
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: attribution
+  value: not consulted
+  qualifier: ''
+  span: Although state and local officials were not consulted by DHS in advance of its decision to develop a 1,500-person detention facility at the warehouse site
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: attribution
+  value: conservation easement
+  qualifier: ''
+  span: is almost certain to violate the conservation easement
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: figure
+  value: '542'
+  qualifier: ''
+  span: facility will be designed to accommodate 542 detainees within housing areas
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.26.3.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: attribution
+  value: Intergovernmental Cooperation Act
+  qualifier: ''
+  span: the National Environmental Policy Act (NEPA), 42 U.S.C. § 4321, et seq.; the Intergovernmental Cooperation Act (ICA), 31 U.S.C. § 6506(c); and the Immigration and Nationality Act (INA)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c12
+  type: date
+  value: April 7, 2026
+  qualifier: ''
+  span: on April 7, 2026, Plaintiffs noticed their intent to move for a Preliminary Injunction on May 15, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.35.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c13
+  type: date
+  value: May 12, 2026
+  qualifier: ''
+  span: a stipulated order, which this Court subsequently entered on May 12, 2026, barring Defendants from undertaking any activities at the Roxbury warehouse site
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.55.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c14
+  type: attribution
+  value: intends to retain
+  qualifier: ''
+  span: The next day, on November 6, Defendants informed Plaintiffs that ICE intends to retain the Roxbury facility and renovate it to some level of detention capacity
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.55.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c15
+  type: date
+  value: November 16
+  qualifier: ''
+  span: While Defendants finally indicated today (November 16) that they are willing to produce the contract in question
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.55.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c16
+  type: date
+  value: November 23, 2026
+  qualifier: ''
+  span: on November 23, 2026, Plaintiffs shall move this Court to enforce its May 12, 2026 Order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.62.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c17
+  type: attribution
+  value: denied violating
+  qualifier: ''
+  span: Federal immigration authorities have denied violating a court order
+  url: https://jerseyvindicator.org/2026/12/10/ice-denies-violating-court-order-over-proposed-roxbury-detention-center/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+corrections:
+- date: '2026-12-23'
+  was: Actors named Matthew Platkin as a party to the suit.
+  now: Jennifer Davenport was Attorney General and filed it.
+  why: Complaint, ECF 1, paragraph 11.
+  found_by: research task book-source-entries-8-roxbury-salt-lake-city-and-other-warehouses
+- date: '2026-12-23'
+  was: Title said an "April 8 Emergency Injunction Motion" cited the state easement.
+  now: The notice of motion for a preliminary injunction was filed April 7 and noticed for May 15.
+  why: ECF 10 and ECF 36.
+  found_by: research task book-source-entries-8-roxbury-salt-lake-city-and-other-warehouses
+- date: '2026-12-23'
+  was: Body named Goldman Sachs seller and GSA Administrator conflict claims, "third independent legal theory succeeding", and four toilets as also documented at Williamsport.
+  now: Removed. No legal theory had been ruled on in this case.
+  why: ECF 36 stayed the motion without a ruling. The seller is covered in the purchase entry.
+  found_by: research task book-source-entries-8-roxbury-salt-lake-city-and-other-warehouses
 ---
 
-On March 20, 2026, New Jersey Governor Mikie Sherrill, New Jersey Attorney General (Davenport), and Roxbury Township jointly filed suit in federal court against the U.S. Department of Homeland Security and U.S. Immigration and Customs Enforcement to block the conversion of a vacant 470,000-square-foot warehouse at **1879 Route 46, Roxbury Township** into a 1,500-detainee ICE processing facility. On April 8, 2026 the plaintiffs filed an emergency motion for preliminary injunction.
+On March 20, 2026, the State of New Jersey and Roxbury Township sued DHS and ICE in federal court to stop them from turning a warehouse at 1879 Route 46 into a detention center. ICE paid $129,300,000 for it, 108% above the 2026 assessed value.
 
-## The Transaction
+The complaint said the warehouse had a total of four toilets despite the planned influx of up to 1,500 detainees. It said state and local officials were not consulted in advance. It said expanding the building's footprint was almost certain to violate the conservation easement. ICE's own environmental record described housing designed for 542 detainees. The suit invoked the National Environmental Policy Act, the Intergovernmental Cooperation Act and the Immigration and Nationality Act.
 
-ICE acquired the Roxbury warehouse in late February 2026 for **$129.3 million** — 108% above the 2026 assessed value of $62,232,249, according to GAO-27-108665 (earlier accounts said about 137%) — from a Goldman Sachs-affiliated entity (Goldman Sachs is identified as the seller in [[forst-edward]]'s conflict-of-interest analysis based on his retained Goldman Sachs Management Committee pension and Goldman PE fund positions; the specific selling-LLC structure has not yet been surfaced in public coverage). Per March 2026 filings, ICE planned to execute a retrofit contract by the end of March 2026 with work completed within 90 days, targeting 1,500 detainees plus 1,000 staff.
-
-## The State's Legal Theory
-
-The April 8 emergency-relief filing specifically cites DHS's plan to conduct construction activities in areas protected by a **state-issued conservation easement** — as early as late May 2026. This is a distinct legal theory from the NEPA challenge that succeeded at [[2026-04-15--judge-halts-williamsport-ice-construction-nepa|Williamsport MD]]: rather than federal environmental-review failure, New Jersey argues federal interference with state-law property encumbrances that predate the acquisition.
-
-The complaint further alleges:
-
-1. **Inadequate infrastructure.** The building is essentially a single concrete-floored room with **only four toilets** — the same infrastructure defect documented at the Williamsport MD and Roxbury facilities and cited by Judge Brenden Hurson at Williamsport.
-2. **Inadequate water and sewage.** The property lacks capacity for 1,500 detainees and 1,000 ICE staff.
-3. **Public-safety risk.** The site abuts the Route 46 interchange with Interstate 80 — a section with dozens of crashes including three fatalities since 2019.
-4. **No consultation with state or municipal authorities** before purchase.
-
-## Why This Matters
-
-1. **Third independent legal theory succeeding against WEXMAC-TITUS.** Joining federal NEPA (Maryland) and state environmental-permitting authority (Pennsylvania DEP at [[2026-04-08--ice-appeals-pa-dep-orders-tremont-upper-bern|Tremont and Upper Bern]]), New Jersey demonstrates state-easement law as a third route to halt WEXMAC-TITUS conversions. Each theory is jurisdiction-dependent but replicable within its jurisdiction.
-
-2. **Bipartisan-flavored resistance even in blue states.** Though New Jersey is a Democratic state, the Roxbury Township challenge is led by local officials whose motivation is infrastructure and public-safety concerns, not partisan. This parallels the Republican-led successful block at [[2026-02-24--trammell-crow-merrimack-ice-deal-scuttled-ayotte|Merrimack NH]].
-
-3. **Goldman Sachs seller-counterparty and Forst conflict.** GSA Administrator [[forst-edward]]'s retained Goldman Sachs exposure ($1.8M–$6.1M+ in PE funds, stock, pension, healthcare) creates a direct seller-counterparty conflict with this specific transaction. The Roxbury sale is one of two WEXMAC-TITUS deals (with Williamsport's Goldman refinancing) in which Goldman is a named counterparty.
-
-## Related Entries
-
-- [[forst-edward]] — Goldman Sachs seller conflict
-- [[2026-04-15--judge-halts-williamsport-ice-construction-nepa]]
-- [[2026-04-08--ice-appeals-pa-dep-orders-tremont-upper-bern]]
-- [[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]]
-- [[2026-02-24--trammell-crow-merrimack-ice-deal-scuttled-ayotte]]
-- [[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]
-- [[wexmac-titus-warehouse-census]]
-
-## Research Gaps
-
-- [ ] Specific federal district-court case number and judge assignment for the March 20 complaint and April 8 emergency motion
-- [ ] Identity of the Goldman Sachs-affiliated selling LLC for the Roxbury warehouse
-- [ ] Whether Goldman retained any interest or sold the debt/equity to a successor before the federal acquisition
-- [ ] The retrofit contractor identity (90-day contract was to be awarded end of March 2026)
-- [ ] Whether NJ AG filings reference Roxbury-specific NEPA failure (complementing Maryland's theory) in addition to state easement
+On April 7, the plaintiffs noticed a motion for a preliminary injunction. On May 12, the court entered a stipulated order that stayed the motion and barred conversion work until an environmental assessment and a chance to challenge it. DHS told the court on Nov. 16 that it intends to retain the building and renovate it for some detention capacity, among other uses. The plaintiffs moved on Nov. 23 to enforce the May 12 order, and the government denies violating it.
