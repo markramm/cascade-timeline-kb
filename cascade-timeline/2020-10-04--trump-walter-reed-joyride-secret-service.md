@@ -29,7 +29,7 @@ sources:
   outlet: NBC News
   date: '2021-05-06'
   tier: 2
-status: confirmed
+status: reported
 capture_lanes:
 - Executive Power Expansion
 corrections:
@@ -58,6 +58,8 @@ claims:
   url: https://www.npr.org/sections/latest-updates-trump-covid-19-results/2020/10/04/920181116/in-brief-drive-by-trump-waves-to-supporters-outside-of-walter-reed
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-24'
 - id: c2
   type: quote
   value: make a little surprise visit
@@ -66,6 +68,8 @@ claims:
   url: https://www.npr.org/sections/latest-updates-trump-covid-19-results/2020/10/04/920181116/in-brief-drive-by-trump-waves-to-supporters-outside-of-walter-reed
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-24'
 - id: c3
   type: figure
   value: at least two
@@ -74,6 +78,8 @@ claims:
   url: https://www.npr.org/2020/10/06/920849439/secret-service-agents-frustrated-with-trumps-unnecessary-coronavirus-risks
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-24'
 - id: c4
   type: quote
   value: wearing masks and protective smocks
@@ -82,6 +88,8 @@ claims:
   url: https://www.npr.org/2020/10/06/920849439/secret-service-agents-frustrated-with-trumps-unnecessary-coronavirus-risks
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-24'
 - id: c5
   type: quote
   value: hermetically sealed against chemical attack
@@ -90,6 +98,8 @@ claims:
   url: https://www.npr.org/sections/latest-updates-trump-covid-19-results/2020/10/04/920181116/in-brief-drive-by-trump-waves-to-supporters-outside-of-walter-reed
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-24'
 - id: c6
   type: quote
   value: cleared by the medical team
@@ -98,6 +108,8 @@ claims:
   url: https://www.npr.org/sections/latest-updates-trump-covid-19-results/2020/10/04/920181116/in-brief-drive-by-trump-waves-to-supporters-outside-of-walter-reed
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-24'
 - id: c7
   type: quote
   value: we took additional precautions with PPE
@@ -106,6 +118,8 @@ claims:
   url: https://www.npr.org/2020/10/06/920849439/secret-service-agents-frustrated-with-trumps-unnecessary-coronavirus-risks
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-24'
 - id: c8
   type: date
   value: May 6, 2021
@@ -114,6 +128,8 @@ claims:
   url: https://www.nbcnews.com/politics/donald-trump/secret-service-agents-driving-trump-around-hospital-during-covid-stay-n1266541
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c9
   type: quote
   value: fully outfitted in PPE
@@ -122,6 +138,8 @@ claims:
   url: https://www.nbcnews.com/politics/donald-trump/secret-service-agents-driving-trump-around-hospital-during-covid-stay-n1266541
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c10
   type: quote
   value: I think there is a lot of frustration
@@ -130,6 +148,8 @@ claims:
   url: https://www.npr.org/2020/10/06/920849439/secret-service-agents-frustrated-with-trumps-unnecessary-coronavirus-risks
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-24'
 - id: c11
   type: quote
   value: COVID-19
@@ -138,6 +158,8 @@ claims:
   url: https://www.npr.org/sections/latest-updates-trump-covid-19-results/2020/10/04/920181116/in-brief-drive-by-trump-waves-to-supporters-outside-of-walter-reed
   read: fetched
   source_kind: secondary
+  outcome: unreachable
+  checked: '2026-12-24'
 - id: c12
   type: posture
   value: extensively discussed
@@ -146,8 +168,11 @@ claims:
   url: https://www.nbcnews.com/politics/donald-trump/secret-service-agents-driving-trump-around-hospital-during-covid-stay-n1266541
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 previous_ids:
 - 2020-10-05--trump-walter-reed-joyride-secret-service
+verification: captured
 ---
 
 On October 4, 2020, while hospitalized with COVID-19, President Donald Trump left his suite at the military medical center in Bethesda to wave to supporters from an SUV. He had posted a video saying he would "make a little surprise visit." He rode with at least two agents. NPR reported that he wore a mask and they were "wearing masks and protective smocks."

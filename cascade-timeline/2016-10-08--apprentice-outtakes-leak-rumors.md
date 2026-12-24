@@ -2,76 +2,169 @@
 type: timeline_event
 id: 2016-10-08--apprentice-outtakes-leak-rumors
 date: 2016-10-08
-title: 'Rumors Surface of Apprentice Outtakes Showing Trump Using N-Word, Burnett Refuses Release'
-importance: 7
+title: Former Apprentice producer Bill Pruitt says there are 'far worse' Trump tapes than Access Hollywood
+importance: 5
 status: confirmed
 tags:
 - the-apprentice
 - mark-burnett
-- racism
+- bill-pruitt
 - nda
-- media-cover-up
-- tom-arnold
 sources:
-- url: 'https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712'
-  title: 'What Tom Arnold, Omarosa and Trump have said about the alleged ''Apprentice'' tapes'
-  date: 2018-09-10
-  tier: 1
+- title: What Tom Arnold, Omarosa and Trump have said about the alleged 'Apprentice' tapes
+  url: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712
   outlet: ABC News
-- url: 'https://www.mic.com/articles/160460/tom-arnold-says-he-has-apprentice-tapes-of-trump-saying-n-gger-and-retard'
-  title: 'Tom Arnold says he has ''Apprentice'' tapes of Trump saying "n*gger" and "retard"'
-  date: 2016-12-08
-  tier: 2
-  outlet: Mic
-- url: 'https://variety.com/2016/tv/news/mark-burnett-response-the-apprentice-donald-trump-footage-tapes-1201884255/'
-  title: 'Mark Burnett''s Response to ''The Apprentice,'' Donald Trump Pressure'
-  date: 2016-10-07
+  date: '2018-09-10'
   tier: 1
+- title: Mark Burnett's Response to 'The Apprentice,' Donald Trump Pressure
+  url: https://variety.com/2016/tv/news/mark-burnett-response-the-apprentice-donald-trump-footage-tapes-1201884255/
   outlet: Variety
+  date: '2016-10-10'
+  tier: 1
 capture_lanes:
-- 'Media Capture and Control'
-- Civil Rights Suppression
-- Intelligence Penetration
+- Media Capture and Control
 actors:
 - Donald Trump
 - Mark Burnett
+- Bill Pruitt
+corrections:
+- date: '2026-12-24'
+  was: The entry said Burnett refused release and that sources indicated he threatened to sue anyone who leaked.
+  now: MGM and Burnett issued a joint statement calling the reports of a litigation threat completely and unequivocally false.
+  why: 'Variety: https://variety.com/2016/tv/news/mark-burnett-response-the-apprentice-donald-trump-footage-tapes-1201884255/'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The entry quoted the statement as saying contractual and legal requirements "prohibit the release of such material".
+  now: The statement said they "also restrict MGM's ability to release such material."
+  why: 'Variety: https://variety.com/2016/tv/news/mark-burnett-response-the-apprentice-donald-trump-footage-tapes-1201884255/'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The entry presented Trump's "there are NO TAPES" post as a reply to Tom Arnold in December 2016.
+  now: Trump posted it on August 13, 2018, answering Omarosa Manigault Newman.
+  why: 'ABC News: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The entry stated in its own voice that outtakes showing slurs existed and that the legal barrier confirmed it, and said Manigault Newman acknowledged the tapes during the campaign.
+  now: Narrowed to what named people said on the record. No tape has been made public in the sources read for this entry. The campaign-period acknowledgment is removed as unsupported.
+  why: Unbound claims removed.
+  found_by: editorial verification, 2026-12-24
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: Oct. 8
+  qualifier: ''
+  span: '"Anyone who knows me knows these words don''t reflect who I am," he said in the video posted to Facebook on Oct. 8.'
+  url: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: quote
+  value: 'when it comes to the #trumptapes there are far worse'
+  qualifier: ''
+  span: '"As a producer on seasons 1 & 2 of #theapprentice I assure you: when it comes to the #trumptapes there are far worse.'
+  url: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: date
+  value: Oct. 10, 2016
+  qualifier: ''
+  span: MGM and Mark Burnett released a joint statement Oct. 10, 2016, saying it is technically up to MGM
+  url: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: quote
+  value: does not have the ability nor the right to release footage
+  qualifier: ''
+  span: Despite reports to the contrary, Mark Burnett does not have the ability nor the right to release footage or other material
+  url: https://variety.com/2016/tv/news/mark-burnett-response-the-apprentice-donald-trump-footage-tapes-1201884255/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: completely and unequivocally false
+  qualifier: ''
+  span: The recent claims that Mark Burnett has threatened anyone with litigation if they were to leak such material are completely and unequivocally false.
+  url: https://variety.com/2016/tv/news/mark-burnett-response-the-apprentice-donald-trump-footage-tapes-1201884255/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: date
+  value: Dec. 21, 2016
+  qualifier: ''
+  span: I have that," Arnold said to KIRO Radio on Dec. 21, 2016.
+  url: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: quote
+  value: I have the outtakes to
+  qualifier: ''
+  span: '"I have the outtakes to ‘The Apprentice’ where he says every bad thing ever'
+  url: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: date
+  value: Aug. 13
+  qualifier: ''
+  span: On Aug. 13, Trump himself weighed in, denying ever having that word "in my vocabulary"
+  url: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: quote
+  value: there are NO TAPES
+  qualifier: ''
+  span: called to say that there are NO TAPES of the Apprentice where I used such a terrible and disgusting word
+  url: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: posture
+  value: slurs
+  qualifier: ''
+  span: Comedian and actor Tom Arnold told a radio show that he had seen a tape that showed Trump using any number of slurs
+  url: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: posture
+  value: Bill Pruitt
+  qualifier: ''
+  span: That same day, Bill Pruitt, a former producer from "The Apprentice," hinted that the "Access Hollywood" tape was not alone in showing a different side of Trump.
+  url: https://abcnews.go.com/US/alleged-trump-apprentice-tapes/story?id=57192712
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+verification: source-verified
 ---
-During the 2016 presidential campaign, widespread rumors emerge of damaging outtakes from "The Apprentice" showing Donald Trump using the n-word and other racist and sexist language. Producer Mark Burnett, through his company now owned by MGM, refuses to release any footage, citing contractual and legal restrictions, while sources indicate Burnett threatens to sue anyone who leaks the material. The controversy highlights how entertainment industry NDAs and corporate ownership can suppress potentially consequential information about a presidential candidate.
 
-## The Rumors Emerge
+On Oct. 8, 2016, the day after the Access Hollywood recording became public, former Apprentice producer Bill Pruitt wrote that "when it comes to the #trumptapes there are far worse." His post was a claim. No outtake was released.
 
-In October 2016, just weeks before the presidential election, reports surface that damaging footage exists from Trump's years hosting "The Apprentice." Multiple people with knowledge of the show's production claim that outtakes contain Trump using racial slurs, including the n-word, making sexist comments, and insulting his own family members. Actor and comedian Tom Arnold becomes one of the most prominent voices claiming such footage exists, stating he has personally seen or has access to tapes showing Trump's behavior behind the scenes.
+On Oct. 10, 2016, MGM and producer Mark Burnett said in a joint statement that Burnett "does not have the ability nor the right to release footage" from the show. The statement called claims that he had threatened to sue leakers "completely and unequivocally false."
 
-The rumors gain credibility when Omarosa Manigault, a former "Apprentice" contestant and Trump ally, acknowledges during the campaign that such tapes might exist, though she attempts to minimize their significance. Producer Bill Pruitt later confirms that troubling footage exists but that he and other staff are bound by restrictive non-disclosure agreements with severe financial penalties.
-
-## Burnett's Refusal and Legal Threats
-
-Mark Burnett, the show's creator and executive producer, refuses to release any unaired footage. MGM, which owns Burnett's production company and holds the rights to "The Apprentice" material, issues a statement: "MGM owns Mark Burnett's production company and 'The Apprentice' is one of its properties. Despite reports to the contrary, Mark Burnett does not have the ability or the right to release footage or other material from 'The Apprentice.' Various contractual and legal requirements prohibit the release of such material."
-
-However, sources close to Burnett report that he has made clear to production teams that he will sue anyone who leaks footage. The threat carries weight: "Apprentice" staff members are bound by non-disclosure agreements featuring penalties of up to $5 million and potential criminal liability. These NDAs effectively create a legal fortress around any damaging Trump material, making leaking financially ruinous for anyone who worked on the show.
-
-## Tom Arnold's Claims
-
-In December 2016, after the election, Tom Arnold claims on KIRO Radio that he has obtained or seen outtakes showing Trump "sitting in that chair saying the N-word, saying the C-word, calling his son a retard, just being so mean to his own children." Arnold describes Trump as saying "every bad thing ever, every dirty, every offensive, racist thing ever."
-
-Arnold claims he received the material from "Apprentice" staff members who circulated it in early November as a "funny Christmas gift," not expecting Trump would actually win the election. Arnold's subsequent attempts to obtain and release the footage—including a Viceland television show titled "The Hunt for the Trump Tapes"—prove unsuccessful due to the legal barriers surrounding the material.
-
-Trump tweets in response that Burnett called him to say "there are NO TAPES of the Apprentice where I used such a terrible and disgusting word," though this denial does not address other alleged offensive behavior captured on tape.
-
-## The Legal Fortress
-
-The controversy reveals how entertainment industry NDAs and corporate media ownership can function to suppress potentially significant political information. Staff members who witnessed Trump's behavior firsthand face financial ruin if they speak publicly about what they saw. The material is owned by a corporation (MGM) that has business interests potentially affected by angering Trump or his supporters. Burnett himself, despite being the show's creator, claims he cannot release footage even if he wanted to due to corporate ownership structures.
-
-This arrangement creates a situation where credible allegations of racist language and behavior by a presidential candidate cannot be verified or disproven because the evidence is locked behind corporate legal protections designed for entertainment industry purposes. The NDAs, originally intended to protect television production secrets and maintain dramatic suspense for viewers, instead function to protect a political candidate from potential scandal.
-
-## Significance: Media Complicity Through Silence
-
-The "Apprentice" outtakes controversy exemplifies how entertainment media's legal and business structures can enable political outcomes by suppressing inconvenient information. Burnett and NBC spent 14 seasons creating an image of Trump as a successful businessman, then—when that manufactured image facilitates Trump's presidential campaign—the same entertainment industry claims it cannot release material that might correct the false impression it created.
-
-The incident also demonstrates the power and limitations of NDAs in protecting powerful figures. While such agreements effectively prevent staff members from publicly revealing what they witnessed, the existence of the NDAs and the aggressive legal posture around the footage actually confirms that damaging material exists. The legal barrier itself becomes evidence of something being hidden, yet this knowledge has no practical effect if the material remains inaccessible.
-
-Burnett's personal and business relationship with Trump further complicates the situation. Having created the show that rehabilitated Trump's image and made his political career possible, Burnett has both personal loyalty to Trump and business interests in maintaining good relations with him. This creates overlapping incentives—personal, business, and legal—all pointing toward suppressing any damaging footage.
-
-The outtakes remain unreleased as of the 2016 election, demonstrating that entertainment industry legal structures can effectively function as political protection mechanisms. The system designed to protect television production secrets proves equally effective at protecting a presidential candidate from accountability for his documented behavior. This represents a form of media complicity distinct from editorial bias: not actively promoting Trump, but passively enabling him through institutional mechanisms that prevent damaging information from reaching the public.
-
-The controversy also highlights the strange reality that multiple people witness and document Trump's racist behavior, yet legal agreements prevent this evidence from affecting his political viability. The gap between what entertainment industry insiders know about Trump and what the public can verify becomes a political factor in itself, with NDAs functioning as tools of disinformation by omission.
+What happened next: on Dec. 21, 2016, comedian Tom Arnold told KIRO Radio, "I have the outtakes to" the show, and said they included slurs. In 2018, on Aug. 13, answering an account of a tape by former White House aide Omarosa Manigault Newman, Trump wrote that Burnett had called to say "there are NO TAPES" where he used such a word. Pruitt gave a fuller account in 2024 ([[2024-05-30--bill-pruitt-nda-expires-reveals-trump-n-word]]).
