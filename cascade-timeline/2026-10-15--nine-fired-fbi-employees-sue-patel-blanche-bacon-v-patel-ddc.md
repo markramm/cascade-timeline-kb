@@ -212,7 +212,7 @@ The February 25 and 26 dates are termination dates as pleaded by the plaintiffs;
 ## Related Entries
 
 - [[2026-03-03--kash-patel-fires-fbi-iran-counterintelligence-unit]]
-- [[2025-10-09--fbi-fires-agents-from-jack-smith-january-6-probe]]
+- [[2025-10-07--fbi-fires-agents-from-jack-smith-january-6-probe]]
 
 ## Research Gaps
 
