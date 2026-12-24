@@ -1,12 +1,12 @@
 ---
 type: timeline_event
 id: 2025-05-13--the-mystery-of-melania-first-lady-s-memecoin-fuels-insider-w
-date: 2025-05-13
-title: 'The mystery of $MELANIA: First Lady''s memecoin fuels $100M insider trading windfall'
-description: Investigative report reveals massive insider trading scheme surrounding the $MELANIA memecoin, with 24 crypto wallets purchasing $2.6 million in tokens moments before public launch, generating approximately $100 million in profits through coordinated trading.
-status: confirmed
-importance: 8
-location: Washington, D.C.
+date: '2025-05-13'
+title: 'Superseded: early buying of $MELANIA'
+importance: 3
+status: reported
+superseded_by: 2025-01-19--melania-launches-melania-coin-suspicious-trading
+gate_note: Duplicate of the January 19, 2025 entry; dated by a news report, not the event.
 actors:
 - Donald Trump
 - Trump Administration
@@ -17,7 +17,9 @@ tags:
 - government-contracts
 - insider-trading
 - financial-fraud
-capture_type: monetizing_position
+capture_lanes:
+- Systematic Corruption
+- Digital and Tech Capture
 sources:
 - title: 'The mystery of $MELANIA: First Lady''s memecoin fuels insider windfall'
   url: https://www.ft.com/content/7782f730-3ff2-4a8e-a071-5de8536d382e
@@ -34,16 +36,6 @@ sources:
   outlet: CryptoSlate
   date: '2025-05-13'
   tier: 2
-connections:
-- cryptocurrency insider trading
-- token launch fraud
-patterns:
-- kleptocratic-capture
-- financial-fraud
-notes: Comprehensive investigation documents systemic insider trading within Trump family cryptocurrency ventures
-capture_lanes:
-- Systematic Corruption
-- Digital and Tech Capture
 ---
 
-An extensive financial investigation revealed a sophisticated insider trading scheme involving the $MELANIA memecoin. 24 crypto wallets purchased $2.6 million in tokens just moments before the public launch, with one wallet tied to cryptocurrency entrepreneur Hayden Davis generating a $39 million profit within 24 hours. The coordinated trading raised serious ethical concerns about conflicts of interest in cryptocurrency ventures connected to the Trump family.
+This entry is superseded by [[2025-01-19--melania-launches-melania-coin-suspicious-trading]], which records the early buying on the day it happened.

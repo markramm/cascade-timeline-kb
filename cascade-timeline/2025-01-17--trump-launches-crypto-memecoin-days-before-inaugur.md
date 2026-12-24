@@ -1,9 +1,12 @@
 ---
 type: timeline_event
 id: 2025-01-17--trump-launches-crypto-memecoin-days-before-inaugur
-date: 2025-01-17
-title: Trump launches crypto memecoin days before inauguration
+date: '2025-01-17'
+title: Trump launches the $TRUMP memecoin days before his second inauguration
 importance: 9
+actors:
+- Donald Trump
+- Melania Trump
 tags:
 - trump-memecoin
 - corruption
@@ -21,89 +24,183 @@ tags:
 - melania-trump
 - pump-and-dump
 - ethics-violation
-actors:
-- Donald Trump
-- Melania Trump
-sources:
-- title: 100 Days of Corruption - Oversight Democrats Highlight 100 Conflicts of Interest
-  url: 'https://oversightdemocrats.house.gov/news/press-releases/100-days-corruption-oversight-democrats-highlight-100-conflicts-interest'
-  outlet: House Oversight Democrats
-  date: '2025-05-02'
-  tier: 1
-- title: What to know about Trump cryptocurrency meme coins
-  url: 'https://www.npr.org/2025/01/20/nx-s1-5268759/donald-trump-melania-cryptocurrency-meme-coins'
-  outlet: NPR
-  date: '2025-01-20'
-  tier: 1
-- title: 'Meme coins: Donald and Melania Trump launch cryptocurrency ahead of inauguration, tier: 2 raising serious ethics concerns'
-  url: 'https://www.cnn.com/2025/01/20/tech/meme-coins-donald-melania-trump-intl-hnk'
-  outlet: CNN
-  date: '2025-01-20'
-  tier: 1
-- title: 'Why Trump''s Meme Coins Have Alarmed Both Crypto Insiders And Legal Experts'
-  url: 'https://time.com/7209169/trump-meme-coins-crypto/'
-  outlet: TIME
-  date: '2025-01-20'
-  tier: 1
-- title: 'Donald and Melania Trump debuted meme coins, TRUMP and Melania'
-  url: 'https://www.cbsnews.com/news/donald-trump-melania-meme-coin-cryptocurrency-what-to-know/'
-  outlet: CBS News
-  date: '2025-01-20'
-  tier: 1
-- title: Donald Trump and Melania Memecoins Criticized by Crypto Executives
-  url: 'https://www.bloomberg.com/news/articles/2025-01-20/crypto-balks-at-trump-memecoin-launches-on-cusp-of-inauguration'
-  outlet: Bloomberg
-  date: '2025-01-20'
-  tier: 1
-- title: 'President-elect Donald Trump''s meme coin earns billions overnight'
-  url: 'https://www.npr.org/2025/01/19/nx-s1-5266945/president-elect-donald-trumps-meme-coin-earns-billions-overnight'
-  outlet: NPR
-  date: '2025-01-19'
-  verified: true
-  verified_date: '2025-08-17'
-  archive_url: 'https://web.archive.org/web/20250119000000*/https://www.npr.org/2025/01/19/nx-s1-5266945/president-elect-donald-trumps-meme-coin-earns-billions-overnight'
-  tier: 1
-- title: 'Trump launches meme coin, $TRUMP rises to $72 billion market cap overnight'
-  url: 'https://www.axios.com/2025/01/18/trump-meme-coin-25-billion'
-  outlet: Axios
-  date: '2025-01-18'
-  verified: true
-  tier: 2
-- title: 'Trump''s crypto-frenzied inauguration weekend makes first family billions richer'
-  url: 'https://www.cnbc.com/2025/01/20/trump-crypto-fueled-inauguration-makes-family-billions-of-dollars.html'
-  outlet: CNBC
-  date: '2025-01-20'
-  verified: true
-  tier: 2
-- title: Trump Memecoin Information Gaps in Crypto Finance
-  url: 'https://www.bloomberg.com/graphics/2025-trump-token-memecoin-crypto-finance'
-  outlet: Bloomberg
-  date: '2025-01-20'
-  verified: true
-  key_facts_confirmed:
-  - 9 PM January 17 TruthSocial announcement
-  - '1 billion total coins, 800M Trump-owned, 200M public'
-  - $27 billion market cap within 24 hours
-  - $350M profits for Trump entities (FT analysis)
-  - '$2B losses for 813,294 investors (NYT analysis)'
-  - Melania launched $MELANIA on Jan 19
-  tier: 1
-- title: Warren Reads 100 Acts of Trump Corruption into Congressional Record
-  url: 'https://www.warren.senate.gov/newsroom/press-releases/icymi-warren-reads-100-acts-of-trump-corruption-into-congressional-record-to-mark-100-days-of-the-trump-administration'
-  outlet: 'Senator Warren''s Office'
-  date: '2025-04-29'
-  tier: 1
-- title: 'Trump launches official memecoin, sparking ethics concerns'
-  url: 'https://www.reuters.com/technology/trump-launches-official-memecoin-2025-01-17/'
-  outlet: Reuters
-  date: '2025-01-17'
-  tier: 1
-status: confirmed
-_merge_note: 'Enhanced with information from duplicate event: 2025-01-17--trump-launches-trump-memecoin-before-inauguration'
-_merge_timestamp: '2025-09-05T23:46:55.904583'
 capture_lanes:
 - Financial Capture
 - Intelligence Penetration
 - Executive Power Expansion
+sources:
+- title: Trump memecoin spikes 58% in value after top holders are promised a private dinner with the president
+  url: https://fortune.com/crypto/2025/04/23/trump-memecoin-spikes-private-dinner-president/
+  outlet: Fortune Crypto
+  date: '2025-04-23'
+  tier: 2
+- title: 'Donald Trump''s memecoin generated $350M for creators: Report (of a Financial Times analysis)'
+  url: https://cointelegraph.com/news/trump-memecoin-generated-350-million-creators-report
+  outlet: Cointelegraph
+  date: '2025-03-07'
+  tier: 2
+- title: What to know about Trump cryptocurrency meme coins
+  url: https://www.npr.org/2025/01/20/nx-s1-5268759/donald-trump-melania-cryptocurrency-meme-coins
+  outlet: NPR
+  date: '2025-01-20'
+  tier: 1
+- title: Donald and Melania Trump debuted meme coins
+  url: https://www.cbsnews.com/news/donald-trump-melania-meme-coin-cryptocurrency-what-to-know/
+  outlet: CBS News
+  date: '2025-01-20'
+  tier: 1
+status: confirmed
+corrections:
+- An earlier version said Trump launched the coin to make millions and then raised its value by signing executive orders. No source read supports either statement; the price fell between its Sunday high and the inauguration. It also said Trump launched $MELANIA; Melania Trump announced it.
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: Jan. 17
+  qualifier: launched on
+  span: President Trump’s memecoin was launched on Jan. 17 in the lead-up to his second inauguration.
+  url: https://fortune.com/crypto/2025/04/23/trump-memecoin-spikes-private-dinner-president/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: attribution
+  value: personal profit remains unclear
+  qualifier: While
+  span: While Trump’s personal profit remains unclear
+  url: https://cointelegraph.com/news/trump-memecoin-generated-350-million-creators-report
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: date
+  value: Friday
+  qualifier: launched on Friday
+  span: The official "meme coin," known as $TRUMP, was launched on Friday for nearly $6.50 and rose to a high of $73 on Sunday.
+  url: https://www.npr.org/2025/01/20/nx-s1-5268759/donald-trump-melania-cryptocurrency-meme-coins
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: figure
+  value: $6.50
+  qualifier: nearly
+  span: The official "meme coin," known as $TRUMP, was launched on Friday for nearly $6.50 and rose to a high of $73 on Sunday.
+  url: https://www.npr.org/2025/01/20/nx-s1-5268759/donald-trump-melania-cryptocurrency-meme-coins
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: figure
+  value: $73
+  qualifier: high of
+  span: was launched on Friday for nearly $6.50 and rose to a high of $73 on Sunday.
+  url: https://www.npr.org/2025/01/20/nx-s1-5268759/donald-trump-melania-cryptocurrency-meme-coins
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: figure
+  value: $40
+  qualifier: dropped below
+  span: Hours after his inauguration, it had dropped below $40.
+  url: https://www.npr.org/2025/01/20/nx-s1-5268759/donald-trump-melania-cryptocurrency-meme-coins
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: quote
+  value: 'everything we stand for: WINNING!'
+  qualifier: writing on social media
+  span: 'Mr. Trump announced his cryptocurrency on Friday night, writing on social media that the coin celebrates "everything we stand for: WINNING!"'
+  url: https://www.cbsnews.com/news/donald-trump-melania-meme-coin-cryptocurrency-what-to-know/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: figure
+  value: 80%
+  qualifier: collectively own
+  span: states that The Trump Organization-affiliated CIC Digital and Delaware-based Fight Fight Fight collectively own 80% of the tokens.
+  url: https://cointelegraph.com/news/trump-memecoin-generated-350-million-creators-report
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: attribution
+  value: expression of support
+  qualifier: the website says
+  span: The Trump meme coin website says the president's cryptocurrency is meant as an expression of support — not an investment opportunity.
+  url: https://www.cbsnews.com/news/donald-trump-melania-meme-coin-cryptocurrency-what-to-know/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: date
+  value: Sunday
+  qualifier: announced
+  span: On Sunday, Melania Trump announced her own meme coin with a black-and-white photo of the First Lady smiling
+  url: https://www.cbsnews.com/news/donald-trump-melania-meme-coin-cryptocurrency-what-to-know/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: figure
+  value: $350 million
+  qualifier: at least
+  span: US President Donald Trump’s cryptocurrency project has generated at least $350 million in revenue from the launch of the Official Trump (TRUMP) memecoin, according to an analysis by the Financial Times.
+  url: https://cointelegraph.com/news/trump-memecoin-generated-350-million-creators-report
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c12
+  type: figure
+  value: $314 million
+  qualifier: at least
+  span: Entities involved in operating the TRUMP memecoin have earned at least $314 million from token sales and $36 million from fees on the Solana blockchain, the FT reported on March 7.
+  url: https://cointelegraph.com/news/trump-memecoin-generated-350-million-creators-report
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c13
+  type: figure
+  value: $36 million
+  qualifier: from fees
+  span: Entities involved in operating the TRUMP memecoin have earned at least $314 million from token sales and $36 million from fees on the Solana blockchain, the FT reported on March 7.
+  url: https://cointelegraph.com/news/trump-memecoin-generated-350-million-creators-report
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c14
+  type: date
+  value: Jan. 20
+  qualifier: White House return
+  span: Trump launched his TRUMP memecoin days before his White House return on Jan. 20.
+  url: https://cointelegraph.com/news/trump-memecoin-generated-350-million-creators-report
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 ---
-Trump launched a cryptocurrency memecoin right before his inauguration to make millions of dollars, then increased the value of those coins by signing executive orders making crypto a priority. He also launched a meme coin for Melania Trump.
+
+Donald Trump announced the $TRUMP memecoin on Friday, January 17, 2025. CBS News reported that he wrote on social media that the coin celebrates "everything we stand for: WINNING!" NPR reported that the coin launched at nearly $6.50 and rose to $73 on Sunday. NPR reported that it had dropped below $40 hours after his inauguration.
+
+The coin's website said The Trump Organization affiliate CIC Digital and Fight Fight Fight together owned 80% of the tokens, according to Cointelegraph. The same website said the coin was meant as an expression of support and not an investment opportunity, according to CBS News.
+
+First lady Melania Trump announced a separate coin, $MELANIA, on Sunday. See [[2025-01-19--melania-launches-melania-coin-suspicious-trading]].
+
+The Financial Times later estimated that the entities running $TRUMP had earned at least $350 million: $314 million from token sales and $36 million from fees. Cointelegraph reported that analysis on March 7, 2025, and said Trump's personal profit remained unclear.
