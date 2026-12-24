@@ -69,6 +69,8 @@ claims:
   url: https://www.govinfo.gov/content/pkg/USCOURTS-ca4-26-01160/pdf/USCOURTS-ca4-26-01160-0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c2
   type: attribution
   value: extraordinary
@@ -77,6 +79,8 @@ claims:
   url: https://www.govinfo.gov/content/pkg/USCOURTS-ca4-26-01160/pdf/USCOURTS-ca4-26-01160-0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c3
   type: quote
   value: likely have personal, first-hand
@@ -85,6 +89,8 @@ claims:
   url: https://www.govinfo.gov/content/pkg/USCOURTS-ca4-26-01160/pdf/USCOURTS-ca4-26-01160-0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c4
   type: date
   value: March 4, 2026
@@ -93,6 +99,8 @@ claims:
   url: https://www.govinfo.gov/content/pkg/USCOURTS-ca4-26-01160/pdf/USCOURTS-ca4-26-01160-0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c5
   type: attribution
   value: grant the petition for mandamus relief
@@ -101,6 +109,8 @@ claims:
   url: https://www.govinfo.gov/content/pkg/USCOURTS-ca4-26-01160/pdf/USCOURTS-ca4-26-01160-0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: quote
   value: have not pursued
@@ -109,6 +119,8 @@ claims:
   url: https://www.govinfo.gov/content/pkg/USCOURTS-ca4-26-01160/pdf/USCOURTS-ca4-26-01160-0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c7
   type: attribution
   value: does not mean
@@ -117,6 +129,8 @@ claims:
   url: https://www.govinfo.gov/content/pkg/USCOURTS-ca4-26-01160/pdf/USCOURTS-ca4-26-01160-0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c9
   type: attribution
   value: former USAID employees and contractors
@@ -125,6 +139,8 @@ claims:
   url: https://www.govinfo.gov/content/pkg/USCOURTS-ca4-26-01160/pdf/USCOURTS-ca4-26-01160-0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c8
   type: attribution
   value: Judge Gregory filed a dissenting opinion
@@ -133,6 +149,8 @@ claims:
   url: https://www.govinfo.gov/content/pkg/USCOURTS-ca4-26-01160/pdf/USCOURTS-ca4-26-01160-0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 verification: source-verified
 ---
 
