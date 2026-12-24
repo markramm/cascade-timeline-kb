@@ -32,11 +32,31 @@ sources:
     publisher: CBS News
     date: '2026-07-13'
     tier: 1
-  - title: DHS reportedly fires ICE agent who killed Biddeford man
-    url: https://www.pressherald.com/2026/12/22/dhs-reportedly-fires-ice-agent-who-killed-biddeford-man/
-    publisher: Portland Press Herald
-    date: '2026-12-22'
+  - title: "ICE officer who fatally shot Colombian father in Maine is fired over policy violation"
+    url: https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136
+    publisher: NBC News
+    date: '2026-12-23'
     tier: 2
+  - title: "ICE fires officer who fatally shot Colombian immigrant in Maine, DHS says"
+    url: https://www.bostonglobe.com/2026/12/22/metro/maine-ice-officer-fired/
+    publisher: The Boston Globe
+    date: '2026-12-23'
+    tier: 2
+  - title: "ICE fires Maine agent who fatally shot Biddeford man in July"
+    url: https://www.mainepublic.org/immigration/2026-12-23/ice-fires-maine-agent-who-fatally-shot-biddeford-man-in-july
+    publisher: Maine Public
+    date: '2026-12-23'
+    tier: 2
+  - title: "The ICE officer who killed a Colombian man in Biddeford has been fired, but not for the shooting"
+    url: https://www.wmtw.com/article/ice-officer-killed-colombian-man-biddeford-been-fired-not-shooting/74785319
+    publisher: WMTW
+    date: '2026-12-23'
+    tier: 2
+  - title: "Statement of Attorney General Aaron M. Frey Prompted by the Shadow Hearing on the Use of Deadly Force by ICE"
+    url: https://www1.maine.gov/ag/news-and-library/press-releases/statement-attorney-general-aaron-m-frey-prompted-shadow-hearing-use
+    publisher: Maine Office of the Attorney General
+    date: '2026-08-18'
+    tier: 1
 claims:
 - type: date
   value: July 13, 2026
@@ -45,6 +65,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c1
+  outcome: verified
+  checked: '2026-12-24'
 - type: attribution
   value: fearing for public safety
   span: DHS alleged the man, who was in the country illegally, had "attempted to flee the scene" when ICE tried to stop him at around 7 a.m. ET in Biddeford, Maine, and "fearing for public safety, an officer discharged his weapon."
@@ -52,6 +74,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c2
+  outcome: verified
+  checked: '2026-12-24'
 - type: figure
   value: 25-year-old
   span: A family representative and the Colombian Embassy in Washington, D.C., confirmed to CBS News on Tuesday that his name is Johan Sebastián Durán Guerrero, a 25-year-old Colombian national.
@@ -59,6 +83,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c3
+  outcome: verified
+  checked: '2026-12-24'
 - type: figure
   value: '26'
   span: A source with knowledge of the investigation had earlier told CBS News his first name is Joan, and an immigrant rights group had said he was 26.
@@ -66,6 +92,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c4
+  outcome: verified
+  checked: '2026-12-24'
 - type: figure
   value: 7:20 a.m.
   span: he was driving by the intersection of Pool and Hill streets about 7:20 a.m. when he saw an unmarked Ford Explorer with flashing lights and two officers wearing green ICE vests.
@@ -73,6 +101,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c5
+  outcome: verified
+  checked: '2026-12-24'
 - type: figure
   value: four shots
   span: told the media outlet that he heard four shots after the officers surrounded a white sedan with weapons drawn.
@@ -80,6 +110,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c6
+  outcome: verified
+  checked: '2026-12-24'
 - type: quote
   value: fearing for public safety, an officer discharged his weapon.
   span: DHS alleged the man, who was in the country illegally, had "attempted to flee the scene" when ICE tried to stop him at around 7 a.m. ET in Biddeford, Maine, and "fearing for public safety, an officer discharged his weapon."
@@ -87,6 +119,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c7
+  outcome: verified
+  checked: '2026-12-24'
 - type: quote
   value: weaponized the vehicle
   span: '"He was in a vehicle, pulled out in the vehicle, and the term the Secretary used was ''weaponized the vehicle.'' He was then shot by an ICE agent."'
@@ -94,6 +128,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c8
+  outcome: verified
+  checked: '2026-12-24'
 - type: attribution
   value: was not the target of the warrant
   span: shared with him that the victim of today's federal law enforcement shooting was not the target of the warrant
@@ -101,6 +137,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c9
+  outcome: verified
+  checked: '2026-12-24'
 - type: attribution
   value: did not use that wording
   span: In its statement later Monday, DHS did not use that wording, instead saying the officer shot at the man out of concern for "public safety."
@@ -108,6 +146,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c10
+  outcome: verified
+  checked: '2026-12-24'
 - type: attribution
   value: weren't wearing body cameras
   span: The agents involved in the shooting weren't wearing body cameras, King told reporters.
@@ -115,6 +155,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c11
+  outcome: verified
+  checked: '2026-12-24'
 - type: attribution
   value: given an order to leave the country
   span: '"He had been given an order to leave the country," said King, an independent.'
@@ -122,6 +164,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c12
+  outcome: verified
+  checked: '2026-12-24'
 - type: quote
   value: He expects the FBI to take over the investigation.
   span: He expects the FBI to take over the investigation.
@@ -129,6 +173,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c13
+  outcome: verified
+  checked: '2026-12-24'
 - type: quote
   value: taken over the investigation of the Biddeford shooting in cooperation with the FBI.
   span: Mullin informed her that the Department of Homeland Security's inspector general office in Boston had "taken over the investigation of the Biddeford shooting in cooperation with the FBI."
@@ -136,6 +182,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: c14
+  outcome: verified
+  checked: '2026-12-24'
 - type: attribution
   value: authorized to work
   span: The Maine Immigrants' Rights Coalition said the man killed in the shooting was authorized to work in the U.S. and had been issued a Social Security number.
@@ -143,27 +191,89 @@ claims:
   read: fetched
   source_kind: secondary
   id: c15
-- type: attribution
-  value: The New York Times reported Tuesday
-  span: The federal immigration officer who shot and killed a man in Biddeford in July has been fired, The New York Times reported Tuesday.
-  url: https://www.pressherald.com/2026/12/22/dhs-reportedly-fires-ice-agent-who-killed-biddeford-man/
+  outcome: verified
+  checked: '2026-12-24'
+- type: quote
+  value: improper use of an official database
+  span: He was instead fired over improper use of an official database, which is considered a violation of Immigration and Customs Enforcement policy, DHS told NBC News on Wednesday.
+  url: https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136
   read: fetched
   source_kind: secondary
   id: c16
-- type: quote
-  value: improperly accessing government databases for personal use
-  span: was fired by the Department of Homeland Security for improperly accessing government databases for personal use, the newspaper reported, citing five people with knowledge
-  url: https://www.pressherald.com/2026/12/22/dhs-reportedly-fires-ice-agent-who-killed-biddeford-man/
+  outcome: verified
+  checked: '2026-12-24'
+- type: attribution
+  value: did not say which kind of databases
+  span: The DHS spokesperson did not say which kind of databases
+  url: https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136
   read: fetched
   source_kind: secondary
   id: c17
+  outcome: verified
+  checked: '2026-12-24'
 - type: attribution
-  value: did not immediately respond
-  span: Spokespeople for DHS and ICE did not immediately respond to requests for confirmation of
-  url: https://www.pressherald.com/2026/12/22/dhs-reportedly-fires-ice-agent-who-killed-biddeford-man/
+  value: when exactly he was terminated
+  span: was accused of improperly using or when exactly he was terminated.
+  url: https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136
   read: fetched
   source_kind: secondary
   id: c18
+  outcome: verified
+  checked: '2026-12-24'
+- type: quote
+  value: the decision comes more than five months too late
+  span: '"From the family''s perspective, the decision comes more than five months too late,"'
+  url: https://www.wmtw.com/article/ice-officer-killed-colombian-man-biddeford-been-fired-not-shooting/74785319
+  read: fetched
+  source_kind: secondary
+  id: c19
+  outcome: verified
+  checked: '2026-12-24'
+- type: quote
+  value: Did this occur before or after the July 13 shooting in Biddeford?
+  span: Whose information was he wrongfully accessing? Did this occur before or after the July 13 shooting in Biddeford?
+  url: https://www.wmtw.com/article/ice-officer-killed-colombian-man-biddeford-been-fired-not-shooting/74785319
+  read: fetched
+  source_kind: secondary
+  id: c20
+  outcome: verified
+  checked: '2026-12-24'
+- type: quote
+  value: justice for Johan Sebastián and his family is still a long way off
+  span: Pingree said. "But justice for Johan Sebastián and his family is still a long way off.
+  url: https://www.mainepublic.org/immigration/2026-12-23/ice-fires-maine-agent-who-fatally-shot-biddeford-man-in-july
+  read: fetched
+  source_kind: secondary
+  id: c21
+  outcome: verified
+  checked: '2026-12-24'
+- type: attribution
+  value: no charges have been filed
+  span: Outgoing Maine Attorney General Aaron Frey is investigating the shooting, but no charges have been filed.
+  url: https://www.mainepublic.org/immigration/2026-12-23/ice-fires-maine-agent-who-fatally-shot-biddeford-man-in-july
+  read: fetched
+  source_kind: secondary
+  id: c22
+  outcome: verified
+  checked: '2026-12-24'
+- type: attribution
+  value: did not have an update
+  span: a spokesperson told the Globe they did not have an update on the status of the investigation.
+  url: https://www.bostonglobe.com/2026/12/22/metro/maine-ice-officer-fired/
+  read: fetched
+  source_kind: secondary
+  id: c23
+  outcome: verified
+  checked: '2026-12-24'
+- type: attribution
+  value: exclusive responsibility
+  span: Under Maine Law, the Attorney General’s Office has exclusive responsibility both for any criminal investigation of a homicide and for the use of deadly force by law enforcement acting in an official capacity.
+  url: https://www1.maine.gov/ag/news-and-library/press-releases/statement-attorney-general-aaron-m-frey-prompted-shadow-hearing-use
+  read: fetched
+  source_kind: primary
+  id: c24
+  outcome: verified
+  checked: '2026-12-24'
 event_date_claim: c1
 verification: source-verified
 ---
@@ -178,8 +288,12 @@ King said the agents weren't wearing body cameras. The Maine Immigrants' Rights 
 
 The Bangor Daily News reported of Maine House Speaker Ryan Fecteau: "He expects the FBI to take over the investigation." Sen. Susan Collins said Mullin told her the DHS inspector general's Boston office had "taken over the investigation of the Biddeford shooting in cooperation with the FBI."
 
-## Update (December 22, 2026, publication date): the officer is reported fired, for database use
+## Update (December 23, 2026, publication date): ICE has fired the officer, citing database use
 
-The Portland Press Herald reports that The New York Times reported Tuesday that the officer who shot him has been fired. The reason reported is "improperly accessing government databases for personal use," citing people with knowledge of the officer's employment status. The report does not say the officer was fired for the shooting. It is unconfirmed: the Press Herald says DHS and ICE did not immediately respond to requests for confirmation.
+DHS said the officer was fired over "improper use of an official database," which it called a violation of ICE policy, NBC News reported. NBC News reported that the officer was not fired for the shooting. A DHS spokesperson did not say which databases were involved. The spokesperson also did not say when exactly the officer was fired.
+
+Ben Gideon, a lawyer for Duran Guerrero's family, said that from the family's perspective "the decision comes more than five months too late." He asked whose information was accessed, and whether the misuse happened before or after the July 13 shooting. Rep. Chellie Pingree said "justice for Johan Sebastián and his family is still a long way off."
+
+The Maine attorney general's office has said that under Maine law it has exclusive responsibility for investigating this use of deadly force. Maine Public reported that Attorney General Aaron Frey was investigating and that no charges had been filed. After the firing, the office told The Boston Globe it had no update on the investigation.
 
 Related: [[2026-07-07--ice-kills-lorenzo-salgado-araujo-houston-narrative-collapse]], [[2026-02-11--marimar-martinez-bodycam-texts-released-contradict-cbp-account]], [[2026-07-11--eyes-on-ice-documents-vehicle-containment-tactic-civil-enforcement]]
