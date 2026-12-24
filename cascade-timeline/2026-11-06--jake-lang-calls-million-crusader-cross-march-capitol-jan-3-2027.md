@@ -32,6 +32,16 @@ sources:
     publisher: Glass Empires (Wendy A. Lawrence)
     date: '2026-11-09'
     tier: 3
+  - title: Million Crusader Cross March website, cancellation notice (read Dec. 24, 2026)
+    url: https://millioncrusadermarch.org/
+    publisher: Million Crusader Cross March
+    date: '2026-12-24'
+    tier: 1
+  - title: Jake Lang Cancels "Crusader Cross March" On DC
+    url: https://www.joemygod.com/2026/12/jake-lang-cancels-crusader-cross-march-on-dc/
+    publisher: Joe.My.God
+    date: '2026-12-24'
+    tier: 3
 event_date_claim: c1
 claims:
 - id: c1
@@ -114,10 +124,71 @@ claims:
   url: https://baptistnews.com/article/heres-whos-behind-the-next-capitol-insurrection/
   read: fetched
   source_kind: secondary
+- type: date
+  value: December 24, 2026
+  span: 'Jake Lang Cancels “Crusader Cross March” On DC
+
+    December 24, 2026'
+  url: https://www.joemygod.com/2026/12/jake-lang-cancels-crusader-cross-march-on-dc/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-24'
+- type: quote
+  value: officially cancelled due to what I'm being forced to call
+  span: I regret to inform you that the Million Crusader Cross March is officially cancelled due to what I'm being forced to call "undisclosed legal reasons".
+  url: https://millioncrusadermarch.org/
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-24'
+- type: quote
+  value: undisclosed legal reasons
+  span: I regret to inform you that the Million Crusader Cross March is officially cancelled due to what I'm being forced to call "undisclosed legal reasons".
+  url: https://millioncrusadermarch.org/
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-24'
+- type: quote
+  value: for your safety you should probably not go there either
+  span: I won't be in DC on January 3rd, and for your safety you should probably not go there either.
+  url: https://millioncrusadermarch.org/
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-24'
+- type: date
+  value: January 3
+  span: I won't be in DC on January 3rd, and for your safety you should probably not go there either.
+  url: https://millioncrusadermarch.org/
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-24'
 approved_names:
   - Jake Lang
   - Lorenzo Sewell
   - Christian Crusaders
+updates:
+- date: '2026-12-24'
+  date_kind: report date
+  heading: Lang cancels the march
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: jan-3-opening
 ---
 
 In a post on X (UTC timestamp on the entry date; the previous evening in U.S. time), Jake Lang wrote that "Christian Crusaders will descend upon the US Capitol in Washington DC to PROTEST the Certification of the RIGGED Midterms" (his post, read via X's syndication endpoint; quoted by Baptist News Global). Lang faced an 11-count indictment for the Capitol attack and was pardoned by Trump on Jan. 20, 2025, before trial.
@@ -129,3 +200,7 @@ The attached flyer, for a "Million Crusader Cross March," promises "Peaceful pro
 Reporting by Wendy A. Lawrence (Glass Empires) led us here; the post itself and its timestamp were read at source.
 
 Related: [[2026-08-18--dearborn-christian-crusader-march-jake-lang-lorenzo-sewell-rogers-faith-leadership-team]], [[2026-11-07--jake-lang-disrupts-seattle-center-diwali-deport-all-dot-heads]].
+
+## Update (2026-12-24, report date): Lang cancels the march
+
+On December 24, 2026, Joe.My.God reported a notice on the march's website that the event is "officially cancelled due to what I'm being forced to call" undisclosed legal reasons. The notice tells followers he will not be in Washington on January 3 and that "for your safety you should probably not go there either." The site carried the same notice when read that day.
