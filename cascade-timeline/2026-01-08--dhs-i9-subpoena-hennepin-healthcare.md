@@ -2,46 +2,157 @@
 type: timeline_event
 id: 2026-01-08--dhs-i9-subpoena-hennepin-healthcare
 date: '2026-01-08'
-title: "DHS Subpoenas I-9 Employment-Eligibility Records for 7,000+ Hennepin Healthcare Employees"
+title: DHS Subpoenas Hennepin Healthcare's I-9 Employment Records
 importance: 6
 status: confirmed
 tags:
-  - immigration-enforcement
-  - dhs
-  - operation-metro-surge
-  - i9-audit
-  - workplace-enforcement
-  - minnesota
-  - hennepin-healthcare
+- immigration-enforcement
+- dhs
+- operation-metro-surge
+- i9-audit
+- workplace-enforcement
+- minnesota
+- hennepin-healthcare
 actors:
-  - Department of Homeland Security
-  - Homeland Security Investigations
-  - Hennepin Healthcare
-  - J. Kevin Croston
-  - David Hough
+- Department of Homeland Security
+- Hennepin Healthcare
+- J. Kevin Croston
+- David Hough
+- Angela Conley
 sources:
-  - title: "Homeland Security audits Hennepin Healthcare's employment records for undocumented workers"
-    url: "https://minnesotareformer.com/2026/01/15/homeland-security-audits-hennepin-healthcares/"
-    outlet: Minnesota Reformer
-    date: "2026-01-15"
-    tier: 1
-  - title: "Homeland Security subpoenas Minnesota health system for employee records"
-    url: "https://www.beckershospitalreview.com/legal-regulatory-issues/homeland-security-subpoenas-minnesota-health-system-for-employee-records/"
-    outlet: Becker's Hospital Review
-    date: "2026-01-16"
-    tier: 2
-  - title: "Homeland Security subpoenas Hennepin Healthcare employee information"
-    url: "https://bringmethenews.com/minnesota-news/homeland-security-subpoenas-hennepin-healthcare-employee-information"
-    outlet: Bring Me The News
-    date: "2026-01-15"
-    tier: 2
+- title: Hennepin Healthcare workers 'deeply concerned' as Homeland Security audits employee records
+  url: https://www.mprnews.org/story/2026/01/17/hennepin-healthcare-workers-concerned-over-dhs-audit
+  outlet: MPR News (Sahan Journal)
+  date: '2026-01-17'
+  tier: 1
+- title: Homeland Security audits Hennepin Healthcare's employment records for undocumented workers
+  url: http://web.archive.org/web/2026/https://minnesotareformer.com/2026/01/15/homeland-security-audits-hennepin-healthcares/
+  outlet: Minnesota Reformer (archived copy)
+  date: '2026-01-15'
+  tier: 1
 capture_lanes:
-  - Constitutional Crisis
-  - Democratic Erosion
+- Constitutional Crisis
+- Democratic Erosion
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: Jan. 8
+  span: DHS issued a subpoena to begin inspecting the organization’s I-9 forms on Jan. 8.
+  url: https://www.mprnews.org/story/2026/01/17/hennepin-healthcare-workers-concerned-over-dhs-audit
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: quote
+  value: has supplied the information required by the subpoena
+  span: Hennepin Healthcare “has supplied the information required by the subpoena,” the statement says.
+  url: https://www.mprnews.org/story/2026/01/17/hennepin-healthcare-workers-concerned-over-dhs-audit
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: figure
+  value: 7,000
+  qualifier: about
+  span: Hennepin Healthcare employs about 7,000 people across its hospital, Hennepin County Medical Center, and several neighborhood clinics.
+  url: https://www.mprnews.org/story/2026/01/17/hennepin-healthcare-workers-concerned-over-dhs-audit
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: attribution
+  value: home addresses, Social Security numbers
+  span: The documents include workers’ full names, home addresses, Social Security numbers and employment eligibility documentation.
+  url: http://web.archive.org/web/2026/https://minnesotareformer.com/2026/01/15/homeland-security-audits-hennepin-healthcares/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: quote
+  value: We are complying with this legal requirement, as failure to do so could result in civil or criminal penalties
+  span: “We are complying with this legal requirement, as failure to do so could result in civil or criminal penalties,” the memo says, which is signed by co-interim administrators J. Kevin Croston and David Hough.
+  url: http://web.archive.org/web/2026/https://minnesotareformer.com/2026/01/15/homeland-security-audits-hennepin-healthcares/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: attribution
+  value: did not respond
+  span: DHS did not respond to a request for comment before publication.
+  url: https://www.mprnews.org/story/2026/01/17/hennepin-healthcare-workers-concerned-over-dhs-audit
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: attribution
+  value: not supply the information
+  span: Franck said the union asked Hennepin Healthcare to not supply the information.
+  url: https://www.mprnews.org/story/2026/01/17/hennepin-healthcare-workers-concerned-over-dhs-audit
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: attribution
+  value: less than a week
+  span: The subpoena was issued less than a week after a Hennepin County commissioner and state legislators showed up at HCMC to tell ICE agents to leave the bedside of a patient
+  url: http://web.archive.org/web/2026/https://minnesotareformer.com/2026/01/15/homeland-security-audits-hennepin-healthcares/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: quote
+  value: retaliatory move
+  span: Hennepin County Commissioner Angela Conley called the employment audit a “retaliatory move,”
+  url: http://web.archive.org/web/2026/https://minnesotareformer.com/2026/01/15/homeland-security-audits-hennepin-healthcares/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: date
+  value: Jan. 6
+  span: Unidos MN held a news conference with HCMC staff and elected officials on Jan. 6
+  url: http://web.archive.org/web/2026/https://minnesotareformer.com/2026/01/15/homeland-security-audits-hennepin-healthcares/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: attribution
+  value: I-9
+  span: DHS issued a subpoena to begin inspecting the organization’s I-9 forms on Jan. 8.
+  url: https://www.mprnews.org/story/2026/01/17/hennepin-healthcare-workers-concerned-over-dhs-audit
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+corrections:
+- date: '2026-12-23'
+  was: The bedside detainee the officials confronted agents about was Alberto Castaneda Mondragon.
+  now: Removed. He is not that patient.
+  why: 'Reformer 2026-01-15: news conference January 6; Castaneda Mondragon was arrested January 8 (D. Minn. 26-cv-380 Doc. 9).'
+  found_by: research worker, book-source-entries-2, 2026-12-23
+- date: '2026-12-23'
+  was: 'Title: "for 7,000+ ... Employees"; "state''s largest Level One ... trauma center"; Homeland Security Investigations surge; "reads as retaliatory pressure" in the entry''s own voice.'
+  now: Staff count is "about 7,000" employed, not a count of forms sought; retaliation attributed to Conley; other lines removed as unbound.
+  why: MPR News 2026-01-17.
+  found_by: research worker, book-source-entries-2, 2026-12-23
+verification: source-verified
 ---
 
-On January 8, 2026, the Department of Homeland Security issued a subpoena for the I-9 employment-eligibility verification forms of more than 7,000 employees of Hennepin Healthcare, the operator of Hennepin County Medical Center and the state's largest Level One adult and pediatric trauma center. The I-9 records sought include workers' full names, home addresses, Social Security numbers, and employment-eligibility documentation. Co-interim administrators J. Kevin Croston and David Hough sent a memo to staff stating that the institution would comply, writing: "We are complying with this legal requirement, as failure to do so could result in civil or criminal penalties."
+The Department of Homeland Security issued a subpoena on January 8, 2026 to inspect the I-9 employment-eligibility forms of Hennepin Healthcare, which runs Hennepin County Medical Center (HCMC). The system employs about 7,000 people. The forms include workers' names, home addresses, Social Security numbers and eligibility documents, the Minnesota Reformer reported.
 
-The subpoena was issued less than a week after a Hennepin County commissioner and state legislators arrived at HCMC to confront ICE agents guarding the bedside of a hospitalized detainee (Alberto Castaneda Mondragon) without a judicial warrant. Reporting placed the action within a wider pattern in which Homeland Security Investigations was issuing a surge of employment-record subpoenas to small and mid-sized businesses, according to immigration attorneys.
+Co-interim administrators J. Kevin Croston and David Hough told staff in a memo: "We are complying with this legal requirement, as failure to do so could result in civil or criminal penalties." Hennepin Healthcare later said it "has supplied the information required by the subpoena." The union representing workers had asked it not to.
 
-Structurally, the subpoena marks an escalation from arrest-level enforcement to data-level enforcement: rather than targeting individuals at the point of contact, DHS reached into a public hospital's personnel files to assemble identity and status information on its entire workforce. The timing — immediately following the bedside-guarding confrontation — reads as retaliatory pressure on an institution that had become a site of resistance, and it illustrates how employment-verification machinery becomes a surveillance instrument when paired with aggressive field operations.
+DHS did not respond to a request for comment.
+
+The subpoena came less than a week after a county commissioner and state legislators told ICE agents to leave a patient's bedside at HCMC, according to the group Unidos MN. Unidos MN held a news conference about that episode on January 6. Commissioner Angela Conley called the audit a "retaliatory move."
