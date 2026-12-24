@@ -58,8 +58,8 @@ sources:
   date: '2026-12-24'
   tier: 1
 - title: Withdrawal of the May 16, 1988, Memorandum, 50 Op. O.L.C. (slip opinion)
-  url: https://californiaglobe.com/wp-content/uploads/2026/12/2026-12-11-mcginnis-withdrawal.pdf
-  publisher: Office of Legal Counsel (copy hosted by California Globe)
+  url: https://www.justice.gov/olc/media/1477016/dl
+  publisher: U.S. Department of Justice, Office of Legal Counsel
   date: '2026-12-11'
   tier: 1
 - title: NAACP, LDF, and American Oversight Sue for Records
@@ -68,6 +68,7 @@ sources:
   date: '2026-12-14'
   tier: 2
 related_events:
+- 2026-12-11--olc-withdraws-1988-memo-counting-illegal-aliens-apportionment
 - 2019-06-27--scotus-census-citizenship-question-pretext-hofeller
 - 2025-09-19--census-bureau-politicized-cook-appointment
 - 2025-12-05--trump-signals-census-racial-category-rollback
@@ -183,7 +184,7 @@ claims:
   value: December 11, 2026
   qualifier: ''
   span: December 11, 2026 MEMORANDUM OPINION FOR THE DEPUTY GENERAL COUNSEL
-  url: https://californiaglobe.com/wp-content/uploads/2026/12/2026-12-11-mcginnis-withdrawal.pdf
+  url: https://www.justice.gov/olc/media/1477016/dl
   read: fetched
   source_kind: primary
   outcome: verified
@@ -193,7 +194,7 @@ claims:
   value: withdraw the Memorandum
   qualifier: ''
   span: 'We hereby withdraw the Memorandum for John R. Bolton, Assistant Attorney General, Civil Division, from John O. McGinnis, Deputy Assistant Attorney General, Office of Legal Counsel, Re: The Application of the Apportionment Clause of the Fourteenth Amendment to Illegal Aliens (May 16, 1988), which advised that the Apportionment Clause of the Fourteenth Amendment requires counting illegal aliens for purposes of apportionment.'
-  url: https://californiaglobe.com/wp-content/uploads/2026/12/2026-12-11-mcginnis-withdrawal.pdf
+  url: https://www.justice.gov/olc/media/1477016/dl
   read: fetched
   source_kind: primary
   outcome: verified
