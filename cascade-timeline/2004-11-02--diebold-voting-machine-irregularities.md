@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2004-11-02--diebold-voting-machine-irregularities
 date: 2004-11-02
-title: Diebold Voting Machine Irregularities in Ohio 2004 Presidential Election
+title: 'Ohio 2004 Presidential Election: Reported Irregularities and Concerns About Diebold'
 importance: 9
 tags:
 - election-integrity
@@ -37,5 +37,26 @@ capture_lanes:
 - Regulatory Capture
 - Electoral Manipulation
 - Legislative Capture
+corrections:
+- date: '2026-12-23'
+  was: "title: Diebold Voting Machine Irregularities in Ohio 2004 Presidential Election"
+  now: "title: 'Ohio 2004 Presidential Election: Reported Irregularities and Concerns About Diebold'"
+  why: "https://u.osu.edu/electionlawarchives/?p=1024 ; https://www.webharvest.gov/congress109th/20061114164119/http://www.house.gov/judiciary_democrats/ohiostatusrept1505.pdf - the reported irregularities were not mainly about Diebold machines"
+  found_by: "random-sample audit of unsourced confirmed entries, 2026-12-23"
+- date: '2026-12-23'
+  was: "In the 2004 Presidential Election, significant irregularities were discovered in Ohio's voting infrastructure, primarily involving Diebold voting machines. Key issues included potential vote switching, software vulnerabilities, and conflicts of interest."
+  now: "In the 2004 presidential election, irregularities were reported across Ohio. They did not mainly involve Diebold machines: about 72 percent of Ohio voters used punch cards. Concerns about Diebold included software vulnerabilities and conflicts of interest."
+  why: "https://u.osu.edu/electionlawarchives/?p=1024 (\"approximately 72% of Ohioans\" used punch cards; only about 12% used optical scan) ; https://www.webharvest.gov/congress109th/20061114164119/http://www.house.gov/judiciary_democrats/ohiostatusrept1505.pdf (findings center on machine allocation, provisional ballots, registration and recount conduct)"
+  found_by: "random-sample audit of unsourced confirmed entries, 2026-12-23"
+- date: '2026-12-23'
+  was: "Diebold CEO Walden O'Dell had previously committed to 'delivering Ohio' to President Bush."
+  now: "In a 2003 Republican fundraising letter, Diebold CEO Walden O'Dell wrote that he was committed \"to helping Ohio deliver its electoral votes to the President.\""
+  why: "https://columbusfreepress.com/article/diebold-indicted-its-spectre-still-haunts-ohio-elections - 'delivering Ohio' is not what he wrote"
+  found_by: "random-sample audit of unsourced confirmed entries, 2026-12-23"
+- date: '2026-12-23'
+  was: "Congressional investigations by John Conyers revealed 'numerous serious election irregularities' that potentially influenced the election outcome."
+  now: "A January 2005 report by the Democratic staff of the House Judiciary Committee, requested by John Conyers, found \"numerous, serious election irregularities\" and said they \"raise grave doubts\" about whether Ohio's electors were chosen in conformity with law."
+  why: "https://www.webharvest.gov/congress109th/20061114164119/http://www.house.gov/judiciary_democrats/ohiostatusrept1505.pdf - it was a minority staff report, and it spoke of the lawfulness of the electors"
+  found_by: "random-sample audit of unsourced confirmed entries, 2026-12-23"
 ---
-In the 2004 Presidential Election, significant irregularities were discovered in Ohio's voting infrastructure, primarily involving Diebold voting machines. Key issues included potential vote switching, software vulnerabilities, and conflicts of interest. Diebold CEO Walden O'Dell had previously committed to 'delivering Ohio' to President Bush. Multiple academic studies, including research from Johns Hopkins and UC Berkeley, documented serious security flaws in Diebold's electronic voting systems. Congressional investigations by John Conyers revealed 'numerous serious election irregularities' that potentially influenced the election outcome.
+In the 2004 presidential election, irregularities were reported across Ohio. They did not mainly involve Diebold machines: about 72 percent of Ohio voters used punch cards. Concerns about Diebold included software vulnerabilities and conflicts of interest. In a 2003 Republican fundraising letter, Diebold CEO Walden O'Dell wrote that he was committed "to helping Ohio deliver its electoral votes to the President." Multiple academic studies, including research from Johns Hopkins and UC Berkeley, documented serious security flaws in Diebold's electronic voting systems. A January 2005 report by the Democratic staff of the House Judiciary Committee, requested by John Conyers, found "numerous, serious election irregularities" and said they "raise grave doubts" about whether Ohio's electors were chosen in conformity with law.
