@@ -59,6 +59,12 @@ sources:
 capture_lanes:
   - Judicial Capture
 coverage: []
+corrections:
+- date: '2026-12-24'
+  was: The Nov. 30, 2023 subpoena authorization vote was 11-10 along party lines.
+  now: The vote was 11-0; Republicans had walked out.
+  why: 'Committee results: https://www.judiciary.senate.gov/download/2023-11-30-ebm-results'
+  found_by: editorial verification, 2026-12-24
 ---
 
 ## Opening paragraph
@@ -84,7 +90,7 @@ The Code's existence is the rhetorical instrument that converted external critic
 
 ## Immediate Consequences
 
-- **November 30, 2023**: Senate Judiciary Committee votes 11-10 (along party lines) to authorize subpoenas for Harlan Crow and Leonard Leo, signaling that the Code did not moot Senate oversight
+- **November 30, 2023**: Senate Judiciary Committee votes 11-0, after Republicans walked out, to authorize subpoenas for Harlan Crow and Leonard Leo, signaling that the Code did not moot Senate oversight
 - **May 29, 2024**: Alito cites the Code as the operative standard in refusing to recuse from Trump-immunity and January 6 cases
 - **December 21, 2024**: Senate Judiciary Committee Democrats release final investigative report concluding the Code "abdicated" the Court's ethical responsibilities and recommending Congress establish an enforceable code (see [[2024-12-21--senate-judiciary-scotus-ethics-final-report]])
 - **April 2026**: no binding ethics legislation has passed Congress; the 2023 non-binding Code remains the operative document
@@ -97,9 +103,9 @@ The Code's existence is the rhetorical instrument that converted external critic
 - [[roberts-john]]
 
 ### Timeline
-- [[2023-04-06--propublica-exposes-thomas-crow-gifts]] — the April 2023 ProPublica story that launched the ethics-reform cycle this Code responds to
+- [[2023-04-06--clarence-thomas-gifts-harlan-crow-vs-disclosure-rules]] — the April 2023 ProPublica story that launched the ethics-reform cycle this Code responds to
 - [[2023-06-20--propublica-reveals-samuel-alitos-undisclosed-luxury-trip-wit]] — June 2023 Singer/Alito reporting
-- [[2023-11-09--senate-subpoenas-crow-thomas-gifts]] — companion Senate subpoena authorization
+- [[2023-11-30--senate-subpoenas-crow-thomas-gifts]] — companion Senate subpoena authorization
 - [[2024-05-29--alito-refuses-recusal-jan6-trump-cases]] — Alito citing this Code as the recusal standard
 - [[2024-12-21--senate-judiciary-scotus-ethics-final-report]] — Senate report concluding the Code failed
 

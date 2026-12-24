@@ -172,9 +172,9 @@ The release on December 21, 2024 came 13 days before Republicans took the Senate
 - [[roberts-john]]
 
 ### Timeline
-- [[2023-04-06--propublica-exposes-thomas-crow-gifts]]
+- [[2023-04-06--clarence-thomas-gifts-harlan-crow-vs-disclosure-rules]]
 - [[2023-06-20--propublica-reveals-samuel-alitos-undisclosed-luxury-trip-wit]]
-- [[2023-11-09--senate-subpoenas-crow-thomas-gifts]]
+- [[2023-11-30--senate-subpoenas-crow-thomas-gifts]]
 - [[2023-11-13--scotus-adopts-nonbinding-code-of-conduct]]
 - [[2024-05-16--nyt-reports-alito-upside-down-flag-january-2021]]
 - [[2024-05-22--nyt-reports-alito-appeal-to-heaven-flag-long-beach]]
