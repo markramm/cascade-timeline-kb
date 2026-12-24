@@ -2,73 +2,50 @@
 type: timeline_event
 id: 2025-12-04--operation-metro-surge-announced-minneapolis
 date: '2025-12-04'
-title: "DHS Issues First Release on Operation Metro Surge, Launched December 1, in Minneapolis-St. Paul"
+title: DHS Release Says Operation Metro Surge Launched in Minneapolis on December 1; Official Count Later Passes 3,000 Officers
 importance: 8
 status: confirmed
 actors:
 - Department of Homeland Security
 - Immigration and Customs Enforcement (ICE)
 - Customs and Border Protection (CBP)
-- Kristi Noem
 - Tom Homan
-- Donald Trump
-- Gregory Bovino
-- Keith Ellison
 tags:
 - immigration-enforcement
 - operation-metro-surge
 - minneapolis
 - minnesota
-- somali-targeting
 - ice-raids
 - mass-deployment
-- ethnic-targeting
-- fatal-shooting
 capture_lanes:
 - Civil Rights Suppression
 - Executive Power Expansion
 sources:
-- title: "DHS launches 'largest immigration operation ever' in Minneapolis"
-  url: https://www.minnpost.com/metro/2026/01/dhs-deploys-2000-federal-agents-to-minneapolis-area-to-carry-out-largest-immigration-operation-ever/
-  outlet: MinnPost
-  date: '2026-01-06'
-  tier: 2
-- title: "A timeline of Operation Metro Surge"
-  url: https://minnesotareformer.com/2026/02/20/a-chronology-of-operation-metro-surge/
-  outlet: Minnesota Reformer
-  date: '2026-02-20'
-  tier: 2
-- title: "ICE Arrests Worst of the Worst Criminal Illegal Aliens During Operation Metro Surge"
+- title: ICE Arrests Worst of the Worst Criminal Illegal Aliens During Operation Metro Surge
   url: https://www.dhs.gov/news/2025/12/04/ice-arrests-worst-worst-criminal-illegal-aliens-during-operation-metro-surge
   outlet: DHS
   date: '2025-12-04'
   tier: 1
-- title: "2,000 federal agents sent to Minneapolis area to carry out 'largest immigration operation ever,' ICE says"
+- title: 2,000 federal agents sent to Minneapolis area to carry out largest immigration operation ever, ICE says
   url: https://www.pbs.org/newshour/politics/2000-federal-agents-sent-to-minneapolis-area-to-carry-out-largest-immigration-operation-ever-ice-says
-  outlet: PBS NewsHour
+  outlet: PBS NewsHour (AP)
   date: '2026-01-06'
-  tier: 1
-- title: "How many federal agents are in Minnesota?"
+  tier: 2
+- title: More than 3,000 federal agents in Minnesota, DOJ attorney says
   url: https://www.fox9.com/news/ice-minnesota-how-many-feds-minnesota
   outlet: Fox 9
   date: '2026-01-26'
   tier: 2
-- title: "Minnesota ICE surge ending, feds say (live updates)"
-  url: https://www.cbsnews.com/minnesota/live-updates/minnesota-ice-surge-ending-feds-say/
-  outlet: CBS News Minnesota
+- title: Homan announces drawdown by 700 agents in Minnesota
+  url: https://www.mprnews.org/story/2026/02/04/tom-homan-border-czar-immigration-surge-minnesota-press-conference
+  outlet: MPR News
+  date: '2026-02-04'
+  tier: 2
+- title: Minnesota ICE crackdown will end
+  url: https://www.npr.org/2026/02/12/nx-s1-5712280/minnesota-ice-surge-ends
+  outlet: NPR
   date: '2026-02-12'
   tier: 2
-- title: "Operation Metro Surge - Wikipedia"
-  url: https://en.wikipedia.org/wiki/Operation_Metro_Surge
-  outlet: Wikipedia
-  date: '2026-02-20'
-  tier: 3
-- title: "2025-26 Minnesota ICE Deployment"
-  url: https://www.britannica.com/event/2025-26-Minnesota-ICE-Deployment
-  outlet: Britannica
-  date: '2026-02-01'
-  tier: 2
-notes: "Narrowed 2026-11-10 to sourced claims (see correction note at end). The December Somali targeting is covered in 2025-12-04--ice-escalates-operations-targeting-somali-minnesota; arrest totals, the Jan 7 and Jan 24 killings, the Ellison suit and the Feb 12 end have their own entries (related_events)."
 related_events:
 - 2025-12-04--ice-escalates-operations-targeting-somali-minnesota
 - 2026-01-06--dhs-announces-operation-metro-surge-2000-agents-minneapolis
@@ -76,14 +53,168 @@ related_events:
 - 2026-01-12--mn-ag-ellison-sues-dhs-over-operation-metro-surge
 - 2026-01-19--ice-announces-3000-arrests-operation-metro-surge
 - 2026-02-12--homan-announces-operation-metro-surge-ends
+corrections:
+- date: '2026-12-23'
+  was: An earlier version said ICE initially deployed about 100 agents, that DHS deployed 2,000 on January 6, and that 1,000 more were announced on January 12 (note added 2026-11-10).
+  now: Removed. The 2,000 was an anonymous-source figure for a planned deployment.
+  why: None of the three was supported by a source read.
+  found_by: book source-entry verification, 2026-12-23
+- date: '2026-12-23'
+  was: The entry called the December 4 release DHS's first on the operation.
+  now: '"First" is removed.'
+  why: No source for it has been shown.
+  found_by: book source-entry verification, 2026-12-23
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: December 4, 2025
+  qualifier: ''
+  span: 'Release Date: December 4, 2025 In just days, ICE has arrested vicious criminals'
+  url: https://www.dhs.gov/news/2025/12/04/ice-arrests-worst-worst-criminal-illegal-aliens-during-operation-metro-surge
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: date
+  value: December 1, 2025
+  qualifier: launch
+  span: since launching Operation Metro Surge on December 1, 2025
+  url: https://www.dhs.gov/news/2025/12/04/ice-arrests-worst-worst-criminal-illegal-aliens-during-operation-metro-surge
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: figure
+  value: 2,000
+  qualifier: ''
+  span: A person briefed on the operation told The Associated Press the Department of Homeland Security plans to dispatch as many as 2,000 officers to the Minneapolis-St. Paul area.
+  url: https://www.pbs.org/newshour/politics/2000-federal-agents-sent-to-minneapolis-area-to-carry-out-largest-immigration-operation-ever-ice-says
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: figure
+  value: 3,000
+  qualifier: more than
+  span: Brantley Mayers, a U.S. Department of Justice attorney, told U.S. District Judge Katherine Menendez on Monday that more than 3,000 federal immigration officers are in the state for Operation Metro Surge.
+  url: https://www.fox9.com/news/ice-minnesota-how-many-feds-minnesota
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: figure
+  value: 2,000
+  qualifier: ''
+  span: Mayers said at least 2,000 Immigration and Customs Enforcement officers and at least 1,000 Customs and Border Patrol officers were part of the operation
+  url: https://www.fox9.com/news/ice-minnesota-how-many-feds-minnesota
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: figure
+  value: '700'
+  qualifier: ''
+  span: “Effective immediately, we will draw down 700 people — effective today,” Homan said at a morning press conference.
+  url: https://www.mprnews.org/story/2026/02/04/tom-homan-border-czar-immigration-surge-minnesota-press-conference
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: quote
+  value: that this surge operation conclude
+  qualifier: Homan
+  span: '"I have proposed, and President Trump has concurred, that this surge operation conclude," Homan said at a news conference in Minneapolis.'
+  url: https://www.npr.org/2026/02/12/nx-s1-5712280/minnesota-ice-surge-ends
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: date
+  value: Jan 6, 2026
+  qualifier: ''
+  span: Jan 6, 2026 6:42 PM EST
+  url: https://www.pbs.org/newshour/politics/2000-federal-agents-sent-to-minneapolis-area-to-carry-out-largest-immigration-operation-ever-ice-says
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: date
+  value: January 26, 2026
+  qualifier: ''
+  span: Published January 26, 2026 12:03 PM CST
+  url: https://www.fox9.com/news/ice-minnesota-how-many-feds-minnesota
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: figure
+  value: 1,000
+  qualifier: ''
+  span: at least 2,000 Immigration and Customs Enforcement officers and at least 1,000 Customs and Border Patrol officers
+  url: https://www.fox9.com/news/ice-minnesota-how-many-feds-minnesota
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: date
+  value: February 4, 2026
+  qualifier: ''
+  span: February 4, 2026 8:00 AM
+  url: https://www.mprnews.org/story/2026/02/04/tom-homan-border-czar-immigration-surge-minnesota-press-conference
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c12
+  type: attribution
+  value: drawdown by 700 agents
+  qualifier: ''
+  span: White House official Tom Homan announces drawdown by 700 agents in Minnesota
+  url: https://www.mprnews.org/story/2026/02/04/tom-homan-border-czar-immigration-surge-minnesota-press-conference
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c13
+  type: date
+  value: February 12, 2026
+  qualifier: ''
+  span: February 12, 202612:41 PM ET
+  url: https://www.npr.org/2026/02/12/nx-s1-5712280/minnesota-ice-surge-ends
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c14
+  type: attribution
+  value: worst of the worst
+  qualifier: ''
+  span: Below are some of the worst of the worst criminal illegal aliens arrested by ICE since launching Operation Metro Surge
+  url: https://www.dhs.gov/news/2025/12/04/ice-arrests-worst-worst-criminal-illegal-aliens-during-operation-metro-surge
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
-DHS's December 4, 2025 press release says ICE had made arrests "since launching Operation Metro Surge on December 1, 2025," and names 12 people it said were arrested. Dec 4 is DHS's first press release on the operation, not the launch date. The release gives no count of agents.
+DHS launched Operation Metro Surge in Minneapolis on December 1, 2025, according to its December 4 press release. The release listed people ICE said it had arrested. It gave no count of agents.
 
-On January 6, 2026, ICE called it "the largest immigration operation ever." The AP, citing "a person briefed on the operation," reported that as many as 2,000 federal agents and officers would be sent; the AP said neither ICE's acting director nor a DHS spokeswoman would say how many officers were involved. Gov. Walz was quoted as saying "apparently 2,000 people." The 2,000 is an anonymous-source estimate of a planned deployment, not a figure DHS stated.
+On January 6, 2026, the Associated Press reported that DHS planned to send as many as 2,000 officers to the Minneapolis-St. Paul area. Its source was a person briefed on the operation who spoke anonymously.
 
-On January 26, 2026, a Justice Department attorney told a federal judge in court that more than 3,000 federal immigration officers were in Minnesota, at least 2,000 from ICE and at least 1,000 from Customs and Border Protection (Fox 9). That is the first official count on the record and the peak figure. On February 4, Homan announced that 700 would be withdrawn. Homan announced the end of the operation on February 12, 2026.
+On January 26, a Justice Department attorney told a federal judge that more than 3,000 federal immigration officers were in Minnesota. The attorney said at least 2,000 were from ICE and at least 1,000 from Customs and Border Protection.
 
-See the related entries for the Jan 7 killing of Renee Good, the Jan 12 Ellison suit, the Jan 19 arrests announcement and the arrest totals.
+On February 4, Homan announced a drawdown of 700 agents in Minnesota. On February 12, he announced that the operation would conclude.
 
-**Correction, 2026-11-10:** An earlier version said the operation "initially deployed approximately 100 ICE agents," that DHS "deployed 2,000 federal agents" on January 6, and that "an additional 1,000 agents were announced on January 12." None of these is supported by a source we have read. The 100 figure appears only in complaint language seen via a search snippet. The 2,000 was AP's anonymous-source figure, not a DHS announcement. No source for a Jan 12 announcement of 1,000 more was found. The earlier version also gave arrest totals, a quote attributed to Trump, and conclusions about DOJ and impunity that this entry does not source; they are removed here and belong in the entries linked above. Source: the T5 chronology (cascade-research tgie-december-2025-surge-chronology).
+The killings during the operation are covered in [[2026-01-07--ice-agent-kills-legal-observer-minneapolis-operation-metro-surge]] and [[2026-01-24--border-patrol-kills-alex-pretti-legal-observer-minneapolis]].
