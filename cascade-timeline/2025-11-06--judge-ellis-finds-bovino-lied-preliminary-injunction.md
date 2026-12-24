@@ -56,60 +56,65 @@ sources:
   date: '2025-11-06'
   tier: 2
   outlet: Chicago Sun-Times
-- title: "Chicago Headline Club v. Noem, Preliminary Injunction Order (ECF 250)"
+- title: Chicago Headline Club v. Noem, Preliminary Injunction Order (ECF 250)
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.250.0.pdf
   outlet: U.S. District Court, N.D. Ill. (RECAP)
   date: '2025-11-06'
   tier: 1
-- title: "Chicago Headline Club v. Noem, Opinion and Order (ECF 252)"
+- title: Chicago Headline Club v. Noem, Opinion and Order (ECF 252)
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.252.0.pdf
   outlet: U.S. District Court, N.D. Ill. (RECAP)
   date: '2025-11-06'
   tier: 1
-- title: "Chicago Headline Club v. Noem, Opinion and Order (ECF 281, 233 pages)"
+- title: Chicago Headline Club v. Noem, Opinion and Order (ECF 281, 233 pages)
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
   outlet: U.S. District Court, N.D. Ill. (RECAP)
   date: '2025-11-20'
   tier: 1
-- title: "Chicago Headline Club v. Noem, Seventh Circuit final judgment (ECF 364)"
+- title: Chicago Headline Club v. Noem, Seventh Circuit final judgment (ECF 364)
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.364.0.pdf
   outlet: U.S. Court of Appeals, 7th Cir. (RECAP)
-  date: '2026-04-27'
+  date: '2026-03-05'
   tier: 1
 approved_names:
 - Scott Blackburn
 status: confirmed
 corrections:
+- date: '2026-12-24'
+  was: The body and an earlier correction said the Seventh Circuit's judgment was filed or entered April 27, 2026. The body did not say the credibility finding was never reviewed on appeal.
+  now: The judgment is dated March 5, 2026 and was filed on the district docket April 27. The body says the appeals court had no chance to review the credibility finding.
+  why: Read ECF 364 and ECF 365. The WTTW page refused a fetch today, so the tackle paragraph now rests on CBS Chicago and the written opinion.
+  applied_to_substack: false
 - date: '2026-11-17'
-  was: "Video footage showed that Bovino \"obviously attacks and tackles\" protester Mr. Blackburn to the ground during the October 23 confrontation. ... Judge Ellis rejected this claim as another lie"
-  now: "The tackle is a different incident from Little Village on October 23: WTTW's report of the oral ruling places it outside the Broadview ICE facility; the written opinion (ECF 281) says in another video he 'obviously tackles Scott Blackburn' and narrates Blackburn's account of being taken down by Bovino on October 3 on Harvard Street at Broadview; CBS Chicago put it at Brighton Park on October 4, which the opinion does not support. Also: the quotation 'obviously attacks and tackles' is the oral ruling; the written 'obviously tackles' is the opinion's; ECF 281 says Bovino denied using force against Blackburn and stated force was used against him; the 'he never used force' wording is Ellis's, in the oral ruling as WTTW reports it."
-  why: "Read ECF 281 pp. 11, 96-97 (RECAP) and WTTW and CBS Chicago in full. Settled wording (Mark, 2026-11-17): the judge wrote that she 'specifically finds his testimony not credible' and that he 'admitted in his deposition that he lied multiple times'; 'lied under oath' is supported; 'perjury' and 'perjury finding' are not. ECF 250, 252 and 281 do not contain the word perjury."
-  found_by: "canon-validate run 2026-11-17; corrected by cascade-research task recheck-canon-ten-sentences-in-nine-of-the-most-cited-unverified-entries-that"
+  was: Video footage showed that Bovino "obviously attacks and tackles" protester Mr. Blackburn to the ground during the October 23 confrontation. ... Judge Ellis rejected this claim as another lie
+  now: 'The tackle is a different incident from Little Village on October 23: WTTW''s report of the oral ruling places it outside the Broadview ICE facility; the written opinion (ECF 281) says in another video he ''obviously tackles Scott Blackburn'' and narrates Blackburn''s account of being taken down by Bovino on October 3 on Harvard Street at Broadview; CBS Chicago put it at Brighton Park on October 4, which the opinion does not support. Also: the quotation ''obviously attacks and tackles'' is the oral ruling; the written ''obviously tackles'' is the opinion''s; ECF 281 says Bovino denied using force against Blackburn and stated force was used against him; the ''he never used force'' wording is Ellis''s, in the oral ruling as WTTW reports it.'
+  why: 'Read ECF 281 pp. 11, 96-97 (RECAP) and WTTW and CBS Chicago in full. Settled wording (Mark, 2026-11-17): the judge wrote that she ''specifically finds his testimony not credible'' and that he ''admitted in his deposition that he lied multiple times''; ''lied under oath'' is supported; ''perjury'' and ''perjury finding'' are not. ECF 250, 252 and 281 do not contain the word perjury.'
+  found_by: canon-validate run 2026-11-17; corrected by cascade-research task recheck-canon-ten-sentences-in-nine-of-the-most-cited-unverified-entries-that
   applied_to_substack: false
 - date: '2026-10-27'
-  was: "The 16-page written order of November 6 (ECF 252) found the defendants' accounts 'simply not credible'; the Seventh Circuit 'vacated the preliminary injunction on March 5, 2026'"
-  now: "ECF 250 (Nov 6, 8 pages) is the injunction order; ECF 252 (Nov 6, 16 pages) is the class-certification opinion with one credibility sentence; the Bovino findings are in ECF 281, the 233-page opinion dated Nov 20, 2025. The Seventh Circuit opinion is dated March 5, 2026; the judgment vacating the injunction was entered April 27, 2026 (ECF 364); the panel said the credibility finding was never reviewed."
-  why: "Page counts and dates were attached to the wrong documents. Verified against the docket entries and the opinions on the CourtListener storage host (Chicago Headline Club v. Noem, No. 1:25-cv-12173 N.D. Ill.). The earlier '39-page' figure has no matching docket document; its origin is unresolved."
+  was: The 16-page written order of November 6 (ECF 252) found the defendants' accounts 'simply not credible'; the Seventh Circuit 'vacated the preliminary injunction on March 5, 2026'
+  now: ECF 250 (Nov 6, 8 pages) is the injunction order; ECF 252 (Nov 6, 16 pages) is the class-certification opinion with one credibility sentence; the Bovino findings are in ECF 281, the 233-page opinion dated Nov 20, 2025. The Seventh Circuit opinion is dated March 5, 2026; the judgment vacating the injunction was entered April 27, 2026 (ECF 364); the panel said the credibility finding was never reviewed.
+  why: Page counts and dates were attached to the wrong documents. Verified against the docket entries and the opinions on the CourtListener storage host (Chicago Headline Club v. Noem, No. 1:25-cv-12173 N.D. Ill.). The earlier '39-page' figure has no matching docket document; its origin is unresolved.
   applied_to_substack: false
 - date: '2026-10-17'
-  was: "\"The judge's 39-page ruling\"; \"Explicit finding of perjury\"; \"Defendant Bovino admitted that he lied\" attributed directly to the court"
-  now: "16-page written order (233-page opinion on Nov 20); finding that Bovino's testimony was not credible and that he was 'either providing cute responses or outright lying'; the 'admitted that he lied' quote is WTTW's report of the oral ruling"
-  why: "No court made a perjury finding and Bovino was never charged; page count conflated; oral-ruling quote not verified against the transcript. Verified against ECF 252 and ECF 281."
+  was: '"The judge''s 39-page ruling"; "Explicit finding of perjury"; "Defendant Bovino admitted that he lied" attributed directly to the court'
+  now: 16-page written order (233-page opinion on Nov 20); finding that Bovino's testimony was not credible and that he was 'either providing cute responses or outright lying'; the 'admitted that he lied' quote is WTTW's report of the oral ruling
+  why: No court made a perjury finding and Bovino was never charged; page count conflated; oral-ruling quote not verified against the transcript. Verified against ECF 252 and ECF 281.
 capture_lanes:
 - Judicial Capture
 - Intelligence Penetration
 - Electoral Manipulation
 coverage:
-  - url: https://theramm.substack.com/p/renee-goods-last-words-im-not-mad
-    title: "Renee Good's Last Words: \"I'm Not Mad at You\""
-  - url: https://theramm.substack.com/p/noems-podium-one-of-ours-all-of-yours
-    title: "Noem's Podium \"One of Ours, All of Yours:\" The Ideology of Collective Punishment"
-  - url: https://theramm.substack.com/p/the-hammer-gregory-bovinos-12-month
-    title: "The Hammer: Gregory Bovino's 12-Month Escalation"
-  - url: "https://theramm.substack.com/p/the-moral-battlefield-part-3-the"
-    title: "The Moral Battlefield, Part 3: The Drawdown That Wasn't"
-    date: '2026-03-19'
-    publication: theramm
+- url: https://theramm.substack.com/p/renee-goods-last-words-im-not-mad
+  title: 'Renee Good''s Last Words: "I''m Not Mad at You"'
+- url: https://theramm.substack.com/p/noems-podium-one-of-ours-all-of-yours
+  title: Noem's Podium "One of Ours, All of Yours:" The Ideology of Collective Punishment
+- url: https://theramm.substack.com/p/the-hammer-gregory-bovinos-12-month
+  title: 'The Hammer: Gregory Bovino''s 12-Month Escalation'
+- url: https://theramm.substack.com/p/the-moral-battlefield-part-3-the
+  title: 'The Moral Battlefield, Part 3: The Drawdown That Wasn''t'
+  date: '2026-03-19'
+  publication: theramm
 event_date_claim: c1
 verification: source-verified
 claims:
@@ -122,7 +127,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c2
   type: figure
   value: '8'
@@ -132,7 +137,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c3
   type: date
   value: November 5 and 6, 2025
@@ -142,7 +147,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c4
   type: attribution
   value: orally issued
@@ -152,7 +157,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c5
   type: figure
   value: '16'
@@ -162,7 +167,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c6
   type: attribution
   value: certifies
@@ -172,7 +177,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c7
   type: figure
   value: '233'
@@ -182,7 +187,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c8
   type: date
   value: 11/20/25
@@ -192,7 +197,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c9
   type: quote
   value: Defendant Bovino admitted that he lied
@@ -202,7 +207,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c10
   type: quote
   value: the Court specifically finds his testimony not credible
@@ -212,7 +217,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c11
   type: quote
   value: either providing “cute” responses to Plaintiffs’ counsel’s questions or outright lying
@@ -222,7 +227,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c12
   type: quote
   value: Bovino admitted in his deposition that he lied multiple times about the events that occurred in Little Village
@@ -232,7 +237,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c13
   type: attribution
   value: not hit with a rock
@@ -242,7 +247,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c14
   type: date
   value: November 4, 2025
@@ -252,7 +257,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c15
   type: attribution
   value: rock hit Bovino
@@ -262,7 +267,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c16
   type: quote
   value: he obviously tackles Scott Blackburn, one of Plaintiffs’ declarants
@@ -272,7 +277,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c17
   type: attribution
   value: denied it
@@ -282,7 +287,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c18
   type: date
   value: October 3
@@ -292,7 +297,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c19
   type: attribution
   value: Harvard Street
@@ -302,7 +307,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c20
   type: attribution
   value: Broadview facility on Harvard Street
@@ -312,7 +317,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c21
   type: attribution
   value: took Blackburn down
@@ -322,27 +327,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
-- id: c22
-  type: quote
-  value: obviously attacks and tackles
-  qualifier: Ellis said
-  span: In addition, Bovino lied about his conduct outside the Broadview ICE facility, where video shows that he “obviously attacks and tackles” a man, Ellis said. “But Mr. Bovino, despite watching this video (in his deposition) says that he never used force,” Ellis said.
-  url: https://news.wttw.com/2025/11/06/federal-judge-says-border-patrol-chief-greg-bovino-lied-about-being-hit-rock-deploying
-  read: fetched
-  source_kind: secondary
-  outcome: verified
-  checked: '2026-11-17'
-- id: c23
-  type: quote
-  value: says that he never used force
-  qualifier: Ellis said
-  span: “But Mr. Bovino, despite watching this video (in his deposition) says that he never used force,” Ellis said.
-  url: https://news.wttw.com/2025/11/06/federal-judge-says-border-patrol-chief-greg-bovino-lied-about-being-hit-rock-deploying
-  read: fetched
-  source_kind: secondary
-  outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c24
   type: attribution
   value: Brighton Park
@@ -352,7 +337,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c25
   type: quote
   value: I find the defendant’s evidence simply not credible
@@ -362,7 +347,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c26
   type: quote
   value: I would find the use of force shocks the conscience
@@ -372,7 +357,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c27
   type: quote
   value: It is difficult to conceive how an injunction requiring the government to comply with the Constitution could possibly be harmful
@@ -382,7 +367,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c28
   type: attribution
   value: two separate warnings
@@ -392,7 +377,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c29
   type: attribution
   value: two separate places
@@ -402,7 +387,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c30
   type: attribution
   value: shall activate them
@@ -412,7 +397,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c31
   type: attribution
   value: physical force
@@ -422,7 +407,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c32
   type: attribution
   value: immediate threat of physical harm
@@ -432,7 +417,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c33
   type: quote
   value: an extreme act by an activist judge that risks the lives and livelihoods of law enforcement officers
@@ -442,7 +427,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c34
   type: attribution
   value: vowing to appeal
@@ -452,7 +437,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c35
   type: date
   value: 04/27/26
@@ -462,7 +447,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c36
   type: attribution
   value: VACATE
@@ -472,7 +457,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c37
   type: attribution
   value: 25-3023
@@ -482,7 +467,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c38
   type: attribution
   value: 1:25-cv-12173
@@ -492,7 +477,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c39
   type: attribution
   value: '250'
@@ -502,7 +487,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c40
   type: attribution
   value: '252'
@@ -512,7 +497,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c41
   type: attribution
   value: '281'
@@ -522,7 +507,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
 - id: c42
   type: attribution
   value: '364'
@@ -532,7 +517,47 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-24'
+- id: c43
+  type: date
+  value: March 5, 2026
+  qualifier: ''
+  span: FINAL JUDGMENT March 5, 2026 Before
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.364.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c44
+  type: quote
+  value: deprived appellate courts of the chance to decide whether that evidentiary ruling was an abuse of discretion
+  qualifier: ''
+  span: deprived appellate courts of the chance to decide whether that evidentiary ruling was an abuse of discretion
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.365.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c45
+  type: quote
+  value: Defendant Bovino obviously attacks and tackles
+  qualifier: ''
+  span: She said in Brighton Park on Oct. 4, video shows that "Defendant Bovino obviously attacks and tackles" a person to the ground, despite saying he never used force against that person.
+  url: https://www.cbsnews.com/chicago/news/chicago-immigration-gregory-bovino-preliminary-injunction-judge-sara-ellis/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c46
+  type: quote
+  value: obviously attacks and tackles
+  qualifier: ''
+  span: She said in Brighton Park on Oct. 4, video shows that "Defendant Bovino obviously attacks and tackles" a person to the ground, despite saying he never used force against that person.
+  url: https://www.cbsnews.com/chicago/news/chicago-immigration-gregory-bovino-preliminary-injunction-judge-sara-ellis/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 ---
 
 On 11/06/25 U.S. District Judge Sara Ellis issued a preliminary injunction limiting federal immigration agents' use of force during Operation Midway Blitz in the Chicago area, in *Chicago Headline Club v. Noem*, No. 1:25-cv-12173 (N.D. Ill.). She had held a hearing on November 5 and 6, 2025, and orally issued her ruling with findings. The written Preliminary Injunction Order (ECF 250, 8 pages) was filed the same day. A 16-page Opinion and Order (ECF 252), also filed the same day, certifies a class. The 233-page Opinion and Order with the findings was filed 11/20/25 (ECF 281).
@@ -543,7 +568,7 @@ From the bench, Judge Ellis said Border Patrol Commander Gregory Bovino "admitte
 
 On the rock, the opinion records the sequence: Bovino and DHS had represented that a rock hit Bovino in the helmet before he threw tear gas; on the first day of his deposition he admitted he was not hit with a rock until after he had deployed tear gas; and at the final session on November 4, 2025 he admitted he was again "mistaken" and that no rock was thrown at him before the first canister.
 
-On the tackle, the sources differ on place. The oral ruling, as WTTW reports it, was that Bovino lied about his conduct outside the Broadview ICE facility, where video shows that he "obviously attacks and tackles" a man, and that, in the judge's words, he "says that he never used force." The written opinion says that in another video shown to Bovino "he obviously tackles Scott Blackburn, one of Plaintiffs' declarants," and that Bovino denied using force against Blackburn and said force was used against him. The opinion also narrates Blackburn's account of an arrest on October 3 on Harvard Street, where the opinion elsewhere places the Broadview facility: Bovino grabbed Blackburn by his right arm and, with another agent, took him down. CBS Chicago's report has it in Brighton Park on Oct. 4. The opinion's own sentence does not give a date or place for the video, so linking it to the October 3 account is our reading of the two.
+On the tackle, CBS Chicago reported that the judge placed it in Brighton Park on Oct. 4, where video shows that "Defendant Bovino obviously attacks and tackles" a person, despite saying he never used force against that person. The written opinion says that in another video shown to Bovino "he obviously tackles Scott Blackburn, one of Plaintiffs' declarants," and that Bovino denied using force against Blackburn and said force was used against him. The opinion also narrates Blackburn's account of an arrest on October 3 on Harvard Street, where the opinion elsewhere places the Broadview facility: Bovino grabbed Blackburn by his right arm and, with another agent, took him down. That differs from the place CBS Chicago gave. The opinion's own sentence does not give a date or place for the video, so linking it to the October 3 account is our reading of the two.
 
 None of ECF 250, 252 or 281 uses the word perjury, and no court has made a perjury finding; the supported wording is that the judge found Bovino's testimony not credible and that he lied in his deposition.
 
@@ -555,7 +580,7 @@ ECF 250 enjoins federal agents in the district, among other things, from using r
 
 ## Response and what followed
 
-A DHS spokesperson called the order "an extreme act by an activist judge that risks the lives and livelihoods of law enforcement officers" and DHS vowed to appeal. The Seventh Circuit's final judgment, filed 04/27/26 in No. 25-3023 (ECF 364), vacated the preliminary injunction and dismissed the appeal on the government's motion; see [[2026-03-05--seventh-circuit-vacates-ellis-injunction-chicago-headline-club]]. See also [[2025-10-23--bovino-little-village-tear-gas-tro-violation]] and [[2026-03-02--cbp-opr-compelled-declaration-bovino-ellis-credibility-findings]].
+A DHS spokesperson called the order "an extreme act by an activist judge that risks the lives and livelihoods of law enforcement officers" and DHS vowed to appeal. The Seventh Circuit's final judgment in No. 25-3023 is dated March 5, 2026 (on the district docket 04/27/26 as ECF 364). It vacated the preliminary injunction and dismissed the appeal on the government's motion. The panel said the plaintiffs' dismissal of their case "deprived appellate courts of the chance to decide whether that evidentiary ruling was an abuse of discretion," meaning the finding that the government's witnesses were not credible; see [[2026-03-05--seventh-circuit-vacates-ellis-injunction-chicago-headline-club]]. See also [[2025-10-23--bovino-little-village-tear-gas-tro-violation]] and [[2026-03-02--cbp-opr-compelled-declaration-bovino-ellis-credibility-findings]].
 
 ## Correction, 2026-11-17
 

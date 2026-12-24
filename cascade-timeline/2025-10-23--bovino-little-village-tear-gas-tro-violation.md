@@ -38,9 +38,9 @@ sources:
   date: '2025-10-31'
   tier: 1
 - url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.365.0.pdf
-  title: Chicago Headline Club v. Noem, 7th Cir., opinion vacating the preliminary injunction (ECF 365)
+  title: Chicago Headline Club v. Noem, 7th Cir. No. 25-3023, opinion vacating the preliminary injunction (on the district docket as ECF 365)
   outlet: U.S. Court of Appeals for the Seventh Circuit, via RECAP
-  date: '2026-04-27'
+  date: '2026-03-05'
   tier: 1
 status: confirmed
 capture_lanes:
@@ -55,6 +55,11 @@ coverage:
 - url: https://theramm.substack.com/p/the-hammer-gregory-bovinos-12-month
   title: 'The Hammer: Gregory Bovino''s 12-Month Escalation'
 corrections:
+- date: '2026-12-24'
+  was: The entry gave DHS's rock account but not its answer on warnings and policy or Bovino's denial of any violation. It did not say the appeals court left the credibility finding unreviewed. The source list dated the Seventh Circuit opinion April 27, 2026.
+  now: Adds the government's answers and the Seventh Circuit's statement that the credibility ruling was never reviewed. The opinion was decided March 5, 2026; April 27 is the date it was filed on the district docket.
+  why: Read ECF 281 and the Seventh Circuit opinion.
+  applied_to_substack: false
 - date: '2026-12-15'
   was: Title and body stated that Bovino violated a court order. The body said he 'admitted he had lied about the sequence of events' and 'admitted lying under oath', and said he was 'under federal court supervision for contempt'.
   now: The title says plaintiffs allege a violation. The body attributes the lie admission to Judge Ellis's opinion in her words and states that no ruling of a violation, perjury or contempt is cited.
@@ -71,7 +76,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c2
   type: quote
   value: deployed tear gas around 10:01 a.m., admitting that he did not give a warning
@@ -81,7 +86,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c3
   type: quote
   value: was caught on video throwing at least one canister of tear gas
@@ -91,7 +96,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c4
   type: quote
   value: Bovino rolled a second canister of tear gas at those fleeing
@@ -101,7 +106,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c5
   type: date
   value: October 9, 2025
@@ -111,7 +116,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c6
   type: quote
   value: filed a notice of alleged violation
@@ -121,7 +126,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c7
   type: quote
   value: multiple paragraphs
@@ -131,7 +136,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c8
   type: quote
   value: filed numerous notices of violations of the TRO
@@ -141,7 +146,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c9
   type: date
   value: October 31, 2025
@@ -151,7 +156,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c10
   type: quote
   value: she had seen videos that led her to question whether the TRO was being obeyed
@@ -161,7 +166,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c11
   type: date
   value: Oct. 24, 2025
@@ -171,7 +176,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c12
   type: quote
   value: including one that struck Chief Greg Bovino in the head
@@ -181,7 +186,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c13
   type: quote
   value: Bovino admitted that he was not hit with a rock until after he had deployed tear gas
@@ -191,7 +196,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c14
   type: date
   value: November 4, 2025
@@ -201,7 +206,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c15
   type: quote
   value: no rock was thrown at him before he deployed the first tear gas canister
@@ -211,7 +216,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c16
   type: quote
   value: Presumably, the tear gas canister is what Bovino described as a rock being thrown at him
@@ -221,7 +226,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c17
   type: quote
   value: Bovino admitted in his deposition that he lied multiple times about the events that occurred in Little Village
@@ -231,7 +236,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c18
   type: quote
   value: the Court specifically finds his testimony not credible
@@ -241,7 +246,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c19
   type: date
   value: November 6, 2025
@@ -251,7 +256,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c20
   type: date
   value: October 28
@@ -261,7 +266,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c21
   type: quote
   value: ordered Bovino to appear in court in person every day
@@ -271,7 +276,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c22
   type: quote
   value: this aspect (and only this aspect)
@@ -281,7 +286,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
 - id: c23
   type: quote
   value: we vacate the district court’s preliminary injunction order
@@ -291,7 +296,57 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-15'
+  checked: '2026-12-24'
+- id: c24
+  type: quote
+  value: Border Patrol agents repeated multiple warnings to back up and that chemical agents would be deployed if warnings were ignored.
+  qualifier: ''
+  span: Border Patrol agents repeated multiple warnings to back up and that chemical agents would be deployed if warnings were ignored.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c25
+  type: quote
+  value: The use of chemical munitions was conducted in full accordance with CBP policy
+  qualifier: ''
+  span: The use of chemical munitions was conducted in full accordance with CBP policy and was necessary to ensure the safety of both law enforcement and the public.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c26
+  type: quote
+  value: So we’ve never been in violation of any TRO, any law or regulation.
+  qualifier: ''
+  span: and moral and we always have been. So we’ve never been in violation of any TRO, any law or regulation.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c27
+  type: quote
+  value: deprived appellate courts of the chance to decide whether that evidentiary ruling was an abuse of discretion
+  qualifier: ''
+  span: deprived appellate courts of the chance to decide whether that evidentiary ruling was an abuse of discretion
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.365.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c28
+  type: date
+  value: Oct. 29
+  qualifier: ''
+  span: Interview with Greg Bovino, Fox News Channel (Oct. 29, 2025 at 6:58–7:37)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.487571/gov.uscourts.ilnd.487571.281.0_8.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 verification: source-verified
 ---
 On October 23, 2025, Gregory Bovino, the Border Patrol commander leading Operation Midway Blitz, threw tear gas at a crowd in Chicago's Little Village neighborhood.
@@ -301,6 +356,14 @@ Judge Sara Ellis's later opinion says Bovino "deployed tear gas around 10:01 a.m
 CBS Chicago reported that Bovino "was caught on video throwing at least one canister of tear gas" during the confrontation.
 
 The opinion adds that "Bovino rolled a second canister of tear gas at those fleeing."
+
+## The government's answer
+
+DHS's statement the next morning said: "Border Patrol agents repeated multiple warnings to back up and that chemical agents would be deployed if warnings were ignored."
+
+The statement also said: "The use of chemical munitions was conducted in full accordance with CBP policy."
+
+Bovino told Fox News on Oct. 29: "So we’ve never been in violation of any TRO, any law or regulation."
 
 ## The allegation of a violation
 
@@ -336,7 +399,7 @@ The opinion says the court then "ordered Bovino to appear in court in person eve
 
 The Seventh Circuit granted the government's petition for mandamus on October 31, 2025. It reached "this aspect (and only this aspect)" of the district court's rulings.
 
-The Seventh Circuit later wrote that "we vacate the district court's preliminary injunction order" and dismissed the appeal. See [[2026-03-05--seventh-circuit-vacates-ellis-injunction-chicago-headline-club]].
+The Seventh Circuit later wrote that "we vacate the district court's preliminary injunction order" and dismissed the appeal. It said the plaintiffs' dismissal of their case "deprived appellate courts of the chance to decide whether that evidentiary ruling was an abuse of discretion." The ruling it meant was the finding that the government's witnesses were not credible. See [[2026-03-05--seventh-circuit-vacates-ellis-injunction-chicago-headline-club]].
 
 ## What this entry does not show
 

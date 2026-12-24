@@ -2,204 +2,170 @@
 type: timeline_event
 id: 2025-06-07--bovino-home-depot-standoff-triggers-national-guard
 date: 2025-06-07
-title: Bovino's Home Depot Immigration Raid Standoff Triggers Trump's National Guard Deployment in LA
+title: Protests Follow Federal Staging Near a Paramount Home Depot; Trump Calls Up the National Guard
 importance: 9
 tags:
-- gregory-bovino
 - los-angeles
-- national-guard-trigger
-- border-patrol
-- ice-enforcement
-- protests
-- escalation
-- military-deployment
-- home-depot
 - paramount
+- national-guard
+- border-patrol
+- protests
+- home-depot
 - california
 actors:
-- Gregory Bovino
 - Donald Trump
-- Kristi Noem
+- Pete Hegseth
+- Charles Breyer
+- U.S. Immigration and Customs Enforcement
+- U.S. Department of Homeland Security
 - California National Guard
-- protesters
-- community activists
 sources:
-- title: Gregory Bovino, Head of Los Angeles Campaign, Shows How Immigration Agents Rack Up Arrests
-  url: https://news.wttw.com/2025/09/04/gregory-bovino-head-los-angeles-campaign-shows-how-immigration-agents-rack-arrests
-  date: '2025-09-04'
+- url: https://storage.courtlistener.com/recap/gov.uscourts.cand.450934/gov.uscourts.cand.450934.176.0.pdf
+  title: Newsom v. Trump, No. 3:25-cv-04870 (N.D. Cal.), Opinion Granting Injunctive Relief, ECF 176
+  outlet: U.S. District Court, N.D. Cal., via RECAP
+  date: '2025-09-02'
   tier: 1
-  outlet: WTTW Chicago
-- title: Gregory Bovino, head of Los Angeles campaign, shows how immigration agents rack up arrests
-  url: https://www.kpbs.org/news/border-immigration/2025/09/04/gregory-bovino-head-of-los-angeles-campaign-shows-how-immigration-agents-rack-up-arrests
-  date: '2025-09-04'
-  tier: 1
-  outlet: KPBS
-- title: He misled the public about his last big immigration sweep. Now he's leading the Border Patrol in LA
-  url: https://calmatters.org/investigation/2025/06/los-angeles-border-patrol-chief/
-  date: '2025-06-15'
-  tier: 1
-  outlet: CalMatters
-- title: '''I Went to Watch the Tiny Operation That''s Making ICE Lose Its Mind'''
-  url: https://slate.com/business/2025/10/donald-trump-immigration-ice-raids-arrests-la.html
-  date: '2025-10-15'
+- url: https://www.foxbusiness.com/lifestyle/home-depot-stores-remain-open-despite-becoming-target-trumps-immigration-enforcement
+  title: Home Depot stores remain open despite becoming target of Trump's immigration enforcement
+  outlet: Fox Business
+  date: '2025-06-09'
   tier: 2
-  outlet: Slate
+- url: https://abc7ny.com/post/protesters-federal-agents-clash-ice-raid-paramount-southern-california-watch-live/16689015/
+  title: Protesters and immigration agents clash in SoCal; Border Patrol says 'several' arrested
+  outlet: ABC7
+  date: '2025-06-08'
+  tier: 2
+- url: https://www.kpbs.org/news/border-immigration/2025/09/04/gregory-bovino-head-of-los-angeles-campaign-shows-how-immigration-agents-rack-up-arrests
+  title: Gregory Bovino, head of Los Angeles campaign, shows how immigration agents rack up arrests
+  outlet: KPBS (AP)
+  date: '2025-09-04'
+  tier: 1
 status: confirmed
-related_events:
-- 2025-06-07--la-national-guard-deployment
 capture_lanes:
 - Military-Industrial Complex
 - Civil Rights Suppression
 - Digital and Tech Capture
+related_events:
+- 2025-06-07--la-national-guard-deployment
+corrections:
+- date: '2026-12-24'
+  applied_to_substack: false
+  was: The title and body said Bovino led a June 7 raid on the Paramount Home Depot that triggered the deployment, that 4,000 Guard and 700 Marines were deployed that day, and that Bovino then said 'We will go anywhere, anytime we want in Los Angeles.'
+  now: 'Says protests followed federal staging near the store; ICE and the mayor said there was no raid. The Guard call-up was 2,000 on June 7 and 2,000 more on June 9. No source read places Bovino there. The quotation is moved out: it is from July 7.'
+  why: ICE and the mayor contradict the raid; Judge Breyer's findings contradict the same-day numbers. Bovino's role is unbound, not shown false. The WTTW source refused a fetch and was not read.
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: June 7
+  qualifier: ''
+  span: On June 7, President Trump issued a memorandum to the Secretary of Defense
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.450934/gov.uscourts.cand.450934.176.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: quote
+  value: 'false'
+  qualifier: ''
+  span: ICE told FOX Business that reports that there was an ICE "raid" at a Home Depot in Los Angeles over the weekend are "false,"
+  url: https://www.foxbusiness.com/lifestyle/home-depot-stores-remain-open-despite-becoming-target-trumps-immigration-enforcement
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: using as a staging area and rioters found it
+  qualifier: ''
+  span: '"using as a staging area and rioters found it."'
+  url: https://www.foxbusiness.com/lifestyle/home-depot-stores-remain-open-despite-becoming-target-trumps-immigration-enforcement
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: quote
+  value: this was just a situation of staging and that it actually wasn't a raid
+  qualifier: ''
+  span: It is my understanding that this was just a situation of staging and that it actually wasn't a raid,
+  url: https://abc7ny.com/post/protesters-federal-agents-clash-ice-raid-paramount-southern-california-watch-live/16689015/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: including mangos, fireworks, and a Molotov cocktail
+  qualifier: ''
+  span: rocks and other objects (including mangos, fireworks, and a Molotov cocktail), burned a
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.450934/gov.uscourts.cand.450934.176.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: figure
+  value: 2,000
+  qualifier: ''
+  span: 2,000 members of the California National Guard into federal service and instructed that
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.450934/gov.uscourts.cand.450934.176.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: figure
+  value: 2,000
+  qualifier: ''
+  span: 2,000 California National Guard members, June 9 DOD Memo
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.450934/gov.uscourts.cand.450934.176.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: quote
+  value: hourslong standoff at a Home Depot in Paramount
+  qualifier: ''
+  span: an hourslong standoff at a Home Depot in Paramount on June 7.
+  url: https://www.kpbs.org/news/border-immigration/2025/09/04/gregory-bovino-head-of-los-angeles-campaign-shows-how-immigration-agents-rack-up-arrests
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: quote
+  value: violent protests threaten
+  qualifier: ''
+  span: In addition, violent protests threaten the security of and significant damage to
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.450934/gov.uscourts.cand.450934.176.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+verification: source-verified
 ---
 
-On June 7, 2025, an hours-long standoff erupted at a Home Depot in Paramount, California, when Border Patrol Commander Gregory Bovino led immigration enforcement agents in a raid that sparked massive community resistance. The confrontation—with hundreds of protesters surrounding the store and physically blocking federal agents from making arrests—directly triggered President Trump's decision to federalize the California National Guard and deploy 4,000 Guard troops plus 700 Marines to Los Angeles the same day.
+On June 7, 2025, protests broke out in Paramount, California, where federal agents had gathered near a Home Depot.
 
-This event represents the critical causal link between Bovino's aggressive urban immigration enforcement tactics and the unprecedented military deployment to an American city to suppress civilian protests against immigration enforcement.
+ICE told Fox Business that reports of a "raid" at a Home Depot were "false." It said the Department of Homeland Security had a nearby office that it was "using as a staging area and rioters found it."
 
-## The Home Depot Raid
+Paramount's mayor told ABC7 that "this was just a situation of staging and that it actually wasn't a raid."
 
-The June 7 raid on the Home Depot in Paramount was part of Bovino's broader Los Angeles enforcement campaign that began earlier in June 2025. The operation targeted day laborers who typically gathered at Home Depot locations seeking work—a common practice in immigrant communities across Southern California.
+Judge Charles Breyer later wrote that at protests in Paramount and Compton, some protesters threw rocks and other objects, "including mangos, fireworks, and a Molotov cocktail."
 
-**Bovino's Tactical Approach:**
-- Use of Border Patrol SWAT-style teams
-- Visible, high-profile enforcement designed to be seen
-- Aggressive arrest tactics in public commercial spaces
-- No coordination with local law enforcement (Los Angeles had sanctuary policies)
+## The call-up
 
-The Home Depot raid was one of Bovino's signature "blitz" operations, hitting multiple targets simultaneously: Home Depots, car washes, and an apparel factory. Bovino declared publicly: **"We will go anywhere, anytime we want in Los Angeles"**—a direct challenge to sanctuary city policies and state opposition.
+President Trump called the National Guard into federal service that day. His memorandum said that "violent protests threaten" federal immigration detention facilities and other federal property.
 
-## The Standoff
+Defense Secretary Pete Hegseth called 2,000 California National Guard members into federal service that night. He federalized 2,000 more on June 9.
 
-When Bovino's agents moved to make arrests at the Paramount Home Depot, community activists and residents responded immediately:
+AP later described an "hourslong standoff at a Home Depot in Paramount" on June 7.
 
-**Community Response:**
-- Hundreds of protesters converged on the location within hours
-- Physical blockades preventing agents from removing detained individuals
-- Crowds surrounding federal vehicles
-- Coordinated resistance organized by Community Self-Defense Coalition
-- Standoff lasted multiple hours with agents effectively "pinned down"
+## Bovino
 
-The standoff represented an unprecedented level of organized community resistance to federal immigration enforcement. Activists had been preparing for months, with about 150 volunteers training at Los Angeles teachers union headquarters on how to respond to ICE operations.
+The sources read for this entry do not place Gregory Bovino at the Paramount scene.
 
-**Federal Agents' Position:**
-According to later government court filings, federal agents claimed they were:
-- Surrounded by hostile protesters
-- Unable to safely conduct enforcement operations
-- Threatened by thrown objects (claims later disputed)
-- "Pinned down" and unable to execute federal law enforcement duties
-
-## Trump's Military Response: Same-Day Deployment
-
-The Home Depot standoff directly precipitated Trump's decision to federalize California's National Guard and deploy active-duty Marines to Los Angeles—all on the same day, June 7, 2025.
-
-**Military Deployment Ordered:**
-- 4,000 California National Guard troops federalized (over Governor Newsom's objection)
-- 700 active-duty Marines from 2nd Battalion, 7th Marines (Twentynine Palms)
-- Formed "Task Force 51" under Maj. Gen. Sherman
-- Tasked with "protecting federal property and personnel"
-- Total cost: $134 million (per Pentagon testimony)
-
-**Legal Justification:**
-Trump invoked 10 USC §12406 (not the Insurrection Act), claiming "inherent constitutional authority" to protect federal property when "unable with regular forces to execute the laws of the United States."
-
-The government's legal theory was that because protesters had successfully interfered with Bovino's enforcement operation at Home Depot, this demonstrated that regular federal forces (ICE, Border Patrol, CBP) were "unable" to execute federal law, thereby justifying military deployment.
-
-## Causal Chain: Bovino → Protests → Military
-
-The sequence of events on June 7, 2025, established a clear causal relationship:
-
-1. **Morning**: Bovino leads raid on Paramount Home Depot
-2. **Afternoon**: Standoff develops as protesters block agents
-3. **Evening**: Trump federalizes National Guard and orders Marine deployment
-4. **Justification**: Government claims protesters "pinned down" federal agents
-5. **Result**: Military troops deployed to Los Angeles streets
-
-**Critical Connection:** Without Bovino's aggressive enforcement tactics and the standoff they provoked, there would have been no justification for military deployment. The Trump administration explicitly cited the Home Depot incident (and similar confrontations during Bovino's LA operations) as evidence that military force was necessary.
-
-## Federal Judge Later Rules Deployment Illegal
-
-On June 12, 2025, U.S. District Judge in Northern California ruled that the National Guard and Marine deployment likely violated the Posse Comitatus Act and principles of federalism. The judge found the military deployment for domestic law enforcement during immigration protests was likely unlawful.
-
-Key judicial findings:
-- No evidence ICE raids were actually thwarted by protests
-- Military deployment was for law enforcement, not property protection
-- Trump exceeded statutory authority under Title 10
-- Violated separation of military and civilian law enforcement
-
-However, the Ninth Circuit quickly stayed this ruling on June 19, allowing troops to remain deployed while the administration appealed. Military forces remained in Los Angeles through summer 2025, accompanying ICE operations.
-
-## Bovino's LA Campaign: Scale and Tactics
-
-The Home Depot standoff was part of Bovino's broader Los Angeles operation:
-
-**Targets:**
-- Multiple Home Depot locations (day laborers)
-- Car washes (immigrant workers)
-- Garment factories in Downtown LA
-- Farm workers near Oxnard strawberry fields
-
-**Results by September 2025:**
-- Over 5,000 arrests in Los Angeles metro area
-- Daily visible enforcement operations
-- Community organizing in response (150+ trained volunteers)
-- Ongoing protests at ICE facilities and raid locations
-
-**Tactics:**
-- Military-style SWAT teams
-- Armored vehicles
-- Unmarked white vans
-- Mounted officers (later used in MacArthur Park)
-- Aggressive crowd control
-- Public declarations challenging sanctuary policies
-
-## Broader Significance
-
-The June 7 Home Depot standoff and subsequent National Guard deployment established several dangerous precedents:
-
-**Military Deployment Precedent:**
-- Using protests against immigration enforcement as justification for military deployment
-- Claiming community resistance makes federal agents "unable" to execute laws
-- Federalizing state National Guard over governor's objection based on immigration enforcement
-- Deploying active-duty military to suppress civilian protests
-
-**Bovino's Model Validated:**
-- Aggressive tactics that provoke community response
-- Community response then used to justify escalation to military force
-- Pattern would be exported to Chicago (Operation Midway Blitz) in September 2025
-
-**Cycle of Escalation:**
-1. Aggressive enforcement provokes protests
-2. Protests justify military deployment
-3. Military presence enables more aggressive enforcement
-4. More aggressive enforcement provokes more protests
-5. Cycle repeats with increasing force
-
-## Connection to National Guard Timeline Events
-
-This event provides the missing causal link for the existing June 7, 2025 National Guard deployment event (2025-06-07--la-national-guard-deployment). That event documents the deployment itself, but not the specific Bovino-led operation that triggered it.
-
-**The Complete Narrative:**
-- **June 7 AM**: Bovino raids Paramount Home Depot (this event)
-- **June 7 PM**: Trump orders National Guard federalization (existing event)
-- **June 9**: 700 Marines deploy to downtown LA (existing event)
-- **June 12**: Federal judge rules deployment illegal (existing event)
-- **June 19**: Ninth Circuit stays ruling, troops remain (existing event)
-
-Bovino's operation was not just concurrent with the National Guard deployment—it was the direct cause of it.
-
-## Bovino's Role and Philosophy
-
-The Home Depot operation exemplified Bovino's approach to urban immigration enforcement:
-
-**Deliberate Provocation:** Operations designed to be visible and confrontational, challenging sanctuary policies openly rather than conducting discreet targeted enforcement.
-
-**"Anywhere, Anytime":** Public declarations that no location was off-limits, including commercial areas with high immigrant presence during business hours.
-
-**Community as Obstacle:** Viewing organized community resistance not as a sign to de-escalate but as justification for escalating force.
-
-**Military-Style Tactics:** Treating urban immigration enforcement as quasi-military operation requiring SWAT teams and armored vehicles.
-
-This approach would be replicated in Chicago's Operation Midway Blitz starting September 2025, where Bovino's aggressive tactics again led to confrontations, court orders, and ultimately a federal judge finding his use of force "shocks the conscience" and that he lied under oath.
-
-The Home Depot standoff was not an isolated incident but the proof-of-concept for using immigration enforcement as justification for military deployment in American cities.
+The court ruling that followed is in [[2025-09-02--breyer-bench-trial-newsom-trump-posse-comitatus-violation]].
