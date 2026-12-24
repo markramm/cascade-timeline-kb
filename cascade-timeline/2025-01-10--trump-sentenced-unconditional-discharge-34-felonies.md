@@ -1,51 +1,118 @@
 ---
-type: timeline_event
 id: 2025-01-10--trump-sentenced-unconditional-discharge-34-felonies
-date: 2025-01-10
-title: Trump Receives Unconditional Discharge for 34 Felony Convictions, Zero Penalties
+type: timeline_event
+date: '2025-01-10'
+title: Trump Is Sentenced to Unconditional Discharge on 34 Felony Counts
 importance: 9
+status: confirmed
 actors:
 - Donald Trump
 - Juan Merchan
-- New York State Courts
+- Manhattan District Attorney's Office
 tags:
 - elite-impunity
-- two-tier-justice
-- corruption
+- hush-money
 - rule-of-law
+- sentencing
+capture_lanes:
+- Judicial Capture
+- Democratic Erosion
 sources:
-- title: Trump sentenced in hush money case with no penalties
+- title: Trump is sentenced in hush money case, but gets no penalty or fine
   url: https://www.npr.org/2025/01/10/nx-s1-5253927/trump-sentencing-new-york
   outlet: NPR
+  date: '2025-01-10'
   tier: 1
-- title: Trump gets unconditional discharge for 34 felony counts
-  url: https://www.cbsnews.com/news/trump-hush-money-sentencing-today/
-  outlet: CBS News
-  tier: 1
-- title: Judge sentences Trump to unconditional discharge
-  url: https://www.cnn.com/politics/live-news/trump-sentencing-hush-money-01-10-25
-  outlet: CNN
-  tier: 1
-- title: Trade Regulation Rule on Unfair or Deceptive Fees
-  url: https://www.federalregister.gov/documents/2025/01/10/2024-30293/trade-regulation-rule-on-unfair-or-deceptive-fees
-  outlet: Federal Register
-  tier: 1
-- title: FTC junk fees rule takes effect
-  url: https://www.consumerfinance.gov/about-us/blog/junk-fees-rule-published/
-  outlet: Consumer Financial Protection Bureau
-  tier: 1
-status: confirmed
-capture_lanes:
-- Systematic Corruption
-- Democratic Erosion
+- title: Trump was sentenced to an 'unconditional discharge' in his hush money conviction
+  url: https://www.pbs.org/newshour/politics/trump-was-sentenced-to-an-unconditional-discharge-in-his-hush-money-conviction-heres-what-that-means
+  outlet: PBS News (The Conversation)
+  date: '2025-01-10'
+  tier: 2
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: Jan. 10, 2025
+  qualifier: ''
+  span: On Jan. 10, 2025, Justice Juan Merchan, who presided over the trial in a New York state court, sentenced Trump to an unconditional discharge for all 34 felony counts of falsifying business records in the first degree.
+  url: https://www.pbs.org/newshour/politics/trump-was-sentenced-to-an-unconditional-discharge-in-his-hush-money-conviction-heres-what-that-means
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: quote
+  value: will not face fines, prison or any other penalties
+  qualifier: ''
+  span: meaning he will not face fines, prison or any other penalties
+  url: https://www.npr.org/2025/01/10/nx-s1-5253927/trump-sentencing-new-york
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: the only lawful sentence that does not encroach on the office of the president
+  qualifier: ''
+  span: Merchan said the only lawful sentence that does not encroach on the office of the president is that of an unconditional discharge on all counts
+  url: https://www.npr.org/2025/01/10/nx-s1-5253927/trump-sentencing-new-york
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: attribution
+  value: recommended
+  qualifier: ''
+  span: recommended that Trump get the minimal sentence of unconditional discharge
+  url: https://www.npr.org/2025/01/10/nx-s1-5253927/trump-sentencing-new-york
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: The fact is, I'm totally innocent
+  qualifier: ''
+  span: '"The fact is, I''m totally innocent," said Trump via a video appearance in the court.'
+  url: https://www.pbs.org/newshour/politics/trump-was-sentenced-to-an-unconditional-discharge-in-his-hush-money-conviction-heres-what-that-means
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: conviction will remain on his record
+  qualifier: ''
+  span: but the conviction will remain on his record
+  url: https://www.npr.org/2025/01/10/nx-s1-5253927/trump-sentencing-new-york
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: figure
+  value: '34'
+  qualifier: ''
+  span: On Jan. 10, 2025, Justice Juan Merchan, who presided over the trial in a New York state court, sentenced Trump to an unconditional discharge for all 34 felony counts of falsifying business records in the first degree.
+  url: https://www.pbs.org/newshour/politics/trump-was-sentenced-to-an-unconditional-discharge-in-his-hush-money-conviction-heres-what-that-means
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+corrections:
+- date: '2026-12-24'
+  was: Sources included an FTC junk-fees rule and a CFPB blog; the body argued a two-tier justice conclusion in the entry's own voice and said Trump called for the judge and prosecutors to be disbarred.
+  now: Unrelated sources removed. The argument and the disbarment line are unbound and were cut.
+  why: 'Sentencing report: https://www.npr.org/2025/01/10/nx-s1-5253927/trump-sentencing-new-york'
+  found_by: investigation-research, 2026-12-24
+verification: source-verified
 ---
 
+On Jan. 10, 2025, Justice Juan Merchan sentenced Donald Trump to an unconditional discharge on all 34 felony counts of falsifying business records in the first degree. Trump will not face fines, prison or any other penalties, and the conviction remains on his record.
 
-Ten days before his inauguration, Donald Trump was sentenced in the New York hush money case to an "unconditional discharge"—meaning he faces zero jail time, no fine, no probation, and no restrictions whatsoever despite being convicted of 34 felony counts of falsifying business records.
+Merchan said it was "the only lawful sentence that does not encroach on the office of the president." The Manhattan District Attorney's office had recommended it.
 
-Judge Juan Merchan ruled that the unique circumstances of Trump's pending presidency made any meaningful sentence impractical. Trump appeared via video link and used the hearing to attack the case as a "political witch hunt" while calling for the judge and prosecutors to be disbarred.
+Trump appeared by video and said, "The fact is, I'm totally innocent."
 
-The case stemmed from Trump's payment of $130,000 to adult film actress Stormy Daniels to suppress her story of an alleged affair during the 2016 campaign, with the payments illegally recorded as legal expenses. A Manhattan jury convicted Trump on all 34 counts in May 2024.
-
-The unconditional discharge represents a stark example of the two-tier justice system critics have long decried: a president-elect convicted of 34 felonies walks away with no consequences, while ordinary Americans face severe penalties for far lesser offenses. The outcome demonstrates how political power can effectively nullify criminal accountability.
-
+The removal fight continued: see [[2026-11-23--second-circuit-orders-district-court-to-let-trump-file-second-removal-notice]].
