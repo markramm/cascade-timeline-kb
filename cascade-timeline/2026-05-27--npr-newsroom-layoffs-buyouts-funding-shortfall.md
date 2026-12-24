@@ -42,9 +42,20 @@ sources:
 related:
   - 2025-12-05--npr-court-hearing-first-amendment-trump-executive-order
   - 2026-03-31--judge-moss-strikes-down-eo-14290-npr-pbs-first-amendment-victory
+corrections:
+- date: '2026-12-23'
+  was: The cuts were "under 2% of total NPR staff".
+  now: The layoffs alone were less than 1% of NPR staff and less than 2% of the content division.
+  why: 'Current: https://current.org/2026/05/npr-reduces-staff-through-layoffs-buyouts/'
+  found_by: random-sample check of unsourced entries, 2026-12-23
+- date: '2026-12-23'
+  was: NPR announced it had laid off 10 journalists.
+  now: NPR announced layoffs; the count of 10 came from NPR reporter David Folkenflik, citing people with direct knowledge.
+  why: https://www.npr.org/2026/05/27/nx-s1-5836624/npr-layoffs-job-cuts
+  found_by: random-sample check of unsourced entries, 2026-12-23
 ---
 
-**Resolves the "NPR staff layoffs" watch-item** (distinct from the already-documented CPB wind-down). On **May 27, 2026**, NPR announced it had laid off **10 journalists**, with at least **18 additional staff** accepting voluntary buyouts — a combined reduction of fewer than 30 people, representing roughly a **4% cut to NPR's content division** (news operations and podcasts) and under 2% of total NPR staff. Eight further positions are being left vacant as part of the same reorganization. This followed an earlier-May offer of buyouts to roughly 300 eligible staff, primarily in newsgathering roles.
+**Resolves the "NPR staff layoffs" watch-item** (distinct from the already-documented CPB wind-down). On **May 27, 2026**, NPR announced layoffs; its media correspondent reported that **10 journalists** were laid off and at least **18 additional staff** accepted voluntary buyouts — a combined reduction of fewer than 30 people, representing roughly a **4% cut to NPR's content division** (news operations and podcasts). The layoffs alone affected less than 1% of all NPR staff and less than 2% of the content division. Eight further positions are being left vacant as part of the same reorganization. This followed an earlier-May offer of buyouts to roughly 300 eligible staff, primarily in newsgathering roles.
 
 **Named departures** reported include national political correspondent **Don Gonyea**, managing editor **Vickie Walton-James**, and science correspondent **Nell Greenfieldboyce**, among others.
 
