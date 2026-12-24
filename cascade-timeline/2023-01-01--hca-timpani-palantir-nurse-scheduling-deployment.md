@@ -2,65 +2,136 @@
 type: timeline_event
 id: 2023-01-01--hca-timpani-palantir-nurse-scheduling-deployment
 date: '2023-01-01'
-title: "HCA Healthcare Deploys Palantir-Built Timpani/HCA Inspire Nurse-Scheduling Tool, Centralizing Staffing Decisions Away From Local Managers"
+title: HCA launches Timpani, a nurse-scheduling system it says it developed with Palantir, across nine sites in 2023
 importance: 7
-status: confirmed
+status: reported
 tags:
-  - palantir
-  - hca-healthcare
-  - health-data
-  - data-colonialism
-  - nurse-scheduling
-  - labor
-  - clinical-judgment-displacement
+- palantir
+- hca-healthcare
+- health-data
+- data-colonialism
+- nurse-scheduling
+- labor
+- clinical-judgment-displacement
 actors:
-  - HCA Healthcare
-  - Palantir Technologies
-  - National Nurses United
+- HCA Healthcare
+- Palantir Technologies
+- National Nurses United
 sources:
-  - title: "Innovative Nurse Scheduling Solutions Transforming Patient Care"
-    publisher: HCA Healthcare Magazine (company house publication)
-    date: '2025-04-25'
-    tier: 1
-    note: "Names and describes the Timpani/HCA Inspire tool, launch and usage figures. Does not itself name Palantir as the vendor."
-  - title: "How HCA Healthcare, Palantir use data to generate nurses' schedules"
-    publisher: Becker's Hospital Review
-    date: '2026'
-    tier: 2
-    note: "Source of the Palantir-as-vendor attribution. Reached only via search-result extract in the prior research pass (direct fetch bot-walled, HTTP 403/JS challenge); no url recorded per no-fabricated-URL discipline. A future pass with browser access should verify directly."
-  - title: "Union nurses to protest Palantir and HCA collaboration at Frist Gala"
-    publisher: National Nurses United
-    date: '2026-04-13'
-    tier: 2
-    note: "Adversarial-party source (labor union campaigning against the deployment); read for facts-alleged, not as neutral reporting. Corroborates Palantir attribution and describes the tool's function independently of Becker's."
+- title: 'Meet the Innovators: data scientists crack the career code'
+  outlet: HCA Healthcare Today
+  url: https://hcahealthcaretoday.com/2023/04/26/meet-the-innovators-data-scientists-crack-the-career-code-finding-purpose-in-healthcare-transformation/
+  tier: 1
+  date: '2023-04-26'
+- title: Innovative Nurse Scheduling Solutions Transforming Patient Care
+  outlet: HCA Healthcare Magazine
+  url: https://magazine.hcahealthcare.com/digital-exclusives/innovative-nurse-scheduling-solutions-transforming-patient-care/
+  tier: 1
+  date: '2025-04-25'
+- title: HCA Healthcare 2026 proxy statement (DEF 14A)
+  outlet: SEC
+  url: https://www.sec.gov/Archives/edgar/data/860730/000119312526106142/d939252ddef14a.htm
+  tier: 1
+- title: Palantir for Hospitals (lists HCA Healthcare; read in a browser, not bound as a claim)
+  outlet: Palantir
+  url: https://www.palantir.com/offerings/palantir-for-hospitals/
+  tier: 1
+- title: HCA nurses protest at Tampa tech firm
+  outlet: WUSF
+  url: https://wusf.org/health-news-florida/2026-12-03/hca-nurses-protest-at-tampa-tech-firm-claiming-its-staffing-software-leads-to-havoc
+  tier: 2
+  date: '2026-12-03'
+- title: Nurses say Palantir's AI scheduling software is putting hospital patients at risk
+  outlet: TechSpot
+  url: https://www.techspot.com/news/115083-nurses-palantir-ai-scheduling-software-putting-hospital-patients.html
+  tier: 3
+- title: National Nurses United report on HCA and Timpani
+  outlet: National Nurses United
+  url: https://www.nationalnursesunited.org/sites/default/files/2026-12/1126_HCA-Timpani_Report.pdf
+  tier: 2
+  date: '2026-12-01'
+gate_note: HCA gives the launch year, not the month; the January 1 date stands for the year.
+event_date_claim: c2
+verification: captured
+claims:
+- id: c1
+  type: attribution
+  value: in collaboration with Palantir
+  qualifier: developed by CT&I
+  span: The Timpani solution was developed in-house by CT&I, in collaboration with Palantir, a Denver-based company, using a rules-based logic algorithm capable of producing an automated schedule from an expansive selection of inputs, including care team preferences, clinician talent profiles and predictive patient volumes.
+  url: https://hcahealthcaretoday.com/2023/04/26/meet-the-innovators-data-scientists-crack-the-career-code-finding-purpose-in-healthcare-transformation/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: date
+  value: '2023'
+  qualifier: launch across nine sites
+  span: Since its 2023 launch across nine sites, Timpani’s automated scheduling and staffing has saved nursing leaders hundreds of hours.
+  url: https://magazine.hcahealthcare.com/digital-exclusives/innovative-nurse-scheduling-solutions-transforming-patient-care/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: figure
+  value: '76'
+  qualifier: facilities, 2025
+  span: In 2025, Timpani expanded to 76 HCA Healthcare facilities, with additional hospitals slated for 2026.
+  url: https://www.sec.gov/Archives/edgar/data/860730/000119312526106142/d939252ddef14a.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: figure
+  value: '256'
+  qualifier: union survey
+  span: A union survey of 256 nurses who use Timpani showed the software increased the likelihood that nurses will work understaffed shifts or without an appropriate skills mix for a unit’s patient care load.
+  url: https://wusf.org/health-news-florida/2026-12-03/hca-nurses-protest-at-tampa-tech-firm-claiming-its-staffing-software-leads-to-havoc
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: figure
+  value: 98%
+  qualifier: ''
+  span: The company says its nurses receive 98% of their scheduling preferences.
+  url: https://www.techspot.com/news/115083-nurses-palantir-ai-scheduling-software-putting-hospital-patients.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: quote
+  value: Palantir's software does not make decisions for hospitals or healthcare workers
+  qualifier: Palantir spokesperson
+  span: '"Palantir''s software does not make decisions for hospitals or healthcare workers," a spokesperson said.'
+  url: https://www.techspot.com/news/115083-nurses-palantir-ai-scheduling-software-putting-hospital-patients.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: figure
+  value: nine sites
+  qualifier: launch
+  span: Since its 2023 launch across nine sites, Timpani’s automated scheduling and staffing has saved nursing leaders hundreds of hours.
+  url: https://magazine.hcahealthcare.com/digital-exclusives/innovative-nurse-scheduling-solutions-transforming-patient-care/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
-Beginning in **2023** (exact month not stated in the source located), HCA Healthcare — the largest for-profit hospital chain in the US — deployed a centralized nurse-scheduling tool built on Palantir software, marketed internally as **Timpani** (mobile companion "Timpani Mobile," accessed via the **HCA Inspire** app). HCA's own house publication (HCA Healthcare Magazine, 2025-04-25) states the tool launched **across nine sites** in 2023 and by publication date had **~7,000 colleagues using it daily**, with **26,000+ mobile downloads** as of mid-March 2025 and planned expansion to **over 100 sites by end of 2025**. HCA's own article does not name Palantir as the vendor; that attribution comes from independent trade coverage (Becker's Hospital Review) and is independently corroborated by National Nurses United, which names HCA specifically as a Palantir/Timpani/HCA Inspire user in two 2026 press releases (see [[2026-04-18--nnu-protests-palantir-hca-frist-gala-nashville]]).
+HCA Healthcare launched Timpani, its nurse scheduling and staffing system, across nine sites in 2023.
 
-## What the tool does, per HCA and per NNU
+An HCA publication said in April 2023 that the company's Care Transformation and Innovation team developed Timpani in collaboration with Palantir, using a rules-based algorithm.
 
-HCA's own description: Timpani runs "thousands of inputs" through "millions of scenarios" — incorporating employee preferences, competencies, and scheduling rules — to generate schedules that HCA says nurse leaders review and edit, with frontline employees helping design the system.
+HCA's 2026 proxy statement says Timpani expanded to 76 HCA facilities in 2025.
 
-NNU's account, from nurses working under the system: Timpani is **"a centralized staffing and scheduling app that removes local manager involvement in staffing decisions,"** moving staffing authority from unit-level nurse managers to a centralized office. NNU's objection is not primarily a data-privacy claim — it is that **clinical judgment is being displaced by an optimizer**: schedules generated by the tool allegedly do not account for individual nurses' skills, unit familiarity, or personal circumstances the way a local manager historically would.
+National Nurses United opposes the system. A union survey of 256 nurses who use it found that it increased the likelihood of understaffed shifts or an inadequate skills mix. HCA says its nurses receive 98% of their scheduling preferences. A Palantir spokesperson said "Palantir's software does not make decisions for hospitals or healthcare workers".
 
-**Both accounts belong in the record.** HCA says nurse leaders retain meaningful review authority; NNU disputes that the review is meaningful in practice. The dispute is about the *meaningfulness of human review over an automated scheduling system*, not a factual disagreement over whether review exists at all.
-
-## What this is not
-
-**No SEC-disclosed Palantir–HCA contract exists.** A full-text search of EDGAR (efts.sec.gov) for "Palantir" within HCA Healthcare's 10-K/10-Q/DEF 14A filings, and for "HCA" within Palantir Technologies' own 10-K, returned zero hits in both directions (queried 2026-09-15; see [[procurement-deep-dive-palantir-hca-healthcare-contract-and-the-one-in-five-americans-denominator]]). No dollar value, HIPAA business-associate-agreement text, or de-identification methodology for Timpani has been found in any public source. This entry documents a **corroborated operational deployment**, not a disclosed commercial contract.
-
-**This is a different Palantir healthcare relationship than NYC Health + Hospitals.** NYC H+H is a public hospital system using Palantir for Medicaid-billing efficiency and patient-note scanning ([[2026-03-16--nyc-health-hospitals-katz-discloses-palantir-non-renewal-absolute-firewall-claim]]); HCA is a private for-profit chain using a different Palantir-built product for nurse-scheduling/workforce data. **Different customers, different products, different data categories.** The frequently-cited "21% of hospital beds" aggregate figure (Shyam Sankar, Palantir CTO, X, 2024-08-14) spans Palantir's entire healthcare client base — including HCA, NYC H+H, Tampa General, and MaineHealth — and should not be attributed to any single customer relationship. See [[procurement-deep-dive-palantir-hca-healthcare-contract-and-the-one-in-five-americans-denominator]] for the full denominator chain (the "1 in 5 Americans" framing in circulation does not survive contact with any HCA primary document and is retired).
-
-## Related entries
-
-- [[2026-04-18--nnu-protests-palantir-hca-frist-gala-nashville]] — the labor protest campaign against this deployment.
-- [[2026-03-16--nyc-health-hospitals-katz-discloses-palantir-non-renewal-absolute-firewall-claim]] — the separate NYC H+H/Palantir relationship; do not collapse the two.
-- [[procurement-deep-dive-palantir-hca-healthcare-contract-and-the-one-in-five-americans-denominator]] — full sourcing chain and the "1 in 5" denominator retirement (done, 2026-09-15).
-- [[2003-06-26--hca-medicare-fraud-settlement]] / [[2006-11-17--hca-completes-33-billion-lbo-frist-family-largest-buyout-in-history]] — HCA's prior canon presence (Frist-family entity history, unrelated to this Palantir deployment).
-
-## Research gaps
-
-- Exact 2023 launch month not established (source gives year only).
-- Becker's Hospital Review, the source of the Palantir-as-vendor attribution, was read only via search-result extract; direct fetch was bot-walled. A browser-capable pass should verify the article's text directly.
-- No HIPAA business-associate-agreement text, de-identification methodology, or enumerated data schema for Timpani has been found anywhere public.
-- Whether "Timpani" trademark/IP ownership sits with Palantir, HCA, or a joint development has not been verified against any primary filing.
+The union's campaign is recorded at [[2026-04-18--nnu-protests-palantir-hca-frist-gala-nashville]].
