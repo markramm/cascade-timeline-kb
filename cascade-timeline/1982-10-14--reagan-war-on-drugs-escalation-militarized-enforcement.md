@@ -1,48 +1,119 @@
 ---
 type: timeline_event
 id: 1982-10-14--reagan-war-on-drugs-escalation-militarized-enforcement
-date: 1982-10-14
-title: 'Reagan Declares Intensified War on Drugs: Federal Drug Enforcement Budget Skyrockets as Incarceration Becomes National Policy'
-importance: 9
+date: '1982-10-14'
+importance: 8
+title: Reagan announces an eight-point program against drug trafficking and organized crime, with 12 new
+  task forces
 actors:
 - Ronald Reagan
-- Nancy Reagan
-- Edwin Meese
-- DEA
+- William French Smith
+- U.S. Department of Justice
 tags:
 - war-on-drugs
 - reagan
 - drug-enforcement
-- mass-incarceration
-- militarized-policing
-- racial-extraction
-sources:
-- title: "The New Jim Crow: Mass Incarceration in the Age of Colorblindness"
-  outlet: Michelle Alexander / The New Press
-  tier: 1
-- title: "Drug War Politics: The Price of Denial"
-  outlet: Eva Bertram et al. / University of California Press
-  tier: 1
-- title: "Smoke and Mirrors: The War on Drugs and the Politics of Failure"
-  outlet: Dan Baum / Little, Brown
-  tier: 1
-status: confirmed
 capture_lanes:
 - Regulatory Capture
 - Legislative Capture
-- Financial Extraction
+sources:
+- title: Statement of Attorney General William French Smith before a Senate Appropriations Subcommittee,
+    December 9, 1982
+  url: https://www.justice.gov/sites/default/files/ag/legacy/2011/08/23/12-09-1982.pdf
+  outlet: U.S. Department of Justice
+  date: '1982-12-09'
+  tier: 1
+status: confirmed
+corrections:
+- date: '2026-12-23'
+  was: Reagan declared illegal drugs a threat to national security on October 14, 1982.
+  now: The Attorney General described what was announced that day as an eight-point program against organized
+    crime and drug trafficking. No source was found for the national-security declaration.
+  why: https://www.justice.gov/sites/default/files/ag/legacy/2011/08/23/12-09-1982.pdf
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The entry gave drug-budget, treatment-cut and prison figures, linked a "Just Say No" campaign and
+    the military to the announcement, and applied an Ehrlichman remark about the Nixon years to Reagan.
+  now: Cut; no source was bound for these statements.
+  why: https://www.justice.gov/sites/default/files/ag/legacy/2011/08/23/12-09-1982.pdf
+  found_by: editorial verification, 2026-12-23
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: October 14
+  qualifier: ''
+  span: The comprehensive eight-point program announced by President Reagan on October 14 is that kind of a new offensive.
+  url: https://www.justice.gov/sites/default/files/ag/legacy/2011/08/23/12-09-1982.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: date
+  value: December 9, 1982
+  qualifier: ''
+  span: 'Thursday, December 9, 1982 Mr. Chairman and Members of the Committee:'
+  url: https://www.justice.gov/sites/default/files/ag/legacy/2011/08/23/12-09-1982.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: figure
+  value: twelve
+  qualifier: ''
+  span: The most important and most costly component of that program will be twelve new task forces
+  url: https://www.justice.gov/sites/default/files/ag/legacy/2011/08/23/12-09-1982.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: figure
+  value: eight
+  qualifier: ''
+  span: The comprehensive eight-point program announced by President Reagan on October 14
+  url: https://www.justice.gov/sites/default/files/ag/legacy/2011/08/23/12-09-1982.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: posture
+  value: bail, sentencing, criminal forfeiture
+  qualifier: ''
+  span: reforms in criminal statutes dealing with bail, sentencing, criminal forfeiture, the exclusionary rule, and labor racketeering.
+  url: https://www.justice.gov/sites/default/files/ag/legacy/2011/08/23/12-09-1982.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: posture
+  value: prison and jail facilities
+  qualifier: ''
+  span: new funds will be allocated to prison and jail facilities
+  url: https://www.justice.gov/sites/default/files/ag/legacy/2011/08/23/12-09-1982.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: figure
+  value: $130 million
+  qualifier: ''
+  span: seeking an additional $130 million for the remainder of fiscal 1983.
+  url: https://www.justice.gov/sites/default/files/ag/legacy/2011/08/23/12-09-1982.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
-On October 14, 1982, President Ronald Reagan announces a dramatic escalation of the War on Drugs, declaring illegal drugs a threat to national security and directing federal agencies to intensify enforcement. The initiative comes two years before the crack cocaine epidemic begins in earnest — the escalation is driven by political calculation, not public health crisis. Reagan's drug war transforms American criminal justice from a system focused on punishment of specific offenses into a machine designed to process maximum volume, with consequences that reshape American society for generations.
+On October 14, 1982, President Ronald Reagan announced an eight-point program against organized crime and drug trafficking. On December 9, Attorney General William French Smith told a Senate appropriations subcommittee that the most important and most costly component of that program would be twelve new task forces in key areas of the country.
 
-The numbers tell the story. Federal drug enforcement spending rises from $1.5 billion in 1981 to $6.6 billion by 1989. The Drug Enforcement Administration's budget more than doubles. The FBI, previously focused on organized crime and white-collar offenses, is redirected to drug enforcement. The military, historically barred from domestic law enforcement by the Posse Comitatus Act (1878), is authorized to assist in drug interdiction through the 1981 Military Cooperation with Law Enforcement Act and subsequent amendments. Police departments across the country receive military equipment through federal programs, beginning the militarization of domestic policing.
+The program also included a legislative push on bail, sentencing, criminal forfeiture, the exclusionary rule and labor racketeering. It included new funds for prison and jail facilities.
 
-Simultaneously, federal treatment funding collapses. Between 1981 and 1984, the budget for drug treatment is cut by 40%. The National Institute on Drug Abuse loses a third of its staff. The ratio of enforcement-to-treatment spending flips from roughly 2:1 under Carter to 8:1 under Reagan. The policy message is structural: addiction is not a health problem to be treated but a criminal problem to be punished.
-
-The escalation precedes crack cocaine by years, which matters for understanding the racial politics. When Reagan declares his drug war in 1982, cocaine is predominantly a drug of affluent white users. Crack cocaine does not emerge as a mass-market drug until 1984-1985. By the time crack hits urban Black communities, the enforcement infrastructure — expanded DEA, militarized police, mandatory minimums — is already built and waiting. The Anti-Drug Abuse Act of 1986, with its 100:1 crack-to-powder cocaine sentencing disparity, is the capstone: five grams of crack (associated with Black users) triggers the same mandatory five-year sentence as 500 grams of powder cocaine (associated with white users).
-
-Nancy Reagan's "Just Say No" campaign, launched alongside the enforcement escalation, serves a crucial ideological function. By framing drug use as a personal moral failing requiring individual willpower, the campaign pre-empts structural analysis. If addiction is a choice, then punishment is appropriate and treatment is a luxury. The campaign teaches a generation of Americans to understand drug policy through a moral rather than medical lens, creating the public consent necessary for mass incarceration.
-
-The results are staggering. The federal prison population increases from 24,000 in 1980 to 145,000 by 2000 — a sixfold increase driven primarily by drug offenses. State prison populations follow the same trajectory. The total U.S. incarcerated population rises from approximately 500,000 in 1980 to over 2 million by 2000. The United States, with 5% of the world's population, comes to hold 25% of the world's prisoners. The racial disparity is the system's most consistent feature: by 2000, one in three Black men aged 20-29 is under some form of criminal justice supervision (prison, jail, probation, or parole).
-
-John Ehrlichman, Nixon's domestic policy advisor, later confesses the political logic to journalist Dan Baum: "The Nixon campaign in 1968, and the Nixon White House after that, had two enemies: the antiwar left and Black people. You understand what I'm saying? We knew we couldn't make it illegal to be either against the war or Black, but by getting the public to associate the hippies with marijuana and Blacks with heroin, and then criminalizing both heavily, we could disrupt those communities." Reagan's escalation operationalizes this strategy at industrial scale.
+Smith asked the subcommittee for an additional $130 million for the rest of fiscal 1983.

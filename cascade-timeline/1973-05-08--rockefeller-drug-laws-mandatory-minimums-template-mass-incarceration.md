@@ -1,46 +1,195 @@
 ---
 type: timeline_event
 id: 1973-05-08--rockefeller-drug-laws-mandatory-minimums-template-mass-incarceration
-date: 1973-05-08
-title: 'New York Passes Rockefeller Drug Laws: Mandatory Minimum Sentencing Template for Mass Incarceration'
+date: '1973-05-08'
 importance: 9
+title: New York enacts the Rockefeller drug laws, with mandatory prison terms for drug felonies
 actors:
 - Nelson Rockefeller
 - New York State Legislature
 tags:
 - rockefeller-drug-laws
 - mandatory-minimums
-- mass-incarceration
 - war-on-drugs
 - sentencing-policy
-- racial-extraction
-sources:
-- title: "The New Jim Crow: Mass Incarceration in the Age of Colorblindness"
-  outlet: Michelle Alexander / The New Press
-  tier: 1
-- title: "Rockefeller Drug Laws"
-  outlet: Drug Policy Alliance
-  tier: 1
-- title: "Undue Process: A Story of How Political Crusades Against Drugs Destroy Lives and Degrade the Law"
-  outlet: Peter Goldberger / Vanderbilt Law Review
-  tier: 2
-status: confirmed
 capture_lanes:
 - Legislative Capture
-- Regulatory Capture
-- Financial Extraction
+sources:
+- title: 'Notice of Public Hearing: The Rockefeller Drug Laws, 35 Years Later'
+  url: https://assembly.state.ny.us/write/upload/comm/postings/2008/20080421_0026967/
+  outlet: New York State Assembly
+  date: '2008-04-21'
+  tier: 1
+- title: 'The Nation''s Toughest Drug Law: Evaluating the New York Experience, Executive Summary'
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  outlet: Joint Committee on New York Drug Law Evaluation (NCJRS)
+  date: '1978-01-01'
+  tier: 1
+- title: State Legislature Passes Historic Drug Law Reforms
+  url: https://www.nyclu.org/press-release/state-legislature-passes-historic-drug-law-reforms
+  outlet: New York Civil Liberties Union
+  date: '2009-04-01'
+  tier: 2
+status: confirmed
+corrections:
+- date: '2026-12-23'
+  was: The 1973 law set 15 years to life for possessing four ounces or selling two ounces of a narcotic.
+  now: The 1973 law made the top class (A-I) a sale of one ounce or more, or possession of more than two
+    ounces, with a minimum of 15 to 25 years and a lifetime maximum.
+  why: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: Judges had no discretion to impose lesser sentences regardless of circumstances.
+  now: The law permitted lifetime probation for certain informants, and an ambiguity gave rise to discretion
+    for offenders aged 16 to 18.
+  why: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The entry called the laws a template for mass incarceration that other states and Congress copied,
+    gave prison and racial figures, linked them to private prisons and ALEC, and said the U.S. had the
+    highest incarceration rate in the world.
+  now: Cut; no source was bound for these statements. The filename keeps the old wording.
+  why: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  found_by: editorial verification, 2026-12-23
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: May 8, 2008
+  qualifier: ''
+  span: May 8, 2008, is the 35th anniversary of the enactment of New York's "Rockefeller Drug Laws."
+  url: https://assembly.state.ny.us/write/upload/comm/postings/2008/20080421_0026967/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: date
+  value: September 1, 1973
+  qualifier: ''
+  span: The new law became effective on September 1, 1973,
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: posture
+  value: severe and mandatory penalties
+  qualifier: ''
+  span: prescribe severe and mandatory penalties for narcotic
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: figure
+  value: one ounce or more
+  qualifier: ''
+  span: sell one ounce or more, or possess more than two ounces.
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: figure
+  value: 25 years
+  qualifier: ''
+  span: 25 years and a lifetime maximum
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: figure
+  value: '15'
+  qualifier: ''
+  span: 15 and 25 years and a lifetime maximum
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: figure
+  value: two ounces
+  qualifier: ''
+  span: or possess more than two ounces.
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: figure
+  value: 16 and 18
+  qualifier: ''
+  span: youthful offenders between the ages of 16 and 18, an ambiguity in the law gave
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: posture
+  value: lifetime probation
+  qualifier: ''
+  span: the law permitted a discretionary sentence of lifetime probation
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: quote
+  value: temporarily became cautious and covert
+  qualifier: ''
+  span: temporarily became cautious and covert in the fall of 1973
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: quote
+  value: There is no evidence of a sustained reduction in heroin use after 1973.
+  qualifier: ''
+  span: There is no evidence of a sustained reduction in heroin use after 1973.
+  url: https://www.ojp.gov/pdffiles1/Digitization/47795NCJRS.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c12
+  type: quote
+  value: do not eliminate irrationality and injustice
+  qualifier: ''
+  span: These reforms do not eliminate irrationality and injustice
+  url: https://www.nyclu.org/press-release/state-legislature-passes-historic-drug-law-reforms
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c13
+  type: quote
+  value: It eliminates mandatory minimum sentences
+  qualifier: ''
+  span: It eliminates mandatory minimum sentences, and significantly restores judges’ ability to order treatment
+  url: https://www.nyclu.org/press-release/state-legislature-passes-historic-drug-law-reforms
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
-On May 8, 1973, New York Governor Nelson Rockefeller signs into law the nation's harshest drug penalties, establishing mandatory minimum sentences that become the template for the mass incarceration explosion over the next four decades. The laws mandate a minimum of 15 years to life for possession of four ounces or sale of two ounces of a narcotic substance — sentences equivalent to second-degree murder. Judges have no discretion to impose lesser sentences regardless of circumstances. The laws are explicitly designed to remove judicial judgment from the sentencing process, replacing individual assessment with mechanical severity.
+New York enacted the Rockefeller drug laws on May 8, 1973, under Governor Nelson Rockefeller. The law took effect on September 1, 1973. It prescribed severe, mandatory penalties for narcotic offenses at every level, and for the most serious offenses involving many other drugs.
 
-Rockefeller's shift is abrupt and political. As recently as 1966, the governor championed a rehabilitation-oriented approach to drug addiction, committing $400 million to treatment programs. By 1973, with presidential ambitions and rising public fear of crime, Rockefeller pivots to punitive severity. His original proposal — mandatory life sentences for all drug dealers with no possibility of parole or plea bargaining — is too extreme even for the New York legislature. The enacted version, though moderated, remains the most severe drug sentencing regime in American history at the time.
+Its top class, A-I, covered selling one ounce or more of heroin, or possessing more than two ounces. The sentence had a minimum of 15 to 25 years and a lifetime maximum. There were exceptions: certain informants could get lifetime probation, and an ambiguity gave rise to discretion for offenders aged 16 to 18.
 
-The laws' racial impact is immediate and devastating. While drug use rates are roughly equivalent across racial groups, enforcement falls overwhelmingly on Black and Latino communities. New York's prison population begins its exponential climb: from approximately 12,500 in 1973 to over 71,000 by 1999. The demographics shift accordingly — by the 1990s, over 90% of drug offenders entering New York state prisons are Black or Latino, despite constituting roughly 30% of the state's population. The laws don't create racial disparity in drug use; they create racial disparity in punishment through selective enforcement.
+A committee set up by the New York City bar association and the Drug Abuse Council evaluated the law from 1973 to mid-1976. It reported that for the state as a whole, "There is no evidence of a sustained reduction in heroin use after 1973." It said heroin sellers "temporarily became cautious and covert" in the fall of 1973.
 
-The mandatory minimum model spreads rapidly. Michigan passes comparable laws in 1978. The federal government follows with the Comprehensive Crime Control Act of 1984 (establishing the U.S. Sentencing Commission and mandatory guidelines) and the Anti-Drug Abuse Act of 1986 (creating the 100:1 crack-to-powder cocaine sentencing disparity). By the mid-1990s, every state has enacted some form of mandatory minimum sentencing for drug offenses, many modeled directly on Rockefeller's framework.
-
-The laws create a structural ratchet that makes mass incarceration self-perpetuating. Mandatory minimums transfer power from judges (who see individual defendants) to prosecutors (who decide which charges to file). Prosecutors use the threat of mandatory sentences to coerce guilty pleas — by 2020, 97% of federal criminal cases are resolved by plea bargain rather than trial. The system doesn't determine guilt; it determines the price of not cooperating. Defendants who exercise their constitutional right to trial face sentences five to ten times longer than those who plead guilty, creating what legal scholars call "the trial penalty."
-
-The Rockefeller laws also create the economic incentive structure for private prisons. Mandatory minimums guarantee a predictable flow of prisoners — the "inventory" that Corrections Corporation of America (founded 1983) and its competitors need to fill beds and generate revenue. When ALEC drafts model mandatory minimum legislation in the 1990s with CCA executives on its Criminal Justice Task Force, the laws they promote are direct descendants of Rockefeller's 1973 framework.
-
-New York eventually reforms the Rockefeller laws in 2009, reducing mandatory minimums and restoring some judicial discretion — 36 years after their enactment. By then, the model has been replicated nationwide, and the U.S. incarceration rate has quintupled from roughly 100 per 100,000 residents (1973) to over 500 per 100,000 (2009), the highest rate in the world. The Rockefeller laws demonstrate how a single state-level policy innovation, once adopted as a template, can reshape an entire national system in ways that concentrate punishment along racial and economic lines.
+In 2009 the Legislature passed changes that the New York Civil Liberties Union said eliminated mandatory minimum sentences and restored much of judges' ability to order treatment. The group also said the changes "do not eliminate irrationality and injustice" in drug sentencing.
