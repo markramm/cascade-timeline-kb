@@ -2,8 +2,8 @@
 type: timeline_event
 id: 2024-09-05--tenet-media-shutdown-youtube-terminations
 date: 2024-09-05
-title: Tenet Media Shuts Down, YouTube Terminates Channels, Blaze Media Fires Lauren Chen After DOJ Indictment Exposure
-importance: 9
+title: Tenet Media folds and YouTube removes its channel a day after RT employees are indicted
+importance: 7
 tags:
 - tenet-media
 - russian-funding
@@ -15,150 +15,159 @@ tags:
 - blaze-media
 actors:
 - Tenet Media
-- Tayler Hansen
 - Lauren Chen
+- Tayler Hansen
 - Tim Pool
-- Dave Rubin
-- Benny Johnson
-- Lauren Southern
-- Matt Christiansen
 - YouTube
 - Blaze Media
-- Tyler Cardon
-- Glenn Beck
-- Turning Point USA
+- RT
 sources:
-- title: 2024 Tenet Media investigation
-  url: https://en.wikipedia.org/wiki/2024_Tenet_Media_investigation
-  date: '2024-09-10'
-  tier: 3
-  outlet: Wikipedia
+- title: U.S. v. Kalashnikov and Afanasyeva, indictment
+  url: https://www.justice.gov/d9/2024-09/u.s._v._kalashnikov_and_afanasyeva_indictment.pdf
+  outlet: U.S. Department of Justice
+  date: '2024-09-04'
+  tier: 1
 - title: Pro-Trump Media Firm Abruptly Folds After Russia Scheme Exposed
   url: https://newrepublic.com/post/185686/donald-trump-tenet-media-russia-scheme
-  date: '2024-09-05'
-  tier: 2
   outlet: The New Republic
+  date: '2024-09-06'
+  tier: 2
+- title: YouTube terminates five right-wing channels linked to the DOJ’s Russia indictments
+  url: https://www.engadget.com/big-tech/youtube-terminates-five-right-wing-channels-linked-to-the-dojs-russia-indictments-175432238.html
+  outlet: Engadget
+  date: '2024-09-06'
+  tier: 2
 - title: Blaze Fires YouTube Contributor Linked to Alleged Russian Influence Campaign
   url: https://www.thewrap.com/blaze-youtube-contributor-fired-russian-influence-campaign/
+  outlet: TheWrap
   date: '2024-09-05'
   tier: 2
-  outlet: The Wrap
-- title: YouTube takes down Tenet Media, Lauren Chen channels after DOJ indictments
-  url: https://www.washingtonpost.com/technology/2024/09/05/youtube-takes-down-tenet-lauren-chen-tenet-russia-doj/
+- title: 'Russia election influencers: YouTube'
+  url: https://www.npr.org/2024/09/05/nx-s1-5100829/russia-election-influencers-youtube
+  outlet: NPR
   date: '2024-09-05'
-  tier: 1
-  outlet: The Washington Post
+  tier: 2
 status: confirmed
 capture_lanes:
 - Financial Capture
 - Intelligence Penetration
 - Labor Suppression
+event_date_claim: c3
+claims:
+- id: c1
+  type: quote
+  value: together to deceive two U.S. online commentators
+  qualifier: ''
+  span: together to deceive two U.S. online commentators
+  url: https://www.justice.gov/d9/2024-09/u.s._v._kalashnikov_and_afanasyeva_indictment.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: quote
+  value: According to the indictment
+  qualifier: ''
+  span: According to the indictment, the Tennessee company's founders worked with Kalashnikov and Afanasyeva
+  url: https://www.npr.org/2024/09/05/nx-s1-5100829/russia-election-influencers-youtube
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: quote
+  value: reported
+  qualifier: ''
+  span: which CNN reported to be the unnamed company implicated in the indictment.
+  url: https://www.engadget.com/big-tech/youtube-terminates-five-right-wing-channels-linked-to-the-dojs-russia-indictments-175432238.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: nearly $10 million
+  qualifier: nearly
+  span: have deployed nearly $10 million, laundered through a network of foreign shell entities, to covertly
+  url: https://www.justice.gov/d9/2024-09/u.s._v._kalashnikov_and_afanasyeva_indictment.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: folded
+  qualifier: ''
+  span: The conservative media network folded Thursday night, just one day after the Department of Justice unsealed an indictment accusing it of being funded by Russian state-controlled media, according to Tenet Media field reporter Tayler Hansen.
+  url: https://newrepublic.com/post/185686/donald-trump-tenet-media-russia-scheme
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: quote
+  value: we are terminating the Tenet Media channel and four channels operated by its owner Lauren Chen
+  qualifier: ''
+  span: we are terminating the Tenet Media channel and four channels operated by its owner Lauren Chen
+  url: https://www.engadget.com/big-tech/youtube-terminates-five-right-wing-channels-linked-to-the-dojs-russia-indictments-175432238.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: Lauren Chen was an independent contractor, whose contract has been terminated
+  qualifier: ''
+  span: Lauren Chen was an independent contractor, whose contract has been terminated
+  url: https://www.thewrap.com/blaze-youtube-contributor-fired-russian-influence-campaign/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: victims
+  qualifier: ''
+  span: On Wednesday, Johnson, Pool and Rubin posted statements on X describing themselves as victims.
+  url: https://www.npr.org/2024/09/05/nx-s1-5100829/russia-election-influencers-youtube
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: quote
+  value: editorial control
+  qualifier: ''
+  span: Never at any point did anyone other than I have full editorial control of the show
+  url: https://www.npr.org/2024/09/05/nx-s1-5100829/russia-election-influencers-youtube
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+corrections:
+- date: '2026-12-24'
+  was: The five continuing influencers quickly issued statements claiming to be victims.
+  now: NPR reported statements from some, not all five, and one commentator who did not respond to a request for comment.
+  why: 'NPR: https://www.npr.org/2024/09/05/nx-s1-5100829/russia-election-influencers-youtube'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The entry assigned $400,000 a month, $100,000 a video and about $4.8 million to named commentators.
+  now: The indictment does not name the commentators; these figures were unbound and are cut.
+  why: 'Indictment: https://www.justice.gov/d9/2024-09/u.s._v._kalashnikov_and_afanasyeva_indictment.pdf'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: YouTube spared other channels "apparently accepting their claims", Turning Point USA removed Chen's author page, and several paragraphs drew conclusions on capture and accountability.
+  now: Cut as unbound.
+  why: Sources above
+  found_by: editorial verification, 2026-12-24
+source_published_date: '2024-09-06'
+verification: source-verified
 ---
 
-Tenet Media abruptly shut down on September 5, 2024, one day after the Department of Justice unsealed an indictment revealing the company had received nearly $10 million in covert Russian funding. The shutdown triggered cascading actions: YouTube terminated Tenet Media and all Lauren Chen channels, Blaze Media fired Chen, and Turning Point USA removed her author page—all within hours of the DOJ revelation.
+Tenet Media folded, according to Tenet field reporter Tayler Hansen, a day after a federal indictment was unsealed. It charged two RT employees with conspiring to violate the Foreign Agents Registration Act and to launder money. The charges are allegations.
 
-## Tenet Media Immediate Shutdown
+The indictment alleges that RT and its employees put nearly $10 million into an unnamed Tennessee company to covertly fund and direct it. CNN reported that Tenet was the unnamed company implicated in the indictment. According to the indictment, the company's founders worked with the two RT employees, and they deceived two commentators about who was paying.
 
-Tenet influencer Tayler Hansen announced the company's closure on X (formerly Twitter) on September 5, stating: **"TENET Media has ended after the DOJ indictment and I will now be pursuing other job opportunities."**
+YouTube said it was terminating the Tenet channel and four channels run by Lauren Chen, a Tenet co-founder. Blaze Media ended Chen's contract. The indictment charges neither Chen nor her husband and co-founder.
 
-The shutdown came amid intense public scrutiny after federal prosecutors charged two RT employees—**Kostiantyn Kalashnikov** and **Elena Afanasyeva**—with conspiracy to violate the Foreign Agents Registration Act and money laundering. The indictment revealed that 90% of Tenet's funding ($9.7 million out of $10.8 million in total deposits) came from Russian state media via shell companies in Turkey, UAE, and Mauritius, with payments disguised as purchases of electronics like iPhones.
-
-## YouTube Channel Terminations
-
-YouTube moved swiftly to remove content associated with the Russian funding operation. The platform terminated:
-
-**Tenet Media Channel**: Removed entirely, erasing nearly 2,000 videos that had accumulated more than 16 million views over ten months.
-
-**Lauren Chen's Four Channels**: All channels operated by Tenet founder Lauren Chen were terminated, including her main "Roaming Millennial" channel which had accumulated over 572,000 subscribers.
-
-YouTube's statement: **"Following an indictment from the US Department of Justice and after careful review, we are terminating the Tenet Media channel and four channels operated by its owner Lauren Chen as part of our ongoing efforts to combat coordinated influence operations."**
-
-Notably, YouTube did **not** terminate the personal channels of the other five Tenet influencers (Tim Pool, Dave Rubin, Benny Johnson, Lauren Southern, Tayler Hansen, Matt Christiansen), apparently accepting their claims that they were unaware of the Russian funding and maintained editorial independence.
-
-## Influencers Claim Victim Status
-
-The five continuing influencers quickly issued statements claiming they were "victims" of the scheme and had no knowledge of the Russian funding source:
-
-**Tim Pool**: Claimed complete ignorance of funding sources, emphasized editorial independence
-**Dave Rubin**: Stated he was deceived by the "Eduard Grigoriann" fiction
-**Benny Johnson**: Asserted he had no knowledge of Russian backing
-**Lauren Southern**: Claimed victim status despite receiving substantial payments
-**Matt Christiansen**: Maintained he believed funding was from legitimate European investor
-
-These claims faced skepticism given the extraordinary payment amounts ($400,000/month for Rubin, $100,000/video for Pool) that far exceeded normal podcast sponsorship rates—amounts that might have prompted reasonable due diligence questions about funding sources.
-
-## Blaze Media Fires Lauren Chen
-
-Glenn Beck's Blaze Media terminated its contract with YouTube contributor Lauren Chen hours after she was implicated in the DOJ indictment. Blaze Media CEO Tyler Cardon stated: **"Lauren Chen was an independent contractor, whose contract has been terminated."**
-
-The firing demonstrated how quickly conservative media organizations sought to distance themselves from the scandal, even though they had previously provided platforms for Chen's content. Blaze Media's swift action suggested either they hadn't conducted adequate vetting of Chen's other business relationships, or they moved to protect their brand once the Russian funding became public.
-
-## Turning Point USA Removes Chen
-
-Turning Point USA, the prominent conservative youth organization, also removed Chen's author page from its website following the indictment. This represented another conservative institution cutting ties once the scope of Russian funding was revealed.
-
-## The DOJ Indictment Details
-
-The September 4, 2024 indictment revealed:
-
-**$9.7 Million from Russia**: 90% of Tenet's bank deposits came from Russian state media
-**Shell Company Payments**: Routed through Turkey, UAE, and Mauritius
-**Fictitious Funder**: "Eduard Grigoriann" was entirely fabricated to mask Russian source
-**RT Direction**: Two RT employees directed the operation from Moscow
-**Editorial Influence**: Despite influencer claims of independence, RT operatives provided content guidance
-
-The indictment charged Kalashnikov and Afanasyeva but did not charge Chen, Donovan, or the six influencers—though prosecutors indicated Chen and Donovan knew the funding source was Russian.
-
-## Financial Scale and Beneficiaries
-
-Over the ten-month operation (November 2023 - September 2024), the six influencers collectively received millions:
-- Dave Rubin: ~$4.8 million ($400K/month × 12 months)
-- Tim Pool: Several million ($100K/video, multiple videos/month)
-- Others: Substantial though lesser amounts
-
-These extraordinary payments, funded 90% by Russian state media, represented one of the most lucrative covert foreign influence operations targeting American media ever documented.
-
-## Comparison to Historical Operations
-
-The Tenet Media operation represented evolution from previous Russian influence efforts:
-
-**2015-2018 Maria Butina/NRA**: Human intelligence infiltration, relationship cultivation
-**2016-2022 RT America**: Overt Russian state media outlet on American cable
-**2022-2024 Tenet Media**: Covert funding of American influencers with hidden foreign backing
-
-Each iteration became more sophisticated in concealing foreign control while maintaining access to American conservative audiences.
-
-## Significance: Capture Through Capital
-
-The Tenet Media shutdown exposed a fundamental vulnerability in American media: influencers and commentators can be covertly captured through extraordinary payments that compromise editorial independence while maintaining plausible deniability.
-
-**Financial Capture**: Payments so large they create dependence, even if recipients claim ignorance of source.
-
-**Plausible Deniability**: Elaborate cover stories (fictitious funders, shell companies) allow influencers to claim victim status.
-
-**Audience Deception**: Millions of Americans consumed Russian-funded content believing it was independent American political commentary.
-
-**Platform Limitations**: YouTube's response showed platforms struggle to distinguish between knowing participants and useful idiots—terminating Chen's channels while preserving those of influencers who claimed ignorance despite receiving millions.
-
-**Conservative Media Ecosystem**: The speed with which Blaze Media and Turning Point USA cut ties suggested these organizations hadn't adequately vetted Chen's relationships or funding sources.
-
-## The Unanswered Questions
-
-The September 5 shutdown left critical questions:
-
-- How much did the six influencers actually know about funding sources?
-- Were there other similar operations not yet detected?
-- Did the content actually influence audience views on Ukraine, Russia, or U.S. politics?
-- What happens to the millions already paid to influencers from Russian sources?
-- Will there be additional charges against Chen, Donovan, or the influencers?
-
-## Pattern: Shutdown Without Full Accountability
-
-The rapid shutdown pattern mirrored RT America's 2022 closure: when exposed, operations cease immediately, but accountability for American participants remains limited:
-
-**RT America**: Shut down, employees laid off, no prosecutions of American staff
-**Tenet Media**: Shut down, Chen fired from other jobs, but influencers kept their channels and audiences
-
-The gap between exposure and accountability suggests Russian influence operations face limited deterrent effect—caught operations shut down, but participants often face minimal consequences beyond temporary embarrassment.
-
-When $10 million in Russian funding can flow to American influencers for ten months, producing thousands of videos seen by millions, and the primary consequence is shutting down the company while influencers keep their platforms and claim victim status—the vulnerability of American media to covert foreign capture remains largely unaddressed.
+Tenet commentators, Tim Pool among them, posted statements describing themselves as victims. Pool wrote that he alone had full editorial control of his show.

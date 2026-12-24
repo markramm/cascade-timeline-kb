@@ -2,8 +2,8 @@
 type: timeline_event
 id: 2023-10-09--dataminr-monitors-gaza-protests-lapd
 date: 2023-10-09
-title: Dataminr Provides LAPD Real-Time Surveillance of Gaza War Protests, Expanding First Amendment Monitoring
-importance: 8
+title: Dataminr alerts LAPD to a Gaza war protest, according to records obtained by The Intercept
+importance: 6
 tags:
 - surveillance
 - social-media
@@ -15,28 +15,116 @@ tags:
 - lapd
 actors:
 - Dataminr
-- LAPD
-- Talia Jane
+- Los Angeles Police Department
 sources:
 - title: LAPD Surveilled Gaza Protests Using This Social Media Tool
   url: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/
-  date: '2025-03-17'
-  tier: 1
   outlet: The Intercept
-- title: LAPD used controversial social media tool to monitor Gaza protests - Report
-  url: https://san.com/cc/lapd-used-controversial-social-media-tool-to-monitor-gaza-protests-report/
   date: '2025-03-17'
   tier: 2
-  outlet: San Antonio Current
-status: confirmed
+status: reported
 capture_lanes:
 - Digital and Tech Capture
 - Military-Industrial Complex
 - Surveillance Infrastructure
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: October 9
+  qualifier: ''
+  span: The alerts began pouring in on October 9, when Dataminr flagged a “Protest mentioning Israel”
+  url: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: quote
+  value: public records request
+  qualifier: ''
+  span: Internal Los Angeles Police Department emails obtained via public records request show city police used Dataminr to track Gaza-related demonstrations and other constitutionally protected speech.
+  url: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: figure
+  value: more than 50
+  qualifier: more than
+  span: Based on the records obtained by The Intercept, which span October 2023 to April 2024, Dataminr alerted the LAPD of more than 50 different protests, including at least a dozen before they occurred.
+  url: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: figure
+  value: dozen
+  qualifier: ''
+  span: including at least a dozen before they occurred.
+  url: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: figure
+  value: three
+  qualifier: ''
+  span: a Dataminr account manager emailed three LAPD officers
+  url: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: date
+  value: October 12
+  qualifier: ''
+  span: On October 12, a Dataminr account manager emailed three LAPD officers
+  url: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: unclear
+  qualifier: ''
+  span: It’s unclear whether the LAPD used any of these notifications to inform its response
+  url: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: Neither the LAPD nor Dataminr responded to a request for comment.
+  qualifier: ''
+  span: Neither the LAPD nor Dataminr responded to a request for comment.
+  url: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+corrections:
+- date: '2026-12-24'
+  was: Dataminr "began providing" the LAPD with surveillance two days after the October 7 attack.
+  now: The records show alerts on Gaza protests beginning October 9; they do not show the service beginning then.
+  why: 'The Intercept: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The entry said Dataminr operated "in apparent violation" of X terms and "with apparent impunity", and that advocates said the monitoring disproportionately targeted marginalized communities.
+  now: Cut as unbound conclusions. The Intercept reports the terms language and that X and Dataminr did not explain the conflict.
+  why: 'The Intercept: https://theintercept.com/2025/03/17/lapd-surveillance-gaza-palestine-protests-dataminr/'
+  found_by: editorial verification, 2026-12-24
+verification: source-verified
 ---
 
-Dataminr began providing the Los Angeles Police Department with real-time surveillance alerts about Gaza war protests just two days after Hamas's October 7, 2023 attack on Israel, demonstrating the company's ongoing role in monitoring constitutionally protected political speech despite years of controversy over First Amendment violations. Internal LAPD emails revealed that Dataminr tracked more than 50 different pro-Palestine demonstrations between October 2023 and April 2024, with at least a dozen protests flagged before they occurred, enabling preemptive police deployment and monitoring of activists organizing peaceful demonstrations. The surveillance extended beyond Los Angeles to include protests in Chicago, Philadelphia, Boston, and Oregon, with Dataminr providing alerts categorized under feeds titled "Domestic Demonstrations Awareness," "LA demonstrations," and "LA unrest."
+On October 9, 2023, Dataminr alerted the Los Angeles Police Department to a protest mentioning Israel that was blocking traffic, according to The Intercept. The outlet obtained internal LAPD emails through a public records request and published what they showed.
 
-The monitoring went beyond automated alerts, with Dataminr employees directly contacting LAPD officers to provide intelligence on upcoming protests. One October 12, 2023 email with the subject line "FYSA" (military shorthand for "for your situational awareness") tipped off officers about a planned demonstration, including a direct link to a UCLA professor's tweet announcing the protest. Documents showed Dataminr tracked posts from journalist Talia Jane covering New York City rallies and flagged a Philadelphia demonstration at Rittenhouse Square as "urgent," illustrating the company's nationwide surveillance network monitoring political organizing across multiple cities. The company's marketing materials claimed its platform processes data that "30,000 people working 24/7 would only process 1% of," demonstrating surveillance capacity far exceeding what individual law enforcement agencies could accomplish independently.
+The Intercept reported that the records run from October 2023 to April 2024. It reported that Dataminr alerted the LAPD to more than 50 protests in that span, at least a dozen before they happened. Some alerts concerned protests in other cities.
 
-The Gaza protest monitoring revealed that Dataminr continued operating in apparent violation of Twitter's (later X under Elon Musk) terms of service, which explicitly prohibit software developers from using platform data to monitor "sensitive events such as protests, rallies, or community organizing meetings." Neither X nor Dataminr responded to requests to explain how real-time protest monitoring complied with these policies, suggesting either platform acquiescence to surveillance activities or ineffective enforcement of stated privacy protections. Civil liberties advocates emphasized that government monitoring of lawful political demonstrations—particularly those supporting Palestinian rights during a controversial military conflict—creates a chilling effect that deters civic participation and disproportionately targets marginalized communities expressing dissent from U.S. foreign policy. The surveillance demonstrated that despite repeated exposés of Dataminr's role in monitoring Black Lives Matter protests and abortion rights demonstrations, the company continued expanding its First Amendment surveillance infrastructure with apparent impunity, serving police departments nationwide in tracking political movements challenging government policies.
+The Intercept reported that a Dataminr account manager emailed three LAPD officers on October 12 about a planned protest at the Israeli consulate. The outlet wrote that it was unclear whether the LAPD acted on any of the alerts. It reported that neither the LAPD nor Dataminr responded to a request for comment.
