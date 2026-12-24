@@ -1,9 +1,8 @@
 ---
 type: timeline_event
 id: 2025-10-25--ice-deports-souvannarath-despite-court-order-laos
-date: 2025-10-25
-title: ICE Deports Man to Laos Despite Federal Court Order Blocking Removal, Ignoring Torture and Persecution Risk
-description: ICE deported Chanthila "Shawn" Souvannarath to Laos on October 25, 2025, in direct violation of a temporary restraining order issued by Chief Judge Shelly Dick of the U.S. District Court for the Middle District of Louisiana the day before. Judge Dick had ordered ICE to keep Souvannarath in the United States for 14 days while the court reviewed his "substantial claim of U.S. citizenship." The deportation occurred despite documented risks of torture and persecution in Laos, where the authoritarian one-party state systematically restricts fundamental civil and political rights, and where ethnic minorities face arbitrary detention, enforced disappearances, and credible reports of torture by government officials. This marked the latest in a pattern of ICE defying federal court orders during the Trump administration's mass deportation campaign.
+date: '2025-10-24'
+title: ICE removes man to Laos a day after a judge's order barring it
 status: confirmed
 importance: 9
 location: Louisiana / Laos
@@ -11,89 +10,201 @@ actors:
 - Chanthila "Shawn" Souvannarath
 - Chief Judge Shelly D. Dick
 - ICE (Immigration and Customs Enforcement)
+- Department of Homeland Security
 - ACLU of Louisiana
-- Trump Administration
-- Laos government
 tags:
 - ice
-- court-defiance
-- rule-of-law-erosion
+- court-orders
 - deportation
-- torture
-- human-rights-violations
-- judicial-independence
 - due-process
 - citizenship-rights
-- constitutional-violation
 capture_type: judicial_capture
 sources:
-- title: ICE Deports Man Claiming U.S. Citizenship to Laos Despite Federal Court Order
-  url: https://nipnlg.org/news/press-releases/ice-deports-man-claiming-us-citizenship-laos-despite-federal-court-order
-  outlet: National Immigration Project of the National Lawyers Guild
-  date: '2025-10-29'
-  tier: 2
-- title: Chanthila "Shawn" Souvannarath Deported to Laos Despite Court Order Blocking His Removal
-  url: https://www.democracynow.org/2025/10/29/headlines/chanthila_shawn_souvannarath_deported_to_laos_despite_court_order_blocking_his_removal
-  outlet: Democracy Now!
-  date: '2025-10-29'
-  tier: 2
+- title: Order granting temporary restraining order, Souvannarath v. ICE, No. 3:25-cv-00938, Doc. 4
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.4.0.pdf
+  outlet: U.S. District Court, Middle District of Louisiana
+  date: '2025-10-23'
+  tier: 1
+- title: Order on motion to enforce, Doc. 42
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf
+  outlet: U.S. District Court, Middle District of Louisiana
+  date: '2025-12-04'
+  tier: 1
+- title: Order of voluntary dismissal, Doc. 44
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.44.0.pdf
+  outlet: U.S. District Court, Middle District of Louisiana
+  date: '2026-01-14'
+  tier: 1
 - title: Judge's order blocking removal of man from U.S. wasn't received until after he was deported, DHS says
   url: https://www.nbcnews.com/news/us-news/judges-order-blocking-removal-man-us-wasnt-received-was-deported-dhs-s-rcna240739
-  outlet: NBC News
-  date: '2025-10-28'
-  tier: 1
-- title: Laotian American man deported to Laos despite court order blocking his removal, attorneys say
-  url: https://gasiantimes.com/nation/2025/10/29/laotian-american-man-deported-to-laos-despite-court-order-blocking-his-removal-attorneys-say/
-  outlet: Georgia Asian Times
-  date: '2025-10-29'
-  tier: 3
-- title: 2023 Country Reports on Human Rights Practices - Laos
-  url: https://2021-2025.state.gov/reports/2023-country-reports-on-human-rights-practices/laos/
-  outlet: U.S. State Department
-  date: '2023'
-  tier: 1
-- title: Country Report - Laos March 2025
-  url: https://www.genocidewatch.com/single-post/country-report-laos-march-2025
-  outlet: Genocide Watch
-  date: 2025-03
+  outlet: Associated Press (NBC News)
+  date: '2025-10-30'
   tier: 2
-connections:
-- DOJ reveals Kristi Noem approved deportations defying court order (2025-11-26)
-- Trump administration pattern of defying 35% of court orders (2025-07-21)
-- Judge finds probable cause for criminal contempt over El Salvador deportations (2025-04-16)
-patterns:
-- court-defiance
-- judicial-capture
-- human-rights-violations
-- rule-of-law-erosion
-- accountability-evasion
-notes: This deportation occurred despite DHS acknowledging receipt of the court order, though they claimed it arrived after the deportation had already occurred. The ACLU of Louisiana called it a "stunning violation of a federal court order." Souvannarath was born in a Thai refugee camp, entered the U.S. before age one with lawful permanent residence, and his naturalized U.S. citizen father could have sponsored his derivative citizenship claim. Laos is classified by Genocide Watch as Stage 8 (Persecution) for ongoing forced displacements, arbitrary arrests, enforced disappearances, and military attacks targeting minorities. U.S. State Department reports document credible reports of torture, arbitrary detention, and serious problems with judicial independence in Laos.
 capture_lanes:
 - Judicial Capture
-- Civil Rights Suppression
 - Democratic Erosion
+corrections:
+- date: '2026-12-23'
+  was: ICE deported him on October 25.
+  now: He left the United States on October 24, the day after the order.
+  why: 'Doc. 42: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf'
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The entry presented the removal as deliberate defiance "despite explicit court order", part of a pattern of ICE defying courts.
+  now: The court found the order was violated, accepted that officials did not know of it before departure, found no malice and noted no suggestion of contempt.
+  why: 'Doc. 42: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf'
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The entry left out the 2006 removal order and said he remained detained in Laos, with the ACLU pursuing his return.
+  now: An immigration judge ordered him removed in 2006. The court declined on Dec. 4, 2025 to order his return, recorded his release from jail in Laos, and the case was voluntarily dismissed without prejudice in January 2026.
+  why: 'Docs. 42 and 44: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf ; https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.44.0.pdf'
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The entry also discussed torture risk in Laos, persecution of minorities there and the Boasberg case.
+  now: Cut. The restraining order rests on the citizenship claim and the harm of immediate deportation.
+  why: 'Doc. 4: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.4.0.pdf'
+  found_by: editorial verification, 2026-12-23
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: October 24
+  qualifier: ''
+  span: that Respondents had removed Petitioner from the United States on October 24, the day
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c12
+  type: posture
+  value: would be futile
+  qualifier: ''
+  span: Petitioner returned to the United States, the practical effect of that return would be futile.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c13
+  type: posture
+  value: lacks jurisdiction
+  qualifier: ''
+  span: this Court lacks jurisdiction to entertain such a claim.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: quote
+  value: substantial claim of U.S. citizenship
+  qualifier: ''
+  span: substantial claim of U.S. citizenship
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.4.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: quote
+  value: immediately prohibited from removing Petitioner
+  qualifier: ''
+  span: persons acting on their behalf are immediately prohibited from removing Petitioner
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.4.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: date
+  value: '2006'
+  qualifier: ''
+  span: was ordered removed from the United States by an Immigration Judge in 2006.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: quote
+  value: 'The timeline is clear: the TRO was violated.'
+  qualifier: ''
+  span: 'The timeline is clear: the TRO was violated.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: quote
+  value: did not know of the TRO
+  qualifier: ''
+  span: The Court accepts that Respondents did not know of the TRO prior to Petitioner’s
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: date
+  value: December 4, 2025
+  qualifier: ''
+  span: Signed in Baton Rouge, Louisiana, on December 4, 2025.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: quote
+  value: Petitioner has been released from jail
+  qualifier: ''
+  span: Petitioner has been released from jail
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.42.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: date
+  value: January 14, 2026
+  qualifier: ''
+  span: Signed in Baton Rouge, Louisiana, on January 14, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.lamd.67482/gov.uscourts.lamd.67482.44.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: quote
+  value: was not served
+  qualifier: ''
+  span: said the judge's order keeping him in the country "was not served" to ICE until after Souvannarath had been deported.
+  url: https://www.nbcnews.com/news/us-news/judges-order-blocking-removal-man-us-wasnt-received-was-deported-dhs-s-rcna240739
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: posture
+  value: assault and unlawful possession of a firearm
+  qualifier: ''
+  span: was ordered to be deported in 2006 following convictions for "heinous crimes" — assault and unlawful possession of a firearm
+  url: https://www.nbcnews.com/news/us-news/judges-order-blocking-removal-man-us-wasnt-received-was-deported-dhs-s-rcna240739
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+verification: source-verified
 ---
 
-On October 25, 2025, Immigration and Customs Enforcement deported Chanthila "Shawn" Souvannarath, 44, to Laos in direct violation of a federal court order issued just one day earlier. Chief Judge Shelly D. Dick of the U.S. District Court for the Middle District of Louisiana had issued a temporary restraining order on October 23 explicitly prohibiting ICE from removing Souvannarath from the United States, finding that he had a "substantial claim of U.S. citizenship" and that immediate deportation would cause "irreparable harm." Despite this clear judicial command, ICE proceeded with the deportation on Friday, October 25.
+Immigration and Customs Enforcement removed Chanthila "Shawn" Souvannarath to Laos on October 24, 2025. The day before, Chief Judge Shelly D. Dick of the Middle District of Louisiana had ordered that he not be removed for 14 days. The order cited his "substantial claim of U.S. citizenship" and the irreparable harm of immediate deportation. He had filed the request without a lawyer.
 
-Souvannarath was born in a refugee camp in Thailand and entered the United States before his first birthday with lawful permanent residence status. He lived most of his life in Arab, Alabama, with his wife and five children. His father is a naturalized U.S. citizen, which under immigration law at the time would have allowed Souvannarath to claim derivative citizenship as a minor when his father naturalized and obtained sole custody. In a letter written from detention, Souvannarath stated: "I continuously lived in the United States since infancy, and I have always considered myself an American citizen."
+An immigration judge had ordered him removed in 2006. DHS said that order followed convictions for assault and unlawful possession of a firearm.
 
-In June 2025, Souvannarath was detained by ICE during what was supposed to be a routine annual immigration check-in. Two of his younger children were with him when he was taken into custody. At the time of detention, he was being held at the Camp 57 detention facility inside Louisiana's Angola prison, a former slave plantation that now operates as a maximum-security prison.
+DHS spokesperson Tricia McLaughlin said the court's order "was not served" to ICE until after he had been deported. On December 4, 2025, Judge Dick found: "The timeline is clear: the TRO was violated." She accepted that officials did not know of the order before he left and did not find malice.
 
-Judge Dick issued her temporary restraining order on October 23, 2025, ordering ICE to keep Souvannarath in the United States for 14 days while the court could fully adjudicate his claim to U.S. citizenship. The order came in response to a habeas corpus petition Souvannarath had filed pro se seeking recognition of his citizenship and release from detention. Despite the explicit court order, ICE deported him to Laos approximately 24 hours later, before the court could rule on the merits of his citizenship claim.
+She declined to order his return. The court said it lacked jurisdiction to decide his citizenship claim and that returning him would be futile. It noted that he had been released from jail in Laos.
 
-DHS spokesperson Tricia McLaughlin stated that the judge's order "was not served" to ICE until after the deportation had already occurred. She emphasized: "To the media's chagrin, there was no mistake." However, the ACLU of Louisiana, which represents Souvannarath, characterized the deportation as a "stunning violation of a federal court order" and filed a motion requesting his immediate return to the United States, calling the deportation "unlawful" and stating that ICE acted "in direct opposition to a federal court order."
-
-The deportation sent Souvannarath to Laos, where he faces significant risks of torture and persecution. Laos is a one-party authoritarian state in which the ruling Lao People's Revolutionary Party dominates all aspects of politics and systematically restricts fundamental civil and political rights, including freedom of speech, association, and peaceful assembly. According to the U.S. State Department's 2023 Country Reports on Human Rights Practices, Laos has significant human rights issues including credible reports of arbitrary or unlawful killings, cruel, inhuman, or degrading treatment or punishment by government officials, arbitrary arrest or detention, serious problems with the independence of the judiciary, and political prisoners.
-
-Genocide Watch classified Laos in March 2025 as Stage 8: Persecution, noting ongoing forced displacements, arbitrary arrests, enforced disappearances, and military attacks targeting minorities, particularly ethnic and religious groups. The Hmong minority in Laos remains under constant threat of persecution, facing enforced disappearances and military violence, with reports indicating that enforced isolation has led to widespread starvation, targeted violence, and severe rights violations. Christians faced persecution for practicing their religion, with an ethnic Khmu Christian pastor shot dead by unidentified men in July 2024.
-
-Human Rights Watch reported in 2025 that Laos has demonstrated a pattern of violating the international law principle of nonrefoulement, which prohibits returning anyone to a place where they would face a real risk of persecution, torture, or threat to life. In September 2023, Laos summarily deported prominent Chinese lawyer and human rights defender Lu Siwei to China in violation of nonrefoulement protections. Police also arrested 17 Myanmar nationals before transferring them to Myanmar where they were at risk of torture and other human rights violations.
-
-Legal experts expressed serious concerns about the constitutional implications of ICE defying a federal court order. Georgetown University constitutional law professor Steve Vladeck has stated that claims of blanket federal immunity for immigration agents are "wrong on its face" and that federal immigration agents cannot break the law with impunity. The Souvannarath deportation case is part of a broader pattern documented throughout 2025 of the Trump administration defying court orders related to immigration enforcement.
-
-This incident occurred just one month before the November 26, 2025 revelation that DHS Secretary Kristi Noem had personally made the decision to defy U.S. District Judge James Boasberg's order blocking deportation flights to El Salvador's notorious CECOT mega-prison. In that case, Judge Boasberg found probable cause for criminal contempt, stating that the government's actions "demonstrate a willful disregard" for his order and emphasizing that "The Constitution does not tolerate willful disobedience of judicial orders—especially by officials of a coordinate branch."
-
-In the Souvannarath case, the deportation of a man with a substantial citizenship claim to a country documented as engaging in torture, arbitrary detention, and persecution of minorities raises profound questions about the administration's respect for judicial authority and commitment to protecting individuals from torture and human rights violations. As of the deportation, Souvannarath remained detained in Laos, separated from his wife and five children in the United States, unable to present his citizenship claim to the federal court that had ordered him kept in the country precisely for that purpose.
-
-The ACLU of Louisiana continues to pursue legal options to secure Souvannarath's return to the United States, arguing that the deportation violated both the federal court's explicit order and fundamental principles of due process. The case highlights the tension between the executive branch's immigration enforcement priorities and the judicial branch's authority to protect individual rights and ensure due process under the Constitution.
+What happened next: the case was voluntarily dismissed without prejudice on January 14, 2026.
