@@ -4,7 +4,7 @@ id: 2025-09-10--saline-township-denies-then-sued-into-settlement-datacenter-rezo
 date: '2025-09-10'
 title: Saline Township Board Votes 4-1 to Deny Data Center Rezoning; Developer and Landowners Sue, and the Township Settles by Consent Judgment
 importance: 8
-status: reported
+status: confirmed
 tags:
 - datacenter-buildout
 - local-resistance
@@ -52,7 +52,7 @@ corrections:
   now: The board voted on Sept. 10; the suit was filed Sept. 12; Judge Julia Owdziej signed the consent judgment on Oct. 15.
   why: https://salinetownship.org/wp-content/uploads/2026/09/SalineDataCenterConsentJudgmentFinalExecutionCopy492124804975v1.pdf
   found_by: editorial verification, 2026-12-24
-verification: captured
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -137,10 +137,8 @@ claims:
 - id: c9
   type: date
   value: October 1, 2025
-  qualifier: Special Meeting
-  span: 'Special Meeting
-
-    October 1, 2025'
+  qualifier: 7:00 PM
+  span: on October 1, 2025, at 7:00 PM at the Saline Town
   url: https://salinetownship.org/wp-content/uploads/2026/07/TB-October-Special-2025-Minutes.pdf
   read: fetched
   source_kind: primary
@@ -164,6 +162,56 @@ claims:
   url: https://planetdetroit.org/2025/10/saline-data-center-settlement/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: posture
+  value: Master Plan
+  qualifier: farmland
+  span: Approval undermines the Master Plan's farmland and environmental preservation
+  url: https://salinetownship.org/wp-content/uploads/2026/10/1777664205_2025.09.10-ST-TB-Minutes-with-attachment.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c13
+  type: posture
+  value: farmland
+  qualifier: loss
+  span: Approval will result in the loss of at least 250 acres of farmland.
+  url: https://salinetownship.org/wp-content/uploads/2026/10/1777664205_2025.09.10-ST-TB-Minutes-with-attachment.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c14
+  type: posture
+  value: emergency
+  qualifier: respond
+  span: emergency responders do not have the equipment and training to respond to a ﬁre or
+  url: https://salinetownship.org/wp-content/uploads/2026/10/1777664205_2025.09.10-ST-TB-Minutes-with-attachment.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c15
+  type: posture
+  value: noise
+  qualifier: noise
+  span: An intensive industrial use and noise from the data center equipment would
+  url: https://salinetownship.org/wp-content/uploads/2026/10/1777664205_2025.09.10-ST-TB-Minutes-with-attachment.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c16
+  type: posture
+  value: denies any
+  qualifier: liability
+  span: The Township denies any liability to Plaintiffs.
+  url: https://salinetownship.org/wp-content/uploads/2026/09/SalineDataCenterConsentJudgmentFinalExecutionCopy492124804975v1.pdf
+  read: fetched
+  source_kind: primary
   outcome: verified
   checked: '2026-12-24'
 ---

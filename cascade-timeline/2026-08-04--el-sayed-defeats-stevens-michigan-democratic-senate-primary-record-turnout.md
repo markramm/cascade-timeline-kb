@@ -4,7 +4,7 @@ id: 2026-08-04--el-sayed-defeats-stevens-michigan-democratic-senate-primary-reco
 date: '2026-08-04'
 title: El-Sayed Wins Michigan's Democratic Senate Primary, 744,952 Votes to Stevens' 731,160, After AIPAC's Super PAC Spent Heavily on the Race
 importance: 8
-status: reported
+status: confirmed
 tags:
 - electoral-politics
 - michigan
@@ -52,7 +52,7 @@ corrections:
   now: Those totals are removed as unbound. Spending is now stated by spender from FEC records and Al Jazeera.
   why: https://www.fec.gov/files/bulk-downloads/2026/independent_expenditure_2026.csv
   found_by: editorial verification, 2026-12-24
-verification: captured
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -62,7 +62,7 @@ claims:
   url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
   read: fetched
   source_kind: primary
-  outcome: unreachable
+  outcome: verified
   checked: '2026-12-24'
 - id: c2
   type: figure
@@ -78,7 +78,7 @@ claims:
   url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
   read: fetched
   source_kind: primary
-  outcome: unreachable
+  outcome: verified
   checked: '2026-12-24'
 - id: c3
   type: figure
@@ -94,7 +94,7 @@ claims:
   url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
   read: fetched
   source_kind: primary
-  outcome: unreachable
+  outcome: verified
   checked: '2026-12-24'
 - id: c4
   type: figure
@@ -110,7 +110,7 @@ claims:
   url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
   read: fetched
   source_kind: primary
-  outcome: unreachable
+  outcome: verified
   checked: '2026-12-24'
 - id: c5
   type: figure
@@ -122,8 +122,50 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-24'
+- id: c6
+  type: figure
+  value: 48.45%
+  qualifier: EL-SAYED
+  span: 'DEMOCRATIC
+
+    EL-SAYED, ABDUL
+
+    744,952
+
+    48.45%'
+  url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: figure
+  value: 47.55%
+  qualifier: STEVENS
+  span: 'DEMOCRATIC
+
+    STEVENS, HALEY
+
+    731,160
+
+    47.55%'
+  url: https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: figure
+  value: $17m
+  qualifier: A Stronger Michigan
+  span: The largest non-AIPAC spender in the race is a newly formed group called A Stronger Michigan with more than $17m.
+  url: https://www.aljazeera.com/news/2026/8/2/how-much-has-aipac-spent-against-michigans-abdul-el-sayed-and-why
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 ---
 
-Abdul El-Sayed defeated Rep. Haley Stevens in Michigan's Democratic U.S. Senate primary on Aug. 4, 2026. Official state results give El-Sayed 744,952 votes (48.45%), Stevens 731,160 (47.55%) and state Sen. Mallory McMorrow 61,516 (4%).
+Abdul El-Sayed defeated Rep. Haley Stevens in Michigan's Democratic U.S. Senate primary. Official state results give El-Sayed 744,952 votes (48.45%), Stevens 731,160 (47.55%) and state Sen. Mallory McMorrow 61,516.
 
-United Democracy Project, the super PAC that AIPAC directs, had spent $30,638,639.63 on the race as of the evening of Aug. 1, Al Jazeera reported from FEC data. A second super PAC, A Stronger Michigan, also reported spending to support Stevens.
+United Democracy Project, the super PAC that AIPAC directs, had spent $30,638,639.63 on the race, Al Jazeera reported from FEC data. Al Jazeera put A Stronger Michigan, the largest non-AIPAC spender in the race, at more than $17m.

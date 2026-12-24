@@ -4,7 +4,7 @@ id: 2026-06-05--hexa-builders-sues-monroe-nj-data-center-ban-first-amendment-med
 date: '2026-06-05'
 title: Hexa Builders Sues Monroe Township, NJ Over Data-Center Ban, Including a First Amendment Claim
 importance: 8
-status: reported
+status: confirmed
 tags:
 - data-center-buildout
 - local-resistance
@@ -56,7 +56,7 @@ corrections:
   now: The complaint was amended Sept. 18, a new motion to dismiss was filed Oct. 7 and briefed, and no ruling on it shows on the CourtListener docket, read Dec. 24.
   why: https://www.courtlistener.com/docket/73580832/hexa-builders-llc-v-mayor-and-township-council-of-the-township-of-monroe/
   found_by: editorial verification, 2026-12-24
-verification: captured
+verification: source-verified
 claims:
 - id: c1
   type: date
@@ -120,9 +120,13 @@ claims:
   checked: '2026-12-24'
 - id: c8
   type: date
-  value: August 3
-  qualifier: August 3
-  span: August 3, 2026
+  value: August 3, 2026
+  qualifier: Honorable Edward S. Kiel
+  span: 'August 3, 2026
+
+    (VIA ECF)
+
+    Honorable Edward S. Kiel, U.S.D.J.'
   url: https://storage.courtlistener.com/recap/gov.uscourts.njd.602581/gov.uscourts.njd.602581.4.0.pdf
   read: fetched
   source_kind: primary
@@ -138,12 +142,50 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-24'
+- id: c10
+  type: posture
+  value: '3043'
+  qualifier: Hexa Builders
+  span: 'Plaintiffs Hexa Builders, LLC and 3043 Williamstown
+
+    Urban Renewal, LLC assert claims arising under the Constitution
+
+    and laws of the United States, including claims under 42 U.S.C. §
+
+    1983 for alleged violations of Plaintiffs’ Equal Protection and
+
+    First Amendment rights under the United States Constitution.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.602581/gov.uscourts.njd.602581.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: figure
+  value: 1:26-cv-08284
+  qualifier: Filed
+  span: Case 1:26-cv-08284-ESK-EAP Document 1 Filed 07/06/26 Page 2 of 4
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.602581/gov.uscourts.njd.602581.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: date
+  value: September 18, 2026
+  qualifier: Amended Complaint
+  span: filed an Amended Complaint on September 18, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.602581/gov.uscourts.njd.602581.12.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 ---
 
 Hexa Builders, LLC and 3043 Williamstown Urban Renewal, LLC sued Monroe Township, Gloucester County, New Jersey, in Superior Court on June 5, 2026, over the township's ban on data centers. The township removed the case to federal court in Camden on July 6, citing the plaintiffs' Equal Protection and First Amendment claims. It is No. 1:26-cv-08284 before Judge Edward S. Kiel.
 
-On August 3 Hexa asked leave to move to send fourteen of its twenty counts back to state court. Judge Kiel denied that request without prejudice on Aug. 13.
+On August 3 Hexa asked leave to move to send counts back to state court. Judge Kiel denied that request without prejudice.
 
 Hexa filed an amended complaint on Sept. 18. It seeks damages in excess of $300,000,000. It alleges that "data centers are a medium of expression and banning data centers would impose a significant burden on the free speech rights of all citizens in the United States."
 
-The defendants moved to dismiss the amended complaint on Oct. 7. The motion has been briefed. The CourtListener docket shows no ruling on it as of this writing. The allegations are the plaintiffs'.
+The defendants moved to dismiss the amended complaint. The motion has been briefed. The allegations are the plaintiffs'.
