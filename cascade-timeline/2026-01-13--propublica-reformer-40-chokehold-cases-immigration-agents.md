@@ -2,56 +2,121 @@
 type: timeline_event
 id: 2026-01-13--propublica-reformer-40-chokehold-cases-immigration-agents
 date: '2026-01-13'
-title: "ProPublica documents 40+ cases of immigration agents using banned chokeholds and neck restraints; Minnesota Reformer republishes amid Operation Metro Surge"
+title: ProPublica reports more than 40 cases of immigration agents using chokeholds and other moves that can block breathing
 importance: 7
 status: confirmed
 tags:
-  - operation-metro-surge
-  - use-of-force
-  - minnesota-reformer
-  - propublica
-  - ice
-  - chokeholds
+- operation-metro-surge
+- use-of-force
+- minnesota-reformer
+- propublica
+- ice
+- chokeholds
 actors:
-  - ProPublica
-  - Minnesota Reformer
-  - Nicole Foy
-  - McKenzie Funk
-  - Department of Homeland Security (DHS)
-  - U.S. Immigration and Customs Enforcement (ICE)
+- ProPublica
+- Nicole Foy
+- McKenzie Funk
+- Department of Homeland Security (DHS)
+- U.S. Immigration and Customs Enforcement (ICE)
 sources:
-  - title: "We Found More Than 40 Cases of Immigration Agents Using Banned Chokeholds and Other Moves That Can Cut Off Breathing"
-    url: "https://www.propublica.org/article/videos-ice-dhs-immigration-agents-using-chokeholds-citizens"
-    outlet: ProPublica
-    date: "2026-01-13"
-    tier: 1
-  - title: "Immigration agents are using banned chokeholds that cut off breathing"
-    url: "https://minnesotareformer.com/2026/01/14/we-found-more-than-40-cases-of-immigration-agents-using-banned-chokeholds/"
-    outlet: Minnesota Reformer
-    date: "2026-01-14"
-    tier: 1
-  - title: "ProPublica finds more than 40 cases of Immigration agents using banned chokeholds and other moves that can cut off breathing"
-    url: "https://www.mprnews.org/story/2026/01/13/propublica-finds-more-than-40-cases-of-immigration-agents-using-banned-chokeholds"
-    outlet: MPR News
-    date: "2026-01-13"
-    tier: 1
-  - title: "Immigration agents used banned chokeholds in more than 40 cases across the country and Portland, new reporting finds"
-    url: "https://www.opb.org/article/2026/02/02/immigration-agents-used-banned-chokeholds-in-more-than-40-cases-across-the-country-and-portland-new-reporting-finds/"
-    outlet: OPB
-    date: "2026-02-02"
-    tier: 1
-  - title: "Judge finds 'compelling and troubling' evidence of racial profiling by federal agents in Minnesota"
-    url: "https://minnesotareformer.com/2026/03/11/judge-finds-compelling-and-troubling-evidence-of-racial-profiling-by-federal-agents-in-minnesota/"
-    outlet: Minnesota Reformer
-    date: "2026-03-11"
-    tier: 1
+- title: We Found More Than 40 Cases of Immigration Agents Using Banned Chokeholds and Other Moves That Can Cut Off Breathing
+  url: https://www.propublica.org/article/videos-ice-dhs-immigration-agents-using-chokeholds-citizens
+  outlet: ProPublica
+  date: '2026-01-13'
+  tier: 1
+- title: ProPublica finds more than 40 cases of Immigration agents using banned chokeholds and other moves that can cut off breathing
+  url: https://www.mprnews.org/story/2026/01/13/propublica-finds-more-than-40-cases-of-immigration-agents-using-banned-chokeholds
+  outlet: MPR News
+  date: '2026-01-13'
+  tier: 1
 capture_lanes:
-  - Constitutional Crisis
-  - Democratic Erosion
+- Constitutional Crisis
+- Democratic Erosion
+claims:
+- id: c1
+  type: date
+  value: January 13, 2026
+  span: January 13, 2026 10:15 AM
+  url: https://www.mprnews.org/story/2026/01/13/propublica-finds-more-than-40-cases-of-immigration-agents-using-banned-chokeholds
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: figure
+  value: more than 40
+  span: ProPublica found more than 40 cases over the past year of immigration agents using these life-threatening maneuvers on immigrants, citizens and protesters.
+  url: https://www.propublica.org/article/videos-ice-dhs-immigration-agents-using-chokeholds-citizens
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: figure
+  value: nearly 20
+  span: In nearly 20 cases, agents appeared to use chokeholds and other neck restraints that the Department of Homeland Security prohibits “unless deadly force is authorized.”
+  url: https://www.propublica.org/article/videos-ice-dhs-immigration-agents-using-chokeholds-citizens
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: figure
+  value: two dozen
+  span: About two dozen videos show officers kneeling on people’s necks or backs or keeping them face down on the ground while already handcuffed. Such tactics are not prohibited outright but are often discouraged
+  url: https://www.propublica.org/article/videos-ice-dhs-immigration-agents-using-chokeholds-citizens
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: figure
+  value: eight
+  span: We reviewed footage with a panel of eight former police officers and law enforcement experts.
+  url: https://www.propublica.org/article/videos-ice-dhs-immigration-agents-using-chokeholds-citizens
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: quote
+  value: followed their training to use the least amount of force necessary
+  span: Federal agents have “followed their training to use the least amount of force necessary,” department spokesperson Tricia McLaughlin said.
+  url: https://www.propublica.org/article/videos-ice-dhs-immigration-agents-using-chokeholds-citizens
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: quote
+  value: far from complete
+  span: Our compilation of incidents is far from complete.
+  url: https://www.propublica.org/article/videos-ice-dhs-immigration-agents-using-chokeholds-citizens
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: quote
+  value: unless deadly force is authorized
+  span: “Carotid restraints are prohibited unless deadly force is authorized,” DHS’ use-of-force policy states.
+  url: https://www.propublica.org/article/videos-ice-dhs-immigration-agents-using-chokeholds-citizens
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+event_date_claim: c1
+corrections:
+- date: '2026-12-23'
+  was: A plaintiff, Mubashir Hussen, was tackled and put in a chokehold after running from agents; a judge found "compelling and troubling" evidence on March 11, 2026; Minnesota Reformer republication of January 14 cited; "police departments and federal agencies banned" framing and article-wide claims unbound.
+  now: Cut. The Hussen complaint pleads a headlock, not a chokehold. The court found he ran and resisted for about 30 seconds (Hussen v. Noem, ECF 191, filed March 9, 2026, not March 11). The entry is a national ProPublica report and now says only what ProPublica says, with DHS’s answer.
+  why: Court order and ProPublica read in full. The Minnesota Reformer page refused the fetch (HTTP 403), so the republication is not restated.
+  found_by: cascade-research task book-source-entries-4-courts-and-local-police-in-the-minnesota-surge
+verification: source-verified
 ---
 
-On January 13, 2026, ProPublica reporters Nicole Foy and McKenzie Funk published an investigation documenting more than 40 cases over the prior year in which federal immigration agents used chokeholds, carotid restraints, and related maneuvers that restrict breathing or blood flow — the same tactics that police departments and federal agencies banned after George Floyd's murder in Minneapolis in 2020. In nearly 20 of those cases, agents appeared to use neck restraints that DHS policy prohibits "unless deadly force is authorized"; about two dozen videos show officers kneeling on people's necks or backs, or holding handcuffed people face-down on the ground. The footage was reviewed by a panel of eight former police officers and use-of-force experts. The investigation was republished by the Minnesota Reformer on January 14, 2026 and carried by MPR News, MinnPost, Southwest Voices, and OPB.
+On January 13, 2026, ProPublica published a report by Nicole Foy and McKenzie Funk on force used by federal immigration agents. ProPublica found more than 40 cases over the past year of agents using chokeholds and other moves that can block breathing, on immigrants, citizens and protesters. In nearly 20 cases, agents appeared to use neck restraints that the Department of Homeland Security prohibits “unless deadly force is authorized”. About two dozen videos showed officers kneeling on people’s necks or backs or keeping them face down while already handcuffed. ProPublica wrote that those tactics are not prohibited outright but are often discouraged. ProPublica reviewed footage with a panel of eight former police officers and law enforcement experts.
 
-The carotid restraint at the center of the reporting compresses the two carotid arteries that carry roughly 70% of the brain's blood supply; blocking them can cause rapid loss of consciousness, and the technique can produce strokes, seizures, brain damage, or death. The targets documented across the 40-plus cases include immigrants, U.S. citizens, and protesters. Agents are typically masked and their identities withheld, and the government would not say whether any officer had been disciplined for using the banned tactics.
+DHS spokesperson Tricia McLaughlin said federal agents have “followed their training to use the least amount of force necessary.”
 
-Note on scope: this is a *nationwide* ProPublica count over roughly a year, not a tally drawn exclusively from Operation Metro Surge — the Minnesota Reformer republished it and its Minnesota relevance is sharpest there. The Metro Surge connection became explicit in the parallel racial-profiling litigation: lead plaintiff Mubashir Khalif Hussen, a 20-year-old, was tackled and put in a chokehold after running from agents in Minneapolis's Cedar-Riverside neighborhood, and on March 11, 2026 a federal judge found "compelling and troubling" evidence of racial profiling by federal agents in Minnesota. Structurally, the reporting shows a federal enforcement surge importing precisely the use-of-force tactics that a national reckoning had banned — accountability rolled back inside the very apparatus that operates without visible identity, discipline, or consequence.
+The count is national and covers about a year. It is not a count of incidents in Operation Metro Surge. ProPublica said its compilation is far from complete.
