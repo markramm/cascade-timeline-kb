@@ -171,4 +171,4 @@ case-name attribution and Local Cops, Local Crimes Act characterization are corr
 [[2026-08-27--ny-287g-compliance-deadline-passes-state-sues-rensselaer-corrected-roster]]
 (12-agency roster and per-agency status this pass extends)
 
-[[2026-08-26--ny-ag-james-subpoenas-counties-defying-287g-termination-law]]
+[[2026-08-19--ny-ag-james-subpoenas-counties-defying-287g-termination-law]]

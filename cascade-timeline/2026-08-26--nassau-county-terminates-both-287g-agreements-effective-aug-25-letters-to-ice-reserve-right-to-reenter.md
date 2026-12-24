@@ -75,4 +75,4 @@ claims:
 
 **What this entry does not establish.** Both pages are local news, not the letters themselves. ICE's own participating-agencies roster is a spreadsheet that this check cannot read as page text, so whether and when ICE dropped the Nassau rows is recorded in the research work log, not here.
 
-Related: [[2026-08-29--ny-287g-docket-verified-united-states-v-russo-nassau-still-on-ice-roster]], [[2026-08-26--ny-ag-james-subpoenas-counties-defying-287g-termination-law]].
+Related: [[2026-08-29--ny-287g-docket-verified-united-states-v-russo-nassau-still-on-ice-roster]], [[2026-08-19--ny-ag-james-subpoenas-counties-defying-287g-termination-law]].

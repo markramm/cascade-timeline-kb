@@ -124,7 +124,7 @@ sources:
 summary: Bolts reports that seven Virginia sheriffs are stopping use of their 287(g) authority, and an eighth is suspending it, after a federal appeals court lifted an injunction in late November and let House Bill 1441 take effect.
 related_events:
 - 2026-03-25--new-jersey-governor-sherrill-signs-law-barring-local-287g-agreements-bolts-counts-tenth-state
-- 2026-08-26--ny-ag-james-subpoenas-counties-defying-287g-termination-law
+- 2026-08-19--ny-ag-james-subpoenas-counties-defying-287g-termination-law
 - 2026-12-01--texas-sb-8-deadline-sheriffs-287g-agreements-ice-grant-program-repeal-bills
 ---
 
@@ -132,4 +132,4 @@ Seven Virginia sheriffs told Bolts they are stopping use of their authority to e
 
 The Loudoun County Sheriff's Office, the biggest local department in Virginia in the program, has turned over at least 300 immigrants to ICE this year, a spokesperson said. Some sheriffs say they will stay in. "In Virginia, the sheriffs do not work for the governor," Alleghany County Sheriff Kyle Moore told Bolts. ICE did not respond to requests for comment.
 
-Other state limits on 287(g): [[2026-03-25--new-jersey-governor-sherrill-signs-law-barring-local-287g-agreements-bolts-counts-tenth-state]]; [[2026-08-26--ny-ag-james-subpoenas-counties-defying-287g-termination-law]]. The opposite pressure in Texas: [[2026-12-01--texas-sb-8-deadline-sheriffs-287g-agreements-ice-grant-program-repeal-bills]].
+Other state limits on 287(g): [[2026-03-25--new-jersey-governor-sherrill-signs-law-barring-local-287g-agreements-bolts-counts-tenth-state]]; [[2026-08-19--ny-ag-james-subpoenas-counties-defying-287g-termination-law]]. The opposite pressure in Texas: [[2026-12-01--texas-sb-8-deadline-sheriffs-287g-agreements-ice-grant-program-repeal-bills]].

@@ -332,7 +332,7 @@ The Obadal nomination sits beside other personnel placements from the Thiel netw
 - Michael Obadal (Anduril) to Army Under Secretary (this entry)
 - Jim O'Neill to HHS Deputy Secretary ([[hhs-palantir-cluster]] reference)
 
-Dates for the other placements, and for Founders Fund's investment in Anduril's Series G ([[2025-06-05--anduril-30-billion-valuation-autonomous-weapons-at-scale]]), are carried in the linked entries and are not restated here. The legs of the temporal-coupling pattern in [[thiel-surveillance-empire-2003-2026-twenty-three-year-vertical-integration]] are sourced unevenly, and the link between them is our inference, not a documented one.
+Dates for the other placements, and for Founders Fund's investment in Anduril's Series G ([[2025-06-05--anduril-30-billion-valuation]]), are carried in the linked entries and are not restated here. The legs of the temporal-coupling pattern in [[thiel-surveillance-empire-2003-2026-twenty-three-year-vertical-integration]] are sourced unevenly, and the link between them is our inference, not a documented one.
 
 ## Research Gaps
 
@@ -351,7 +351,7 @@ Dates for the other placements, and for Founders Fund's investment in Anduril's 
 - [[anduril]]
 - [[2025-02-11--anduril-takes-over-microsoft-ivas-22b-army-headset]]
 - [[2025-03-12--anduril-642m-marine-corps-counter-drone-contract]]
-- [[2025-06-05--anduril-30-billion-valuation-autonomous-weapons-at-scale]]
+- [[2025-06-05--anduril-30-billion-valuation]]
 - [[2026-03-13--anduril-20-billion-army-enterprise-contract]]
 - [[2026-03-05--propublica-palantir-search-141-results]]
 

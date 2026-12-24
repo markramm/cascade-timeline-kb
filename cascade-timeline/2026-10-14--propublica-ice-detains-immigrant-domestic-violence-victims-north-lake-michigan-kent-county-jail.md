@@ -152,7 +152,7 @@ actors:
 - Migladys Bermudez
 lane: immigration-enforcement-violence
 related_events:
-- 2026-08-26--ny-ag-james-subpoenas-counties-defying-287g-termination-law
+- 2026-08-19--ny-ag-james-subpoenas-counties-defying-287g-termination-law
 coverage:
 - daily-capture-reports/feed/2026-10-14--domestic-violence-victims-ice-north-lake-michigan-287g-oct2026.md
 sources:
