@@ -2,9 +2,10 @@
 type: timeline_event
 id: 2020-02-05--senate-acquits-trump-romney-breaks-ranks
 date: 2020-02-05
-title: Senate Acquits Trump Despite Proven Abuse of Power; Romney Only Republican to Convict
+title: Senate acquits Trump on both impeachment articles; Romney votes to convict on abuse of power
 importance: 10
 status: confirmed
+location: Washington, D.C.
 tags:
 - first-impeachment
 - senate-trial
@@ -16,49 +17,169 @@ actors:
 - Mitt Romney
 - Donald Trump
 - Senate Republicans
-sources:
-- url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00034.htm
-  title: 'Senate Vote 34 - Article I: Abuse of Power'
-  date: 2020-02-05
-  tier: 1
-  outlet: U.S. Senate
-- url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00035.htm
-  title: 'Senate Vote 35 - Article II: Obstruction of Congress'
-  date: 2020-02-05
-  tier: 1
-  outlet: U.S. Senate
-- url: https://www.c-span.org/video/?469080-1/senate-acquits-president-trump-abuse-power-charge
-  title: Senate Acquits President Trump on Abuse of Power Charge
-  date: 2020-02-05
-  tier: 1
-  outlet: C-SPAN
-- url: https://www.npr.org/2020/02/05/803251156/read-sen-mitt-romneys-full-speech-on-his-vote-to-convict-trump
-  title: Read Sen. Mitt Romney's Full Speech On His Vote To Convict Trump
-  date: 2020-02-05
-  tier: 1
-  outlet: NPR
 capture_lanes:
 - Executive Power Expansion
 - Systematic Corruption
 - Electoral Manipulation
+sources:
+- title: 'Roll call vote 33: Article I, Abuse of Power'
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00033.htm
+  outlet: U.S. Senate
+  date: '2020-02-05'
+  tier: 1
+- title: 'Roll call vote 34: Article II, Obstruction of Congress'
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00034.htm
+  outlet: U.S. Senate
+  date: '2020-02-05'
+  tier: 1
+- title: Mitt Romney says he'll vote to convict Trump of impeachment on first article
+  url: https://www.wbur.org/news/2020/02/05/mitt-romney-says-hell-vote-to-convict-trump-of-impeachment-on-first-article
+  outlet: WBUR
+  date: '2020-02-05'
+  tier: 2
+- title: Romney Makes History By Crossing Party Lines In Impeachment Vote
+  url: https://www.kuer.org/politics/2020-02-05/romney-makes-history-by-crossing-party-lines-in-impeachment-vote
+  outlet: KUER
+  date: '2020-02-05'
+  tier: 2
+- title: Trump barrels into 2020 campaign emboldened after acquittal
+  url: https://www.pbs.org/newshour/politics/trump-barrels-into-2020-campaign-emboldened-after-acquittal
+  outlet: PBS News (Associated Press)
+  date: '2020-02-06'
+  tier: 2
+- title: Tweets of February 5, 2020
+  url: https://www.presidency.ucsb.edu/documents/tweets-february-5-2020
+  outlet: The American Presidency Project
+  date: '2020-02-05'
+  tier: 1
+corrections:
+- date: '2026-12-24'
+  was: The sources gave Senate vote 34 as Article I and vote 35 as Article II.
+  now: Article I is vote 33 and Article II is vote 34. Vote 35 is an unrelated cloture vote on Feb. 10.
+  why: 'U.S. Senate roll calls: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00033.htm'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The title said "despite proven abuse of power" and the body carried conclusions about motive, a video of Trump remaining president, a CPAC disinvitation and other lines with no claim.
+  now: The entry records the votes, Romney's stated reasons and Trump's response. Unbound lines are cut.
+  why: 'Senate roll calls and WBUR: https://www.wbur.org/news/2020/02/05/mitt-romney-says-hell-vote-to-convict-trump-of-impeachment-on-first-article'
+  found_by: editorial verification, 2026-12-24
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: February 5, 2020
+  qualifier: ''
+  span: 'Vote Date: February 5, 2020, 04:09 PM Required For Majority: 2/3 Vote Result: Not Guilty'
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00033.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: figure
+  value: '48'
+  qualifier: ''
+  span: Vote Counts Guilty 48 Not Guilty 52 *Information compiled
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00033.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: figure
+  value: '52'
+  qualifier: ''
+  span: Vote Counts Guilty 48 Not Guilty 52 *Information compiled
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00033.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: figure
+  value: '47'
+  qualifier: ''
+  span: Vote Counts Guilty 47 Not Guilty 53 *Information compiled
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00034.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: figure
+  value: '53'
+  qualifier: ''
+  span: Vote Counts Guilty 47 Not Guilty 53 *Information compiled
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00034.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: posture
+  value: Romney (R-UT), Guilty
+  qualifier: ''
+  span: Romney (R-UT), Guilty Rosen (D-NV), Guilty Rounds (R-SD), Not Guilty
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00033.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: posture
+  value: Romney (R-UT), Not Guilty
+  qualifier: ''
+  span: Romney (R-UT), Not Guilty Rosen (D-NV), Guilty Rounds (R-SD), Not Guilty
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00034.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: attribution
+  value: first senator in history to vote to remove a President of his or her own party
+  qualifier: ''
+  span: The vote also reportedly makes Romney the first senator in history to vote to remove a President of his or her own party.
+  url: https://www.kuer.org/politics/2020-02-05/romney-makes-history-by-crossing-party-lines-in-impeachment-vote
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: quote
+  value: The president asked a foreign government to investigate his political rival. The president withheld vital military funds from that government to press it to do so.
+  qualifier: ''
+  span: The president asked a foreign government to investigate his political rival. The president withheld vital military funds from that government to press it to do so.
+  url: https://www.wbur.org/news/2020/02/05/mitt-romney-says-hell-vote-to-convict-trump-of-impeachment-on-first-article
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: quote
+  value: guilty of an appalling abuse of public trust
+  qualifier: ''
+  span: the president is guilty of an appalling abuse of public trust.
+  url: https://www.wbur.org/news/2020/02/05/mitt-romney-says-hell-vote-to-convict-trump-of-impeachment-on-first-article
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: quote
+  value: our Country's VICTORY on the Impeachment Hoax!
+  qualifier: ''
+  span: Trump tweeted after the Senate vote that he would mark his acquittal with a statement to the nation at noon Thursday to "discuss our Country's VICTORY on the Impeachment Hoax!"
+  url: https://www.pbs.org/newshour/politics/trump-barrels-into-2020-campaign-emboldened-after-acquittal
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 ---
 
-The Senate voted to acquit President Donald Trump on both impeachment articles on February 5, 2020, despite overwhelming evidence that he abused his power by pressuring Ukraine to announce investigations into Joe Biden while withholding military aid. On Article I (Abuse of Power), the vote was 48-52, with Senator Mitt Romney becoming the first senator in U.S. history to vote to convict a president of his own party. On Article II (Obstruction of Congress), the vote was 47-53, with all Republicans voting to acquit. The acquittal came after a trial without witnesses or documents, conducted with the outcome predetermined by Senate Republicans who prioritized partisan loyalty over constitutional duty.
+On February 5, 2020, the Senate acquitted President Trump on both articles of impeachment. The vote on abuse of power was 48 guilty, 52 not guilty. The vote on obstruction of Congress was 47 guilty, 53 not guilty.
 
-## Background
+Senator Mitt Romney of Utah, a Republican, voted guilty on abuse of power and not guilty on obstruction. Romney was reportedly the first senator to vote to remove a president of his own party. In his floor speech he said: "The president asked a foreign government to investigate his political rival. The president withheld vital military funds from that government to press it to do so."
 
-The acquittal was never in doubt after the 51-49 vote against witnesses on January 31. Senate Republicans had made clear they would protect Trump regardless of evidence, with many acknowledging his misconduct while arguing it didn't warrant removal. The trial concluded after House impeachment managers presented overwhelming evidence from career diplomats, military officers, and national security officials that Trump solicited foreign interference in a U.S. election and obstructed Congress's investigation. Trump's legal team responded by attacking the process, questioning witnesses' motives, and arguing the president's conduct was acceptable.
-
-Romney's decision to vote guilty on Article I represented an extraordinary break with partisan expectations. In a powerful Senate floor speech delivered hours before the vote, Romney invoked his religious faith and constitutional oath, stating: "The grave question the Constitution tasks senators to answer is whether the President committed an act so extreme and egregious that it rises to the level of a high crime and misdemeanor. Yes, he did." Romney concluded that Trump was "guilty of an appalling abuse of public trust," citing Trump's pressure on Ukraine to "investigate a political rival" while withholding aid. Romney's vote made Trump's acquittal bipartisan in its opposition—the first impeachment acquittal to include votes from both parties against the president.
-
-Romney's speech detailed why he believed conviction was required: "The President asked a foreign government to investigate his political rival. The President withheld vital military funds from that government to press it to do so. The President delayed funds for an American ally at war with Russian invaders. The President's purpose was personal and political." He acknowledged the political cost: "I'm aware that there are people in my party and in my state who will strenuously disapprove of my decision, and in some quarters, I will be vehemently denounced." Indeed, Trump immediately attacked Romney on Twitter, and the Conservative Political Action Conference disinvited him.
-
-## Significance
-
-The Senate's acquittal established a devastating precedent: a president can abuse power for personal political gain without consequences as long as his party controls enough Senate seats to prevent conviction. The acquittal came despite facts that were largely undisputed—Trump pressured Ukraine to announce Biden investigations, withheld military aid, and obstructed Congress. Even Republicans who voted to acquit acknowledged the misconduct; they simply argued it didn't warrant removal or that voters should decide Trump's fate in the 2020 election (the very election Trump was trying to corrupt).
-
-Romney's vote to convict on abuse of power—while voting to acquit on obstruction of Congress—provided a moment of constitutional conscience amid partisan capitulation. His speech articulated what Republican senators privately acknowledged but refused to state publicly: Trump's conduct was indefensible and represented exactly the kind of abuse of power the Founders designed impeachment to address. Romney's citation of his Mormon faith and his father's example demonstrated that some Republicans still recognized a duty higher than partisan loyalty, even as the rest of his caucus abandoned that principle.
-
-The acquittal emboldened Trump to continue abusing power and undermining democratic norms. Within hours of the vote, Trump tweeted a video suggesting he would remain president indefinitely, and within two days he fired Lt. Col. Vindman and Ambassador Sondland in blatant retaliation for their truthful testimony. The Senate's failure to hold Trump accountable sent a clear message that he could violate his oath of office without consequences, contributing directly to his subsequent attempts to overturn the 2020 election and his role in inciting the January 6, 2021 insurrection.
-
-The first impeachment trial revealed that impeachment—intended by the Founders as a crucial check on presidential power—had become a dead letter in an era of extreme partisan polarization. When Alexander Hamilton wrote in Federalist 65 that senators would be able to overcome partisan considerations when judging impeachments, he could not have anticipated a political environment where partisan identity became more important than constitutional duty. The acquittal demonstrated that a president could commit the exact abuses the impeachment power was designed to prevent and face no consequences as long as 34 senators prioritized party over country. This failure of accountability would have catastrophic consequences for American democracy in the months and years that followed.
+He called Trump "guilty of an appalling abuse of public trust." Trump wrote that he would make a statement the next day about "our Country's VICTORY on the Impeachment Hoax!"

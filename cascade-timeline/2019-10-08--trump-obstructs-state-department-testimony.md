@@ -2,9 +2,10 @@
 type: timeline_event
 id: 2019-10-08--trump-obstructs-state-department-testimony
 date: 2019-10-08
-title: Trump Blocks Ambassador Sondland Testimony, Declares Total Obstruction of Congress
+title: State Department blocks Sondland deposition as White House refuses to take part in impeachment inquiry
 importance: 9
 status: confirmed
+location: Washington, D.C.
 tags:
 - first-impeachment
 - obstruction-of-congress
@@ -16,38 +17,169 @@ actors:
 - Gordon Sondland
 - Mike Pompeo
 - Adam Schiff
-sources:
-- url: https://intelligence.house.gov/news/documentsingle.aspx?DocumentID=700
-  title: Statement on State Department Directing Ambassador Sondland Not to Appear for Deposition
-  date: 2019-10-08
-  tier: 1
-  outlet: House Intelligence Committee
-- url: https://twitter.com/realDonaldTrump/status/1181560708808486913
-  title: Trump Tweet on Sondland Testimony
-  date: 2019-10-08
-  tier: 1
-  outlet: Donald Trump via Twitter
-- url: https://www.reuters.com/article/us-usa-trump-whistleblower-sondland/eu-ambassador-sondland-will-not-testify-in-trump-impeachment-probe-idUSKBN1WN1FO
-  title: EU Ambassador Sondland will not testify in Trump impeachment probe
-  date: 2019-10-08
-  tier: 1
-  outlet: Reuters
 capture_lanes:
 - Environmental Capture
 - Digital and Tech Capture
 - Legislative Capture
+sources:
+- title: The Trump-Ukraine Impeachment Inquiry Report (H. Rept. 116-335)
+  url: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm
+  outlet: U.S. House Permanent Select Committee on Intelligence
+  date: '2019-12-15'
+  tier: 1
+- title: Democrats, Trump lock in on impeachment standoff
+  url: https://rollcall.com/2019/10/08/democrats-trump-lock-in-on-impeachment-standoff/
+  outlet: Roll Call
+  date: '2019-10-08'
+  tier: 2
+- title: 'Roll Call 696: H. Res. 755, Article II'
+  url: https://clerk.house.gov/evs/2019/roll696.xml
+  outlet: Clerk of the U.S. House of Representatives
+  date: '2019-12-18'
+  tier: 1
+- title: Tweets of October 8, 2019
+  url: https://www.presidency.ucsb.edu/documents/tweets-october-8-2019
+  outlet: The American Presidency Project
+  date: '2019-10-08'
+  tier: 1
+corrections:
+- date: '2026-12-24'
+  was: The entry said no White House official testified.
+  now: Lt. Col. Alexander Vindman of the National Security Council staff testified in deposition and public hearing. The line is cut.
+  why: 'H. Rept. 116-335: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The entry said Sondland would eventually testify on November 20 after being subpoenaed.
+  now: He first testified under subpoena on October 17.
+  why: 'H. Rept. 116-335: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The text message "I think potus really wants the deliverable" was described as sent to Ambassador Bill Taylor.
+  now: Sondland sent it to Ambassador Volker on August 9. The line is cut.
+  why: 'H. Rept. 116-335: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The entry carried Cipollone wording with no claim and commentary comparing the refusal with Nixon.
+  now: The letter is quoted from the House report. Unbound lines are cut.
+  why: 'H. Rept. 116-335: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm'
+  found_by: editorial verification, 2026-12-24
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: October 8
+  qualifier: ''
+  span: On October 8, Ambassador Sondland's personal attorney sent
+  url: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: posture
+  value: not to appear
+  qualifier: ''
+  span: Ambassador Gordon Sondland, not to appear tomorrow for
+  url: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: attribution
+  value: consultations with the White House
+  qualifier: ''
+  span: Based on consultations with the White House, the
+  url: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: quote
+  value: testifying before a totally compromised kangaroo court
+  qualifier: ''
+  span: Sondland would have been “testifying before a totally compromised kangaroo court.”
+  url: https://rollcall.com/2019/10/08/democrats-trump-lock-in-on-impeachment-standoff/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: unfair and partisan
+  qualifier: ''
+  span: Ohio Republican Jim Jordan supported the decision to block Sondland’s testimony, saying that Schiff is conducting an “unfair and partisan” investigation.
+  url: https://rollcall.com/2019/10/08/democrats-trump-lock-in-on-impeachment-standoff/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: President Trump cannot permit his Administration to participate in this partisan inquiry under these circumstances.
+  qualifier: ''
+  span: '``President Trump cannot permit his Administration to participate in this partisan inquiry under these circumstances.'''''
+  url: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: date
+  value: October 17
+  qualifier: ''
+  span: Ambassador Sondland participated in the deposition on October 17
+  url: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: posture
+  value: refused to produce a single document
+  qualifier: ''
+  span: Department of Energy refused to produce a single document in response to our subpoenas.
+  url: https://www.govinfo.gov/content/pkg/CRPT-116hrpt335/html/CRPT-116hrpt335.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: figure
+  value: '229'
+  qualifier: ''
+  span: 228 3 1 1 1 0 0 0 229 198 1 3
+  url: https://clerk.house.gov/evs/2019/roll696.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: figure
+  value: '198'
+  qualifier: ''
+  span: 228 3 1 1 1 0 0 0 229 198 1 3
+  url: https://clerk.house.gov/evs/2019/roll696.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: date
+  value: 18-Dec-2019
+  qualifier: ''
+  span: H RES 755 On Agreeing to Article II of the Resolution RECORDED VOTE Passed 18-Dec-2019
+  url: https://clerk.house.gov/evs/2019/roll696.xml
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 ---
 
-The Trump administration blocked EU Ambassador Gordon Sondland from testifying before House impeachment investigators just hours before his scheduled deposition on October 8, 2019, inaugurating a pattern of complete non-cooperation with Congress that would form the basis for the obstruction of Congress impeachment article. Sondland, a key figure in the Ukraine pressure campaign, had traveled to Washington and was prepared to appear when State Department officials—acting on White House orders—directed him not to comply with the congressional subpoena. Trump tweeted that morning, "I would love to send Ambassador Sondland, a really good man and great American, to testify, but unfortunately he would be testifying before a totally compromised kangaroo court."
+On October 8, 2019, the State Department directed U.S. Ambassador to the European Union Gordon Sondland not to appear for his scheduled House deposition. The department's letter to Sondland's lawyer said the instruction was based on consultations with the White House. President Trump wrote that Sondland would have been "testifying before a totally compromised kangaroo court."
 
-## Background
+Representative Jim Jordan, an Ohio Republican, supported the block and called the Democrats' investigation "unfair and partisan." The same day, White House Counsel Pat Cipollone wrote to House leaders that "President Trump cannot permit his Administration to participate in this partisan inquiry under these circumstances." The committees subpoenaed Sondland, and he gave a deposition on October 17.
 
-Sondland was a central player in Trump's Ukraine scheme, working with Rudy Giuliani to pressure Ukrainian officials to announce investigations into Joe Biden in exchange for a White House meeting and the release of military aid. Text messages released days earlier showed Sondland communicating with other diplomats about the quid pro quo arrangement, including a text to Ambassador Bill Taylor stating "I think potus really wants the deliverable" and later, after Taylor expressed concern about withholding aid for political investigations, a carefully worded message that appeared crafted by lawyers: "The President has been crystal clear no quid pro quo's of any kind."
-
-The obstruction went beyond Sondland. Secretary of State Mike Pompeo, who had been on the July 25 Trump-Zelensky call but initially denied knowledge of it, ordered State Department officials not to cooperate with the inquiry. The White House counsel sent a letter to House leaders declaring that the administration would not participate in the impeachment inquiry at all, calling it "constitutionally invalid" and lacking "any legitimate constitutional foundation." This blanket defiance marked an unprecedented assertion of executive power—claiming the president could unilaterally nullify Congress's impeachment authority.
-
-## Significance
-
-The Trump administration's categorical refusal to comply with congressional subpoenas represented an assault on the Constitution's checks and balances system that exceeded even the Nixon administration's obstruction during Watergate. While Nixon claimed executive privilege for specific documents, Trump claimed absolute immunity from congressional oversight entirely—a position rejected by every constitutional scholar outside the administration. The obstruction was so complete that not a single document was produced by the White House or State Department in response to subpoenas, and no White House official testified despite direct involvement in the Ukraine scheme.
-
-This stonewalling became Article II of Trump's impeachment—obstruction of Congress—which passed the House 229-198 on December 18, 2019. Sondland would eventually testify on November 20 after being subpoenaed personally, delivering devastating testimony that "everyone was in the loop" on the quid pro quo, but only after the administration's obstruction had already denied Congress access to other key witnesses like former National Security Advisor John Bolton and acting Chief of Staff Mick Mulvaney. The blanket obstruction established a precedent that would embolden Trump to defy congressional oversight throughout his presidency and beyond, contributing to the breakdown of constitutional accountability mechanisms.
+According to the House Intelligence Committee's report, the White House, State, Defense, the budget office and Energy produced no documents in response to subpoenas. The House later adopted the obstruction of Congress article, 229 to 198, that December.

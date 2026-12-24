@@ -2,8 +2,10 @@
 type: timeline_event
 id: 2017-02-08--trump-attacks-nordstrom-to-promote-ivanka
 date: 2017-02-08
-title: Trump Attacks Nordstrom Using Presidential Office to Promote Daughter Ivanka's Business After Brand Dropped
+title: Trump criticizes Nordstrom on Twitter for dropping Ivanka Trump's brand; @POTUS account retweets it
 importance: 8
+status: confirmed
+location: Washington, D.C.
 tags:
 - emoluments-violation
 - abuse-of-office
@@ -15,31 +17,124 @@ actors:
 - Ivanka Trump
 - Nordstrom
 - Sean Spicer
-- Richard Painter
-sources:
-- url: https://www.npr.org/sections/thetwo-way/2017/02/08/514203791/trump-slams-nordstrom-for-dropping-ivanka-s-clothing-line
-  title: Trump Slams Nordstrom For Dropping Ivanka's Clothing Line
-  date: '2017-02-08'
-  tier: 1
-  outlet: NPR
-- url: https://www.nbcnews.com/news/us-news/nordstrom-drops-ivanka-trump-line-citing-poor-performance-n716361
-  title: Nordstrom drops Ivanka Trump line, citing poor 'performance'
-  date: '2017-02-02'
-  tier: 1
-  outlet: NBC News
-status: confirmed
 capture_lanes:
 - Systematic Corruption
 - Executive Power Expansion
 - Intelligence Penetration
+sources:
+- title: President complains Nordstrom treated daughter's business "unfairly"
+  url: https://www.cbsnews.com/news/ivanka-trump-nordstrom-donald-trump-twitter-treated-so-unfairly
+  outlet: CBS News
+  date: '2017-02-08'
+  tier: 2
+- title: Is corporate America worried about being in Trump's crosshairs?
+  url: https://www.cbsnews.com/amp/news/president-trump-ivanka-brand-nordstrom-fallout
+  outlet: CBS News
+  date: '2017-02-09'
+  tier: 2
+- title: Nordstrom drops Ivanka Trump line, citing poor 'performance'
+  url: https://www.nbcnews.com/news/us-news/nordstrom-drops-ivanka-trump-line-citing-poor-performance-n716361
+  outlet: NBC News
+  date: '2017-02-03'
+  tier: 2
+- title: Investors shrug off latest Trump tweet targeting 'terrible' Nordstrom
+  url: https://amp.cbc.ca/news/business/nordstrom-trump-tweet-1.3972337
+  outlet: CBC News
+  date: '2017-02-08'
+  tier: 2
+- title: Tweets of February 8, 2017
+  url: https://www.presidency.ucsb.edu/documents/tweets-february-8-2017
+  outlet: The American Presidency Project
+  date: '2017-02-08'
+  tier: 1
+corrections:
+- date: '2026-12-24'
+  was: The entry said Trump posted the message on both his personal account and the @POTUS account.
+  now: He posted it from his personal account; @POTUS retweeted it.
+  why: 'CBS News, Feb. 8, 2017: https://www.cbsnews.com/news/ivanka-trump-nordstrom-donald-trump-twitter-treated-so-unfairly'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The body said the decision "followed a successful" boycott campaign, and carried an unbound Nordstrom quotation, a Neiman Marcus claim, an ethics lawyer quotation and commentary.
+  now: Nordstrom denied the boycott was the reason. Unbound lines are cut.
+  why: 'NBC News, Feb. 3, 2017: https://www.nbcnews.com/news/us-news/nordstrom-drops-ivanka-trump-line-citing-poor-performance-n716361'
+  found_by: editorial verification, 2026-12-24
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: February 8, 2017
+  qualifier: ''
+  span: — Donald J. Trump (@realDonaldTrump) February 8, 2017
+  url: https://www.cbsnews.com/news/ivanka-trump-nordstrom-donald-trump-twitter-treated-so-unfairly
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: quote
+  value: My daughter Ivanka has been treated so unfairly by @Nordstrom. She is a great person -- always pushing me to do the right thing! Terrible!
+  qualifier: ''
+  span: My daughter Ivanka has been treated so unfairly by @Nordstrom. She is a great person -- always pushing me to do the right thing! Terrible!
+  url: https://www.cbsnews.com/news/ivanka-trump-nordstrom-donald-trump-twitter-treated-so-unfairly
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: operator
+  value: '@POTUS'
+  qualifier: ''
+  span: The official @POTUS account just retweeted Trump’s attack on @Nordstrom.
+  url: https://www.cbsnews.com/news/ivanka-trump-nordstrom-donald-trump-twitter-treated-so-unfairly
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: date
+  value: Thursday
+  qualifier: ''
+  span: 'Nordstrom announced Thursday night that it was dropping the brand created by and named after President Trump''s daughter, but denied that it was a result of the #GrabYourWallet boycott campaign that put the company on blast.'
+  url: https://www.nbcnews.com/news/us-news/nordstrom-drops-ivanka-trump-line-citing-poor-performance-n716361
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: In this case, based on the brand's performance we've decided not to buy it for this season.
+  qualifier: ''
+  span: In this case, based on the brand's performance we've decided not to buy it for this season.
+  url: https://www.nbcnews.com/news/us-news/nordstrom-drops-ivanka-trump-line-citing-poor-performance-n716361
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: quote
+  value: direct attack on his policies and her name
+  qualifier: ''
+  span: “This is a direct attack on his policies and her name,” Spicer said.
+  url: https://www.cbsnews.com/amp/news/president-trump-ivanka-brand-nordstrom-fallout
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: figure
+  value: four per cent
+  qualifier: ''
+  span: Nordstrom shares closed up sharply on Wednesday, gaining more than four per cent to $44.53 US per share on the NYSE.
+  url: https://amp.cbc.ca/news/business/nordstrom-trump-tweet-1.3972337
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 ---
 
-President Trump used his official presidential Twitter account on February 8, 2017, to attack Nordstrom department store for dropping daughter Ivanka Trump's clothing and shoe line, writing: "My daughter Ivanka has been treated so unfairly by @Nordstrom. She is a great person — always pushing me to do the right thing! Terrible!" Trump posted the message on both his personal account and the official @POTUS government account.
+On February 8, 2017, President Trump wrote from his personal Twitter account: "My daughter Ivanka has been treated so unfairly by @Nordstrom. She is a great person -- always pushing me to do the right thing! Terrible!" The official @POTUS account then retweeted the message.
 
-Nordstrom had announced on February 2, 2017, that it would discontinue Ivanka Trump's line due to declining sales, stating: "Over the past year, and particularly in the last half of 2016, sales of the brand have steadily declined to the point where it didn't make good business sense for us to continue." The decision followed a successful "Grab Your Wallet" boycott campaign organized by anti-Trump activists targeting retailers carrying Trump family products.
+Nordstrom had already announced that it was dropping the brand, and denied that a boycott campaign was the reason. The company said: "In this case, based on the brand's performance we've decided not to buy it for this season."
 
-White House Press Secretary Sean Spicer defended Trump's attack, calling Nordstrom's business decision a "direct attack on his policies" and claiming Trump had "every right to stand up for his family." This absurd characterization framed a private company's routine merchandising decision as a political attack requiring presidential retaliation.
-
-Former White House ethics lawyer Richard Painter told CNBC that Trump's tweet constituted "the use of public office for private gain," a clear violation of ethics standards prohibiting government officials from using their positions to benefit private financial interests. Trump's attack demonstrated he viewed the presidency as a tool to protect and promote his family's business empire rather than serving the public interest.
-
-Nordstrom's stock actually rose 4% after Trump's attack, as the company gained positive publicity for standing up to presidential intimidation. One day after Nordstrom's announcement, Neiman Marcus also removed Ivanka Trump's jewelry line from their website, signaling growing corporate willingness to distance from the Trump brand despite presidential retaliation threats.
+Press Secretary Sean Spicer said Nordstrom's decision was a "direct attack on his policies and her name." Nordstrom shares closed up more than four per cent that day.
