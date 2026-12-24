@@ -1,40 +1,51 @@
 ---
 type: timeline_event
 id: 2026-07-17--states-filing-says-ice-shared-improperly-obtained-medicaid-data-with-palantir
-previous_ids: ["2026-07-17--ice-medicaid-palantir-illegal-data-transfer"]
+previous_ids:
+- 2026-07-17--ice-medicaid-palantir-illegal-data-transfer
 date: '2026-07-17'
-title: "State AGs' Filing Says ICE Gave Palantir the Medicaid Data That CMS Had Improperly Shared With It; Federal Officials Admitted Sharing Beyond the Court Order"
+title: State AGs' Filing Says ICE Gave Palantir the Medicaid Data That CMS Had Improperly Shared With It; Federal Officials Admitted Sharing Beyond the Court Order
 importance: 9
 event_date_claim: c8
 status: reported
 tags:
-  - data-colonialism
-  - surveillance-infrastructure
-  - palantir
+- data-colonialism
+- surveillance-infrastructure
+- palantir
 actors:
-  - ICE
-  - Palantir
-  - Centers for Medicare and Medicaid Services
+- ICE
+- Palantir
+- Centers for Medicare and Medicaid Services
 sources:
-  - title: "ICE Medicaid Palantir Data"
-    url: https://www.npr.org/2026/07/17/nx-s1-5898504/ice-medicaid-palantir-data
-    publisher: NPR
-    date: '2026-07-17'
-    tier: 1
-  - title: "ICE Shared Medicaid Data It Wasn't Supposed to Have With Palantir"
-    url: https://www.kpbs.org/news/health/2026/07/17/ice-shared-medicaid-data-it-wasnt-supposed-to-have-with-palantir
-    publisher: KPBS
-    date: '2026-07-17'
-    tier: 2
+- title: ICE Medicaid Palantir Data
+  url: https://www.npr.org/2026/07/17/nx-s1-5898504/ice-medicaid-palantir-data
+  publisher: NPR
+  date: '2026-07-17'
+  tier: 1
+- title: ICE Shared Medicaid Data It Wasn't Supposed to Have With Palantir
+  url: https://www.kpbs.org/news/health/2026/07/17/ice-shared-medicaid-data-it-wasnt-supposed-to-have-with-palantir
+  publisher: KPBS
+  date: '2026-07-17'
+  tier: 2
+- title: Plaintiffs' Opposition to Motion to Clarify, California v. HHS, ECF 182
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.0.pdf
+  date: '2026-07-16'
+  outlet: Filed by the plaintiff states, N.D. Cal.
+  tier: 1
 corrections:
 - date: '2026-11-16'
-  was: "Palantir claims the dataset was subsequently purged; the illegal transfer itself is acknowledged by the agencies involved. [...] This is the third confirmed instance the timeline has documented"
-  now: "No source read says the transfer was illegal. NPR calls it 'improper'; federal officials admitted in court that CMS shared data with ICE in January beyond what the court order allowed (NPR). The Palantir hand-off is what the states' motion reports, not an agency admission as far as NPR's text shows. Slug renamed from ice-medicaid-palantir-illegal-data-transfer; 'confirmed instance' reduced to 'reported instance'."
+  was: Palantir claims the dataset was subsequently purged; the illegal transfer itself is acknowledged by the agencies involved. [...] This is the third confirmed instance the timeline has documented
+  now: No source read says the transfer was illegal. NPR calls it 'improper'; federal officials admitted in court that CMS shared data with ICE in January beyond what the court order allowed (NPR). The Palantir hand-off is what the states' motion reports, not an agency admission as far as NPR's text shows. Slug renamed from ice-medicaid-palantir-illegal-data-transfer; 'confirmed instance' reduced to 'reported instance'.
   found_by: recheck-canon-medicaid-palantir-chatrie-702-lapse-obadal-entries (2026-11-16)
 - date: '2026-10-28'
-  was: 'ICE Illegally Shared Medicaid Data ...'
-  now: 'improperly transferred (as NPR and the filings put it); no court has held the transfer illegal'
+  was: ICE Illegally Shared Medicaid Data ...
+  now: improperly transferred (as NPR and the filings put it); no court has held the transfer illegal
   found_by: conductor QC of task map-elite-s-address-confidence-sources (2026-10-28)
+- date: '2026-12-23'
+  was: A motion filed by the states (no filing date or docket number); closing paragraph calling this the third documented instance of benefits data reported moving into Palantir’s ICE tooling, "the shape is the same each time"; "No court has held any of this unlawful"
+  now: The filing is the states’ July 16 opposition (ECF 182), which quotes the government’s own discovery statement about Palantir. The closing paragraph was unbound and is cut. The court-holding sentence is replaced by what the May 26 and Sept. 8 orders contain.
+  why: https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.0.pdf
+  found_by: task is-the-pause-on-cms-sharing-medicaid-data-with-ice-still-in-force
 verification: source-verified
 claims:
 - id: c1
@@ -46,7 +57,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-16'
+  checked: '2026-12-23'
 - id: c2
   type: attribution
   value: more than 20 Democratic attorneys general
@@ -56,7 +67,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-16'
+  checked: '2026-12-23'
 - id: c3
   type: attribution
   value: Palantir said in a statement to NPR that the dataset in question had been purged
@@ -66,7 +77,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-16'
+  checked: '2026-12-23'
 - id: c4
   type: attribution
   value: federal officials admitted CMS had shared data with ICE in January that went beyond what the court order allowed
@@ -76,7 +87,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-16'
+  checked: '2026-12-23'
 - id: c5
   type: figure
   value: Jan. 7
@@ -86,7 +97,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-16'
+  checked: '2026-12-23'
 - id: c6
   type: quote
   value: half a dozen users still had a copy of the Jan. 7 dataset
@@ -96,7 +107,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-16'
+  checked: '2026-12-23'
 - id: c7
   type: attribution
   value: CMS again inadvertently reshared with ICE the dataset
@@ -106,7 +117,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-16'
+  checked: '2026-12-23'
 - id: c8
   type: date
   value: July 17, 2026
@@ -116,15 +127,52 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-16'
+  checked: '2026-12-23'
+- id: c9
+  type: quote
+  value: were shared by Homeland Security Investigations (HSI) with the ELITE Team and Palantir via a Microsoft Teams chat
+  qualifier: shared
+  span: data, were shared by Homeland Security Investigations (HSI) with the ELITE Team and Palantir via a Microsoft Teams chat
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: date
+  value: July 16, 2026
+  qualifier: Dated
+  span: 'Dated: July 16, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c11
+  type: date
+  value: May 26, 2026
+  qualifier: Dated
+  span: 'IT IS SO ORDERED. Dated: May 26, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.170.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c12
+  type: attribution
+  value: Palantir
+  qualifier: confirming
+  span: Defendants produced documents confirming that Medicaid data from Plaintiff States had been shared with employees or contractors of Palantir
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.452203/gov.uscourts.cand.452203.182.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+date_is_publication_date: true
 ---
 
-A motion filed by more than 20 Democratic state attorneys general in their suit over the CMS-ICE data-sharing agreement said ICE gave Palantir the Medicaid data that CMS had first sent to ICE in January 2026; NPR reported it as data Medicaid officials "improperly shared" with ICE, according to new court filings. Palantir operates ELITE, an app ICE agents use to see the addresses of noncitizens who may be subject to deportation. Palantir told NPR the dataset had been purged.
+After Medicaid officials improperly shared data about millions of people in January with immigration officials, ICE then shared that data with the data analytics firm Palantir, according to court filings made public on July 16, 2026. The filing by the states quotes the government's own discovery statement: the data "were shared by Homeland Security Investigations (HSI) with the ELITE Team and Palantir via a Microsoft Teams chat." NPR reported that Palantir operates ELITE, an app ICE agents use to see the addresses of noncitizens who may be subject to deportation. Palantir told NPR the dataset had been purged.
 
-What is on the record in NPR's account: federal officials admitted in court that CMS had shared data with ICE in January that went beyond what Judge Vince Chhabria's order allowed, and one dataset transferred on Jan. 7 covered millions of people, including people in the country legally. A later Justice Department filing said CMS again inadvertently reshared that dataset with ICE, and an ICE declaration said half a dozen users still had a copy after a first deletion. No court has held any of this unlawful, and no source read here uses the word "illegal".
+NPR reported that federal officials admitted in court that CMS had shared data with ICE in January beyond what Judge Vince Chhabria's order allowed, and that the Jan. 7 dataset covered millions of people, including people in the country legally. A later Justice Department filing said CMS again inadvertently reshared that dataset with ICE. An ICE declaration said half a dozen users still had a copy after a first deletion.
 
-This is the third instance the timeline has documented of benefits data reported to be moving into Palantir's ICE tooling in 2026, after IRS data ([[2026-04-24--intercept-palantir-irs-130-million-data-mining-contract]]) and the ImmigrationOS build-out cross-referencing Medicaid, IRS and DMV records ([[2026-04-01--immigrationos-palantir-tracking-us-citizens-medicaid-irs-dmv]]). The shape is the same each time: data collected under a program with no immigration-enforcement purpose moves to ICE and then to Palantir.
-
-## Correction (2026-11-16)
-
-See the corrections field above. Wording cut to the sourced text; slug renamed; old id kept in previous_ids.
+The judge had paused sharing of plaintiff states' data on May 26 ([[2026-05-26--chhabria-pauses-sharing-of-plaintiff-states-medicaid-data-with-dhs-and-ice]]).
