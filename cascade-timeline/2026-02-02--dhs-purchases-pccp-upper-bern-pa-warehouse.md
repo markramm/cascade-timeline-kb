@@ -2,9 +2,9 @@
 type: timeline_event
 id: 2026-02-02--dhs-purchases-pccp-upper-bern-pa-warehouse
 date: '2026-02-02'
-title: "DHS Pays PCCP LLC $87.4M for Upper Bern Township, PA Warehouse — 52% Markup on 17-Month Hold; Heitman $46.4M Acquisition Loan"
+title: 'DHS Pays PCCP LLC $87.4M for Upper Bern Township, PA Warehouse, 52% Above PCCP''s 2024 Price 17 Months Earlier; Heitman $46.4M Acquisition Loan'
 importance: 8
-status: confirmed
+status: reported
 tags:
   - pccp
   - upper-bern
@@ -23,6 +23,11 @@ actors:
   - Department of Homeland Security
   - ICE
 sources:
+  - title: 'GAO-27-108665, Immigration Detention, Appendix V, Table 8 (November 2026)'
+    url: https://www.gao.gov/assets/gao-27-108665.pdf
+    outlet: U.S. Government Accountability Office
+    date: '2026-11'
+    tier: 1
   - title: "ICE buys $87M warehouse in Berks County"
     url: https://www.spotlightpa.org/berks/2026/02/ice-warehouse-berks-county-purchase-federal-government/
     publisher: Spotlight PA
@@ -54,10 +59,27 @@ capture_lanes:
 coverage: []
 corrections:
 - date: '2026-12-23'
+  was: 'Title: ''52% Markup on 17-Month Hold'', with no assessed value.'
+  now: 'The 52% is labelled as measured against the 2024 price; GAO''s 295% above assessed value is added.'
+  why: 'GAO-27-108665 Table 8.'
+  found_by: research task do-our-warehouse-prices-and-markups-match-gao-s-november-2026-table
+- date: '2026-12-23'
   was: "A WEXMAC-TITUS federal-buyer-of-last-resort function."
   now: "DHS was the buyer; no record we hold ties this purchase to WEXMAC-TITUS."
   why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
   found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
+verification: captured
+claims:
+- id: gao1
+  type: figure
+  value: 295%
+  qualifier: ''
+  span: Hamburg, Pennsylvania $ 22,148,000 $ 57,500,000 $ 87,402,500 295%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 On February 2, 2026, the U.S. Department of Homeland Security acquired a 518,140–520,000 square-foot Class A warehouse at 3501 Mountain Road in Upper Bern Township, Berks County, Pennsylvania from **PCCP LLC** — operating through its entity "3501 Mountain Road Owner LLC" — for **$87.4 million**. PCCP had acquired the same property in September 2024 for $57.5 million from a joint venture of Transwestern Development Co. and QuadReal Property Group, financing the purchase with a **$46.4 million acquisition loan from Heitman Capital Management** (maturity 2027). The federal sale produced a $29.9 million gross gain — a 52% markup on a 17-month hold — on a building that was vacant at acquisition and had no commercial tenant at time of sale to DHS.
@@ -101,3 +123,7 @@ DHS planned to convert the Berks County warehouse to an approximately 1,500-bed 
 - [[pccp-carlyle-pnk-rockefeller-warehouse-seller-details]] — full four-firm seller details research note
 - [[forst-edward]] — GSA Administrator during this transaction
 - [[pccp-llc]] — *needs entry*
+
+## GAO comparison (added 2026-12-23)
+
+According to GAO-27-108665, Table 8, the assessed value for tax year 2026 was $22,148,000. ICE's reported price of $87,402,500 was 295% above that assessed value. GAO lists $57,500,000 (2024) as the previous buyer's purchase price; ICE paid 52% more than that. GAO says tax assessment data is not always a reliable indicator of fair market value.

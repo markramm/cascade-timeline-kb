@@ -4,7 +4,7 @@ id: 2026-01-17--flint-development-sells-eastwind-logistics-dhs-123m-socorro-tx-i
 date: '2026-01-17'
 title: "Flint Development Sells Eastwind Logistics Center to DHS for $122.8M — 8,500-Bed ICE Mega-Detention in Socorro TX"
 importance: 8
-status: confirmed
+status: reported
 tags:
   - wexmac-titus
   - flint-development
@@ -21,6 +21,11 @@ actors:
   - Department of Homeland Security
   - El Paso Logistics II LLC
 sources:
+  - title: 'GAO-27-108665, Immigration Detention, Appendix V, Table 8 (November 2026)'
+    url: https://www.gao.gov/assets/gao-27-108665.pdf
+    outlet: U.S. Government Accountability Office
+    date: '2026-11'
+    tier: 1
   - title: "DHS buys El Paso warehouses for $123 million ICE mega detention center"
     url: https://elpasomatters.org/2026/02/06/el-paso-texas-dhs-buys-warehouses-ice-mega-immigration-detention-center-clint/
     publisher: El Paso Matters
@@ -46,10 +51,27 @@ capture_lanes:
 coverage: []
 corrections:
 - date: '2026-12-23'
+  was: 'No assessed value given.'
+  now: 'GAO''s assessed value and percentage added.'
+  why: 'GAO-27-108665 Table 8.'
+  found_by: research task do-our-warehouse-prices-and-markups-match-gao-s-november-2026-table
+- date: '2026-12-23'
   was: "The deed transfer was a WEXMAC-TITUS acquisition accelerated through a Navy Other Transaction Authority bypass without competitive bidding or congressional notification."
   now: "The buildings passed by warranty deed; no record we hold shows the purchase went through WEXMAC-TITUS. WEXMAC is an indefinite-delivery contract, not an Other Transaction Authority."
   why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
   found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
+verification: captured
+claims:
+- id: gao1
+  type: figure
+  value: 170%
+  qualifier: ''
+  span: Socorro, Texas 45,420,355 — 122,808,000 170%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 El Paso Logistics II LLC — the Delaware entity controlled by Flint Development (Prairie Village, KS) — transferred the Eastwind Logistics Center in Socorro, El Paso County, TX to the U.S. Department of Homeland Security by a general warranty deed that El Paso Matters reports was "executed Jan. 17" (execution date; recording date not read). The Associated Press reported that the deed showed DHS had "inked a $122.8 million deal for the 826,000-square-foot" warehouses; El Paso Matters reported "nearly $123 million… according to newly filed deeds." The deed itself has not been read by us. The complex comprises "three reinforced concrete warehouses of about 296,000 square feet each" according to a CBRE brochure cited by El Paso Matters; reported total square footage therefore varies by source, and which buildings the deed conveys is not confirmed. It sits off Gateway Boulevard East and is planned for conversion to an 8,500-bed ICE mega-detention facility — one of the largest in the country.
@@ -94,3 +116,7 @@ Flint had also negotiated an OKC ICE deal (2800 S. Council Road, Oklahoma City) 
 - [[2026-04-29--beale-blue-owl-breaks-ground-de-soto-ks-hyperscale-datacenter-flint-commerce-center]]
 
 **Correction, October 20, 2026.** An earlier version of this entry described the $122.8 million price as stated in a deed and cited only El Paso Matters, which reports "nearly $123 million." The $122.8 million figure comes from the Associated Press's description of the deed, now cited. The earlier version also gave about 888,000 square feet and "approximately $138/sqft." Square footage differs by source: the AP reports 826,000 square feet, and a CBRE brochure gives three buildings of about 296,000 each. Because the conveyed square footage is unconfirmed, the per-square-foot figure has been removed.
+
+## GAO comparison (added 2026-12-23)
+
+According to GAO-27-108665, Table 8, the assessed value for tax year 2026 was $45,420,355. ICE's reported price of $122,808,000 was 170% above that assessed value. GAO lists no previous buyer's purchase price. GAO says tax assessment data is not always a reliable indicator of fair market value.

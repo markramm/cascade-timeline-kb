@@ -50,7 +50,7 @@ The seller was **Adler Roxbury, LLC** — an affiliate of New Jersey-based Adler
 
 The building sat **vacant for approximately two years** after acquisition, according to a Goldman Sachs statement summarized in March 2026 press coverage (Gothamist), which also reported that Goldman said it had an obligation to the fund's investors to sell. (Corrected 2026-10-20: an earlier version quoted a Goldman spokesperson verbatim; that wording could not be found in the cited sources, so the direct quote is withdrawn.)
 
-**Approximately 14 months later**, on February 19, 2026, DG Roxbury Property Owner LP sold the property to the U.S. Department of Homeland Security for **$129.3 million** — reported at ~137% over assessed value — for conversion into a 1,500-bed ICE detention facility ([[2026-02--dhs-purchases-goldman-dalfen-roxbury-nj-warehouse]]).
+**Approximately 14 months later**, on February 19, 2026, DG Roxbury Property Owner LP sold the property to the U.S. Department of Homeland Security for **$129.3 million** — 108% above the 2026 assessed value of $62,232,249, according to GAO-27-108665 (earlier accounts said about 137%) — for conversion into a 1,500-bed ICE detention facility ([[2026-02--dhs-purchases-goldman-dalfen-roxbury-nj-warehouse]]).
 
 ## Property Encumbrances at Transfer
 

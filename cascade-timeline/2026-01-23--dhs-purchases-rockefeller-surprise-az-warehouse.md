@@ -18,6 +18,11 @@ tags:
 - detention-industrial
 - arizona-ag-nepa-suit
 sources:
+- title: 'GAO-27-108665, Immigration Detention, Appendix V, Table 8 (November 2026)'
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  outlet: U.S. Government Accountability Office
+  date: '2026-11'
+  tier: 1
 - title: 'Detention facility in Surprise, Arizona: DHS buys warehouse (KTAR)'
   url: https://ktar.com/immigration/detention-facility-surprise-ice
   outlet: KTAR
@@ -42,6 +47,11 @@ status: confirmed
 capture_lanes:
 - Detention Industrial Complex
 corrections:
+- date: '2026-12-23'
+  was: 'No assessed value given.'
+  now: 'GAO''s assessed value and percentage added.'
+  why: 'GAO-27-108665 Table 8.'
+  found_by: research task do-our-warehouse-prices-and-markups-match-gao-s-november-2026-table
 - date: '2026-11-17'
   was: 'Title: ''483% Markup Over 2023 Cost Basis; City Bans Detention But Federal Preemption Nullifies''. Body: Rockefeller ''acquired [the warehouse] for approximately $12 million in 2023'', a ''~$58M gross gain'' and ''~483% markup, the highest proportional overpayment documented in the eleven WEXMAC-TITUS warehouse transactions''; ''wholly-owned subsidiary'' of Mitsubishi Estate; ''The City of Surprise passed a 5-year ban on detention facilities''; the ban ''is legally unenforceable ... due to federal preemption''; GardaWorld ''awarded ... ($313.4M)'', ''no background in detention operations'', ''total federal commitment ... $383.4 million''; ICE ''plans ... approximately 1,500-bed'' facility; McGranahan and Shapiro conflicts of interest and ''three additional officials''; Mitsubishi Estate 1989/51%/80% history; ''$58M taxpayer-funded wealth transfer''; ''four-day-closing procurement bypass''; ''Surprise-Williamsport-Tremont Sequence'' and ''inaugural phase of the $1.074 billion WEXMAC-TITUS
     buildout''.'
@@ -51,6 +61,66 @@ corrections:
 event_date_claim: c1
 verification: source-verified
 claims:
+- id: gao2
+  type: figure
+  value: 46,581,111
+  qualifier: ''
+  span: Surprise, Arizona 46,581,111 — 70,035,000 50%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: gao3
+  type: figure
+  value: 70,035,000
+  qualifier: ''
+  span: Surprise, Arizona 46,581,111 — 70,035,000 50%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: gao4
+  type: figure
+  value: GAO-27-108665
+  qualifier: ''
+  span: 'Source: GAO analysis of ICE documentation and public records from state and local government tax assessors. | GAO-27-108665'
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: gao5
+  type: figure
+  value: '8'
+  qualifier: ''
+  span: 'Table 8: Assessed Values and Prices of 11 Warehouses'
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: gao6
+  type: quote
+  value: not always a reliable indicator of fair market value
+  qualifier: ''
+  span: tax assessment data is not always a reliable indicator of fair market value
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+- id: gao1
+  type: figure
+  value: 50%
+  qualifier: ''
+  span: Surprise, Arizona 46,581,111 — 70,035,000 50%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c1
   type: date
   value: Jan. 23
@@ -60,7 +130,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c2
   type: figure
   value: $70 million
@@ -70,7 +140,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c3
   type: attribution
   value: RG Surprise AZ LLC
@@ -80,7 +150,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c4
   type: attribution
   value: Mitsubishi Estate Group
@@ -90,7 +160,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c5
   type: figure
   value: 25-acre
@@ -100,7 +170,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c6
   type: figure
   value: 418,400-square-foot
@@ -110,7 +180,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c7
   type: figure
   value: $12M
@@ -120,7 +190,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c8
   type: figure
   value: about 1,500
@@ -130,7 +200,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c9
   type: attribution
   value: scaled down
@@ -140,7 +210,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c10
   type: attribution
   value: lawsuit
@@ -150,7 +220,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c11
   type: date
   value: July 1
@@ -160,7 +230,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c12
   type: attribution
   value: lacks legal grounds
@@ -170,7 +240,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 - id: c13
   type: date
   value: May 5
@@ -180,7 +250,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-11-17'
+  checked: '2026-12-23'
 ---
 
 DHS paid $70 million in cash for a warehouse in Surprise, Arizona on Jan. 23, 2026, according to the document Bloomberg obtained, as KTAR reported. The seller is listed as RG Surprise AZ LLC, an entity connected to the New York-based Rockefeller Group, which Bisnow describes as a subsidiary of Japanese real estate giant Mitsubishi Estate Group. Rockefeller Group reportedly purchased the 25-acre site in April 2023, and construction of the 418,400-square-foot warehouse was completed in 2024. Bisnow, citing AZ Big Media, reported that Rockefeller paid $12M for the site in 2023; that figure is the land price, not the cost of the finished building.
@@ -194,3 +264,7 @@ The operating contract for the facility is carried in [[2026-03-06--ice-awards-g
 ## Correction, 2026-11-17
 
 Corrected. The corrections record in the frontmatter lists the old and new text.
+
+## GAO comparison (added 2026-12-23)
+
+According to GAO-27-108665, Table 8, the assessed value for tax year 2026 was $46,581,111. The price, $70,035,000, was 50% above that assessed value. GAO lists no previous buyer's purchase price. GAO says tax assessment data is not always a reliable indicator of fair market value.

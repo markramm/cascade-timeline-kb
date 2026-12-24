@@ -73,7 +73,7 @@ On March 20, 2026, New Jersey Governor Mikie Sherrill, New Jersey Attorney Gener
 
 ## The Transaction
 
-ICE acquired the Roxbury warehouse in late February 2026 for **$129.3 million** — reported at 137% over assessed value — from a Goldman Sachs-affiliated entity (Goldman Sachs is identified as the seller in [[forst-edward]]'s conflict-of-interest analysis based on his retained Goldman Sachs Management Committee pension and Goldman PE fund positions; the specific selling-LLC structure has not yet been surfaced in public coverage). Per March 2026 filings, ICE planned to execute a retrofit contract by the end of March 2026 with work completed within 90 days, targeting 1,500 detainees plus 1,000 staff.
+ICE acquired the Roxbury warehouse in late February 2026 for **$129.3 million** — 108% above the 2026 assessed value of $62,232,249, according to GAO-27-108665 (earlier accounts said about 137%) — from a Goldman Sachs-affiliated entity (Goldman Sachs is identified as the seller in [[forst-edward]]'s conflict-of-interest analysis based on his retained Goldman Sachs Management Committee pension and Goldman PE fund positions; the specific selling-LLC structure has not yet been surfaced in public coverage). Per March 2026 filings, ICE planned to execute a retrofit contract by the end of March 2026 with work completed within 90 days, targeting 1,500 detainees plus 1,000 staff.
 
 ## The State's Legal Theory
 

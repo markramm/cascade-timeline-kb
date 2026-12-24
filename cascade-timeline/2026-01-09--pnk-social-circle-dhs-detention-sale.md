@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-01-09--pnk-social-circle-dhs-detention-sale
 date: '2026-01-09'
-title: "PNK Sells Social Circle, GA Warehouse to DHS for $128.5M at 4x Cost Basis (Reported Four-Day Closing) for 10,000-Bed ICE Detention Conversion"
+title: 'PNK Sells Social Circle, GA Warehouse to DHS for $128.5M, 120% Above Its 2026 Assessed Value, for 10,000-Bed ICE Detention Conversion'
 importance: 9
 actors:
 - PNK S1 LLC
@@ -26,6 +26,11 @@ tags:
 - russian-origin
 - warren-raskin-probe
 sources:
+- title: 'GAO-27-108665, Immigration Detention, Appendix V, Table 8 (November 2026)'
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  outlet: U.S. Government Accountability Office
+  date: '2026-11'
+  tier: 1
 - title: Social Circle community unites against ICE detention facility plan
   url: https://atlpresscollective.com/2026/01/09/social-circle-unite-against-ice-detention-facility/
   outlet: Atlanta Press Collective
@@ -61,19 +66,36 @@ sources:
   outlet: MSNBC
   date: '2026'
   tier: 1
-status: confirmed
+status: reported
 capture_lanes:
 - Detention Industrial Complex
 - Local Democratic Bypass
 corrections:
 - date: '2026-12-23'
+  was: 'Title said the sale was ''at 4x Cost Basis''; body called about $99M a gross gain of approximately 4x.'
+  now: 'The title now states the measure against GAO''s 2026 assessed value; the $29.4M is stated as the 2023 purchase price, not PNK''s cost.'
+  why: 'The 2023 price does not include what it cost to build the warehouse, which PNK has not disclosed. GAO-27-108665 Table 8 gives a 2026 assessed value of $58,323,800.'
+  found_by: research task do-our-warehouse-prices-and-markups-match-gao-s-november-2026-table
+- date: '2026-12-23'
   was: "Social Circle and Tremont were both bought via the WEXMAC-TITUS procurement vehicle; capture lane 'No-Bid and Rapid-Close Federal Procurement'."
   now: "Both passed by deed; no record we hold shows either went through WEXMAC-TITUS. Lane removed: nothing shows the sale was a no-bid award."
   why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
   found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
+verification: captured
+claims:
+- id: gao1
+  type: figure
+  value: 120%
+  qualifier: ''
+  span: Social Circle, Georgia 58,323,800 29,392,500 128,555,500 120%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
-In early January 2026, a Delaware entity called PNK S1 LLC — a subsidiary of PNK Group, the Russian-founded industrial real-estate developer owned by Andrey Sharkov — sold a 1.2-million-square-foot warehouse at 1365 E. Hightower Trail in Social Circle, Walton County, Georgia, to the U.S. Department of Homeland Security for $128.5M (some sources report $128.6M). PNK had acquired the property from Walton Leaf LLC for $29,392,500 in 2023. The gross gain of ~$99M in under three years represents approximately a 4x return. Press reports (WhoWhatWhy) say the sale "closed in just four days"; that interval has not been traced to a procurement or deed record (see verification block below), so it is reported here as an unverified claim, and "unprecedented" is this entry's characterization.
+In early January 2026, a Delaware entity called PNK S1 LLC — a subsidiary of PNK Group, the Russian-founded industrial real-estate developer owned by Andrey Sharkov — sold a 1.2-million-square-foot warehouse at 1365 E. Hightower Trail in Social Circle, Walton County, Georgia, to the U.S. Department of Homeland Security for $128.5M (some sources report $128.6M). PNK had acquired the property from Walton Leaf LLC for $29,392,500 in 2023. The sale price is about $99M more than that 2023 price; this is not PNK's profit, because its building costs are not public. Press reports (WhoWhatWhy) say the sale "closed in just four days"; that interval has not been traced to a procurement or deed record (see verification block below), so it is reported here as an unverified claim, and "unprecedented" is this entry's characterization.
 
 Social Circle's 5,500 residents learned their town had been selected as a mass-detention site through media reports *after* the deed was recorded. No public hearings, no local government consultation, no voter approval preceded the transaction. Industrial zoning originally drafted to attract warehouses became the legal pathway for a 10,000-bed detention facility. ICE projects 10,000 beds for the converted site — making Social Circle among the three largest immigration detention facilities in the country, on par with Tremont, PA ([[2026-01-29--dhs-purchases-blue-owl-tremont-warehouse]]).
 
@@ -85,7 +107,7 @@ Social Circle's 5,500 residents learned their town had been selected as a mass-d
 - **Buyer**: Department of Homeland Security
 - **Price**: $128.5 million
 - **Seller's cost basis (2023)**: $29,392,500
-- **Gross gain**: ~$99 million (approximately 4x)
+- **Difference from the 2023 price**: ~$99 million (not profit; building costs are not public)
 - **Closing window**: "Four days" per WhoWhatWhy; unverified against deed and award records
 - **Planned ICE use**: 10,000-bed detention facility
 - **Acquisition instrument**: warranty deed, as reported from a copy obtained by The Covington News (deed not read by us). No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread.
@@ -126,7 +148,7 @@ Senator Elizabeth Warren and Representative Jamie Raskin, as part of their broad
 |---|---|---|---|---|
 | Social Circle, GA | PNK S1 LLC (Sharkov) | Jan 2026 | $128.5M | 10,000 beds |
 | Tremont, PA | Blue Owl RE Net Lease Fund | Jan 2026 | $119.5M | 7,500 beds |
-| Salt Lake City, UT | Deutsche Bank | 2025 | $145.4M | TBD |
+| Salt Lake City, UT | Deutsche Bank | Mar 2026 | $145.4M | TBD |
 
 The Social Circle and Tremont transactions closed within weeks of each other. Both passed by deed. No record we hold shows either was bought through WEXMAC-TITUS; the purchase agreements are unread.
 
@@ -134,7 +156,7 @@ The Social Circle and Tremont transactions closed within weeks of each other. Bo
 
 This is the developer-layer case of the warehouse-fungibility-and-the-detention-hedge thesis ([[warehouse-fungibility-and-the-detention-hedge]]). The same developer (PNK) is simultaneously:
 
-- **Exiting** the Social Circle warehouse to DHS at 4x cost basis in four days
+- **Exiting** the Social Circle warehouse to DHS at more than four times its 2023 purchase price
 - **Hosting** ModCorr's modular-prison-cell factory at Allenwood ([[2025-07-29--modcorr-leases-pnk-allenwood-modular-prison-factory]])
 - **Proposing** an AI data center at Allenwood (198 Enterprise Blvd) on the same campus as the ModCorr factory
 
@@ -158,3 +180,7 @@ The Sharkov / Russian-origin / Monaco-residence background adds a foreign-nation
 - **"Four days" is unsupported.** Only WhoWhatWhy states it; Grounded, Monroe Local, GPB (Feb 13) and Hopium Chronicles do not. No bid date, award date or recording date supports an interval. Keep it out of print unless the deed recording date and the award/solicitation date are both pulled (Walton County Clerk real-property index; USAspending/FPDS for the WEXMAC-TITUS action).
 - **Sharkov deposition:** reported by the Atlanta Press Collective (Jan 9, 2026: "Sharkov \"recalled the brand from Russia\" in 2023, according to a deposition he gave Feb. 20, 2025"; and that he "is no longer a Russian citizen and is U.S.-based but does live in Moscow part time"). North Central PA (Jul 13, 2026) calls it "a sworn deposition Sharkov gave in an unrelated Georgia case." Case, court and docket were not identified: CourtListener search for Sharkov returns Forcine Concrete v. MS Park Construction (M.D. Pa. 3:23-cv-02024, Sharkov a defendant) and no Georgia matter, and the Forcine March 17, 2026 opinion (Doc. 93) describes no Sharkov deposition. The "Monaco" split comes from the Press Collective's own correction note, not demonstrably from the deposition. The same bullets appear in [[2025-07-29--modcorr-leases-pnk-allenwood-modular-prison-factory]] and should be re-attributed the same way.
 - Sources read: atlpresscollective.com (Jan 9); groundedpodcast.substack.com (Feb 22); whowhatwhy.org; northcentralpa.com; govinfo USCOURTS-pamd-3_23-cv-02024-1 (Doc. 93). Monroe Local returned HTTP 403 to a scripted fetch, so its figures are from search-result text.
+
+## GAO comparison (added 2026-12-23)
+
+According to GAO-27-108665, Table 8, the assessed value for tax year 2026 was $58,323,800. ICE's reported price of $128,555,500 was 120% above that assessed value. GAO lists $29,392,500 (2023) as the previous buyer's purchase price. GAO says it left out earlier sales of vacant lots or properties in unspecified condition; The RAMM's April 2026 account says PNK bought the land in 2023 and then built the warehouse on it. GAO says tax assessment data is not always a reliable indicator of fair market value.

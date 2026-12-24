@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-02--dhs-purchases-goldman-dalfen-roxbury-nj-warehouse
 date: '2026-02-15'
-title: "DHS Pays Goldman Sachs / Dalfen Industrial $129.3M for Roxbury, NJ Warehouse — 137% Markup Over Value; GSA Administrator Forst Holds $1.8M–$6.1M+ in Ongoing Goldman Exposure"
+title: 'DHS Pays Goldman Sachs / Dalfen Industrial $129.3M for Roxbury, NJ Warehouse, 108% Above Its 2026 Assessed Value; GSA Administrator Forst Holds $1.8M–$6.1M+ in Ongoing Goldman Exposure'
 importance: 9
 actors:
 - Goldman Sachs Group
@@ -18,11 +18,15 @@ tags:
 - dalfen-industrial
 - roxbury-nj
 - wexmac-titus
-- 137-percent-markup
 - forst-goldman-alumni
 - goldman-double-exposure
 - private-equity-seller
 sources:
+- title: 'GAO-27-108665, Immigration Detention, Appendix V, Table 8 (November 2026)'
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  outlet: U.S. Government Accountability Office
+  date: '2026-11'
+  tier: 1
 - title: "ICE's $38B Warehouse Buying Spree Enriches Developers As Outcry Grows"
   url: https://www.bisnow.com/national/news/industrial/ice-warehouses-38-billion-trammell-crow-blue-owl-rockefeller-group-133346
   outlet: Bisnow
@@ -43,27 +47,44 @@ sources:
   outlet: CoStar
   date: '2026'
   tier: 1
-status: confirmed
+status: reported
 capture_lanes:
 - Detention Industrial Complex
 - Alumni-Firm Procurement Capture
 - Investment Bank Warehouse Seller
 corrections:
 - date: '2026-12-23'
+  was: 'Title and body: ''137% Markup Over Value''.'
+  now: '108% above the 2026 assessed value, per GAO.'
+  why: 'GAO-27-108665 Table 8. The baseline for the earlier 137% figure was not established.'
+  found_by: research task do-our-warehouse-prices-and-markups-match-gao-s-november-2026-table
+- date: '2026-12-23'
   was: "Procurement routed through WEXMAC-TITUS rather than GSA, so Forst's agency was bypassed."
   now: "Title passed by deed; no record we hold shows the purchase went through WEXMAC-TITUS or what part GSA had."
   why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
   found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
+verification: captured
+claims:
+- id: gao1
+  type: figure
+  value: 108%
+  qualifier: ''
+  span: Roxbury, New Jersey 62,232,249 — 129,300,000 108%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
-In mid- to late-February 2026, a Delaware entity called **DG Roxbury Property Owner LP** — a joint venture of **Goldman Sachs Asset Management** and **Dalfen Industrial** — sold a 470,000-square-foot vacant industrial warehouse in Roxbury, New Jersey to the U.S. Department of Homeland Security for **$129.3 million**. The sale represented a **~137% markup** over the property's prior valuation. The property was one of the eleven warehouses in the initial buildout.
+In mid- to late-February 2026, a Delaware entity called **DG Roxbury Property Owner LP** — a joint venture of **Goldman Sachs Asset Management** and **Dalfen Industrial** — sold a 470,000-square-foot vacant industrial warehouse in Roxbury, New Jersey to the U.S. Department of Homeland Security for **$129.3 million**. The price was 108% above the 2026 assessed value GAO reports. Earlier accounts gave about 137%, on a baseline we have not established. The property was one of the eleven warehouses in the initial buildout.
 
 ## Transaction Details
 
 - **Property**: 470,000 sqft vacant industrial warehouse, Roxbury, NJ
 - **Seller**: DG Roxbury Property Owner LP (Goldman Sachs Asset Management + Dalfen Industrial JV)
 - **Purchase price**: $129.3 million
-- **Markup**: ~137% over value
+- **Above assessed value (GAO, tax year 2026)**: 108%
 - **Acquisition instrument**: deed made February 19, 2026 and recorded February 25. No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread.
 
 ## The Forst Alumni Conflict
@@ -126,3 +147,7 @@ This is the cleanest single-transaction illustration of the Forst-specific confl
 - [[2026-01-29--dhs-purchases-blue-owl-tremont-warehouse]] — parallel transaction
 - [[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]
 - [[warehouse-fungibility-and-the-detention-hedge]]
+
+## GAO comparison (added 2026-12-23)
+
+According to GAO-27-108665, Table 8, the assessed value for tax year 2026 was $62,232,249. ICE's reported price of $129,300,000 was 108% above that assessed value. GAO lists no previous buyer's purchase price. GAO says tax assessment data is not always a reliable indicator of fair market value.

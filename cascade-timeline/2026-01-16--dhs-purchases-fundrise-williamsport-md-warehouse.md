@@ -26,6 +26,11 @@ tags:
 - contested-facility
 - forst-cbre-holding
 sources:
+- title: 'GAO-27-108665, Immigration Detention, Appendix V, Table 8 (November 2026)'
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  outlet: U.S. Government Accountability Office
+  date: '2026-11'
+  tier: 1
 - title: "ICE's $38B Warehouse Buying Spree Enriches Developers As Outcry Grows"
   url: https://www.bisnow.com/national/news/industrial/ice-warehouses-38-billion-trammell-crow-blue-owl-rockefeller-group-133346
   outlet: Bisnow
@@ -66,12 +71,17 @@ sources:
   publisher: USAspending.gov
   date: '2026-12-23'
   tier: 1
-status: confirmed
+status: reported
 capture_lanes:
 - Detention Industrial Complex
 - Investment Bank Lender Recovery
 - Retail-Investor Real Estate Platform
 corrections:
+- date: '2026-12-23'
+  was: '''~33% markup over the property''s prior valuation'' with no valuation named.'
+  now: 'The 33% is labelled as measured against a June 2025 private appraisal of $76.8M; GAO''s measure against assessed value (13%) and the 2022 price are added.'
+  why: 'Project Salt Box reported the June 2025 appraisal; GAO-27-108665 Table 8 gives the assessed value and 2022 price.'
+  found_by: research task do-our-warehouse-prices-and-markups-match-gao-s-november-2026-table
 - date: '2026-10-26'
   was: "830,000-square-foot warehouse (title, body, Transaction Details, tag)"
   now: "825,620 square feet, per the Maryland SDAT record quoted in the state's complaint"
@@ -82,11 +92,23 @@ corrections:
   now: "Title passed by deed. WYPR's account that WEXMAC 'allowed DHS to buy' the warehouse is attributed to WYPR, with what the award records show."
   why: "WYPR, April 20, 2026; USAspending awards 70CMSW26C00000002 (no parent vehicle, not competed, FAR 6.302-1) and 70CDCR26FR0000035 (N0002325D0048, 4 offers)."
   found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
+verification: captured
+claims:
+- id: gao1
+  type: figure
+  value: 13%
+  qualifier: ''
+  span: Williamsport, Maryland 90,349,800 104,853,740 (2022) 102,400,000 13%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 > **Correction, 2026-08-27**: This entry's filename/id originally carried the January 27 date (the date the transaction was first *publicly reported*); on 2026-10-17 the filename and id were corrected to 2026-01-16 and the old id kept in `previous_ids`, so published links still resolve. The actual **purchase/deed date is January 16, 2026** — the deed was recorded January 22 and reported January 27. Canon's `date:` field above has been corrected to 2026-01-16 to match. Source: signed memorandum opinion, *State of Maryland v. Mullin*, 1:26-cv-00733-BAH (D. Md.), ECF 43 at 2 ("On January 16, 2026, DHS and ICE purchased the Williamsport Warehouse... for $102.4 million"), corroborated by the deed's January 15, 2026 notarization and the REC's January 15 signature timestamp (after 4:00 p.m.). Planned capacity is also corrected below: ICE's own Record of Environmental Consideration states the facility is "designed to accommodate up to **542** detainees" — not the 1,500 previously stated here, which is the *ceiling* figure from a separate, later-stage internal comment ("could ultimately house 1,500 detainees") rather than the REC's operative design capacity.
 
-In mid-to-late January 2026, **Fundrise** — the retail-facing real-estate crowdfunding platform based in Washington, DC — sold an 825,620-square-foot warehouse (Maryland's tax-assessment record, as quoted in the state's complaint; earlier coverage rounded it to 830,000) in Williamsport, Maryland to the U.S. Department of Homeland Security for **$102.4 million**, with the deed dated January 16, 2026 (recorded January 22; first publicly reported January 27 — the date this entry's filename retains for URL stability). The sale represented a ~33% markup over the property's prior valuation. The transaction was **brokered by CBRE Group** (the global commercial real-estate brokerage). The selling entity's asset was **previously refinanced by Goldman Sachs** as part of a documented **$352.7 million Goldman loan portfolio** covering 12 Fundrise properties (see [[goldman-352m-loan-portfolio]] in detention-industrial KB). ICE's own Record of Environmental Consideration states the Williamsport facility is designed to accommodate **up to 542 detainees**; a separate internal DHS comment says the facility "could ultimately house" up to 1,500 if capacity is later expanded (a ceiling, not the REC's operative design figure).
+In mid-to-late January 2026, **Fundrise** — the retail-facing real-estate crowdfunding platform based in Washington, DC — sold an 825,620-square-foot warehouse (Maryland's tax-assessment record, as quoted in the state's complaint; earlier coverage rounded it to 830,000) in Williamsport, Maryland to the U.S. Department of Homeland Security for **$102.4 million**, with the deed dated January 16, 2026 (recorded January 22; first publicly reported January 27 — the date this entry's filename retains for URL stability). The price was about 33% above a private appraisal of $76.8 million from June 2025, as Project Salt Box reported it. The transaction was **brokered by CBRE Group** (the global commercial real-estate brokerage). The selling entity's asset was **previously refinanced by Goldman Sachs** as part of a documented **$352.7 million Goldman loan portfolio** covering 12 Fundrise properties (see [[goldman-352m-loan-portfolio]] in detention-industrial KB). ICE's own Record of Environmental Consideration states the Williamsport facility is designed to accommodate **up to 542 detainees**; a separate internal DHS comment says the facility "could ultimately house" up to 1,500 if capacity is later expanded (a ceiling, not the REC's operative design figure).
 
 A judge has since **extended a restraining order against ICE detention operations at the Williamsport facility**; Maryland state officials have publicly challenged the site's conversion; and a separate April 15, 2026 NEPA-based judicial halt on construction is documented at [[2026-04-15--judge-halts-williamsport-ice-construction-nepa]].
 
@@ -97,7 +119,8 @@ A judge has since **extended a restraining order against ICE detention operation
 - **Broker**: CBRE Group
 - **Lender to seller**: Goldman Sachs (via $352.7M 12-property loan portfolio)
 - **Purchase price**: $102.4 million
-- **Markup**: ~33% over valuation
+- **Above the June 2025 private appraisal ($76.8M, as reported)**: ~33%
+- **Above assessed value (GAO, tax year 2024)**: 13%
 - **Planned capacity**: 542 detainees per ICE's Record of Environmental Consideration (design figure); up to 1,500 cited elsewhere as an unfinalized expansion ceiling
 - **Acquisition instrument**: deed dated January 16, 2026. WYPR reported that WEXMAC "allowed DHS to buy" the warehouse and that DHS hired the brokerage SK2 through it. The award record does not show that for SK2's acquisition-services contract: ICE signed it itself (70CMSW26C00000002), with no parent vehicle, and did not compete it. KVG's renovation order was a WEXMAC order and drew four offers. No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread.
 - **Status**: Contested — judicial restraining order in place; NEPA construction halt
@@ -167,3 +190,7 @@ For an investment bank, this is a structurally attractive pattern: the federal b
 - [[2026-02--dhs-purchases-goldman-dalfen-roxbury-nj-warehouse]] — companion Goldman direct-seller case
 - [[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]
 - [[warehouse-fungibility-and-the-detention-hedge]]
+
+## GAO comparison (added 2026-12-23)
+
+According to GAO-27-108665, Table 8, the assessed value for tax year 2024 was $90,349,800. ICE's reported price of $102,400,000 was 13% above that assessed value. GAO lists $104,853,740 (2022) as the previous buyer's purchase price, so ICE paid less than that. GAO says tax assessment data is not always a reliable indicator of fair market value.

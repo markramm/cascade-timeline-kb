@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-03-11--dhs-purchases-deutsche-bank-salt-lake-city-warehouse
 date: '2026-03-11'
-title: "DHS Pays Deutsche Bank / DWS / RREEF $145.4M for Salt Lake City, UT Warehouse — 49% Markup; Two Cabinet Officials Hold Deutsche Bank Exposure Through Legacy Pensions and Assets"
+title: 'DHS Pays Deutsche Bank / DWS / RREEF $145.4M for Salt Lake City, UT Warehouse, 49% Above Its 2025 Assessed Value; Two Cabinet Officials Hold Deutsche Bank Exposure Through Legacy Pensions and Assets'
 importance: 8
 actors:
 - Deutsche Bank AG
@@ -24,6 +24,11 @@ tags:
 - epstein-adjacent-bank
 - largest-warehouse-transaction
 sources:
+- title: 'GAO-27-108665, Immigration Detention, Appendix V, Table 8 (November 2026)'
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  outlet: U.S. Government Accountability Office
+  date: '2026-11'
+  tier: 1
 - title: "ICE's $38B Warehouse Buying Spree Enriches Developers As Outcry Grows"
   url: https://www.bisnow.com/national/news/industrial/ice-warehouses-38-billion-trammell-crow-blue-owl-rockefeller-group-133346
   outlet: Bisnow
@@ -39,17 +44,34 @@ sources:
   outlet: CoStar
   date: '2026'
   tier: 1
-status: confirmed
+status: reported
 capture_lanes:
 - Detention Industrial Complex
 - Foreign-Bank Seller
 - Legacy-Pension Conflict
 corrections:
 - date: '2026-12-23'
+  was: 'Title: ''49% Markup'', with no baseline.'
+  now: 'The title names the baseline: 2025 assessed value.'
+  why: 'GAO-27-108665 Table 8 agrees with the 49% figure.'
+  found_by: research task do-our-warehouse-prices-and-markups-match-gao-s-november-2026-table
+- date: '2026-12-23'
   was: "Salt Lake City was a WEXMAC-TITUS acquisition executed through the Navy vehicle."
   now: "Title passed by warranty deed; no record we hold shows the purchase went through WEXMAC-TITUS."
   why: "No cited page we could read says this purchase went through WEXMAC-TITUS. Recorded deeds or press accounts of them show a private seller conveying the building to the United States. The WEXMAC orders on USAspending bought renovation, conversion or operating work. The purchase agreements are unread."
   found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
+verification: captured
+claims:
+- id: gao1
+  type: figure
+  value: 49%
+  qualifier: ''
+  span: Salt Lake City, Utah 97,369,800 — 145,440,000 49%
+  url: https://www.gao.gov/assets/gao-27-108665.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 ---
 
 On or about March 11, 2026, **Deutsche Bank AG**'s asset-management subsidiary — operating through DWS Group and its real-estate arm **RREEF America** (the former Rosenberg Real Estate Equity Funds, acquired by Deutsche Bank in 2002) — sold a warehouse in Salt Lake City, Utah to the U.S. Department of Homeland Security for **$145.4 million**. The sale represented a **~49% markup** over the property's assessed valuation. The Salt Lake City transaction is the **single largest** of the eleven documented warehouse acquisitions by dollar amount, and closes roughly six weeks later than the initial January 2026 cluster of Surprise/Williamsport/Tremont/Social Circle.
@@ -141,3 +163,7 @@ Four named administration officials, each in a different oversight or regulatory
 - [[2026-01-23--dhs-purchases-rockefeller-surprise-az-warehouse]] — companion foreign-parent seller
 - [[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]
 - [[warehouse-fungibility-and-the-detention-hedge]]
+
+## GAO comparison (added 2026-12-23)
+
+According to GAO-27-108665, Table 8, the assessed value for tax year 2025 was $97,369,800. ICE's reported price of $145,440,000 was 49% above that assessed value. GAO lists no previous buyer's purchase price. GAO says tax assessment data is not always a reliable indicator of fair market value.
