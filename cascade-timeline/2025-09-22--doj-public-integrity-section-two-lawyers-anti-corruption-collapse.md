@@ -4,7 +4,7 @@ approved_names:
 - John Keller
 type: timeline_event
 id: 2025-09-22--doj-public-integrity-section-two-lawyers-anti-corruption-collapse
-previous_ids: ["2026-03-06--doj-public-integrity-section-two-lawyers-anti-corruption-collapse"]
+previous_ids: ["2026-03-06--doj-public-integrity-section-two-lawyers-anti-corruption-collapse", "2026-03-09--doj-abuse-power-public-integrity-section-gutted"]
 date: '2025-09-22'
 title: DOJ Public Integrity Section Collapses to Two Lawyers, Gutting Federal Anti-Corruption Enforcement
 importance: 9
@@ -38,7 +38,13 @@ sources:
   tier: 2
 status: confirmed
 event_date_claim: c13
+verification: source-verified
 corrections:
+- date: '2026-12-24'
+  was: A separate entry, 2026-03-09--doj-abuse-power-public-integrity-section-gutted, dated March 9, 2026, titled "DOJ Public Integrity Section Gutted from 36 to 2 Lawyers, Stripped of Authority to File Cases".
+  now: 'Merged into this entry; its id is kept in previous_ids. It recorded no March 9 event. Its Common Dreams source, listed as March 9, 2026, is dated Nov. 17, 2025. Its claims that the section was stripped of authority to file cases, and that more than 100 career prosecutors had resigned, are not carried over: no source read supports them.'
+  why: https://www.commondreams.org/news/trump-doj-corruption-2674301728 and https://www.notus.org/courts/doj-public-integrity, both read 2026-12-24
+  found_by: editorial verification, 2026-12-24
 - date: '2026-10-14'
   was: "id and date 2026-03-06; body 'By March 2026'; source dates all '2026-03-06'"
   now: "id, file name and date 2025-09-22, the NOTUS publication date; old id kept in previous_ids so /event/2026-03-06--.../ still resolves; source dates set to each page's own date (NOTUS 2025-09-22, NBC 2025-06-03, Whitehouse release 2025-03-20)"
@@ -53,6 +59,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c2
   type: figure
   value: 12 lawyers
@@ -60,6 +68,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c3
   type: quote
   value: When Donald Trump took office eight months ago, the Department of Justice had 36 experienced attorneys assigned full-time to investigate corrupt politicians and police officers. Today it has two.
@@ -67,6 +77,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c4
   type: figure
   value: two
@@ -74,6 +86,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c5
   type: figure
   value: 10
@@ -81,6 +95,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c6
   type: quote
   value: The Public Integrity Section is now smaller than it’s ever been since its creation in 1976.
@@ -88,6 +104,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c7
   type: figure
   value: more than a dozen
@@ -95,6 +113,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c8
   type: figure
   value: 94
@@ -102,6 +122,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c9
   type: quote
   value: The acting chief, John Keller, quit along with his three deputies, according to several sources
@@ -109,6 +131,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c10
   type: quote
   value: disbanded an FBI squad tasked with investigating congressional misconduct
@@ -116,6 +140,8 @@ claims:
   url: https://www.nbcnews.com/politics/justice-department/firings-pardons-policy-changes-gutted-doj-anti-corruption-efforts-expe-rcna200571
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c11
   type: quote
   value: ended a 50-year policy of keeping the Justice Department independent of the White House in criminal investigations
@@ -123,6 +149,8 @@ claims:
   url: https://www.nbcnews.com/politics/justice-department/firings-pardons-policy-changes-gutted-doj-anti-corruption-efforts-expe-rcna200571
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c12
   type: quote
   value: has dropped from roughly 35 lawyers to four to five, according to two former members of the unit
@@ -130,6 +158,8 @@ claims:
   url: https://www.nbcnews.com/politics/justice-department/firings-pardons-policy-changes-gutted-doj-anti-corruption-efforts-expe-rcna200571
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c13
   type: date
   value: September 22, 2025
@@ -137,6 +167,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c14
   type: quote
   value: The remaining leaders in the Public Integrity Section refused to sign off on dropping the charges.
@@ -144,6 +176,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c15
   type: quote
   value: The section has also lost all but one of more than a dozen paralegals.
@@ -151,6 +185,8 @@ claims:
   url: https://www.notus.org/courts/doj-public-integrity
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 capture_lanes:
 - Institutional Capture
 - Systematic Corruption

@@ -54,7 +54,7 @@ sources:
     date: '2026-06-09'
     tier: 2
 related_events:
-  - "[[2026-03-09--doj-abuse-power-public-integrity-section-gutted]]"
+  - "[[2025-09-22--doj-public-integrity-section-two-lawyers-anti-corruption-collapse]]"
   - "[[2025-02-01--doj-and-fbi-gut-public-corruption-enforcement-team]]"
   - "[[2026-06-11--fbi-raids-ohio-organizing-collaborative-probe-expands-america-votes]]"
 verification: source-verified
@@ -176,7 +176,7 @@ NOTUS (republished by Spotlight PA) and Bloomberg Law reported in June 2026 on t
 
 **The training.** NOTUS wrote that "a fourth source with direct knowledge of the situation" said DOJ headquarters had canceled biannual training sessions scheduled for this year at the National Advocacy Center, and that internal notes cited changes in priorities. We located no official record of the cancellations.
 
-This sits beside the earlier hollowing of the Public Integrity Section ([[2026-03-09--doj-abuse-power-public-integrity-section-gutted]], [[2025-02-01--doj-and-fbi-gut-public-corruption-enforcement-team]]) and the department's redirected attention toward voting-adjacent organizations ([[2026-06-11--fbi-raids-ohio-organizing-collaborative-probe-expands-america-votes]]).
+This sits beside the earlier hollowing of the Public Integrity Section ([[2025-09-22--doj-public-integrity-section-two-lawyers-anti-corruption-collapse]], [[2025-02-01--doj-and-fbi-gut-public-corruption-enforcement-team]]) and the department's redirected attention toward voting-adjacent organizations ([[2026-06-11--fbi-raids-ohio-organizing-collaborative-probe-expands-america-votes]]).
 
 ## Update: field-office command posts on Election Day
 

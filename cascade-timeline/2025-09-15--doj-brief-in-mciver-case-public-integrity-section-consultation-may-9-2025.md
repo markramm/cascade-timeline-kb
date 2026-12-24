@@ -84,5 +84,5 @@ The same footnote of the brief: the Deputy Director of PIN suggested the office 
 ## Related Entries
 
 - [[2025-09-22--doj-public-integrity-section-two-lawyers-anti-corruption-collapse]]
-- [[2026-03-09--doj-abuse-power-public-integrity-section-gutted]]
+- [[2025-09-22--doj-public-integrity-section-two-lawyers-anti-corruption-collapse]]
 - [[2026-06-09--doj-dismantles-federal-election-oversight-before-midterms]]
