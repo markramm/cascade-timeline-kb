@@ -2,62 +2,180 @@
 type: timeline_event
 id: 2026-08-13--michigan-democratic-party-campaign-finance-complaint-doug-lloyd
 date: '2026-08-13'
-title: "Michigan Democratic Party Files Campaign-Finance Complaint Against AG Nominee Doug Lloyd Over Seven-Month Contribution Gap"
+title: Michigan Democratic Party Files Campaign-Finance Complaint Against Attorney General Candidate Doug Lloyd, Alleging a Late and Inaccurate Report
 importance: 6
 status: confirmed
 tags:
-  - michigan
-  - doug-lloyd
-  - attorney-general-2026
-  - campaign-finance
-  - bureau-of-elections
-  - michigan-democratic-party
+- michigan
+- doug-lloyd
+- attorney-general-2026
+- campaign-finance
+- bureau-of-elections
+- michigan-democratic-party
 actors:
-  - Doug Lloyd
-  - Curtis Hertel
-  - Keith Schipper
+- Doug Lloyd
+- Curtis Hertel
+- Keith Schipper
 sources:
-  - title: "Michigan Democratic Party says Doug Lloyd's AG campaign filed late, incomplete financial report"
-    url: https://michiganadvance.com/2026/08/13/michigan-democratic-party-says-doug-lloyds-ag-campaign-filed-late-incomplete-financial-report/
-    publisher: Michigan Advance
-    date: '2026-08-13'
-    tier: 1
-  - title: "Michigan Bureau of Elections waives fees, admits error led to Doug Lloyd's late AG campaign filing"
-    url: https://michiganadvance.com/2026/08/14/michigan-bureau-of-elections-waives-fees-admits-error-led-to-doug-lloyds-late-ag-campaign-filing/
-    publisher: Michigan Advance
-    date: '2026-08-14'
-    tier: 1
-  - title: "MDP Files (Another) Campaign Finance Complaint Against Doug Lloyd"
-    url: https://michigandems.com/mdp-files-another-campaign-finance-complaint-against-doug-lloyd/
-    publisher: "Michigan Democratic Party (party press release)"
-    date: '2026-08-15'
-    tier: 2
+- title: Michigan Democratic Party says Doug Lloyd's AG campaign filed late, incomplete financial report
+  url: https://michiganadvance.com/2026/08/13/michigan-democratic-party-says-doug-lloyds-ag-campaign-filed-late-incomplete-financial-report/
+  publisher: Michigan Advance
+  date: '2026-08-13'
+  tier: 1
+- title: Michigan Bureau of Elections waives fees, admits error led to Doug Lloyd's late AG campaign filing
+  url: https://michiganadvance.com/2026/08/14/michigan-bureau-of-elections-waives-fees-admits-error-led-to-doug-lloyds-late-ag-campaign-filing/
+  publisher: Michigan Advance
+  date: '2026-08-14'
+  tier: 1
+- title: MDP Files (Another) Campaign Finance Complaint Against Doug Lloyd
+  url: https://michigandems.com/mdp-files-another-campaign-finance-complaint-against-doug-lloyd/
+  publisher: Michigan Democratic Party (party press release)
+  date: '2026-08-15'
+  tier: 2
+- title: Campaign Finance Disclosure Resolved Complaints
+  url: https://www.michigan.gov/sos/elections/disclosure/cfr/complaints/campaign-finance-disclosure-resolved-complaints
+  publisher: Michigan Department of State
+  date: '2026-12-23'
+  tier: 1
 capture_lanes:
-  - Electoral Manipulation
+- Electoral Manipulation
+claims:
+- id: c1
+  type: date
+  value: August 13, 2026
+  qualifier: August
+  span: August 13, 2026 4:38 pm
+  url: https://michiganadvance.com/2026/08/13/michigan-democratic-party-says-doug-lloyds-ag-campaign-filed-late-incomplete-financial-report/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: attribution
+  value: filed a campaign finance complaint
+  qualifier: alleging
+  span: The Michigan Democratic Party on Thursday filed a campaign finance complaint against Doug Lloyd, the Michigan Republican Party nominee for Michigan attorney general, alleging that his pre-convention finance report was knowingly both late and inaccurate.
+  url: https://michiganadvance.com/2026/08/13/michigan-democratic-party-says-doug-lloyds-ag-campaign-filed-late-incomplete-financial-report/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: date
+  value: Aug. 12
+  qualifier: day late
+  span: Lloyd filed his report a day late, on Aug. 12.
+  url: https://michiganadvance.com/2026/08/13/michigan-democratic-party-says-doug-lloyds-ag-campaign-filed-late-incomplete-financial-report/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: date
+  value: Feb. 28, 2026
+  qualifier: latest
+  span: Lloyd’s report shows that its latest reported contribution is on Feb. 28, 2026, and its last reported expenditure is on Jan. 17, 2026.
+  url: https://michiganadvance.com/2026/08/13/michigan-democratic-party-says-doug-lloyds-ag-campaign-filed-late-incomplete-financial-report/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: date
+  value: Jan. 1 and Aug. 6, 2026
+  qualifier: covering
+  span: The report is listed as covering the period of time between Jan. 1 and Aug. 6, 2026.
+  url: https://michiganadvance.com/2026/08/13/michigan-democratic-party-says-doug-lloyds-ag-campaign-filed-late-incomplete-financial-report/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: quote
+  value: the date the Bureau of Elections told us differed from the date they posted on their website
+  qualifier: told
+  span: Yesterday we learned that the date the Bureau of Elections told us differed from the date they posted on their website
+  url: https://michiganadvance.com/2026/08/13/michigan-democratic-party-says-doug-lloyds-ag-campaign-filed-late-incomplete-financial-report/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: quote
+  value: Because our office mistakenly provided inaccurate information, we will waive fees associated with the late filing and void the Failure to File notice
+  qualifier: waive
+  span: “Because our office mistakenly provided inaccurate information, we will waive fees associated with the late filing and void the Failure to File notice,” said a letter
+  url: https://michiganadvance.com/2026/08/14/michigan-bureau-of-elections-waives-fees-admits-error-led-to-doug-lloyds-late-ag-campaign-filing/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: quote
+  value: only the portion pertaining to the failure to file
+  qualifier: only
+  span: A spokesperson for the department confirmed to Michigan Advance that the full complaint had not been resolved, only the portion pertaining to the failure to file.
+  url: https://michiganadvance.com/2026/08/14/michigan-bureau-of-elections-waives-fees-admits-error-led-to-doug-lloyds-late-ag-campaign-filing/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c9
+  type: quote
+  value: still egregiously incomplete
+  qualifier: new
+  span: filing a new, but still egregiously incomplete, campaign finance report.
+  url: https://michigandems.com/mdp-files-another-campaign-finance-complaint-against-doug-lloyd/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c10
+  type: date
+  value: August 15, 2026
+  qualifier: August
+  span: August 15, 2026 MDP Files (Another) Campaign Finance Complaint Against Doug Lloyd
+  url: https://michigandems.com/mdp-files-another-campaign-finance-complaint-against-doug-lloyd/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
+event_date_claim: c1
+corrections:
+- date: '2026-12-23'
+  was: Lloyd was the Republican "nominee" for Attorney General.
+  now: 'Changed to candidate: the Republican nominating convention was set for Aug. 22, after the complaint.'
+  why: https://michiganadvance.com/2026/08/13/michigan-democratic-party-says-doug-lloyds-ag-campaign-filed-late-incomplete-financial-report/
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: Title referred to a "Seven-Month Contribution Gap".
+  now: The report's latest contribution was Feb. 28 and its latest expenditure Jan. 17; the title now states the allegation.
+  why: https://michiganadvance.com/2026/08/13/michigan-democratic-party-says-doug-lloyds-ag-campaign-filed-late-incomplete-financial-report/
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: The Bureau file could be reached only through a live MiTN search session; a RAGA-affiliated ad campaign and links to internal profiles.
+  now: 'Removed: not bound to a source read for this entry.'
+  why: https://www.michigan.gov/sos/elections/disclosure/cfr/complaints/campaign-finance-disclosure-resolved-complaints
+  found_by: editorial verification, 2026-12-23
+verification: source-verified
 ---
 
-The Michigan Democratic Party filed a campaign-finance complaint on August 13, 2026 against **Doug Lloyd**, the Michigan Republican Party's nominee for Attorney General, alleging his pre-convention finance report was both late and, in the complaint's characterization, "much more egregious[ly]" inaccurate.
+On August 13, 2026, the Michigan Democratic Party filed a campaign-finance complaint against Doug Lloyd, the Republican candidate for attorney general.
 
-Under the Michigan Campaign Finance Act, pre-convention reports are due 11 days before the nominating convention (Aug. 22, 2026 for Republicans), making Lloyd's filing due August 11; MDP's complaint noted, consistent with the state's online campaign-finance database, that Lloyd filed a day late, on August 12. The substantive allegation concerned content, not timing: the report, covering January 1–August 6, 2026, listed its most recent contribution as **February 28, 2026** and its most recent expenditure as **January 17, 2026** — on its face, no contributions received for over six months and no spending for nearly seven, during an active statewide campaign. MDP's complaint noted four Lloyd campaign events publicized on his own social media between late January and mid-July with no matching listed contributions, and no contributions at all from WinRed, the platform through which Lloyd's campaign solicited online donations. MDP Chair **Curtis Hertel**: "Doug Lloyd can't even follow campaign finance law — he can't be trusted to uphold the law as our state's chief law enforcement officer."
+The complaint alleged that his pre-convention report was knowingly both late and inaccurate.
 
-Lloyd campaign spokesperson **Keith Schipper** said the Michigan Department of State's Bureau of Elections gave the campaign an incorrect deadline (Aug. 16 rather than the correct Aug. 11), causing the discrepancy, and that the campaign filed a partial report once it recognized the error.
+According to Michigan Advance, Lloyd filed the report a day late, on Aug. 12.
 
-On August 14, 2026, the Bureau of Elections partially confirmed this: a letter to the Lloyd campaign admitted a staff member had given Lloyd's campaign treasurer the wrong deadline, and the Bureau waived late-filing fees and voided the Failure to File notice. **A Bureau of Elections spokesperson told Michigan Advance that only the lateness portion of the complaint was resolved by that letter — the accuracy/completeness allegation (the seven-month reporting gap) was not addressed.**
+The party noted that the report's latest contribution was dated Feb. 28, 2026.
 
-On August 15, 2026, MDP filed a second complaint, stating Lloyd's campaign had filed a new report the previous night that MDP called "still egregiously incomplete," continuing to allege underreported contributions and expenditures inconsistent with Lloyd's own social-media activity. Hertel: "We do not know what Lloyd is hiding, but we do know that his disregard for campaign finance laws means he cannot be trusted with the position of Attorney General."
+The report was listed as covering the period between Jan. 1 and Aug. 6, 2026.
 
-No coverage located as of this entry's compilation (Sept. 17, 2026) establishes whether the second amended report was found accurate or drew further Bureau of Elections action, or identifies who funded Lloyd's campaign in the disputed window. **A party-filed complaint is an interested document; the underlying Bureau of Elections file is the record**, and it sits on Michigan's interactive-only Michigan Transparency Network (MiTN) portal, which requires a live search session rather than a direct document fetch — this entry does not resolve that question and flags it as requiring follow-up.
+Lloyd's campaign spokesperson, Keith Schipper, said "the date the Bureau of Elections told us differed from the date they posted on their website."
 
-This runs alongside a separate 2026 corpus thread on outside spending in the same race: the Republican Attorneys General Association's affiliated vehicle, the **Safer Michigan Fund**, is running ads backing Lloyd as part of a reported $7 million, 13-state August 2026 ad campaign — money that, if it flows through a state independent-expenditure vehicle rather than Lloyd's own candidate committee, would not necessarily appear in the disputed candidate-committee report at all. See [[lloyd-doug]] for the full RAGA/Safer Michigan Fund thread and [[concord-fund]] for the Leo-network dark-money architecture RAGA coordinates with.
+A Michigan Department of State letter to the campaign said: "Because our office mistakenly provided inaccurate information, we will waive fees associated with the late filing and void the Failure to File notice."
 
-## Research Gaps
+A department spokesperson told Michigan Advance that the full complaint had not been resolved, "only the portion pertaining to the failure to file".
 
-- [ ] Resolution (or non-resolution) of the accuracy/completeness portion of the complaint
-- [ ] Content of Lloyd's amended report — who funded the campaign Feb.–Aug. 2026 — requires an interactive MiTN session
-- [ ] Whether Safer Michigan Fund's Michigan state-level filings show coordinated or independent spending in this window
+On August 15, 2026, the party announced a second complaint, saying Lloyd's new report was "still egregiously incomplete."
 
-## Related Entries
-
-- [[lloyd-doug]] — full actor profile
-- [[savit-eli]] — Democratic nominee, same race
-- [[concord-fund]] — RAGA's dark-money coordination partner
+The accuracy allegations are the party's.

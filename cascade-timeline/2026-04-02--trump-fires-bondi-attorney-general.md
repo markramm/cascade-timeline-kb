@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-04-02--trump-fires-bondi-attorney-general
 date: '2026-04-02'
-title: Trump Fires Attorney General Pam Bondi, Installs Personal Lawyer Todd Blanche as Acting AG
+title: Trump Fires Attorney General Pam Bondi; Deputy Todd Blanche, His Former Defense Lawyer, Becomes Acting Attorney General
 importance: 9
 actors:
 - Donald Trump
@@ -23,24 +23,9 @@ sources:
   outlet: CBS News
   date: '2026-04-02'
   tier: 1
-- title: Why did Trump fire Pam Bondi from Justice Department, who is Todd Blanche?
-  url: https://www.aljazeera.com/news/2026/4/3/why-did-trump-fire-pam-bondi-from-justice-department-who-is-todd-blanche
-  outlet: Al Jazeera
-  date: '2026-04-03'
-  tier: 1
-- title: Trump fires Pam Bondi as attorney general
-  url: https://www.nbcnews.com/politics/justice-department/bondi-fired-attorney-general-trump-rcna266378
-  outlet: NBC News
-  date: '2026-04-02'
-  tier: 1
 - title: Trump fires Pam Bondi after Epstein files fallout
   url: https://www.cnbc.com/2026/04/02/trump-pam-bondi-attorney-general-lee-zeldin.html
   outlet: CNBC
-  date: '2026-04-02'
-  tier: 1
-- title: Trump ousts Pam Bondi as attorney general
-  url: https://www.washingtonpost.com/national-security/2026/04/02/trump-fires-bondi-doj/
-  outlet: Washington Post
   date: '2026-04-02'
   tier: 1
 related_events:
@@ -51,56 +36,130 @@ capture_lanes:
 - Executive Power Consolidation
 coverage:
 - url: https://theramm.transparencycascade.org/p/that-takes-time-three-prosecutors
-  title: "'That Takes Time': Three Prosecutors Off Trump's 'Grand Conspiracy' Probe, No Charges Yet"
+  title: '''That Takes Time'': Three Prosecutors Off Trump''s ''Grand Conspiracy'' Probe, No Charges Yet'
 - url: https://theramm.substack.com/p/hegseth-removed-the-circuit-breakers
-  title: "Hegseth Removed The Circuit Breakers"
+  title: Hegseth Removed The Circuit Breakers
 - digest: news-headlines-digest-2026-06-02
   entry: H12
-  note: "Adds ongoing DOJ rebuilding-crisis dimension: nearly 1,000 AUSAs have left their posts, FBI using social media recruitment and abbreviated training for transfers from non-FBI agencies, new DOJ hiring rules allow law graduates with no trial experience to lead federal cases. Sources: PBS News (https://www.pbs.org/newshour/nation/fbi-and-justice-department-try-to-rebuild-after-wave-of-resignations-and-firings) and CNBC (https://www.cnbc.com/2026/04/02/trump-pam-bondi-attorney-general-lee-zeldin.html)."
+  note: 'Adds ongoing DOJ rebuilding-crisis dimension: nearly 1,000 AUSAs have left their posts, FBI using social media recruitment and abbreviated training for transfers from non-FBI agencies, new DOJ hiring rules allow law graduates with no trial experience to lead federal cases. Sources: PBS News (https://www.pbs.org/newshour/nation/fbi-and-justice-department-try-to-rebuild-after-wave-of-resignations-and-firings) and CNBC (https://www.cnbc.com/2026/04/02/trump-pam-bondi-attorney-general-lee-zeldin.html).'
   processed: '2026-06-02'
+claims:
+- id: c1
+  type: date
+  value: April 2, 2026
+  qualifier: April
+  span: 'Updated on: April 2, 2026 / 7:34 PM EDT'
+  url: https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c2
+  type: quote
+  value: will step in to serve as Acting Attorney General
+  qualifier: step in
+  span: Todd Blanche, will step in to serve as Acting Attorney General.
+  url: https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c3
+  type: quote
+  value: transitioning to a much needed and important new job in the private sector
+  qualifier: transitioning
+  span: we love Pam, and she will be transitioning to a much needed and important new job in the private sector, to be announced at a date in the near future
+  url: https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c4
+  type: attribution
+  value: former criminal defense lawyer
+  qualifier: former
+  span: called his former criminal defense lawyer Blanche a "very talented and respected Legal Mind."
+  url: https://www.cnbc.com/2026/04/02/trump-pam-bondi-attorney-general-lee-zeldin.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c5
+  type: attribution
+  value: multiple sources familiar with the matter
+  qualifier: dissatisfaction
+  span: a move that comes amid dissatisfaction with how aggressively she pursued Mr. Trump's priorities at the Justice Department, including prosecutions of his perceived political enemies, multiple sources familiar with the matter told CBS News.
+  url: https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c6
+  type: attribution
+  value: handling of the Jeffrey Epstein files
+  qualifier: growing
+  span: The president's support for Bondi had been eroding for months, with early missteps in her handling of the Jeffrey Epstein files turning into a growing political liability
+  url: https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c7
+  type: attribution
+  value: dismissed indictments
+  qualifier: unlawfully appointed
+  span: A federal judge dismissed indictments last fall against former FBI Director James Comey and New York Attorney General Letitia James after finding the U.S. attorney who brought the charges was unlawfully appointed.
+  url: https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+- id: c8
+  type: quote
+  value: Over the next month I will be working tirelessly to transition the office of Attorney General
+  qualifier: month
+  span: '"Over the next month I will be working tirelessly to transition the office of Attorney General to the amazing Todd Blanche before moving to an important private sector role'
+  url: https://www.cnbc.com/2026/04/02/trump-pam-bondi-attorney-general-lee-zeldin.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-23'
+event_date_claim: c1
+corrections:
+- date: '2026-12-23'
+  was: '"fabricated prosecutions collapsed".'
+  now: Removed. The court dismissed the Comey and James indictments because the U.S. attorney was unlawfully appointed, not on a finding that the charges were fabricated.
+  why: https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: 'Stated as fact why Trump fired her: "not for the weaponization itself, which he demanded, but for failing to make it succeed".'
+  now: Removed. CBS attributes the reasons to unnamed sources.
+  why: https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/
+  found_by: editorial verification, 2026-12-23
+- date: '2026-12-23'
+  was: Unbound analysis, reaction quotes and a comparison of Blanche's and Zeldin's qualifications.
+  now: Removed. Nothing read supports them.
+  why: https://www.cbsnews.com/news/trump-pam-bondi-attorney-general/
+  found_by: editorial verification, 2026-12-23
+verification: source-verified
 ---
 
-On April 2, 2026, President Trump announced via Truth Social that Attorney General Pam Bondi was out, ending a 14-month tenure marked by aggressive DOJ weaponization that nonetheless failed to deliver the political prosecutions Trump demanded. Deputy Attorney General Todd Blanche—Trump's former personal criminal defense attorney during two federal cases and the New York hush money trial—was named acting Attorney General. EPA Administrator Lee Zeldin is reportedly under consideration as permanent replacement.
+On April 2, 2026, President Trump removed Pam Bondi as Attorney General.
 
-## Reasons for Firing
+Trump wrote on Truth Social that Deputy Attorney General Todd Blanche "will step in to serve as Acting Attorney General."
 
-Trump had grown increasingly frustrated with Bondi on multiple fronts:
+He wrote that Bondi was "transitioning to a much needed and important new job in the private sector."
 
-**Epstein Files Debacle:** In a February 2025 Fox News interview, Bondi claimed an Epstein client list was "sitting on my desk right now to review." The DOJ later asserted no such list existed. The department failed to meet the EPSTEIN Act's 30-day disclosure deadline, fueling bipartisan Congressional anger. Bondi later distributed "Epstein Files" binders to social media influencers containing minimal new information, further embarrassing the administration. Though DOJ eventually released millions of pages of files, the handling became a sustained political liability.
+Blanche is Trump's former criminal defense lawyer.
 
-**Failed Political Prosecutions:** Nearly every case against Trump's perceived political enemies collapsed:
-- Indictments against former FBI Director James Comey and New York AG Letitia James were dismissed
-- Probes into Senator Adam Schiff, Representative Eric Swalwell, and Federal Reserve Board member Lisa Cook yielded no charges
-- Criminal charges against six congressional Democrats were rejected by a grand jury
-- A subpoena of Federal Reserve Chairman Jerome Powell was quashed by court
+CBS News reported, citing multiple sources familiar with the matter, that the move came amid dissatisfaction with how aggressively Bondi had pursued Trump's priorities, including prosecutions of his perceived political enemies.
 
-**Poor Communication:** Trump felt Bondi was ineffective as a television surrogate and communicator for the administration's agenda.
+CBS also reported that her handling of the Jeffrey Epstein files had become a growing political liability.
 
-## Statements
+A federal judge had dismissed the indictments of James Comey and Letitia James after finding that the U.S. attorney who brought them was unlawfully appointed.
 
-**Trump:** "Pam Bondi is a Great American Patriot and a loyal friend, who faithfully served as my Attorney General over the past year. We love Pam." He said she would be "transitioning to a much needed and important new job in the private sector."
+Bondi wrote on X that she would spend "the next month" transitioning the office to Blanche.
 
-**Bondi:** Called the job "the honor of a lifetime" and said she would work over the next month to transition the office to Blanche. She expressed being "eternally grateful" for Trump's trust in her to "Make America Safe Again."
+## Related
 
-**Blanche:** Thanked Trump for the opportunity, pledging to continue "backing the blue" and enforcing the law.
-
-## Reactions
-
-- **Gloria Allred** (Epstein victims' attorney): Bondi's departure is "long overdue"
-- **Jess Michaels** (Epstein survivor): Hopeful she's gone but skeptical about improvements under new leadership
-- **Sen. Elizabeth Warren:** Bondi "weaponized" the DOJ
-- **Rep. Cleo Fields:** Firing is "deeply troubling" given it signals Trump wants even more aggressive prosecution of political enemies
-
-## Capture Significance
-
-The firing reveals the paradox of weaponized institutions under authoritarian leadership: Bondi was willing to convert DOJ into Trump's personal law firm—eliminating the KleptoCapture unit, rescinding journalist protections, establishing the Weaponization Working Group, targeting political opponents—but the legal system retained enough structural integrity that fabricated prosecutions collapsed. Trump fired her not for the weaponization itself, which he demanded, but for failing to make it succeed.
-
-The installation of Blanche—literally Trump's personal defense lawyer—as acting AG represents further erosion of the fiction that DOJ operates independently from the White House. Where Bondi at least had prosecutorial credentials and an establishment veneer, Blanche's primary qualification is having personally defended Trump in criminal proceedings. The principal-agent relationship is now explicit.
-
-The consideration of Lee Zeldin—a former congressman with minimal legal experience whose background is in military prosecution—suggests Trump prioritizes loyalty and political alignment over legal competence for the AG role, having learned that even a loyal lawyer like Bondi couldn't override judicial independence and grand jury refusals.
-
-## Update (2026-09-12): the Senate ratified the arrangement
-
-Zeldin did not get the job. Blanche served as acting Attorney General for roughly four months and was then **confirmed to the post permanently, 50-49, in an overnight vote on August 8, 2026**, sworn in August 10. Collins and Murkowski were the only Republican no votes; every Democrat opposed; McConnell was absent; Cassidy, a holdout until the day before, cast the deciding vote.
-
-This strengthens rather than dates the analysis above. What read in April as an emergency installation — the President's personal defense lawyer running the department that prosecutes on the public's behalf — has now passed through advice and consent and become the settled arrangement, by a single vote. See [[2026-08-08--senate-confirms-blanche-attorney-general-50-49]].
+[[2026-08-08--senate-confirms-blanche-attorney-general-50-49]]

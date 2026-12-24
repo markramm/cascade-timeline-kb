@@ -43,6 +43,8 @@ claims:
   url: https://www.justice.gov/ag/media/1388506/dl?inline=
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c2
   type: quote
   value: I hereby establish the Weaponization Working Group
@@ -51,6 +53,8 @@ claims:
   url: https://www.justice.gov/ag/media/1388506/dl?inline=
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c3
   type: quote
   value: designed to achieve political objectives or other improper aims
@@ -59,6 +63,8 @@ claims:
   url: https://www.justice.gov/ag/media/1388506/dl?inline=
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c4
   type: quote
   value: Weaponization by Special Counsel Jack Smith and his staff
@@ -67,6 +73,8 @@ claims:
   url: https://www.justice.gov/ag/media/1388506/dl?inline=
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c5
   type: quote
   value: Manhattan District Attorney Alvin Bragg, New York Attorney General Letitia James
@@ -75,6 +83,8 @@ claims:
   url: https://www.justice.gov/ag/media/1388506/dl?inline=
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c7
   type: figure
   value: four
@@ -83,6 +93,8 @@ claims:
   url: https://www.justice.gov/ag/media/1388506/dl?inline=
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 - id: c6
   type: quote
   value: quarterly reports to the White House
@@ -91,6 +103,8 @@ claims:
   url: https://www.justice.gov/ag/media/1388506/dl?inline=
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-23'
 event_date_claim: c1
 corrections:
 - date: '2026-12-23'
@@ -108,6 +122,7 @@ corrections:
   now: Replaced with the memo's stated scope and listed subjects.
   why: https://www.justice.gov/ag/media/1388506/dl?inline=
   found_by: editorial verification, 2026-12-23
+verification: source-verified
 ---
 
 A memo from the Attorney General dated February 5, 2025 said "I hereby establish the Weaponization Working Group."
