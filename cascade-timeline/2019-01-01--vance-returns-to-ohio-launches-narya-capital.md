@@ -113,6 +113,10 @@ corrections:
   now: The $93 million is the amount raised for the debut fund by January 2020, against a $125 million goal. The date 2019-01-01 is precise to the year only.
   why: https://www.sec.gov/Archives/edgar/data/1797355/000179735520000001/primary_doc.xml
   found_by: editorial verification, 2026-12-24
+connections:
+- 2016-01-01--vance-joins-mithril-capital
+- 2022-04-25--thiel-gives-protect-ohio-values-pac-15-million-in-three-contributions
+- 2024-07-15--vance-vp-nomination
 ---
 
 J.D. Vance's venture firm, Narya Capital, is based in Cincinnati. By January 2020 it had raised $93 million in commitments for its debut fund, short of a $125 million goal. The fund counted 38 investors, among them Peter Thiel, Marc Andreessen, Eric Schmidt and Scott Dorsey. A former Mithril colleague joined Vance as co-founder and partner.

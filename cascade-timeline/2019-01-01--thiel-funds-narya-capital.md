@@ -20,7 +20,6 @@ actors:
 - Eric Schmidt
 capture_lane:
   - Financial Capture
-status: confirmed
 sources:
 - outlet: Bloomberg
   date: '2020-01-29'
@@ -53,5 +52,9 @@ patterns:
 notes: 'Narya Capital, named after Tolkien mythology like many Thiel ventures, serves dual purpose: enriching Vance through management fees and carried interest while building political brand as champion of "forgotten" Midwest. Other investors include Marc Andreessen and Eric Schmidt, showing how tech elite coordinate political investments. Fund''s Midwest focus provides populist cover for elite financial operation preparing Vance''s political launch.'
 capture_lanes:
 - Systematic Corruption
+status: reported
+superseded_by: 2019-01-01--vance-returns-to-ohio-launches-narya-capital
+gate_note: 'Same event: the $93 million raised for the debut Narya fund. The other entry binds it to the Form D and press. "Anchor investor" was not found in the Fox Business account read and was not moved.'
 ---
-Peter Thiel becomes anchor investor in J.D. Vance's new venture capital firm Narya Capital, which raises $93 million. Fund focuses on investments outside Silicon Valley, particularly in Midwest, aligning with Vance's populist branding while maintaining elite financial networks. Represents further deepening of Thiel-Vance financial ties ahead of political pivot.
+
+Superseded. See [[2019-01-01--vance-returns-to-ohio-launches-narya-capital]].

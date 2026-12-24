@@ -28,11 +28,13 @@ tags:
 - institutional-capture
 - civil-service-elimination
 - workforce-reclassification
-status: confirmed
 id: 2025-04-20--schedule-f-implementation-deadline-workforce-capture
 capture_lanes:
 - Financial Capture
 - Democratic Erosion
+status: reported
+superseded_by: 2025-01-20--eo-14171-schedule-f
+gate_note: 'April 20 was a deadline set by an OPM memo reported Jan. 27, 2025; no separate action on April 20 is shown. The deadline is now in the Executive Order 14171 entry.'
 ---
 
-The Trump administration's Office of Personnel Management (OPM) sets a critical April 20 deadline for federal agencies to submit recommendations for Schedule Policy/Career (formerly Schedule F) worker reclassifications. This initiative targets an estimated 50,000 positions (approximately 2% of the federal workforce) for conversion from career civil servants to at-will political appointees. The move represents an unprecedented systematic effort to reshape the federal workforce, enabling direct political control over policy-influencing positions and reducing traditional civil service protections.
+Superseded. See [[2025-01-20--eo-14171-schedule-f]].

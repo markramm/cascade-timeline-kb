@@ -36,25 +36,26 @@ tags:
 - constitutional-crisis
 - federal-workforce
 - executive-power-expansion
-status: confirmed
 id: 2025-01-20--coordinated-federal-workforce-purge-schedule-f-doj
 capture_lanes:
 - Regulatory Capture
 - Financial Capture
 - Intelligence Penetration
 - Executive Power Expansion
+status: reported
+superseded_by: 2025-01-20--eo-14171-schedule-f
+gate_note: 'Joined two events. The order is in the Executive Order 14171 entry; the prosecutor firings were Jan. 27 and are in 2025-01-27--trump-doj-fires-jack-smith-prosecutors.'
+corrections:
+- date: '2026-12-24'
+  was: 'The DOJ prosecutors were fired along with the order on the first day.'
+  now: 'The firings were reported on Jan. 27, 2025.'
+  why: https://www.nbcnews.com/politics/justice-department/trump-administration-fires-doj-officials-worked-criminal-investigation-rcna189512
+  found_by: cascade-research verification, 2026-12-24
+- date: '2026-12-24'
+  was: 'The order reclassified an estimated 50,000 federal workers.'
+  now: 'The order moved no positions.'
+  why: https://www.federalregister.gov/documents/full_text/text/2025/01/31/2025-02095.txt
+  found_by: cascade-research verification, 2026-12-24
 ---
-Trump administration implements unprecedented Schedule F (renamed Schedule Policy/Career) executive order on first day of presidency, systematically dismantling civil service protections and targeting DOJ prosecution staff. The order reclassifies an estimated 50,000 federal workers (2% of federal workforce), effectively politicizing key policy positions and allowing immediate termination of career employees.
 
-Specific actions include firing DOJ prosecutors Molly Gaston, J.P. Cooney, Anne McNamara, and Mary Dohrmann, while demanding comprehensive lists of federal employees for potential reclassification or removal. The order creates a new category that strips civil service protections from employees with 'policy-determining, policy-making, policy-advocating, or confidential duties'.
-
-Key Implications:
-- Enables mass removal of career civil servants perceived as 'disloyal'
-- Transforms nonpartisan civil service into politically malleable positions
-- Undermines constitutional principles of public service
-- Part of Project 2025's systematic institutional capture strategy
-
-Legal and Labor Responses:
-- National Treasury Employees Union filed immediate lawsuit
-- American Federation of Government Employees condemned the rule
-- Lawmakers reintroduced the Saving the Civil Service Act to block reclassification
+Superseded. See [[2025-01-20--eo-14171-schedule-f]]. See also [[2025-01-27--trump-doj-fires-jack-smith-prosecutors]].

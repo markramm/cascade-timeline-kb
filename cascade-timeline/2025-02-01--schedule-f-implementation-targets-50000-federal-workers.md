@@ -35,12 +35,21 @@ sources:
   title: 'What to know about Schedule F, Trump''s plan to replace federal workers with loyalists'
   url: 'https://www.axios.com/2025/04/18/schedule-f-trump-federal-workers'
   tier: 2
-status: confirmed
 priority_id: project-2025-implementation-1757456630
 details:
   number_of_workers_affected: 50000
   percentage_of_federal_workforce: 0.02
   previous_history: 'First proposed in 2020, revoked by Biden, reinstated in 2025'
   implementation_mechanism: Office of Personnel Management rule change
+status: reported
+superseded_by: 2025-01-20--eo-14171-schedule-f
+gate_note: 'No source shows any event on Feb. 1. The 50,000 estimate is in the Executive Order 14171 entry, with the April 23, 2025 proposed rule.'
+corrections:
+- date: '2026-12-24'
+  was: 'The positions would move to political appointees screened for ideological loyalty.'
+  now: 'The order says employees are not required to support the President, and the proposed rule calls the positions career jobs filled on a nonpartisan basis.'
+  why: https://www.federalregister.gov/documents/full_text/text/2025/04/23/2025-06904.txt
+  found_by: cascade-research verification, 2026-12-24
 ---
-Trump administration implements Project 2025's Schedule F recommendation, rebranded as 'Schedule Policy/Career,' identifying approximately 50,000 federal positions for reclassification from career civil servants to political appointees screened for ideological loyalty. This move enables agencies to more easily remove policy-influencing employees, undermining traditional civil service protections.
+
+Superseded. See [[2025-01-20--eo-14171-schedule-f]].
