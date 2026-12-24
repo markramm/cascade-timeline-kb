@@ -2,15 +2,13 @@
 type: timeline_event
 id: 2020-10-26--senate-confirms-barrett-52-48-week-before-election
 date: 2020-10-26
-title: Senate Confirms Amy Coney Barrett 52-48 Eight Days Before Election, Creating 6-3 Conservative Supermajority
+title: Senate confirms Amy Coney Barrett to the Supreme Court 52-48, days before the 2020 election
 importance: 10
 status: confirmed
 tags:
 - supreme-court
 - judicial-appointments
-- hypocrisy
-- institutional-corruption
-- abortion-rights
+- senate-confirmation
 actors:
 - Amy Coney Barrett
 - Mitch McConnell
@@ -19,69 +17,123 @@ actors:
 - Lisa Murkowski
 - Chuck Schumer
 sources:
-- title: Amy Coney Barrett Confirmed To Supreme Court Takes Constitutional Oath
-  url: https://www.npr.org/2020/10/26/927640619/senate-confirms-amy-coney-barrett-to-the-supreme-court
-  date: '2020-10-26'
-  tier: 1
-  outlet: NPR
-- title: Senate Confirms Amy Coney Barrett Heralding New Conservative Era for Supreme Court
-  url: https://www.nbcnews.com/politics/congress/amy-coney-barrett-set-be-confirmed-supreme-court-monday-n1244748
-  date: '2020-10-26'
-  tier: 1
-  outlet: NBC News
-- title: U.S. Senate Roll Call Votes 116th Congress 2nd Session
+- title: Roll Call Vote 224, 116th Congress, 2nd Session
   url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00224.htm
-  date: '2020-10-26'
-  tier: 1
   outlet: U.S. Senate
-- title: Amy Coney Barrett Confirmation Hearings and Votes
-  url: https://ballotpedia.org/Amy_Coney_Barrett_confirmation_hearings_and_votes
+  tier: 1
   date: '2020-10-26'
+- title: Senate confirms Amy Coney Barrett to Supreme Court
+  url: https://www.nbcnews.com/politics/congress/amy-coney-barrett-set-be-confirmed-supreme-court-monday-n1244748
+  outlet: NBC News
   tier: 2
-  outlet: Ballotpedia
+  date: '2020-10-26'
 capture_lanes:
 - Electoral Manipulation
 - Regulatory Capture
 - Systematic Corruption
+corrections:
+- date: '2026-12-24'
+  was: Scalia died 293 days before the 2016 election.
+  now: Scalia died in February 2016, under nine months before the November election. The line is cut.
+  why: 'ProPublica: https://www.propublica.org/article/we-dont-talk-about-leonard-leo-supreme-court-supermajority'
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: '"Barrett''s vote was decisive in many of these rulings", listing the immunity ruling among them.'
+  now: Cut. The immunity ruling was 6-3, so no single vote decided it.
+  why: https://www.supremecourt.gov/opinions/23pdf/23-939_e2pg.pdf
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: A line that five justices in the majority were appointed by presidents who lost the popular vote; commentary on hypocrisy, stolen seats and legitimacy,.
+  now: Rebuilt from the roll call and NBC News. The "first modern nominee" point is kept as NBC states it.
+  why: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00224.htm
+  found_by: editorial verification, 2026-12-24
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: October 26, 2020
+  qualifier: ''
+  span: 'Vote Date: October 26, 2020, 07:52 PM'
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1162/vote_116_2_00224.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: posture
+  value: voted narrowly Monday to confirm
+  qualifier: ''
+  span: The Republican-led Senate voted narrowly Monday to confirm Amy Coney Barrett to the Supreme Court
+  url: https://www.nbcnews.com/politics/congress/amy-coney-barrett-set-be-confirmed-supreme-court-monday-n1244748
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: figure
+  value: 52-48
+  qualifier: ''
+  span: The vote was 52-48, with only Republicans voting “yes” and Democrats unifying in opposition.
+  url: https://www.nbcnews.com/politics/congress/amy-coney-barrett-set-be-confirmed-supreme-court-monday-n1244748
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: attribution
+  value: Susan Collins
+  qualifier: ''
+  span: Just one Republican, Sen. Susan Collins of Maine, who faces a tough re-election race, voted “no.”
+  url: https://www.nbcnews.com/politics/congress/amy-coney-barrett-set-be-confirmed-supreme-court-monday-n1244748
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: figure
+  value: 30 days
+  qualifier: ''
+  span: Barrett, who was confirmed 30 days after Trump announced her nomination, is the first nominee in the modern era to be confirmed with no votes from the opposition party.
+  url: https://www.nbcnews.com/politics/congress/amy-coney-barrett-set-be-confirmed-supreme-court-monday-n1244748
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: date
+  value: Sept. 18
+  qualifier: ''
+  span: Justice Ruth Bader Ginsburg, the liberal icon who died Sept. 18
+  url: https://www.nbcnews.com/politics/congress/amy-coney-barrett-set-be-confirmed-supreme-court-monday-n1244748
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: posture
+  value: refused to do so
+  qualifier: ''
+  span: warned them not to fill a vacancy in an election year, particularly after GOP leaders refused to do so under a Democratic president in 2016.
+  url: https://www.nbcnews.com/politics/congress/amy-coney-barrett-set-be-confirmed-supreme-court-monday-n1244748
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: attribution
+  value: Clarence Thomas
+  qualifier: ''
+  span: official constitutional oath was administered by Justice Clarence Thomas, the most conservative member of the court.
+  url: https://www.nbcnews.com/politics/congress/amy-coney-barrett-set-be-confirmed-supreme-court-monday-n1244748
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+verification: source-verified
 ---
 
-On October 26, 2020, the Senate confirmed Amy Coney Barrett to the Supreme Court by a vote of 52-48, installing her on the bench just eight days before the November 3 presidential election and while millions of Americans had already cast their ballots. Barrett's confirmation created a 6-3 conservative supermajority on the Supreme Court—a majority that would overturn Roe v. Wade, grant sweeping presidential immunity, eliminate Chevron deference, and systematically dismantle progressive legal precedents for decades. The rushed 30-day confirmation process, occurring after McConnell had blocked Merrick Garland for 293 days in 2016, represented the completion of the most consequential judicial power grab in American history and exposed the utter hypocrisy underlying Republican claims about democratic legitimacy and Senate precedent.
+On October 26, 2020, the Senate confirmed Amy Coney Barrett to the Supreme Court. The vote was 52-48, with only Republicans voting yes. Susan Collins of Maine was the one Republican to vote no.
 
-## The Vote: First Modern Nominee Confirmed Without Opposition Party Support
+The vote came 30 days after Trump announced her nomination to succeed Justice Ruth Bader Ginsburg, who died Sept. 18. NBC News reported that she was the first nominee in the modern era to be confirmed with no votes from the opposition party. Democrats had warned against filling a vacancy in an election year after GOP leaders refused to do so in 2016.
 
-The October 26 confirmation vote was 52-48, with only Republicans voting yes. Barrett became the first Supreme Court nominee in the modern era to be confirmed without a single vote from the minority party—a reflection of how thoroughly partisan the confirmation process had become after McConnell eliminated the 60-vote filibuster in 2017. Senator Susan Collins of Maine was the only Republican to vote no, citing the proximity to the election, though her vote was symbolic given the Republican majority. The vote occurred at 7:52 PM, and immediately following the Senate vote, Justice Clarence Thomas administered the constitutional oath to Barrett in a White House ceremony—cementing the 6-3 conservative majority.
-
-## The Hypocrisy Timeline: 8 Days vs. 293 Days
-
-The contrast between McConnell's 2016 and 2020 actions laid bare the partisan hypocrisy underlying the judicial power grab:
-
-**2016**: Scalia dies 293 days before election. McConnell: "The American people should have a voice in the selection of their next Supreme Court Justice. Therefore, this vacancy should not be filled until we have a new president." Garland blocked for entire 293 days.
-
-**2020**: Ginsburg dies 46 days before election. McConnell: "We're moving this nomination forward." Barrett confirmed in 30 days, just 8 days before the election, with millions of votes already cast.
-
-Senate Minority Leader Chuck Schumer characterized the confirmation as a "cynical power grab," highlighting the stark reversal from Republicans' 2016 rhetoric. No Republican senator objected to the hypocrisy or voted against Barrett based on McConnell's own 2016 precedent. The message was clear: constitutional principles and Senate norms applied only when they served Republican power.
-
-## Creating the 6-3 Conservative Supermajority
-
-Barrett's confirmation created a 6-3 conservative supermajority that would reshape American law for generations:
-
-- **Three Trump appointees**: Gorsuch (filling Garland's stolen seat), Kavanaugh (confirmed despite sexual assault allegations), Barrett (rushed through before election)
-- **Majority appointed by presidents who lost popular vote**: Five justices were appointed by presidents who lost the national popular vote (both Bush appointees, all three Trump appointees)
-- **Confirmed by senators representing minority of Americans**: Due to the Senate's structure giving equal representation to small and large states, the justices in the conservative majority were confirmed by senators representing a minority of the U.S. population
-- **Enabled by elimination of filibuster**: Kavanaugh and Barrett's confirmations were only possible because McConnell eliminated the 60-vote requirement in 2017
-
-## The Consequences: Roe, Immunity, Chevron, and Beyond
-
-The 6-3 supermajority immediately enabled radical conservative decisions:
-
-- **Dobbs v. Jackson (2022)**: Overturned Roe v. Wade, eliminating the constitutional right to abortion
-- **Trump v. United States (2024)**: Granted sweeping presidential immunity from criminal prosecution
-- **Loper Bright v. Raimondo (2024)**: Eliminated Chevron deference, undermining federal regulatory authority
-- **West Virginia v. EPA**: Limited EPA's authority to regulate carbon emissions
-- Systematic rollback of voting rights, labor protections, LGBTQ rights, and environmental safeguards
-
-Barrett's vote was decisive in many of these rulings, making her rushed confirmation directly responsible for the elimination of rights and protections millions of Americans relied upon.
-
-## Significance
-
-The October 26, 2020 confirmation of Amy Coney Barrett just eight days before a presidential election—after McConnell blocked Merrick Garland for 293 days in 2016—completed the most consequential and hypocritical judicial power grab in modern American history. The 6-3 conservative supermajority created by Barrett's confirmation was built on stolen seats (Gorsuch filling Garland's seat), abandoned principles (McConnell's reversal on election-year confirmations), and eliminated institutional safeguards (the filibuster). That majority was confirmed by senators representing a minority of Americans and included three justices appointed by a president who lost the popular vote twice and would be convicted of 34 felonies. The Court's democratic legitimacy—already damaged by Bush v. Gore and Citizens United—collapsed entirely as it became clear the conservative majority existed solely because Republicans had abandoned constitutional norms and Senate precedent whenever those principles conflicted with partisan power. Barrett's confirmation enabled the overturning of Roe, the expansion of presidential immunity to criminal conduct, and the systematic dismantling of federal regulatory authority—all outcomes that polling showed most Americans opposed but that the 6-3 supermajority could impose because the Court's composition reflected partisan manipulation rather than democratic legitimacy or constitutional fidelity.
+Justice Clarence Thomas administered the constitutional oath to Barrett at the White House that night.
