@@ -46,7 +46,7 @@ related_events:
 - 2026-09-01--ice-names-ny-sanctuary-law-as-cause-of-100-bed-batavia-federal-buildout
 coverage:
 - daily-capture-reports/detention/2026-08-25--pierce-county-wa-detention-moratorium-aug25.md
-verification: captured
+verification: source-verified
 event_date_claim: c1
 claims:
 - id: c1
@@ -57,6 +57,8 @@ claims:
   url: https://online.co.pierce.wa.us/cfapps/council/iview/proposal.cfm?proposal_num=O2026-556
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c2
   type: date
   value: October 4, 2026
@@ -65,6 +67,8 @@ claims:
   url: https://online.co.pierce.wa.us/cfapps/council/iview/proposal.cfm?proposal_num=O2026-556
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c3
   type: quote
   value: Extension
@@ -73,6 +77,8 @@ claims:
   url: https://online.co.pierce.wa.us/cfapps/council/iview/proposal.cfm?proposal_num=O2026-556
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c4
   type: quote
   value: Referred and Set Final Hearing
@@ -81,14 +87,18 @@ claims:
   url: https://online.co.pierce.wa.us/cfapps/council/iview/proposal.cfm?proposal_num=O2026-556
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c11
   type: date
   value: August 25, 2026
   qualifier: ''
-  span: August 25, 2026 Council Meeting Council Database
+  span: 'Council Meeting Date: August 25, 2026 Time: 3:00 PM'
   url: https://online.co.pierce.wa.us/cfapps/council/iview/councilMeeting.cfm?meeting_dt=08/25/2026+3:00+PM
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c5
   type: figure
   value: six months
@@ -97,6 +107,8 @@ claims:
   url: https://www.spokesman.com/stories/2026/aug/30/no-more-ice-facilities-will-be-built-in-pierce-cou/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c6
   type: quote
   value: March
@@ -105,6 +117,8 @@ claims:
   url: https://www.spokesman.com/stories/2026/aug/30/no-more-ice-facilities-will-be-built-in-pierce-cou/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c7
   type: quote
   value: perpetual moratorium
@@ -113,6 +127,8 @@ claims:
   url: https://www.spokesman.com/stories/2026/aug/30/no-more-ice-facilities-will-be-built-in-pierce-cou/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c8
   type: quote
   value: renewed
@@ -121,6 +137,8 @@ claims:
   url: https://app.leg.wa.gov/RCW/default.aspx?cite=36.70A.390
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c9
   type: quote
   value: fall of 2027
@@ -129,6 +147,8 @@ claims:
   url: https://www.knkx.org/government/2026-09-04/pierce-county-moves-to-block-new-ice-imigration-detention-centers
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c10
   type: quote
   value: jails and behavioral health centers
@@ -137,6 +157,8 @@ claims:
   url: https://www.knkx.org/government/2026-09-04/pierce-county-moves-to-block-new-ice-imigration-detention-centers
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 previous_ids:
 - 2026-08-25--pierce-county-wa-extends-detention-moratorium-six-months-state-law-bars-perpetual-bans
 corrections:

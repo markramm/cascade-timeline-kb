@@ -52,6 +52,8 @@ claims:
   url: https://www.federalregister.gov/documents/full_text/text/2026/08/17/2026-16741.txt
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c2
   type: quote
   value: not to apply
@@ -60,6 +62,8 @@ claims:
   url: https://www.federalregister.gov/documents/full_text/text/2026/08/17/2026-16741.txt
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c3
   type: figure
   value: $150,000,000
@@ -68,6 +72,8 @@ claims:
   url: https://www.federalregister.gov/documents/full_text/text/2026/08/06/2026-16081.txt
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c4
   type: date
   value: August 15, 2026
@@ -76,6 +82,8 @@ claims:
   url: https://www.federalregister.gov/documents/full_text/text/2026/08/06/2026-16081.txt
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c5
   type: quote
   value: will not make the award
@@ -84,6 +92,8 @@ claims:
   url: https://www.federalregister.gov/documents/full_text/text/2026/08/17/2026-16741.txt
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c6
   type: quote
   value: does not affect
@@ -92,6 +102,8 @@ claims:
   url: https://www.federalregister.gov/documents/full_text/text/2026/08/17/2026-16741.txt
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c7
   type: quote
   value: small portion
@@ -100,6 +112,8 @@ claims:
   url: https://www.notus.org/immigration/burke-law-firm-hhs-contract
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c8
   type: quote
   value: did not explain
@@ -108,6 +122,8 @@ claims:
   url: https://www.houstonpublicmedia.org/articles/news/politics/immigration/2026/08/13/559368/burke-law-group-houston-immigrant-children-trump-administration/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c9
   type: quote
   value: backlash
@@ -116,6 +132,8 @@ claims:
   url: https://www.notus.org/immigration/burke-law-firm-hhs-contract
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c12
   type: date
   value: August 17, 2026
@@ -124,6 +142,8 @@ claims:
   url: https://www.federalregister.gov/documents/full_text/text/2026/08/17/2026-16741.txt
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c10
   type: figure
   value: $20 million
@@ -132,6 +152,8 @@ claims:
   url: https://www.houstonpublicmedia.org/articles/news/politics/immigration/2026/08/13/559368/burke-law-group-houston-immigrant-children-trump-administration/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 - id: c11
   type: date
   value: Aug. 5
@@ -140,6 +162,8 @@ claims:
   url: https://www.notus.org/immigration/burke-law-firm-hhs-contract
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
 previous_ids:
 - 2026-08-17--burke-law-group-withdraws-150m-orr-single-source-uac-legal-award
 corrections:

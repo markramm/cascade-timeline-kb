@@ -107,4 +107,4 @@ single-source awards in four days, up to **$308M combined**, to two entities wit
 relevant federal track record, replacing a defunded ~100-provider network.
 
 **Burke withdrew itself from consideration five days later.** See
-[[2026-08-17--burke-law-group-withdraws-150m-orr-single-source-uac-legal-award]].
+[[2026-08-11--burke-law-group-withdraws-150m-orr-single-source-uac-legal-award]].

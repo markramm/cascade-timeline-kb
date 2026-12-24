@@ -2,112 +2,369 @@
 type: timeline_event
 id: 2026-08-14--occ-preliminary-conditional-approval-wltc-national-trust-bank-passivity-commitments
 date: '2026-08-14'
-title: "OCC Grants World Liberty Trust Company Preliminary Conditional Approval, Resolving Trump-Family and Emirati Ownership Questions Through Signed Passivity Commitments"
+title: OCC Gives World Liberty Trust Company Preliminary Conditional Approval for a National Trust Bank, With Passivity Commitments From Investors
 importance: 9
 status: confirmed
 tags:
-  - regulatory-capture
-  - financial-capture
-  - world-liberty-financial
-  - usd1
-  - occ
-  - stablecoin
-  - international-kleptocracy
+- regulatory-capture
+- financial-capture
+- world-liberty-financial
+- usd1
+- occ
+- stablecoin
+- international-kleptocracy
 actors:
-  - Office of the Comptroller of the Currency
-  - World Liberty Trust Company, National Association
-  - WLTC Holdings LLC
-  - Eric F. Trump
-  - DT Marks SC LLC
-  - StringZ Holding RSC (DE) LLC
-  - Hamad Khlfan Ali Matar Alshamsi
-  - AMGUS, LLC
-  - Zachary Folkman
-  - Stephen A. Lybarger
-  - Jonathan Gould
+- Office of the Comptroller of the Currency
+- World Liberty Trust Company, National Association
+- WLTC Holdings LLC
+- Eric F. Trump
+- DT Marks SC LLC
+- StringZ Holding RSC (DE) LLC
+- Hamad Khlfan Ali Matar Alshamsi
+- AMGUS, LLC
+- Zachary Folkman
+- Stephen A. Lybarger
+- Jonathan Gould
 sources:
-  - title: "OCC Corporate Decision #1385 — Application to Charter World Liberty Trust Company, National Association, Bay Harbor Islands, Florida (Proposed), OCC Control No. 2026-Charter-344521, Proposed Charter No. 25407"
-    url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
-    publisher: Office of the Comptroller of the Currency (primary document, 19pp, incl. executed passivity commitments)
-    date: '2026-08-14'
-    tier: 1
-  - title: "OCC Interpretations and Decisions index (Corporate Decision #1385 listed, August 2026)"
-    url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/index-interpretations-and-decisions.html
-    publisher: Office of the Comptroller of the Currency
-    date: '2026-08'
-    tier: 1
+- title: 'OCC Corporate Decision #1385 — Application to Charter World Liberty Trust Company, National Association, Bay Harbor Islands, Florida (Proposed), OCC Control No. 2026-Charter-344521, Proposed Charter No. 25407'
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  publisher: Office of the Comptroller of the Currency (primary document, 19pp, incl. executed passivity commitments)
+  date: '2026-08-14'
+  tier: 1
+- title: 'Abu Dhabi royal backs 49% stake in Trump-linked crypto bank venture: WSJ'
+  url: https://cointelegraph.com/news/abu-dhabi-royal-trump-world-liberty-crypto-bank-wsj
+  publisher: Cointelegraph
+  date: '2026-08-28'
+  tier: 2
 capture_lanes:
-  - Regulatory Capture
-  - Financial Capture
-  - International Kleptocracy
+- Regulatory Capture
+- Financial Capture
+- International Kleptocracy
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: August 14, 2026
+  qualifier: ''
+  span: 'August 14, 2026 Corporate Decision #1385'
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c2
+  type: quote
+  value: preliminary conditional approval
+  qualifier: ''
+  span: The OCC hereby grants preliminary conditional approval of your charter application
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c3
+  type: quote
+  value: preopening requirements
+  qualifier: ''
+  span: Final approval and authorization pursuant to 12 USC 27(a) for the Bank to commence business will not be granted until all preopening requirements are met.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c4
+  type: quote
+  value: WLTC Holdings LLC
+  qualifier: ''
+  span: The Bank would be a wholly owned subsidiary of WLTC Holdings LLC, a Delaware limited liability company.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c5
+  type: quote
+  value: assuming this role from BitGo
+  qualifier: ''
+  span: institutional clients on a nationwide basis, assuming this role from BitGo Bank & Trust,
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c6
+  type: figure
+  value: $20 million
+  qualifier: minimum
+  span: The Bank must maintain a minimum of $20 million in tier 1 capital
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c7
+  type: figure
+  value: 180 days
+  qualifier: ''
+  span: The Bank must maintain 180 days of operating expenses
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c8
+  type: figure
+  value: '60'
+  qualifier: ''
+  span: at least sixty (60) days prior written notice of its intent to significantly deviate or change from its business plan or operations
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c9
+  type: quote
+  value: 12 USC 1818
+  qualifier: ''
+  span: As such, the conditions are enforceable under 12 USC 1818.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c10
+  type: figure
+  value: 18 months
+  qualifier: within
+  span: If the capital for the Bank is not raised within 12 months or if the Bank is not opened for business within 18 months from the preliminary conditional approval date, this approval expires.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c11
+  type: date
+  value: July 13, 2026
+  qualifier: ''
+  span: StringZ Holdings RSC (DE) LLC, DT Marks SC LLC, and AMGUS, LLC made commitments in a letter dated July 13, 2026, confirming their indirect investments in the Bank were passive.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c12
+  type: date
+  value: June 13, 2026
+  qualifier: ''
+  span: including the passivity commitments dated June 13, 2026, which are attached as an exhibit to this letter.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c13
+  type: quote
+  value: Eric F. Trump
+  qualifier: ''
+  span: 'wishes to deviate from any of the above commitments. /s/ By: _________________________________________________ Dated: Eric F. Trump'
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c14
+  type: quote
+  value: Zachary Folkman
+  qualifier: ''
+  span: 'deviate from any of the above commitments. /s/ By: _____________________________________________ Dated: Zachary Folkman'
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c15
+  type: quote
+  value: Manager of StringZ
+  qualifier: ''
+  span: Manager of StringZ Holding RSC (DE) LLC
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c16
+  type: quote
+  value: representative
+  qualifier: ''
+  span: Have or seek to have any representative of DT Marks serve as an officer, agent or employee of the Bank;
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c17
+  type: quote
+  value: material non-public information
+  qualifier: ''
+  span: Seek or use any material non-public information concerning the Bank;
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c18
+  type: quote
+  value: boards of directors
+  qualifier: ''
+  span: Seek to serve or have a representative on the boards of directors of the Bank
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c19
+  type: figure
+  value: 9.9%
+  qualifier: above
+  span: above 9.9% of the outstanding voting shares
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c20
+  type: quote
+  value: administrative action by the OCC
+  qualifier: ''
+  span: will have intentionally exercised a controlling interest in the Bank and, therefore, will be subject to administrative action by the OCC.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c21
+  type: quote
+  value: outside of the scope
+  qualifier: ''
+  span: CFIUS review is outside of the scope of the OCC’s review of this application.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c22
+  type: quote
+  value: would not have an investment in, or control over
+  qualifier: ''
+  span: World Liberty Financial, Inc., is not a party to this application, and investors in World Liberty Financial, Inc., would not have an investment in, or control over, the Bank.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c23
+  type: quote
+  value: certain U.S. and non-U.S. investors
+  qualifier: ''
+  span: the OCC received passivity commitments from certain U.S. and non-U.S. investors in World Liberty Financial.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c24
+  type: quote
+  value: Federal Reserve Master Account
+  qualifier: ''
+  span: To date, the Bank also does not plan to seek access to a Federal Reserve Master Account
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c25
+  type: quote
+  value: career staff
+  qualifier: ''
+  span: Approvals of applications such as this are made under authority delegated by the Comptroller to career staff.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c28
+  type: figure
+  value: USD1
+  qualifier: ''
+  span: the current exclusive issuer and custodian for USD1.
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c29
+  type: figure
+  value: 10%
+  qualifier: ''
+  span: If DT Marks directly or indirectly acquires 10% or more of any class of voting stock of
+  url: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c26
+  type: figure
+  value: 49%
+  qualifier: ''
+  span: StringZ Holding RSC, which owns 49% of WLTC Holdings.
+  url: https://cointelegraph.com/news/abu-dhabi-royal-trump-world-liberty-crypto-bank-wsj
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+- id: c27
+  type: figure
+  value: 38%
+  qualifier: ''
+  span: An entity affiliated with US President Donald Trump’s family owns another 38%, one person told WSJ.
+  url: https://cointelegraph.com/news/abu-dhabi-royal-trump-world-liberty-crypto-bank-wsj
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-24'
+corrections:
+- date: '2026-12-24'
+  was: A Federal Reserve master-account step is written into the approval.
+  now: The approval rests on the understanding that the bank will apply for stock in a Federal Reserve Bank. The same letter says the bank does not plan to seek a Federal Reserve Master Account.
+  why: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The title and body said the approval resolved Trump-family and Emirati ownership questions, and that the ownership question was contracted around rather than adjudicated.
+  now: The letter states that investors in World Liberty Financial would not have an investment in or control over the bank, and that it received passivity commitments from certain U.S. and non-U.S. investors. The interpretation is cut.
+  why: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  found_by: editorial verification, 2026-12-24
+- date: '2026-12-24'
+  was: The entry gave a 120-day target and a 219-day processing time, and left out the conditions and the expiry deadlines.
+  now: The unbound timing comparison is cut. The conditions and deadlines are taken from the letter.
+  why: https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf
+  found_by: editorial verification, 2026-12-24
 ---
 
-## Opening paragraph
+On Aug. 14, 2026, the Office of the Comptroller of the Currency gave preliminary conditional approval to a charter for World Liberty Trust Company, National Association. The OCC will not grant final approval to open until all preopening requirements are met. The OCC said approvals like this are made by career staff under authority delegated by the Comptroller.
 
-On **August 14, 2026**, the Office of the Comptroller of the Currency granted **preliminary conditional approval** to charter **World Liberty Trust Company, National Association** (Bay Harbor Islands, Florida), a wholly owned subsidiary of WLTC Holdings LLC. The approval letter — Corporate Decision #1385, signed by Senior Deputy Comptroller for Chartering, Organization & Structure **Stephen A. Lybarger** — resolves the conflict-of-interest and foreign-ownership objections raised in the public comment record not by divestiture and not by examining the ownership of World Liberty Financial, but through three **executed passivity commitments**, which the letter dates June 13, 2026 in one place and July 13, 2026 in another, one of them signed by **Eric F. Trump** for DT Marks SC LLC and one by a signatory for StringZ Holding RSC (DE) LLC, in which each investor promises not to exercise control over the bank. This closes the decision window documented in [[2026-05-06--wltc-occ-charter-pre-decision-baseline]] — 219 days after the January 7, 2026 filing, not the 120-day target.
+The bank would be wholly owned by WLTC Holdings LLC. It plans to issue the USD1 stablecoin, taking over that role from BitGo Bank & Trust.
 
-## What Happened / Key Facts
+**Conditions.** The bank must keep at least $20 million in tier 1 capital. It must hold 180 days of operating expenses in eligible liquid assets. It must give 60 days' notice and get the OCC's non-objection before a significant change to its business plan. The letter says its conditions are enforceable under 12 USC 1818. The approval expires if the capital is not raised within 12 months or the bank does not open within 18 months. Counted from Aug. 14, those dates fall in August 2027 and February 2028.
 
-**The action is preliminary, not final — and the document insists on the distinction.** The letter states: "The OCC has granted preliminary conditional approval only. Final approval and authorization pursuant to 12 USC 27(a) for the Bank to commence business will not be granted until all preopening requirements are met. Until final approval is granted, the OCC has the right to modify, suspend, or rescind this preliminary conditional approval should the OCC deem any interim development to warrant such action." **World Liberty Trust Company is not chartered and is not open**; it has cleared the first of at least two gates, and must carry "In Organization" after its name in all official documents until it opens. Any reporting that says the OCC "approved World Liberty's bank" without this qualifier overstates the document.
+**Passivity commitments.** The companies that made them are DT Marks SC LLC, AMGUS, LLC and StringZ Holding RSC (DE) LLC. Eric F. Trump signed for DT Marks as president. Zachary Folkman signed for AMGUS as managing member. StringZ's manager signed for it. Each company must keep its own commitments. Each agreed not to place a representative in the bank as an officer, agent or employee, not to sit on its board and not to seek or use its material non-public information. A holder that acquires 10% or more of a voting class must let management vote the shares above 9.9% in proportion to the other votes. A company that does not strictly keep the commitments is deemed to have exercised control and is subject to OCC administrative action. The letter dates the commitments July 13, 2026 in one place and June 13, 2026 in another.
 
-**The bank would take USD1 issuance away from BitGo.** Per the letter's own description of proposed activities, the Bank "plans to issue USD1, a fiat currency-backed stablecoin, to institutional clients on a nationwide basis, **assuming this role from BitGo Bank & Trust, National Association (BitGo), the current exclusive issuer and custodian for USD1**." Proposed activities are: dollar-backed stablecoin issuance, redemption and reserve maintenance in a **nonfiduciary** capacity; digital asset custody **as a fiduciary**; and conversion services letting custody customers exchange approved stablecoins for USD1.
+**Foreign investment.** Commenters asked for a CFIUS review of World Liberty Financial's ownership before any approval. The OCC said that review was outside its scope. It wrote that investors in World Liberty Financial would not have an investment in, or control over, the bank. It also wrote that it received passivity commitments from certain U.S. and non-U.S. investors in World Liberty Financial. The letter said the bank did not plan to seek a Federal Reserve master account.
 
-**A Federal Reserve master-account step is written into the approval.** The OCC granted approval "with the understanding that the Bank will apply for stock in a Federal Reserve Bank in accordance with 12 USC 222" (citing 12 CFR 209.2). The pre-decision baseline flagged Fed access as the key downstream question; the approval document makes the application an express premise of the OCC's decision.
-
-**The three passivity commitments — the mechanism.** The letter states the approval "is based on the representations, submissions, and information available to the OCC as of this date, **including the passivity commitments dated June 13, 2026, which are attached as an exhibit to this letter**." Three parties executed them:
-
-| Party | Signatory | Title as signed |
-|---|---|---|
-| **DT Marks SC LLC** | **Eric F. Trump** | President |
-| **StringZ Holding RSC (DE) LLC** | **Hamad Khlfan Ali Matar Alshamsi** | Manager |
-| **AMGUS, LLC** | **Zachary Folkman** | Managing Member |
-
-Each commits that its direct or indirect investments in WLTC NTB, WLTC Holdings, or any company controlling them will be passive. The enumerated prohibitions include: not causing the Bank to become a subsidiary; not placing any representative as officer, agent, or employee; not proposing an opposing slate of directors; **not seeking or using material non-public information**; not communicating with directors, officers or employees "for the purpose of (i) influencing or directing management decisions or policies, or (ii) controlling or attempting to control a Bank"; not attempting to influence dividend policy, investment decisions, service pricing, personnel decisions, or the location of offices; not soliciting proxies; and not pledging the acquired shares to secure a loan. Any acquisition of 10% or more of a class of the Bank's securities "will be exclusively for investment purposes," and no representative may sit on the board "including in a non-voting, observational, advisory, or similar capacity." The DT Marks instrument states that if the commitments "are not strictly adhered to, DT Marks will have intentionally exercised a controlling interest in the Bank and, therefore, will be subject to administrative action by the OCC."
-
-**The OCC's answer to the UAE-ownership objection is a party-status argument.** Commenters urged that CFIUS review World Liberty Financial's ownership and Emirati investment before approval. The OCC declined on jurisdictional-scope grounds, writing: "**World Liberty Financial, Inc., is not a party to this application, and investors in World Liberty Financial, Inc., would not have an investment in, or control over, the Bank.** Reporting on foreign purchases of the WLFI token and investments into World Liberty Financial, Inc., has been open and extensive, and CFIUS review is outside of the scope of the OCC's review of this application." Elsewhere the letter records that "four commenters expressed concerns about potential conflicts of interest involving the Bank, President Donald J. Trump and his family, Alexander and Zachary Witkoff, and United Arab Emirati investors in World Liberty Financial, Inc.," and that three suggested the Bank could receive preferential treatment because the Comptroller is a presidential appointee.
-
-**Named entities absent from prior canon.** The corpus held no file on **StringZ Holding RSC (DE) LLC**, on **Hamad Khlfan Ali Matar Alshamsi**, on **Bay Harbor Islands** as the proposed main office, or on the **passivity-commitment mechanism** itself. "RSC" matches the Abu Dhabi Global Market's Restricted Scope Company form (ADGM: "An RSC is a unique corporate vehicle offering a greater degree of confidentiality than other forms of corporate" entity), though no registry record has been read; the entity's relationship to the previously tracked Aryam Investment 1 / G42 thread is **not established by this document and should not be assumed**. The applicant contact of record is **Brandi Reynolds of SC Financial Technologies, LLC, 4400 Biscayne Blvd, Miami** — not World Liberty Financial itself.
-
-**Timing, stated as a type.** August 14, 2026 is the **date on the signed approval letter** (a primary-document date). The OCC's own 120-day target from the January 7, 2026 filing would have fallen near May 7, 2026; the actual decision came **219 days** after filing.
-
-## Why This Event Matters
-
-The pre-decision baseline called this "the single highest-leverage regulatory event in Investigation 4." The outcome shows the structure by which the conflict was cleared, and the structure is the finding: **the ownership question was never adjudicated — it was contracted around.** The OCC did not determine who ultimately owns World Liberty Financial, did not require divestiture by the president's family, and expressly placed foreign-investment review outside its scope on the ground that the parent "is not a party to this application." What it obtained instead was a set of promises, signed by the president's son among others, that the owners will not do the things owners do.
-
-Function, not intent: whatever the OCC's supervisory rationale, the conversion this performs is to take a live question about foreign and presidential-family control of a federally supervised stablecoin issuer and convert it into an enforcement contingency — a violation to be detected after the fact, by a regulator whose Comptroller is a presidential appointee, using information the regulated parties have promised not to seek. Whether the passivity commitments bind in practice is exactly the thing that cannot be observed from outside.
-
-## Research Gaps
-
-- [ ] **StringZ Holding RSC (DE) LLC** — beneficial ownership, ADGM or Delaware registration, and whether it is related to the Aryam Investment 1 / G42 thread tracked since February 2026. Do not assume the connection; establish it from a registry.
-- [ ] **AMGUS, LLC** — Delaware/Florida registration and its relationship to Zachary Folkman's other WLF-affiliated entities.
-- [ ] **The June 13, 2026 date** on the passivity commitments — two months before approval. What happened between June 13 and August 14?
-- [ ] **Federal Reserve stock application** under 12 USC 222 — filed? Docketed? This is the master-account path.
-- [ ] **BitGo transition** — the terms under which BitGo Bank & Trust cedes exclusive USD1 issuance and custody.
-- [ ] Whether a **final approval** under 12 USC 27(a) has been granted, and the 12-month capital / 18-month opening expiry clock.
+**Press reports.** The letter gives no investor's ownership percentage. Cointelegraph, citing the Wall Street Journal, reported that StringZ owns 49% of WLTC Holdings. One person told the Journal that a Trump family entity owns another 38%.
 
 ## Related Entries
 
 - [[2026-05-06--wltc-occ-charter-pre-decision-baseline]]
 - [[2026-01-07--world-liberty-financial-occ-bank-charter-application]]
-- [[2026-01-13--warren-presses-occ-halt-wlfi-bank-charter]]
-- [[2026-01-23--occ-rebuffs-warren-wlfi-charter-delay]]
-- [[2026-02-09--ncrc-afref-comment-letters-wltc-charter]]
-- [[2026-04-01--occ-12-cfr-5-20-amendment-trust-bank-chartering-rule-effective]]
-- [[2026-08-17--treasury-genius-act-section-3-stablecoin-nprm-criminal-penalties]]
-
-
-**Date correction, 2026-08-31 — the OCC document carries TWO dates for the same instrument.** A
-research pass found that Corporate Decision #1385 states the passivity commitments were made "in a
-letter dated **July 13, 2026**" (in the Regulation W / asset-purchase discussion) while its Conclusion
-relies on "the passivity commitments dated **June 13, 2026**, which are attached as an exhibit."
-**Both appear verbatim in the primary document, in different sections. This is an internal
-inconsistency in the OCC's own text, not a transcription error on either side, and it is unresolved
-by anything in the document.** Cite it as such — do not silently pick one.
-The document also spells the entity both "StringZ Holding RSC (DE) LLC" (3×) and "StringZ Holdings
-RSC (DE) LLC" (1×).
-
-**Correction (2026-12-07):** an earlier version called "RSC" a Ras Al Khaimah corporate form. The Restricted Scope Company is a form of the Abu Dhabi Global Market (ADGM), per ADGM's own page (https://www.adgm.com/operating-in-adgm/obligations-of-adgm-registered-entities). No registry record for StringZ has been read, so where it was formed remains unestablished. Separately, Cointelegraph (Aug. 28, 2026), citing The Wall Street Journal, reported that Sheikh Tahnoon bin Zayed Al Nahyan's group is behind StringZ Holding RSC, which owns 49% of WLTC Holdings; the OCC decision itself names no backer and no stake.
-
-## Correction (2026-12-09)
-
-An earlier version described the StringZ signatory as "an Emirati manager" and gave only the June 13 date. OCC Corporate Decision #1385 does not describe the signatory's nationality; the Wall Street Journal reported, as relayed by Cointelegraph, that the group of Sheikh Tahnoon bin Zayed Al Nahyan is behind StringZ Holding RSC. The letter dates the commitments both June 13 and July 13, 2026.
+- [[2026-12-23--uae-says-investors-donated-world-liberty-stake-to-harkin-trust]]
