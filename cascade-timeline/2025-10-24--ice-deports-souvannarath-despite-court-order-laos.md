@@ -1,6 +1,8 @@
 ---
 type: timeline_event
-id: 2025-10-25--ice-deports-souvannarath-despite-court-order-laos
+id: 2025-10-24--ice-deports-souvannarath-despite-court-order-laos
+previous_ids:
+- 2025-10-25--ice-deports-souvannarath-despite-court-order-laos
 date: '2025-10-24'
 title: ICE removes man to Laos a day after a judge's order barring it
 status: confirmed
