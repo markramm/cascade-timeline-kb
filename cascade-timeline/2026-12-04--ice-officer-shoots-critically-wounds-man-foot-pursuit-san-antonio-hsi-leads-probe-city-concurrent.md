@@ -320,8 +320,8 @@ claims:
   outcome: verified
   checked: '2026-12-09'
 - type: attribution
-  value: neither the senior officer involved in the shooting nor his partner, a rookie agent, had activated their body cameras
-  span: According to numerous federal and state sources, neither the senior officer involved in the shooting nor his partner, a rookie agent, had activated their body cameras.
+  value: Neither, however, had activated their cameras before the shooting
+  span: Neither, however, had activated their cameras before the shooting.
   url: https://foxsanantonio.com/news/yami-investigates/neither-ice-officer-activated-body-camera-in-san-antonio-shooting
   read: fetched
   source_kind: secondary
@@ -330,7 +330,7 @@ claims:
   checked: '2026-12-09'
 - type: attribution
   value: intended to use his Taser but mistakenly pulled his gun
-  span: Those sources also told FOX SA that the senior officer, who has more than 10 years of experience, intended to use his Taser but mistakenly pulled his gun, shooting Izaguirre.
+  span: reportedly intended to use his Taser but mistakenly pulled his gun, according to multiple federal and state sources who spoke with FOX SA.
   url: https://foxsanantonio.com/news/yami-investigates/neither-ice-officer-activated-body-camera-in-san-antonio-shooting
   read: fetched
   source_kind: secondary
@@ -338,8 +338,8 @@ claims:
   outcome: verified
   checked: '2026-12-09'
 - type: attribution
-  value: did not respond when asked about the cameras
-  span: Homeland Security Secretary Markwayne Mullin was in Houston today and did not respond when asked about the cameras being on, stating that this is an open investigation.
+  value: declined to address questions about the body cameras
+  span: Homeland Security Secretary Markwayne Mullin, who was in Houston on Tuesday, declined to address questions about the body cameras, citing the ongoing investigation.
   url: https://foxsanantonio.com/news/yami-investigates/neither-ice-officer-activated-body-camera-in-san-antonio-shooting
   read: fetched
   source_kind: secondary
@@ -472,7 +472,39 @@ claims:
   id: u40
   outcome: verified
   checked: '2026-12-13'
+- id: u41
+  type: attribution
+  value: did not have it on at the time of the shooting
+  span: The officer who shot Izaguirre was wearing a body-worn camera but did not have it on at the time of the shooting.
+  url: https://www.nbcnews.com/news/us-news/ice-faces-scrutiny-texas-democrats-shot-san-antonio-rcna613638
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u42
+  type: attribution
+  value: he turned the camera on after the shooting
+  span: Instead, he turned the camera on after the shooting as he attempted to render aid, a U.S. official and a source familiar with the investigation told NBC News.
+  url: https://www.nbcnews.com/news/us-news/ice-faces-scrutiny-texas-democrats-shot-san-antonio-rcna613638
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u43
+  type: attribution
+  value: a violation of ICE’s policy
+  span: Both sources said not having a body camera activated during an operation is a violation of ICE’s policy.
+  url: https://www.nbcnews.com/news/us-news/ice-faces-scrutiny-texas-democrats-shot-san-antonio-rcna613638
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 sources:
+- title: ICE officer’s body camera was not turned on when he shot man in San Antonio
+  url: https://www.nbcnews.com/news/us-news/ice-faces-scrutiny-texas-democrats-shot-san-antonio-rcna613638
+  publisher: NBC News
+  date: '2026-12-09'
+  tier: 2
 - title: Man shot in San Antonio after pursuit by ICE officers (The Texas Tribune)
   url: https://www.texastribune.org/2026/12/04/san-antonio-ice-immigration-shooting/
   tier: 1
@@ -586,6 +618,17 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-09'
+  date_kind: publication date (NBC News)
+  heading: NBC News reports the officer who fired turned his camera on after the shooting
+  claims:
+  - u41
+  - u42
+  - u43
+  event_date_claim: u41
+  verification: source-verified
+  captured_by: investigation-research
+  cluster: ice-use-of-force
 ---
 
 An ICE officer shot and critically wounded a man Friday afternoon after a foot pursuit in north San Antonio. ICE said its officers were targeting a man who had previously been deported, that he ran from a traffic stop and fought with one officer, and that a second officer shot him "in the shoulder." San Antonio's police chief said the bullet struck the man in the torso, and a witness told The Texas Tribune he was running with empty hands when "he shot him in the back." Rep. Joaquin Castro said relatives who were with the man were detained and are currently in ICE custody, and called for a thorough, independent investigation.
@@ -608,12 +651,16 @@ Bexar County District Attorney Joe D. Gonzales said in a Dec. 7 statement that h
 
 ## Update (2026-12-08, publication date (FOX San Antonio, Dec. 8)): FOX San Antonio, citing federal and state sources, reports neither officer had activated a body camera
 
-According to numerous federal and state sources, neither the senior officer involved in the shooting nor his partner, a rookie agent, had activated their body cameras, FOX San Antonio reported on December 8, 2026. Those sources also told the station that the senior officer intended to use his Taser but mistakenly pulled his gun.
+According to multiple federal and state sources, neither the senior officer involved in the shooting nor his partner, a rookie agent, had activated their body cameras, FOX San Antonio reported on December 8, 2026. Those sources also told the station that the senior officer intended to use his Taser but mistakenly pulled his gun.
 
-Homeland Security Secretary Markwayne Mullin did not respond when asked about the cameras, stating that this is an open investigation, the station reported.
+Homeland Security Secretary Markwayne Mullin declined to address questions about the cameras, citing the ongoing investigation, the station reported.
 
 ## Update (2026-12-10, filing date): The man files a federal suit against DHS and ICE over access to his lawyer and his immigration file
 
 A complaint filed in the Western District of Texas on December 10, 2026, Izaguirre Cardoza v. U.S. Department of Homeland Security, No. 5:26-cv-07561, names DHS, ICE and the San Antonio ICE field office director as defendants. It brings the case for violation of "his constitutional First Amendment right to freedom of speech, First Amendment right to freedom of association, and Fifth Amendment right to due process, as well as his statutory right to counsel," and adds that the defendants are violating the Administrative Procedures Act and the Accardi doctrine. The complaint alleges that ICE agents refused to allow his lawyer to see him at the hospital and that ICE has refused to give his counsel the information needed to verify its claim that he is subject to a final removal order. All of this is the plaintiff's allegation.
 
 The plaintiff asks the court to declare the policy directive unlawful and to issue an order permanently enjoining the defendants from interfering with his rights as detailed in the complaint, and he seeks attorney's fees under the Equal Access to Justice Act.
+
+## Update (2026-12-09, publication date (NBC News)): NBC News reports the officer who fired turned his camera on after the shooting
+
+NBC News reported that the officer who shot Izaguirre [was wearing a body-worn camera but did not have it on](https://www.nbcnews.com/news/us-news/ice-faces-scrutiny-texas-democrats-shot-san-antonio-rcna613638) at the time of the shooting. A U.S. official and a source familiar with the investigation told the network that he turned it on afterward, as he attempted to render aid. Both sources said not having a camera activated during an operation is a violation of ICE's policy. Neither source is named.

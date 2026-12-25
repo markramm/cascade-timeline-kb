@@ -223,6 +223,24 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-25'
+- id: c25
+  type: quote
+  value: an issued and activated body worn camera
+  span: Now, according to the new policy, at least one officer involved in a vehicle stop must be wearing “an issued and activated body worn camera.”
+  url: https://theintercept.com/2026/07/25/trump-ice-vehicle-stops-policy/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c26
+  type: date
+  value: July 22
+  span: An internal agencywide email, sent on July 22 and obtained by The Intercept, ordered the resumption of vehicle stops, with new guidelines that change how deportation officers will engage with vehicles moving forward.
+  url: https://theintercept.com/2026/07/25/trump-ice-vehicle-stops-policy/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 tags:
 - immigration-enforcement-violence
 - ice-use-of-force
@@ -284,6 +302,8 @@ corrections:
 An internal memo from Marcos D. Charles, the executive associate director of ICE's Enforcement and Removal Operations (ERO), dated September 30, 2026, restricts vehicle stops to ERO officers who have completed specified training. The AP, ABC News, The Daily Wire and MS NOW each reported that they obtained it. "A leaked September 30, 2026 ICE memo bars officers from pursuing vehicles that fail to pull over under any circumstances," the Immigration Policy Tracking Project wrote. Its posted copy carries the mark "Page 2 of 3."
 
 **What the posted pages say, in the memo's words.** The memo amends the vehicle-stop part of the Fugitive Operations Handbook dated October 30, 2018. It supersedes August 15, 2025, broadcast guidance and July 22, 2026, broadcast guidance titled "ERO Initiated Vehicle Stops." It requires that "all officers on scene must have an agency-issued and activated body worn camera." It defines pinning as "using a vehicle or physical barrier to trap or stop a car." Officers without the listed training may join a stop "only in a support capacity" and may not drive the primary or secondary vehicle.
+
+**What the camera line replaced.** The July 22 guidance required that [at least one officer involved in a vehicle stop](https://theintercept.com/2026/07/25/trump-ice-vehicle-stops-policy/) wear "an issued and activated body worn camera," The Intercept reported. The memo that replaced it says all officers on scene.
 
 **What rests on reporters.** The pursuit ban is not on the two posted pages. ABC quotes it as barring "vehicle pursuits or PIT maneuvers for vehicles that fail to pull over." The Daily Wire quotes it as barring "vehicle pursuits or vehicle maneuvers for vehicles that fail to pull over," and adds that officers should instead gather vehicle and occupant information and direction of travel, "as instructed in the Fugitive Operations Handbook." MS NOW quotes only "engage in vehicle pursuits." Which wording is the memo's cannot be settled from what has been read. In a statement, ICE said, "Occasionally, ICE leadership issues guidance reminders to law enforcement officers."
 
