@@ -38,9 +38,139 @@ sources:
     publisher: NPR
     date: '2026-05-30'
     tier: 1
+  - title: Civil minutes, order regarding October 2 order to show cause, L.T. v. ICE, No. 5:26-cv-00322, Doc. 227 (C.D. Cal.)
+    url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.227.0.pdf
+    publisher: U.S. District Court for the Central District of California (via CourtListener)
+    date: '2026-12-08'
+    tier: 1
+  - title: Civil minutes, order on motion to dismiss, L.T. v. ICE, No. 5:26-cv-00322, Doc. 225 (C.D. Cal.)
+    url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.225.0.pdf
+    publisher: U.S. District Court for the Central District of California (via CourtListener)
+    date: '2026-12-09'
+    tier: 1
 approved_names:
   - Gerald Lunas Campos
   - Carlitos Ricardo Parias
+claims:
+- type: date
+  value: December 8, 2026
+  span: Date December 8, 2026 5:26-cv-00322-SSS-SPx Title L.T., et al., v. United States Immigration and Customs Enforcement, et al.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.227.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-25'
+- type: quote
+  value: tantamount to bad faith
+  span: However, the Court does find that Defendants’ delay in giving the Medical Monitors’ access to the eMAR is “‘tantamount to bad faith.’”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.227.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-25'
+- type: quote
+  value: Defendants are sanctioned in the amount of $500 for its failure to provide the Medical Monitor full access to the eMAR between July and October 2026
+  span: Accordingly, Defendants are sanctioned in the amount of $500 for its failure to provide the Medical Monitor full access to the eMAR between July and October 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.227.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-25'
+- type: date
+  value: January 8, 2027
+  span: The sanctions must be made payable to the Clerk of Court by January 8, 2027.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.227.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-25'
+- type: date
+  value: July 16, 2026
+  span: While the Court appreciates Defendants’ attempt to offer a temporary solution, they fail to explain why they had not taken these affirmative steps to provide full access to the eMAR since July 16, 2026, when the preliminary injunction first issued.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.227.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-25'
+- type: figure
+  value: '21'
+  span: The order to show cause is DISCHARGED as to the dental records, critically abnormal test results, and the 21 requests from the Conditions Monitor.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.227.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-25'
+- type: date
+  value: December 9, 2026
+  span: Date December 9, 2026 Title L.T., et al., v. United States Immigration and Customs Enforcement, et al.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.225.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-25'
+- type: quote
+  value: GRANTED IN PART, and DENIED IN PART
+  span: Having reviewed the parties’ arguments, relevant legal authority, and record in this case, the Motion to Dismiss is GRANTED IN PART, and DENIED IN PART.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.225.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-25'
+- type: quote
+  value: good
+  span: Given these issues, ODO gave Adelanto a good rating, a downgrade from last year’s superior rating.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.225.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-25'
+- type: quote
+  value: leave to amend
+  span: GRANTED leave to amend the FAC. If Plaintiffs elect to do so, they must file the amended complaint by December 21, 2026,
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.225.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-25'
+- type: quote
+  value: Fifth Amendment due process claim is DENIED
+  span: The Motion to Dismiss the Fifth Amendment due process claim is DENIED;
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cacd.1003885/gov.uscourts.cacd.1003885.225.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-25'
+updates:
+- date: '2026-12-08'
+  date_kind: order date
+  heading: Court sanctions the federal defendants $500 over medical-record access
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: lt-v-ice-adelanto
 ---
 
 U.S. District Judge Sunshine Suzanne Sykes issued a preliminary injunction on July 16, 2026 ordering ICE to correct conditions at the Adelanto ICE Processing Center in San Bernardino County, California, after finding detainees likely to succeed on their Fifth Amendment claims. The order requires 24-hour access to clean drinking water, nutritious meals, free hygiene products, blankets and temperature-appropriate clothing, daily cleaning with mold removal, at least four hours of recreational yard time a day, unrestricted family visitation with physical contact during business hours, and two daily headcounts confirming each detainee's presence and condition. The government was given 14 days to produce a comprehensive medical-care and disability-accommodation plan. Most consequentially, Sykes appointed **two independent monitors for the duration of the lawsuit**, with detainees able to submit grievances in English or Spanish through a lockbox only the monitors can open — a compliance architecture that does not depend on the agency or its contractor self-reporting.
@@ -52,3 +182,9 @@ Adelanto is not isolated, though the chronology is looser than a single "summer 
 The fourth front is the largest facility in the system. On May 30, 2026, four detainees at Camp East Montana on the Army's Fort Bliss base in El Paso filed a putative class action in the U.S. District Court for the Western District of Texas — the first suit against the camp — alleging severe beatings and sexual harassment by guards, squalid conditions, spoiled and inadequate food, disease outbreaks, and denial of medication for HIV, cancer, and diabetes. Named plaintiff Gerald Akari Angye, a Cameroonian asylum seeker, alleges guards beat him badly enough to require hospitalization and a wheelchair, then held him in solitary confinement for 15 days: "I have already experienced torture in my home country of Cameroon and I never thought I would experience such severely violent treatment by guards here in the United States of America." ICE Director Todd Lyons and DHS Secretary Markwayne Mullin are named defendants; DHS Acting Assistant Secretary Lauren Bis called the allegations "categorically false," saying "ICE has higher detention standards than most U.S. prisons that hold actual U.S. citizens." The camp, a tent encampment in the Chihuahuan Desert opened in 2025, has capacity for 5,000 and typically holds about 3,000. At least three people have died there, including Gerald Lunas Campos, whose death the El Paso County medical examiner ruled a homicide ([[2026-01-21--lunas-campos-el-paso-medical-examiner-rules-homicide-ice-camp-east-montana]]). The corpus separately documents a ProPublica account of a mental-health-crisis death there ([[2026-07-03--propublica-camp-east-montana-mental-health-crisis-death]]), an 84-page HRW and ACLU report finding Fort Bliss guards betting on detainee deaths ([[2026-07-15--hrw-aclu-fort-bliss-camp-east-montana-84-page-abuse-report]]), a GAO finding that the megajail program wasted millions ([[2026-06-19--ice-megajail-program-retreats-gao-finds-camp-east-montana-wasted-millions]]), and the no-bid Amentum contracts that run it ([[2026-03-11--amentum-services-no-bid-contract-camp-east-montana]], [[2026-07-27--ice-extends-amentum-no-bid-776m-camp-east-montana]]).
 
 **Correction, 2026-08-28 — name.** An earlier version of this entry gave the wrong first name. His name is **Carlitos Ricardo "Richard" Parias**, per the dedicated canon entry [[2026-08-16--parias-shot-journalist-300-days-adelanto-untreated-wound]] and both of its tier-1 sources (The Intercept, NPR). No source uses the earlier name. Corrected.
+
+## Update (2026-12-08, order date): Court sanctions the federal defendants $500 over medical-record access
+
+In an order dated December 8, 2026 in L.T. v. ICE, Judge Sunshine S. Sykes found that the defendants' delay in giving the court-appointed Medical Monitors access to the electronic medication administration records (eMAR) was "tantamount to bad faith." The order says "Defendants are sanctioned in the amount of $500 for its failure to provide the Medical Monitor full access to the eMAR between July and October 2026." The money is payable to the Clerk of Court by January 8, 2027. The court wrote that the defendants had offered a temporary solution but failed to explain why they had not taken steps to give full access since July 16, 2026. It did not find bad faith in their responses on dental records, critically abnormal test results or the Conditions Monitor's 21 requests.
+
+A separate order dated December 9, 2026 granted in part and denied in part the motion to dismiss filed by ICE, the Department of Homeland Security and other federal defendants. It dismissed the claim that ICE's "good" inspection rating of Adelanto was arbitrary and capricious, with leave to amend. It denied dismissal of the Fifth Amendment due process and Rehabilitation Act claims.

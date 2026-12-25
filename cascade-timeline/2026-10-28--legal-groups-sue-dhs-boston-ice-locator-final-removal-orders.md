@@ -130,6 +130,24 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-17'
+- type: date
+  value: December 24, 2026
+  span: SO ORDERED. December 24, 2026 /s/ Allison D. Burroughs ALLISON D. BURROUGHS U.S. DISTRICT JUDGE
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.308315/gov.uscourts.mad.308315.62.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-25'
+- type: quote
+  value: ENJOINED from implementing the ODLS Final Order Policy during the pendency of this litigation
+  span: Accordingly, pursuant to 5 U.S.C. § 705, Defendants are hereby ENJOINED from implementing the ODLS Final Order Policy during the pendency of this litigation.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.308315/gov.uscourts.mad.308315.62.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-25'
 tags:
 - ice
 - dhs
@@ -147,11 +165,27 @@ sources:
 - title: Lawsuit seeks to block ICE from hiding locations of detainees with final removal orders
   url: https://www.wbur.org/news/2026/10/29/boston-lawsuit-ice-online-detainee-locator-system-hidden-detainees
   tier: 2
+- title: Memorandum and Order, ECF 62, Greater Boston Legal Services v. Mullin, No. 1:26-cv-14869 (D. Mass.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.308315/gov.uscourts.mad.308315.62.0.pdf
+  publisher: U.S. District Court for the District of Massachusetts (via CourtListener)
+  date: '2026-12-24'
+  tier: 1
 coverage:
   - url: https://theramm.transparencycascade.org/p/a-lawsuit-says-ices-locator-changed
     title: "A Lawsuit Says ICE's Locator Changed. Its Help Page Didn't Say So."
 related_events:
 - 2026-09-15--ice-removes-final-order-detainees-from-public-locator-including-guantanamo-eight
+updates:
+- date: '2026-12-24'
+  date_kind: order date
+  heading: Judge stays the locator policy
+  claims:
+  - u1
+  - u2
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-locator
 ---
 
 Immigration legal services organizations sued DHS in federal court in Boston on Wednesday over a mid-September change that removed people with final removal orders from ICE's public locator. More than 20,000 people, by the Boston Globe's account of the complaint, or more than 16,000, by WBUR/AP. DHS said: "removal, plain and simple." The suit raises the Administrative Procedure Act.
@@ -159,3 +193,7 @@ Immigration legal services organizations sued DHS in federal court in Boston on 
 ## Correction (2026-11-17)
 
 The sentence above gives "more than 16,000" as a second count of the people removed from the locator, next to the complaint's more than 20,000. Read at the source, AP's first story, in September, the earlier use of that figure, says "Nearly 16,000" people booked into ICE detention in July had final removal orders, more than a third of the overall bookings. That counts July book-ins, not names removed from the locator, and not a share of everyone detained. AP's story on the suit restates it as "more than 16,000 of the nearly 69,000 detainees who were in ICE custody", a framing the earlier data does not support. The same story says ICE and DHS have not publicly confirmed the change, and neither agency has given a count of names removed. The earlier text is kept above.
+
+## Update (2026-12-24, order date): Judge stays the locator policy
+
+Judge Allison D. Burroughs issued a memorandum and order on December 24, 2026 that leaves the government "ENJOINED from implementing the ODLS Final Order Policy during the pendency of this litigation." The relief is preliminary. See [[2026-12-24--burroughs-stays-ice-locator-final-removal-order-policy]].
