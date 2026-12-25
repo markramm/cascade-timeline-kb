@@ -137,7 +137,7 @@ claims:
   checked: '2026-12-25'
 ---
 
-The Justice Department and Acting Attorney General Todd Blanche filed a notice on December 23, 2026 in Common Cause v. DOJ, telling the court they plan to request Texas's unredacted voter roll used in the 2026 general election. The notice says the department intends to send the request around noon EST on December 30, 2026, under Title III of the Civil Rights Act of 1960. It also plans to request the 500,000 backlogged voter registration applications and the voting histories of those applicants.
+The Justice Department and Attorney General Todd Blanche filed a notice on December 23, 2026 in Common Cause v. DOJ, telling the court they plan to request Texas's unredacted voter roll used in the 2026 general election. The notice says the department intends to send the request around noon EST on December 30, 2026, under Title III of the Civil Rights Act of 1960. It also plans to request the 500,000 backlogged voter registration applications and the voting histories of those applicants.
 
 ## DOJ's stated reason
 
