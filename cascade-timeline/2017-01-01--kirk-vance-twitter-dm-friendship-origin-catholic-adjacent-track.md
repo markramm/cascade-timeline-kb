@@ -57,6 +57,9 @@ capture_lanes:
   - Theological Legitimation
   - friendship-as-substrate
 coverage: []
+corrections:
+- date: '2026-12-25'
+  note: "Removed the statement that Vance recited the Nicene Creed at the Kirk memorial. He recited part of it on September 15, 2025, as host of The Charlie Kirk Show; the transcript of his September 21 eulogy does not contain it."
 ---
 
 In 2017 — the year after JD Vance's memoir *Hillbilly Elegy* made him a national political figure — Charlie Kirk reached out via Twitter direct message to compliment Vance on a Tucker Carlson Fox News appearance. Vance later recalled: "A while ago, probably in 2017, I appeared on Tucker Carlson's Fox show to talk about God knows what. Afterwards a name I barely knew sent me a DM on twitter and told me I did a great job. It was Charlie Kirk, and that moment of kindness began a friendship that lasted until today." This documented origin of the Kirk-Vance friendship is the earliest-known contact between the two figures and the baseline for the Catholic-adjacent track in the Kirk coalition-building thesis.
@@ -90,7 +93,7 @@ The Brennan testimony about Kirk's near-conversion "a little more than a week" b
 
 ## Broader Context
 
-The National Catholic Register's coverage of Kirk's memorial as a religious event — noting that Vance recited the Nicene Creed, Pete Hegseth read from Ephesians, and Tucker Carlson spoke about divine providence — illustrates how the three-track coalition Kirk had built was visibly integrated at the moment of his death and memorial. The Catholic-adjacent track (Vance), the Reformed track (Hegseth-CREC), and the NAR/evangelical track (general evangelical memorial framing) all appeared at the State Farm Stadium memorial on September 21, 2025.
+The National Catholic Register's coverage of Kirk's memorial as a religious event — noting that Pete Hegseth read from Ephesians and Tucker Carlson spoke about divine providence — illustrates how the three-track coalition Kirk had built was visibly integrated at the moment of his death and memorial. Vance, in his eulogy, called the event "a revival." His recitation of part of the Nicene Creed came six days earlier, on September 15, when he hosted The Charlie Kirk Show ([[2025-09-15--vance-hosts-charlie-kirk-show-miller-pledges-to-dismantle-left-networks]]). The Catholic-adjacent track (Vance), the Reformed track (Hegseth-CREC), and the NAR/evangelical track (general evangelical memorial framing) all appeared at the State Farm Stadium memorial on September 21, 2025.
 
 **Negative finding — Catholic-integralist intellectuals:** No documented co-platform appearances between Kirk and Ahmari, Deneen, Vermeule, or Reno were found. The Catholic-adjacent track for Kirk runs through (1) Vance personal friendship, (2) Erika's practice, and (3) Kirk's own pre-conversion trajectory — not through the integralist-intellectual wing that Vance was personally connected to via Cluny/Notre Dame networks. This distinction matters for the theme task: Kirk's Catholic-adjacent connection was devotional and relational, not intellectual-theological in the integralist register.
 

@@ -38,6 +38,9 @@ sources:
 coverage:
   - url: https://theramm.substack.com/p/augustine-against-augustine
     title: "Augustine Against Augustine"
+corrections:
+- date: '2026-12-25'
+  note: "Removed 'the popes who teach AI ethics' as a target of Thiel's lectures. The phrase is ours; the published 2025 excerpts do not have him speaking about a pope and AI. His criticism of Leo XIV over AI dates from June 2026."
 ---
 
 On February 11, 2025, Vice President JD Vance delivered the Trump administration's signature AI-policy address at the **Artificial Intelligence Action Summit in Paris**, reframing the international AI agenda from *safety* to *opportunity* and *dominance*. The speech's defining line: **"I'm not here this morning to talk about AI safety, which was the title of the conference a couple of years ago. I'm here to talk about AI opportunity."** Vance warned that **"excessive regulation of the AI sector could kill a transformative industry just as it's taking off,"** and declared, **"The United States of America is the leader in AI, and our administration plans to keep it that way."**
@@ -48,7 +51,7 @@ Vance laid out **four administration priorities** for AI: (1) American AI techno
 
 1. **The Vance side of the Pope-vs-tech-right confrontation.** Fifteen months later, [[2026-05-25--pope-leo-xiv-magnifica-humanitas-encyclical-disarm-ai-concentration-tech-power|Leo XIV's first encyclical]] called to "disarm" AI from "logics of domination" and condemned "the concentration of technological power among a handful of corporations." Vance's Paris agenda is the documented antithesis: a Catholic Vice President publicly championing AI *dominance* and the removal of the safety/oversight constraints the encyclical later elevated to magisterial teaching. The cross-pressure is structural, not a direct exchange — Paris (Feb 2025) precedes the encyclical (May 2026) — but it is the concrete record behind "Vance cross-pressured by his own Pope." NOTE: Vance did not address the Pope or Catholic teaching at Paris; the juxtaposition is RAMM's framing, anchored to what Vance verifiably said.
 
-2. **The "AI safety researcher as luddite" inversion, in office.** [[crypto-christology-as-legitimation-layer]] documents Thiel's Antichrist-lecture framing in which AI-safety advocates (and "the popes who teach AI ethics") are the *katechon* to be restrained. Vance's "I'm not here to talk about AI safety... I'm here to talk about AI opportunity" is that ideological inversion stated from the podium of US power — the safety/precaution posture recast as the thing to be cleared away.
+2. **The "AI safety researcher as luddite" framing, in office.** [[crypto-christology-as-legitimation-layer]] documents Thiel's 2025 Antichrist lectures, in which people who would slow technology, among them the AI-safety researcher Eliezer Yudkowsky, are "legionnaires of the Antichrist." Vance's "I'm not here to talk about AI safety... I'm here to talk about AI opportunity" is, in our reading, the same framing stated from the podium of US power — the safety/precaution posture recast as the thing to be cleared away.
 
 3. **The deregulation that the wartime-AI buildout runs on.** The "remove excessive regulation / AI dominance" posture is the policy environment in which the defense-AI concentration documented across the [[six-layer-thiel-network-vertical-stack-23-year-first|six-layer stack]] and the Iran war-demo ([[iran-war-2026-timeline-synthesis-defense-ai-validating-event]]) proceeds.
 
