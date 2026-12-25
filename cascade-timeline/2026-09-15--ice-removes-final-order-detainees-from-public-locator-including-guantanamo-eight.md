@@ -91,6 +91,24 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-23'
+- type: date
+  value: December 24, 2026
+  span: SO ORDERED. December 24, 2026 /s/ Allison D. Burroughs ALLISON D. BURROUGHS U.S. DISTRICT JUDGE
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.308315/gov.uscourts.mad.308315.62.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-25'
+- type: quote
+  value: ENJOINED from implementing the ODLS Final Order Policy during the pendency of this litigation
+  span: Accordingly, pursuant to 5 U.S.C. § 705, Defendants are hereby ENJOINED from implementing the ODLS Final Order Policy during the pendency of this litigation.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.308315/gov.uscourts.mad.308315.62.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-25'
 tags:
 - detention-industrial-complex
 - accountability-erasure
@@ -122,7 +140,13 @@ sources:
   publisher: CourtListener
   date: '2026-12-21'
   tier: 1
+- title: Memorandum and Order, ECF 62, Greater Boston Legal Services v. Mullin, No. 1:26-cv-14869 (D. Mass.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.308315/gov.uscourts.mad.308315.62.0.pdf
+  publisher: U.S. District Court for the District of Massachusetts (via CourtListener)
+  date: '2026-12-24'
+  tier: 1
 related_events:
+- 2026-12-24--burroughs-stays-ice-locator-final-removal-order-policy
 - 2026-06-04--venturella-memo-eliminates-post-release-death-reporting-ice-accountability-erasure
 - 2026-08-12--chajon-raxon-third-delaney-hall-death-post-release-non-reporting-policy
 - 2026-05-15--california-ice-detention-deaths-record-high-staffing-crisis-reduced-disclosure
@@ -135,9 +159,21 @@ coverage:
   title: A Lawsuit Says ICE's Locator Changed. Its Help Page Didn't Say So.
 gate_note: Rebuilt 2026-12-23. AP and the government filing are the two sources; no written directive has been produced.
 corrections:
+- Said the motion to stay the change was still pending in late December 2026; it was granted on the 24th.
 - Said the change was made 'without announcement' and stood on press reporting alone, with no policy acknowledged; the government acknowledged the change in a Dec. 15 court filing.
 - Left out AP's exceptions (Adelanto and temporary holding sites in Minneapolis, New York City and suburban Chicago).
 - 'Removed unbound lines: the locator as the only public way to find a detainee (the government lists a phone line and field offices), the fourth-withdrawal pattern, and the consequence claims about habeas filing.'
+updates:
+- date: '2026-12-24'
+  date_kind: order date
+  heading: Judge stays the locator change
+  claims:
+  - u1
+  - u2
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-locator
 ---
 
 The Associated Press reported that ICE removed detainees with final removal orders from its Online Detainee Locator System on Sept. 15, 2026, citing three current and former ICE officials. AP put the number affected in the thousands.
@@ -152,4 +188,8 @@ In December the government answered in court. It called the change "at the discr
 
 An ICE official's declaration called the allegation that officers were told to withhold locations "categorically false." The government says families and lawyers can find detainees by phone and other means.
 
-The plaintiffs' motion to stay the change was still pending in late December 2026.
+On December 24, 2026 the court granted the plaintiffs' motion to stay the change; see the update below.
+
+## Update (2026-12-24, order date): Judge stays the locator change
+
+Judge Allison D. Burroughs issued a memorandum and order on December 24, 2026 that leaves the government "ENJOINED from implementing the ODLS Final Order Policy during the pendency of this litigation." The relief is preliminary. See [[2026-12-24--burroughs-stays-ice-locator-final-removal-order-policy]].
