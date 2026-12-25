@@ -131,4 +131,4 @@ The record's digital signatures are dated 02/06/2026 for the preparer and the ap
 
 The exhibit's project page lists the action proponent's review and the project approval both on 02/24/2026. It lists preparation, environmental review and senior environmental review on 02/06/2026. The same page gives a proposed start date of 02/09/2026.
 
-The project description says ICE "is proposing to acquire and retrofit an existing industrial facility" at the Roxbury address, to serve as a Detention Processing Center. See also [[2026-02-25--morris-county-sr1a-roxbury-nj-warehouse-dhs-sales-price-129300000]].
+The project description says ICE "is proposing to acquire and retrofit an existing industrial facility" at the Roxbury address, to serve as a Detention Processing Center. See also [[2026-02--dhs-purchases-goldman-dalfen-roxbury-nj-warehouse]].

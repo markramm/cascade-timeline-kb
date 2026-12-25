@@ -9,6 +9,7 @@ actors:
 - Department of Homeland Security
 - Goldman Sachs
 - Dalfen Industrial
+- DG Roxbury Property Owner LP
 tags:
 - goldman-sachs
 - dalfen-industrial
@@ -41,7 +42,12 @@ sources:
   outlet: U.S. District Court, D.N.J.
   date: '2026-11-06'
   tier: 1
-status: confirmed
+- title: Morris County Board of Taxation, SR1A search, Roxbury Township
+  url: http://mcweb1.co.morris.nj.us/McTaxBoard/SearchSR1A.aspx
+  outlet: Morris County Board of Taxation
+  date: '2026-03-03'
+  tier: 1
+status: reported
 capture_lanes:
 - Detention Industrial Complex
 corrections:
@@ -60,7 +66,7 @@ corrections:
   now: Officials' holdings removed. Date is February 19.
   why: GAO says ICE bought the warehouses; no record read gives any of those officials a part in the purchase. His amended ethics agreement required him to sell it within 120 days of his July 10, 2025 confirmation (https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/48AC39ABDA80E4F885258C4C002C8C13/$FILE/Gould%2C%20Jonathan%20%20AMENDEDfinalEA.pdf), and his final certification, signed November 3, 2026, answers yes to completing all divestitures on time (https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/129BCC70722CB96E85258EA60032F34E/$FILE/Gould%2C%20Jonathan%20-%20Final%20EA%20Certification%20(2).pdf). The other officials' holdings are removed as not bound to a filing read for this entry, not as shown false. February 15 was a placeholder.
   found_by: research task rebuild-the-roxbury-and-salt-lake-city-warehouse-entries-from-bound-sources
-verification: source-verified
+verification: captured
 event_date_claim: c1
 claims:
 - id: c1
@@ -72,7 +78,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-24'
+  checked: '2026-12-25'
 - id: c2
   type: date
   value: between January and March 2026
@@ -112,7 +118,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-24'
+  checked: '2026-12-25'
 - id: c6
   type: attribution
   value: obligation to its investors
@@ -122,7 +128,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-24'
+  checked: '2026-12-25'
 - id: c7
   type: quote
   value: no longer intend to convert the Roxbury Warehouse
@@ -132,7 +138,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-24'
+  checked: '2026-12-25'
 - id: c8
   type: date
   value: 06/29/26
@@ -142,7 +148,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-24'
+  checked: '2026-12-25'
 - id: c9
   type: quote
   value: decided to proceed with pursuing a detention facility
@@ -152,7 +158,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-24'
+  checked: '2026-12-25'
 - id: c10
   type: date
   value: 11/06/26
@@ -162,7 +168,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-24'
+  checked: '2026-12-25'
 - id: c11
   type: figure
   value: $62,232,249
@@ -182,7 +188,7 @@ claims:
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-12-24'
+  checked: '2026-12-25'
 - id: c14
   type: figure
   value: two
@@ -192,7 +198,7 @@ claims:
   read: fetched
   source_kind: secondary
   outcome: verified
-  checked: '2026-12-24'
+  checked: '2026-12-25'
 - id: c13
   type: attribution
   value: not always a reliable indicator
@@ -203,9 +209,71 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-24'
+- id: c15
+  type: date
+  value: February 20, 2026
+  qualifier: publicly announced
+  span: DHS publicly announced on February 20, 2026 that it had, in
+  url: https://storage.courtlistener.com/recap/gov.uscourts.njd.593967/gov.uscourts.njd.593967.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c16
+  type: date
+  value: 02/25/26
+  qualifier: Date Recorded
+  span: Serial Number 19775 Date Entered 03/03/26 Deed Date 02/16/26 Book Page Date Recorded 02/25/26 Sales Price $129,300,000.00 RT Fees $0.00 Exempt E
+  url: http://mcweb1.co.morris.nj.us/McTaxBoard/SearchSR1A.aspx
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-25'
+- id: c17
+  type: figure
+  value: $129,300,000.00
+  qualifier: Sales Price
+  span: Serial Number 19775 Date Entered 03/03/26 Deed Date 02/16/26 Book Page Date Recorded 02/25/26 Sales Price $129,300,000.00 RT Fees $0.00 Exempt E
+  url: http://mcweb1.co.morris.nj.us/McTaxBoard/SearchSR1A.aspx
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-25'
+- id: c18
+  type: date
+  value: 02/16/26
+  qualifier: Deed Date
+  span: Serial Number 19775 Date Entered 03/03/26 Deed Date 02/16/26 Book Page Date Recorded 02/25/26 Sales Price $129,300,000.00 RT Fees $0.00 Exempt E
+  url: http://mcweb1.co.morris.nj.us/McTaxBoard/SearchSR1A.aspx
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-25'
+- id: c19
+  type: figure
+  value: $0.00
+  qualifier: RT Fees
+  span: Serial Number 19775 Date Entered 03/03/26 Deed Date 02/16/26 Book Page Date Recorded 02/25/26 Sales Price $129,300,000.00 RT Fees $0.00 Exempt E
+  url: http://mcweb1.co.morris.nj.us/McTaxBoard/SearchSR1A.aspx
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-25'
+- id: c20
+  type: figure
+  value: '19775'
+  qualifier: Serial Number
+  span: Serial Number 19775 Date Entered 03/03/26 Deed Date 02/16/26 Book Page Date Recorded 02/25/26 Sales Price $129,300,000.00 RT Fees $0.00 Exempt E
+  url: http://mcweb1.co.morris.nj.us/McTaxBoard/SearchSR1A.aspx
+  read: fetched
+  source_kind: primary
+  outcome: unreachable
+  checked: '2026-12-25'
 ---
 
-According to New Jersey's complaint, the warehouse at Roxbury was bought on February 19, 2026. GAO reports that ICE bought 11 warehouses between January and March 2026.
+According to New Jersey's complaint, the warehouse at Roxbury was bought on February 19, 2026. GAO reports that ICE bought 11 warehouses between January and March 2026. New Jersey's complaint says DHS publicly announced the purchase on February 20, 2026.
+
+Morris County's sale record, serial number 19775, names DG Roxbury Property Owner LP as grantor and the Department of Homeland Security as grantee. It lists a deed date of 02/16/26, which differs from the purchase date in the complaint. It lists a date recorded of 02/25/26. Its sales price matches GAO's figure, and it records zero RT fees.
 
 GAO gives ICE's price for Roxbury as $129,300,000. That is 108% above the 2026 assessed value of $62,232,249. GAO says assessment data is not always a reliable guide to market value.
 
