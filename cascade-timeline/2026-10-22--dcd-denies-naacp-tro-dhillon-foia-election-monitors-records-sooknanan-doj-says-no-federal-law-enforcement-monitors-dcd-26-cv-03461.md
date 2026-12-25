@@ -435,6 +435,96 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-15'
+- id: u42
+  type: date
+  value: 'December 16, 2026'
+  span: 'December 16, 2026 NAACP Obtains Records from the Department of Justice Revealing Law Enforcement Personnel in 2026 Election Monitor Plan'
+  url: https://naacp.org/articles/naacp-obtains-records-department-justice-revealing-law-enforcement-personnel-2026-election
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u43
+  type: date
+  value: 'September 29, 2026'
+  span: 'Sent: Tuesday, September 29, 2026 12:12 PM'
+  url: https://naacp.org/sites/default/files/documents/FOIA%20NAACP%20v%20Dhillon%20Bates%20Stamp%20Doc%20000302.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u44
+  type: figure
+  value: '189'
+  span: 'Federal Bureau of Prisons (BOP) 189'
+  url: https://naacp.org/sites/default/files/documents/FOIA%20NAACP%20v%20Dhillon%20Bates%20Stamp%20Doc%20000302.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u45
+  type: figure
+  value: '921'
+  span: 'Only 18 monitors out of 921 came from the Civil Rights Division'
+  url: https://naacp.org/articles/naacp-obtains-records-department-justice-revealing-law-enforcement-personnel-2026-election
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u46
+  type: figure
+  value: '225'
+  span: 'U.S. Attorneys'' Offices (USAO) 225'
+  url: https://naacp.org/sites/default/files/documents/FOIA%20NAACP%20v%20Dhillon%20Bates%20Stamp%20Doc%20000302.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u47
+  type: figure
+  value: '67'
+  span: '67 monitors came from the Drug Enforcement Administration (DEA)'
+  url: https://naacp.org/articles/naacp-obtains-records-department-justice-revealing-law-enforcement-personnel-2026-election
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u48
+  type: figure
+  value: '18'
+  span: 'Only 18 monitors out of 921 came from the Civil Rights Division'
+  url: https://naacp.org/articles/naacp-obtains-records-department-justice-revealing-law-enforcement-personnel-2026-election
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u50
+  type: quote
+  value: 'dedicated training module specifically for BOP personnel'
+  span: 'it created a dedicated training module specifically for BOP personnel'
+  url: https://naacp.org/articles/naacp-obtains-records-department-justice-revealing-law-enforcement-personnel-2026-election
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u51
+  type: quote
+  value: 'directly contradict what DOJ attorneys told a federal judge'
+  span: 'directly contradict what DOJ attorneys told a federal judge during a court hearing this year'
+  url: https://naacp.org/articles/naacp-obtains-records-department-justice-revealing-law-enforcement-personnel-2026-election
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u52
+  type: date
+  value: 'January 11, 2027'
+  span: 'The parties shall file a further joint status report by January 11, 2027'
+  url: https://www.courtlistener.com/docket/74912693/naacp-v-dhillon/?order_by=desc
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 sources:
 - title: "Declaration of Eric Neff, ECF 28-2, NAACP v. Dhillon"
   url: "https://storage.courtlistener.com/recap/gov.uscourts.dcd.297278/gov.uscourts.dcd.297278.28.2.pdf"
@@ -465,6 +555,16 @@ sources:
   publisher: CourtListener
   date: '2026-10-29'
   tier: 1
+- title: Internal Civil Rights Division email, "Total Count by Division" (Bates NAACP 000302-000307), produced in NAACP v. Dhillon
+  url: https://naacp.org/sites/default/files/documents/FOIA%20NAACP%20v%20Dhillon%20Bates%20Stamp%20Doc%20000302.pdf
+  publisher: NAACP (posting a DOJ FOIA production)
+  date: '2026-12-16'
+  tier: 1
+- title: NAACP Obtains Records from the Department of Justice Revealing Law Enforcement Personnel in 2026 Election Monitor Plan
+  url: https://naacp.org/articles/naacp-obtains-records-department-justice-revealing-law-enforcement-personnel-2026-election
+  publisher: NAACP
+  date: '2026-12-16'
+  tier: 2
 updates:
 - date: '2026-10-27'
   date_kind: filing date
@@ -538,6 +638,23 @@ updates:
   event_date_claim: u33
   verification: source-verified
   cluster: ice-at-polls
+- date: '2026-12-16'
+  date_kind: release date
+  heading: 'Records released by the NAACP: a Sept. 29 Civil Rights Division count lists 189 Bureau of Prisons staff among 921'
+  claims:
+  - u42
+  - u43
+  - u44
+  - u45
+  - u46
+  - u47
+  - u48
+  - u50
+  - u51
+  - u52
+  event_date_claim: u42
+  verification: source-verified
+  cluster: ice-at-polls
 coverage:
 - url: https://theramm.transparencycascade.org/p/prison-atf-and-dea-staff-will-monitor
   title: 'Prison, ATF and DEA Staff Will Monitor the Polls, DOJ Says'
@@ -574,3 +691,13 @@ The declaration of Eric Neff, acting chief of the Voting Section, is Exhibit 2 t
 ## Update (2026-11-19, filing date): Joint status report: 31 responsive documents produced Nov. 3, 4,370 left, next production due Dec. 15
 
 The parties filed a joint status report on November 19, 2026 (filing date). In it, the Civil Rights Division and the NAACP say the division made a production on November 3. The report says that of 31 documents determined to be responsive, the division "produced 18 in full, 7 in part, and withheld 6 in full." It says 4,370 documents "remain to be processed." The division, the report says, "expects to process 250 pages each month and make its next production by December 15, 2026." The parties asked the court to move the next joint report from December 4 to January 11, 2027.
+
+## Update (2026-12-16, release date): Records released by the NAACP: a Sept. 29 Civil Rights Division count lists 189 Bureau of Prisons staff among 921
+
+On December 16, 2026, the NAACP released records that it says the Justice Department produced in this suit. One is an [internal Civil Rights Division email](https://naacp.org/sites/default/files/documents/FOIA%20NAACP%20v%20Dhillon%20Bates%20Stamp%20Doc%20000302.pdf) sent on September 29, 2026. It lists 189 people from the Federal Bureau of Prisons in a total of 921. It lists 225 from U.S. Attorneys' Offices. It lists 67 from the Drug Enforcement Administration. It lists 18 from the Civil Rights Division.
+
+The count predates Election Day. The number of Bureau of Prisons staff who served on November 3, their posts and their job titles remain unknown.
+
+The [NAACP also says](https://naacp.org/articles/naacp-obtains-records-department-justice-revealing-law-enforcement-personnel-2026-election) other produced documents show the department created a "dedicated training module specifically for BOP personnel". It says the records "directly contradict what DOJ attorneys told a federal judge" at a hearing. Those are the plaintiff's characterizations.
+
+The court has ordered a further joint status report by January 11, 2027.
