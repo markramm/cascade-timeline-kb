@@ -85,6 +85,33 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-25'
+- id: c8
+  type: attribution
+  value: this month
+  span: 'Immigrations and Customs Enforcement will now have the “right of first refusal” to investigate shootings by its agents, according to a memo issued by Homeland Security Secretary Markwayne Mullin to department leadership this month obtained by MS NOW.'
+  url: https://www.ms.now/news/ice-shootings-markwayne-mullin-dhs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c9
+  type: quote
+  value: across all of DHS
+  span: 'The new authority applies to shootings by agents across all of DHS, excluding the U.S. Secret Service and the Coast Guard.'
+  url: https://www.ms.now/news/ice-shootings-markwayne-mullin-dhs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c10
+  type: quote
+  value: all criminal investigations within DHS including narcotic seizures and weapon seizures
+  span: 'A DHS spokesperson said the new directive “maximizes efficiencies to DHS’ criminal investigations” and said it will apply to “all criminal investigations within DHS including narcotic seizures and weapon seizures.”'
+  url: https://www.ms.now/news/ice-shootings-markwayne-mullin-dhs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 sources:
 - title: "ICE Claims Authority to Investigate Its Own Shootings (The New York Times, via The Seattle Times, Dec. 12, 2026)"
   url: https://www.seattletimes.com/nation-world/nation-politics/ice-claims-authority-to-investigate-its-own-shootings/
@@ -101,6 +128,8 @@ On December 4, 2026, Homeland Security Secretary Markwayne Mullin issued a memo 
 
 MS NOW, which says it obtained the memo, quotes the policy sentence with a condition the passages above omit: it applies "unless otherwise prohibited by law."
 
-A Justice Department spokesperson told the Times: "This memo does not alter the Justice Department's investigative or prosecutorial authorities." The memo itself has not been published; its terms here come from the Times's account.
+A Justice Department spokesperson told the Times: "This memo does not alter the Justice Department's investigative or prosecutorial authorities." The memo itself has not been published. Its terms here come from the Times's account and, for the "unless otherwise prohibited by law" condition, from MS NOW's.
+
+MS NOW's report does not give the Dec. 4 date; it says the memo was issued "this month." It says the new authority applies to shootings by agents "across all of DHS," excluding the Secret Service and the Coast Guard. It also quotes a DHS spokesperson saying the directive will apply to "all criminal investigations within DHS including narcotic seizures and weapon seizures," which is wider than shootings.
 
 Related entries: [[2026-12-04--ice-officer-shoots-critically-wounds-man-foot-pursuit-san-antonio-hsi-leads-probe-city-concurrent]]
