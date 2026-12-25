@@ -45,53 +45,83 @@ claims:
 - id: c1
   type: date
   value: September 17, 2026
-  qualifier: order date, ECF 113
-  span: Case 1:26-cv-02547-AJT-IDD Document 113 Filed 09/17/26
-  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.113.0.pdf
+  qualifier: September 17, 2026
+  span: September 17, 2026, the Court entered a Preliminary Injunction Order enjoining AAMVA from
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.161.0.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-16'
+  checked: '2026-12-25'
 - id: c2
   type: quote
   value: ENJOINED from transferring to the Federal Defendants or any other agency the Plaintiff States' CDLIS Master Pointer Records, as requested in the Data Demand
-  qualifier: operative text, AAMVA prong; "pending further order of the Court"
+  qualifier: ENJOINED from transferring to the Federal Defendants or any other agency the Plaintiff States' CDLIS Master Pointer Records, as requested in the Data Demand
   span: ENJOINED from transferring to the Federal Defendants or any other agency the Plaintiff States' CDLIS Master Pointer Records, as requested in the Data Demand
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.113.0.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-16'
+  checked: '2026-12-25'
 - id: c3
   type: quote
   value: ENJOINED from taking any adverse actions against the Plaintiff States or the AAMVA
-  qualifier: operative text, DOT/FMCSA prong
+  qualifier: ENJOINED from taking any adverse actions against the Plaintiff States or the AAMVA
   span: ENJOINED from taking any adverse actions against the Plaintiff States or the AAMVA based on the failure to transfer to them the information requested in the Data Demand
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.113.0.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-16'
+  checked: '2026-12-25'
 - id: c4
   type: quote
-  value: acting in coordination with and in concert with the DHS
-  qualifier: court's characterization of the Federal Defendants, in its reasoning
+  value: are acting in coordination with and in concert with the DHS
+  qualifier: are acting in coordination with and in concert with the DHS
   span: they are acting in coordination with and in concert with the DHS
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.113.0.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-16'
-- id: c5
+  checked: '2026-12-25'
+- id: c22
   type: quote
-  value: fil[e] an enforcement action to enforce the [DHS Administrative] subpoena
-  qualifier: DOT Aug. 11 letter as quoted by the court
-  span: fil[e] an enforcement action to enforce the [DHS Administrative] subpoena
+  value: pending further order of the Court
+  qualifier: pending further order of the Court
+  span: ORDERED that pending further order of the Court the Defendant AAMVA
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.113.0.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-16'
+  checked: '2026-12-25'
+- id: c23
+  type: date
+  value: August 20
+  qualifier: August 20
+  span: By order dated August 20, 2026, the Court issued a Temporary Restraining Order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.113.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c24
+  type: date
+  value: August 11
+  qualifier: August 11
+  span: In response, by letter dated August 11, 2026, to AAMVA, Defendants DOT and FMCSA
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.113.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c25
+  type: posture
+  value: held in abeyance
+  qualifier: held in abeyance
+  span: ORDERED that the Motion is held in abeyance and the time for the AAMVA to respond to the subpoena is CONTINUED, pending further order of the Court.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603365/gov.uscourts.vaed.603365.25.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: October 29, 2026
   span: The Clerk is directed to forward a copy of this Order to all counsel of the record. October 29, 2026 Alexandria, Virginia
@@ -182,13 +212,14 @@ updates:
   captured_by: capture-watch
   cluster: hsi-subpoenas
 
+
 ---
 
-On September 17, 2026 (order date), Judge Anthony J. Trenga of the Eastern District of Virginia granted a preliminary injunction (ECF 113) in State of Illinois et al. v. U.S. Department of Transportation et al., 1:26-cv-2547. It follows an August 20 temporary restraining order (ECF 54). The order, in force "pending further order of the Court," does two things: it enjoins AAMVA from transferring "to the Federal Defendants or any other agency the Plaintiff States' CDLIS Master Pointer Records, as requested in the Data Demand," and it enjoins DOT and FMCSA from adverse action, including threats to AAMVA's or the States' federal contracts or funding, over the refusal to transfer.
+On September 17, 2026, Judge Anthony J. Trenga of the Eastern District of Virginia granted a preliminary injunction in State of Illinois v. U.S. Department of Transportation. It follows an August 20 temporary restraining order. The injunction applies "pending further order of the Court." It bars AAMVA from transferring the Plaintiff States' driver records, as requested in the Data Demand, to the federal defendants "or any other agency." It also bars DOT and FMCSA from taking adverse action over the refusal to transfer them.
 
-The "Data Demand" is FMCSA's records demand; the phrase "any other agency" is broader than the named defendants. The order does not name the HSI subpoena by number or mention the 1:26-mc-00019 case; whether the injunction reaches compliance with HSI-DC-2026-081167-001 turns on how "any other agency" and "as requested in the Data Demand" are read, and that is not resolved by anything read here. In its reasoning the court says the Federal Defendants "are acting in coordination with and in concert with the DHS," citing DOT's August 11 letter that it would "fil[e] an enforcement action to enforce the [DHS Administrative] subpoena." That is the court's preliminary finding on a motion record, not an adjudicated fact. The motion to quash the HSI subpoena had been held in abeyance since the Aug. 20 order described in [[2026-08-13--23-states-move-to-quash-hsi-aamva-cdlis-subpoena-judge-trenga-holds-motion-in-abeyance-aug-20]].
+The "Data Demand" is FMCSA's records demand, which DOT and FMCSA made by letter dated August 11. The court wrote that the federal defendants "are acting in coordination with and in concert with the DHS." That is a preliminary finding. The court had held the states' motion to quash the DHS subpoena in abeyance ([[2026-08-13--23-states-move-to-quash-hsi-aamva-cdlis-subpoena-judge-trenga-holds-motion-in-abeyance-aug-20]]).
 
-Appeal: [[2026-10-08--doj-appeals-cdlis-preliminary-injunction-to-fourth-circuit]]. The injunction covers the plaintiff States' records; a separate union motion for relief for members in non-plaintiff states (AFT, ECF 131) was then set for hearing November 4, 2026.
+Appeal: [[2026-10-08--doj-appeals-cdlis-preliminary-injunction-to-fourth-circuit]]. The injunction covers the plaintiff States' records; a separate motion by the American Federation of Teachers was then set for hearing November 4, 2026.
 
 ## Update (2026-10-29, order date): Trenga denies a stay of the injunction and stays the 17 million-file data demand
 

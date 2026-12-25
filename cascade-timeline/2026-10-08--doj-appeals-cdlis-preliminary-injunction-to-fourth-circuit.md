@@ -74,13 +74,13 @@ claims:
 - id: c1
   type: date
   value: October 8, 2026
-  qualifier: filing date, ECF 134
-  span: Case 1:26-cv-02547-AJT-IDD Document 134 Filed 10/08/26
+  qualifier: October 8, 2026
+  span: 'Dated: October 8, 2026 Respectfully submitted,'
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.134.0.pdf
   read: fetched
   source_kind: primary
   outcome: verified
-  checked: '2026-10-16'
+  checked: '2026-12-25'
 - id: c2
   type: quote
   value: Federal Defendants hereby appeal to the United States Court of Appeals for the Fourth Circuit from this Court's September 17, 2026 order granting a preliminary injunction and related orders, ECF Nos. 113, 124, 125
@@ -353,11 +353,12 @@ updates:
   captured_by: capture-watch
   cluster: hsi-subpoenas
 
+
 ---
 
 On October 8, 2026 (filing date) the Federal Defendants noticed an appeal to the Fourth Circuit from the [[2026-09-17--judge-trenga-enjoins-aamva-from-transferring-state-cdlis-records-to-any-federal-agency]] preliminary injunction "and related orders, ECF Nos. 113, 124, 125." The notice is signed for the Justice Department by an Assistant U.S. Attorney with Civil Division Federal Programs Branch trial attorneys.
 
-The government's stay memorandum (ECF 136) does not mention DHS, HSI or the AAMVA subpoena. Judge Trenga denied that stay on October 29, 2026. The Fourth Circuit denied the government's motion for a stay pending appeal on December 11, 2026 ([[2026-12-11--fourth-circuit-denies-dot-stay-pending-appeal-in-cdlis-records-case]]).
+The government also asked Judge Trenga to suspend the injunction during the appeal. He denied that request on October 29, 2026. The Fourth Circuit denied the government's motion for a stay pending appeal on December 11, 2026 ([[2026-12-11--fourth-circuit-denies-dot-stay-pending-appeal-in-cdlis-records-case]]).
 
 ## Update (2026-10-22, filing date): AAMVA, the defendant holding the records, opposes the government's stay of the CDLIS injunction
 
