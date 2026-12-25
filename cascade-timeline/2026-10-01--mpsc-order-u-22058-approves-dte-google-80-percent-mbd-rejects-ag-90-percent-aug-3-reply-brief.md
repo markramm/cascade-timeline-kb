@@ -169,4 +169,3 @@ The Michigan Public Service Commission's order of October 1, 2026 approved DTE E
 
 Both documents were downloaded in full from the MPSC e-docket and the LARA order host and read locally, and every span was matched against the extracted text. Page citations are to the order's printed page footers. Related: [[2026-10-01--wayne-county-overrides-veto-google-project-cannoli-tax-break-mpsc-approves-dte]], [[2026-10-14--van-buren-planning-commission-approves-project-cannoli-google-data-center-final-site-plan-5-1]].
 
-# GATE PASSED: 1 entries clean.
