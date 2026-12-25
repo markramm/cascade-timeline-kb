@@ -1,76 +1,140 @@
 ---
+type: timeline_event
 id: 2025-08-22--kruse-fired-dia-iran-assessment
 date: '2025-08-22'
-title: Hegseth Fires DIA Director Lt. Gen. Kruse After Agency's Iran Strike Assessment Contradicted Trump's 'Obliterated' Claim
-type: timeline_event
 importance: 9
+title: Hegseth fires Defense Intelligence Agency director Lt. Gen. Jeffrey Kruse
 actors:
 - Jeffrey Kruse
 - Pete Hegseth
 - Donald Trump
-- Benjamin Netanyahu
+- Karoline Leavitt
+- Mark Warner
 tags:
 - intelligence-purge
 - military-purge
 - dia
 - iran
 - nuclear-assessment
-- circuit-breaker
-- honest-assessment
+capture_lanes:
+- Intelligence Penetration
+- Military Capture
 sources:
-- title: Hegseth fires general whose agency's intel assessment of damage from Iran strikes angered Trump
-  url: https://www.cnn.com/2025/08/22/politics/hegseth-fires-head-of-defense-intelligence-agency
-  outlet: CNN
-  date: '2025-08-22'
-  tier: 1
 - title: Hegseth fires head of Defense Intelligence Agency
   url: https://www.nbcnews.com/politics/national-security/hegseth-fires-head-defense-intelligence-agency-rcna226677
   outlet: NBC News
   date: '2025-08-22'
   tier: 1
-- title: Hegseth fires general whose agency's intel assessment of U.S. strikes on Iran angered Trump
-  url: https://www.pbs.org/newshour/politics/hegseth-fires-general-whose-agencys-intel-assessment-of-u-s-strikes-on-iran-angered-trump
-  outlet: PBS News
+- title: Hegseth fires general whose agency's intel assessment of damage from Iran strikes angered Trump
+  url: https://www.cnn.com/2025/08/22/politics/hegseth-fires-head-of-defense-intelligence-agency
+  outlet: CNN
   date: '2025-08-22'
   tier: 1
-- title: US general whose report on Iran nuclear sites angered Trump fired
-  url: https://www.aljazeera.com/news/2025/8/23/us-general-whose-report-on-iran-nuclear-sites-damage-angered-trump-fired
-  outlet: Al Jazeera
-  date: '2025-08-23'
+- title: Strikes on Iran set back nuclear program by several months, sources say
+  url: https://www.nbcnews.com/world/middle-east/strikes-iran-set-back-nuclear-program-several-months-sources-say-rcna214853
+  outlet: NBC News
+  date: '2025-06-24'
   tier: 1
-- title: Hegseth fires Jeffrey Kruse, Defense Intelligence Agency head, after leaked Iran damage assessment
-  url: https://www.washingtontimes.com/news/2025/aug/22/hegseth-fires-jeffrey-kruse-defense-intelligence-agency-head-leaked/
-  outlet: Washington Times
-  date: '2025-08-22'
-  tier: 2
-- title: Hegseth Fires General Whose Agency's Intel Assessment of Damage from Iran Strikes Angered Trump
-  url: https://www.military.com/daily-news/2025/08/22/hegseth-fires-general-whose-agencys-intel-assessment-of-damage-iran-strikes-angered-trump.html
-  outlet: Military.com
-  date: '2025-08-22'
-  tier: 2
 status: confirmed
-capture_lanes:
-- Intelligence Penetration
-- Military Capture
 coverage:
 - url: https://theramm.substack.com/p/hegseth-removed-the-circuit-breakers
-  title: "Hegseth Removed The Circuit Breakers"
+  title: Hegseth Removed The Circuit Breakers
+corrections:
+- date: '2026-12-25'
+  was: The entry said the White House complained about the leak rather than addressing the substance of the assessment.
+  now: The White House press secretary disputed the finding itself, calling it "flat-out wrong", and also attacked the leak.
+  why: 'NBC News: https://www.nbcnews.com/world/middle-east/strikes-iran-set-back-nuclear-program-several-months-sources-say-rcna214853'
+  found_by: editorial verification, 2026-12-25
+- date: '2026-12-25'
+  was: The title tied the firing to the assessment, and the body did not say what Congress was told.
+  now: Officials gave no public reason. Congressional officials were told it was a "lack of confidence".
+  why: 'NBC News: https://www.nbcnews.com/politics/national-security/hegseth-fires-head-defense-intelligence-agency-rcna226677'
+  found_by: editorial verification, 2026-12-25
+- date: '2026-12-25'
+  was: The entry dated the revocation of 37 security clearances to August 20 and added unsourced analysis of motive.
+  now: Gabbard's announcement was August 19, 2025. That separate event and the analysis are cut from this entry.
+  why: 'CNN: https://www.cnn.com/2025/08/19/politics/tulsi-gabbard-revokes-security-clearances'
+  found_by: editorial verification, 2026-12-25
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: Aug. 22, 2025
+  qualifier: ''
+  span: Aug. 22, 2025, 4:06 PM EDT
+  url: https://www.nbcnews.com/politics/national-security/hegseth-fires-head-defense-intelligence-agency-rcna226677
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c2
+  type: attribution
+  value: fired Lt. Gen. Jeffrey Kruse
+  qualifier: on Friday
+  span: Defense Secretary Pete Hegseth on Friday fired Lt. Gen. Jeffrey Kruse, the head of the Pentagon’s Defense Intelligence Agency, according to White House and Pentagon officials
+  url: https://www.nbcnews.com/politics/national-security/hegseth-fires-head-defense-intelligence-agency-rcna226677
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c3
+  type: attribution
+  value: lack of confidence
+  qualifier: were told
+  span: Administration officials gave no reason for the firing of Kruse, who had been in the job since February 2024 and would normally be expected to serve until 2027. Congressional officials also confirmed the firing and said they were told it was for a “lack of confidence,”
+  url: https://www.nbcnews.com/politics/national-security/hegseth-fires-head-defense-intelligence-agency-rcna226677
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c4
+  type: figure
+  value: 24 hours
+  qualifier: about
+  span: That assessment was marked as “low confidence” because it came only about 24 hours after the strikes. But it indicated that Iran’s nuclear program had been set back several months, according to three individuals with knowledge of the report, NBC News reported at the time.
+  url: https://www.nbcnews.com/politics/national-security/hegseth-fires-head-defense-intelligence-agency-rcna226677
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c5
+  type: quote
+  value: completely and fully obliterated
+  qualifier: pronounced
+  span: The Republican president, who had pronounced the Iranian program “completely and fully obliterated,” rejected the report.
+  url: https://www.cnn.com/2025/08/22/politics/hegseth-fires-head-of-defense-intelligence-agency
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c6
+  type: quote
+  value: flat-out wrong
+  qualifier: alleged
+  span: “This alleged assessment is flat-out wrong and was classified as ‘top secret’ but was still leaked to CNN by an anonymous, low-level loser in the intelligence community,” she said in a statement.
+  url: https://www.nbcnews.com/world/middle-east/strikes-iran-set-back-nuclear-program-several-months-sources-say-rcna214853
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c7
+  type: quote
+  value: dangerous habit of treating intelligence as a loyalty test rather than a safeguard for our country
+  qualifier: Mark Warner
+  span: “The firing of yet another senior national security official underscores the Trump administration’s dangerous habit of treating intelligence as a loyalty test rather than a safeguard for our country,” said Sen. Mark Warner of Virginia
+  url: https://www.cnn.com/2025/08/22/politics/hegseth-fires-head-of-defense-intelligence-agency
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 ---
 
-On August 22, 2025, Defense Secretary Pete Hegseth fired Lt. Gen. Jeffrey Kruse as director of the Defense Intelligence Agency. Kruse's removal came after the DIA produced a preliminary assessment finding that U.S. and Israeli airstrikes had set back Iran's nuclear program by only a few months — directly contradicting President Trump's public claim that Iran's nuclear capabilities had been "completely and fully obliterated" and Israeli Prime Minister Netanyahu's similar assertions.
+On Aug. 22, 2025, Defense Secretary Pete Hegseth fired Lt. Gen. Jeffrey Kruse, the director of the Defense Intelligence Agency.
 
-## The Assessment
+Officials gave no public reason. Congressional officials told NBC News they were told it was for a "lack of confidence."
 
-The DIA's damage assessment was the product of the agency's core mission: providing military intelligence to inform national security decisions. The assessment's conclusion — that Iran's nuclear program was damaged but not destroyed — contradicted the political narrative but aligned with independent analyses and open-source satellite imagery.
+In June, the agency had completed an initial assessment of the U.S. strikes on Iran. It indicated that Iran's nuclear program had been set back several months, NBC reported. It was marked "low confidence" because it came only about 24 hours after the strikes.
 
-When the assessment leaked to the media, the White House pushed back sharply, with officials complaining about the disclosure rather than addressing its substance. Trump rejected the report.
+Trump had said the program was "completely and fully obliterated" and rejected the report. White House press secretary Karoline Leavitt called the assessment "flat-out wrong" and attacked the leak.
 
-## Circuit Breaker Function
-
-A functioning DIA director produces honest assessments of strike damage. That is the position's entire purpose. Kruse's agency did exactly that — and the assessment's conclusion was unwelcome because it established, on the institutional record, that the administration's public claims were false.
-
-Kruse's firing sent the same message as the Venezuela analyst firings three months earlier: honest assessment is a career-ending act. By August 2025, the intelligence community had watched colleagues fired for Venezuela assessments (May), security clearances revoked from 37 officials (August 20), and now the DIA director removed for an Iran assessment. The institutional incentive was clear: produce findings that support the narrative, or lose your position.
-
-## Consequences
-
-Seven months later, when the U.S. went to war with Iran (February 28, 2026), the intelligence community had been systematically conditioned against producing candid assessments. Joe Kent resigned from NCTC on March 17, 2026, stating "Iran posed no imminent threat" — but by then, the war had already begun. The circuit breaker that might have prevented the war (an honest pre-war intelligence assessment) had been removed months before the decision was made.
+Sen. Mark Warner said the firing showed a "dangerous habit of treating intelligence as a loyalty test rather than a safeguard for our country."
