@@ -76,15 +76,30 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-13'
+- id: c7
+  type: quote
+  value: unless otherwise prohibited by law
+  span: '“It is the policy of the Department that unless otherwise prohibited by law, officer-involved shooting and other critical incidents (defined for purposes of this policy as incidents resulting in serious bodily injury or death, including those involving use of force) shall be investigated within the Department and that HSI shall serve as the designated DHS criminal investigative lead for such shooting and critical incidents,” Mullin announced in the memo to DHS leaders.'
+  url: https://www.ms.now/news/ice-shootings-markwayne-mullin-dhs
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 sources:
 - title: "ICE Claims Authority to Investigate Its Own Shootings (The New York Times, via The Seattle Times, Dec. 12, 2026)"
   url: https://www.seattletimes.com/nation-world/nation-politics/ice-claims-authority-to-investigate-its-own-shootings/
   tier: 2
   source_published_date: '2026-12-12'
+- title: "Mullin says ICE now has authority to investigate its own shootings (MS NOW, Dec. 13, 2026)"
+  url: https://www.ms.now/news/ice-shootings-markwayne-mullin-dhs
+  tier: 2
+  source_published_date: '2026-12-13'
 verification: source-verified
 ---
 
 On December 4, 2026, Homeland Security Secretary Markwayne Mullin issued a memo saying that shootings and other critical incidents involving DHS personnel "shall be investigated within the department," The New York Times reported. According to the Times, the memo names Homeland Security Investigations, an arm of ICE, as the department's lead investigator: it "shall serve as the designated DHS criminal investigative lead for such shootings and critical incidents." The memo also says DHS has the right of "first refusal to assume responsibility for the investigation" in matters within its criminal jurisdiction. It excludes the Secret Service and the Coast Guard.
+
+MS NOW, which says it obtained the memo, quotes the policy sentence with a condition the passages above omit: it applies "unless otherwise prohibited by law."
 
 A Justice Department spokesperson told the Times: "This memo does not alter the Justice Department's investigative or prosecutorial authorities." The memo itself has not been published; its terms here come from the Times's account.
 
