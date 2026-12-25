@@ -61,6 +61,11 @@ sources:
     publisher: KSAT (AP / Texas Tribune)
     date: '2026-12-16'
     tier: 2
+  - title: Feds release Austin man shot by ICE officer to Travis County prosecutors
+    url: https://www.texastribune.org/2026/12/23/wilber-garces-perez-austin-ice-shooting-release/
+    publisher: Texas Tribune
+    date: '2026-12-23'
+    tier: 2
 related_events:
   - 2026-09-20--ice-agent-shoots-venezuelan-delivery-driver-austin-hsi-fbi-investigate
 coverage: []
@@ -73,6 +78,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d1
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: a single count of resisting and assaulting a federal officer
   span: Federal prosecutors have charged the Austin man an ICE agent shot earlier this month with a single count of resisting and assaulting a federal officer, according to court documents.
@@ -80,6 +87,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d2
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: Sept. 20
   span: was shot by an ICE officer in Austin on Sept. 20.
@@ -87,6 +96,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d3
+  outcome: verified
+  checked: '2026-12-25'
 - type: figure
   value: 20 years
   span: If convicted, he faces up to 20 years in prison, according to the Department of Justice.
@@ -94,6 +105,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d4
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: running license plates through a database
   span: Homeland Security Investigations Special Agent Rick Bazan testified Wednesday that the officers were running license plates through a database and saw Garces Perez’s final order of removal.
@@ -101,6 +114,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d5
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: conflicting statements
   span: The officers and Garces Perez give conflicting statements over when emergency lights were activated and if the officers struck Garces Perez’s vehicle.
@@ -108,6 +123,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d6
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: mirror hit one of the officers in the torso
   span: As he pulled away from the scene, his driver’s side mirror hit one of the officers in the torso, according to the criminal complaint.
@@ -115,6 +132,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d7
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: attempted to strike him with his car
   span: After a brief vehicle chase, one ICE officer claims that Garces Perez attempted to strike him with his car, which is when the officer, standing outside the vehicle, shot into the car and struck Garces Perez in the back.
@@ -122,6 +141,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d8
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: struck by a law enforcement SUV
   span: Garces Perez said he was struck by a law enforcement SUV and spun around before he was shot.
@@ -129,6 +150,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d9
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: was not wearing a camera
   span: The other officer, the one that eventually shot Garces Perez, was not wearing a camera.
@@ -136,6 +159,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d10
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: initials “L.G.” and “D.F.”
   span: The court documents outlining the criminal case against Garces Perez do not name the two agents involved, but refer to them by the initials “L.G.” and “D.F.”
@@ -143,6 +168,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d11
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: was not captured
   span: The shooting itself was not captured on the footage shared in court.
@@ -150,6 +177,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d12
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: December 2025
   span: The attorney added that his work permit expired in December 2025.
@@ -157,6 +186,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d13
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: '2024'
   span: Garces Perez entered the U.S. in 2024 using CBP One, a program begun under President Joe Biden that allowed migrants to schdule appointments with U.S. authorities to be considered for asylum.
@@ -164,6 +195,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d14
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: entered the country without authorization
   span: The department said Garcés Pérez was in the United States without lawful status, alleging he entered the country without authorization during the Biden administration, that his work authorization expired in 2025 and that a final order of removal was issued after he failed to appear for immigration proceedings.
@@ -171,6 +204,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d15
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: December 2023
   span: Garces Perez entered the U.S. legally through a port of entry in San Ysidro, California, in December 2023 and applied for asylum via the CBPOne app.
@@ -178,6 +213,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d16
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: August 2025
   span: Records show that he had received a removal order in August 2025, which Lincoln-Goldfinch says was sent to the wrong address. A motion to reconsider was denied in July 2026.
@@ -185,6 +222,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d17
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: slept in a bed
   span: The department also disputed Garcés Pérez’s claim that he slept on the floor during his first night in detention, saying he slept in a bed.
@@ -192,6 +231,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d18
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: is receiving pain medication
   span: is receiving pain medication and that ICE did not advise doctors to leave the bullet in place.
@@ -199,6 +240,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d19
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: Sept. 30
   span: appeared in federal court on Sept. 30
@@ -206,6 +249,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d20
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: flight risk
   span: Garces Perez was not deemed a danger to the public but was a flight risk due to his family ties outside of the country.
@@ -213,6 +258,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d21
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: federal criminal custody
   span: Garces Perez is now held in federal criminal custody instead of federal immigration custody.
@@ -220,6 +267,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d22
+  outcome: verified
+  checked: '2026-12-25'
 - type: figure
   value: 10 days
   span: They say the bullet fired by an ICE agent into his back still remains after 10 days in detention.
@@ -227,6 +276,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d23
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: December 16, 2026
   span: December 16, 2026 at 12:40 PM
@@ -234,6 +285,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d24
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: sentenced to time served with no fine
   span: was sentenced to time served with no fine after he pleaded guilty Wednesday to a misdemeanor assault charge alleging that he struck the officer while driving away from a traffic stop.
@@ -241,6 +294,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d25
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: simple assault of a federal officer, a Class A misdemeanor
   span: was charged with simple assault of a federal officer, a Class A misdemeanor, in the Sept. 20 traffic stop and shooting.
@@ -248,6 +303,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d26
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: deported
   span: He will have no time under supervised release, Howell said, due to the likelihood that Garces Perez would be deported.
@@ -255,6 +312,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d27
+  outcome: verified
+  checked: '2026-12-25'
 - type: quote
   value: I really regret everything that happened and everything I caused
   span: “I really regret everything that happened and everything I caused,” Garces Perez said in Spanish through an interpreter.
@@ -262,6 +321,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d28
+  outcome: verified
+  checked: '2026-12-25'
 - type: attribution
   value: shot after a law enforcement SUV struck his vehicle
   span: Garces Perez said he was shot after a law enforcement SUV struck his vehicle, causing it to spin.
@@ -269,6 +330,8 @@ claims:
   read: fetched
   source_kind: secondary
   id: d29
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: Tuesday
   span: Wilber Rafael Garces Perez entered the not guilty plea in a court filing Tuesday, a week after a grand jury indicted him on one count of assaulting, resisting, impeding and obstructing a federal officer.
@@ -431,6 +494,51 @@ claims:
   id: u18
   outcome: verified
   checked: '2026-11-25'
+- type: date
+  value: Dec. 23, 2026
+  span: Dec. 23, 2026, 1:43 p.m. Central
+  url: https://www.texastribune.org/2026/12/23/wilber-garces-perez-austin-ice-shooting-release/
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2026-12-25'
+- type: attribution
+  value: transferred Garces Perez
+  span: Federal officials on Wednesday transferred Garces Perez to the Travis County district attorney’s office, which has been working alongside Austin police to independently investigate the shooting.
+  url: https://www.texastribune.org/2026/12/23/wilber-garces-perez-austin-ice-shooting-release/
+  read: fetched
+  source_kind: secondary
+  id: u20
+  outcome: verified
+  checked: '2026-12-25'
+- type: attribution
+  value: material witness
+  span: The prosecutor’s office has long sought to keep the 29-year-old man in the United States while the probe is ongoing, calling him a material witness.
+  url: https://www.texastribune.org/2026/12/23/wilber-garces-perez-austin-ice-shooting-release/
+  read: fetched
+  source_kind: secondary
+  id: u21
+  outcome: verified
+  checked: '2026-12-25'
+- type: attribution
+  value: can now go home
+  span: Garces Perez’s immigration attorney, Kate Lincoln-Goldfinch, said her client can now go home and will cooperate with any investigation into the circumstances surrounding the shooting.
+  url: https://www.texastribune.org/2026/12/23/wilber-garces-perez-austin-ice-shooting-release/
+  read: fetched
+  source_kind: secondary
+  id: u22
+  outcome: verified
+  checked: '2026-12-25'
+- type: attribution
+  value: didn’t immediately provide comment
+  span: The Department of Homeland Security didn’t immediately provide comment on Wednesday.
+  url: https://www.texastribune.org/2026/12/23/wilber-garces-perez-austin-ice-shooting-release/
+  read: fetched
+  source_kind: secondary
+  id: u23
+  outcome: verified
+  checked: '2026-12-25'
 updates:
 - date: '2026-12-16'
   date_kind: publication date of the report; plea and sentencing that Wednesday
@@ -487,6 +595,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-23'
+  date_kind: date of transfer and of the Texas Tribune report
+  heading: Federal authorities transfer Garces Perez to the Travis County district attorney as a material witness
+  claims:
+  - u19
+  - u20
+  - u21
+  - u22
+  - u23
+  event_date_claim: u19
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 event_date_claim: d1
 verification: source-verified
 ---
@@ -525,3 +646,7 @@ KUT reported that it obtained an audio recording from the traffic stop and car c
 ## Update (2026-11-17, publication date): Local investigation and federal cooperation
 
 The Austin American-Statesman reported on Nov 17, 2026 that the Department of Homeland Security has not confirmed his identity. The Statesman says Austin police and Travis County prosecutors have turned to subpoenas, search warrants and cellphone tower data to identify the agent. Travis County District Attorney Jose Garza pointed to an Oct. 14 letter to Rep. Bennie Thompson that says APD's investigation "has yet to benefit from the cooperation of the federal government." The Statesman says it is not naming the agent until it can independently confirm his identity or criminal charges are filed against him.
+
+## Update (2026-12-23, date of transfer and of the Texas Tribune report): Federal authorities transfer Garces Perez to the Travis County district attorney as a material witness
+
+The Texas Tribune reported on Dec. 23, 2026 that federal officials transferred Garces Perez that Wednesday to the Travis County district attorney's office, which calls him a material witness. The office has been working alongside Austin police to independently investigate the shooting. His immigration attorney said he can now go home and will cooperate with any investigation. The Tribune reported that DHS did not immediately provide comment.
