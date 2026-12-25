@@ -173,7 +173,7 @@ sources:
   date: '2026-12-03'
   tier: 1
 related_events:
-- 2026-07-06--acentra-ice-medical-claims-system-processes-zero-claims-hospitals-unpaid
+- 2026-08-01--acentra-ice-medical-claims-system-processes-zero-claims-hospitals-unpaid
 - 2026-11-06--sf-chronicle-foia-ice-mortality-reviews-find-deficient-care-preceded-23-of-29-detainee-deaths
 - 2026-06-17--reuters-ice-detention-death-rate-doubles-50-deaths-overcrowding-medical-failure
 verification: source-verified
@@ -181,4 +181,4 @@ verification: source-verified
 
 The Government Accountability Office reported on December 3, 2026, that several changes pose potential risks to ICE's provision of medical care in immigration detention (GAO-27-108039). ICE's average daily population rose from about 28,000 in fiscal year 2023 to about 63,400 in fiscal year 2026, and reported deaths in its facilities rose from four to 36 over the same years, both counts as of August 2026. GAO found that ICE is moving facilities onto different sets of standards but has not identified how this move may affect the provision of medical care; that a yearlong lapse in ICE's ability to reimburse off-site providers led some to say they are no longer willing to provide medical care to detained noncitizens; that ICE has reduced the frequency of one of its inspections; and that its off-site referral system lacks a way to track or analyze these data, so delays go unseen.
 
-GAO made seven recommendations. DHS agreed with four and disagreed with three. On staffing, ICE is reconsidering its requirements but has not committed to when it will complete these activities. The payment lapse is the same failure recorded in [[2026-07-06--acentra-ice-medical-claims-system-processes-zero-claims-hospitals-unpaid]]; the death count extends the pattern in [[2026-11-06--sf-chronicle-foia-ice-mortality-reviews-find-deficient-care-preceded-23-of-29-detainee-deaths]].
+GAO made seven recommendations. DHS agreed with four and disagreed with three. On staffing, ICE is reconsidering its requirements but has not committed to when it will complete these activities. The payment lapse is the same failure recorded in [[2026-08-01--acentra-ice-medical-claims-system-processes-zero-claims-hospitals-unpaid]]; the death count extends the pattern in [[2026-11-06--sf-chronicle-foia-ice-mortality-reviews-find-deficient-care-preceded-23-of-29-detainee-deaths]].
