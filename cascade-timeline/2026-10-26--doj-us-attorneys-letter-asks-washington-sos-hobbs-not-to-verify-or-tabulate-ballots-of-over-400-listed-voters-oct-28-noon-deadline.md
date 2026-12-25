@@ -15,6 +15,8 @@ claims:
   url: https://www.sos.wa.gov/about-office/news/2026/statement-about-washingtons-safe-and-secure-elections
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c1
   type: quote
   value: over 400 individuals and over 1,500 total votes.
@@ -22,13 +24,17 @@ claims:
   url: https://npr.brightspotcdn.com/ca/7f/0e80ccf24884a6a5e9feb950514d/signed-letter-to-steve-hobbs-re-non-cit-ballots.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c2
   type: quote
   value: to not verify the signature and/or tabulate the ballot until citizenship can be determined
-  span: If a ballot for any individual on the list has been or subsequently is returned, instruct the appropriate elections official to not verify the signature and/or tabulate the ballot until citizenship can be determined.
+  span: appropriate elections official to not verify the signature and/or tabulate the ballot until citizenship can be determined.
   url: https://npr.brightspotcdn.com/ca/7f/0e80ccf24884a6a5e9feb950514d/signed-letter-to-steve-hobbs-re-non-cit-ballots.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c3
   type: quote
   value: by October 28 at noon PST
@@ -36,6 +42,8 @@ claims:
   url: https://npr.brightspotcdn.com/ca/7f/0e80ccf24884a6a5e9feb950514d/signed-letter-to-steve-hobbs-re-non-cit-ballots.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c4
   type: quote
   value: the United States will have no choice but to seek emergency relief
@@ -43,6 +51,8 @@ claims:
   url: https://npr.brightspotcdn.com/ca/7f/0e80ccf24884a6a5e9feb950514d/signed-letter-to-steve-hobbs-re-non-cit-ballots.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c5
   type: quote
   value: they may have subsequently naturalized
@@ -50,6 +60,8 @@ claims:
   url: https://npr.brightspotcdn.com/ca/7f/0e80ccf24884a6a5e9feb950514d/signed-letter-to-steve-hobbs-re-non-cit-ballots.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c6
   type: quote
   value: a list of names of persons who are noncitizens
@@ -57,6 +69,8 @@ claims:
   url: https://npr.brightspotcdn.com/ca/7f/0e80ccf24884a6a5e9feb950514d/signed-letter-to-steve-hobbs-re-non-cit-ballots.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c7
   type: quote
   value: One of the approximately 400 records in the DOJ letter is from 1994.
@@ -64,6 +78,8 @@ claims:
   url: https://www.sos.wa.gov/about-office/news/2026/statement-about-washingtons-safe-and-secure-elections
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c8
   type: quote
   value: only respond to requests that follow due process
@@ -71,6 +87,8 @@ claims:
   url: https://www.sos.wa.gov/about-office/news/2026/statement-about-washingtons-safe-and-secure-elections
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c9
   type: figure
   value: '405'
@@ -78,6 +96,8 @@ claims:
   url: https://komonews.com/news/local/department-of-justice-washington-state-voters-405-non-citizens-ballots-us-attorney-pete-serrano-eastern-district-neil-floyd-doj-investigation-elections-federal-way
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: October 28, 2026
   span: October 28, 2026 Dear Mr. Floyd and Mr. Serrano, I am in receipt of your letter dated October 26, 2026.
@@ -267,6 +287,48 @@ claims:
   id: u21
   outcome: verified
   checked: '2026-11-04'
+- type: date
+  value: November 5
+  span: 'The Court issued a temporary restraining order on November 5, providing Plaintiffs'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.24.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2026-12-25'
+- type: posture
+  value: GRANTED in part
+  span: 'Accordingly, it is hereby ORDERED that Plaintiffs’ TRO motion is GRANTED in part as follows:'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.21.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u23
+  outcome: verified
+  checked: '2026-12-25'
+- type: date
+  value: December 4, 2026
+  span: 'Dated: December 4, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u24
+  outcome: verified
+  checked: '2026-12-25'
+- type: posture
+  value: voluntary dismissal of this action, without prejudice
+  span: 'voluntary dismissal of this action, without prejudice. None of the Defendants have filed an'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u25
+  outcome: verified
+  checked: '2026-12-25'
+corrections:
+- date: '2026-12-25'
+  was: The entry gave no outcome for the Washington suit, and said of the Oct. 26 letter that "here the step is" a letter with no court filing found.
+  now: The sentence is dated to Oct. 26. The court granted a restraining order in part on Nov. 5 and the plaintiffs dismissed the suit on Dec. 4.
+  why: 'ECF 21 and ECF 26: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf'
+  found_by: docket recheck, 2026-12-25
 tags:
 - election-capture
 - washington
@@ -390,6 +452,10 @@ updates:
   - u19
   - u20
   - u21
+  - u22
+  - u23
+  - u24
+  - u25
   event_date_claim: u19
   verification: source-verified
   captured_by: capture-watch
@@ -402,7 +468,7 @@ Which number comes from which document: the letter says "over 400 individuals an
 
 What the letter says of its list: it came from DHS ("a list of names of persons who are noncitizens"), and the people "may have subsequently naturalized." The Secretary of State's Oct. 26 statement is not a reply to the letter; it says the office will "only respond to requests that follow due process."
 
-Compare California, where DOJ went to court for an order and county letters asked officials to segregate ballots; here the step is a letter with a threat of emergency relief, and no court filing was found (RECAP for the Washington districts was not searched).
+Compare California, where DOJ went to court for an order and county letters asked officials to segregate ballots; as of October 26, 2026 the Washington step was a letter with a threat of emergency relief, and we had found no court filing over it (RECAP for the Washington districts was not searched then).
 
 ## Update (2026-10-28, letter date (published on the Secretary of State's newsroom)): Hobbs answers the U.S. Attorneys in writing and declines to instruct counties
 
@@ -425,3 +491,5 @@ In a minute order entered 11/03/2026, Judge Jamal N. Whitehead wrote that the pl
 ## Update (2026-11-03, order date (minute order)): Plaintiffs file a supplemental brief after the court's November 3 minute order
 
 In OneAmerica Votes v. Trump, the plaintiffs' supplemental brief says it is filed "in accordance with the Court’s November 3 Minute Order" on their pending motion for a temporary restraining order. A notice from the defendants reads: "Defendants hereby provide notice, pursuant to Local Civil Rule 65(b)(5) that they intend" to oppose that motion.
+
+The court granted a temporary restraining order in part on November 5. The plaintiffs filed a voluntary dismissal of the action, without prejudice, on December 4, 2026.

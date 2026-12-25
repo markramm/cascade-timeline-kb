@@ -299,6 +299,21 @@ claims:
   id: u18
   outcome: verified
   checked: '2026-12-08'
+- type: date
+  value: November 19
+  span: 'remains in effect until November 19. TRO Order 25.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.24.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-25'
+corrections:
+- date: '2026-12-25'
+  was: The summary and body described the restraining order and a Nov. 18 hearing as still pending.
+  now: The plaintiffs withdrew the preliminary-injunction motion on Nov. 14, their notice put the order's end at Nov. 19, and they dismissed the suit on Dec. 4.
+  why: 'ECF 24 and ECF 26: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.26.0.pdf'
+  found_by: docket recheck, 2026-12-25
 sources:
 - title: Order Granting Temporary Restraining Order in Part, OneAmerica Votes v. Trump, W.D. Wash. 2:26-cv-04223 ECF 21
   url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.371038/gov.uscourts.wawd.371038.21.0.pdf
@@ -331,7 +346,7 @@ tags:
 - washington
 - tro
 - noncitizen-ballots
-summary: On Nov. 5, 2026, U.S. District Judge Jamal N. Whitehead (W.D. Wash.) granted in part a 14-day temporary restraining order barring DOJ, DHS, Attorney General Todd Blanche and Secretary of Homeland Security Markwayne Mullin from directing or demanding that Washington election officials remove, refuse or set aside the ballots of roughly 400 listed voters, or threatening officials who refuse; a preliminary-injunction hearing is set for Nov. 18.
+summary: On Nov. 5, 2026, U.S. District Judge Jamal N. Whitehead (W.D. Wash.) granted in part a 14-day temporary restraining order that barred DOJ, DHS, Attorney General Todd Blanche and Secretary of Homeland Security Markwayne Mullin from directing or demanding that Washington election officials remove, refuse or set aside the ballots of roughly 400 listed voters, or threatening officials who refuse. The plaintiffs dismissed the suit without prejudice on Dec. 4, 2026.
 verification: source-verified
 related:
 - 2026-10-26--doj-us-attorneys-letter-asks-washington-sos-hobbs-not-to-verify-or-tabulate-ballots-of-over-400-listed-voters-oct-28-noon-deadline
@@ -360,6 +375,7 @@ updates:
   - u10
   - u11
   - u12
+  - u19
   event_date_claim: u8
   verification: source-verified
   captured_by: capture-watch
@@ -383,9 +399,9 @@ coverage:
     title: "DOJ Asked a Judge to Sanction an Immigrant-Rights Group Over Its Analysis of the Voter List. He Said No."
 ---
 
-U.S. District Judge Jamal N. Whitehead granted in part the plaintiffs' TRO motion in OneAmerica Votes v. Trump (2:26-cv-04223) on 11/05/26. Defendants DOJ, Attorney General Todd Blanche, DHS, Secretary of Homeland Security Markwayne Mullin and the federal prosecutors who had sent Secretary of State Steve Hobbs a list of roughly 400 registered voters are RESTRAINED from directing or demanding that any Washington state, county, or local election official remove specific registered voters from their registration lists, refuse them ballots, or set aside or not count their ballots, and from threatening officials who refuse.
+U.S. District Judge Jamal N. Whitehead granted in part the plaintiffs' TRO motion in OneAmerica Votes v. Trump (2:26-cv-04223) on 11/05/26. Defendants DOJ, Attorney General Todd Blanche, DHS, Secretary of Homeland Security Markwayne Mullin and the federal prosecutors who had sent Secretary of State Steve Hobbs a list of roughly 400 registered voters were RESTRAINED from directing or demanding that any Washington state, county, or local election official remove specific registered voters from their registration lists, refuse them ballots, or set aside or not count their ballots, and from threatening officials who refuse.
 
-The court found plaintiffs likely to succeed on their claim that defendants exceeded their authority. Reading the Ninth Circuit's rulings, it held the government may ask a State to set ballots aside but may not compel one to do so. Nothing in this order restrains defendants from providing information or investigating unlawful voting. The order lasts FOURTEEN (14) days unless extended, and the court denied the government's request for an administrative stay. Defendants respond by November 12, 2026, and the court will hear the motion on November 18, 2026.
+The court found plaintiffs likely to succeed on their claim that defendants exceeded their authority. Reading the Ninth Circuit's rulings, it held the government may ask a State to set ballots aside but may not compel one to do so. The order did not restrain defendants from providing information or investigating unlawful voting. It was set to last FOURTEEN (14) days unless extended, and the court denied the government's request for an administrative stay. The court set the defendants' response for November 12, 2026 and a hearing for November 18, 2026. The plaintiffs withdrew the preliminary-injunction motion before that hearing and later dismissed the suit (updates below).
 
 ## Update (2026-11-12, filing date): DOJ opposes a preliminary injunction, saying the matter has ended
 
@@ -393,7 +409,7 @@ In a response entered on the docket 11/12/2026, the defendants opposed the plain
 
 ## Update (2026-11-14, filing date): Plaintiffs withdraw their preliminary-injunction motion, without prejudice
 
-In a notice filed 11/14/26, the plaintiffs withdrew the portion of their motion that seeks a preliminary injunction. The notice says Defendants represent to the Court that they will not resume the restrained conduct before Washington certifies the election results on December 3, 2026, and states that the withdrawal is without prejudice.
+In a notice filed 11/14/26, the plaintiffs withdrew the portion of their motion that seeks a preliminary injunction. The notice said the Defendants had represented to the court that they would not resume the restrained conduct before Washington certified the election results on December 3, 2026. It stated that the withdrawal was without prejudice, and that the restraining order remained in effect until November 19.
 
 ## Update (2026-12-04, filing date): Plaintiffs voluntarily dismiss the suit, without prejudice
 
