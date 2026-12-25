@@ -53,7 +53,65 @@ related_events:
   - 2026-09-03--doj-third-scotus-emergency-application-usps-mail-ballot-rule
 coverage:
   - daily-capture-reports/feed/2026-09-05--talwani-49-page-injunction-trump-labor-day-defeats.md
+event_date_claim: c1
+verification: source-verified
+corrections:
+- date: '2026-12-25'
+  was: The body said the injunction ran indefinitely while the litigation proceeded.
+  now: Its own terms limit it to elections occurring before or on November 3, 2026.
+  why: https://storage.courtlistener.com/recap/gov.uscourts.ca1.54770/gov.uscourts.ca1.54770.00108545654.0.pdf
+  found_by: cross-KB linking pass, 2026-12-25
+- date: '2026-12-25'
+  was: The body added commentary on the sequence of rulings and their effect, and notes on the capture ledger.
+  now: Cut as unbound; not found false.
+  why: No source shown.
+  found_by: cross-KB linking pass, 2026-12-25
 claims:
+- id: c1
+  type: date
+  value: 'September 4, 2026'
+  span: 'September 4, 2026, the district court converted the temporary restraining order into a'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.54770/gov.uscourts.ca1.54770.00108545654.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c2
+  type: quote
+  value: 'occurring before or on November 3, 2026'
+  span: '“occurring before or on November 3, 2026.”'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.54770/gov.uscourts.ca1.54770.00108545654.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c3
+  type: quote
+  value: 'immediate implementation of the Final Rule issued less than seventy days before the November 2026 election threatens disenfranchisement of millions of United States citizens who seek to vote by mail'
+  span: 'immediate implementation of the Final Rule issued less than seventy days before the November 2026 election threatens disenfranchisement of millions of United States citizens who seek to vote by mail'
+  url: https://www.nbcnews.com/politics/2026-election/judge-blocks-trump-effort-restrict-voting-mail-ballots-start-going-rcna596097
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c4
+  type: quote
+  value: 'the record includes no evidence relating to fraudulent mail voting to support the rushed implementation of the Final Rule'
+  span: 'the record includes no evidence relating to fraudulent mail voting to support the rushed implementation of the Final Rule'
+  url: https://www.nbcnews.com/politics/2026-election/judge-blocks-trump-effort-restrict-voting-mail-ballots-start-going-rcna596097
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c5
+  type: attribution
+  value: 'declined to stay'
+  span: 'both this Court and the Supreme Court declined to stay the injunction'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca1.54770/gov.uscourts.ca1.54770.00108545654.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - type: date
   value: December 2, 2026
   span: I hereby certify that on December 2, 2026, I electronically filed the foregoing motion with the Clerk of the Court
@@ -135,17 +193,15 @@ updates:
   cluster: mail-ballots-count
 ---
 
-Judge **Indira Talwani** (D. Mass.) issued a **preliminary injunction on September 4, 2026** blocking the Trump administration from requiring states to comply with provisions of the USPS mail-ballot rule, replacing the **temporary restraining order she entered August 27** and running indefinitely while the litigation proceeds.
+On September 4, 2026, U.S. District Judge Indira Talwani converted her temporary restraining order against the U.S. Postal Service's mail-ballot rule into a preliminary injunction.
 
-Her reasoning is a timing argument, and she put the number in it: "**immediate implementation of the Final Rule issued less than seventy days before the November 2026 election threatens disenfranchisement of millions of United States citizens who seek to vote by mail.**" On the justification offered for the rush, she found that "**the record includes no evidence relating to fraudulent mail voting to support the rushed implementation of the Final Rule.**"
+The injunction covers only elections "occurring before or on November 3, 2026".
 
-Those two sentences are doing different jobs. The first says the calendar alone is disqualifying — that a rule changing how ballots move, arriving inside seventy days of an election with ballots already going out, cannot be absorbed by state election systems regardless of its merits. The second removes the counterweight: there is nothing in the record that would justify accepting that risk.
+The court found that "immediate implementation of the Final Rule issued less than seventy days before the November 2026 election threatens disenfranchisement of millions of United States citizens who seek to vote by mail", as NBC News quoted the ruling.
 
-**This is the fourth move in a sequence that keeps reversing.** This corpus records Talwani's nationwide injunction (August 12), her **vacatur of her own injunction** after a Supreme Court stay (August 26), the Supreme Court lifting her block with the rule taking effect and **North Carolina first to comply** (August 28), a USPS whistleblower alleging **work continued after her order** (September 1), and DOJ's **second emergency application** to the Supreme Court (September 3, docketed 26A297). She enjoined it again on September 4; the administration appealed to the Supreme Court again; states and civic groups have urged the Court to leave the order in place.
+It also found that "the record includes no evidence relating to fraudulent mail voting to support the rushed implementation of the Final Rule".
 
-**What the oscillation costs is not symmetric.** Each cycle runs against a fixed election date. A rule that is in effect for three weeks and then enjoined has already changed what states did during those three weeks — North Carolina complied, and compliance is not undone by a later injunction. The litigation can be won repeatedly without restoring the position it started from, which is the same asymmetry this timeline records in the voter-database cases: a dismissal returns nothing, and data handed over before a ruling stays handed over.
-
-**Sourcing note.** The September 4 preliminary injunction, its replacement of the August 27 TRO, its indefinite duration pending litigation, and both quoted passages are from NBC News and Democracy Docket, with SCOTUSblog carrying the subsequent appeal and the opposing filings. **The opinion was not read here** and no docket number is recorded; the quotes are as reported. The capture ledger described this as a "**49-page**" injunction sourced to an analysis newsletter that did not identify the ruling's subject — the subject was resolved to the USPS mail-ballot rule by independent search, but **the 49-page figure could not be confirmed in any tier-1 source and is not carried**. The ledger also framed the weekend as "two legal defeats" for the administration without specifying the second; that framing is the analyst's and is not carried either. Whether the Supreme Court has acted on the renewed application is not established as of this writing.
+The federal government and intervening states appealed. Both the appeals court and the Supreme Court declined to stay the injunction.
 
 ## Update (2026-12-02, filing date): DOJ moves to dismiss the appeals as moot and asks the appeals court to vacate the injunction (Munsingwear)
 
