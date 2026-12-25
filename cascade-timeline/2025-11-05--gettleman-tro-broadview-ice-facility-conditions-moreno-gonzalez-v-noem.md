@@ -41,6 +41,11 @@ sources:
   publisher: U.S. District Court, N.D. Ill. (via RECAP)
   date: '2025-10-30'
   tier: 1
+- title: Moreno Gonzalez v. Noem, Dkt. 87, Memorandum Opinion and Order granting class certification (2025-11-17)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.87.0.pdf
+  publisher: U.S. District Court, N.D. Ill. (via RECAP)
+  date: '2025-11-17'
+  tier: 1
 - title: DHS Sets the Record Straight on Media and Activist Lies about ICE Broadview Processing Center Conditions
   url: https://www.dhs.gov/news/2025/11/05/dhs-sets-record-straight-media-and-activist-lies-about-ice-broadview-processing
   publisher: DHS
@@ -57,12 +62,14 @@ related_events:
 claims:
 - id: c1
   type: date
-  value: 10/30/2025
+  value: October 30, 2025
   qualifier: ''
-  span: 'COMPLAINT (Class Action) filed by Felipe Agustin Zamacona, Pablo Moreno Gonzalez; Filing fee $ 405, receipt number AILNDC-24281878.(Van Brunt, Alexa) (Entered: 10/30/2025)'
-  url: https://www.courtlistener.com/docket/71832522/moreno-gonzalez-v-noem-secretary-us-department-of-homeland-security/
+  span: On October 30, 2025, plaintiffs filed this putative class action against defendants
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.87.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c2
   type: date
   value: November 5, 2025
@@ -71,6 +78,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.49.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c3
   type: quote
   value: serious conditions demonstrated to exist
@@ -79,6 +88,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.49.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c4
   type: figure
   value: at least three full meals per day
@@ -87,6 +98,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.49.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c5
   type: figure
   value: at least every other day
@@ -95,6 +108,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.49.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c6
   type: quote
   value: This order shall remain in effect until November 19, 2025.
@@ -103,6 +118,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.49.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c7
   type: quote
   value: black hole
@@ -111,6 +128,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.1.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c8
   type: quote
   value: the ICE Broadview Facility does NOT have subprime conditions
@@ -119,6 +138,8 @@ claims:
   url: https://www.dhs.gov/news/2025/11/05/dhs-sets-record-straight-media-and-activist-lies-about-ice-broadview-processing
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c9
   type: date
   value: November 4, 2025
@@ -127,14 +148,38 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.49.0_1.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c10
+  type: date
+  value: November 17, 2025
+  qualifier: ''
+  span: 'ENTER: DATE: November 17, 2025 _________________________________________ Robert W. Gettleman United States District Judge'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.87.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c11
+  type: quote
+  value: motion for class certification is granted
+  qualifier: ''
+  span: plaintiffs’ motion for class certification is granted.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ilnd.489018/gov.uscourts.ilnd.489018.87.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 
 ---
 
-The complaint in Moreno Gonzalez v. Noem, a putative class action over conditions at ICE's Broadview, Illinois facility, was filed on 10/30/2025 by the ACLU of Illinois, the MacArthur Justice Center and Eimer Stahl. It was assigned to Judge Robert W. Gettleman. Defendants include Secretary Kristi Noem, ICE's Todd Lyons, Marcos Charles and Samuel Olson, and CBP's Gregory Bovino.
+The complaint in Moreno Gonzalez v. Noem, a putative class action over conditions at ICE's Broadview, Illinois facility, was filed on October 30, 2025 by the ACLU of Illinois, the MacArthur Justice Center and Eimer Stahl. It was assigned to Judge Robert W. Gettleman. Defendants include Secretary Kristi Noem, ICE's Todd Lyons, Marcos Charles and Samuel Olson, and CBP's Gregory Bovino.
 
 On November 4, 2025, the court heard argument, and on November 5, 2025 it signed a temporary restraining order. It found serious conditions demonstrated to exist at Broadview and ordered defendants to provide, among other things, bedding, hygiene supplies, three meals a day, showers at least every other day, free private calls with counsel, and accurate detainee-locator listings. The order ran until November 19, 2025.
 
-The same day DHS said the ICE Broadview Facility does NOT have subprime conditions, a statement that also referred to "an activist judge."
+On November 17, 2025, Judge Gettleman ruled that the plaintiffs' motion for class certification is granted. The certified class covers immigration detainees held at Broadview, now and in the future.
+
+On the day of the temporary restraining order, DHS said the ICE Broadview Facility does NOT have subprime conditions, a statement that also referred to "an activist judge."
 
 Later docket (CourtListener/RECAP, checked this week; RECAP can lag PACER): preliminary-injunction hearings were stricken in March 2026 for settlement proceedings, and a May 2026 minute order says by agreement the TRO remains in effect until further order.
 
