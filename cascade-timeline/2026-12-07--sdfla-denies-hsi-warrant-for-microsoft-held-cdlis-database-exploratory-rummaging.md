@@ -29,6 +29,12 @@ sources:
   date: '2026-12-18'
   date_kind: date read
   tier: 1
+- title: Federal Defendants' Notice of Ex Parte Delivery of Documents, ECF 180, E.D. Va. 1:26-cv-02547
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.180.0.pdf
+  publisher: U.S. District Court E.D. Va., via CourtListener RECAP
+  date: '2026-12-18'
+  date_kind: filing
+  tier: 1
 tags:
 - records-capture
 - hsi
@@ -265,7 +271,28 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-18'
+- id: c23
+  type: date
+  value: December 18, 2026
+  qualifier: December 18, 2026
+  span: 'Dated: December 18, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.180.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c24
+  type: attribution
+  value: delivered
+  qualifier: delivered
+  span: delivered to the Office of the Clerk of the United States District Court for the Eastern District of Virginia, Alexandria Division to the attention of the Chambers of The Honorable Anthony J. Trenga, a copy of the Opinion and Order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.180.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 verification: source-verified
+
 ---
 
 Judge Leibowitz of the Southern District of Florida denied the government's revised application for a warrant to search virtually all CDLIS data stored by Microsoft for AAMVA, in an opinion and order entered December 7, 2026 (No. 2:26-mj-00091, Fort Pierce). The government had sought the data to investigate offenses under 8 U.S.C § 1325, 8 U.S.C § 1326 and 8 U.S.C. § 1253, supported by the affidavit of an unnamed Homeland Security Investigations special agent. The court held the application "exploratory rummaging" and an overbroad general warrant: it reaches all fifty states with no state or time limit, and the government made no attempt to narrow it by state, by non-domiciled license holders, or by time frame.
@@ -273,3 +300,5 @@ Judge Leibowitz of the Southern District of Florida denied the government's revi
 The order is a particularity ruling, not a finding that the government has no case. The court found that probable cause that some evidence of the target offenses is in the database "has been established," and that a subset of the statistics may support a narrowed inference in a subset of states, but it held the breadth of the search was not tied to that showing. A footnote says the government's statistics are built from categories that do not themselves indicate a probability of criminal conduct. It "does not foreclose" a more narrowly tailored application. The government had already tried once: Magistrate Judge Galler denied the original September 28 application on October 1, the government withdrew its reconsideration motion after an October 23 ex parte hearing (an Associate Deputy Attorney General attended by video), and the revised application, filed December 1, did not narrow the scope.
 
 The court ordered the government to file the opinion and the sealed application in the E.D. Va. case that enjoined AAMVA's transfer of state records, State of Illinois v. DOT, so it ties directly to the CDLIS injunction line: [[2026-09-17--judge-trenga-enjoins-aamva-from-transferring-state-cdlis-records-to-any-federal-agency]], [[2026-10-02--judge-trenga-denies-dojs-motion-to-clarify-cdlis-injunction-scope-clear-on-its-face]], [[2026-10-08--doj-appeals-cdlis-preliminary-injunction-to-fourth-circuit]] and [[2026-11-05--federal-defendants-ask-fourth-circuit-to-stay-cdlis-injunction-and-section-705-stay]]. With AAMVA enjoined from transferring the records, the government went to a different court and a different holder of the data. The HSI subpoena to AAMVA for the same records is a separate thread: [[2026-10-20--judge-trenga-quashes-hsi-immigration-subpoena-to-aamva-for-cdlis-records]].
+
+The federal defendants delivered a copy of the opinion and the sealed warrant application to the E.D. Va. clerk's office for Judge Trenga's chambers, under the December 7 order. Their notice of the delivery is dated December 18, 2026.

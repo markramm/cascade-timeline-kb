@@ -43,6 +43,24 @@ sources:
   publisher: CourtListener RECAP
   date: '2026-11-03'
   tier: 1
+- title: Order denying a stay of the Section 705 stay pending appeal, ECF 175
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.175.0.pdf
+  publisher: U.S. District Court E.D. Va., via CourtListener RECAP
+  date: '2026-11-24'
+  date_kind: order
+  tier: 1
+- title: Order denying motion for stay pending appeal, Doc. 53, 4th Cir. Nos. 26-2491, 26-2595
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca4.184551/gov.uscourts.ca4.184551.53.0.pdf
+  publisher: U.S. Court of Appeals, 4th Cir., via CourtListener RECAP
+  date: '2026-12-11'
+  date_kind: order
+  tier: 1
+- title: Order denying stay of the preliminary injunction pending appeal, ECF 160
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.160.0.pdf
+  publisher: U.S. District Court E.D. Va., via CourtListener RECAP
+  date: '2026-10-29'
+  date_kind: order
+  tier: 1
 tags:
 - records-capture
 - dhs
@@ -242,6 +260,56 @@ claims:
   id: u17
   outcome: verified
   checked: '2026-11-04'
+- id: c3
+  type: date
+  value: November 24, 2026
+  qualifier: November 24, 2026
+  span: The Clerk is directed to forward a copy of this Order to all counsel of the record. November 24, 2026 Alexandria, Virginia
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.175.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c4
+  type: posture
+  value: DENIED
+  qualifier: DENIED
+  span: ORDERED that the Motion, [Doc. No. 166], be, and the same hereby is, DENIED.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.175.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c5
+  type: date
+  value: December 11, 2026
+  qualifier: December 11, 2026
+  span: 'FILED: December 11, 2026 UNITED STATES COURT OF APPEALS'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca4.184551/gov.uscourts.ca4.184551.53.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c6
+  type: posture
+  value: the court denies the motion
+  qualifier: the court denies the motion
+  span: Upon consideration of submissions relative to appellants’ motion for stay pending appeal, the court denies the motion.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca4.184551/gov.uscourts.ca4.184551.53.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c7
+  type: date
+  value: October 29, 2026
+  qualifier: October 29, 2026
+  span: The Clerk is directed to forward a copy of this Order to all counsel of the record. October 29, 2026 Alexandria, Virginia
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.160.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 updates:
 - date: '2026-10-22'
   date_kind: filing date
@@ -284,11 +352,12 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-subpoenas
+
 ---
 
 On October 8, 2026 (filing date) the Federal Defendants noticed an appeal to the Fourth Circuit from the [[2026-09-17--judge-trenga-enjoins-aamva-from-transferring-state-cdlis-records-to-any-federal-agency]] preliminary injunction "and related orders, ECF Nos. 113, 124, 125." The notice is signed for the Justice Department by an Assistant U.S. Attorney with Civil Division Federal Programs Branch trial attorneys.
 
-Other docket facts from the district-court record (read separately, not from the notice): a motion to stay the injunction pending appeal (ECF 135) is reported in an earlier worker log, not read for this entry; the district court's transmittal sheet (ECF 143, Oct. 14) shows no Fourth Circuit number yet; AFT's separate stay motion (ECF 131) is set for hearing November 4, 2026. The government's stay memorandum (ECF 136) does not mention DHS, HSI or the AAMVA subpoena. Fourth Circuit docket number and any ruling on the stay: not yet found; recheck after Nov. 4 under the monitoring task.
+The government's stay memorandum (ECF 136) does not mention DHS, HSI or the AAMVA subpoena. Judge Trenga denied that stay on October 29, 2026. The Fourth Circuit denied the government's motion for a stay pending appeal on December 11, 2026 ([[2026-12-11--fourth-circuit-denies-dot-stay-pending-appeal-in-cdlis-records-case]]).
 
 ## Update (2026-10-22, filing date): AAMVA, the defendant holding the records, opposes the government's stay of the CDLIS injunction
 
@@ -300,4 +369,4 @@ In orders entered the day before, Judge Trenga denied the Federal Defendants' mo
 
 ## Update (2026-11-03, filing date): Federal defendants ask Judge Trenga to stay his Section 705 stay pending appeal
 
-On November 3, 2026, the federal defendants moved the district court to stay its Section 705 stay pending appeal to the Fourth Circuit. The motion acknowledges the court's earlier denial of a stay pending appeal of its preliminary injunction, ECF No. 160, and argues that the government has "strong arguments for appeal," including whether "the Court has jurisdiction over the matter to even enter an injunction."
+On November 3, 2026, the federal defendants moved the district court to stay its Section 705 stay pending appeal to the Fourth Circuit. The motion acknowledges the court's earlier denial of a stay pending appeal of its preliminary injunction, ECF No. 160, and argues that the government has "strong arguments for appeal," including whether "the Court has jurisdiction over the matter to even enter an injunction." Judge Trenga denied that motion on November 24, 2026.

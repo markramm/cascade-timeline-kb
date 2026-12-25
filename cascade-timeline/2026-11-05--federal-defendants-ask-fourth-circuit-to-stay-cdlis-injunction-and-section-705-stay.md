@@ -49,6 +49,18 @@ sources:
   date: '2026-11-12'
   date_kind: filing
   tier: 1
+- title: Order denying a stay of the Section 705 stay pending appeal, ECF 175
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.175.0.pdf
+  publisher: U.S. District Court E.D. Va., via CourtListener RECAP
+  date: '2026-11-24'
+  date_kind: order
+  tier: 1
+- title: Order denying motion for stay pending appeal, Doc. 53, 4th Cir. Nos. 26-2491, 26-2595
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca4.184551/gov.uscourts.ca4.184551.53.0.pdf
+  publisher: U.S. Court of Appeals, 4th Cir., via CourtListener RECAP
+  date: '2026-12-11'
+  date_kind: order
+  tier: 1
 tags:
 - records-capture
 - dhs
@@ -59,6 +71,7 @@ tags:
 related_events:
 - 2026-09-17--judge-trenga-enjoins-aamva-from-transferring-state-cdlis-records-to-any-federal-agency
 - 2026-10-08--doj-appeals-cdlis-preliminary-injunction-to-fourth-circuit
+- 2026-12-11--fourth-circuit-denies-dot-stay-pending-appeal-in-cdlis-records-case
 verification: captured
 claims:
 - id: c1
@@ -223,6 +236,47 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-11-16'
+- id: c19
+  type: date
+  value: November 24, 2026
+  qualifier: November 24, 2026
+  span: The Clerk is directed to forward a copy of this Order to all counsel of the record. November 24, 2026 Alexandria, Virginia
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.175.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c20
+  type: posture
+  value: DENIED
+  qualifier: DENIED
+  span: ORDERED that the Motion, [Doc. No. 166], be, and the same hereby is, DENIED.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.603338/gov.uscourts.vaed.603338.175.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c21
+  type: date
+  value: December 11, 2026
+  qualifier: December 11, 2026
+  span: 'FILED: December 11, 2026 UNITED STATES COURT OF APPEALS'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca4.184551/gov.uscourts.ca4.184551.53.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c22
+  type: posture
+  value: the court denies the motion
+  qualifier: the court denies the motion
+  span: Upon consideration of submissions relative to appellants’ motion for stay pending appeal, the court denies the motion.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.ca4.184551/gov.uscourts.ca4.184551.53.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+
 ---
 
 This is a motion, not a ruling. There are stays of different kinds in play, and each was sought by a different side.
@@ -233,4 +287,4 @@ The new request is the federal defendants'. On 11/05/2026 the Department of Tran
 
 The motion also overlaps a request still before the district court. AFT writes that "FMCSA moved to stay the section 705 order on November 3" and then "came to this Court less than 48 hours later", before the district court had ruled. AFT's opposition is dated November 11, 2026; the States' opposition was filed November 12, 2026 and closes: "The stay motion should be denied".
 
-As of the newest RECAP docket entry read (the States' opposition), no Fourth Circuit order on the motion and no administrative stay appears. RECAP holds only what has been pulled from PACER, so a later filing may exist that has not been copied.
+Judge Trenga denied the district-court request on November 24, 2026, saying none of the factors weighed in the federal defendants' favor. On December 11, 2026, the Fourth Circuit denied the appellate motion ([[2026-12-11--fourth-circuit-denies-dot-stay-pending-appeal-in-cdlis-records-case]]). The appeal itself was not decided by that order.
