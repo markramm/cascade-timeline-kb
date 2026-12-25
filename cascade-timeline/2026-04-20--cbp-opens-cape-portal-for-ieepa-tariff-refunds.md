@@ -58,6 +58,7 @@ sources:
   tier: 2
   date: '2026-04-21'
 captured_by: investigation-research
+verification: source-verified
 event_date_claim: c1
 claims:
 - id: c1
