@@ -241,6 +241,34 @@ claims:
   id: u10
   outcome: verified
   checked: '2026-10-28'
+- id: u11
+  type: date
+  value: Dec 13, 2026
+  qualifier: ORDER
+  span: 'Dec 13, 2026 ORDER granting 151 Motion for Oral Argument/Hearing insofar as it requests oral argument, but ruling is deferred on the motion insofar as it requests an evidentiary hearing. By JUDGE JOHN A. WOODCOCK, JR.'
+  url: https://www.courtlistener.com/docket/72313728/hilton-v-noem/?order_by=desc
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u12
+  type: quote
+  value: ruling is deferred on the motion insofar as it requests an evidentiary hearing
+  span: 'ORDER granting 151 Motion for Oral Argument/Hearing insofar as it requests oral argument, but ruling is deferred on the motion insofar as it requests an evidentiary hearing. By JUDGE JOHN A. WOODCOCK, JR.'
+  url: https://www.courtlistener.com/docket/72313728/hilton-v-noem/?order_by=desc
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+- id: u13
+  type: quote
+  value: insofar as it requests oral argument
+  span: 'ORDER granting 151 Motion for Oral Argument/Hearing insofar as it requests oral argument, but ruling is deferred on the motion insofar as it requests an evidentiary hearing. By JUDGE JOHN A. WOODCOCK, JR.'
+  url: https://www.courtlistener.com/docket/72313728/hilton-v-noem/?order_by=desc
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 tags:
   - surveillance
   - first-amendment
@@ -288,6 +316,11 @@ sources:
     publisher: U.S. District Court, District of Maine (via RECAP)
     date: '2026-10-13'
     tier: 1
+  - title: Docket, Hilton v. Mullin, No. 2:26-cv-00092-JAW (D. Me.), entry 172
+    url: https://www.courtlistener.com/docket/72313728/hilton-v-noem/?order_by=desc
+    publisher: CourtListener (RECAP)
+    date: '2026-12-13'
+    tier: 1
 updates:
 - date: '2026-10-02'
   date_kind: filing date
@@ -315,6 +348,17 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hilton-v-mullin
+- date: '2026-12-13'
+  date_kind: order date
+  heading: Judge grants oral argument and defers a ruling on an evidentiary hearing
+  claims:
+  - u11
+  - u12
+  - u13
+  event_date_claim: u11
+  verification: source-verified
+  captured_by: investigation-research
+  cluster: hilton-v-mullin
 coverage:
 - url: https://theramm.transparencycascade.org/p/a-nice-little-database-what-ices
   title: "'A Nice Little Database': What ICE's Own Filings Show"
@@ -331,3 +375,7 @@ The government filed its opposition to the plaintiffs' preliminary-injunction mo
 ## Update (2026-10-23, filing date): Portland Press Herald moves to intervene to unseal the PI and motion-to-dismiss records
 
 The Maine Trust for Local News, publisher of the Portland Press Herald, moved to intervene "for the limited purpose of obtaining public access to certain judicial records" filed with the preliminary-injunction motion and the motion to dismiss. The motion says "Defendants oppose the Press Herald’s Motion." It was filed after the plaintiffs, on 10/13/26, opposed the government's motion to seal, arguing that "Defendants’ Motion to Seal should be denied."
+
+## Update (2026-12-13, order date): Judge grants oral argument and defers a ruling on an evidentiary hearing
+
+Judge John A. Woodcock Jr. granted the plaintiffs' motion "insofar as it requests oral argument", according to the docket. The same entry says "ruling is deferred on the motion insofar as it requests an evidentiary hearing."
