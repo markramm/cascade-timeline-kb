@@ -5,7 +5,7 @@ previous_ids:
 - 2025-05-02--abu-dhabi-2-billion-crypto
 date: '2025-05-01'
 source_published_date: '2025-05-01'
-title: World Liberty says Abu Dhabi's MGX is using its USD1 stablecoin for a $2 billion investment in Binance
+title: "MGX's $2 billion Binance investment paid in USD1 (duplicate entry)"
 importance: 6
 location: Dubai, UAE
 actors:
@@ -24,7 +24,7 @@ tags:
 capture_lanes:
 - International Kleptocracy
 - Digital and Tech Capture
-status: confirmed
+status: superseded
 verification: source-verified
 event_date_claim: c1
 sources:
@@ -99,16 +99,13 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-25'
+corrections:
+- date: '2026-12-25'
+  was: "A second entry for the same announcement. An earlier version said the money went into a Trump-linked venture; it went into Binance."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225u entry rebuild"
+superseded_by: 2025-05-01--abu-dhabi-mgx-2billion-binance-investment-paid-in-wlfi-usd1
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
 
-At the TOKEN2049 conference in Dubai on May 1, 2025, World Liberty Financial co-founder Zach Witkoff announced that the company's USD1 stablecoin would be used for a $2 billion investment in Binance by MGX, an Abu Dhabi-backed firm. The money was an investment in Binance, not in World Liberty. Eric Trump appeared with Witkoff in a session moderated by Justin Sun.
-
-The month before, a White House spokesperson had told Reuters: "President Trump's assets are in a trust managed by his children. There are no conflicts of interest."
-
-This entry and [[2025-05-01--abu-dhabi-mgx-2billion-binance-investment-paid-in-wlfi-usd1]] record the same event. Keep the other entry; it is fuller.
-
-## Corrections (2026-12-25)
-
-- The old title had the fund committing the money to a Trump-linked crypto venture. It went into Binance, and World Liberty's coin was the payment currency.
-- The entry is now dated to the day of the announcement, and the file is renamed.
-- Removed the stablecoin's market rank and value, and the description of MGX as a state fund.
+Superseded. See [[2025-05-01--abu-dhabi-mgx-2billion-binance-investment-paid-in-wlfi-usd1]].
