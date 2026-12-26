@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-10-19--doj-fabricate-terrorist-claims-deportation
 date: 2025-10-19
-title: DOJ Whistleblower Reveals Officials Ordered Fabrication of Terrorist Claims in Deportation Case
+title: Fired Justice Department lawyer tells 60 Minutes he refused to sign a brief calling Abrego Garcia a terrorist
 importance: 9
 actors:
 - Erez Reuveni
@@ -43,4 +43,10 @@ corrections:
   applied_to_substack: false
 ---
 
-Justice Department whistleblower Erez Reuveni, a 15-year DOJ attorney, revealed in October 2025 testimony that senior officials ordered him to fabricate terrorist claims in court briefs to justify the wrongful deportation of Kilmar Abrego Garcia to El Salvador. Reuveni was told to argue in legal filings that Abrego Garcia was an 'MS-13 gang member' and a 'terrorist' despite no evidence supporting these claims. When Reuveni refused, stating 'That is not correct. That is not factually correct. It is not legally correct. That is a lie. And I cannot sign my name to that brief,' he was placed on administrative leave seven hours later for 'failure to follow a directive' and fired on April 11, 2025. The full facts revealed Abrego Garcia had been deported by mistake. Reuveni's disclosure, filed with the Government Accountability Project in June 2025, concerned the Abrego Garcia case and officials' stated willingness to disregard court orders; it contains no count of cases with judicial findings of false government statements. The "over 35 cases" figure in the same 60 Minutes broadcast was stated by Ryan Goodman (NYU, Just Security), who said "We found over 35 cases in which the judges have specifically said, what the government is providing me is false information," a count across the administration's Justice Department litigation, not limited to immigration and not drawn from Reuveni's disclosure. The case demonstrates systematic abuse of the legal process, with DOJ officials instructing attorneys to defy court rulings and fabricate evidence to cover illegal mass expulsions.
+On October 19, 2025, CBS aired a 60 Minutes interview with Erez Reuveni, a former Justice Department lawyer. He said he was told to argue in a legal filing that Kilmar Abrego Garcia was an MS-13 member and a terrorist, and refused: "That is not correct. That is not factually correct. It is not legally correct. That is a lie. And I cannot sign my name to that brief." This is his account. He was placed on leave for "failure to follow a directive" and fired on April 11, 2025; see [[2025-04-11--erez-reuveni-doj-firing]] for the department's grounds and the officials' denials. Reuveni's disclosure, filed with the Government Accountability Project in June 2025, concerned the Abrego Garcia case and officials' stated willingness to disregard court orders; it contains no count of cases with judicial findings of false government statements. The "over 35 cases" figure in the same 60 Minutes broadcast was stated by Ryan Goodman (NYU, Just Security), who said "We found over 35 cases in which the judges have specifically said, what the government is providing me is false information," a count across the administration's Justice Department litigation, not limited to immigration and not drawn from Reuveni's disclosure.
+
+## Corrections (2026-12-25)
+
+- This was a television interview, not testimony.
+- What Reuveni says he was told to argue is now given as his account; the entry had stated as fact that officials ordered him to fabricate claims.
+- Cut a closing statement about officials' intent.
