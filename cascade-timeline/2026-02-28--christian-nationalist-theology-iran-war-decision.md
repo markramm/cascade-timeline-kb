@@ -2,15 +2,16 @@
 type: timeline_event
 id: 2026-02-28--christian-nationalist-theology-iran-war-decision
 date: '2026-02-28'
-title: Evangelical End-Times Theology Shapes Trump's Iran War Decision as Hagee and Huckabee Push Biblical Case for Strikes
-importance: 8
+title: As the Iran War Begins, End-Times Theology Draws Scrutiny and Rubio Gives Israel's Plans as the Trigger
+importance: 6
 actors:
+- Marco Rubio
 - Donald Trump
 - Pete Hegseth
 - Mike Huckabee
 - John Hagee
 - Christians United for Israel
-- Freedom From Religion Foundation
+- Military Religious Freedom Foundation
 tags:
 - christian-nationalism
 - iran
@@ -21,54 +22,74 @@ tags:
 - church-state-separation
 - war-powers
 sources:
-- title: FFRF - Christian nationalist "End Times" ideology is driving U.S. policy toward Iran
-  url: https://ffrf.org/news/releases/ffrf-christian-nationalist-end-times-ideology-is-driving-u-s-policy-toward-iran/
-  outlet: Freedom From Religion Foundation
-  date: '2026-02-28'
+- url: https://www.foxnews.com/politics/us-strikes-more-than-1700-targets-iran-during-first-72-hours-operation-epic-fury
+  title: US strikes more than 1,700 targets in Iran during first 72 hours of Operation Epic Fury
+  outlet: Fox News
   tier: 2
-- title: The end-times theology driving US intervention in Iran
-  url: https://baptistnews.com/article/the-end-times-theology-driving-us-intervention-in-iran/
+- url: https://www.aljazeera.com/news/2026/3/2/rubio-suggests-timing-of-us-strikes-on-iran-was-influenced-by-israeli-plans
+  title: Rubio suggests US strikes on Iran were influenced by Israeli plans
+  outlet: Al Jazeera
+  date: '2026-03-02'
+  tier: 1
+- url: https://baptistnews.com/article/the-end-times-theology-driving-us-intervention-in-iran/
+  title: The end-times theology driving US intervention in Iran
   outlet: Baptist News Global
-  date: '2026-02-28'
+  date: '2026-03-02'
   tier: 2
-- title: These Trump Supporters Hope Bombing Iran Will Trigger the Apocalypse
-  url: https://www.thenation.com/article/world/trump-evangelicals-christian-nationalists-iran-israel-end-times/
+- url: https://baptistnews.com/article/hegseth-promotes-christian-america-at-pentagon-and-nrb/
+  title: Hegseth promotes Christian America at Pentagon and NRB
+  outlet: Baptist News Global
+  date: '2026-02-27'
+  tier: 2
+- url: https://www.thenation.com/article/world/trump-evangelicals-christian-nationalists-iran-israel-end-times/
+  title: These Trump Supporters Hope Bombing Iran Will Trigger the Apocalypse
   outlet: The Nation
-  date: '2026-02-28'
+  date: '2025-06-24'
   tier: 2
-- title: Push from Saudis, Israel helped move Trump to attack Iran
-  url: https://www.washingtonpost.com/politics/2026/02/28/trump-iran-decision-saudi-arabia-israel/
-  outlet: Washington Post
-  date: '2026-02-28'
-  tier: 1
-- title: Outcry after Ambassador Mike Huckabee suggests Israel has God-given right to Middle East land
-  url: https://www.nbcnews.com/world/israel/outcry-us-ambassador-mike-huckabee-israel-god-right-middle-east-rcna260133
-  outlet: NBC News
-  date: '2026-02-28'
-  tier: 1
-- title: Hegseth promotes Christian America at Pentagon and NRB
-  url: https://baptistnews.com/article/hegseth-promotes-christian-america-at-pentagon-and-nrb/
-  outlet: Baptist News Global
-  date: '2026-02-28'
+- url: https://churchleaders.com/news/513096-mike-huckabee-tells-donald-trump-the-president-will-hear-from-heaven-about-israel-iran-conflict.html
+  title: Mike Huckabee Tells Donald Trump the President Will Hear from Heaven About Israel-Iran Conflict
+  outlet: ChurchLeaders
   tier: 2
-status: confirmed
+status: reported
 capture_lanes:
 - Church-State Capture
 - Executive Power Seizure
 - Foreign Policy Capture
 coverage:
-  - url: https://theramm.substack.com/p/gods-plan-for-iran
-    title: "God's Plan for Iran"
+- url: https://theramm.substack.com/p/gods-plan-for-iran
+  title: God's Plan for Iran
+corrections:
+- date: '2026-12-26'
+  was: The title and body said evangelical end-times theology shaped the decision to strike Iran.
+  now: No source read documents how theology entered the decision. Rubio gave a security reason; a Baptist News Global writer argued the theology is shaping foreign policy.
+  why: Al Jazeera, March 2, 2026; Baptist News Global, March 2, 2026.
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: Pastor John Hagee offered biblical sanction on Fox News in the days before the Feb. 28 operation.
+  now: The statement The Nation reported was made before the June 2025 U.S. strikes.
+  why: The Nation article is dated June 24, 2025.
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: Huckabee told Trump he would "hear from heaven" in connection with this war, and his remarks about Israel's God-given right to land were part of the Iran case.
+  now: The text to Trump dates to the June 2025 fighting. The February 2026 remarks to Tucker Carlson were about Israel's claim to land, not about striking Iran.
+  why: ChurchLeaders, June 2025; NBC News, February 2026.
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: The body quoted Hegseth at the National Prayer Breakfast, gave Christians United for Israel more than 10 million members, and attributed a theology in which war triggers the Second Coming to that organization's leadership.
+  now: Removed. None of the cited sources carries the Prayer Breakfast quotations or the membership figure.
+  why: Unsupported.
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: The Freedom From Religion Foundation and the Military Religious Freedom Foundation documented that the war decision emerged from this theological framework.
+  now: The Military Religious Freedom Foundation complaints concern what commanders told troops, not how the decision was made. The Freedom From Religion Foundation statement could not be read (its site refused the request).
+  why: Cascade timeline entry of March 3, 2026.
+  found_by: editorial verification, 2026-12-26
 ---
 
-As Operation Epic Fury launched on February 28, 2026, reporting and advocacy group statements documented the extent to which evangelical end-times theology — not solely geopolitical calculation — had shaped the decision to strike Iran. The convergence was visible across multiple layers of the administration's political ecosystem.
+President Donald Trump confirmed the launch of U.S. strikes on Iran on Feb. 28, 2026.
 
-U.S. Ambassador to Israel Mike Huckabee, a former Baptist pastor, had been among the most explicit voices arguing that the Iran conflict carried biblical significance. Huckabee had previously suggested to Trump that he would "hear from heaven" when deciding whether to support Israeli military action against Iran, and publicly advanced the position that Israel possessed a God-given right to the land of the Middle East — remarks that provoked international outcry. Huckabee's role as ambassador placed an end-times theological worldview at the center of U.S.-Israel diplomatic communications in the period leading to the strikes.
+On March 2, Secretary of State Marco Rubio gave a security reason for the timing. "We knew that there was going to be an Israeli action," he said, and that it would bring an Iranian attack on American forces. He also argued that Iran was amassing missiles and drones that it would use to protect its nuclear program.
 
-Pastor John Hagee, founder and chairman of Christians United for Israel (CUFI), offered explicit biblical sanction for the strikes on Fox News in the days before the operation launched, arguing that Trump was "uniquely suited to pursue a biblically mandated policy of cutting down Israel's enemies." Hagee's premillennial dispensationalist theology — in which a climactic Middle East war triggers the Second Coming of Christ — is the dominant theological framework among the largest pro-Israel Christian organization in the United States, which claims more than 10 million members.
+Related religious statements came from the June 2025 fighting, before this war. Ambassador Mike Huckabee, a former Baptist pastor, texted Trump that there was "only ONE voice that Matters," and Trump posted the message. Pastor John Hagee, founder of Christians United for Israel, told Fox News then that Trump was uniquely suited to pursue a biblically mandated policy of cutting down Israel's enemies, according to The Nation.
 
-The Freedom From Religion Foundation issued a public statement on February 28 warning that "Christian nationalist End Times ideology is driving U.S. policy toward Iran," arguing that the decision to strike represented not a conventional strategic calculus but the implementation of an apocalyptic theological agenda through military force.
-
-Defense Secretary Pete Hegseth, who had previously declared at the National Prayer Breakfast that "America was founded as a Christian nation" and that soldiers who die for their country "find eternal life," had institutionalized evangelical Christianity throughout the Pentagon's command culture through monthly prayer services and explicit religious messaging. Under his leadership, the department framing of military action as spiritually sanctioned had become routine.
-
-The Freedom From Religion Foundation and the Military Religious Freedom Foundation both documented the pattern: the Iran war decision emerged from an administration where the highest-level officials — the President, the Secretary of Defense, the Ambassador to Israel — openly operated from a theological framework in which geopolitical events are prophetic fulfillments, and where military force against a nation with predominantly Muslim population was explicitly framed as a Christian obligation.
+At the Pentagon, Defense Secretary Pete Hegseth has held monthly voluntary worship services. Service members' complaints that commanders cast this war in end-times terms are recorded in [[2026-03-03--mrff-commanders-iran-war-armageddon-end-times]].

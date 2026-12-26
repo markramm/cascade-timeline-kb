@@ -114,7 +114,7 @@ sources:
   date: '2026-09-06'
   tier: 2
 related_events:
-- 2026-06-04--moshannon-ice-detainee-solitary-then-transferred-louisiana-after-protest
+- 2026-04-16--moshannon-ice-detainee-solitary-then-transferred-louisiana-after-protest
 - 2026-08-23--lianyong-wei-dies-ice-custody-saipan-cnmi-corrections
 coverage:
 - daily-capture-reports/feed/2026-08-01--ice-peg-tube-force-feeding-montgomery-texas.md

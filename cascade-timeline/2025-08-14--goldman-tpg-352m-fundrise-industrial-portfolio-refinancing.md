@@ -121,7 +121,7 @@ These are structurally distinct mechanisms. The $352.7M Fundrise loan portfolio 
 - [[goldman-352m-fundrise-portfolio-dhs-cross-reference]] — detailed portfolio cross-reference (research note)
 - [[sec-edgar-fundrise-east-coast-reit-williamsport-disclosure]] — SEC filing trail analysis
 - [[2026-04-15--judge-halts-williamsport-ice-construction-nepa]] — NEPA construction halt
-- [[2026-03-07--ice-awards-kvg-113m-williamsport-contract]] — KVG contract
+- [[2026-03-06--ice-awards-kvg-113m-williamsport-contract]] — KVG contract
 - [[forst-edward]] — GSA Administrator; Goldman alumni + CBRE equity conflict
 - [[warehouse-fungibility-and-the-detention-hedge]] — structural theme
 - [[wexmac-titus-warehouse-census]] — full 11-site WEXMAC-TITUS roster

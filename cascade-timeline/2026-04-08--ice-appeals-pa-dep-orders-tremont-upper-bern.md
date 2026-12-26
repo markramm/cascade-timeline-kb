@@ -2,94 +2,185 @@
 type: timeline_event
 id: 2026-04-08--ice-appeals-pa-dep-orders-tremont-upper-bern
 date: '2026-04-08'
-title: "ICE Appeals Pennsylvania DEP Administrative Orders Blocking Water-Sewer Hookups at Tremont and Upper Bern Warehouse Detention Sites"
+title: ICE Appeals Pennsylvania DEP Orders on Its Tremont and Upper Bern Warehouses; It Withdrew the Appeals in July
 importance: 8
 status: confirmed
+captured_by: investigation-research
+event_date_claim: c1
 tags:
-  - detention-industrial
-  - wexmac-titus
-  - pennsylvania-dep
-  - environmental-review
-  - tremont-pa
-  - upper-bern-pa
-  - administrative-law
-  - state-resistance
+- detention-industrial
+- wexmac-titus
+- pennsylvania-dep
+- environmental-review
+- tremont-pa
+- upper-bern-pa
+- administrative-law
+- state-resistance
 actors:
-  - Pennsylvania Department of Environmental Protection
-  - Department of Homeland Security
-  - ICE
-  - Pennsylvania Environmental Hearing Board
-  - Berks County Board of Commissioners
-  - Schuylkill County
+- Pennsylvania Department of Environmental Protection
+- Department of Homeland Security
+- ICE
+- Pennsylvania Environmental Hearing Board
+- Josh Shapiro
 sources:
-  - title: "ICE appeals PA orders blocking detention centers"
-    url: https://www.spotlightpa.org/berks/2026/04/ice-detention-center-pennsylvania-blocked-environmental-violations-appeal-federal-government/
-    publisher: Spotlight PA
-    date: '2026-04-?'
-    tier: 1
-  - title: "PA environmental order stalls ICE sites, battle could last years"
-    url: https://www.spotlightpa.org/berks/2026/04/pennsylvania-ice-detention-environmental-law-appeal-process-federal-government/
-    publisher: Spotlight PA
-    date: '2026-04-?'
-    tier: 1
-  - title: "ICE fighting DEP orders on two Pennsylvania detention center sites"
-    url: https://penncapital-star.com/energy-environment/ice-fighting-dep-orders-on-two-pennsylvania-detention-center-sites/
-    publisher: Pennsylvania Capital-Star
-    date: '2026-04-?'
-    tier: 1
-  - title: "ICE asks for more time to address environmental concerns around proposed Pa. detention centers"
-    url: https://www.wesa.fm/politics-government/2026-03-26/immigration-ice-environmental-concerns-pa-detention-centers
-    publisher: WESA
-    date: '2026-03-26'
-    tier: 1
-  - title: "PA officials warn ICE centers could strain water, EMS services"
-    url: https://www.spotlightpa.org/berks/2026/02/ice-detention-center-burden-federal-government/
-    publisher: Spotlight PA
-    date: '2026-02-?'
-    tier: 1
+- title: ICE appeals Pa. orders blocking water and sewer to planned detention centers
+  url: https://www.spotlightpa.org/berks/2026/04/ice-detention-center-pennsylvania-blocked-environmental-violations-appeal-federal-government/
+  publisher: Spotlight PA
+  date: '2026-04-10'
+  tier: 2
+- title: PA environmental order stalls ICE sites, battle could last years
+  url: https://www.spotlightpa.org/berks/2026/04/pennsylvania-ice-detention-environmental-law-appeal-process-federal-government/
+  publisher: Spotlight PA
+  date: '2026-04-21'
+  tier: 2
+- title: 'Shapiro Administration to DHS: No Schuylkill or Berks Detention Warehouses Without Complying with State Law'
+  url: https://www.pa.gov/agencies/dep/newsroom/2026-03-06-shapiro-administration-to-dhs-no-schuylkill-or-berks-detention-warehouses-without-complying-with-state-law
+  publisher: Pennsylvania DEP
+  date: '2026-03-06'
+  tier: 1
+- title: Shapiro Administration Confirms Proposed ICE Detention Centers in Berks and Schuylkill Counties Will Not Move Forward
+  url: https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-admin-confirms-proposed-ice-detention-centers-will-not-m
+  publisher: Pennsylvania Governor
+  date: '2026-07-22'
+  tier: 1
+- title: Cushman & Wakefield Tapped to Market Properties Once Slated for Detention Centers
+  url: https://commercialobserver.com/2026/09/cushman-wakefield-selling-dhs-warehouses-ice-trump/
+  publisher: Commercial Observer
+  date: 2026-09
+  tier: 2
+claims:
+- id: c1
+  type: date
+  value: April 8
+  span: In its appeal filed on April 8, ICE asked the board to allow it to make “reasonable use of the water and wastewater systems” at the levels that were previously approved for the prior owners of the warehouses.
+  url: https://www.spotlightpa.org/berks/2026/04/ice-detention-center-pennsylvania-blocked-environmental-violations-appeal-federal-government/
+  read: fetched
+  source_kind: secondary
+- id: c2
+  type: quote
+  value: are unreasonable and an abuse of discretion without legal authority
+  span: The agency argued that the orders DEP issued “are unreasonable and an abuse of discretion without legal authority,”
+  url: https://www.spotlightpa.org/berks/2026/04/ice-detention-center-pennsylvania-blocked-environmental-violations-appeal-federal-government/
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: quote
+  value: ICE intends to ensure that all applicable laws and regulations are adhered to
+  span: “ICE intends to ensure that all applicable laws and regulations are adhered to
+  url: https://www.spotlightpa.org/berks/2026/04/ice-detention-center-pennsylvania-blocked-environmental-violations-appeal-federal-government/
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: attribution
+  value: until DHS demonstrates compliance with federal and state environmental regulations
+  span: The orders direct that water and sewage cannot be supplied to the warehouses DHS has recently purchased to use as detention centers— and that the buildings cannot be occupied— until DHS demonstrates compliance with federal and state environmental regulations.
+  url: https://www.pa.gov/agencies/dep/newsroom/2026-03-06-shapiro-administration-to-dhs-no-schuylkill-or-berks-detention-warehouses-without-complying-with-state-law
+  read: fetched
+  source_kind: primary
+- id: c5
+  type: figure
+  value: 100,000 gallons
+  span: In Upper Bern Township, officials estimate DHS’ plans for a 1,500-bed processing facility could increase sewage output at the warehouse from 8,000 gallons per day to 100,000 gallons.
+  url: https://www.spotlightpa.org/berks/2026/04/pennsylvania-ice-detention-environmental-law-appeal-process-federal-government/
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: figure
+  value: 7,500
+  qualifier: up to
+  span: In Tremont Township, the proposed facility would have detained up to 7,500 people
+  url: https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-admin-confirms-proposed-ice-detention-centers-will-not-m
+  read: fetched
+  source_kind: primary
+- id: c7
+  type: quote
+  value: as a detention center
+  span: written confirmation from DHS to the Pennsylvania Department of Environmental Protection (DEP) that ICE “will not be using [either] Property as a detention center.”
+  url: https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-admin-confirms-proposed-ice-detention-centers-will-not-m
+  read: fetched
+  source_kind: primary
+- id: c8
+  type: attribution
+  value: final and remain in effect
+  span: As a result of the withdrawal, the Shapiro Administration’s administrative orders will be final and remain in effect
+  url: https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-admin-confirms-proposed-ice-detention-centers-will-not-m
+  read: fetched
+  source_kind: primary
+- id: c9
+  type: figure
+  value: $114 per square foot
+  span: The federal government is taking bids starting at $114 per square foot, or $600 million, for the seven sites
+  url: https://commercialobserver.com/2026/09/cushman-wakefield-selling-dhs-warehouses-ice-trump/
+  read: fetched
+  source_kind: secondary
+- id: c10
+  type: figure
+  value: 1,500
+  qualifier: up to
+  span: In Upper Bern Township, the proposed facility would have detained up to 1,500 people
+  url: https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-admin-confirms-proposed-ice-detention-centers-will-not-m
+  read: fetched
+  source_kind: primary
+- id: c11
+  type: figure
+  value: 8,000
+  span: could increase sewage output at the warehouse from 8,000 gallons per day to 100,000 gallons.
+  url: https://www.spotlightpa.org/berks/2026/04/pennsylvania-ice-detention-environmental-law-appeal-process-federal-government/
+  read: fetched
+  source_kind: secondary
+- id: c12
+  type: figure
+  value: two
+  span: The Pennsylvania Department of Environmental Protection (DEP) issued five administrative orders yesterday, two to the Department of Homeland Security
+  url: https://www.pa.gov/agencies/dep/newsroom/2026-03-06-shapiro-administration-to-dhs-no-schuylkill-or-berks-detention-warehouses-without-complying-with-state-law
+  read: fetched
+  source_kind: primary
+- id: c13
+  type: figure
+  value: seven
+  span: The federal government is taking bids starting at $114 per square foot, or $600 million, for the seven sites
+  url: https://commercialobserver.com/2026/09/cushman-wakefield-selling-dhs-warehouses-ice-trump/
+  read: fetched
+  source_kind: secondary
 capture_lanes:
-  - Detention Industrial Complex
-  - Environmental Review Circumvention
+- Detention Industrial Complex
+- Environmental Review Circumvention
 relocated_lanes:
-  - State-Level Resistance
+- State-Level Resistance
 coverage:
-  - url: https://theramm.substack.com/p/detention-pipeline-the-may-inflection
-    title: "Detention Pipeline: The May Inflection"
-    date: '2026-05-05'
-    publication: theramm
+- url: https://theramm.substack.com/p/detention-pipeline-the-may-inflection
+  title: 'Detention Pipeline: The May Inflection'
+  date: '2026-05-05'
+  publication: theramm
+corrections:
+- date: '2026-12-26'
+  was: The appeal of DEP's orders was pending, with the appeals process likely to run well past ICE's November 30, 2026 activation goal.
+  now: ICE withdrew both appeals on July 22, 2026, and the orders are final. By September the government was offering both warehouses for sale.
+  why: Pennsylvania Governor's release of July 22; Commercial Observer.
+  found_by: worker 1226g-d rebuild
+- date: '2026-12-26'
+  was: By asking for use at prior-owner levels, ICE implicitly acknowledged that full detention operations needed state approvals it did not have and was not likely to obtain quickly.
+  now: Removed. ICE's appeal disputed DEP's legal authority and said ICE intended to comply with applicable law.
+  why: Spotlight PA, April 10, reports ICE's stated position; no source holds the acknowledgment.
+  found_by: worker 1226g-d rebuild
+- date: '2026-12-26'
+  was: Pennsylvania's orders replicated Maryland's court result and produced construction halts.
+  now: Removed. The Pennsylvania orders barred water, sewage service and occupancy; no source read calls them a construction halt.
+  why: DEP release of March 6.
+  found_by: worker 1226g-d rebuild
 ---
 
-On April 8, 2026, ICE filed an appeal with the Pennsylvania Environmental Hearing Board challenging the Pennsylvania Department of Environmental Protection's administrative orders that in early March 2026 barred the Department of Homeland Security from connecting water or sewer services to — or occupying — the warehouse detention properties in **Tremont Township, Schuylkill County** and **Upper Bern Township, Berks County**, until DHS complies with Pennsylvania environmental law.
+ICE filed an appeal with the Pennsylvania Environmental Hearing Board on April 8, 2026. It challenged orders the Department of Environmental Protection (DEP) issued in March on warehouses DHS had bought, in Tremont Township, Schuylkill County, and Upper Bern Township, Berks County. The orders said water and sewage service could not be supplied to the buildings, and the buildings could not be occupied, until DHS showed it complied with federal and state environmental rules.
 
-ICE's appeal requested that the Environmental Hearing Board allow it to make "reasonable use of the water and wastewater systems" at the levels previously approved for the prior owners of the warehouses — i.e., the logistics/distribution levels appropriate for a vacant warehouse, not the 1,500-detainee detention-facility levels DHS plans.
+ICE argued that the orders "are unreasonable and an abuse of discretion without legal authority." It asked to use the water and wastewater systems at the levels approved for the warehouses' prior owners. ICE said its plans were not final and that "ICE intends to ensure that all applicable laws and regulations are adhered to".
 
-## The Two Sites
+The proposed Tremont facility would have held up to 7,500 people and the Upper Bern facility up to 1,500. Upper Bern Township officials estimated that the Upper Bern plan could raise the building's sewage output from 8,000 gallons a day to 100,000 gallons.
 
-**Tremont, PA** (acquired from Blue Owl on January 29, 2026 for $119.5M; see [[2026-01-29--dhs-purchases-blue-owl-tremont-warehouse]]): 1.3 million square feet, 172-acre site, planned 7,500-bed capacity.
+DHS later confirmed to DEP in writing that ICE would not use either property "as a detention center". In July, DHS withdrew its appeals. Governor Josh Shapiro's administration said the orders were therefore final and remained in effect. See [[2026-07-22--shapiro-administration-ice-withdraws-berks-schuylkill-pa-warehouses]].
 
-**Upper Bern Township, PA / Berks County** (acquired February 2, 2026 for $87.4 million): ~520,000 square feet at 3501 Mountain Road, planned 1,500-bed processing facility. Upper Bern Township officials estimate DHS's plans could increase sewage output at the site from 8,000 gallons per day (warehouse use) to 100,000 gallons per day (detention use) — a 12.5x increase that exceeds the capacity authorized for the prior owner.
-
-## Why This Matters
-
-1. **State water-sewer authority as a functional veto.** Pennsylvania DEP has exercised a power the WEXMAC-TITUS procurement bypass cannot reach: the state's regulatory jurisdiction over sewage-treatment permits and water-supply infrastructure. A federally-owned warehouse cannot operate as a 1,500-person detention facility if the state refuses to authorize the infrastructure hookups.
-
-2. **A jurisdiction-specific replication of Maryland's NEPA theory.** Maryland AG Anthony Brown succeeded on federal NEPA grounds at Williamsport ([[2026-04-15--judge-halts-williamsport-ice-construction-nepa]]). Pennsylvania is achieving the same operational result via state environmental law. Two distinct legal theories; both produce construction halts.
-
-3. **"Battle could last years" timeline.** Spotlight PA's April 2026 reporting suggests the administrative-appeals process and likely subsequent federal-court litigation will extend well past ICE's stated November 30, 2026 "activate all facilities" goal per the Detention Reengineering Initiative memo.
-
-4. **ICE's appeal position reveals the operational constraint.** By asking for "reasonable use" at prior-owner-authorized levels, ICE is implicitly acknowledging that full detention-scale operations require state approvals it does not have and is not likely to obtain quickly.
+In September 2026 the federal government was offering both warehouses for sale in a portfolio of seven, with bids starting at $114 per square foot, Commercial Observer reported.
 
 ## Related Entries
 
 - [[2026-01-29--dhs-purchases-blue-owl-tremont-warehouse]]
-- [[2026-04-15--judge-halts-williamsport-ice-construction-nepa]]
-- [[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]]
-- [[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]
-- [[wexmac-titus-warehouse-census]]
-
-## Research Gaps
-
-- [ ] The specific PA DEP docket numbers for the two administrative orders and for ICE's April 8 appeal
-- [ ] Whether Pennsylvania Attorney General Dave Sunday (or a successor) has filed or plans to file a parallel judicial action
-- [ ] The identity of the federal counsel representing ICE before the PA Environmental Hearing Board
-- [ ] Any coordination between PA DEP and Maryland AG's office on shared legal strategy
+- [[2026-02-02--dhs-purchases-pccp-upper-bern-pa-warehouse]]

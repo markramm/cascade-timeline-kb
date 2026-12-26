@@ -2,14 +2,14 @@
 type: timeline_event
 id: 2026-02-18--400-clergy-ash-wednesday-letter-condemns-white-christian-nationalism
 date: '2026-02-18'
-status: confirmed
-title: 400 Christian Leaders Issue Ash Wednesday Letter Condemning Trump Administration as "Cruel and Oppressive," Calling White Christian Nationalism a Heresy
+status: reported
+title: Nearly 400 Christian Leaders Issue Ash Wednesday Letter Against "Cruel and Oppressive" Government and Name White Christian Nationalism a Heresy
 importance: 7
 actors:
-- Cardinal Blase Cupich
-- Interfaith clergy coalition
+- National Council of Churches
+- Sojourners
+- Faith in Action
 - Trump Administration
-- Pete Hegseth
 tags:
 - christian-nationalism
 - religious-resistance
@@ -17,31 +17,44 @@ tags:
 - ash-wednesday
 - immigration
 sources:
-- url: https://religionnews.com/2026/02/18/400-christian-leaders-urge-resistance-to-trump-administration-on-ash-wednesday/
-  title: 400 Christian leaders urge resistance to Trump administration on Ash Wednesday
-  outlet: Religion News Service
-  date: '2026-02-18'
-  tier: 2
+- url: https://www.acalltochristians.org/
+  title: A Call to Christians in a Crisis of Faith and Democracy
+  outlet: A Call to Christians (the signers' site)
+  tier: 1
 - url: https://wordandway.org/2026/02/18/400-christian-leaders-urge-resistance-to-trump-administration-on-ash-wednesday/
   title: 400 Christian Leaders Urge Resistance to Trump Administration on Ash Wednesday
-  outlet: Word&Way
+  outlet: Word&Way (Religion News Service)
   date: '2026-02-18'
-  tier: 2
-- url: https://religionnews.com/2026/02/19/cardinals-faith-groups-stand-with-immigrants-on-ash-wednesday/
-  title: Ash Wednesday protests and Masses make solidarity with immigrants a Lenten theme
-  outlet: Religion News Service
-  date: '2026-02-19'
   tier: 2
 capture_lanes:
 - Democratic Backsliding
 - Elite Impunity
 coverage:
-  - url: https://theramm.substack.com/p/a-house-of-prayer-for-all-the-nations
-    title: "A House of Prayer for All the Nations"
+- url: https://theramm.substack.com/p/a-house-of-prayer-for-all-the-nations
+  title: A House of Prayer for All the Nations
+corrections:
+- date: '2026-12-26'
+  was: The title said "400 Christian Leaders" and that the letter condemned the Trump administration as cruel and oppressive.
+  now: Religion News Service counted nearly 400. The letter says "government" and does not name Trump; the news report reads it as aimed at his administration.
+  why: Text of the letter at acalltochristians.org; Religion News Service via Word&Way.
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: The body said the letter accused the administration of promoting a faith corrupted by white Christian nationalism.
+  now: The letter names the corrupted faith as part of the crisis the country faces; that sentence does not say the administration promotes it.
+  why: Text of the letter.
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: The entry said Cardinal Blase Cupich led an Ash Wednesday Mass and procession as part of this account, and listed an interfaith coalition and Pete Hegseth as actors.
+  now: The Melrose Park Mass was organized by the Coalition for Spiritual and Public Leadership; no source read ties it to the letter. The letter is a Christian statement, not an interfaith one.
+  why: Chicago Catholic, Feb. 2026; text of the letter.
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: The body called the letter the most organized and theologically explicit collective religious response to the administration, and added conclusions about its effect on the administration.
+  now: Removed. No source read makes either claim.
+  why: Unsupported.
+  found_by: editorial verification, 2026-12-26
 ---
 
-On Ash Wednesday, February 18, 2026, nearly 400 prominent Christian leaders — including denominational officials, seminary presidents, theologians, and congregation leaders — released "A Call to Christians in a Crisis of Faith and Democracy," a public letter condemning the Trump administration as "cruel and oppressive" and accusing it of promoting "a Christian faith corrupted by the heretical ideology of white Christian nationalism." The letter warned that the United States was being pushed "toward authoritarian and imperial rule" and alleged that "citizens and immigrants [were] being demonized, disappeared, and even killed" as hard-won rights eroded. Signatories called on fellow Christians to commit to "greater acts of courage to resist." Cardinal Blase Cupich, Archbishop of Chicago, led a public Ash Wednesday Mass and procession in solidarity with immigrant communities targeted by the administration.
+On Ash Wednesday, Feb. 18, 2026, a group of nearly 400 Christian leaders released a public letter, A Call to Christians in a Crisis of Faith and Democracy. Religion News Service reported that the signers included denominational leaders, seminary presidents, scholars and leaders of prominent congregations.
 
-The letter directly named white Christian nationalism as a heresy — a striking theological claim that reframed the administration's appropriation of Christian identity as a corruption of the faith rather than an expression of it. It represented the most organized and theologically explicit collective religious response to the administration's Christian nationalist posturing, distinguishing between authentic Christian ethics and the weaponized version the administration deployed to justify immigration crackdowns, attacks on diversity, and authoritarian consolidation of power.
-
-For the institutional capture timeline, the letter documents the growing rupture between the administration's claimed religious authority and the institutional church's judgment — a fracture that matters because the administration's Christian nationalist legitimation strategy depends on broad Christian assent. The public disagreement among clergy weakens the ideological cover that Christian nationalism provides for kleptocratic and authoritarian policy, while simultaneously illustrating the extent to which religious identity has been captured as a political tool.
+The letter says, "We are facing a cruel and oppressive government." It describes "a Christian faith corrupted by the heretical ideology of white Christian nationalism," and a church that has often failed to equip its members. It calls on Christians to join in "greater acts of courage to resist the injustices and anti-democratic danger sweeping across the nation." Religion News Service reported that the letter was directed against President Donald Trump's administration.

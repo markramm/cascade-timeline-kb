@@ -93,6 +93,15 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-10-13'
+- id: u1
+  type: date
+  value: November 13
+  span: Governor Abbott’s office notified TCEQ last Friday (November 13) that the permitting pause had been lifted
+  url: https://www.reedsmith.com/our-insights/blogs/ehs-law-insights/102oahf/tceq-resumes-permitting-data-centers-after-governors-pause-lifted/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
 tags:
 - datacenter-buildout
 - texas
@@ -110,6 +119,10 @@ related_events:
 - 2026-08-03--abbott-freezes-texas-data-center-grid-connections-ercot-audit
 - 2026-06-10--abbott-directive-puct-ercot-data-center-infrastructure-costs
 sources:
+- title: TCEQ resumes permitting data centers after governor's pause lifted
+  url: https://www.reedsmith.com/our-insights/blogs/ehs-law-insights/102oahf/tceq-resumes-permitting-data-centers-after-governors-pause-lifted/
+  publisher: Reed Smith
+  tier: 3
 - title: Gov. Greg Abbott broadens moratorium on data center approvals to include environmental permits
   url: https://www.texastribune.org/2026/09/21/texas-data-center-moratorium-water-energy/
   publisher: The Texas Tribune
@@ -125,3 +138,5 @@ sources:
 Gov. Greg Abbott directed the Texas Commission on Environmental Quality to halt all permits to data centers until the Electric Reliability Council of Texas and the Texas Water Development Board complete an audit of data centers (The Texas Tribune). Abbott wrote: "Data centers must pay their own way, protect our grid and water and complete the ERCOT and TWDB audits. Until they do, TCEQ will issue no permits sought by data center projects." In a letter to TCEQ dated Sept. 21, Abbott said no state agency should move forward with regulatory approvals related to data center development until information from the audits is available to the PUC, ERCOT and TWDB (KBTX). TCEQ is required to update the governor's office on its compliance by Monday, Oct. 19, 2026.
 
 On Sept. 14, Abbott directed TWDB to compel data centers to comply with water-use reporting requirements, after as few as 28% of data centers responded to a state-mandated water usage survey (The Texas Tribune, KBTX). The Texas Tribune reports the earlier step: Abbott ordered ERCOT on Aug. 3 as part of his moratorium on new data centers connecting to the state's electric grid. KBTX reports Abbott also said he will work with the Legislature next session to eliminate financial incentives for data centers. Earlier steps: [[2026-08-03--abbott-freezes-texas-data-center-grid-connections-ercot-audit]] and [[2026-06-10--abbott-directive-puct-ercot-data-center-infrastructure-costs]].
+
+Abbott's office notified TCEQ on November 13 that the pause had been lifted, according to the law firm Reed Smith.

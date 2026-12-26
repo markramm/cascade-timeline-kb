@@ -191,4 +191,4 @@ Three patterns matter for the WEXMAC-TITUS / Warren-Raskin investigative thread:
 - [[2026-04-13--dod-response-deadline-warren-shaheen-wexmac-letter]]
 - [[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]]
 - [[2026-04-20--wypr-exposes-williamsport-wexmac-contracting-method]]
-- [[2025-10-05--corecivic-wins-300-million-ice-contracts]]
+- [[2025-10-01--corecivic-wins-300-million-ice-contracts]]

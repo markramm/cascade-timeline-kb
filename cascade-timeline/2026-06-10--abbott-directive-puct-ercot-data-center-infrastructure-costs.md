@@ -2,100 +2,167 @@
 type: timeline_event
 id: 2026-06-10--abbott-directive-puct-ercot-data-center-infrastructure-costs
 date: '2026-06-10'
-title: "Gov. Abbott directs PUCT to require data centers to fully fund own electric infrastructure; PUCT must act to reduce residential transmission costs by July 31, 2026"
+title: Gov. Abbott Directs Texas Utility Commission to Make Data Centers Fund Their Electric Infrastructure and to Start Cutting Residential Transmission Costs
 importance: 7
 status: confirmed
 tags:
-  - investigation-6
-  - texas
-  - ercot
-  - puct
-  - 4cp
-  - transmission-cost-allocation
-  - ratepayer-cost-shift
-  - datacenter
-  - greg-abbott
-  - state-regulatory-reform
+- investigation-6
+- texas
+- ercot
+- puct
+- 4cp
+- transmission-cost-allocation
+- ratepayer-cost-shift
+- datacenter
+- greg-abbott
+- state-regulatory-reform
 actors:
-  - Greg Abbott
-  - Public Utility Commission of Texas
-  - ERCOT
+- Greg Abbott
+- Public Utility Commission of Texas
+- ERCOT
 sources:
-  - title: "Governor Abbott Directs PUC And ERCOT To Shield Texans From Data Center Infrastructure Costs"
-    url: https://gov.texas.gov/news/post/governor-abbott-directs-puc-and-ercot-to-shield-texans-from-data-center-infrastructure-costs
-    publisher: Office of the Texas Governor
-    date: '2026-06-10'
-    tier: 1
-  - title: "Gov. Greg Abbott calls for Texas energy regulators to rein in data centers"
-    url: https://www.keranews.org/news/2026-06-10/data-center-texas-energy-grid-electricity-regulation-greg-abbott
-    publisher: KERA News (NPR)
-    date: '2026-06-10'
-    tier: 2
-  - title: "Gov. Abbott directs PUC, ERCOT on data centers"
-    url: https://cbsaustin.com/news/local/gov-abbott-directs-puc-ercot-on-data-centers
-    publisher: CBS Austin
-    date: '2026-06-10'
-    tier: 2
-  - title: "Gov. Abbott tells PUC, ERCOT to ensure Texas consumers do not foot the bill for data center growth"
-    url: https://communityimpact.com/austin/central-austin/texas-legislature/2026/06/10/gov-abbott-tells-puc-ercot-to-ensure-texas-consumers-do-not-foot-the-bill-for-data-center-growth/
-    publisher: Community Impact
-    date: '2026-06-10'
-    tier: 2
+- title: Governor Abbott Directs PUC And ERCOT To Shield Texans From Data Center Infrastructure Costs
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-puc-and-ercot-to-shield-texans-from-data-center-infrastructure-costs
+  publisher: Office of the Texas Governor
+  date: '2026-06-10'
+  tier: 1
+- title: Governor Abbott Announces PUC And ERCOT Actions Protecting Residential Ratepayers From Data Center Costs
+  url: https://gov.texas.gov/news/post/governor-abbott-announces-puc-and-ercot-actions-protecting-residential-ratepayers-from-data-center-costs
+  publisher: Office of the Texas Governor
+  date: '2026-07-24'
+  tier: 1
+- title: Order Adopting Amendments to 16 TAC §25.192 and §25.193; and New §25.252, Project No. 58000
+  url: https://interchange.puc.texas.gov/Documents/58000_89_1711275.PDF
+  publisher: Public Utility Commission of Texas
+  date: '2026-12-17'
+  tier: 1
 capture_lanes:
-  - Regulatory Capture
-  - Environmental Capture
+- Regulatory Capture
+- Environmental Capture
 coverage:
-  - url: "https://theramm.transparencycascade.org/p/the-electric-bill-how-texas-consumers"
-    title: "The Electric Bill: How Texas Consumers Pay for Industrial Capacity"
+- url: https://theramm.transparencycascade.org/p/the-electric-bill-how-texas-consumers
+  title: 'The Electric Bill: How Texas Consumers Pay for Industrial Capacity'
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: June 10
+  span: On June 10, Governor Abbott directed the PUCT to make data centers pay for the electric infrastructure they need
+  url: https://gov.texas.gov/news/post/governor-abbott-announces-puc-and-ercot-actions-protecting-residential-ratepayers-from-data-center-costs
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: attribution
+  value: fully fund the costs of electric infrastructure
+  span: The PUC must require data centers to fully fund the costs of electric infrastructure needed to serve their operations
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-puc-and-ercot-to-shield-texans-from-data-center-infrastructure-costs
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: date
+  value: July 17, 2026
+  span: submit a joint memorandum to the Office of the Governor by July 17, 2026
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-puc-and-ercot-to-shield-texans-from-data-center-infrastructure-costs
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: date
+  value: July 31, 2026
+  span: initiate action to reduce residential ratepayers’ transmission costs by July 31, 2026
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-puc-and-ercot-to-shield-texans-from-data-center-infrastructure-costs
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: attribution
+  value: water-efficient cooling systems
+  span: legislation requiring data centers to use water-efficient cooling systems, report accurate data on electricity and water usage necessary for state planning, phase out outdated tax incentives
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-puc-and-ercot-to-shield-texans-from-data-center-infrastructure-costs
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: quote
+  value: Data centers must operate in ways that reduce costs for residential electricity customers, do not drain water needed for our communities, and take into consideration the needs of our neighborhoods
+  speaker: Greg Abbott
+  span: “Data centers must operate in ways that reduce costs for residential electricity customers, do not drain water needed for our communities, and take into consideration the needs of our neighborhoods,” said Governor Abbott.
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-puc-and-ercot-to-shield-texans-from-data-center-infrastructure-costs
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: attribution
+  value: released the response
+  span: Governor Greg Abbott today released the response from the Public Utility Commission of Texas (PUCT) and the Electric Reliability Council of Texas (ERCOT) to his June 10 directive
+  url: https://gov.texas.gov/news/post/governor-abbott-announces-puc-and-ercot-actions-protecting-residential-ratepayers-from-data-center-costs
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c9
+  type: attribution
+  value: new interconnection screening process
+  span: Implemented a new interconnection screening process to prevent data centers from overburdening the grid.
+  url: https://gov.texas.gov/news/post/governor-abbott-announces-puc-and-ercot-actions-protecting-residential-ratepayers-from-data-center-costs
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c10
+  type: date
+  value: '2026-12-17'
+  span: Filed Date - 2026-12-17 03:39:28 PM Control Number - 58000
+  url: https://interchange.puc.texas.gov/Documents/58000_89_1711275.PDF
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c11
+  type: figure
+  value: 85%
+  span: Basing the LLMBD on the greater of 85%
+  url: https://interchange.puc.texas.gov/Documents/58000_89_1711275.PDF
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c12
+  type: figure
+  value: 15 years
+  span: Imposing the LLMBD on large load customers for a period of 15 years
+  url: https://interchange.puc.texas.gov/Documents/58000_89_1711275.PDF
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+related_events:
+- 2026-08-03--abbott-freezes-texas-data-center-grid-connections-ercot-audit
+- 2026-12-17--puct-requires-large-loads-pay-transmission-on-85-percent-of-contracted-peak-for-15-years
+corrections:
+- date: '2026-12-26'
+  was: The title said the utility commission must act to reduce residential transmission costs by July 31.
+  now: The letter directed the commission to initiate action by July 31.
+  why: https://gov.texas.gov/news/post/governor-abbott-directs-puc-and-ercot-to-shield-texans-from-data-center-infrastructure-costs
+  found_by: research worker 1226g-f
+- date: '2026-12-26'
+  was: The entry tied the directive to a named rulemaking and the SB 6 deadline, compared it with Virginia, and drew conclusions about its political effect.
+  now: 'Removed: no cited source supports those links.'
+  why: https://gov.texas.gov/news/post/governor-abbott-directs-puc-and-ercot-to-shield-texans-from-data-center-infrastructure-costs
+  found_by: research worker 1226g-f
 ---
 
-## Opening
+Gov. Greg Abbott directed the Public Utility Commission of Texas (PUC) and the Electric Reliability Council of Texas (ERCOT) on June 10 to protect residential ratepayers from the costs of data center expansion. He told the PUC it must require data centers to fully fund the costs of electric infrastructure needed to serve their operations. He told both to submit a joint memorandum by July 17, 2026. He told the PUC to initiate action to reduce residential transmission costs by July 31, 2026.
 
-On June 10, 2026, Governor Greg Abbott sent a directive to the Public Utility Commission of Texas (PUCT) and ERCOT requiring data centers to fully fund the costs of electric infrastructure needed to serve their operations and ordering PUCT to initiate action to reduce residential transmission costs by July 31, 2026. The directive is the most direct gubernatorial intervention in the SB 6 implementation timeline and accelerates the administrative 4CP rulemaking in PUCT Project 58484.
+"Data centers must operate in ways that reduce costs for residential electricity customers, do not drain water needed for our communities, and take into consideration the needs of our neighborhoods," Abbott said. He also pledged legislation requiring water-efficient cooling systems, usage reporting and the phasing out of outdated tax incentives.
 
-## What Happened / Key Facts
-
-**Three specific directives**:
-1. **Infrastructure cost mandate**: PUCT must require data centers to "fully fund the costs of electric infrastructure needed to serve their operations" — framing the requirement as a condition of grid interconnection
-2. **Joint memo**: PUCT and ERCOT must jointly identify additional protective actions under existing authority and submit findings to the Office of the Governor by July 17, 2026
-3. **Transmission cost reduction**: PUCT must "initiate action to reduce residential ratepayers' transmission costs" by July 31, 2026
-
-**Abbott's quoted statement**: "The rapid scale of data center development requires oversight to ensure everyday Texans are not burdened with the costs of infrastructure driven by data center expansion."
-
-**Legislative commitment**: Abbott pledged to bring legislation in the 90th session (beginning January 2027) to codify:
-- Requirements for data centers to fund their own infrastructure and "contribute to electric supply, not just demand"
-- Water-efficient cooling mandates and usage reporting requirements
-- Repeal of data center financial incentives and tax exemptions
-- Community protections (setbacks, noise reduction)
-
-**No dollar amounts specified**: The directive contains no quantified targets for residential bill reduction or infrastructure cost recovery.
-
-**Connection to Project 58484**: The July 31 PUCT transmission cost reduction deadline falls within the December 31, 2026 final-rule window mandated by SB 6 for 4CP methodology reform. Abbott's directive is an administrative acceleration of actions PUCT was already required to take under the statute, but without a stated dollar target.
-
-## Why This Event Matters
-
-The Abbott directive closes the "political will" gap on the Texas transmission cost-allocation reform. When SB 6 mandated PUCT to review and potentially replace the 4CP methodology by December 31, 2026, it left timing within that window to PUCT's discretion. The June 10 directive compresses the timeline — the July 31 transmission cost action deadline means PUCT must act within 51 days of the directive, well before the year-end statutory deadline.
-
-The legislative commitment for the 90th session (January 2027) signals that if PUCT's administrative action proves insufficient, Abbott intends to bring statutory teeth on infrastructure cost allocation, tax exemption repeal, and water-efficiency mandates. The specific inclusion of "repeal financial incentives and tax exemptions" is the first executive signal that Texas's data center incentive structure may be revised alongside the grid-discipline framework.
-
-## Broader Context
-
-Abbott's directive comes three months after the PUCT issued its draft report in Project 58484 (March 16, 2026) recommending six changes to the 4CP methodology. The April 13, 2026 comment period on that draft has closed; the Commission was expected to review comments and move toward a final report and final rules. The June 10 directive adds gubernatorial pressure to accelerate that schedule.
-
-The Texas directive parallels — but is distinct from — Virginia Governor Spanberger's engagement with the Virginia SCC's data center rate proceedings (SB 253 / HB 1393 signed July 1, 2026). Both governors are acting in response to residential ratepayer pressure, but through different mechanisms: Virginia's action is legislative (cost-shift statute), while Abbott's is administrative (directive to regulators).
-
-## Research Gaps
-
-- [ ] PUCT and ERCOT joint memo due July 17, 2026 — contents not yet public; document when released
-- [ ] PUCT action on transmission cost reduction by July 31, 2026 — specific measure not yet determined
-- [ ] Whether the 90th session legislation materializes and what form it takes
-- [ ] Response from data center industry associations and individual hyperscalers to the directive
-
-## Related Entries
-
-- [[2026-03-16--puct-project-58484-4cp-transmission-cost-draft-report]]
-- [[2025-06-20--texas-sb-6-large-load-interconnection-signed]]
-- [[texas-4cp-transmission-cost-allocation-reform]]
-- [[ai-datacenter-cost-shift-by-design-socialization-channels]]
-- [[ai-datacenter-grid-strain-ratepayer-cost-shift-named-state-quantification]]
-- [[epic-inv6-energy-systems-convergent-demand-shock]]
+Abbott later released the agencies' response. It listed actions taken and underway, including a new interconnection screening process. A later PUC order sets a large load customer's minimum billing demand as the greater of 85% of contracted peak demand or other measures of its own peak use, for 15 years.

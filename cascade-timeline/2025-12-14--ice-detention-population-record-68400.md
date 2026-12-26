@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-12-14--ice-detention-population-record-68400
 date: '2025-12-14'
-title: "ICE Detention Population Passes 68,400, a Record High"
+title: "ICE Detention Population Passes 68,400, a Record at the Time"
 importance: 7
 status: confirmed
 actors:
@@ -60,9 +60,15 @@ related_events:
 coverage:
   - url: https://theramm.substack.com/p/the-mercenaries-gardaworld-kvg-and
     title: "The Mercenaries: GardaWorld, KVG, and the $1.35 Billion Nobody Was Watching"
+corrections:
+- date: '2026-12-26'
+  was: "Gave 68,442 as the previous high."
+  now: "68,442 is the mid-December count itself. The previous count was 65,735."
+  why: "TRAC's table of ICE detention data"
+  found_by: "research worker 1226g-g"
 ---
 
-According to the Guardian, which used ICE's biweekly published data, ICE held more than 68,400 people in immigration detention as of December 14, 2025. The Guardian said this was a new record, breaking the previous high set at the beginning of December. TRAC, as cited by researcher Austin Kocher, put the previous high at 68,442 on December 13.
+According to the Guardian, which used ICE's biweekly published data, ICE held more than 68,400 people in immigration detention as of December 14, 2025. The Guardian said this was a new record, breaking the previous high set at the beginning of December. TRAC's table of ICE data puts this count at 68,442, up from 65,735 two weeks earlier. The record did not last: TRAC's table shows 70,766 in January 2026.
 
 CBS News reported on November 6 that ICE held about 39,000 people when Trump took office in January 2025, and that the population had grown nearly 70% by then, to about 66,000. Against that same January baseline, 68,400 is a rise of roughly 75%. That percentage is our arithmetic on CBS's baseline, not a figure any of the sources states. CBS also reported that the earlier high was about 56,000, in 2019, during Trump's first term, according to figures compiled by Syracuse University researchers.
 

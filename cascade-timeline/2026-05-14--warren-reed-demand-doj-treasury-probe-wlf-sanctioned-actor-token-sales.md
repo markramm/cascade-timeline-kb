@@ -32,7 +32,7 @@ sources:
 date_is_publication_date: true
 related:
 - 2026-02-26--warren-grills-gould-wlfi-uae-disclosure-hearing
-- 2026-05-21--wlf-nears-occ-conditional-approval-national-trust-bank-charter-usd1
+- 2026-05-07--wlf-nears-occ-conditional-approval-national-trust-bank-charter-usd1
 event_date_claim: c1
 verification: source-verified
 claims:

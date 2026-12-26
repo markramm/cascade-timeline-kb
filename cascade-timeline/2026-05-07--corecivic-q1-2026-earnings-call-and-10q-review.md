@@ -186,6 +186,6 @@ The Q1 2026 results confirm the architectural pattern documented in [[warehouse-
 - [[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]
 - [[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]]
 - [[2026-04-20--wypr-exposes-williamsport-wexmac-contracting-method]]
-- [[2025-10-05--corecivic-wins-300-million-ice-contracts]]
+- [[2025-10-01--corecivic-wins-300-million-ice-contracts]]
 - [[warehouse-fungibility-and-the-detention-hedge]]
 - [[goldman-352m-fundrise-portfolio-dhs-cross-reference]]

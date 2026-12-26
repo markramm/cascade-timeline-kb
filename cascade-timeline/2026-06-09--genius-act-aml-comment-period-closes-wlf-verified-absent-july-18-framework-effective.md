@@ -43,7 +43,7 @@ sources:
 related:
 - 2026-04-10--genius-act-aml-sanctions-comment-docket-open
 - 2026-04-01--occ-12-cfr-5-20-amendment-trust-bank-chartering-rule-effective
-- 2026-05-21--wlf-nears-occ-conditional-approval-national-trust-bank-charter-usd1
+- 2026-05-07--wlf-nears-occ-conditional-approval-national-trust-bank-charter-usd1
 - 2025-07-18--trump-signs-landmark-genius-act-hailing-exciting-new-frontie
 - 2026-01-07--world-liberty-financial-occ-bank-charter-application
 event_date_claim: c1

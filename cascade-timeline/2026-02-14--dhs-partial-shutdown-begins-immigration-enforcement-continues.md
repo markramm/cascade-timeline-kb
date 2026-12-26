@@ -15,6 +15,11 @@ tags:
 - government-shutdown
 - ice
 sources:
+- title: Public Law 119-86, Homeland Security and Further Additional Continuing Appropriations Act, 2026
+  url: https://www.govinfo.gov/content/pkg/PLAW-119publ86/html/PLAW-119publ86.htm
+  outlet: GovInfo
+  date: '2026-04-30'
+  tier: 1
 - title: 5 things to know about the shutdown at the Department of Homeland Security
   url: https://www.npr.org/2026/02/14/nx-s1-5713914/department-of-homeland-security-shutdown
   outlet: NPR
@@ -142,7 +147,16 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-23'
-source_published_date: '2026-02-14'
+- id: c12
+  type: date
+  value: April 30, 2026
+  qualifier: ''
+  span: 'Approved April 30, 2026. LEGISLATIVE HISTORY--H.R. 7147:'
+  url: https://www.govinfo.gov/content/pkg/PLAW-119publ86/html/PLAW-119publ86.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
 event_date_claim: c1
 corrections:
 - date: '2026-12-23'
@@ -155,3 +169,5 @@ A partial shutdown of the Department of Homeland Security took effect early on S
 The leaders of ICE and Customs and Border Protection told lawmakers their agencies would likely not see significant impact on enforcement operations. NPR reported that ICE and Customs and Border Protection had each received more than $70 billion from Congress the previous summer. ICE Acting Director Todd Lyons said the shutdown could affect work on transnational crime, but noted no impact on immigration operations. PBS reported that about 95% of Transportation Security Administration workers were deemed essential and had to keep working.
 
 Before the shutdown began, Senate Minority Leader Chuck Schumer had said that without legislation the administration's end of the Minnesota surge "could be reversed tomorrow on a whim."
+
+The lapse ended with an appropriations law approved April 30, 2026.

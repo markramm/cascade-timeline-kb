@@ -2,124 +2,210 @@
 type: timeline_event
 id: 2026-04-20--wypr-exposes-williamsport-wexmac-contracting-method
 date: '2026-04-20'
-title: "WYPR Reports WEXMAC 'Allowed DHS to Buy' $102.4M Williamsport MD Warehouse; $113M Retrofit and Up to $650M in Potential Add-On Work"
+title: WYPR Reports That a Navy Contract Vehicle, WEXMAC, Let DHS Buy and Retrofit the Williamsport Warehouse; Record Shows SK2 Contract Was Signed Outside Any Competition
 importance: 8
 status: confirmed
 tags:
-  - wypr
-  - williamsport-md
-  - wexmac
-  - navy-procurement-bypass
-  - ice-detention
-  - project-saltbox
-  - congressional-oversight
-  - warren-shaheen
-  - wexmac-titus
+- wypr
+- williamsport-md
+- wexmac
+- wexmac-titus
+- ice-detention
+- project-saltbox
+- congressional-oversight
+- warren-shaheen
 actors:
-  - Todd Lyons
-  - Elizabeth Warren
-  - Jeanne Shaheen
-  - Anthony Brown
-  - Michael Wriston
-  - Project Salt Box
-  - Department of Homeland Security
-  - U.S. Navy
-  - Judge Brenden Hurson
-sources:
-  - title: "An obscure contracting method allowed ICE to secretly buy a warehouse in Maryland"
-    url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
-    publisher: WYPR (Baltimore NPR)
-    date: '2026-04-20'
-    tier: 1
-  - title: "USAspending award record, ICE definitive contract 70CMSW26C00000002 (SK2)"
-    url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CMSW26C00000002_7012_-NONE-_-NONE-/
-    publisher: USAspending.gov
-    date: '2026-12-23'
-    tier: 1
-  - title: "USAspending award record, KVG order 70CDCR26FR0000035"
-    url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000035_7012_N0002325D0048_9700/
-    publisher: USAspending.gov
-    date: '2026-12-23'
-    tier: 1
+- WYPR
+- Michael Wriston
+- Project Salt Box
+- Elizabeth Warren
+- Jeanne Shaheen
+- Department of Homeland Security
+- ICE
+- U.S. Navy
+- SK2 LLC
+- KVG LLC
 capture_lanes:
-  - Corporate Capture
-  - Military-Industrial Complex
-  - Legislative Capture
+- Corporate Capture
+- Military-Industrial Complex
+- Legislative Capture
+sources:
+- title: An obscure contracting method allowed ICE to secretly buy a warehouse in Maryland
+  url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
+  publisher: WYPR
+  date: '2026-04-20'
+  tier: 2
+- title: USAspending award record, ICE contract 70CMSW26C00000002 (SK2)
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CMSW26C00000002_7012_-NONE-_-NONE-/
+  publisher: USAspending.gov
+  date: '2026-12-26'
+  tier: 1
+- title: USAspending award record, KVG order 70CDCR26FR0000035
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000035_7012_N0002325D0048_9700/
+  publisher: USAspending.gov
+  date: '2026-12-26'
+  tier: 1
 coverage:
-  - url: https://theramm.substack.com/p/detention-pipeline-the-may-inflection
-    title: "Detention Pipeline: The May Inflection"
-    date: '2026-05-05'
-    publication: theramm
+- url: https://theramm.substack.com/p/detention-pipeline-the-may-inflection
+  title: 'Detention Pipeline: The May Inflection'
+  date: '2026-05-05'
+  publication: theramm
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: April 20, 2026
+  span: Published April 20, 2026 at 1:28 PM EDT
+  url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: quote
+  value: The method allowed DHS to buy a $102 million warehouse, award a $113 million contract to retrofit it into a detention facility and nearly $650 million in add on work without the public knowing until the very end of the process.
+  span: The method allowed DHS to buy a $102 million warehouse, award a $113 million contract to retrofit it into a detention facility and nearly $650 million in add on work without the public knowing until the very end of the process.
+  url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: quote
+  value: DHS hired SK2
+  span: Using the contracting method, DHS hired SK2
+  url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: quote
+  value: intensely fast way
+  span: “It gives them this intensely fast way of just expediting the procurement process
+  url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: quote
+  value: sidestep the full federal acquisition process
+  span: “This contract vehicle uses Navy resources to provide domestic support to ICE, allowing DHS to sidestep the full federal acquisition process and fast-track the construction of migrant detention centers,”
+  url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: quote
+  value: '"parent_award":null'
+  span: '"parent_award":null,"latest_transaction_contract_data":{"idv_type_description":null,"type_of_idc_description":null,"referenced_idv_agency_iden":null,"referenced_idv_agency_desc":null,"solicitation_identifier":null,"solicitation_procedures":"SSS","number_of_offers_received":"1","extent_competed":"C","type_set_aside":"NONE","type_set_aside_description":"NO SET ASIDE USED.","evaluated_preference":"NONE","fed_biz_opps":"N","fed_biz_opps_description":"NO","small_business_competitive":false,"product_or_service_code":"B513","naics":"531210","naics_description":"OFFICES OF REAL ESTATE AGENTS AND BROKERS","sea_transportation":null,"clinger_cohen_act_planning":"N","labor_standards":"N","cost_or_pricing_data":"N","domestic_or_foreign_entity":"A","foreign_funding":"X","major_program":null,"program_acronym":null,"subcontracting_plan":"B","multi_year_contract":"N","consolidated_contract":"D","type_of_contract_pricing":"J","national_interest_action":null,"multiple_or_single_award_description":null,"solicitation_procedures_description":"ONLY
+    ONE SOURCE","extent_competed_description":"NOT COMPETED"'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CMSW26C00000002_7012_-NONE-_-NONE-/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: quote
+  value: NOT COMPETED
+  span: '"solicitation_procedures_description":"ONLY ONE SOURCE","extent_competed_description":"NOT COMPETED","other_than_full_and_open":"ONE","other_than_full_and_open_description":"ONLY ONE SOURCE-OTHER'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CMSW26C00000002_7012_-NONE-_-NONE-/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: figure
+  value: '4'
+  span: '"referenced_idv_agency_desc":"DEPT OF DEFENSE","solicitation_identifier":null,"solicitation_procedures":"MAFO","number_of_offers_received":"4"'
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_70CDCR26FR0000035_7012_N0002325D0048_9700/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c9
+  type: figure
+  value: $641.8 million
+  span: to KVG LLC, with a “potential award amount” of $641.8 million.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.600507/gov.uscourts.mdd.600507.43.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c10
+  type: figure
+  value: $113.1 million
+  span: The contract purports to have already obligated $113.1 million
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.600507/gov.uscourts.mdd.600507.43.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c11
+  type: figure
+  value: $102 million
+  span: The method allowed DHS to buy a $102 million warehouse, award a $113 million contract
+  url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c12
+  type: figure
+  value: $113 million
+  span: The method allowed DHS to buy a $102 million warehouse, award a $113 million contract
+  url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c13
+  type: figure
+  value: $650 million
+  span: facility and nearly $650 million in add on work without the public knowing until the very end of the process.
+  url: https://www.wypr.org/wypr-news/2026-04-20/an-obscure-contracting-method-allowed-ice-to-secretly-buy-a-warehouse-in-maryland
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
 corrections:
 - date: '2026-12-23'
-  was: "WEXMAC is the method DHS used to acquire the Williamsport warehouse; it bypasses FAR competitive bidding."
-  now: "Attributed to WYPR, with what the award records show: SK2's ICE contract has no parent vehicle; KVG's WEXMAC order was competed."
-  why: "USAspending awards 70CMSW26C00000002 (no parent vehicle, not competed) and 70CDCR26FR0000035 (4 offers, full and open)."
-  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
+  was: WEXMAC is the method DHS used to acquire the Williamsport warehouse; it bypasses FAR competitive bidding.
+  now: 'Attributed to WYPR, with what the award records show: SK2''s ICE contract has no parent vehicle; KVG''s WEXMAC order was competed.'
+  why: USAspending awards 70CMSW26C00000002 (no parent vehicle, not competed) and 70CDCR26FR0000035 (4 offers, full and open).
+  found_by: research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac
+- date: '2026-12-26'
+  was: Purchase of $102.4 million, a $113 million retrofit and up to about $650 million of further add-on work, a combined cost above $865 million.
+  now: KVG's order is worth up to $641.8 million with all options, including the $113 million already obligated. The two cannot be added.
+  why: USAspending award 70CDCR26FR0000035.
+  found_by: research worker 1226g-a
+- date: '2026-12-26'
+  was: The project cost exceeded several HHS sub-agencies, the court order set a precedent, Project Salt Box was the de facto watchdog for the mechanism, and the Warren-Shaheen letter was framed to set up an Armed Services investigation.
+  now: Removed. No source read supports them.
+  why: WYPR, April 20, 2026.
+  found_by: research worker 1226g-a
+- date: '2026-12-26'
+  was: The judge was named Brenden Hurson, and a local organizer was named Patrick Datillio.
+  now: The judge is Brendan A. Hurson. The organizer is no longer named.
+  why: D. Md. 1:26-cv-00733 ECF 42.
+  found_by: research worker 1226g-a
 ---
 
-On April 20, 2026, WYPR (Baltimore's NPR station) published an exposé on the Worldwide Expeditionary Multiple Award Contract (WEXMAC) procurement method. WYPR reported that the method "allowed DHS to buy" the Williamsport, Maryland warehouse and that DHS hired SK2 through it. The award record does not show that for SK2's acquisition-services contract: ICE signed it itself, with no parent vehicle, and did not compete it. KVG's renovation order was a WEXMAC order and drew four offers. No record we hold shows the purchase went through WEXMAC-TITUS; the purchase agreement is unread. The article documents the specific financial scale and the Navy-to-DHS contracting-authority transfer that is the core procedural capture mechanism under Investigation 1.
+WYPR, Baltimore's NPR station, reported on April 20, 2026, on the Worldwide Expeditionary Multiple Award Contract, or WEXMAC, a Navy contract vehicle that DHS has used for detention work.
 
-## Financial Scale Documented
+WYPR reported: "The method allowed DHS to buy a $102 million warehouse, award a $113 million contract to retrofit it into a detention facility and nearly $650 million in add on work without the public knowing until the very end of the process."
 
-- **Purchase price**: $102.4 million (Williamsport warehouse, near Hagerstown, Washington County, MD)
-- **Retrofit contract**: $113 million
-- **Potential total add-on work**: up to **~$650 million**
-- Combined project cost: potentially exceeds **$865 million** at a single site
+WYPR also reported that DHS used the method to hire SK2, a brokerage firm, to find buildings.
 
-## The WEXMAC Contracting Method
+The federal award record for SK2's ICE contract does not bear that out. It names no parent contract, and it marks the contract as not competed, with only one source.
 
-**WEXMAC** = **Worldwide Expeditionary Multiple Award Contract**. Originally designed and administered by the Navy for military emergency responses at forward operating bases. The Trump administration repurposed it for domestic ICE detention facility procurement — specifically, the TITUS extension (WEXMAC-TITUS) that the Warren-Raskin letter cited by name.
+KVG's renovation order was placed under a WEXMAC contract, and its record lists 4 offers.
 
-Why WEXMAC matters structurally:
-1. **Sidesteps the full federal acquisition process**, in Senators Warren and Shaheen's words. The Williamsport renovation order was competed among vehicle holders, with four offers.
-2. **Uses Navy contracting resources for DHS purposes** — a cross-agency authority transfer not historically supported by the contracting vehicle's charter
-3. **Enables rapid acquisition** of properties and services that would normally take months under standard FAR procurement
-4. **Is subject to limited public disclosure** — the Warren-Raskin letter notes "non-disclosure agreements on transaction details"
+A federal judge's opinion put the potential award amount at $641.8 million, with $113.1 million purportedly obligated.
 
-## Named Principal Figures
+Michael Wriston, co-founder of the watchdog Project Salt Box, told WYPR the vehicle gives the government a very fast way to procure and stand up detention facilities.
 
-- **Michael Wriston** — former defense intelligence professional, co-founder of **Project Salt Box** (volunteer research organization tracking ICE warehouse buildout). Principal source for investigators cataloguing the WEXMAC-TITUS portfolio
-- **Patrick Datillio** — founder of Hagerstown Rapid Response Network (local resistance organization)
-- **Aaron Reichlin Melnick** — senior fellow, American Immigration Council
-- **Todd Lyons** — Acting ICE Director (previously quoted describing the vision as "Amazon Prime, but with human beings")
-- **Anthony Brown** — Maryland Attorney General, lead state litigant
-- **Judge Brenden Hurson** — U.S. District Court (issued the April 15, 2026 order pausing Williamsport work)
-- **Elizabeth Warren** and **Jeanne Shaheen** — senators who separately wrote to the Defense Department last month (from Warren-Shaheen letter, March 2026) expressing concern that "this contract vehicle uses Navy resources to provide domestic support to ICE, allowing DHS to sidestep the full federal acquisition process"
-
-## The Warren-Shaheen DoD Inquiry
-
-Distinct from the Warren-Raskin March 29 letter to six contractors, the Warren-Shaheen letter to the Defense Department addressed the procurement-vehicle abuse directly. The WYPR piece confirms this inquiry is in progress separately from the contractor-side inquiry and that the senators have framed WEXMAC as a Navy-resource-misallocation question — a framing designed to establish standing for potential Armed Services Committee investigation rather than solely appropriations-committee review.
-
-## Why This Event Matters
-
-Three structural implications:
-
-1. **The $865M-plus single-site figure reframes the scale** of the detention buildout — the Williamsport site alone could cost more than the combined 2026 fiscal-year funding for several entire HHS sub-agencies. The project cost is no longer a real-estate transaction plus a buildout; it is a military-scale construction program operating under a repurposed military procurement authority.
-
-2. **Project Salt Box is the documentary clearinghouse for the WEXMAC-TITUS investigation** — Wriston's volunteer organization has been tracking the warehouse-to-detention pipeline since mid-2025, and WYPR's reliance on it as principal source confirms it as the de facto civilian watchdog for this contracting mechanism.
-
-3. **The April 15 court order on the Williamsport site creates a federal-judicial precedent** that may apply to other detention warehouses where state AGs pursue similar claims. Maryland's legal strategy (environmental, economic, public-health-and-safety framing) may become a template.
-
-## Relationship to the Warren-Raskin Inquiry
-
-WYPR's April 20 piece — published seven days after the Warren-Raskin contractor-response deadline — did NOT document any contractor public responses to the Warren-Raskin letter. The continuing gap in publicly-available contractor responses is consistent with the standard pattern for voluntary-inquiry letters: companies typically reply privately to the senators rather than publicly, with any public implications surfacing only in subsequent SEC filings, quarterly earnings calls, or congressional hearings.
-
-## Research Gaps
-
-- [ ] Full text of the Warren-Shaheen DoD letter (date, co-signatories, specific questions to the Navy and DoD)
-- [ ] The April 15, 2026 Maryland court order — full text, specific injunctive relief, appeal status
-- [ ] Maryland AG Brown's full legal theory and the statutes invoked
-- [ ] Whether the $650M "potential add-on work" at Williamsport will actually be executed at the 542-bed reduced capacity, or whether the scope shrinks proportionally
-- [ ] Other detention-warehouse sites where similar state-AG lawsuits may be in development
-- [ ] Project Salt Box's full site inventory — available publicly; needs KB integration
-
-## Related Entries
-
-- [[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]]
-- [[2026-03-29--warren-raskin-letter-52-lawmakers-detention-contractors]]
-- [[2026-01-29--dhs-purchases-blue-owl-tremont-warehouse]] — parallel Tremont PA WEXMAC transaction
-- [[2026-03-25--choctaw-nation-purchases-durant-warehouse]] — parallel Oklahoma community response
-- [[warehouse-fungibility-and-the-detention-hedge]]
-- [[project-salt-box]] — *needs entry*
-- [[warren-shaheen-dod-wexmac-letter]] — *needs entry (timeline)*
+WYPR quoted a letter from Sens. Elizabeth Warren and Jeanne Shaheen to the Defense Department, which said the vehicle allows DHS to "sidestep the full federal acquisition process".
