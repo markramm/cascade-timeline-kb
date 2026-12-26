@@ -85,6 +85,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c2
   type: quote
   value: unsupervised, wholesale
@@ -93,6 +95,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c3
   type: quote
   value: the Court will conduct the review itself
@@ -101,6 +105,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c4
   type: quote
   value: without authorizing an unrestrained search and violating Movants’ First Amendment and attorney-client privileges
@@ -109,6 +115,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c5
   type: quote
   value: equivalent of leaving the government’s fox in charge of the Washington Post’s henhouse
@@ -117,6 +125,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c6
   type: quote
   value: seriously undermined the Court’s confidence
@@ -125,6 +135,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c7
   type: figure
   value: two laptops, one mobile phone
@@ -133,6 +145,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c8
   type: attribution
   value: suspect exception applied
@@ -141,6 +155,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c9
   type: quote
   value: DENIES without prejudice
@@ -149,6 +165,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c11
   type: quote
   value: inconsistent with the separation of powers
@@ -157,6 +175,8 @@ claims:
   url: https://www.rcfp.org/files/f6352a072e73f874a8839d736a36e4ff4f05838f.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c12
   type: quote
   value: OVERRULED
@@ -165,6 +185,8 @@ claims:
   url: https://www.rcfp.org/files/f6352a072e73f874a8839d736a36e4ff4f05838f.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c13
   type: attribution
   value: status of devices
@@ -173,6 +195,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.588771/gov.uscourts.vaed.588771.187.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c14
   type: date
   value: October 23, 2026
@@ -181,6 +205,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.588771/gov.uscourts.vaed.588771.187.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c16
   type: date
   value: Feb. 24, 2026
@@ -189,6 +215,8 @@ claims:
   url: https://pressfreedomtracker.us/all-incidents/washington-post-reporters-home-searched-by-fbi-devices-seized/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c17
   type: date
   value: January 14, 2026
@@ -197,6 +225,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c18
   type: date
   value: May 4, 2026
@@ -205,6 +235,8 @@ claims:
   url: https://reporterscommittee.org/briefs-comments/in-re-search-natanson
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c19
   type: date
   value: October 30, 2026
@@ -213,6 +245,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.vaed.588771/gov.uscourts.vaed.588771.187.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c20
   type: date
   value: February 20, 2026
@@ -221,6 +255,8 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c15
   type: attribution
   value: Privacy Protection Act
@@ -229,6 +265,9 @@ claims:
   url: https://www.rcfp.org/files/62925ed7f91398c745f7c44f2e42c30e93d93bb2.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+verification: source-verified
 ---
 
 On February 24, 2026, U.S. Magistrate Judge William B. Porter rejected the Justice Department's request to let a government filter team search the devices seized from Washington Post reporter Hannah Natanson. He refused an "unsupervised, wholesale" search of the data and ruled that "the Court will conduct the review itself." He said the court would gather what the government needs "without authorizing an unrestrained search and violating Movants’ First Amendment and attorney-client privileges." The movants were Natanson and the Post.

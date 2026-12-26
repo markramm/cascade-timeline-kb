@@ -82,6 +82,8 @@ claims:
   url: https://theintercept.com/2026/07/01/ice-court-order-arrests/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c2
   type: date
   value: Monday
@@ -90,6 +92,8 @@ claims:
   url: https://theintercept.com/2026/07/01/ice-court-order-arrests/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c3
   type: attribution
   value: first grave violations
@@ -98,6 +102,8 @@ claims:
   url: https://theintercept.com/2026/07/01/ice-court-order-arrests/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c4
   type: attribution
   value: denied that the agency had violated any court order
@@ -106,6 +112,8 @@ claims:
   url: https://theintercept.com/2026/07/01/ice-court-order-arrests/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c5
   type: attribution
   value: trespassing
@@ -114,6 +122,8 @@ claims:
   url: https://theintercept.com/2026/07/01/ice-court-order-arrests/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c6
   type: figure
   value: just two arrests
@@ -122,6 +132,8 @@ claims:
   url: https://theintercept.com/2026/07/01/ice-court-order-arrests/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c7
   type: attribution
   value: transferred to detention centers
@@ -130,6 +142,8 @@ claims:
   url: https://theintercept.com/2026/07/01/ice-court-order-arrests/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c8
   type: attribution
   value: habeas corpus
@@ -138,6 +152,8 @@ claims:
   url: https://theintercept.com/2026/07/01/ice-court-order-arrests/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c9
   type: figure
   value: 26 Federal Plaza, 201 Varick Street, and 290 Broadway
@@ -146,6 +162,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.646893/gov.uscourts.nysd.646893.90.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c10
   type: date
   value: May 18, 2026
@@ -154,6 +172,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.646893/gov.uscourts.nysd.646893.90.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c11
   type: date
   value: June 23, 2026
@@ -162,6 +182,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.cand.453807/gov.uscourts.cand.453807.205.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c13
   type: date
   value: September 30, 2026
@@ -170,6 +192,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867.8.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c14
   type: date
   value: December 4, 2026
@@ -178,6 +202,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867.8.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c15
   type: posture
   value: have not been stayed
@@ -186,6 +212,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867.8.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c16
   type: date
   value: July 2, 2026
@@ -194,6 +222,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867.8.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c17
   type: date
   value: January 11, 2027
@@ -202,6 +232,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867.8.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c20
   type: figure
   value: three people
@@ -210,6 +242,8 @@ claims:
   url: https://theintercept.com/2026/07/01/ice-court-order-arrests/
   read: fetched
   source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c21
   type: posture
   value: notice of appeal
@@ -218,6 +252,8 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867.8.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
 - id: c22
   type: posture
   value: briefing
@@ -226,6 +262,9 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867/gov.uscourts.ca2.208d6e94-fea4-4b0c-8884-f9f54328e867.8.0.pdf
   read: fetched
   source_kind: primary
+  outcome: verified
+  checked: '2026-12-25'
+verification: source-verified
 ---
 
 On the Thursday before The Intercept’s report, U.S. Immigration and Customs Enforcement (ICE) agents arrested an Ecuadorian man at an immigration court at 26 Federal Plaza in Manhattan and a Dominican man at another at 290 Broadway; the report said that on Monday agents detained a third man, from Guatemala, at 290 Broadway. ICE records showed all three had since been moved to detention centers.
