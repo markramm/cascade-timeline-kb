@@ -2,85 +2,173 @@
 type: timeline_event
 id: 2019-07-30--bb-and-others-v-doha-bank-uk-filing
 date: '2019-07-30'
-title: "BB and Others v Al-Khayyat and Others — Claim Form Issued in England and Wales High Court (QB-2019-002712)"
+title: Eight Syrians File High Court Claim Accusing Al-Khayyat Brothers and Doha Bank Over al-Nusra Front Funding
 importance: 7
 status: confirmed
 tags:
-  - uk-high-court
-  - queens-bench-division
-  - terrorism-financing-litigation
-  - al-khayyat-brothers
-  - doha-bank
-  - al-nusra-front
-  - syria
-  - qatar
-  - qb-2019-002712
+- uk-high-court
+- terrorism-financing-litigation
+- al-khayyat-brothers
+- doha-bank
+- al-nusra-front
+- syria
+- qatar
+- qb-2019-002712
 actors:
-  - Moutaz Al-Khayyat
-  - Ramez Al-Khayyat
-  - Doha Bank Ltd
-  - England and Wales High Court (Queen's Bench Division)
+- Moutaz Al-Khayyat
+- Ramez Al-Khayyat
+- Doha Bank
 sources:
-  - title: "BB and Others v Doha Bank Ltd [2023] EWCA Civ 253 (Court of Appeal, Civil Division, 8 March 2023)"
-    url: https://vlex.co.uk/vid/bb-and-others-v-926495952
-    publisher: England and Wales Court of Appeal (Civil Division)
-    date: '2023-03-08'
-    tier: 0
-  - title: "Qatari tycoon brothers and Doha Bank sued for funding Syrian militants"
-    url: https://www.arabnews.com/node/1537031/amp
-    publisher: Arab News
-    date: '2019-08-14'
-    tier: 2
-  - title: "Doha Bank loses attempt to drop evidence of alleged witness intimidation"
-    url: https://www.thenationalnews.com/world/doha-bank-loses-attempt-to-drop-evidence-of-alleged-witness-intimidation-from-uk-high-court-case-1.1238640
-    publisher: The National
-    date: '2021'
-    tier: 2
+- title: BB and Others v Doha Bank Ltd [2023] EWCA Civ 253
+  url: https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/253
+  outlet: Court of Appeal of England and Wales (The National Archives)
+  date: '2023-03-08'
+  tier: 1
+- title: SNV & Ors v Moutaz Al Khayyat & Ors [2025] EWHC 3265 (KB)
+  url: https://caselaw.nationalarchives.gov.uk/ewhc/kb/2025/3265
+  outlet: High Court of England and Wales (The National Archives)
+  date: '2025-12-18'
+  tier: 1
+- title: Doha Bank fails in UK high court bid to strike out Syrian refugees' damages claim
+  url: https://www.thenationalnews.com/world/uk-news/2022/04/14/doha-bank-fails-in-uk-high-court-bid-to-strike-out-syrian-refugees-damages-claim/
+  outlet: The National
+  date: '2022-04-14'
+  tier: 2
+- title: Case against Syrian businessmen accused of funding Al Nusra Front dismissed
+  url: https://www.thenationalnews.com/news/uk/2026/01/05/case-against-syrian-businessmen-accused-of-funding-al-nusra-front-dismissed/
+  outlet: The National
+  date: '2026-01-05'
+  tier: 2
 capture_lanes:
-  - International Kleptocracy
+- International Kleptocracy
+corrections:
+- date: '2026-12-26'
+  was: The claim was procedurally dismissed on Jan. 5, 2026.
+  now: 'The claim ended earlier: some claimants discontinued and the rest had their claims struck out, the last in July 2024. The December 2025 ruling was on a separate claim by 330 people.'
+  why: 'Judgment, paras. 9 and 11: https://caselaw.nationalarchives.gov.uk/ewhc/kb/2025/3265'
+  found_by: random-sample rebuild of unsourced entries, 2026-12-26
+- date: '2026-12-26'
+  was: This was the only documented civil terrorism-financing proceeding against the brothers and the bank.
+  now: A second claim by 330 claimants was issued in 2020.
+  why: 'Judgment, paras. 5 and 8: https://caselaw.nationalarchives.gov.uk/ewhc/kb/2025/3265'
+  found_by: random-sample rebuild of unsourced entries, 2026-12-26
+- date: '2026-12-26'
+  was: The claim's pleadings were tied to the brothers as principal beneficiaries of the Caesar Act repeal, and a discovery record was said to remain.
+  now: 'Cut as unsupported: no source read supports either.'
+  why: 'Judgments: https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/253 and https://caselaw.nationalarchives.gov.uk/ewhc/kb/2025/3265'
+  found_by: random-sample rebuild of unsourced entries, 2026-12-26
+- date: '2026-12-26'
+  was: The filing date was established by the docket number cited in the 2023 appeal ruling.
+  now: The appeal ruling states the filing date and does not give the QB docket number.
+  why: 'Judgment: https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/253'
+  found_by: random-sample rebuild of unsourced entries, 2026-12-26
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: 30 July 2019
+  qualifier: ''
+  span: On 30 July 2019 the Claimants issued proceedings in the High Court
+  url: https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/253
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: figure
+  value: eight
+  qualifier: ''
+  span: a separate group of eight Syrians sued them in the High Court on the same basis.
+  url: https://www.thenationalnews.com/news/uk/2026/01/05/case-against-syrian-businessmen-accused-of-funding-al-nusra-front-dismissed/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: quote
+  value: allegedly financed
+  qualifier: ''
+  span: because (in the case of the Al Khayyat brothers) they allegedly financed, or (in the case of the Bank) it allegedly facilitated the making of payments to that organisation.
+  url: https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/253
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: quote
+  value: liable under Syrian law
+  qualifier: ''
+  span: on the basis that the Defendants are liable under Syrian law for the damage caused by the unlawful acts of the al-Nusra Front
+  url: https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/253
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: quote
+  value: Turkey and Lebanon
+  qualifier: ''
+  span: it is not an abuse of process for them to bring a claim based on the transfer of funds from the brothers’ own accounts or the accounts of their companies to Turkey and Lebanon and from there into the hands of the terrorists.
+  url: https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/253
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: quote
+  value: groundless
+  qualifier: ''
+  span: The bank has previously said the claim against it is groundless
+  url: https://www.thenationalnews.com/world/uk-news/2022/04/14/doha-bank-fails-in-uk-high-court-bid-to-strike-out-syrian-refugees-damages-claim/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: quote
+  value: denied all the “baseless” allegations
+  qualifier: ''
+  span: a spokesman for the Al Khayyats said they denied all the “baseless” allegations.
+  url: https://www.thenationalnews.com/world/uk-news/2022/04/14/doha-bank-fails-in-uk-high-court-bid-to-strike-out-syrian-refugees-damages-claim/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: quote
+  value: have yet to be served
+  qualifier: ''
+  span: The Al Khayyat brothers have yet to be served with the proceedings, and therefore have taken no active part in them to date.
+  url: https://caselaw.nationalarchives.gov.uk/ewca/civ/2023/253
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: e1
+  type: quote
+  value: discontinued or had their claims struck out
+  qualifier: ''
+  span: the claimants in the BB Proceedings variously discontinued or had their claims struck out.
+  url: https://caselaw.nationalarchives.gov.uk/ewhc/kb/2025/3265
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: e2
+  type: date
+  value: July 2024
+  qualifier: ''
+  span: Those claims effectively came to an end in July 2024 after being dismissed or abandoned.
+  url: https://www.thenationalnews.com/news/uk/2026/01/05/case-against-syrian-businessmen-accused-of-funding-al-nusra-front-dismissed/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+verification: source-verified
 ---
 
-On **July 30, 2019**, a claim form was issued in the Queen's Bench Division of the England and Wales High Court, case number **QB-2019-002712**, naming Moutaz Al-Khayyat, Ramez Al-Khayyat, and Doha Bank Limited as defendants in a civil terrorism-financing action. On subsequent appeal and strike-out motion practice, the case was styled ***BB and Others v Doha Bank Ltd*** ([2023] EWCA Civ 253).
+In July 2019, eight Syrians brought a claim in the High Court of England and Wales against Moutaz Al-Khayyat, Ramez Al-Khayyat and Doha Bank. The claimants alleged that the brothers financed the al-Nusra Front and that the bank facilitated payments to it, making them liable under Syrian law for damage the group caused. The claim was that funds moved from accounts of the brothers or their companies to Turkey and Lebanon and from there into the hands of the terrorists.
 
-## Jurisdictional Framing
+The bank has said the claim against it is groundless. A spokesman for the brothers said they denied all the "baseless" allegations.
 
-This is a **United Kingdom** civil proceeding under English terrorism-financing tort liability, **not** a U.S. Anti-Terrorism Act (18 U.S.C. § 2333) case. Earlier entries that described the 2019 matter as "U.S. federal ATA litigation" reflected a source-level error; the primary court-record citations confirm the UK venue. See Doha Bank for the full jurisdictional correction.
-
-## Parties
-
-**Claimants**: Eight anonymous Syrian citizens granted court-ordered anonymity, residing in Europe at the time of filing. A parallel subsequent filing added approximately 330 additional anonymous Syrian claimants.
-
-**Defendants**:
-1. Moutaz Al-Khayyat — first defendant
-2. Ramez Al-Khayyat — second defendant
-3. Doha Bank Ltd (Qatar-incorporated) — third defendant
-
-Mohamad Al-Khayyat, the third brother in the Power International Holding ownership architecture, was not named in the initial filing.
-
-## Allegations (Unadjudicated on the Merits)
-
-The claimants alleged liability under Syrian law for damages caused by the al-Nusra Front (a U.S.-designated foreign terrorist organization and al-Qaeda affiliate):
-
-- The Al-Khayyat brothers financed and/or assisted in financing al-Nusra Front through accounts held by them or associated entities at Doha Bank
-- Funds were routed from Doha-Bank-held accounts to accounts in Turkey and Lebanon, withdrawn as cash, and transported across the Syrian border for delivery to al-Nusra fighters
-- Doha Bank facilitated the transactions with actual or constructive knowledge
-- The al-Nusra Front operations funded in this manner caused the claimants' severe physical and psychiatric injuries, property destruction, loss of profits, and forcible displacement
-
-Doha Bank denied the allegations and characterized the claim as "groundless and without merit."
-
-## Why This Matters
-
-The 2019 filing established the only documented civil terrorism-financing proceeding against the Al-Khayyat brothers and their principal banking counterparty. Though procedurally dismissed on January 5, 2026 without a merits ruling (see [[2026-01-05--bb-v-doha-bank-dismissed-failure-to-prosecute]]), the discovery record, witness statements, and pleadings remain the only public adversarial documentation of the factual predicate that the same brothers — now the principal private-capital beneficiaries of the FY 2026 NDAA's Caesar Act repeal — had been accused of routing funds to a U.S.-designated foreign terrorist organization.
-
-The exact filing date (July 30, 2019) is established by the claim-form docket reference QB-2019-002712 cited in the 2023 Court of Appeal ruling. The claim was publicized in Arab News and other international outlets in mid-August 2019.
-
-## Related Entries
-
-- Doha Bank
-- [[al-khayyat-brothers]]
-- [[power-international-holding]]
-- [[2009-04--doha-bank-ny-fincen-occ-5m-bsa-penalty]]
-- [[2023-03-08--bb-v-doha-bank-court-of-appeal-state-immunity]]
-- [[2026-01-05--bb-v-doha-bank-dismissed-failure-to-prosecute]]
-- [[2025-12--caesar-act-repeal-fy2026-ndaa]]
-- [[2026-02-17--bloomberg-al-khayyat-syria-reconstruction]]
+The claimants in the case, known as the BB Proceedings, later discontinued or had their claims struck out; the claims effectively came to an end in July 2024. See [[2023-03-08--bb-v-doha-bank-court-of-appeal-state-immunity]] and [[2026-01-05--bb-v-doha-bank-dismissed-failure-to-prosecute]].
