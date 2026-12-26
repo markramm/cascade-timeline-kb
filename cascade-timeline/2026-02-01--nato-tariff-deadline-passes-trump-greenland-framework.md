@@ -1,10 +1,10 @@
 ---
 type: timeline_event
 id: 2026-02-01--nato-tariff-deadline-passes-trump-greenland-framework
-date: 2026-02-01
-status: confirmed
-title: NATO Tariff Deadline Passes After Trump Greenland Framework Agreement
+date: '2026-02-01'
+title: 'Superseded: No Event on February 1, 2026, Because Trump Had Already Dropped the Greenland Tariffs'
 importance: 7
+status: superseded
 actors:
 - Donald Trump
 - North Atlantic Treaty Organization
@@ -15,25 +15,21 @@ tags:
 - nato
 - greenland
 - tariffs
-sources:
-- url: https://www.nbcnews.com/business/economy/trump-pauses-greenland-tariffs-rcna255270
-  title: Trump pauses Greenland-linked tariffs on 8 European countries
-  outlet: NBC News
-  date: '2026-01-21'
-  tier: 2
-- url: https://fortune.com/2026/02/01/trumps-nato-fight-greenland-control-tariffs-alliance-long-term-damage/
-  title: Trump's fight with NATO over Greenland 'crossed a line that cannot be uncrossed' and weakens the alliance long term, expert says
-  outlet: Fortune
-  date: '2026-02-01'
-  tier: 2
 capture_lanes:
 - Democratic Erosion
+sources:
+- title: Trump says he reached Greenland deal 'framework' with NATO, backs off Europe tariffs
+  url: https://www.cnbc.com/2026/01/21/trump-tariffs-nato-greenland-davos.html
+  publisher: CNBC
+  date: '2026-01-21'
+  tier: 2
+superseded_by: 2026-01-21--trump-announces-greenland-framework-backs-off-tariffs-davos
+corrections:
+- date: '2026-12-26'
+  was: Recorded the passing of the February 1 tariff date as an event, and added polling, a think-tank assessment and unnamed NATO leaders' concerns.
+  now: Nothing was done on February 1. Trump withdrew the threatened tariffs on January 21.
+  why: 'CNBC, January 21: https://www.cnbc.com/2026/01/21/trump-tariffs-nato-greenland-davos.html'
+  found_by: tick 1226m entry rebuild
 ---
 
-February 1, 2026—the deadline Trump set for imposing 10% tariffs on eight NATO allies unless Denmark agreed to sell Greenland—passes without tariffs being implemented, following Trump's announcement of a vague "framework" agreement with NATO Secretary General Mark Rutte at Davos on January 21.
-
-However, security analysts warn that despite the temporary de-escalation, Trump's Greenland campaign has inflicted lasting damage on NATO. Experts note that even without force or sanctions being imposed, the most powerful NATO member openly challenging the territorial integrity, sovereignty, and political agency of another member represents a breach that "crossed a line that cannot be uncrossed" and weakens the alliance structurally.
-
-YouGov polling from February 2026 shows the crisis has led to a significant increase in Western Europeans holding unfavorable opinions of the United States, with only 16% of EU citizens now viewing the United States as an ally, while 20% see Washington as a rival or adversary. The European Council on Foreign Relations characterizes this shift as a fundamental reorientation of European threat perception.
-
-The framework agreement remains undefined beyond vague references to Arctic security cooperation and U.S. access to Greenland installations "for infinity." No formal document has been produced, and Danish and Greenlandic officials continue asserting that Greenland's sovereignty is non-negotiable. NATO leaders privately express concern that similar crises may recur every six months throughout Trump's term.
+Superseded. See [[2026-01-21--trump-announces-greenland-framework-backs-off-tariffs-davos]].

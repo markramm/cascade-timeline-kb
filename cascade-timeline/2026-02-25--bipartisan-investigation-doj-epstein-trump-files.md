@@ -1,9 +1,9 @@
 ---
 type: timeline_event
 id: 2026-02-25--bipartisan-investigation-doj-epstein-trump-files
-date: 2026-02-25
-status: confirmed
-title: Bipartisan House Oversight Investigation Launched into DOJ Withholding of Trump-Related Epstein Files
+date: '2026-02-25'
+status: reported
+title: Comer Says Oversight Republicans Are Looking Into NPR's Report of Missing Trump-Related Epstein Files
 importance: 9
 actors:
 - James Comer
@@ -13,36 +13,59 @@ actors:
 - Donald Trump
 tags:
 - epstein
-- doj-weaponization
-- cover-up
+- doj
 - congressional-oversight
-- bipartisan
+- epstein-files
 sources:
 - url: https://www.npr.org/2026/02/25/nx-s1-5726780/democrats-republicans-investigate-doj-epstein-files-trump-missing-pages
   title: Republicans join Democrats to investigate DOJ on missing Epstein files
   outlet: NPR
   date: '2026-02-25'
-  tier: 1
-- url: https://www.kpbs.org/news/politics/2026/02/25/congressional-republicans-will-also-investigate-missing-epstein-files-related-to-trump
-  title: Congressional Republicans will also investigate missing Epstein files related to Trump
-  outlet: KPBS
-  date: '2026-02-25'
-  tier: 1
+  tier: 2
 - url: https://oversightdemocrats.house.gov/news/press-releases/ranking-member-robert-garcia-statement-after-department-of-justice-withheld-epstein-files-includes-allegation-president-donald-trump-sexually-abused-a-minor
   title: Ranking Member Robert Garcia Statement After Department of Justice Withheld Epstein Files
   outlet: House Oversight Committee Democrats
-  date: '2026-02-25'
+  date: '2026-02-24'
   tier: 1
+- url: https://www.npr.org/2026/03/05/nx-s1-5737562/justice-department-missing-epstein-files-trump
+  title: Justice Department publishes some missing Epstein files related to Trump
+  outlet: NPR
+  date: '2026-03-05'
+  tier: 2
+- url: https://www.ctvnews.ca/world/article/us-justice-department-posts-fbi-interview-memos-related-to-trump-sex-abuse-allegation/
+  title: U.S. Justice Department posts FBI interview memos related to Trump sex abuse allegation
+  outlet: Reuters via CTV News
+  date: '2026-03-05'
+  tier: 2
 capture_lanes:
 - Surveillance Infrastructure
 - Democratic Backsliding
 - Legislative Capture
+corrections:
+- date: '2026-12-26'
+  was: The entry is dated Feb. 25, 2026.
+  now: The chairman spoke on Feb. 26, 2026; the entry is still filed under Feb. 25.
+  why: NPR reports the remarks at a Thursday press conference.
+  found_by: tick 1226m entry rebuild
+- date: '2026-12-26'
+  was: Dated Feb. 25 and titled a bipartisan House Oversight investigation launched that day.
+  now: Comer spoke to reporters on Thursday, Feb. 26; Democrats had announced their own parallel inquiry on Feb. 24.
+  why: The cited reporting shows a chairman's statement, not a committee launch.
+  found_by: tick 1226m entry rebuild
+- date: '2026-12-26'
+  was: Comer joined Garcia in pledging to investigate.
+  now: Comer said Republicans were looking into the accusation NPR reported.
+  why: No joint pledge appears.
+  found_by: tick 1226m entry rebuild
+- date: '2026-12-26'
+  was: The entry added legal analysts on criminal exposure, a Democratic demand that Trump testify and a 427-1 vote.
+  now: Cut.
+  why: None is in the cited sources.
+  found_by: tick 1226m entry rebuild
 ---
 
-The House Oversight Committee launched a bipartisan investigation into DOJ's withholding of Trump-related Epstein files on February 25, 2026 — one day after NPR reported that approximately 53 pages of FBI interview records containing sexual abuse accusations against President Trump had been quietly removed from the public Epstein database despite AG Bondi's assurances that all files had been released.
+On Feb. 26, 2026, House Oversight Chairman James Comer, a Republican, told reporters that Republicans were looking into NPR's report that Justice Department files about an accusation of sexual abuse against President Trump were missing from the public database. "We're looking into the accusation made by the NPR," he said. "We don't know the answer to that. We know what the administration says. We're still looking to get a definitive answer on that."
 
-In a significant development, Committee Chair James Comer, a Republican, joined Ranking Member Robert Garcia, a Democrat, in pledging to investigate the Justice Department's handling of the missing files. Comer's involvement was notable: the Oversight Committee had been one of the primary vehicles for Republican-led Epstein investigations, and its Republican chairman joining a Democratic push to probe DOJ's protective handling of Trump-related records represented a rare break in partisan solidarity on the issue.
+The committee's ranking Democrat, Robert Garcia, had said on Tuesday that Oversight Democrats would open a parallel investigation, and that the department "appears to have illegally withheld FBI interviews."
 
-Garcia's office specified that "the DOJ appears to have illegally withheld FBI interviews with this survivor who accused President Donald Trump of heinous crimes" and demanded that AG Bondi provide a full accounting of what had been withheld and why. The investigation sought to determine whether the withholding violated the Epstein Files Transparency Act, which was signed into law in November 2025 with a near-unanimous 427-1 House vote and required public disclosure of all investigative Epstein records.
-
-The bipartisan nature of the inquiry created an unusual political dynamic: a Republican-controlled committee investigating a Republican Attorney General for potentially protecting a Republican president from damaging disclosures. Legal analysts noted the potential criminal exposure if DOJ officials had deliberately withheld files in violation of the Transparency Act's mandatory disclosure requirements. Democrats simultaneously demanded that if Republicans were compelling Clinton depositions over Epstein connections, they would seek to compel testimony from Trump as well.
+The department said unpublished documents are privileged, duplicates or relate to an ongoing federal investigation. A White House spokeswoman said Trump had been "totally exonerated on anything relating to Epstein." On March 5 the department published 16 new pages covering three more FBI interview summaries.

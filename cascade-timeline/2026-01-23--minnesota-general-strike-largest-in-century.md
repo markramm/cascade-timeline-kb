@@ -56,6 +56,11 @@ sources:
   outlet: CBS Minnesota
   date: '2026-01-23'
   tier: 1
+- title: What to know about Friday's anti-ICE protests in Minnesota
+  url: https://www.npr.org/2026/01/23/nx-s1-5686733/minnesotans-day-of-ice-protests
+  outlet: NPR
+  date: '2026-01-23'
+  tier: 2
 capture_lanes:
 - Democratic Erosion
 - Labor Suppression
@@ -209,6 +214,15 @@ claims:
   qualifier: planning
   outcome: verified
   checked: '2026-12-23'
+- id: c16
+  type: quote
+  value: 'ICE Out of Minnesota: A Day of Truth and Freedom'
+  span: 'called "ICE Out of Minnesota: A Day of Truth and Freedom."'
+  url: https://www.npr.org/2026/01/23/nx-s1-5686733/minnesotans-day-of-ice-protests
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
 event_date_claim: c1
 coverage:
 - url: https://theramm.substack.com/p/jesus-wept-two-visions-of-jesus-went
@@ -233,7 +247,7 @@ corrections:
   found_by: editorial verification, 2026-12-23
 ---
 
-On January 23, 2026, a coalition of unions, faith groups and community organizations held a day of "no work, no school, no shopping" in Minnesota against the federal immigration surge. It was one day before federal agents killed Alex Pretti.
+On January 23, 2026, a coalition of unions, faith groups and community organizations held a day of "no work, no school, no shopping" in Minnesota against the federal immigration surge. It was called "ICE Out of Minnesota: A Day of Truth and Freedom." It was one day before federal agents killed Alex Pretti.
 
 Thousands marched in downtown Minneapolis in Arctic cold. The Associated Press reported that several thousand gathered there. Organizers estimated at least 50,000, and some guessed about 100,000. From the windows of a skyway, Labor Notes wrote, it looked like some 50,000 to 100,000 demonstrators were in the streets.
 

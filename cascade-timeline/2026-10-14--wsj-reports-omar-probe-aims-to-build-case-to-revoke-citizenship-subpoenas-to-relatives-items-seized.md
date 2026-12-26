@@ -104,7 +104,7 @@ actors:
 lane: Democratic Erosion
 related_events:
 - 2026-10-12--hsi-searches-rep-ilhan-omar-dc-home-doj-warrant-22-days-before-midterms
-- 2026-01-01--miller-sets-denaturalization-quota-1000-citizens
+- 2025-12-16--uscis-guidance-seeks-100-200-denaturalization-cases-a-month
 - 2026-09-11--mullin-tells-benny-johnson-omar-investigation-ongoing-something-going-to-happen-married-her-brother
 - 2026-03-28--vance-tells-benny-johnson-omar-definitely-committed-immigration-fraud-spoke-with-miller-on-remedies
 sources:
