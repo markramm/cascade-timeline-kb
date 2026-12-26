@@ -9,7 +9,7 @@ capture_lane: political
 capture_lanes:
 - Regulatory Capture
 connections:
-- 2025-03-01--federal-workforce-mass-firings-62000
+- 2025-03-06--challenger-tallies-62000-announced-federal-job-cuts
 - 2025-02-15--federal-employees-154000-administrative-leave
 - 2025-01-20--schedule-f-revival
 date: 2025-02-01

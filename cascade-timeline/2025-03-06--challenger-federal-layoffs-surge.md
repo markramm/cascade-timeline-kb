@@ -3,7 +3,7 @@ type: timeline_event
 id: 2025-03-06--challenger-federal-layoffs-surge
 date: 2025-03-06
 importance: 6
-title: Federal layoffs surge to 62,530 in first two months as DOGE cuts dominate
+title: "Challenger tallies announced federal job cuts for January and February 2025 (duplicate entry)"
 location: Washington, DC
 actors:
 - Department of Government Efficiency
@@ -32,7 +32,7 @@ sources:
   date: '2025-03-06'
   tier: 2
 notes: DOGE targeting 75% federal workforce reduction impacting Education (50% cuts), VA (80K positions), HHS (25% cuts), and USAID shutdown
-status: confirmed
+status: superseded
 tags:
 - federal-workforce
 - doge
@@ -40,6 +40,13 @@ tags:
 - elon-musk
 capture_lanes:
 - Federal Workforce Capture
+corrections:
+- date: '2026-12-25'
+  was: "A second entry for the same report. It called announced cuts dismissals and put March figures in a March 6 entry."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225u entry rebuild"
+superseded_by: 2025-03-06--challenger-tallies-62000-announced-federal-job-cuts
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
 
-Challenger, Gray & Christmas data revealed 62,530 federal workers dismissed in first two months of 2025 - a 41,311% increase over 2024. Government layoffs accounted for most job cuts, driven by DOGE's unprecedented federal workforce reduction targeting 75% cuts across 27 agencies. March alone saw 216,670 additional federal cuts, making it third-highest monthly total since 2020.
+Superseded. See [[2025-03-06--challenger-tallies-62000-announced-federal-job-cuts]].

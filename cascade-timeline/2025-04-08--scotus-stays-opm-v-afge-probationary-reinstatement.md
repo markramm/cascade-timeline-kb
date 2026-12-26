@@ -67,6 +67,6 @@ Standing-based dismissal of workforce-reduction challenges is a structural tool:
 ## Related Entries
 
 - [[2025-07-08--supreme-court-enables-mass-firings]]
-- [[2025-07-14--supreme-court-authorizes-federal-workforce-purge]]
+- [[2025-07-08--supreme-court-enables-mass-firings]]
 - [[2026-04-18--kantor-liptak-nyt-shadow-docket-leak-clean-power-plan-memos]]
 - [[investigation-map-april-2026]]

@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-07-14--supreme-court-authorizes-federal-workforce-purge
 date: 2025-07-14
-title: Supreme Court 6-3 Stay Authorizes Mass Federal Workforce Reductions at 22 Agencies
+title: "Supreme Court stays the injunction against the layoff order (duplicate entry; the order was July 8, 2025)"
 importance: 9
 actors:
 - U.S. Supreme Court
@@ -52,16 +52,17 @@ sources:
   date: '2025-07-14'
   url: 'https://interestingengineering.com/culture/elon-musk-xai-grok-pentagon-contract'
   tier: 2
-status: confirmed
+status: superseded
 capture_lanes:
 - Judicial Capture
 - Federal Workforce Capture
+corrections:
+- date: '2026-12-25'
+  was: "Wrong date and a 6-3 vote. The July 8 order is unsigned and states no vote count; Justice Sotomayor concurred and Justice Jackson dissented."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225u entry rebuild"
+superseded_by: 2025-07-08--supreme-court-enables-mass-firings
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
-The Supreme Court issued a 6-3 stay allowing the Trump administration to proceed with mass federal workforce reductions at 22 agencies, overturning a preliminary injunction issued by Judge Susan Illston. The decision enabled immediate implementation of layoffs that had been blocked as likely violations of civil service protections.
 
-The stay allowed reductions in force (RIFs) to proceed while appeals continued, effectively making the cuts permanent even if courts later found them unlawful—fired employees would not be automatically reinstated. The American Federation of Government Employees represented over 100,000 affected workers.
-
-The three liberal justices dissented, arguing the court was short-circuiting normal judicial processes to allow potentially illegal terminations. They noted the administration had not demonstrated the irreparable harm typically required for emergency relief.
-
-The decision exemplified the court's asymmetric approach to emergency relief: consistently granting stays that benefit the Trump administration while rarely extending similar treatment to other parties. The ruling enabled the largest reduction in federal workforce since the Reagan era, fundamentally reshaping government capacity.
-
+Superseded. See [[2025-07-08--supreme-court-enables-mass-firings]].

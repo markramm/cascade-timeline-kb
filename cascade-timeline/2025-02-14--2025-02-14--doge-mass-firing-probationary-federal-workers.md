@@ -2,9 +2,9 @@
 id: 2025-02-14--doge-mass-firing-probationary-federal-workers
 date: '2025-02-14'
 type: timeline_event
-title: Agencies carry out a second day of probationary firings; a judge later rules OPM directed them
+title: "Second day of the February 2025 probationary firings (duplicate entry)"
 importance: 9
-status: confirmed
+status: superseded
 participants:
 - Office of Personnel Management
 - William Alsup
@@ -193,24 +193,13 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-25'
+corrections:
+- date: '2026-12-25'
+  was: "A second entry for the same firings; an earlier version said DOGE orchestrated them."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225u entry rebuild"
+superseded_by: 2025-02-13--opm-orders-mass-firing-probationary-federal-employees
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
 
-On Friday, Feb. 14, 2025, the second of two days, agencies carried out mass firings of probationary workers, NBC News reported. NBC described mass firings Thursday and Friday across the government, affecting thousands of workers who had been on the job for less than two years.
-
-The Office of Personnel Management (OPM) said agencies were "taking independent action". An OPM spokesperson also told NBC the firings were "separate from any actions taken by Musk's Department of Government Efficiency". Judge William Alsup later ruled against OPM on who directed them. He wrote: "That directive was unlawful."
-
-Alsup's order says agencies terminated 25,406 probationary employees in less than a month. This records the same firings as [[2025-02-13--opm-orders-mass-firing-probationary-federal-employees]].
-
-## What happened later (as of Dec. 25, 2026)
-
-In March 2025, Judge William Alsup ordered the Department of Veterans Affairs to reinstate probationary employees fired on or about Feb. 13 and 14. The Supreme Court stayed his preliminary injunction on April 8. The Court said the nonprofit plaintiffs' allegations were "presently insufficient" to show standing.
-
-In a separate suit by 19 states and the District of Columbia, the Fourth Circuit held 2-1 on Sept. 8, 2025, that the states lacked standing.
-
-In September 2025, Alsup ruled on summary judgment in the California case. He wrote of the Office of Personnel Management (OPM) directive: "That directive was unlawful." Federal News Network reported that the ruling did not reinstate the fired employees.
-
-## Corrections (2026-12-25)
-
-- The title said DOGE orchestrated the firings. The ruling is about OPM's directive, and OPM said the firings were separate from DOGE.
-- The figure for the rise in appeals to the Merit Systems Protection Board, and unbound commentary, are removed.
-- The appeals and later rulings are added.
+Superseded. See [[2025-02-13--opm-orders-mass-firing-probationary-federal-employees]].

@@ -59,7 +59,7 @@ sources:
   date: '2025-02-06'
   tier: 1
 connections:
-- 2025-03-01--federal-workforce-mass-firings-62000
+- 2025-03-06--challenger-tallies-62000-announced-federal-job-cuts
 - 2025-01-20--trump-schedule-f-revival
 - 2025-01-21--trump-purge-federal-employees
 patterns:
