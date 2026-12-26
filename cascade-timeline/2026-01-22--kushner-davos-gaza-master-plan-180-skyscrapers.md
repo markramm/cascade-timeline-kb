@@ -202,7 +202,7 @@ The January 22, 2026 Davos announcement is structurally significant because:
 - [[2025-08-27--gaza-kushner-resort-plan]] — *(pre-existing)* the original Kushner February 2024 "move the people out" statement
 - [[2025-10-13--gaza-reconstruction-great-trust-kushner-witkoff]] — *(pre-existing)* predecessor GREAT Trust framework
 - [[2026-04-19--nyt-reveals-sazan-island-qatar-al-khayyat-brothers]] — parallel Mediterranean luxury development
-- [[2025-12--kushner-serbia-trump-hotel-withdrawal-corruption-indictments]] — contrasting Balkan real-estate collapse
+- [[2025-12-15--kushner-serbia-trump-hotel-withdrawal-corruption-indictments]] — contrasting Balkan real-estate collapse
 - [[witkoff-steve]] — Gaza negotiation partner
 - [[2026-02-26--witkoff-kushner-conflicts-iran-nuclear-talks]] — concurrent envoy activity
 - [[2026-03-19--garcia-wyden-letter-affinity-kushner-fundraising]] — oversight context

@@ -167,7 +167,7 @@ The April 19, 2026 NYT revelation is significant because:
 - [[kushner-jared]] — actor profile with Trump 2 addendum
 - [[2024-12-20--kushner-affinity-gets-1-5b-qia-lunate]] — parallel Qatar-capital Affinity event
 - [[2023-08-28--qia-buys-witkoff-park-lane-hotel-623m]] — Qatar-to-Trump-family pattern
-- [[2025-12--kushner-serbia-trump-hotel-withdrawal-corruption-indictments]] — Balkan Trump-family deal collapse (contrast: Serbia failed, Albania proceeding)
+- [[2025-12-15--kushner-serbia-trump-hotel-withdrawal-corruption-indictments]] — Balkan Trump-family deal collapse (contrast: Serbia failed, Albania proceeding)
 - [[2025-09-29--ea-55b-acquisition-affinity-silver-lake-pif]] — concurrent Affinity activity
 - [[2026-03-19--garcia-wyden-letter-affinity-kushner-fundraising]] — oversight context
 - [[trump-2-personnel-pipelines]] — Pipeline 2

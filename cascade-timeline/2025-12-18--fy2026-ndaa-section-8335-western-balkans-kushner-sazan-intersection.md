@@ -203,7 +203,7 @@ Per Serbian Monitor's analysis of the enacted text, **Serbia receives singular a
 
 [[kushner-jared]]'s [[atlantic-incubation-partners]] LLC is the counterparty on two of the highest-profile Balkans real-estate transactions of the Trump 2 era, both documented in [[atlantic-incubation-partners]]:
 
-1. **Belgrade, Serbia** — Yugoslav Ministry of Defense building redevelopment. Investment Agreement signed May 2024; 77.5% Atlantic Incubation Partners / 22.5% Serbian state joint venture; 99-year free lease on the NATO-bombed former Ministry site. Project effectively stalled in late 2025 amid Serbian corruption indictments of government officials involved in the deal; Trump Organization publicly withdrew from the Trump-hotel-Belgrade branding partnership. See [[2025-12--kushner-serbia-trump-hotel-withdrawal-corruption-indictments]].
+1. **Belgrade, Serbia** — Yugoslav Ministry of Defense building redevelopment. Investment Agreement signed May 2024; 77.5% Atlantic Incubation Partners / 22.5% Serbian state joint venture; 99-year free lease on the NATO-bombed former Ministry site. Project effectively stalled in late 2025 amid Serbian corruption indictments of government officials involved in the deal; Trump Organization publicly withdrew from the Trump-hotel-Belgrade branding partnership. See [[2025-12-15--kushner-serbia-trump-hotel-withdrawal-corruption-indictments]].
 2. **Sazan Island, Albania** — €1.4 billion luxury resort. Strategic-investor status granted December 30, 2024. In April 2026, Sazan Operations Holding LLC, a Qatari company founded by associates of Moutaz and Ramiz Khayyat, registered Sazan Operations shpk in Albania; Kapitali reports that its actual project is the Zvernec resort (Kapitali.al, Apr 21, 2026). See [[al-khayyat-brothers]]. See [[2026-04-19--nyt-reveals-sazan-island-qatar-al-khayyat-brothers]].
 
 ### Structure of the Intersection
@@ -281,7 +281,7 @@ For the Kushner Balkans architecture specifically, Section 8335 does not itself 
 - [[al-khayyat-brothers]]
 - [[shaheen-jeanne]]
 - [[wicker-roger]]
-- [[2025-12--kushner-serbia-trump-hotel-withdrawal-corruption-indictments]]
+- [[2025-12-15--kushner-serbia-trump-hotel-withdrawal-corruption-indictments]]
 - [[2026-04-19--nyt-reveals-sazan-island-qatar-al-khayyat-brothers]]
 - [[epic-inv4-trump-family-gulf-capital]]
 - [[epic-inv5-al-khayyat-caesar-syria]]

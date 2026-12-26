@@ -270,7 +270,7 @@ claims:
 verification: source-verified
 ---
 
-On March 22, 2026, A Fin Management LLC, the Jared Kushner firm that operates as Affinity Partners, filed its annual Form ADV amendment. It reported $6,160,297,411 in regulatory assets under management, all discretionary. Its clients for this purpose are six pooled investment vehicles, not the investors in them. Of the total, $6,097,061,904 was attributable to clients who are non-United States persons. About 99% of the assets belong to non-U.S. investors.
+On March 22, 2026, A Fin Management LLC, the Jared Kushner firm that operates as Affinity Partners, filed its annual Form ADV amendment. It reported $6,160,297,411 in regulatory assets under management, all discretionary. Its clients for this purpose are six pooled investment vehicles, not the investors in them. Of the total, $6,097,061,904 was attributable to clients who are non-United States persons. That is about 99% of the total.
 
 That is a share of assets, not of clients: the form puts non-United States persons at 50% of clients. In the fund-by-fund schedule, Affinity Partners Parallel Fund I, which reports $4,307,145,842 in gross assets, is 100% owned by non-U.S. persons, as are the Delta and Sigma co-investment funds. The remaining funds on the schedule, including Affinity Partners Fund I, are 0%. Regulatory assets are not the same as cash invested: the SEC's instructions count a private fund's uncalled commitments. The form lists Kushner as founder and chief executive, in the ownership band of 75% or more. It does not name the funds' investors.
 
