@@ -171,7 +171,7 @@ claims:
   checked: '2026-12-25'
 ---
 
-Binance.US listed World Liberty Financial's USD1 stablecoin. Trading in the USD1/USDT pair was set to begin Oct 29, 2025. Trump had pardoned Binance founder Changpeng Zhao on Oct. 23. Zhao pleaded guilty in 2023 to failing to implement an effective anti-money laundering program. World Liberty is linked to the Trump family.
+Binance.US listed World Liberty Financial's USD1 stablecoin. Trading in the USD1/USDT pair was set to begin Oct 29, 2025. Trump's pardon of Binance founder Changpeng Zhao had been announced on Oct. 23. Zhao pleaded guilty in 2023 to failing to implement an effective anti-money laundering program. World Liberty is linked to the Trump family.
 
 Democratic Sen. Chris Murphy alleged that the listing was a form of payback for the pardon and wrote that "The White House is a full-time, 24/7 corruption machine." Binance.US said USD1 and World Liberty's WLFI token were listed on over 20 exchanges in the U.S. and had been approved earlier. "To be clear, this was a business decision and nothing more," it said. Nothing in this entry establishes an exchange between the pardon and the listing.
 

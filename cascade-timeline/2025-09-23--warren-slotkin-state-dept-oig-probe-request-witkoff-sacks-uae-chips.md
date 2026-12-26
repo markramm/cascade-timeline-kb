@@ -67,7 +67,7 @@ This filing triggered the formal IG oversight track for the Witkoff/Sacks UAE ch
 
 ## Broader Context
 
-The September 23, 2025 filing came approximately two weeks after the NYT's September 15, 2025 reporting revealing the UAE's $2B crypto investment tied to the chip deal approval. The timing of the WLFI payment (January 2025), Witkoff's appointment (January 2025), and the chip-deal approval (May 2025) constitutes the factual sequence the senators characterized as a conflict of interest. Witkoff's OGE Form 278e, filed August 2025, showed continuing WLFI financial interests — no documented divestiture.
+The September 23, 2025 filing came approximately two weeks after the NYT's September 15, 2025 reporting on MGX's $2 billion investment in Binance, made with World Liberty's stablecoin, and the UAE chip deal. The Times said there was no evidence one was explicitly offered in return for the other. The timing of the WLFI payment (January 2025), Witkoff's appointment (January 2025), and the chip-deal approval (May 2025) constitutes the factual sequence the senators characterized as a conflict of interest. Witkoff's OGE Form 278e, filed August 2025, showed continuing WLFI financial interests — no documented divestiture.
 
 ## Research Gaps
 

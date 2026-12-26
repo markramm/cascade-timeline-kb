@@ -3,7 +3,7 @@ type: timeline_event
 id: 2025-09-26--kushner-witkoff-gaza-reconstruction-trust-phase-4-deployment
 date: 2025-09-26
 importance: 5
-title: New York Times reports Alex Witkoff pitched Qatar on a U.S. real estate fund while his father negotiated on Gaza
+title: "New York Times reports Alex Witkoff pitched Qatar on a U.S. real estate fund (duplicate entry)"
 location: ''
 actors:
 - Alex Witkoff
@@ -15,7 +15,7 @@ tags:
 - witkoff
 - qatar
 - conflicts-of-interest
-status: reported
+status: superseded
 sources:
 - title: Witkoff family threatens NYT with defamation suit (dates the Times article)
   url: https://www.jpost.com/american-politics/article-869981
@@ -142,17 +142,13 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-25'
+corrections:
+- date: '2026-12-25'
+  was: "The entry said he pitched a Gaza reconstruction trust, with Kushner as co-developer. The reported pitch was for a U.S. commercial real estate fund."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225u entry rebuild"
+superseded_by: 2025-09-26--witkoff-son-pitches-gulf-investors-ceasefire
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
 
-In a September 26, 2025 article, The New York Times reported that Alex Witkoff, son of Trump's Middle East envoy Steve Witkoff, had sought Gulf money. According to the Times, he pitched Qatar, a party to the Gaza ceasefire talks, on an investment fund focused on commercial real estate projects in the United States.
-
-Qatar's sovereign fund confirmed the pitch and said it declined. The Times reported that Alex Witkoff claimed to have secured funding pledges from Qatar, the UAE and Kuwait. The Witkoff Group said it "never went beyond preliminary discussions regarding forming this fund." A White House spokesperson said Steve Witkoff was finalizing his divestment and "takes seriously his compliance with the government ethics rules." The Times found no evidence that the family's business ties influenced his diplomacy.
-
-The "GREAT Trust" is a separate matter. It was a 38-page document about the "Gaza Reconstitution, Economic Acceleration and Transformation (GREAT) Trust" plan, discussed at a White House meeting on August 27, 2025, according to the Arab Center Washington DC. The reporting cited here does not connect Alex Witkoff's fund to that plan or to Gaza reconstruction. See [[2025-09-26--witkoff-son-pitches-gulf-investors-ceasefire]].
-
-## Corrections (2026-12-25)
-
-- The entry said Alex Witkoff pitched Gulf investors on a Gaza reconstruction architecture called the Great Trust. The reported pitch was for a U.S. commercial real estate fund.
-- It named the Saudi Public Investment Fund and Mubadala as pitch targets and Kushner as co-developer of the pitch. No source read supports that.
-- Removed the arc analysis and its conclusions. Its earlier source pages could not be read.
-- No source read dates a Gaza trust event on this day. This entry duplicates the one linked above.
+Superseded. See [[2025-09-26--witkoff-son-pitches-gulf-investors-ceasefire]].
