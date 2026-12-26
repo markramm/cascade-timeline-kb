@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-11-10--trump-pardons-77-election-overturn-conspirators
 date: 2025-11-10
-title: Trump Pardons 77 Allies Who Attempted to Overturn 2020 Election Including Giuliani, Meadows, and Fake Electors
+title: Trump signs federal pardon for 2020 alternate-elector conduct, naming 77 people
 importance: 10
 tags:
 - pardon
@@ -33,47 +33,101 @@ actors:
 - Cathy Latham
 - Andrew Hitt
 sources:
-- title: Trump grants pardons to Giuliani, Meadows, others linked to 2020 election efforts
-  url: https://www.npr.org/2025/11/10/nx-s1-5604174/trump-pardons-2020-election
-  date: '2025-11-10'
+- title: Granting Pardons for Certain Offenses Related to the 2020 Presidential Election
+  url: https://www.justice.gov/pardon/media/1420861/dl?inline
+  outlet: Presidential proclamation (Justice Department)
+  date: '2025-11-07'
   tier: 1
+- title: Clemency Grants by President Donald J. Trump (2025-Present)
+  url: https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present
+  outlet: Justice Department, Office of the Pardon Attorney
+  date: '2025-11-07'
+  tier: 1
+- title: Trump grants pardons to dozens linked to 2020 election efforts
+  url: https://www.npr.org/2025/11/10/nx-s1-5604174/trump-pardons-2020-election
   outlet: NPR
+  date: '2025-11-10'
+  tier: 2
 - title: Trump pardons Rudy Giuliani, others involved in efforts to overturn 2020 election
   url: https://www.cnn.com/2025/11/10/politics/trump-pardon-allies-2020-election-hnk
-  date: '2025-11-10'
-  tier: 1
   outlet: CNN
+  date: '2025-11-10'
+  tier: 2
 - title: Former pardon attorney says Trump's latest pardons set an 'alarming precedent'
   url: https://www.wbur.org/hereandnow/2025/11/10/trump-pardon-lawyer
-  date: '2025-11-10'
-  tier: 1
   outlet: WBUR/Here & Now
-- title: Trump pardons Michigan's alleged false electors for 2020 'offenses' seeking to overturn election
+  date: '2025-11-10'
+  tier: 2
+- title: Trump pardons Michigan's alleged false electors
   url: https://michiganadvance.com/2025/11/10/trump-pardons-michigans-alleged-false-electors-for-2020-offenses-seeking-to-overturn-election/
-  date: '2025-11-10'
-  tier: 2
   outlet: Michigan Advance
-- title: Trump pardons Nevada fake electors; state cases unaffected, remain pending
-  url: https://thenevadaindependent.com/article/trump-pardons-nevada-fake-electors-state-cases-unaffected-remain-pending
   date: '2025-11-10'
   tier: 2
+- title: Trump pardons Nevada 'fake electors'; state cases unaffected, remain pending
+  url: https://thenevadaindependent.com/article/trump-pardons-nevada-fake-electors-state-cases-unaffected-remain-pending
   outlet: The Nevada Independent
+  date: '2025-11-10'
+  tier: 2
 - title: Trump pardon of 2020 election allies does not erase Fulton County election interference charges
   url: https://georgiarecorder.com/2025/11/10/trump-pardon-of-2020-election-allies-does-not-erase-fulton-county-election-interference-charges/
+  outlet: Georgia Recorder
   date: '2025-11-10'
   tier: 2
-  outlet: Georgia Recorder
-status: confirmed
+- title: Georgia election interference case against Trump is dropped
+  url: https://www.npr.org/2025/11/26/nx-s1-5611431/georgia-election-case-dismissed
+  outlet: NPR
+  date: '2025-11-26'
+  tier: 2
+- title: False electors in Michigan won’t face trial after AG decides not to appeal
+  url: https://www.votebeat.org/michigan/2026/03/09/electors-2020-dana-nessel-charges-appeal/
+  outlet: Votebeat
+  date: '2026-03-09'
+  tier: 2
+- title: Nevada's fake electors case is dismissed again
+  url: https://www.ktnv.com/news/nevadas-fake-electors-case-is-dismissed-again-what-comes-next
+  outlet: KTNV
+  date: '2026-08-17'
+  tier: 2
+- title: Nevada Attorney General appeals dismissal of 2020 fake electors case
+  url: https://www.fox5vegas.com/2026/10/19/nevada-attorney-general-appeals-dismissal-2020-fake-electors-case/
+  outlet: FOX5
+  date: '2026-10-19'
+  tier: 2
+- title: Arizona appeals court considers whether 'fake electors' case was politically motivated
+  url: https://www.kjzz.org/politics/2026-11-17/arizona-appeals-court-considers-whether-fake-electors-case-was-politically-motivated
+  outlet: KJZZ
+  date: '2026-11-17'
+  tier: 2
+- title: Former Trump attorneys, aides plead not guilty to Wisconsin fake elector felony charges
+  url: https://www.wxpr.org/election/2026-06-17/former-trump-attorneys-aides-plead-not-guilty-to-wisconsin-fake-elector-felony-charges
+  outlet: WXPR
+  date: '2026-06-17'
+  tier: 2
+status: reported
 capture_lanes:
 - Executive Power Expansion
 - Electoral Manipulation
 - Systematic Corruption
 ---
 
-President Trump issued comprehensive federal pardons to 77 individuals involved in efforts to overturn the 2020 presidential election, including his former attorney Rudy Giuliani, White House Chief of Staff Mark Meadows, attorneys Sidney Powell, John Eastman, Kenneth Chesebro, Jenna Ellis, Jeffrey Clark, and 67 so-called 'fake electors' from seven battleground states who fraudulently certified Trump as winner despite Biden's legitimate victory. The proclamation, dated November 7 but announced November 10 by U.S. Pardon Attorney Ed Martin, grants 'full, complete, and unconditional' pardons for 'conduct relating to the advice, creation, organization, execution, submission, support, voting activities, participation in, or advocacy for or of any slate or proposed slate of Presidential electors' in connection with the 2020 election.
+On November 7, 2025, President Trump signed a proclamation granting a "full, complete, and unconditional" pardon to "all United States citizens" for conduct relating to proposed slates of presidential electors in 2020, and for efforts to expose alleged voting fraud. NPR counted 77 named people. They included Rudy Giuliani, Mark Meadows, Sidney Powell, John Eastman, Kenneth Chesebro, Jenna Ellis and Jeffrey Clark. The list "includes, but is not limited to" those names. The pardon "does not apply to the President."
 
-The pardons cover fake electors from Arizona (11 individuals including state Sen. Jake Hoffman and former Sen. Anthony Kern), Georgia (16 individuals including former GOP chair David Shafer, state Sen. Shawn Still, and former Coffee County GOP chair Cathy Latham), Michigan (all 16 fake electors including RNC committeewoman Kathy Berden and former state GOP co-chair Meshawn Maddock), Nevada (6 individuals including GOP Chairman Michael McDonald and RNC committeeman Jim DeGraffenreid), Wisconsin (10 fake electors including former GOP chair Andrew Hitt), and attorneys who coordinated the scheme across multiple states. Four recipients—Powell, Chesebro, Ellis, and attorney Scott Hall—had previously pleaded guilty in Georgia state court to crimes related to election subversion, while dozens faced pending state charges in Georgia, Arizona, Nevada, and Wisconsin.
+The pardon reaches federal offenses only. NPR reported that none of the people listed had been charged with a federal crime, and that presidents cannot pardon state crimes.
 
-Critically, the pardons are largely symbolic because they only apply to federal crimes, and none of the 77 individuals had been charged federally—all faced state-level prosecutions that presidential clemency cannot override. Fulton County DA Fani Willis (subsequently disqualified over ethics violations), Arizona AG Kris Mayes, Wisconsin AG Josh Kaul, and Nevada prosecutors all confirmed the pardons have 'no effect' on ongoing state criminal cases. The fake electors in Pennsylvania and New Mexico were not included because they added legal caveats to their certificates and were never charged with crimes. White House Press Secretary Karoline Leavitt justified the pardons by claiming recipients 'were persecuted and put through hell by the Biden Administration for challenging an election,' despite the fact that state attorneys general, not federal prosecutors, brought the charges.
+White House press secretary Karoline Leavitt said those pardoned "were persecuted and put through hell by the Biden Administration for challenging an election." Giuliani's spokesman said he "never sought a pardon" and was grateful. Liz Oyer, a pardon lawyer in the Biden administration, said the pardons appeared to be a step toward "testing the limits" of presidential power over state cases.
 
-Legal experts condemned the pardons as unprecedented abuse of clemency power and an attack on democratic accountability. A former federal pardon attorney stated the pardons 'appear to be a step in the direction of testing the limits to see if the president can, in fact, intervene in state court criminal cases, which would be unprecedented and not what our Constitution intended.' Stanford constitutional law professor Bernadette Meyler noted Trump's pardons show 'more of a sense of the insider pardon than we've seen previously,' rewarding political loyalty over justice considerations. Critics argued the pardons send a message that 'if you commit crimes in the name of Donald Trump, the administration will stand by you,' creating a systematic incentive structure for lawlessness in service of Trump's political objectives. The pardons represent Trump's most brazen attempt to rewrite the history of January 6 and the 2020 election, using presidential power to shield conspirators who attempted to subvert American democracy and install him in office despite losing the election by over 7 million votes.
+What happened to the state cases, as of November 17, 2026:
+
+- Georgia: after the pardon, Judge Scott McAfee dismissed the Fulton County case in its entirety on a special prosecutor's motion.
+- Michigan: a district judge had dismissed the charges against 15 electors in September 2025, before the pardon. The attorney general said on March 9, 2026, that she would not appeal.
+- Nevada: a Clark County judge dismissed the case against six electors a second time in August 2026. The attorney general appealed in October 2026.
+- Arizona: the case was dismissed without prejudice. As of November 17, 2026, Attorney General Kris Mayes had indicated she planned to seek new indictments.
+- Wisconsin: three defendants, Chesebro among them, pleaded not guilty to state forgery charges in June 2026.
+
+## Corrections (2026-12-25)
+
+- The proclamation was signed November 7; this entry is filed under the day it was reported.
+- The pardon is not limited to the listed names, so the statement that Pennsylvania and New Mexico electors were not included was false.
+- Removed the count of electors, the per-state counts and lists, and the description of Scott Hall as an attorney.
+- The claim that all of the state cases were pending is replaced by their later course.
+- Removed characterizations of motive that no source established as fact.

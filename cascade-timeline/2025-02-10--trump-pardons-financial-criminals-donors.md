@@ -3,9 +3,6 @@ type: timeline_event
 actors:
 - Donald Trump
 - Rod Blagojevich
-- Todd Chrisley
-- Julie Chrisley
-- Michael Grimm
 - Scott Jenkins
 - Devon Archer
 - Michelle Fiore
@@ -34,17 +31,21 @@ sources:
   title: 'Warren Details Trump''s Pardons for Financial Criminals'
   url: 'https://www.warren.senate.gov/newsroom/press-releases/icymi-warren-reads-100-acts-of-trump-corruption-into-congressional-record-to-mark-100-days-of-the-trump-administration'
   tier: 1
-status: confirmed
+status: reported
 tags:
 - pardon
-- financial-crime
-- white-collar-crime
-- money-laundering
-- wire-fraud
 - corruption
 - rod-blagojevich
 - clemency
 - executive-power
-title: Trump pardons multiple financial criminals and white-collar offenders
+title: Trump pardons former Illinois Gov. Rod Blagojevich
 ---
-President Trump issued a series of pardons to individuals convicted of financial crimes in February 2025, including Rod Blagojevich (former Illinois governor convicted of corruption), the Chrisleys (reality TV stars convicted of bank fraud), Michael Grimm (former congressman convicted of tax fraud), and several others. These pardons targeted white-collar criminals who Trump claimed were unfairly prosecuted, with many being his political supporters or allies. The pardons highlighted Trump's willingness to use executive clemency power to protect individuals in his political network who had been convicted of financial misconduct.
+
+President Trump pardoned Rod Blagojevich, the former Illinois governor convicted of corruption, on February 10, 2025.
+
+Other clemency grants this entry once listed under February came in May: see [[2025-05-28--donald-trump-pardons-former-republican-rep-michael-grimm-for]] and [[2025-05-27--trump-pardons-reality-stars-todd-and-julie-chrisley]].
+
+## Corrections (2026-12-25)
+
+- The Grimm and Chrisley pardons were in May 2025, not February.
+- Cut statements about who was targeted and why, which rested on no source.
