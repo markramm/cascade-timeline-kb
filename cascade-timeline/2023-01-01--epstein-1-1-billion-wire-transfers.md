@@ -3,7 +3,7 @@ type: timeline_event
 id: 2023-01-01--epstein-1-1-billion-wire-transfers
 date: 2023-01-01
 importance: 8
-title: Treasury records reveal $1.1 billion in Epstein wire transfers through Russian banks
+title: "Wyden describes $1.08 billion in Epstein-related wires at one bank (duplicate entry)"
 location: United States
 actors:
 - Jeffrey Epstein
@@ -35,7 +35,14 @@ sources:
   date: '2025-07-25'
   tier: 1
 notes: Massive financial flows correlated with international trafficking operations
-status: confirmed
+status: superseded
+corrections:
+- date: '2026-12-25'
+  was: "A second entry for the same Treasury records, misdated. It put the full total through Russian banks; that total was wires at one bank, JPMorgan."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225u entry rebuild"
+superseded_by: 2025-07-23--senate-reveals-epstein-billion-russian-transfers
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
 
-Treasury Department records obtained by Senator Ron Wyden reveal $1.1 billion in wire transfers through just one Epstein account, with "hundreds of millions" flowing through now-sanctioned Russian banks, appearing "correlated to the movement of women or girls around the world."
+Superseded. See [[2025-07-23--senate-reveals-epstein-billion-russian-transfers]].

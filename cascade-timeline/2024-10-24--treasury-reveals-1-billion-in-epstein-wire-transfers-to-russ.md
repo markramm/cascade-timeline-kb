@@ -1,7 +1,7 @@
 ---
 type: timeline_event
 date: 2024-10-24
-title: Treasury Reveals $1.1 Billion in Epstein Wire Transfers to Russian Banks
+title: "Wyden describes $1.08 billion in Epstein-related wires at one bank (duplicate entry)"
 actors:
 - Jeffrey Epstein
 - Ron Wyden
@@ -30,7 +30,7 @@ tags:
 - human-trafficking
 - money-laundering
 - treasury-investigation
-status: confirmed
+status: superseded
 id: 2024-10-24--treasury-reveals-1-billion-in-epstein-wire-transfers-to-russ
 priority_id: russian-influence-networks-1757456698
 capture_lanes:
@@ -51,6 +51,13 @@ validation_metadata:
   - 'sources_replaced: ''True'' → ''True'''
   - 'summary_updated: ''True'' → ''True'''
   - 'tags_added: ''[''treasury-investigation'']'' → ''[''treasury-investigation'']'''
+corrections:
+- date: '2026-12-25'
+  was: "A second entry for the same Treasury records, misdated. It put the full total through Russian banks; that total was wires at one bank, JPMorgan."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225u entry rebuild"
+superseded_by: 2025-07-23--senate-reveals-epstein-billion-russian-transfers
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
 
-Treasury Department records obtained by Senator Ron Wyden reveal 4,725 wire transfers totaling $1.1 billion through Epstein's account, with hundreds of millions flowing through sanctioned Russian banks. The transfers were correlated to the movement of women and girls from Russia, Belarus, Turkey, and Turkmenistan, indicating a potential international trafficking network.
+Superseded. See [[2025-07-23--senate-reveals-epstein-billion-russian-transfers]].

@@ -40,4 +40,8 @@ capture_lanes:
 status: reported
 ---
 
-Senator Ron Wyden introduced the Produce Epstein Treasury Records Act (PETRA) to compel Treasury Secretary Scott Bessent to turn over Epstein-related financial records to Senate investigators after Bessent twice refused Congressional requests in 2025. The Treasury files detail transactions totaling at least $1.5 billion and include names of women and girls Epstein may have trafficked, as well as individuals whose involvement with Epstein could make them vulnerable to blackmail or foreign corruption. Bipartisan committee staff have already reviewed over 4,700 suspicious wire transfers worth $1.08 billion between 2003 and 2019. Bessent's obstruction prevents Congressional oversight of a massive financial network potentially involving current or former government officials, foreign intelligence services, and elite figures. The legislative response demonstrates that standard oversight mechanisms have failed and extraordinary measures are needed to pierce Treasury's stonewalling.
+Senator Ron Wyden introduced the Produce Epstein Treasury Records Act (PETRA) to compel Treasury Secretary Scott Bessent to turn over Epstein-related financial records to Senate investigators after Bessent twice refused Congressional requests in 2025. Bipartisan committee staff had reviewed a record of more than 4,700 wire transfers worth $1.08 billion between 2003 and 2019. Treasury says it had already made documents available. See [[2025-09-03--treasury-department-refuses-to-release-epstein-financial-records]].
+
+## Corrections (2026-12-25)
+
+- Removed: a transaction total and descriptions of what the files name that no cited source was checked for, and verdicts about obstruction, blackmail and foreign intelligence.
