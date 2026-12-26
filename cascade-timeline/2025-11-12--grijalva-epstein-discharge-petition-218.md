@@ -17,6 +17,9 @@ actors:
 - Mike Johnson
 - Donald Trump
 - Department of Justice
+coverage:
+- url: https://theramm.substack.com/p/the-law-they-wont-follow-johnsons
+  title: "The Law They Won't Follow: Johnson's January, Part 2"
 sources:
 - title: Rep.-Elect Adelita Grijalva is sworn in, 7 weeks after election, teeing up Epstein vote
   url: https://www.pbs.org/newshour/politics/watch-live-rep-elect-adelita-grijalva-is-sworn-in-7-weeks-after-election-teeing-up-epstein-vote
