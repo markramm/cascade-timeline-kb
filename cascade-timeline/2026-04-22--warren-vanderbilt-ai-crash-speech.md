@@ -50,6 +50,11 @@ capture_lanes:
 - Financial System Risk
 - Private Credit and Shadow Banking
 - AI Infrastructure Finance
+corrections:
+- date: '2026-12-26'
+  was: "Reported the Lancaster financing failure as fact with an unread lender quotation, and put the pledge at $1.9 billion."
+  now: "The report is attributed with both companies' denials; the pledge is given in units from the filings."
+  found_by: "tick 1226o conductor"
 ---
 
 On April 22, 2026, Senator Elizabeth Warren (D-MA), Ranking Member of the Senate Banking Committee, delivered remarks at the Vanderbilt Policy Accelerator's "The Looming AI Crisis" event warning that the debt-driven AI infrastructure bubble poses significant risks to economic and financial stability — drawing explicit parallels to the 2008 financial crisis.
@@ -78,10 +83,10 @@ Warren and the Vanderbilt paper identify the following transmission mechanism:
 
 Warren's speech does not name firms. But the same week's reporting documents Warren's thesis at the specific-firm level:
 
-- **Blue Owl Capital's Lancaster CoreWeave $4B project** (Feb 2026): Blue Owl shopped external debt for the AI data center; lenders declined to syndicate, citing CoreWeave's B+ below-investment-grade rating. The quoted response from a senior specialty lender: "We saw it. We passed." Blue Owl absorbed the concentration risk onto its own managed-fund balance sheet. (Business Insider / DNYUZ / Investing.com / ZeroHedge / Fintool)
+- **Blue Owl Capital's Lancaster CoreWeave $4B project** (Feb 2026): Business Insider reported that Blue Owl looked for a lender for the AI data center and found no takers. Blue Owl called the premise incorrect, and CoreWeave said the facility was fully funded. See [[2026-02-20--blue-owl-lancaster-coreweave-financing-failure-bi]].
 - **Blue Owl's OBDC / OBDC II redemption crisis** (Oct–Nov 2025): OBDC II received ~$150M in redemptions over nine months, up 20% YoY. The proposed merger to consolidate the two BDCs (which would have imposed a ~20% NAV haircut on OBDC II investors) was announced November 5, 2025 and terminated November 19, 2025 after the stock fell. OBDC II subsequently halted quarterly redemptions permanently, shifting to return-of-capital distributions.
 - **Blue Owl securities fraud class action** (filed December 2025, S.D.N.Y.): *Goldman v. Blue Owl Capital Inc.*, 25-cv-10047 — alleges Blue Owl concealed the BDC redemption crisis from investors during February 6 – November 16, 2025. Lead plaintiff deadline was February 2, 2026.
-- **Blue Owl founders' pledged shares** (Bloomberg, Feb / Apr 2026): Co-CEOs Doug Ostrover and Marc Lipschultz had pledged ~$1.9B in firm shares as loan collateral at peak. On April 17, 2026 — three days before [[2026-04-21--blue-owl-system-ramm-published]] — the founders filed disclosures confirming all firm shares had been removed as collateral, under reported concern about imminent margin calls.
+- **Blue Owl founders' pledged shares** (Bloomberg, Feb / Apr 2026): Co-CEOs Doug Ostrover and Marc Lipschultz had pledged 43,409,692 and 33,000,000 units, according to the company's annual report. Its April 17 proxy statement says no equity is pledged. See [[2026-04-17--blue-owl-founders-remove-pledged-shares]].
 
 ## The Detention Hedge That the Speech Cannot Name
 

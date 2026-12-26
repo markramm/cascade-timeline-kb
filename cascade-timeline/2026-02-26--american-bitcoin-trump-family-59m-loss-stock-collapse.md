@@ -2,29 +2,34 @@
 type: timeline_event
 id: 2026-02-26--american-bitcoin-trump-family-59m-loss-stock-collapse
 date: 2026-02-26
-title: 'American Bitcoin Trump Family Venture Reports $59M Loss as Stock Collapses 90%'
+title: American Bitcoin, Co-Founded by Eric Trump, Reports $59.45 Million Fourth-Quarter Loss as Bitcoin Falls
 importance: 8
-status: disputed
+status: confirmed
 actors:
 - Donald Trump Jr.
 - Eric Trump
 - American Bitcoin
 - Hut 8
 sources:
-- url: 'https://www.reuters.com/technology/american-bitcoin-trump-family-59-million-loss-2026-02-26/'
-  title: 'Trump-Linked American Bitcoin Reports $59 Million Loss, Stock Down 90% From Peak'
+- title: American Bitcoin Reports Fourth Quarter and Full Year 2025 Results (8-K, Exhibit 99.1)
+  url: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  outlet: SEC EDGAR
   date: '2026-02-26'
-  outlet: Reuters
   tier: 1
-- url: 'https://www.cnbc.com/2026/02/26/american-bitcoin-hut-8-trump-stock-collapse.html'
-  title: 'American Bitcoin Stock Collapse Exposes Risks of Trump-Branded Crypto Ventures'
+- title: American Bitcoin Corp., proxy statement (DEF 14A)
+  url: https://www.sec.gov/Archives/edgar/data/1755953/000119312526178754/abtc-20260424.htm
+  outlet: SEC EDGAR
+  date: '2026-04-24'
+  tier: 1
+- title: Trump Brothers' American Bitcoin Mining Firm Reports $59 Million Q4 Loss
+  url: https://decrypt.co/359252/trump-brothers-american-bitcoin-mining-firm-59-million-loss
+  outlet: Decrypt
   date: '2026-02-26'
-  outlet: CNBC
   tier: 2
-- url: 'https://www.coindesk.com/business/2026/02/26/american-bitcoin-59m-loss-trump-brand-crypto/'
-  title: 'American Bitcoin Hemorrhages $59M as Trump Crypto Brand Premium Evaporates'
+- title: Trump-linked American Bitcoin
+  url: https://bitcoinmagazine.com/news/trump-linked-american-bitcoin-abtc
+  outlet: Bitcoin Magazine
   date: '2026-02-26'
-  outlet: CoinDesk
   tier: 2
 tags:
 - crypto
@@ -35,52 +40,152 @@ tags:
 capture_lanes:
 - Financial Capture
 - Systematic Corruption
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: February 26, 2026
+  qualifier: ''
+  span: MIAMI, FL, February 26, 2026 (PR NEWSWIRE) – American Bitcoin Corp.
+  url: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: figure
+  value: $59.45 million
+  qualifier: ''
+  span: posted a $59.45 million net loss in Q4 2025
+  url: https://decrypt.co/359252/trump-brothers-american-bitcoin-mining-firm-59-million-loss
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: figure
+  value: $227.1 million
+  qualifier: ''
+  span: primarily driven by a $227.1 million non-cash mark-to-market loss on Bitcoin resulting from the FASB-required fair value accounting adjustment.
+  url: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: figure
+  value: $153.2 million
+  qualifier: ''
+  span: Net loss and Adjusted EBITDA for the year ended December 31, 2025 were $153.2 million
+  url: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: figure
+  value: $78.3 million
+  qualifier: ''
+  span: Q4 2025 revenue was $78.3 million, up from $64.2 million in Q3 2025
+  url: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: figure
+  value: 5,401
+  qualifier: ''
+  span: By year-end, we held 5,401 Bitcoin on the balance sheet
+  url: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: quote
+  value: Co-Founder and Chief Strategy Officer
+  qualifier: ''
+  span: Eric Trump, Co-Founder and Chief Strategy Officer of American Bitcoin
+  url: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: quote
+  value: co-founded and strategically advised by
+  qualifier: ''
+  span: co-founded and strategically advised by President Donald Trump's sons, Eric Trump and Donald Trump Jr.
+  url: https://decrypt.co/359252/trump-brothers-american-bitcoin-mining-firm-59-million-loss
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c12
+  type: figure
+  value: 112,232
+  qualifier: ''
+  span: Loss on digital assets 112,232 5,475
+  url: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c10
+  type: figure
+  value: $64.2 million
+  qualifier: ''
+  span: Q4 2025 revenue was $78.3 million, up from $64.2 million in Q3 2025
+  url: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c11
+  type: figure
+  value: $9
+  qualifier: ''
+  span: Shares have since fallen nearly 90% from a peak near $9 last year.
+  url: https://bitcoinmagazine.com/news/trump-linked-american-bitcoin-abtc
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c9
+  type: figure
+  value: nearly 90%
+  qualifier: ''
+  span: Shares have since fallen nearly 90% from a peak near $9 last year.
+  url: https://bitcoinmagazine.com/news/trump-linked-american-bitcoin-abtc
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+corrections:
+- date: '2026-12-26'
+  was: A 2026-08-31 note marked the entry disputed, saying no filing reported a $59 million loss and nothing was filed on Feb. 26, 2026.
+  now: The note was wrong. An 8-K filed Feb. 26, 2026 reports fourth-quarter results with a net loss of $59,454,000.
+  why: 'Exhibit 99.1: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm'
+  found_by: research worker, 2026-12-26
+- date: '2026-12-26'
+  was: The loss was attributed to unprofitable mining and rising energy costs, and called money extracted from investors.
+  now: The company attributes the year's loss primarily to a $227.1 million non-cash mark-to-market loss on bitcoin.
+  why: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  found_by: research worker, 2026-12-26
+- date: '2026-12-26'
+  was: The company was said to be formed through a merger with Hut 8, a Canadian-listed firm.
+  now: Cut. American Bitcoin describes itself as a majority-owned subsidiary of Hut 8.
+  why: https://www.sec.gov/Archives/edgar/data/1755953/000119312526073305/abtc-ex99_1.htm
+  found_by: research worker, 2026-12-26
+- date: '2026-12-26'
+  was: The entry added claims about retail investors, SEC appointments, vetoed enforcement actions and Congress.
+  now: Cut.
+  why: No cited source supports them.
+  found_by: research worker, 2026-12-26
 ---
-American Bitcoin, a cryptocurrency mining venture with significant involvement from Donald Trump Jr. and Eric Trump, reported a $59 million loss as its stock price collapsed approximately 90 percent from peak valuations reached earlier in the year. The company had been formed through a merger with Hut 8, a Canadian-listed mining firm, and had been marketed heavily on the strength of the Trump family brand and the implicit promise that the Trump administration's pro-crypto regulatory stance would create favorable conditions for the business.
 
-The collapse exposed the speculative dynamics underlying Trump-branded cryptocurrency ventures. Retail investors had poured money into American Bitcoin stock based on the assumption that political connections would translate into business advantages—regulatory relief, government contracts, or simply the marketing power of the presidential brand. When the company's actual mining operations proved unprofitable amid volatile bitcoin prices and rising energy costs, the gap between the political hype and business fundamentals became impossible to ignore. The $59 million loss represented real money extracted from investors who had bet on political access rather than operational performance.
+On February 26, 2026, American Bitcoin reported a fourth-quarter net loss of $59.45 million. The company's revenue for the quarter was $78.3 million, up from $64.2 million in the third quarter. For all of 2025 it lost $153.2 million, which it said was driven primarily by a $227.1 million non-cash mark-to-market loss on bitcoin under fair value accounting rules. For the fourth quarter alone, its income statement lists a loss on digital assets of 112,232, in thousands of dollars. It held 5,401 bitcoin at year-end.
 
-The American Bitcoin debacle was part of a broader pattern of Trump family crypto ventures that raised profound conflicts of interest. While the Trump administration actively shaped cryptocurrency regulation—appointing sympathetic SEC commissioners, vetoing enforcement actions, and promoting crypto-friendly legislation—Trump family members were simultaneously profiting from businesses whose valuations depended directly on those policy choices. The collapse of American Bitcoin stock demonstrated that even the most politically connected crypto ventures could not escape market reality, but the broader question of whether presidential family members should profit from industries their father regulates remained unanswered and largely unaddressed by a compliant congressional majority.
-
----
-
-## Editorial QC, 2026-08-31 — THE $59M FIGURE AND THE DATE ARE BOTH UNSUPPORTED BY THE PRIMARY RECORD. Do not publish from this entry.
-
-**All three sources fail to resolve**: Reuters **401**, CNBC **404**, CoinDesk **429**. The 404 is
-the serious one — 401 and 429 are access blocks, but a 404 means **no article exists at that path**.
-
-**SEC XBRL for CIK 0001755953** (`data.sec.gov`, us-gaap/NetIncomeLoss, fetched 2026-08-31, HTTP 200)
-shows no filing on or near 2026-02-26 reporting a $59 million loss:
-
-```
-2025-01-01 → 2025-12-31   -153,171,000   10-K    filed 2026-03-27
-2026-01-01 → 2026-03-31    -81,792,000   10-Q    filed 2026-05-06
-2026-04-01 → 2026-06-30    -57,151,000   10-Q    filed 2026-08-03
-2026-01-01 → 2026-06-30   -138,943,000   10-Q    filed 2026-08-03
-```
-
-**Three separate problems:**
-
-1. **No $59M loss is reported anywhere in the company's filings.** The closest figure is
-   **-$57.15M for Q2 2026**, filed **2026-08-03** — five months after this entry's date, and a
-   *quarterly* figure, not the annual one.
-2. **The FY2025 annual loss is -$153.2M**, filed 2026-03-27. If this entry meant the annual loss, the
-   figure is wrong by a factor of ~2.6 and the date is a month early.
-3. **Nothing was filed on 2026-02-26.** The date matches no filing, and the sources that would
-   establish a press-reported figure do not resolve.
-
-**The most likely explanation is a figure-type-and-date collision** — a quarterly number attached to
-an annual framing, on a date belonging to neither. That is the failure class this corpus has recorded
-repeatedly ([[feedback_every_date_must_say_what_kind_it_is]]): the claim stays narrowly plausible
-while being wrong about what kind of number and what kind of date it is.
-
-**Separately, on the actors**: a Form 3/4 census of all 29 Section 16 filings for this CIK (2026-08-31)
-found **no Trump-family reporting owner**. EDGAR full-text search for "Eric Trump" scoped to this CIK
-returns **zero**; Don Jr.'s filer CIK (0002016181) names only other issuers. **That does not
-contradict "involvement"** — a beneficial interest can be held below the Section 16 threshold or
-through an entity — but it means **the "significant involvement" phrasing here is not documented by
-any filing**, and the holding structure is an open question rather than an established fact.
-
-**Status downgraded to `disputed`.** The underlying event may well be real; what is unsupported is
-**this figure, on this date, from these sources**. Resolving it needs a live press source or the
-specific filing the $59M came from — neither of which this pass could obtain.
+Eric Trump is a co-founder and the company's chief strategy officer. Decrypt describes the firm as co-founded and strategically advised by Eric Trump and Donald Trump Jr. Bitcoin Magazine reported that day that the shares had fallen nearly 90% from a peak near $9 in 2025.

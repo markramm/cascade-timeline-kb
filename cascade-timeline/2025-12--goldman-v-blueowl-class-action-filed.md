@@ -65,6 +65,10 @@ capture_lanes:
 - Private Credit Crisis
 - Financial System Risk
 corrections:
+- date: '2026-12-26'
+  was: "Put the pledge at $1.9 billion, called the April filing an 8-K, and presented the timing as insider awareness of liquidity stress."
+  now: "Unit counts from the company's filings; the inference about what the founders knew is cut because no source shows it."
+  found_by: "tick 1226o conductor"
 - date: '2026-12-24'
   was: "The Significance section said 33 Trump administration officials with Blue Owl positions retained them during the February to November 2025 class period, and that Blue Owl's fund was preparing the Tremont warehouse for sale to DHS in that window."
   now: "Both are removed. No source was shown for either. Filings show at least some officials sold in that window: Phelan in June 2025, and Trump's $500,001 to $1,000,000 Class A holding on September 15, 2025, though he also bought small lots."
@@ -106,16 +110,9 @@ Per the complaint and plaintiff-firm briefings:
 - **OBDC II had effectively halted tender offers by November 5, 2025**, when the merger was announced.
 - **OBDC stock had been trading at ~20% discount to NAV** throughout the class period — a public fact whose implications for any OBDC/OBDC II consolidation were not addressed in Blue Owl's disclosures until the merger announcement.
 
-## The Founder-Pledge Timeline
+## The Founders' Pledged Units
 
-Separately documented in Bloomberg reporting (February 9, 2026; April 17, 2026):
-
-- Co-CEOs Doug Ostrover and Marc Lipschultz had pledged approximately $1.9B in combined Blue Owl share collateral against personal loans
-- The pledges were disclosed in Blue Owl's April 2025 proxy statement
-- On April 17, 2026, the executives filed an 8-K removing all firm shares as collateral, reportedly driven by concerns about imminent margin calls
-- The founders' personal derisking occurred during the same window as the Tremont sale (January 29, 2026) and the OCIC/OTIC redemption caps (April 2, 2026)
-
-The class action as filed does not name the founders' personal pledged-shares disclosures as a separate count. However, the sequence — insider awareness of liquidity stress during a period when public statements characterized the firm as fundamentally sound — is the structural argument the complaint advances on the company-level disclosures.
+Blue Owl's annual report for 2025 says co-chief executives Doug Ostrover and Marc Lipschultz had pledged 43,409,692 and 33,000,000 units as loan security. Its proxy statement, filed April 17, 2026, says no equity is pledged by directors or executive officers. The class action does not name the pledges as a separate count. See [[2026-04-17--blue-owl-founders-remove-pledged-shares]].
 
 ## Plaintiff-Firm Field
 
