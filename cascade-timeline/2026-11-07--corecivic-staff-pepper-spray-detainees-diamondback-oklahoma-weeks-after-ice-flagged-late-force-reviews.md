@@ -82,7 +82,7 @@ sources:
   url: https://www.readfrontier.org/stories/ice-found-problems-with-use-of-force-reviews-before-pepper-spray-incidents-at-oklahoma-detention-center/
   tier: 2
 related_events:
-- 2026-05-07--ice-custody-deaths-reach-17-152-new-detention-facilities-39-states-2026-record-pace
+- 2026-05-01--ice-custody-deaths-reach-17-152-new-detention-facilities-39-states-2026-record-pace
 capture_lanes:
 - Democratic Erosion
 ---

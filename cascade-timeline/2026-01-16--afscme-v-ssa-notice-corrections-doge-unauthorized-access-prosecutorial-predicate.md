@@ -29,6 +29,9 @@ actors:
   - Department of Government Efficiency (DOGE)
   - Department of Justice
   - Judge Ellen Lipton Hollander
+coverage:
+- url: https://theramm.substack.com/p/every-database-is-an-immigration
+  title: Every Database Is an Immigration Database Now
 sources:
   - url: "https://storage.courtlistener.com/recap/gov.uscourts.mdd.577321/gov.uscourts.mdd.577321.197.0.pdf"
     label: "Notice of Corrections to the Record, AFSCME v. SSA, ECF 197 (D. Md., filed 2026-01-16)"
@@ -235,10 +238,10 @@ On January 16, 2026, the U.S. Department of Justice filed a **Notice of Correcti
 
 ## What the Notice does not say
 
-It does not name the advocacy group, does not concede that any person violated the Privacy Act or a computer-crime statute, does not state that anyone defied the TRO, and says nothing about residents of particular states. Readings of the Notice as a "prosecutorial predicate" for state charges, including the dual-sovereignty framework attributed to Christopher Armitage, are third-party characterizations that were not re-read for this correction; the legal theory belongs to them, not to the filing.
+It does not name the advocacy group, does not concede that any person violated the Privacy Act or a computer-crime statute, does not state that anyone defied the TRO, and says nothing about residents of particular states.
 
 ## Note: Relationship to Other Corpus Entries
 
-- [[2026-01-16--doge-ssa-voter-data-scandal-hatch-act-violations]] — same date, emphasizes the voter data and Hatch Act angle.
+- [[2026-01-16--doge-ssa-voter-data-scandal-hatch-act-violations]] — an earlier entry on the same filing, superseded by this one.
 - [[2026-01-20--doj-confirms-doge-social-security-data-breach]] — press and whistleblower reaction to this same Notice, not a later filing.
 - [[2025-06-06--scotus-stays-doge-v-crew-foia-discovery]] — Supreme Court shadow-docket stay, different litigation track.

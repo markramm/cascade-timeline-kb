@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-03-05--doj-releases-withheld-epstein-files-trump-allegations
 date: '2026-03-05'
-title: DOJ Releases Previously Withheld Epstein Files Containing Sexual Assault Allegations Against Trump
+title: "Superseded: Justice Department Release of March 5, 2026"
 importance: 9
 actors:
 - U.S. Department of Justice
@@ -43,19 +43,18 @@ sources:
   outlet: Al Jazeera
   date: '2026-03-06'
   tier: 2
-status: confirmed
+status: superseded
 capture_lanes:
 - Institutional Capture
 - Democratic Erosion
 - Systematic Corruption
+corrections:
+- date: '2026-12-26'
+  was: "The entry said more than 1,000 previously withheld pages were released; NPR counted 16 new pages of interview summaries. It also cast doubt on the explanation in its own voice."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1226a entry rebuild"
+superseded_by: 2026-03-05--doj-epstein-files-released-after-npr-investigation
+gate_note: Same event as the surviving entry; body cut 2026-12-26.
 ---
 
-The Department of Justice released more than 1,000 previously withheld pages from the Epstein files on March 5-6, 2026, following an NPR investigation that revealed dozens of pages had been suppressed. The newly released documents included summaries of three FBI interviews conducted in 2019 with a woman from South Carolina who alleged she was sexually assaulted by both Jeffrey Epstein and Donald Trump when she was between 13 and 15 years old, during the mid-1980s.
-
-An FBI email and a DOJ PowerPoint slide deck included in the release described the accuser's account in detail. The documents showed the FBI had conducted multiple interviews with the woman, who stated that Epstein introduced her to Trump and that Trump subsequently sexually assaulted her. Trump has repeatedly denied all such allegations.
-
-The documents had not previously been made public despite congressional mandates requiring release of the Epstein files. DOJ officials cited incorrect database coding -- the files were marked "duplicative" -- as the explanation for the omission. Critics noted the explanation was difficult to credit given the politically sensitive nature of the content.
-
-The release came alongside what the DOJ described as the complete case file from the 2006 investigation into Epstein and Maxwell. Even after the March release, 37 pages of records remained missing from the public database, including interview notes, a law enforcement report, and license records. White House Press Secretary Karoline Leavitt dismissed the allegations as "completely baseless accusations, backed by zero credible evidence."
-
-The episode illustrated how the Epstein files release process -- nominally a transparency exercise -- had been shaped by decisions about what to code as duplicative and what to withhold, with politically sensitive allegations about the sitting president appearing in the last tranche released only after press scrutiny.
+Superseded. See [[2026-03-05--doj-epstein-files-released-after-npr-investigation]].

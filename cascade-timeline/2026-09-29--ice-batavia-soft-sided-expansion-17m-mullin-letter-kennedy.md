@@ -271,7 +271,7 @@ related_events:
 - 2026-07-09--ice-batavia-hard-sided-expansion-after-new-york-jail-ban
 - 2026-08-28--ice-solicits-no-bid-batavia-detention-expansion-10-25m-bypassing-local-review
 - 2026-09-01--ice-names-ny-sanctuary-law-as-cause-of-100-bed-batavia-federal-buildout
-- 2026-05-07--ice-custody-deaths-reach-17-152-new-detention-facilities-39-states-2026-record-pace
+- 2026-05-01--ice-custody-deaths-reach-17-152-new-detention-facilities-39-states-2026-record-pace
 - 2026-07-13--santa-clara-gilroy-ice-facility-construction-halted
 - 2026-09-21--dhs-awards-7-3b-idiq-detention-contracts-five-states
 coverage:

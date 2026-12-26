@@ -2,9 +2,9 @@
 type: timeline_event
 id: 2025-07-04--obbba-ice-detention-appropriations-45-billion-fy2029-funding-mechanism
 date: '2025-07-04'
-title: OBBBA Signed — $45B ICE Detention + $29.85B Enforcement Appropriations Through FY2029 Fund $38.3B Detention Reengineering Initiative
+title: "Budget Law Appropriates $45 Billion to ICE for Adult and Family Detention Capacity"
 importance: 9
-status: reported
+status: superseded
 tags:
   - investigation-1
   - obbba
@@ -63,6 +63,10 @@ capture_lanes:
   - Corporate Capture
 coverage: []
 corrections:
+- date: '2026-12-26'
+  was: "Presented a later ICE plan, projections and advocates' readings as terms of the law."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1226c entry rebuild"
 - date: '2026-10-08'
   was: "the Brennan Center calculates ICE has sufficient funding to operate **upwards of 135,000 detention beds** through end of FY2029 — nearly three times the ~40,000 beds at Trump's January 2025 inauguration, and approaching the entire federal prison system in scale (~159,000 BOP inmates). The 135,000 figure is a funding-ceiling projection, not an operational target stated in the DRI memo."
   now: "the Brennan Center estimates the bill funds an expansion to approximately double immigrant detention capacity, from about 56,000 detention beds to potentially more than 100,000 (Brennan Center, July 3, 2025). When President Trump took office, ICE held fewer than 40,000 people in detention (Brennan Center, \"How ICE's Budget Boom Is Changing Immigration Detention\"). The 135,000 and ~159,000 BOP figures previously stated here are not in the cited sources."
@@ -104,51 +108,8 @@ claims:
   url: https://iptp-production.s3.amazonaws.com/media/documents/2026.02.13_ICE_-_Detention_Reengineering_Initiative.pdf
   read: fetched
   source_kind: primary
+superseded_by: 2025-07-04--immigration-detention-privatization
+gate_note: Same event as the surviving entry; body cut 2026-12-26.
 ---
 
-The One Big Beautiful Bill Act (H.R. 1), signed by President Trump on July 4, 2025, enacted the largest single immigration enforcement funding surge in U.S. history, appropriating $74.85 billion for ICE detention and enforcement through September 30, 2029. The detention tranche — $45 billion — directly funds the ICE Detention Reengineering Initiative (DRI), which ICE estimated in a February 13, 2026 internal memo would cost $38.3 billion to build 92,600 new beds.
-
-## What Happened / Key Facts
-
-**The OBBBA detention-appropriations structure (as reconstructed from Brennan Center, Cato, and CREW analyses):**
-
-| Tranche | Amount | Availability | Purpose |
-|---|---|---|---|
-| ICE detention capacity | **$45 billion** | Through September 30, 2029 | Single-adult and family residential detention |
-| ICE enforcement and removal | **$29.85 billion** | Through September 30, 2029 | Personnel, transport, attorneys, fleet |
-| State/local reimbursements | **$3.5 billion** | Through FY2029 | Costs of immigration detention by state/local governments |
-
-The $45B detention tranche, spread over four years, adds about $11.25B per year through FY2029 to ICE's annual detention budget, which the Brennan Center calls "a 400% increase from last year" (the American Immigration Council puts the increase at 265%) and making ICE the largest federal law enforcement agency by budget.
-
-**The $38.3B / 92,600-bed DRI connection:** In an internal memo dated February 13, 2026, ICE's Enforcement and Removal Operations described the Detention Reengineering Initiative: 8 large-scale detention centers (7,000–10,000 detainees each, average stays under 60 days), 16 regional processing centers (average daily population of 1,000–1,500 detainees, average stays of 3–7 days), and 10 existing turnkey facilities. Total estimated cost: $38.3 billion — approximately 85% of the $45B detention tranche. Target operational date: November 30, 2026; phase-target capacity: 92,600 beds.
-
-**The 135,000-bed ceiling (Brennan Center projection):** With $45B available through FY2029, the Brennan Center estimates the bill funds an expansion to approximately double immigrant detention capacity, from about 56,000 detention beds to potentially more than 100,000 (Brennan Center, July 3, 2025). When President Trump took office, ICE held fewer than 40,000 people in detention (Brennan Center, "How ICE's Budget Boom Is Changing Immigration Detention"). The 135,000 and ~159,000 BOP figures previously stated here are not in the cited sources.
-
-**Oversight structure:** Because these funds flow through budget reconciliation — not the standard appropriations process — they carry no congressional spending directives. The full allocation has "virtually no comprehensive public accounting" per Cato (April 2026). ICE disclosed $24.8B apportioned for detention facilities across FY2025–FY2026, leaving the bulk of the $45B tranche's deployment undisclosed.
-
-**OBBBA as detention-industrial tailwind:** CoreCivic and GEO Group investor materials cited the OBBBA as an "unprecedented" demand environment in 2025–2026 earnings calls. The bill's enactment was preceded by detention-operator donations to Trump and Republican campaigns (CREW, 2025-07-01). The lockup-quota structure in existing contracts obliges ICE to pay per-bed-day regardless of actual occupancy, converting the appropriation into an annuity for operators even during periods of census decline.
-
-## Why This Event Matters
-
-The OBBBA detention appropriation is the singular enabling event for the entire DRI buildout — every named warehouse acquisition, the Bradford County IGSA pitch, and the ~135,000-bed ceiling projection all depend on this funding mechanism. The reconciliation vehicle is structurally significant: by avoiding the appropriations process, the funds bypass the committee directives that typically constrain agency discretion. ICE can allocate the $45B across bed types, operators, contract vehicles, and geographies with minimal congressional checkpoints between FY2025 and FY2029.
-
-## Broader Context
-
-The prior ICE annual detention budget ($3.8B–$4B) funded approximately 35,000–40,000 beds. The OBBBA added ~$11.25B/year — enough to fund the entire prior detention system three times over, annually, for four years. The FY2025 prior detention budget was itself a record; the OBBBA made the prior record a floor, not a ceiling.
-
-## Research Gaps
-
-- [ ] OBBBA statutory section numbers for the $45B and $29.85B detention tranches (multiple sources cite dollar amounts without section references; enrolled bill text review required)
-- [ ] Whether the OBBBA contains any per-facility, per-operator, or per-bed-type directives that constrain ICE allocation discretion within the $45B tranche
-- [ ] Full apportionment breakdown of the $45B through FY2026 (only $24.8B partially disclosed per Cato)
-- [ ] Whether the $3.5B state/local reimbursement tranche is being used to fund IGSA agreements like Bradford County FL
-
-## Related Entries
-
-- [[2026-02-13-ice-detention-reengineering-initiative-memo]] — *DRI memo (see [[2026-02-13--ice-detention-expansion-38-billion-mega-centers]])*
-- [[2026-02-13--ice-detention-expansion-38-billion-mega-centers]] — *cascade-timeline DRI reveal*
-- [[detention-expansion-math-38-billion-135k-beds-obbba-funding-mechanism]] — *research note with full figures*
-- [[detention-operator-financial-spine-corecivic-geo-bullish-outlook]] — *who-profits mechanism; OBBBA tailwind*
-- [[2025-07-01--vance-tiebreaker-obbba]] — *the Senate passage vote*
-- [[2026-01-15--bradford-county-fl-commissioners-advance-sabot-igsa-3000-bed-proposal]] — *Bradford County as named node*
-- [[fees-collected-service-not-rendered-followup-the-two-fee-service-gaps-uscis-applicant-side-and-ice-operator-side]] — *empty-bed / fees findings*
+Superseded. See [[2025-07-04--immigration-detention-privatization]].

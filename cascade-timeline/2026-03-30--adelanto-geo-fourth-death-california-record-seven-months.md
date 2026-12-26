@@ -66,7 +66,7 @@ sources:
     tier: 1
 related:
   - 2026-05-27--ap-investigation-ice-detention-suicides-record-fy-pace-corecivic-geo-facilities
-  - 2026-05-07--ice-custody-deaths-reach-17-152-new-detention-facilities-39-states-2026-record-pace
+  - 2026-05-01--ice-custody-deaths-reach-17-152-new-detention-facilities-39-states-2026-record-pace
   - 2025-12-15--ice-seven-deaths-four-days-deadliest-month
   - 2026-06-02--nj-sues-geo-group-delaney-hall-health-inspector-access
   - 2026-06-04--colorado-hb-1276-state-unannounced-ice-detention-inspection-authority

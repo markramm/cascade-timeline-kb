@@ -2,9 +2,9 @@
 type: timeline_event
 id: 2026-03-31--trump-executive-order-restricts-mail-voting-usps-voter-lists
 date: '2026-03-31'
-title: "Trump Issues Executive Order Directing USPS to Refuse Delivery of Mail Ballots to Non-Approved Voters"
+title: "Trump order calls for federal citizenship lists for states and a Postal Service mail-ballot rule"
 importance: 9
-status: confirmed
+status: superseded
 tags:
   - voter-suppression
   - executive-order
@@ -34,8 +34,13 @@ sources:
 capture_lanes:
   - Electoral Manipulation
   - Democratic Erosion
+corrections:
+- date: '2026-12-26'
+  was: "Said the order had the Postal Service create a federal list of approved mail voters; the order has states submit those lists."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1226c entry rebuild"
+superseded_by: 2026-03-31--trump-voter-list-executive-order
+gate_note: Same event as the surviving entry; body cut 2026-12-26.
 ---
 
-President Trump issued Executive Order "Ensuring Citizen Verification and Integrity in Federal Elections," directing federal agencies to compile lists of US citizens and transmit them to states before every election, directing the US Postal Service to create a list of "approved" mail voters, and instructing USPS to refuse to deliver ballots from voters not on the federally created list. Constitutional scholars and election law experts said the president lacks authority to unilaterally impose changes to federal election procedures without an act of Congress.
-
-The order represents the fulfillment of Trump's August 2025 pledge -- made after meeting with Putin -- to restrict mail-in voting by executive action. By weaponizing the Postal Service as a gatekeeping mechanism for ballot delivery, the order attempts to shift election administration authority from states and Congress to the executive branch. Five states -- Oregon, Washington, Colorado, Hawaii, and Utah -- conduct all elections entirely by mail, and approximately 46% of voters nationwide cast ballots by mail in the 2024 election. The ACLU, NAACP, Common Cause, and Black Voters Matter Fund condemned the order as unlawful and warned it would disproportionately disenfranchise Black voters, elderly voters, rural voters, and voters with disabilities.
+Superseded. See [[2026-03-31--trump-voter-list-executive-order]].
