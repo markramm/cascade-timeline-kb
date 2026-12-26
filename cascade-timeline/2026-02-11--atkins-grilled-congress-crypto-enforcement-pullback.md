@@ -1,9 +1,9 @@
 ---
 type: timeline_event
 id: 2026-02-11--atkins-grilled-congress-crypto-enforcement-pullback
-date: 2026-02-11
-status: confirmed
-title: SEC Chair Atkins Grilled by Congress Over 60% Crypto Enforcement Decline
+date: '2026-02-11'
+status: reported
+title: House Democrats press SEC Chair Atkins on the crypto enforcement pullback and the paused Justin Sun case
 importance: 8
 actors:
 - Paul Atkins
@@ -19,26 +19,62 @@ tags:
 - cryptocurrency
 - conflicts-of-interest
 sources:
-- url: https://www.coindesk.com/policy/2026/02/11/sec-s-paul-atkins-grilled-on-crypto-enforcement-pull-back-including-with-justin-sun-tron
-  title: SEC's Paul Atkins grilled on crypto enforcement pull-back, including with Justin Sun, Tron
-  outlet: CoinDesk
+- title: Democrats press SEC's Atkins over dropped crypto cases, Trump industry ties as agency shifts strategy
+  url: https://www.theblock.co/post/389503/democrats-press-secs-atkins-over-dropped-crypto-cases-trump-industry-ties-as-agency-shifts-strategy
+  outlet: The Block
   date: '2026-02-11'
   tier: 2
-- url: https://punchbowl.news/article/finance/economy/democrats-hammer-atkins-sec/
-  title: Democrats hammer Atkins over SEC enforcement gaps
-  outlet: Punchbowl News
+- title: '''This Is Not Good for Crypto'': Lawmakers Slam SEC Chair for Easing Industry Policing'
+  url: https://decrypt.co/357766
+  outlet: Decrypt
   date: '2026-02-11'
   tier: 2
+- title: Testimony Before the U.S. House Financial Services Committee
+  url: https://www.sec.gov/newsroom/speeches-statements/atkins-testimony-hfsc-021126
+  outlet: Securities and Exchange Commission
+  date: '2026-02-11'
+  tier: 1
+- title: SEC Cryptocurrency Enforcement Declined in First Year of Atkins Administration
+  url: https://cornerstone.com/insights/press-releases/sec-cryptocurrency-enforcement-declined-atkins-administration/
+  outlet: Cornerstone Research
+  date: '2026-01-22'
+  tier: 2
+- title: Litigation Release No. 26496, SEC v. Sun
+  url: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496
+  outlet: Securities and Exchange Commission
+  date: '2026-03-05'
+  tier: 1
 capture_lanes:
 - Regulatory Capture
 - Financial Capture
 - Systematic Corruption
+corrections:
+- date: '2026-12-26'
+  was: New SEC lawsuits had declined 60% since Atkins took office in April 2025.
+  now: Cornerstone Research counted a 60% drop in new crypto actions between calendar 2024 and 2025; five of the 2025 actions were brought before Atkins.
+  why: Cornerstone's release.
+  found_by: research worker, old-entry rebuild
+- date: '2026-12-26'
+  was: The pause in the Sun case had lasted over a year on the day of the hearing.
+  now: The SEC asked for the stay in February 2025, under a year earlier.
+  why: The Block's report.
+  found_by: research worker, old-entry rebuild
+- date: '2026-12-26'
+  was: The hearing concerned more than a dozen dropped or paused cases including Kraken, Ripple, Coinbase and Robinhood; Waters said Sun had been ingratiating himself with Trump; Atkins said he could not speak to what the Trump family does and agreed to consider a confidential briefing.
+  now: Removed.
+  why: Not found in any source that could be read; the cited CoinDesk and Punchbowl pages refused access.
+  found_by: research worker, old-entry rebuild
+- date: '2026-12-26'
+  was: A note reported an unsourced figure that about 60% of crypto actions had been dismissed or paused against 4% of other matters.
+  now: Removed.
+  why: No study or document supporting the pairing has been found.
+  found_by: research worker, old-entry rebuild
 ---
 
-SEC Chairman Paul Atkins defended a dramatic shift in the agency's crypto enforcement strategy during a House Financial Services Committee oversight hearing, addressing a reported 60% decline in new lawsuits since he took office in April 2025. Democratic lawmakers demanded explanations for the agency's withdrawal from or pause of more than a dozen high-profile crypto cases, including actions involving Coinbase, Binance, Kraken, and Justin Sun's Tron Foundation.
+On Feb. 11, 2026, SEC Chairman Paul Atkins testified before the House Financial Services Committee. Democratic members pressed him on the agency's pause of its case against Tron founder Justin Sun and its dropped lawsuit against Binance, and raised concerns about connections to President Trump.
 
-Representative Maxine Waters focused on the SEC's February 2025 decision to request a stay in the enforcement case against Tron Foundation founder Justin Sun to "explore a potential resolution"—a pause that has remained in effect for over a year with no settlement or resumption announced. The SEC originally charged Sun and his entities in March 2023 with unregistered securities offerings, fraud via over 600,000 instances of wash trading to inflate trading volume, and undisclosed celebrity promotions. Waters told Atkins: "While you were exploring a potential resolution, Mr. Sun has been busy ingratiating himself within Trump's orbit," referencing Sun's ties to the Trump family's World Liberty Financial venture.
+Atkins declined to comment on the Sun case or the others raised. "The reputational damage that the SEC is suffering right now is unbelievable," Representative Stephen Lynch told him. Atkins defended what he called a "robust enforcement effort." Representative Sylvia Garcia asked whether Trump, his family, cabinet members or White House staff had ever asked him to take or decline an enforcement action. Atkins said no.
 
-Atkins told lawmakers he cannot discuss the paused Sun case but agreed to consider a confidential briefing. When asked by another Democratic lawmaker whether his agency ever protects investors at a cost to Trump's businesses, Atkins responded, "As far as what the Trump family does or not, I can't speak to that." The agency has dropped high-profile enforcement matters against Binance, Ripple, Coinbase, Kraken, and Robinhood, with monetary penalties against digital asset participants falling to $142 million in 2025—less than 3% of 2024 levels, a figure independently confirmed in Cornerstone Research's *SEC Cryptocurrency Enforcement: 2025 Update* (2026-01-22).
+According to Cornerstone Research, the SEC initiated only 13 actions in 2025 involving crypto, a 60% decline from 33 actions in 2024. Five of the 13 were brought before Gensler, the previous chairman, left in January. Cornerstone put 2025 monetary penalties against digital-asset market participants at $142 million, under 3% of the 2024 total.
 
-**Sourcing note (2026-08-28):** the hearing coverage as originally recorded here also asserted that "approximately 60% of crypto-related enforcement actions have been dismissed or paused since Atkins took office, compared to only 4% of non-crypto enforcement matters during the same period." No study, report, or primary document supporting that pairing could be located — not Cornerstone Research's report (which measures a 60% year-over-year decline in *new* crypto filings, 33→13, not a dismissal rate; of 29 crypto actions resolved in 2025, 7 were dismissed under Atkins), not the NYT's 2025-12-14 analysis (inaccessible for direct verification), and not the House Judiciary Democrats staff report (fetched and text-searched directly; contains no such figure). The 60%/4% differential is unsourced. It is left visible here for the record, since this entry documents what the hearing coverage said — accurately or not.
+The SEC had asked in February 2025 to stay the Sun case. On March 5, 2026, it filed a proposed settlement under which Sun's company Rainberry would pay a $10 million civil penalty and the remaining claims would be dismissed.

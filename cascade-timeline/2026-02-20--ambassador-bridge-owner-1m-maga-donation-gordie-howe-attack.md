@@ -1,48 +1,76 @@
 ---
 type: timeline_event
 id: 2026-02-20--ambassador-bridge-owner-1m-maga-donation-gordie-howe-attack
-date: 2026-02-20
-title: 'Ambassador Bridge Owner Donated $1M to MAGA Before Trump Attacked Rival Bridge'
+date: '2026-02-20'
+title: Trump Threatens to Block Rival Detroit Bridge; Ambassador Bridge Owner Had Given $1 Million to MAGA Inc.
+status: reported
 importance: 8
-status: confirmed
 actors:
 - Donald Trump
-- Manuel Moroun
 - Matthew Moroun
+- Howard Lutnick
 - MAGA Inc.
-sources:
-- url: 'https://www.nytimes.com/2026/02/20/us/politics/trump-canada-bridge-maga-inc-donation.html'
-  title: 'Ambassador Bridge Owner Donated $1M to MAGA Before Trump Attacked Rival Bridge'
-  date: '2026-02-20'
-  outlet: New York Times
-  tier: 1
-- url: 'https://www.cbsnews.com/detroit/news/ambassador-bridge-matthew-moroun-donation-maga-inc/'
-  title: 'Detroit Bridge Owner Donates $1 Million to MAGA PAC Before Trump Gordie Howe Bridge Post'
-  date: '2026-02-20'
-  outlet: CBS News
-  tier: 1
-- url: 'https://michiganadvance.com/briefs/moroun-gave-1m-to-pac-supporting-trump-prior-to-presidents-tirade-over-gordie-howe-bridge/'
-  title: "Moroun Gave $1M to PAC Supporting Trump Prior to President's Tirade Over Gordie Howe Bridge"
-  date: '2026-02-20'
-  outlet: Michigan Advance
-  tier: 3
 tags:
 - corruption
 - pay-to-play
 - infrastructure
 - political-donations
-- quid-pro-quo
 capture_lanes:
 - Systematic Corruption
 - Corporate Capture
 - Financial Capture
+sources:
+- title: Ambassador Bridge owner reportedly met with federal official hours before Trump's post on Gordie Howe bridge
+  url: https://www.cbsnews.com/detroit/news/ambassador-bridge-gordie-howe-bridge-trump/
+  outlet: CBS News Detroit
+  date: '2026-02-10'
+  tier: 1
+- title: Trump threatens to block opening of Gordie Howe border bridge between Detroit and Canada
+  url: https://www.cbsnews.com/news/trump-gordie-howe-international-bridge/
+  outlet: CBS News Detroit
+  date: '2026-02-10'
+  tier: 1
+- title: Detroit bridge owner donates $1 million to MAGA PAC before Trump's Gordie Howe Bridge post, records show
+  url: https://www.cbsnews.com/detroit/news/ambassador-bridge-matthew-moroun-donation-maga-inc/
+  outlet: CBS News Detroit
+  date: '2026-02-23'
+  tier: 1
+- title: Gordie Howe International Bridge officially opens to traffic
+  url: https://www.clickondetroit.com/news/local/2026/07/27/gordie-howe-international-bridge-officially-opens-to-traffic/
+  outlet: WDIV ClickOnDetroit
+  date: '2026-07-27'
+  tier: 2
+corrections:
+- date: '2026-12-26'
+  was: The entry is dated 2026-02-20.
+  now: The event date is February 9, 2026. The entry stays filed under 2026-02-20 for now.
+  why: https://www.cbsnews.com/detroit/news/ambassador-bridge-gordie-howe-bridge-trump/
+  found_by: old-entry rebuild, tick 1226p
+- date: '2026-12-26'
+  was: The Gordie Howe bridge was built with Canadian and U.S. public funds.
+  now: Canada paid the construction costs; Canada and Michigan own the bridge jointly.
+  why: https://www.cbsnews.com/detroit/news/ambassador-bridge-matthew-moroun-donation-maga-inc/
+  found_by: old-entry rebuild, tick 1226p
+- date: '2026-12-26'
+  was: The actors list named Manuel Moroun.
+  now: The donor and the owner reported to have met Lutnick is Matthew Moroun.
+  why: https://www.cbsnews.com/detroit/news/ambassador-bridge-matthew-moroun-donation-maga-inc/
+  found_by: old-entry rebuild, tick 1226p
+- date: '2026-12-26'
+  was: The entry said the sequence left little ambiguity about a transactional relationship and that the meeting and attack showed pay-to-play.
+  now: Removed. The sources show a donation, a reported meeting and the threat; the meeting account is the New York Times's as relayed by CBS.
+  why: https://www.cbsnews.com/detroit/news/ambassador-bridge-gordie-howe-bridge-trump/
+  found_by: old-entry rebuild, tick 1226p
 ---
-The billionaire owner of the Ambassador Bridge between Detroit and Windsor donated $1 million to the MAGA Inc. super PAC shortly before lobbying against the competing publicly-funded Gordie Howe International Bridge. Trump publicly attacked the rival bridge hours after a meeting between the owner and Commerce Secretary. The sequence—donation, meeting, presidential intervention on behalf of donor—illustrates the pay-to-play dynamics operating at the highest levels of government.
 
-The Gordie Howe bridge was built with Canadian and U.S. public funds to reduce reliance on the privately-owned monopoly crossing. The Ambassador Bridge, owned by the Moroun family, has long been one of the most profitable private infrastructure assets in North America, generating enormous toll revenue from its position as the busiest international border crossing on the continent. Any competition from a publicly-owned alternative directly threatens this monopoly profit stream.
+On Monday, February 9, 2026, President Trump posted on Truth Social that he would block the opening of the Gordie Howe International Bridge between Detroit and Windsor "until the United States is fully compensated for everything we have given them."
 
-The episode demonstrates how large political donations can translate directly into presidential action against competitors, using the power of the federal government to protect private monopoly interests. The timeline of donation, lobbying meeting, and public presidential attack leaves little ambiguity about the transactional nature of the relationship between political contributions and government action.
+Matthew Moroun, owner of the competing Ambassador Bridge, met with Commerce Secretary Howard Lutnick that day before the post, according to New York Times reporting relayed by CBS News Detroit. Lutnick then spoke with Trump by phone, the Times reported.
 
-## Manuel vs. Matthew Moroun — Source Discrepancy Resolved (2026-08-10 research pass)
+Moroun had donated $1 million to MAGA Inc., a political action committee supporting Trump, less than a month before the threat, according to Federal Election Commission documents.
 
-This entry's actors field and the original NYT source name **Manuel Moroun**; the CBS News source headline names **Matthew Moroun**. This is a father/son succession issue, not a reporting error. **Manuel J. "Matty" Moroun** (1927-2020) acquired control of the Ambassador Bridge in 1979 and built the Moroun family's CenTra/Detroit International Bridge Company empire; he died July 12, 2020. His son **Matthew T. Moroun** became the controlling owner of the bridge and CenTra following his father's death and has run the company for nearly six years by the time of this donation. FEC Schedule A records confirm the $1,000,000 non-contribution receipt to MAGA Inc. was filed January 16, 2026 under "Matthew Moroun," employer Centra Inc./Central Transport LLC, occupation Executive/Chairman — **35 days before** this February 20, 2026 public attack, consistent with the Michigan Advance headline framing. The Commerce Secretary in the NYT/CBS reporting is named as **Howard Lutnick**. See [[detroit-international-bridge-company]] for the full multi-cycle (2016-2026) FEC political-spending history and the family succession structure, and [[2026-07-27--gordie-howe-bridge-opens-toll-revenue-settlement]] for the bridge's subsequent opening and toll-revenue settlement.
+A White House official told CBS that Trump "believes that the United States should own at least half of the bridge, have shared authority over what passes across it" and share in the economic benefits. The official said international projects need a presidential permit, which the president may amend.
+
+Rep. Robert Garcia and Rep. Rashida Tlaib, both Democrats, accused Moroun of trying to "derail" the opening. CBS reported that attempts to reach him had gone unanswered.
+
+The bridge is jointly owned by Michigan and Canada, and Canada paid the construction costs. It opened to traffic on July 27, 2026.

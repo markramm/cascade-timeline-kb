@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-02-01--tsa-confirmid-launches-45-dollar-10-day-identity-verification-completing-real-id-gate
 date: '2026-02-01'
-title: "TSA ConfirmID Launches: $45 for a 10-Day Identity Verification, Completing the REAL ID Gate on Domestic Travel"
+title: "TSA ConfirmID Begins: $45 to Verify Identity at Airports for Travelers Without an Acceptable ID"
 importance: 8
 status: confirmed
 lane: surveillance-apparatus
@@ -16,43 +16,193 @@ tags:
 actors:
   - Transportation Security Administration
   - Department of Homeland Security
-sources:
-  - title: "About TSA ConfirmID"
-    url: https://www.tsa.gov/tsaconfirm-id/about-confirmid
-    publisher: Transportation Security Administration
-    date: '2026-02-01'
-    tier: 1
-  - title: "TSA introduces new $45 fee option for travelers without REAL ID starting February 1"
-    url: https://www.tsa.gov/news/press/releases/2025/12/01/tsa-introduces-new-45-fee-option-for-travelers-without-real-id
-    publisher: Transportation Security Administration
-    date: '2025-12-01'
-    tier: 1
-  - title: "TSA successfully rolls out TSA ConfirmID"
-    url: https://www.tsa.gov/news/press/releases/2026/02/05/tsa-successfully-rolls-out-tsa-confirmid-0
-    publisher: Transportation Security Administration
-    date: '2026-02-05'
-    tier: 1
-  - title: "The National ID Nobody Voted For"
-    url: https://thedreydossier.substack.com/p/the-national-id-nobody-voted-for
-    publisher: The Drey Dossier
-    date: '2026-09-11'
-    tier: 2
 related_events:
   - 2026-07-30--ice-widens-airport-arrests-legally-present-migrants-tsa-checkpoint
   - 2026-08-25--ice-hsi-5m-rfi-recurring-national-voter-file-acquisition
   - 2026-06-08--ice-awards-thundercat-9-9m-itin-data-subscription-after-courts-blocked-irs-channel
 coverage:
   - daily-capture-reports/feed/2026-05-07--drey-dossier-national-id-nobody-voted-for.md
+sources:
+- url: "https://www.tsa.gov/tsaconfirm-id/about-confirmid"
+  title: "About TSA ConfirmID"
+  outlet: "Transportation Security Administration"
+  date: '2026-12-26'
+  tier: 1
+- url: "https://www.tsa.gov/news/press/releases/2025/12/01/tsa-introduces-new-45-fee-option-for-travelers-without-real-id"
+  title: "TSA introduces new $45 fee option for travelers without REAL ID starting February 1"
+  outlet: "Transportation Security Administration"
+  date: '2025-12-01'
+  tier: 1
+- url: "https://www.tsa.gov/news/press/releases/2026/02/05/tsa-successfully-rolls-out-tsa-confirmid-0"
+  title: "TSA successfully rolls out TSA ConfirmID"
+  outlet: "Transportation Security Administration"
+  date: '2026-02-05'
+  tier: 1
+claims:
+- id: c1
+  type: date
+  value: "February 1, 2026"
+  span: "to establish identity at security checkpoints beginning on February 1, 2026."
+  url: "https://www.tsa.gov/news/press/releases/2025/12/01/tsa-introduces-new-45-fee-option-for-travelers-without-real-id"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: figure
+  value: "$45"
+  span: "Travelers will be able to pay $45 to use TSA ConfirmID for a 10-day travel period."
+  url: "https://www.tsa.gov/news/press/releases/2025/12/01/tsa-introduces-new-45-fee-option-for-travelers-without-real-id"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: attribution
+  value: "before traveling"
+  span: "TSA urges all travelers who do not have a REAL ID to pay the fee online before traveling."
+  url: "https://www.tsa.gov/news/press/releases/2025/12/01/tsa-introduces-new-45-fee-option-for-travelers-without-real-id"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: attribution
+  value: "at or near the checkpoint"
+  span: "information about how to pay for the TSA ConfirmID option will be available at marked locations at or near the checkpoint in most airports."
+  url: "https://www.tsa.gov/news/press/releases/2025/12/01/tsa-introduces-new-45-fee-option-for-travelers-without-real-id"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+  qualifier: "most airports"
+- id: c5
+  type: figure
+  value: "10-15 minutes"
+  span: "The identification process takes an average of 10-15 minutes"
+  url: "https://www.tsa.gov/tsaconfirm-id/about-confirmid"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+  qualifier: "average"
+- id: c6
+  type: attribution
+  value: "non-refundable"
+  span: "The ConfirmID fee is non-refundable under any circumstance."
+  url: "https://www.tsa.gov/tsaconfirm-id/about-confirmid"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: date
+  value: "May 7, 2025"
+  span: "the law was finally implemented and enforced by Secretary Kristi Noem as of May 7, 2025."
+  url: "https://www.tsa.gov/news/press/releases/2025/12/01/tsa-introduces-new-45-fee-option-for-travelers-without-real-id"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: date
+  value: "December 1, 2025"
+  span: "National Press Release Monday, December 1, 2025"
+  url: "https://www.tsa.gov/news/press/releases/2025/12/01/tsa-introduces-new-45-fee-option-for-travelers-without-real-id"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c9
+  type: date
+  value: "February 5"
+  span: "National Press Release Thursday, February 5, 2026"
+  url: "https://www.tsa.gov/news/press/releases/2026/02/05/tsa-successfully-rolls-out-tsa-confirmid-0"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c10
+  type: quote
+  value: "will come from the traveler, not the taxpayer."
+  span: "This fee ensures the cost to cover verification of an insufficient ID will come from the traveler, not the taxpayer."
+  url: "https://www.tsa.gov/news/press/releases/2025/12/01/tsa-introduces-new-45-fee-option-for-travelers-without-real-id"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c11
+  type: figure
+  value: "95-99%"
+  span: "95-99% of travelers are presenting REAL IDs or other acceptable forms of identification"
+  url: "https://www.tsa.gov/news/press/releases/2026/02/05/tsa-successfully-rolls-out-tsa-confirmid-0"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c12
+  type: figure
+  value: "$45"
+  span: "TSA ConfirmID costs $45 for travelers without a REAL ID or other acceptable form of identification"
+  url: "https://www.tsa.gov/tsaconfirm-id/about-confirmid"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c13
+  type: attribution
+  value: "successfully implemented"
+  span: "The Transportation Security Administration successfully implemented its new modernized alternative identity verification system, TSA ConfirmID"
+  url: "https://www.tsa.gov/news/press/releases/2026/02/05/tsa-successfully-rolls-out-tsa-confirmid-0"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c14
+  type: attribution
+  value: "announced"
+  span: "The Transportation Security Administration (TSA) announced today that it will refer all passengers who do not present an acceptable form of ID and still want to fly an option to pay a $45 fee"
+  url: "https://www.tsa.gov/news/press/releases/2025/12/01/tsa-introduces-new-45-fee-option-for-travelers-without-real-id"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c15
+  type: figure
+  value: "30"
+  span: "The identification process takes an average of 10-15 minutes; however, it could take 30 minutes or more."
+  url: "https://www.tsa.gov/tsaconfirm-id/about-confirmid"
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+event_date_claim: c1
+corrections:
+- date: '2026-12-26'
+  was: "The entry said The Drey Dossier argued that REAL ID and ConfirmID together amount to a national identity system."
+  now: "Removed."
+  why: "The cited Drey Dossier article does not mention ConfirmID; its subject is Login.gov."
+  found_by: research worker e, tick 1226p
+- date: '2026-12-26'
+  was: "The entry said verification is completed online before the security line and requires prior online enrollment."
+  now: "TSA urges travelers to pay online beforehand, but travelers can also pay at the airport."
+  why: "TSA December 1, 2025 release."
+  found_by: research worker e, tick 1226p
+- date: '2026-12-26'
+  was: "The entry said the fee turned a right into a transaction, fell hardest on people lacking records, and tied the checkpoint to ICE arrests and data purchases."
+  now: "Removed."
+  why: "No cited source supports these."
+  found_by: research worker e, tick 1226p
+- date: '2026-12-26'
+  was: "The entry referred to a disclaimer of a national ID in the REAL ID Act."
+  now: "Removed."
+  why: "The statute text was not read."
+  found_by: research worker e, tick 1226p
+verification: source-verified
 ---
 
-**TSA ConfirmID** went live **February 1, 2026**: travelers who cannot present an acceptable ID at a checkpoint may pay **$45** for an identity-verification process valid for a **10-day travel period**, completed online and **before** reaching the security line. TSA announced it December 1, 2025 and reported a successful rollout on February 5, 2026. It is the designated alternative to **REAL ID**, whose enforcement began **May 7, 2025**.
+The Transportation Security Administration began TSA ConfirmID on February 1, 2026. A traveler without an acceptable ID, such as a REAL ID or passport, can pay $45 to have identity verified for a 10-day travel period. TSA urges travelers to pay online before traveling. Those who arrive unpaid can find payment information at or near the checkpoint in most airports. TSA says verification averages 10-15 minutes and can take 30 or more. The fee is non-refundable.
 
-**What the fee does is convert a right into a transaction.** Before REAL ID enforcement, a person without a compliant credential could generally still fly after secondary screening. After it, the alternative has a price, an expiry, and a prior online enrollment. Domestic travel now has a paywall for anyone who lacks the document — and the people who lack it are disproportionately those for whom obtaining one is hardest: people without a birth certificate, without a stable address, without the underlying records a compliant license requires.
+TSA announced the program on December 1, 2025. REAL ID has been enforced since May 7, 2025. The agency said the fee ensures the cost of verification "will come from the traveler, not the taxpayer." On February 5, TSA said early data showed 95-99% of travelers presenting acceptable identification.
 
-**The structural claim, and its limits.** The Drey Dossier's argument — recorded here as **his analysis, not as fact** — is that REAL ID and ConfirmID in combination amount to a functioning national identity system: matching people across institutions, linking document and biometric data, and gating movement, without Congress ever voting to create one. He notes the **2005 REAL ID Act's own provision disclaiming creation of a national ID**, and reads implementation as having bypassed it.
-
-What this corpus can verify is the mechanism, not the intent. The dates, the fee, the 10-day validity, and the pre-checkpoint enrollment are TSA's own published terms. Whether the aggregate constitutes a "national ID" is a characterization, and a contested one — a credential standard plus a paid alternative is not the same thing as a mandatory universal registry, and the distinction matters to anyone who wants the claim to survive scrutiny. The defensible version is narrower and stronger: **whatever it was designed to be, the system now performs identity verification as a condition of domestic movement, at a price, with a record.**
-
-That is what makes it capture-relevant rather than merely bureaucratic. This timeline records ICE **widening airport arrests of legally present migrants at TSA checkpoints** in July 2026 — the checkpoint is not only a security screen but an enforcement surface, and an identity system that gates it produces exactly the kind of matched, dated, per-person record the corpus documents ICE buying elsewhere: voter files, ITIN data, location data.
-
-**Sourcing note.** The February 1 launch, the $45 fee, the 10-day validity, the online pre-checkpoint enrollment, the December 1 2025 announcement, the February 5 rollout statement, and the May 7 2025 REAL ID enforcement date are from **TSA's own site and press releases** — primary sources, verified independently of the capture. The Drey Dossier piece is cited as the **analysis** that framed this, at tier 2, consistent with this corpus's treatment of that publication as lead-on-direction requiring independent verification; its structural argument is attributed, not adopted. The capture ledger dated this story **2026-05-07** (REAL ID enforcement) from a piece published **2026-09-11**; this entry is filed at **2026-02-01**, the ConfirmID launch, because that is the dated act the primary sources establish and the point at which the paid alternative became operational. **The REAL ID Act's national-ID disclaimer was not read in the statute** — it is as characterized by the analysis and should be checked against the 2005 text before quoting. TSA's reported 95–99% compliance figure is the agency's own and is not carried as a finding.
+TSA's page still listed the $45 fee in late December 2026.
