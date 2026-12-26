@@ -40,7 +40,7 @@ sources:
     tier: 2
 related_events:
   - 2025-09-09--doj-demands-voter-data-centralized-database
-  - 2025-12-03--doj-sues-six-additional-states-voter-data
+  - 2025-12-02--doj-sues-six-additional-states-voter-data
   - 2025-12-12--doj-expands-voter-data-lawsuits-to-18-states
   - 2026-05-19--common-cause-partial-summary-judgment-doj-national-voter-database
   - 2026-04-24--aclu-common-cause-sue-doj-block-national-voter-database
@@ -53,7 +53,7 @@ coverage:
 
 By **April 6, 2026** the Justice Department had filed **31 federal lawsuits against 30 states and the District of Columbia**, seeking court orders compelling them to hand over complete voter registration files including **birthdates, partial Social Security numbers, and driver's license numbers**. States that refused the initial demand letters cited identity-theft exposure and state-law restrictions on bulk disclosure. Courts — **including judges appointed by Trump** — repeatedly ruled against the department. DOJ additionally **threatened criminal charges against state election officials** who declined to comply. Separately, voting-rights organizations sued DOJ to block construction of what they described as a national voter surveillance-and-purge database.
 
-**This is the scaling step of a campaign canon records from its origin.** The demand letters went out in September 2025 with the centralized database as the stated destination ([[2025-09-09--doj-demands-voter-data-centralized-database]]); litigation began against six states in early December ([[2025-12-03--doj-sues-six-additional-states-voter-data]]) and stood at **18 states** by December 12 ([[2025-12-12--doj-expands-voter-data-lawsuits-to-18-states]]). Four months later the count is 31 suits across 30 states and DC. The trajectory matters more than any single filing: a request that states could decline became litigation they must defend, in a volume that makes defending it a resource question for every state attorney general simultaneously.
+**This is the scaling step of a campaign canon records from its origin.** The demand letters went out in September 2025 with the centralized database as the stated destination ([[2025-09-09--doj-demands-voter-data-centralized-database]]); litigation began against six states in early December ([[2025-12-02--doj-sues-six-additional-states-voter-data]]) and stood at **18 states** by December 12 ([[2025-12-12--doj-expands-voter-data-lawsuits-to-18-states]]). Four months later the count is 31 suits across 30 states and DC. The trajectory matters more than any single filing: a request that states could decline became litigation they must defend, in a volume that makes defending it a resource question for every state attorney general simultaneously.
 
 **The criminal-charge threat is the escalation this entry turns on.** A civil suit over data disclosure puts the state in court. A threat to prosecute the individual official who refuses puts the secretary of state personally at risk for a decision made in their official capacity — which converts an intergovernmental legal dispute into personal jeopardy for the specific people positioned to say no. That is a pressure mechanism that operates whether or not the underlying suits succeed, and the suits have largely not been succeeding: adverse rulings came from judges across appointing administrations, Trump appointees included, which forecloses reading the losses as partisan judicial resistance.
 

@@ -28,7 +28,7 @@ sources:
     date: '2026-01-16'
     tier: 1
 related_events:
-  - 2025-03--blue-owl-cmbs-net-lease-portfolio-special-servicer-transfer
+  - 2025-03-31--blue-owl-cmbs-net-lease-portfolio-special-servicer-transfer
   - 2026-01-29--dhs-purchases-blue-owl-tremont-warehouse
 event_date_claim: c1
 claims:

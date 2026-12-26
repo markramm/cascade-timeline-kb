@@ -1,69 +1,201 @@
 ---
 type: timeline_event
 id: 2026-04-07--trump-threatens-destroy-iran-civilization-tonight-infrastructure-ultimatum
-date: 2026-04-07
-title: 'Trump Threatens to Destroy Iranian Civilization Tonight: 8 PM Ultimatum to Destroy All Power Plants and Bridges'
+date: '2026-04-07'
+title: "Trump warns 'a whole civilization will die tonight' as his 8 p.m. deadline for Iran nears"
 importance: 10
+status: confirmed
 actors:
-- Donald Trump
-- Pete Hegseth
-- Iran
+- "Donald Trump"
+- "Iran"
 tags:
 - iran-war
 - civilian-infrastructure
-- war-crimes
+- international-law
 - trump-ultimatum
 - strait-of-hormuz
 - kharg-island
-- regime-change
-- infrastructure-destruction
-sources:
-- title: "Trump warns a 'whole civilization will die tonight' if a deal with Iran isn't reached"
-  outlet: PBS NewsHour
-  url: https://www.pbs.org/newshour/world/trump-warns-a-whole-civilization-will-die-tonight-if-a-deal-with-iran-isnt-reached
-  date: '2026-04-07'
-  tier: 1
-- title: "Trump says 'a whole civilization will die tonight' ahead of deadline for Iran"
-  outlet: NBC News
-  url: https://www.nbcnews.com/politics/white-house/trump-threat-whole-civilization-will-die-iran-war-deadline-hormuz-rcna267059
-  date: '2026-04-07'
-  tier: 1
-- title: "Iran war live: Trump warns of devastating attacks as deal deadline nears"
-  outlet: Al Jazeera
-  url: https://www.aljazeera.com/news/liveblog/2026/4/7/iran-war-live-trump-warns-of-devastating-attacks-as-deal-deadline-nears
-  date: '2026-04-07'
-  tier: 1
-- title: "Trump warns 'a whole civilization will die tonight' as Iran asks civilians to shield power plants"
-  outlet: CBS News
-  url: https://www.cbsnews.com/live-updates/iran-war-trump-deadline-power-plants-human-chains-israel-train-strikes/
-  date: '2026-04-07'
-  tier: 1
-- title: "US Strikes Kharg Island as Trump Says Iran Could 'Die Tonight'"
-  outlet: Bloomberg
-  url: https://www.bloomberg.com/news/articles/2026-04-07/us-strikes-kharg-island-as-trump-says-iran-could-die-tonight
-  date: '2026-04-07'
-  tier: 1
-status: confirmed
 capture_lanes:
 - Executive Power Expansion
 - Military Capture
 coverage:
 - url: https://theramm.substack.com/p/hegseth-removed-the-circuit-breakers
   title: "Hegseth Removed The Circuit Breakers"
+sources:
+- title: "Trump pulls back on Iran threats after warning a 'civilization will die tonight' if deal isn't reached"
+  url: "https://www.pbs.org/newshour/world/trump-warns-a-whole-civilization-will-die-tonight-if-a-deal-with-iran-isnt-reached"
+  outlet: "PBS NewsHour (AP)"
+  date: '2026-04-07'
+  tier: 1
+- title: "Trump announces 2-week Iran ceasefire after he'd warned 'a whole civilization will die tonight'"
+  url: "https://www.nbcnews.com/politics/white-house/trump-threat-whole-civilization-will-die-iran-war-deadline-hormuz-rcna267059"
+  outlet: "NBC News"
+  date: '2026-04-07'
+  tier: 1
+- title: "U.S. and Iran reach 2-week ceasefire ahead of Trump's deadline (live updates)"
+  url: "https://www.cbsnews.com/live-updates/iran-war-trump-deadline-power-plants-human-chains-israel-train-strikes/"
+  outlet: "CBS News"
+  date: '2026-04-07'
+  tier: 1
+- title: "3 times Trump has given Iran deadlines and then delayed them"
+  url: "https://www.pbs.org/newshour/world/3-times-trump-has-given-iran-deadlines-and-then-delayed-them"
+  outlet: "PBS NewsHour (AP)"
+  date: '2026-04-07'
+  tier: 1
+corrections:
+- date: '2026-12-26'
+  was: "The body dated April 7 as day 38 of the war and said the threat came hours after U.S. forces struck dozens of military targets on Kharg Island."
+  now: "The war began Feb. 28, so April 7 was not day 38; the count is cut. A U.S. official described new strikes on military targets on Kharg Island that did not target oil infrastructure; no source read gives a count of dozens."
+  why: "CBS News live updates, April 7: https://www.cbsnews.com/live-updates/iran-war-trump-deadline-power-plants-human-chains-israel-train-strikes/"
+  found_by: "investigation-conductor tick 1226d rebuild"
+- date: '2026-12-26'
+  was: "The body stated in its own voice that destroying Iran's power plants and bridges would be a war crime under the Geneva Conventions protocol, the Pentagon Law of War Manual and the Rome Statute, and that no one left in the military chain could say so."
+  now: "Democrats in Congress, some U.N. officials and military law scholars said such strikes would violate international law. Trump had said he was not concerned about committing war crimes. The entry makes no legal finding of its own."
+  why: "AP via PBS: https://www.pbs.org/newshour/world/trump-warns-a-whole-civilization-will-die-tonight-if-a-deal-with-iran-isnt-reached"
+  found_by: "investigation-conductor tick 1226d rebuild"
+- date: '2026-12-26'
+  was: "The body added that The RAMM published an article that day on removed military officials, a count of thirteen fired leaders, statements by five former defense secretaries and Sen. Tammy Duckworth, a population of 88 million, and a closing passage of the Truth Social post about 47 years of extortion."
+  now: "Those passages are cut. None of the sources read ties them to the April 7 threat or carries that closing passage; none is called false."
+  why: "Sources read for this revision are listed above. The Bloomberg page refused the request and was not checked."
+  found_by: "investigation-conductor tick 1226d rebuild"
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: "April 7, 2026"
+  qualifier: ""
+  span: "April 7, 2026, 9:48 AM EDT"
+  url: "https://www.nbcnews.com/politics/white-house/trump-threat-whole-civilization-will-die-iran-war-deadline-hormuz-rcna267059"
+  read: fetched
+  source_kind: secondary
+- id: c2
+  type: quote
+  value: "A whole civilization will die tonight, never to be brought back again"
+  qualifier: ""
+  span: "\"A whole civilization will die tonight, never to be brought back again,\" Mr. Trump said in a post on his Truth Social platform just after 8 a.m. in Washington."
+  url: "https://www.cbsnews.com/live-updates/iran-war-trump-deadline-power-plants-human-chains-israel-train-strikes/"
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: quote
+  value: "I don't want that to happen, but it probably will"
+  qualifier: ""
+  span: "\"I don't want that to happen, but it probably will. However, now that we have Complete and Total Regime Change, where different, smarter, and less radicalized minds prevail, maybe something revolutionarily wonderful can happen, WHO KNOWS?"
+  url: "https://www.cbsnews.com/live-updates/iran-war-trump-deadline-power-plants-human-chains-israel-train-strikes/"
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: attribution
+  value: "destroy all of the country's power plants and bridges"
+  qualifier: ""
+  span: "Mr. Trump has given Iran until 8 p.m. Eastern time on Tuesday to agree to a deal to reopen the Strait of Hormuz, or else he says he will order attacks to destroy all of the country's power plants and bridges."
+  url: "https://www.cbsnews.com/live-updates/iran-war-trump-deadline-power-plants-human-chains-israel-train-strikes/"
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: quote
+  value: "very significant step"
+  qualifier: ""
+  span: "Mr. Trump told reporters Monday that Iran had made a \"significant\" proposal, which he called \"not good enough\" but a \"very significant step.\""
+  url: "https://www.cbsnews.com/live-updates/iran-war-trump-deadline-power-plants-human-chains-israel-train-strikes/"
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: attribution
+  value: "rejected the latest ceasefire proposal"
+  qualifier: ""
+  span: "Iran rejected the latest ceasefire proposal, the country's state-run IRNA news agency reported Monday."
+  url: "https://www.pbs.org/newshour/world/3-times-trump-has-given-iran-deadlines-and-then-delayed-them"
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: attribution
+  value: "two bridges and a train station"
+  qualifier: ""
+  span: "Before the deadline, airstrikes hit two bridges and a train station, and the U.S. hit military infrastructure on Kharg Island, a key hub for Iranian oil production."
+  url: "https://www.pbs.org/newshour/world/trump-warns-a-whole-civilization-will-die-tonight-if-a-deal-with-iran-isnt-reached"
+  read: fetched
+  source_kind: secondary
+- id: c8
+  type: attribution
+  value: "not directed at oil infrastructure"
+  qualifier: ""
+  span: "A U.S. official, who spoke on condition of anonymity to discuss sensitive military operations, described the strikes on Kharg Island as hitting targets previously struck and not directed at oil infrastructure."
+  url: "https://www.pbs.org/newshour/world/trump-warns-a-whole-civilization-will-die-tonight-if-a-deal-with-iran-isnt-reached"
+  read: fetched
+  source_kind: secondary
+- id: c9
+  type: attribution
+  value: "form human chains around power plants"
+  qualifier: ""
+  span: "Earlier, Iranian official Alireza Rahimi issued a video message calling on \"all young people, athletes, artists, students and university students and their professors\" to form human chains around power plants."
+  url: "https://www.pbs.org/newshour/world/trump-warns-a-whole-civilization-will-die-tonight-if-a-deal-with-iran-isnt-reached"
+  read: fetched
+  source_kind: secondary
+- id: c10
+  type: attribution
+  value: "hundreds of flag-waving people"
+  qualifier: ""
+  span: "State media posted videos online that showed hundreds of flag-waving people massed at two bridges and at a power plant hundreds of kilometers (miles) from Tehran, though it was not clear how widespread the practice was."
+  url: "https://www.pbs.org/newshour/world/trump-warns-a-whole-civilization-will-die-tonight-if-a-deal-with-iran-isnt-reached"
+  read: fetched
+  source_kind: secondary
+- id: c11
+  type: attribution
+  value: "would violate international law"
+  qualifier: ""
+  span: "Trump's expansive threat Tuesday did not seem to account for potential harm to civilians, prompting Democrats in Congress, some United Nations officials and scholars in military law to say such strikes would violate international law."
+  url: "https://www.pbs.org/newshour/world/trump-warns-a-whole-civilization-will-die-tonight-if-a-deal-with-iran-isnt-reached"
+  read: fetched
+  source_kind: secondary
+- id: c12
+  type: quote
+  value: "not at all"
+  qualifier: ""
+  span: "Trump, speaking with reporters, said he's \"not at all\" concerned about committing war crimes with such attacks."
+  url: "https://www.pbs.org/newshour/world/3-times-trump-has-given-iran-deadlines-and-then-delayed-them"
+  read: fetched
+  source_kind: secondary
+- id: c13
+  type: attribution
+  value: "two-week ceasefire"
+  qualifier: ""
+  span: "President Donald Trump announced a two-week ceasefire with Iran on Tuesday night — hours after he'd threatened \"a whole civilization will die tonight\" and about 90 minutes before a deadline he set for Tehran to reach an agreement with the United States."
+  url: "https://www.nbcnews.com/politics/white-house/trump-threat-whole-civilization-will-die-iran-war-deadline-hormuz-rcna267059"
+  read: fetched
+  source_kind: secondary
+- id: c14
+  type: figure
+  value: "8 p.m."
+  qualifier: ""
+  span: "Mr. Trump has given Iran until 8 p.m. Eastern time on Tuesday to agree to a deal to reopen the Strait of Hormuz, or else he says he will order attacks to destroy all of the country's power plants and bridges."
+  url: "https://www.cbsnews.com/live-updates/iran-war-trump-deadline-power-plants-human-chains-israel-train-strikes/"
+  read: fetched
+  source_kind: secondary
+- id: c15
+  type: figure
+  value: "90 minutes"
+  qualifier: ""
+  span: "President Donald Trump announced a two-week ceasefire with Iran on Tuesday night — hours after he'd threatened \"a whole civilization will die tonight\" and about 90 minutes before a deadline he set for Tehran to reach an agreement with the United States."
+  url: "https://www.nbcnews.com/politics/white-house/trump-threat-whole-civilization-will-die-iran-war-deadline-hormuz-rcna267059"
+  read: fetched
+  source_kind: secondary
+- id: c16
+  type: quote
+  value: "I don't want that to happen, but it probably will. However, now that we have Complete and Total Regime Change, where different, smarter, and less radicalized minds prevail, maybe something revolutionarily wonderful can happen, WHO KNOWS?"
+  qualifier: ""
+  span: "\"I don't want that to happen, but it probably will. However, now that we have Complete and Total Regime Change, where different, smarter, and less radicalized minds prevail, maybe something revolutionarily wonderful can happen, WHO KNOWS?"
+  url: "https://www.cbsnews.com/live-updates/iran-war-trump-deadline-power-plants-human-chains-israel-train-strikes/"
+  read: fetched
+  source_kind: secondary
 ---
 
-On the morning of April 7, 2026 — day 38 of the war with Iran — President Trump posts on Truth Social: "A whole civilization will die tonight, never to be brought back again. I don't want that to happen, but it probably will." Trump has issued an ultimatum: Iran must agree to reopen the Strait of Hormuz by 8 PM Eastern, or the United States will destroy all of Iran's power plants and bridges.
+On the morning of April 7, 2026, President Trump wrote on Truth Social: "A whole civilization will die tonight, never to be brought back again." He added: "I don't want that to happen, but it probably will. However, now that we have Complete and Total Regime Change, where different, smarter, and less radicalized minds prevail, maybe something revolutionarily wonderful can happen, WHO KNOWS?"
 
-The post continues: "However, now that we have Complete and Total Regime Change, where different, smarter, and less radicalized minds prevail, maybe something revolutionarily wonderful can happen, WHO KNOWS? We will find out tonight, one of the most important moments in the long and complex history of the World. 47 years of extortion, corruption, and death, will finally end. God Bless the Great People of Iran!"
+Trump had given Iran until 8 p.m. Eastern to agree to a deal reopening the Strait of Hormuz. Otherwise, he said, he would order attacks to destroy all of Iran's power plants and bridges. Iran had rejected the latest ceasefire proposal the day before, according to its state news agency. Trump had told reporters that Iran made a proposal that was "not good enough" but a "very significant step."
 
-The threat comes hours after U.S. forces struck dozens of military targets on Kharg Island — Iran's primary oil export terminal — overnight, though the strikes reportedly avoided energy infrastructure. Iran rejected a U.S. ceasefire plan the previous day and countered with a proposal for a permanent end to the war. Trump called Iran's counter-proposal "not good enough" but "a very significant step."
+Before the deadline, airstrikes hit two bridges and a train station, and U.S. forces hit military infrastructure on Kharg Island. A U.S. official said the Kharg strikes were not directed at oil infrastructure. An Iranian official called on young people to form human chains around power plants. State media posted videos of hundreds of people massed at two bridges and a power plant.
 
-Iranian state media reports that civilians are forming human chains around power plants in response to Trump's threat. The image — of a civilian population attempting to physically shield their infrastructure from American bombing — is the direct consequence of threatening civilian infrastructure as a matter of declared policy.
+Democrats in Congress, some U.N. officials and military law scholars said strikes of the kind Trump threatened would violate international law. Trump told reporters he was "not at all" concerned about committing war crimes.
 
-The deliberate destruction of civilian power plants and bridges would constitute a war crime under multiple frameworks: Article 54 of Additional Protocol I to the Geneva Conventions prohibits attacking "objects indispensable to the survival of the civilian population"; the Pentagon's own Law of War Manual restricts attacks on civilian infrastructure; and the Rome Statute of the International Criminal Court classifies intentional attacks on civilian objects as war crimes.
-
-The threat lands on the same day The RAMM publishes "Hegseth Removed The Circuit Breakers," documenting that every senior military and intelligence official whose institutional role included the authority to push back on unlawful orders has been removed since January 2025. The thirteen fired leaders include the Chairman of the Joint Chiefs, the Army Chief of Staff (fired five days earlier for refusing to strip promotions from Black officers), the NSA director, the DIA director, and the top military lawyers for the Army, Navy, and Air Force — the Judge Advocate General officers whose specific function is advising commanders whether orders constitute war crimes.
-
-There are no JAGs at the top of the chain whose institutional role requires them to say: destroying civilian power infrastructure serving 88 million people is a war crime. There is no DIA director whose name goes on the damage assessment. There is no Joint Chiefs chairman who can advise the president that the order exceeds military necessity. The circuit breakers have been removed. The current is surging.
-
-Five former defense secretaries have called on Congress to exercise oversight. Senator Tammy Duckworth has warned that "installing loyalists at the top of the military is the kind of thing autocrats do." But as of 8 AM on April 7, the question is not whether institutional guardrails will function. The question is whether anything remains in the system capable of saying no before 8 PM.
+About 90 minutes before the deadline, Trump announced a two-week ceasefire.

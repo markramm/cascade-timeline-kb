@@ -42,7 +42,7 @@ sources:
     date: '2025-04-10'
     tier: 2
 related_events:
-  - 2025-08-20--gabbard-revokes-37-security-clearances
+  - 2025-08-19--gabbard-revokes-37-security-clearances
   - 2025-09-25--nspm-7-domestic-terrorism-targets-anti-capitalist-beliefs
   - 2026-03-09--doj-appeals-law-firm-executive-order-rulings
 coverage:

@@ -56,6 +56,8 @@ coverage:
   title: 'Putin''s Proposal in 2019: Venezuela for Ukraine'
 - url: https://theramm.substack.com/p/the-war-johnson-whipped-for
   title: The War Johnson Whipped For
+- url: https://theramm.substack.com/p/trump-said-the-quiet-part-out-loud
+  title: Trump Said the Quiet Part Out Loud
 event_date_claim: c1
 source_published_date: '2026-01-04'
 claims:

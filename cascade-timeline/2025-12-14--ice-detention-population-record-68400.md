@@ -52,9 +52,9 @@ sources:
   outlet: TIME
   date: '2026-02-12'
   tier: 1
-notes: "The detention population continued climbing past 68,400. CBS News, citing internal DHS data, reported about 73,000 in custody on January 15, 2026. The August 2025 milestone of 59,000 at 140% capacity is covered in 2025-08-01--ice-detention-59000-custody-140-percent-capacity."
+notes: "The detention population continued climbing past 68,400. CBS News, citing internal DHS data, reported about 73,000 in custody on January 15, 2026. The June 2025 count of about 59,000, over 140% of funded beds, is covered in 2025-06-23--ice-detention-59000-over-140-percent-funded-beds."
 related_events:
-- 2025-08-01--ice-detention-59000-custody-140-percent-capacity
+- 2025-06-23--ice-detention-59000-over-140-percent-funded-beds
 - 2025-07-04--immigration-detention-privatization
 - 2025-07-28--ice-denies-congress-detention-oversight
 coverage:

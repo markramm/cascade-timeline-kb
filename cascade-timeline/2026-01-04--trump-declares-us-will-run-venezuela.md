@@ -1,7 +1,7 @@
 ---
 id: 2026-01-04--trump-declares-us-will-run-venezuela
 date: 2026-01-04
-title: 'Trump Declares US Will ''Run'' Venezuela After Military Invasion'
+title: "Trump Says the US Will 'Run the Country' in Venezuela"
 importance: 9
 tags:
 - venezuela
@@ -23,7 +23,7 @@ sources:
   url: 'https://www.cnn.com/2026/01/05/politics/video/senior-white-house-aide-stephen-miller-says-us-military-threat-to-maintain-control-of-venezuela-digvid'
   tier: 1
   outlet: CNN
-status: confirmed
+status: superseded
 type: timeline_event
 actors:
 - Donald Trump
@@ -37,5 +37,13 @@ coverage:
   title: "Maduroism Without Maduro"
 - url: "https://theramm.substack.com/p/trump-said-the-quiet-part-out-loud"
   title: "Trump Said the Quiet Part Out Loud"
+corrections:
+- date: '2026-12-26'
+  was: "Dated the statement a day after the raid; Trump said it on January 3."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1226d entry rebuild"
+superseded_by: 2026-01-03--us-military-invades-venezuela-captures-maduro
+gate_note: Same event as the surviving entry; body cut 2026-12-26.
 ---
-One day after US military forces captured Venezuelan President Nicolás Maduro, President Trump declared the United States would 'run the country' of Venezuela until there is a 'safe, proper and judicious transition.' Stephen Miller defended the statement on CNN, saying 'By definition, that's true.' Vice President JD Vance stated he chairs regular meetings on Venezuela stability and that the US would 'dictate policy' to Venezuela: 'You're allowed to sell the oil, so long as you serve America's national interest.' Vance emphasized geographic proximity: 'This is in our neighborhood... the United States calls the shots.' The administration dismissed War Powers Act restrictions as 'fake and unconstitutional.' Vance justified military action: 'Are we just supposed to allow a communist to steal our stuff in our hemisphere and do nothing?' Two oil tankers were seized by the US as part of an oil blockade of Venezuela.
+
+Superseded. See [[2026-01-03--us-military-invades-venezuela-captures-maduro]].

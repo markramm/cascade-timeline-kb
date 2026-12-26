@@ -56,6 +56,12 @@ capture_lanes:
   - Military-Industrial Complex
   - Financial Capture
   - Surveillance Infrastructure
+corrections:
+- date: '2026-12-26'
+  was: "Said the May 6 oil trades demonstrated that deal information reached markets early."
+  now: "Removed."
+  why: "The trades' timing does not show who made them or what they knew."
+  found_by: "investigation-conductor tick 1226d"
 ---
 
 On June 17, 2026 — 109 days after the launch of US-Israel strikes on Iran (Operation Epic Fury, [[2026-02-28--operation-epic-fury-us-military-strikes-iran]]) — Presidents Trump and Pezeshkian electronically signed a 14-point, roughly 800-word Memorandum of Understanding (MOU) to end the war and reopen the Strait of Hormuz. The initial signing ceremony took place at the Palace of Versailles during a G7 summit dinner; Vice President JD Vance and Iran's chief negotiator Mohammad Bagher Ghalibaf had signed the initial document the day prior with Trump witnessing.
@@ -76,6 +82,6 @@ This signing event closes the loop opened by the June 12 entry ([[2026-06-12--ir
 
 **Financial conflict-of-interest at Hormuz**: The Strait's commercial reopening is a direct precondition for Gulf-state capital flows that cross-cut Trump's personal financial interests — including MGX's $2B Anthropic stake ([[2026-06-01--mgx-tahnoon-anthropic-stake-triple-frontier-ai-lab-equity-no-cfius]]), the UAE-backed World Liberty Financial/USD1 stablecoin ecosystem ([[2026-05-21--wlf-nears-occ-conditional-approval-national-trust-bank-charter-usd1]]), and Kushner's Affinity Partners Gulf-state book ($6.16B AUM, about 99% of it attributable to non-U.S. persons, [[2026-03-22--kushner-affinity-partners-form-adv-6-16b-aum-99-percent-foreign-clients]]). Any term that shapes the reopening timeline or the 60-day negotiation structure simultaneously has financial value to entities in which Trump or his family hold equity.
 
-**Witkoff conflict-of-interest**: Steve Witkoff — whose Park Lane Hotel was purchased by QIA for $623M ([[2023-08-28--qia-buys-witkoff-park-lane-hotel-623m]]) and whose son has been pitching Gulf investors ([[2025-09-26--witkoff-son-pitches-gulf-investors-ceasefire]]) — was the lead US negotiator for a deal in which Gulf-state capital flows are a direct beneficiary. The earlier Kobeissi oil-futures trading event ([[2026-05-06--kobeissi-iran-oil-shorts-920m-70-minutes-axios-mou-report]]) demonstrated that MOU information reaches financial markets before public announcement; no independent inquiry into trading around the June 17 signing has been reported.
+**Witkoff conflict-of-interest**: Steve Witkoff — whose Park Lane Hotel was purchased by QIA for $623M ([[2023-08-28--qia-buys-witkoff-park-lane-hotel-623m]]) and whose son has been pitching Gulf investors ([[2025-09-26--witkoff-son-pitches-gulf-investors-ceasefire]]) — was the lead US negotiator for a deal in which Gulf-state capital flows are a direct beneficiary. On oil trades reported shortly before the May 6 Axios report on the talks, see [[2026-05-06--kobeissi-iran-oil-shorts-920m-70-minutes-axios-mou-report]]; who made them is not public. No independent inquiry into trading around the June 17 signing has been reported.
 
 **War powers normalization**: The MOU was signed without a formal declaration of war, without a war-ending resolution from Congress, and without any published cost accounting for the 109-day conflict. The $29B+ figure documented in May ([[2026-05-11--trump-ceasefire-life-support-iran-war-29-billion-pentagon]]) has not been updated; contractor-network expansions under the emergency procurement framework remain in place. A ceasefire that ends combat but preserves the expanded DoD contracting posture — without Congressional authorization or review — functions as institutional consolidation of the war-powers precedent: the executive launched the war alone, ended it alone, and retains the enlarged procurement apparatus as a peacetime asset.
