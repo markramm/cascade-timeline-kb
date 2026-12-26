@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-01-08--judge-rules-fifth-bondi-prosecutor-serving-unlawfully
 date: 2026-01-08
-title: Fifth Federal Prosecutor Appointed by AG Bondi Ruled Serving Unlawfully by Federal Judge
+title: Judge Schofield Rules Sarcone Was Not Lawfully Serving as Acting U.S. Attorney (superseded)
 importance: 8
 actors:
 - Pam Bondi
@@ -26,13 +26,18 @@ sources:
   outlet: International Business Times
   date: '2026-01-08'
   tier: 2
-status: confirmed
+status: superseded
 capture_lanes:
 - Judicial Capture
+superseded_by: 2026-01-08--fifth-federal-judge-rules-trump-us-attorney-unlawful
+corrections:
+- date: '2026-12-26'
+  was: A second entry for the January 8, 2026 Sarcone ruling, calling it the fifth such ruling.
+  now: Superseded by the bound entry for the same ruling; the count of rulings is not carried because
+    no source read for that entry establishes it.
+  why: Same court, judge, date and official.
+  found_by: research worker, investigation tick 1226j
+gate_note: Same event as the surviving entry; body cut 2026-12-26.
 ---
 
-U.S. District Judge Lorna Schofield ruled that acting U.S. Attorney John Sarcone III for the Northern District of New York was serving unlawfully, marking the fifth such ruling against prosecutors appointed by Attorney General Pam Bondi. The judge found the Justice Department violated federal procedures by circumventing a 120-day limit for unconfirmed U.S. attorneys through personnel moves and shifting titles.
-
-Schofield wrote: "The Department of Justice did not follow those procedures. Instead, on the same day that the judges declined to extend Mr. Sarcone's appointment, the Department took coordinated steps—through personnel moves and shifting titles—to install Mr. Sarcone as Acting U.S. Attorney. Federal law does not permit such a workaround."
-
-The case involved Sarcone issuing subpoenas to New York's Attorney General targeting civil fraud cases against President Trump and the NRA. Since August 2025, courts in New Jersey, Nevada, California, and Eastern Virginia have similarly found acting U.S. attorneys lacked lawful authority. The pattern of rulings represented significant judicial pushback against the administration's attempts to install loyalist prosecutors through procedural end-runs around Senate confirmation requirements.
+Superseded. See [[2026-01-08--fifth-federal-judge-rules-trump-us-attorney-unlawful]].
