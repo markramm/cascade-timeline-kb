@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-09-29--russell-vought-shadow-president-power
 date: 2025-09-29
-title: ProPublica Reveals Russell Vought as 'Shadow President' Orchestrating Government Dismantling
+title: "ProPublica Profile of OMB Director Russell Vought (superseded)"
 importance: 9
 tags:
 - institutional-capture
@@ -29,7 +29,14 @@ sources:
 capture_lanes:
 - Executive Power Expansion
 - International Kleptocracy
-status: reported
+status: superseded
+corrections:
+- date: '2026-12-26'
+  was: "Dated ProPublica's October 17, 2025 profile to September 29."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1226j entry rebuild"
+superseded_by: 2025-10-17--russell-vought-power-consolidation
+gate_note: Same event as the surviving entry; body cut 2026-12-26.
 ---
 
-ProPublica exposed Russell Vought, Trump's OMB director and Project 2025 architect, as operating as a 'shadow president' or 'second commander-in-chief' orchestrating the systematic dismantling of federal agencies and expansion of presidential power. Vought led Project 2025's transition portion, writing 350+ executive orders to consolidate executive authority and put traditionally independent agencies like DOJ under full presidential control. As OMB director confirmed in February 2025, he has slashed foreign aid, paused or canceled over $400 billion in infrastructure and clean energy projects, gutted USAID and CFPB, and is hollowing out the Department of Education. His Project 2025 chapter advocated firing civil servants, ending DOJ independence, and empowering the president to control all government functions—a blueprint now being executed to transform American democracy into authoritarian rule.
+Superseded. See [[2025-10-17--russell-vought-power-consolidation]].

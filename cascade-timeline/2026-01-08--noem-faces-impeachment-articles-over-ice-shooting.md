@@ -1,7 +1,7 @@
 ---
 id: 2026-01-08--noem-faces-impeachment-articles-over-ice-shooting
 date: 2026-01-08
-title: House Democrats File Impeachment Articles Against DHS Secretary Noem Over ICE Shooting
+title: "Rep. Robin Kelly Announces Impeachment Articles Against DHS Secretary Noem (superseded)"
 importance: 8
 tags:
 - impeachment
@@ -23,7 +23,7 @@ sources:
   url: 'https://www.cbsnews.com/chicago/news/robin-kelly-impeachment-kristi-noem-ice-shooting/'
   tier: 1
   outlet: CBS News
-status: confirmed
+status: superseded
 type: timeline_event
 actors:
 - Kristi Noem
@@ -37,5 +37,13 @@ capture_lanes:
 approved_names:
 - Renee Nicole
 - Renee Nicole Good
+corrections:
+- date: '2026-12-26'
+  was: "Said the articles were filed on January 8. Rep. Kelly announced them on January 7 and introduced them on January 14."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1226j entry rebuild"
+superseded_by: 2026-01-14--house-democrats-introduce-noem-impeachment-articles
+gate_note: Same event as the surviving entry; body cut 2026-12-26.
 ---
-Rep. Robin Kelly (D-IL) filed articles of impeachment against DHS Secretary Kristi Noem following the ICE shooting of US citizen Renee Nicole Good in Minneapolis. The three articles charged: (1) willfully obstructing congressional oversight and withholding funds, (2) compromising due process, and (3) abusing office for personal benefit. Multiple co-sponsors included Reps. Maxine Dexter (OR), Emily Randall (WA), Yassamin Ansar (AZ), and Sydney Kamlager-Dove (CA). Rep. Kevin Mullin (CA) separately called for impeachment, while Rep. Brad Schneider (IL), chair of the moderate New Democrat Coalition, demanded Noem resign or be removed. The effort followed Noem's controversial response to the shooting, in which she called Good's actions 'a domestic act of terrorism' and claimed Good was 'weaponizing' her vehicle—claims contradicted by video evidence according to Minneapolis officials. Rep. Jared Moskowitz criticized Noem's 'penchant for playing dress-up,' displaying photos of her in various costumes during operations.
+
+Superseded. See [[2026-01-14--house-democrats-introduce-noem-impeachment-articles]].

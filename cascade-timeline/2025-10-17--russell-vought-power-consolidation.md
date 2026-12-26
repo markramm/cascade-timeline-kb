@@ -1,36 +1,51 @@
 ---
 type: timeline_event
 id: 2025-10-17--russell-vought-power-consolidation
-date: 2025-10-17
-title: OMB Director Russell Vought Consolidates Authoritarian Control Over Federal Government
+date: '2025-10-17'
+title: ProPublica Profile Reports OMB Director Russell Vought Has Centralized Power and Guided DOGE Cuts
 importance: 9
 tags:
-- corruption
-- institutional-capture
-- power-consolidation
-- authoritarianism
-- unelected-influence
+- russ-vought
+- omb
+- doge
+- impoundment
+- project-2025
+- executive-power
 actors:
 - Russell Vought
 - Donald Trump
 - Elon Musk
 - Office of Management and Budget
 sources:
-- url: https://www.propublica.org/article/russell-vought-budget-director-authoritarian-control
-  title: Budget Director Russell Vought Consolidates Authoritarian Control Over Federal Government
+- url: https://www.propublica.org/article/russ-vought-trump-shadow-president-omb
+  title: How Russell Vought Became Trump’s Shadow President
   date: '2025-10-17'
   tier: 1
   outlet: ProPublica
-- url: https://foreignpolicy.com/2025/11/03/russell-vought-office-management-budget-powers/
-  title: How Russell Vought's Office of Management and Budget Became So Powerful
-  date: '2025-11-03'
-  tier: 2
-  outlet: Foreign Policy
-status: confirmed
+status: reported
 capture_lanes:
-- Systematic Corruption
-- Financial Capture
-- Legislative Capture
+- Executive Power Expansion
+date_kind: publication date of ProPublica's profile (co-published with The New Yorker)
+corrections:
+- date: '2026-12-26'
+  was: The title said Vought "Consolidates Authoritarian Control Over Federal Government."
+  now: The title reports what ProPublica's profile found.
+  why: '"Authoritarian control" was a verdict of this entry; the profile''s headline is "How Russell Vought Became Trump’s Shadow President."'
+  found_by: research worker, tick 1226j
+- date: '2026-12-26'
+  was: The entry gave ProPublica's article a headline and web address ending "consolidates authoritarian control."
+  now: The real headline and address.
+  why: The old address returns "not found."
+  found_by: research worker, tick 1226j
+- date: '2026-12-26'
+  was: The body said the investigation documented a political weapon for institutional takeover, "unchecked power," and purges of staff deemed insufficiently loyal.
+  now: The body quotes what the profile reports.
+  why: Those were characterizations in this entry's words.
+  found_by: research worker, tick 1226j
 ---
 
-ProPublica investigation revealed that Trump's budget director Russell Vought controls federal funding and employment decisions to systematically dismantle agencies and purge staff deemed insufficiently loyal. Vought, a self-described Christian nationalist, wields unchecked power over the federal budget, agency shutdowns, and DOGE cuts, functioning as Trump's 'shadow president' by using financial levers to enforce ideological conformity. The investigation documented how Vought converted budgetary authority into a political weapon for institutional takeover, bypassing normal congressional oversight and civil service protections. His unprecedented concentration of power enables the systematic destruction of government capacity through strategic budget manipulation and politically motivated staffing decisions. The consolidation represents a fundamental transformation of budget management from neutral administrative function to tool of authoritarian control.
+On October 17, 2025, ProPublica published a profile of Office of Management and Budget Director Russell Vought, co-published with The New Yorker.
+
+ProPublica reported that in the nine months since Trump took office Vought "has frozen vast sums of federal spending, terminated tens of thousands of federal workers and, in a few cases, brought entire agencies to a standstill." It reported that "DOGE’s efforts were guided, more than was previously known, by the OMB director," citing court records, interviews and accounts from people close to Vought. A senior agency official who deals with OMB told ProPublica of Vought: "He has centralized decision-making power to an extent that he is the commander in chief."
+
+Vought declined to be interviewed for the profile. ProPublica quoted an OMB spokesperson's August statement to The New York Times that Trump and Vought "are carefully scrutinizing spending that has previously run on autopilot or worse."
