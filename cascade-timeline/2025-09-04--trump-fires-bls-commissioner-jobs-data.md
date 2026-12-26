@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-09-04--trump-fires-bls-commissioner-jobs-data
 date: 2025-09-04
-title: Trump Fires Bureau of Labor Statistics Commissioner After Unfavorable Jobs Report
+title: "Trump fires BLS commissioner Erika McEntarfer (duplicate entry; the firing was August 1, 2025)"
 importance: 9
 tags:
 - institutional-capture
@@ -29,6 +29,13 @@ actors:
 capture_lanes:
 - Labor Suppression
 status: reported
+superseded_by: 2025-08-01--trump-fires-bls-commissioner-jobs-report
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
+corrections:
+- date: '2026-12-25'
+  was: "Dated September 4, the day of later coverage; the firing was August 1. The body stated the motive as fact."
+  now: Superseded; unsourced readings removed.
+  found_by: tick 1225s entry rebuild
 ---
 
-President Trump fired Bureau of Labor Statistics Commissioner Erika McEntarfer following the release of a weak July jobs report, accusing the agency of 'rigging' employment numbers. Trump nominated EJ Antoni, a Heritage Foundation fellow and Project 2025 contributor who has publicly criticized BLS methodology, as her replacement. Antoni has vowed to 'chainsaw' the agency and advocates for politicizing economic data collection. The firing represents direct political retaliation against an independent statistical agency for producing data unfavorable to the administration, threatening the integrity of foundational economic indicators used by businesses, policymakers, and the Federal Reserve. The White House is also planning a report attacking BLS credibility to justify further purges and methodological changes that would allow political manipulation of employment statistics.
+Superseded. See [[2025-08-01--trump-fires-bls-commissioner-jobs-report]].

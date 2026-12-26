@@ -1,19 +1,14 @@
 ---
 id: 2025-01-21--fagan-fired-coast-guard-commandant
 date: '2025-01-21'
-title: Trump Fires Coast Guard Commandant Adm. Linda Fagan on Day Two — First Military Leader Removed
+title: "Acting DHS secretary relieves Coast Guard Commandant Adm. Linda Fagan on Inauguration Day"
 type: timeline_event
 importance: 9
 actors:
 - Linda Fagan
 - Donald Trump
-- Pete Hegseth
-- Kristi Noem
 tags:
-- military-purge
 - coast-guard
-- dei-targeting
-- circuit-breaker
 - first-woman-commandant
 sources:
 - title: Trump admin removes commandant of Coast Guard, citing border failures and focus on DEI
@@ -26,12 +21,17 @@ sources:
   outlet: Military.com
   date: '2025-01-21'
   tier: 2
-- title: Firing of Coast Guard commandant serves a regressive social agenda
-  url: https://virginiamercury.com/2025/01/30/firing-of-coast-guard-commandant-serves-a-regressive-social-agenda/
-  outlet: Virginia Mercury
-  date: '2025-01-30'
+- title: Coast Guard commandant fired after Trump returns to White House
+  url: https://militarytimes.com/news/pentagon-congress/2025/01/21/coast-guard-commandant-fired-after-trump-returns-to-white-house
+  outlet: Military Times
+  date: '2025-01-21'
   tier: 2
-status: confirmed
+- title: Trump administration fires Coast Guard Commandant Linda Fagan
+  url: https://www.cbsnews.com/news/trump-administration-fires-coast-guard-commandant-linda-fagan
+  outlet: CBS News
+  date: '2025-01-21'
+  tier: 1
+status: reported
 capture_lanes:
 - Military Capture
 - Executive Power Expansion
@@ -40,18 +40,12 @@ coverage:
   title: "Hegseth Removed The Circuit Breakers"
 ---
 
-On January 21, 2025 — Trump's second day in office — the administration fired Admiral Linda Fagan as Commandant of the Coast Guard, making her the first military leader removed in what would become the most extensive purge of senior military leadership since the post-World War II era.
+Acting Homeland Security Secretary Benjamine Huffman relieved Adm. Linda Fagan as Coast Guard commandant on Monday night, the day President Trump was inaugurated, in a message to the workforce. Huffman wrote: "Under my statutory authority as the acting secretary of the Department of Homeland Security, I have relieved Adm. Linda L. Fagan of her duties as commandant of the United States Coast Guard." Fagan was the first uniformed woman to lead a military branch.
 
-## The Firing
+A DHS statement, attributed to a senior official, said: "She was terminated because of her leadership deficiencies, operational failures, and inability to advance the strategic objectives of the U.S. Coast Guard". An official's list of reasons also cited "failure to address border security threats", "excessive focus on diversity, equity, and inclusion policies", recruiting shortfalls and the handling of Operation Fouled Anchor, an internal sexual-assault investigation. CNN reported that the Coast Guard had in fact met its recruiting goals. Fagan has said she learned of the full Fouled Anchor probe only when CNN asked about it.
 
-Acting DHS Secretary Benjamine Huffman announced Fagan's removal, citing "leadership deficiencies" including "failure to address border security threats" and "excessive focus on diversity, equity, and inclusion policies." Fagan was the first woman to lead any branch of the U.S. armed forces, confirmed by the Senate 96-0 in 2022.
+## Corrections (2026-12-25)
 
-## Significance as First Removal
-
-Fagan's firing established the template for subsequent military purges: a female officer with a historic "first" was removed on stated DEI grounds, with no advance warning and no specific incident cited. The Coast Guard falls under DHS rather than DOD, making Fagan removable without going through Hegseth — a lower-friction first test of the purge strategy.
-
-Within five weeks, the pattern would scale to the Joint Chiefs themselves (February 22, 2025: Brown, Franchetti, Slife, three JAGs). Fagan was the proof of concept.
-
-## Circuit Breaker Function
-
-As Commandant, Fagan held authority over Coast Guard operations including maritime law enforcement, drug interdiction, and port security. She was a career officer whose institutional role included the obligation to provide candid military advice — the same function that would lead to the removal of Brown, George, and Kruse in subsequent months. Her firing signaled that candid advice and institutional independence were liabilities, not assets.
+- Fagan was relieved on the night of January 20, 2025; this entry is filed under the day it was widely reported.
+- The acting Homeland Security secretary made the removal.
+- Cut, because no source read supports them: the claims about a purge template, a test of strategy, the lack of any cited incident, and links to later military removals.
