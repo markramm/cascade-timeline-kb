@@ -1,27 +1,25 @@
 ---
 type: timeline_event
 id: 2025-12-07--ice-data-reveals-75000-arrests-without-criminal-history
-date: 2025-12-07
-title: ICE Data Reveals 75,000 Arrests Had No Criminal History in Quota-Driven Dragnet
+date: '2025-12-07'
+title: 'ICE Data: Nearly 75,000 People Arrested From Jan. 20 to Oct. 15, 2025 Had No Criminal Record'
 importance: 9
 tags:
 - ice
 - immigration-enforcement
 - mass-detention
-- dragnet
-- due-process
-- police-state
-- stephen-miller
-- arrest-quotas
+- arrest-data
 - data-transparency
+- arrest-quotas
 actors:
 - Immigration and Customs Enforcement (ICE)
-- Stephen Miller
-- DHS (Department of Homeland Security)
 - Deportation Data Project
-- Immigration Advocates
-- arrested individuals
-- Kristi Noem
+- DHS (Department of Homeland Security)
+- Stephen Miller
+capture_lanes:
+- Executive Power Expansion
+- Surveillance Infrastructure
+status: confirmed
 sources:
 - title: ICE has arrested nearly 75,000 people with no criminal records, data shows
   url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
@@ -36,43 +34,259 @@ sources:
 - title: The number of non-criminal detainees arrested by ICE has surged by 2,000% under Trump
   url: https://www.cbsnews.com/news/ice-detainee-data-fastest-growing-without-criminal-records-trump/
   outlet: CBS News
-  date: '2025-12-05'
+  date: '2025-11-26'
   tier: 1
-- title: 'ICE data release: Sep. 2023 to mid-Oct. 2025'
+- title: More people booked into ICE detention in June than in any month since crackdown began
+  url: https://www.cbsnews.com/news/more-people-booked-into-ice-detention-june-2026/
+  outlet: CBS News
+  date: '2026-07-22'
+  tier: 1
+- title: 'ICE data release: Sep. 2023 to mid-Oct. 2025 (refused automated access on 2026-12-25; not read)'
   url: https://deportationdata.org/news/2025-12-01-ICE-release.html
   outlet: Deportation Data Project
   date: '2025-12-01'
   tier: 1
-- title: ICE detains US citizen in Minneapolis
-  url: https://www.cbsnews.com/minnesota/news/minneapolis-leaders-say-us-citizen-was-wrongfully-arrested-by-ice-agents/
-  outlet: CBS News
-  date: '2025-12-10'
-  tier: 1
-status: confirmed
-capture_lanes:
-- Executive Power Expansion
-- Surveillance Infrastructure
-- Media Capture and Control
+date_is_publication_date: true
+source_published_date: '2025-12-07'
+verification: source-verified
+event_date_claim: c16
+claims:
+- id: c1
+  type: date
+  value: Jan. 20 to Oct. 15
+  qualifier: ''
+  span: The data, which includes ICE arrests from Jan. 20 to Oct. 15, shows that nearly 75,000 people with no criminal records have been swept up
+  url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c2
+  type: figure
+  value: 220,000
+  qualifier: ''
+  span: More than a third of the roughly 220,000 people arrested by ICE officers in the first nine months of the Trump administration had no criminal histories, according to new data.
+  url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c3
+  type: attribution
+  value: Deportation Data Project
+  qualifier: ''
+  span: They were shared by the University of California, Berkeley’s Deportation Data Project , which obtained them through a lawsuit brought against Immigration and Customs Enforcement.
+  url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c4
+  type: attribution
+  value: Border Patrol
+  qualifier: ''
+  span: And the figures do not include arrests made by Border Patrol, which has launched aggressive immigration operations in several cities
+  url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c5
+  type: attribution
+  value: doesn’t distinguish
+  qualifier: ''
+  span: For arrestees with criminal histories, the data doesn’t distinguish between those with a history of minor offenses and those who have committed more serious crimes
+  url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c6
+  type: attribution
+  value: pending charge
+  qualifier: ''
+  span: Among the other two-thirds, about half of those are actually people with a criminal pending charge but not yet proven guilty.
+  url: https://www.npr.org/2025/12/10/nx-s1-5637397/about-a-third-of-people-arrested-by-ice-had-no-criminal-record-new-data-shows
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c7
+  type: figure
+  value: '824'
+  qualifier: ''
+  span: ICE agents have made an average daily total of 824 arrests since Jan. 20, according to the data.
+  url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c8
+  type: figure
+  value: '312'
+  qualifier: ''
+  span: Those figures are still more than double the average daily arrest total under the Biden administration in 2024, when ICE arrested 312 people per day.
+  url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c9
+  type: figure
+  value: 3,000
+  qualifier: ''
+  span: In mid-May, White House deputy chief of staff Stephen Miller threatened to fire senior ICE officials if they did not begin arresting at least 3,000 migrants per day, NBC News previously reported.
+  url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c10
+  type: figure
+  value: 2,143%
+  qualifier: ''
+  span: the figures show a 2,143% spike in non-criminal detainees from Jan. 26 (945) to Nov. 16 (21,194)
+  url: https://www.cbsnews.com/news/ice-detainee-data-fastest-growing-without-criminal-records-trump/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c11
+  type: figure
+  value: 30,986
+  qualifier: ''
+  span: 30,986 – or 48% — of the ICE detainees in custody as of Nov. 16 lacked any criminal charges or convictions in the U.S.
+  url: https://www.cbsnews.com/news/ice-detainee-data-fastest-growing-without-criminal-records-trump/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c12
+  type: figure
+  value: 65,135
+  qualifier: ''
+  span: On Nov. 16, the government figures show, ICE was holding 65,135 people in detention facilities throughout the U.S.
+  url: https://www.cbsnews.com/news/ice-detainee-data-fastest-growing-without-criminal-records-trump/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c13
+  type: attribution
+  value: 70%
+  qualifier: ''
+  span: She said 70% of those arrested by ICE had criminal charges or convictions, but did not specify a timeframe or offer a breakdown to support the percentage.
+  url: https://www.cbsnews.com/news/ice-detainee-data-fastest-growing-without-criminal-records-trump/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c14
+  type: attribution
+  value: warrants
+  qualifier: ''
+  span: McLaughlin also said detainees listed as non-criminals could have warrants or criminal histories outside of the U.S., or otherwise pose a threat to national security.
+  url: https://www.cbsnews.com/news/ice-detainee-data-fastest-growing-without-criminal-records-trump/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c15
+  type: figure
+  value: 26,000
+  qualifier: ''
+  span: data from the first 11 days of July show the average non-criminal detained population increasing by 20% from June, from nearly 22,000 to just over 26,000.
+  url: https://www.cbsnews.com/news/more-people-booked-into-ice-detention-june-2026/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c16
+  type: date
+  value: Dec. 7, 2025
+  qualifier: ''
+  span: Dec. 7, 2025, 5:00 AM EST
+  url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c17
+  type: figure
+  value: 75,000
+  qualifier: ''
+  span: shows that nearly 75,000 people with no criminal records have been swept up
+  url: https://www.nbcnews.com/politics/immigration/ice-arrested-nearly-75000-people-no-criminal-records-data-shows-rcna247377
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c18
+  type: figure
+  value: '945'
+  qualifier: ''
+  span: the figures show a 2,143% spike in non-criminal detainees from Jan. 26 (945) to Nov. 16 (21,194)
+  url: https://www.cbsnews.com/news/ice-detainee-data-fastest-growing-without-criminal-records-trump/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c19
+  type: figure
+  value: 21,194
+  qualifier: ''
+  span: the figures show a 2,143% spike in non-criminal detainees from Jan. 26 (945) to Nov. 16 (21,194)
+  url: https://www.cbsnews.com/news/ice-detainee-data-fastest-growing-without-criminal-records-trump/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c20
+  type: figure
+  value: two
+  qualifier: ''
+  span: Among the other two-thirds, about half of those are actually people with a criminal pending charge but not yet proven guilty.
+  url: https://www.npr.org/2025/12/10/nx-s1-5637397/about-a-third-of-people-arrested-by-ice-had-no-criminal-record-new-data-shows
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c21
+  type: date
+  value: first 11 days of July
+  qualifier: ''
+  span: data from the first 11 days of July show the average non-criminal detained population increasing by 20% from June
+  url: https://www.cbsnews.com/news/more-people-booked-into-ice-detention-june-2026/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+corrections:
+- date: '2026-12-25'
+  was: The entry said the data showed a "mass dragnet" under a "quota system", that the administration had claimed it would not target these people, and that policy changes and quotas "created systemic pressure".
+  now: Removed. The counts, their periods and sources stay; Miller's reported threat is attributed to NBC News.
+  why: None of the sources establishes these conclusions.
+  found_by: research worker, 2026-12-25
+- date: '2026-12-25'
+  was: The entry added a wrongful-detention case naming a private citizen, ProPublica's count of detained citizens, congressional testimony, workforce and family figures, regional arrest rates and a litigant organization.
+  now: Removed.
+  why: These were unrelated to the arrest data or not found in the sources read.
+  found_by: research worker, 2026-12-25
+- date: '2026-12-25'
+  was: The title said "Quota-Driven Dragnet".
+  now: New title states the count and its period.
+  why: 'DHS has denied arrest quotas and the data does not measure them: https://www.cbsnews.com/news/more-people-booked-into-ice-detention-june-2026/'
+  found_by: research worker, 2026-12-25
 ---
 
-ICE data obtained through FOIA litigation revealed that approximately 75,000 of the 220,000 people arrested between January 20 and October 15, 2025—representing one-third of all arrests—had no criminal history whatsoever. The data, released by the Deportation Data Project (a joint initiative of UCLA and UC Berkeley Law), exposes the mass dragnet nature of immigration enforcement under the Trump administration's quota system, contradicting official claims of targeting "the worst of the worst criminal illegal aliens."
+NBC News reported on Dec. 7, 2025 that nearly 75,000 of the roughly 220,000 people arrested by ICE officers from Jan. 20 to Oct. 15 had no criminal history, according to ICE data. The University of California, Berkeley's Deportation Data Project obtained the data through a lawsuit against ICE.
 
-The statistics demonstrate the direct impact of White House deputy chief of staff Stephen Miller's May 2025 directive threatening to fire ICE officials unless they arrested 3,000 migrants per day. While ICE fell short of that quota, averaging 824 arrests daily, this still represented more than double the 312 daily average under the Biden administration. The data shows ICE dramatically expanded arrests of individuals with no criminal records, pending charges, or only minor traffic violations—precisely the population the administration claimed it would not target.
+The figures do not include arrests by Border Patrol. For arrestees who did have a criminal history, the data does not separate minor offenses from serious crimes. Migration Policy Institute analyst Ariel Ruiz Soto told NPR that about half of the other two-thirds had a pending charge and had not been proven guilty.
 
-CBS News analysis revealed a 2,143% surge in non-criminal detainees, from 945 on January 26 to 21,194 by November 16, 2025. By mid-November, 48% of the record 65,135 people in ICE detention lacked criminal charges or convictions. This represents a fundamental transformation of immigration enforcement from targeted operations against individuals with serious criminal histories to quota-driven mass arrests of anyone living in the U.S. without documentation, regardless of their conduct or ties to American communities.
+ICE averaged 824 arrests a day over the period, against 312 a day in 2024. NBC News had earlier reported that White House deputy chief of staff Stephen Miller threatened in mid-May to fire senior ICE officials unless they began arresting at least 3,000 migrants a day.
 
-The enforcement escalation occurred after the Trump administration scrapped Biden-era rules that largely banned "collateral arrests"—the detention of individuals not specifically targeted by enforcement operations. This policy change, combined with Miller's explicit quota demands and threats to fire field office leaders posting the "bottom 10% of arrest numbers," created systemic pressure to arrest anyone possible to meet numerical targets rather than focus on genuine public safety threats.
+A separate CBS News analysis of ICE detention statistics counted people held on a given day, not arrests. It found that non-criminal detainees first arrested by ICE rose 2,143%, from 945 on Jan. 26 to 21,194 on Nov. 16. Of all 65,135 people held on Nov. 16, 30,986 lacked criminal charges or convictions in the U.S.
 
-Migration Policy Institute analyst Ariel Ruiz Soto stated the data "contradicts what the administration has been saying about people who are convicted criminals and that they are going after the worst of the worst." Of the two-thirds of arrestees with some criminal history, approximately half had only pending charges (not proven guilty), while most convictions involved traffic violations or lower-level offenses. Under immigration law, entering the country without proper authorization is itself a lower offense, yet it became the primary basis for mass arrests.
+DHS spokeswoman Tricia McLaughlin told CBS News that 70% of those arrested by ICE had criminal charges or convictions; CBS reported that she gave no timeframe or breakdown. She also said detainees listed as non-criminals could have warrants or criminal histories outside the U.S., or pose a national security threat.
 
-The dragnet's impact extended beyond undocumented immigrants. Congressional testimony on December 10, 2025, documented widespread profiling and wrongful detentions of U.S. citizens, with ProPublica tallying at least 170 U.S. citizens arrested or temporarily detained in 2025. In one high-profile case, Minneapolis resident Mubashir, a 20-year-old U.S. citizen, was put in a headlock by ICE agents and detained for hours despite repeatedly offering to show his passport, because he "looked Somali" according to city leaders. Minnesota Governor Tim Walz demanded a DHS review of all recent federal arrests.
-
-The enforcement campaign devastated communities nationwide. With 5.3 million U.S. citizen children having at least one undocumented parent, mass arrests risked widespread family separation. Hispanic Construction Council CEO George Carrillo reported acute workforce shortages: "Now we're really feeling that pain in the workforce... even the most conservative Republicans are feeling it." Many undocumented residents avoided leaving their homes, and mixed-status families forwent benefits they were legally eligible for due to fear of ICE contact.
-
-DHS spokeswoman Tricia McLaughlin maintained the administration targeted "the worst of the worst criminal illegal aliens," claiming 70% of ICE arrests involved criminal charges or convictions, but provided no timeframe or supporting breakdown contradicting the independently verified data. When pressed about the high percentage of non-criminal arrests, DHS suggested without evidence that unlisted non-criminals "could have warrants or criminal histories outside of the U.S." but acknowledged it "has not released data showing how many people fall into those categories."
-
-The government only released the data through FOIA litigation brought by the UCLA Center for Immigration Law and Policy against ICE. The Deportation Data Project noted the December 1, 2025 release "adds about two and a half months of data to the previous release," covering every ICE arrest, detainer request, and book-in to detention from September 1, 2023 through October 15, 2025. ICE and DHS did not respond to multiple media requests for comment on the findings.
-
-The demographic breakdown showed approximately 90% of arrestees were male, with Mexican nationals comprising roughly 85,000 arrests, Guatemalan nationals 31,000, and Honduran nationals 24,000. Over 60% of arrestees fell between ages 25-45. Of the total arrests, 22,959 resulted in voluntary departures. Regional analysis showed even higher non-criminal arrest rates in certain areas: 58% in San Diego and Imperial counties, and nearly half in Northern California.
-
-This data release represents the most comprehensive documentation to date of the Trump administration's transformation of immigration enforcement from targeted public safety operations to quota-driven mass detention. The systematic arrest of tens of thousands of people with no criminal history, combined with quota threats, wrongful citizen detentions, and the 2,000% surge in non-criminal detainees, demonstrates the construction of a parallel enforcement system prioritizing numerical targets over due process, community safety, or basic rights protections.
+What happened next: in ICE data for the first 11 days of July 2026, the average non-criminal detained population was just over 26,000, according to CBS News.
