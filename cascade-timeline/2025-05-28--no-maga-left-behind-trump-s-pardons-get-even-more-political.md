@@ -2,9 +2,9 @@
 type: timeline_event
 id: 2025-05-28--no-maga-left-behind-trump-s-pardons-get-even-more-political
 date: 2025-05-28
-title: Trump Pardons Become Explicitly Political with 'No MAGA Left Behind' Directive
+title: "Superseded: Trump Pardons of May 28, 2025"
 description: Ed Martin, Trump's pardon attorney, openly stated the administration's pardon strategy as 'No MAGA left behind,' demonstrating an unprecedented politicization of the presidential clemency power. The pardons focused on Trump supporters facing legal consequences, including convicted former officials and allies.
-status: confirmed
+status: superseded
 importance: 8
 location: Washington, D.C.
 actors:
@@ -41,6 +41,13 @@ notes: Event from comprehensive kleptocracy timeline tracking.
 capture_lanes:
 - Executive Power Expansion
 - Judicial Capture
+corrections:
+- date: '2026-12-25'
+  was: "The entry read a social media post by the pardon attorney as an announced strategy."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225x entry rebuild"
+superseded_by: 2025-05-28--trump-pardons-criminals-with-maga-credentials-or-big-money
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
 
-Trump's pardon attorney Ed Martin explicitly politicized the presidential pardon power, announcing a strategy of pardoning political allies and supporters. This included pardoning Scott Jenkins, a former sheriff convicted of taking over $75,000 in bribes, signaling a dramatic shift in how clemency is applied.
+Superseded. See [[2025-05-28--trump-pardons-criminals-with-maga-credentials-or-big-money]].

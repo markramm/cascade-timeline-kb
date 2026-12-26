@@ -1,50 +1,117 @@
 ---
 type: timeline_event
 id: 2025-12-10--berman-orders-release-epstein-2019-grand-jury-records
-date: 2025-12-10
-title: Judge Berman Orders Release of Epstein 2019 Grand Jury Records, Reversing Earlier Decision
-importance: 9
+date: '2025-12-10'
+title: Judge Berman Grants Motion to Unseal Records From the 2019 Epstein Case, Reversing His August Ruling
+status: reported
+event_date_claim: c1
+source_published_date: '2025-12-10'
+importance: 8
 tags:
-- epstein
 - epstein-files
-- judicial-transparency
 - grand-jury-records
-- richard-berman
 - sdny
-- doj
 - epstein-files-transparency-act
-sources:
-- title: New York judge orders release of Jeffrey Epstein grand jury records from 2019 case
-  url: https://www.nbcnews.com/politics/justice-department/new-york-judge-orders-release-jeffrey-epstein-grand-jury-records-rcna248393
-  date: '2025-12-10'
-  tier: 1
-  outlet: NBC News
-- title: Justice Department can unseal records from Epstein's 2019 sex trafficking case, judge says
-  url: https://www.opb.org/article/2025/12/10/justice-department-can-unseal-records-from-epstein-s-2019-sex-trafficking-case-judge-says/
-  date: '2025-12-10'
-  tier: 1
-  outlet: OPB
-- title: Federal judge orders unsealing of more Epstein files in New York
-  url: https://www.cbsnews.com/news/epstein-files-new-york-judge-unsealing-justice-department/
-  date: '2025-12-10'
-  tier: 2
-  outlet: CBS News
 actors:
-- Judge Richard M. Berman
+- Richard M. Berman
 - Department of Justice
 - Jeffrey Epstein
-- Ghislaine Maxwell
-- Donald Trump
-- U.S. Congress
 capture_lanes:
 - Judicial Capture
-status: reported
+sources:
+- title: Decision and Order, United States v. Epstein, No. 19 Cr. 490, ECF 92 (scanned image)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.518649/gov.uscourts.nysd.518649.92.0.pdf
+  outlet: U.S. District Court, S.D.N.Y.
+  date: '2025-12-10'
+  tier: 1
+- title: New York judge orders release of Jeffrey Epstein grand jury records from 2019 case
+  url: https://www.nbcnews.com/politics/justice-department/new-york-judge-orders-release-jeffrey-epstein-grand-jury-records-rcna248393
+  outlet: NBC News
+  date: '2025-12-10'
+  tier: 1
+- title: Federal judge orders unsealing of more Epstein files in New York
+  url: https://www.cbsnews.com/news/epstein-files-new-york-judge-unsealing-justice-department/
+  outlet: CBS News
+  date: '2025-12-10'
+  tier: 1
+- title: Deputy Attorney General letter to Congress on the Act production
+  url: https://www.justice.gov/letter-to-congress.pdf
+  outlet: U.S. Department of Justice
+  date: '2026-01-30'
+  tier: 1
+corrections:
+- date: '2026-12-25'
+  was: The entry presented Berman's "hardly revelatory" and "hearsay snippet" remarks as part of the December 10 ruling.
+  now: The entry had given Berman's remarks belittling the grand jury material as part of this ruling. They are not in the order and are removed.
+  why: https://storage.courtlistener.com/recap/gov.uscourts.nysd.518649/gov.uscourts.nysd.518649.92.0.pdf
+  found_by: entry rebuild, 2026-12-25
+- date: '2026-12-25'
+  was: The entry described the order as releasing grand jury materials only.
+  now: The entry had said the order covered grand jury materials only. It also covers discovery materials under the 2019 protective order.
+  why: https://www.cbsnews.com/news/epstein-files-new-york-judge-unsealing-justice-department/
+  found_by: entry rebuild, 2026-12-25
+claims:
+- id: c1
+  type: date
+  value: Wednesday
+  qualifier: ''
+  span: A federal judge in New York on Wednesday granted the Justice Department’s request to unseal grand jury records in Jeffrey Epstein’s 2019 sex trafficking case.
+  url: https://www.nbcnews.com/politics/justice-department/new-york-judge-orders-release-jeffrey-epstein-grand-jury-records-rcna248393
+  read: fetched
+  source_kind: secondary
+  event_date: true
+- id: c2
+  type: attribution
+  value: grand jury materials as well as investigative records, documents and communications
+  qualifier: ''
+  span: ordered the unsealing of grand jury materials as well as investigative records, documents and communications from the Justice Department's 2019 investigation into Epstein.
+  url: https://www.cbsnews.com/news/epstein-files-new-york-judge-unsealing-justice-department/
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: quote
+  value: The Court hereby grants the Government’s motion in accordance with the Epstein Files Transparency Act and with the unequivocal right of Epstein victims to have their identity and privacy protected
+  qualifier: ''
+  span: “The Court hereby grants the Government’s motion in accordance with the Epstein Files Transparency Act and with the unequivocal right of Epstein victims to have their identity and privacy protected,” he wrote
+  url: https://www.nbcnews.com/politics/justice-department/new-york-judge-orders-release-jeffrey-epstein-grand-jury-records-rcna248393
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: quote
+  value: CANNOT come at the expense of the privacy, safety, and protection of sexual abuse and sex trafficking victims
+  qualifier: ''
+  span: disclosure “CANNOT come at the expense of the privacy, safety, and protection of sexual abuse and sex trafficking victims.”
+  url: https://www.nbcnews.com/politics/justice-department/new-york-judge-orders-release-jeffrey-epstein-grand-jury-records-rcna248393
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: date
+  value: August
+  qualifier: ''
+  span: In August, before the Epstein Files Transparency Act passed, Berman rejected the Justice Department’s request to unseal grand jury materials.
+  url: https://www.nbcnews.com/politics/justice-department/new-york-judge-orders-release-jeffrey-epstein-grand-jury-records-rcna248393
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: date
+  value: January 30, 2026
+  qualifier: ''
+  span: 'January 30, 2026 Re: Epstein Files Transparency Act - Production of Department Materials'
+  url: https://www.justice.gov/letter-to-congress.pdf
+  read: fetched
+  source_kind: primary
+- id: c7
+  type: figure
+  value: nearly 3.5 million pages
+  qualifier: ''
+  span: this makes the total production nearly 3.5 million pages released in compliance with the Act.
+  url: https://www.justice.gov/letter-to-congress.pdf
+  read: fetched
+  source_kind: primary
 ---
 
-On December 10, 2025, U.S. District Judge Richard M. Berman of the Southern District of New York granted the Department of Justice's request to unseal grand jury materials from Jeffrey Epstein's 2019 sex trafficking case, marking a dramatic reversal of his earlier decision to keep these records under wraps. In a four-page ruling, Judge Berman stated: "The Court hereby grants the Government's motion in accordance with the Epstein Files Transparency Act." This order came one day after a separate Manhattan federal judge ordered the release of grand jury records from Ghislaine Maxwell's 2021 sex trafficking case, making Berman the third federal judge in one week to authorize disclosure of Epstein-related grand jury materials in response to the DOJ's coordinated push for transparency before the December 19 statutory deadline.
+On Wednesday, U.S. District Judge Richard M. Berman of the Southern District of New York granted the Justice Department's request to unseal records from Jeffrey Epstein's 2019 sex trafficking case. The order covers grand jury materials as well as investigative records, documents and communications, according to CBS News. Berman had rejected a request to unseal the grand jury materials in August, before the Epstein Files Transparency Act passed.
 
-Judge Berman's December 10 ruling is particularly significant because it reverses his own August 2025 decision denying the exact same DOJ request. In August, before Congress passed the Epstein Files Transparency Act, Judge Berman rejected the government's motion to unseal the grand jury records, citing insufficient justification and expressing concerns about "possible threats to victims' safety and privacy." His August ruling emphasized that the DOJ already possessed "100,000 pages of Epstein files" compared to the "70 odd pages" of grand jury materials at issue, questioning why the additional disclosure was necessary. However, the legal landscape changed fundamentally when Congress passed the Epstein Files Transparency Act in November 2025 and President Trump signed it into law on November 19. The law requires the Justice Department to disclose all Epstein-related records by December 19, 2025, creating a narrow statutory exception to the normal rules protecting grand jury secrecy.
+He wrote that "The Court hereby grants the Government’s motion in accordance with the Epstein Files Transparency Act and with the unequivocal right of Epstein victims to have their identity and privacy protected." He agreed with victims' lawyers that disclosure "CANNOT come at the expense of the privacy, safety, and protection of sexual abuse and sex trafficking victims."
 
-The approximately 70 pages of grand jury materials being released are from the 2019 federal sex trafficking investigation that resulted in Epstein's arrest on July 6, 2019. Judge Berman presided over that original criminal case until Epstein died in his Metropolitan Correctional Center cell on August 10, 2019, at which point Berman dismissed the charges against the deceased defendant. According to court filings reviewed during the current unsealing proceedings, the grand jury presentation was remarkably limited in scope: the only witness to testify was an FBI agent who "had no direct knowledge of the facts of the case and whose testimony was mostly hearsay," testifying over two days in June and July 2019. The remainder of the grand jury presentation consisted of a PowerPoint slideshow and a call log. Judge Berman characterized these materials as "hardly revelatory" and representing only a "hearsay snippet" of Epstein's criminal conduct, yet emphasized that the Epstein Files Transparency Act's language "unequivocally intends to make public" these documents and "supersedes" traditional secrecy protections.
-
-Judge Berman's order includes critical privacy protections for victims, directing the Justice Department to carefully redact survivors' names and identifying information. He emphasized that disclosure "CANNOT come at the expense of the privacy, safety, and protection of sexual abuse and sex trafficking victims," noting that victim safety remains "paramount" even as Congress has mandated unprecedented transparency. The December 10 ruling is part of a remarkable week of coordinated judicial action on Epstein files: on December 5, a Florida judge approved unsealing transcripts from an abandoned Epstein federal grand jury investigation from the 2000s; on December 9, another Manhattan federal judge ordered release of records from Maxwell's case; and now Judge Berman has authorized disclosure of the 2019 case materials. This rapid sequence of judicial approvals, all citing the Epstein Files Transparency Act, demonstrates the law's powerful impact in overcoming the normally ironclad protections afforded to grand jury proceedings and forcing comprehensive disclosure of the government's investigative files on one of the most notorious sex trafficking cases in American history.
+In a letter to Congress dated January 30, 2026, the Justice Department said its total production had reached nearly 3.5 million pages.

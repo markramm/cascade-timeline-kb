@@ -3,7 +3,7 @@ type: timeline_event
 id: 2025-02-27--epstein-files-phase-1-release
 date: 2025-02-27
 importance: 7
-title: White House Stages Theatrical "Phase 1" Epstein Files Release
+title: "Superseded: Epstein Files Phase 1 Release, Feb. 27, 2025"
 location: Washington, D.C.
 actors:
 - Trump Administration
@@ -14,7 +14,7 @@ tags:
 - transparency-failure
 capture_lanes:
 - Intelligence Penetration
-status: confirmed
+status: superseded
 sources:
 - title: Trump administration's Epstein files release draws skepticism from transparency advocates
   outlet: PBS NewsHour
@@ -56,6 +56,13 @@ fallout_indicators:
 - investigation reopened
 - political scandal
 - obstruction of justice
+corrections:
+- date: '2026-12-25'
+  was: "The entry called the release theatrical, and its three source links no longer work."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225x entry rebuild"
+superseded_by: 2025-02-27--bondi-declassifies-epstein-files-multi-phase-releases
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
 
-The Trump administration staged a theatrical "Phase 1" release on February 27, 2025, inviting right-wing influencers to the White House to receive binders, though these contained mostly previously leaked materials rather than new revelations.
+Superseded. See [[2025-02-27--bondi-declassifies-epstein-files-multi-phase-releases]].

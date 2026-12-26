@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-03-21--iran-fires-missiles-diego-garcia-long-range
 date: '2026-03-21'
-title: Iran Launches IRBMs at Diego Garcia — Missiles Fall Short but Reveal Range Far Exceeding Declared 2,000km Limit
+title: Two Missiles Fired Toward Diego Garcia Miss the Base; Iran Denies Launching Them
 importance: 9
 actors:
 - Islamic Republic of Iran
@@ -15,45 +15,46 @@ tags:
 - military-escalation
 - diego-garcia
 sources:
-- title: Iran fires two missiles toward Diego Garcia — both fall short of US-UK base
-  url: https://www.nbcnews.com/world/iran-missiles-diego-garcia-us-uk-base-rcna264901
-  outlet: NBC News
-  date: '2026-03-21'
-  tier: 1
-- title: Iran's Diego Garcia missile launch reveals range far beyond declared capabilities
-  url: https://www.cnn.com/2026/03/21/politics/iran-diego-garcia-missile-range-capabilities/index.html
-  outlet: CNN
-  date: '2026-03-21'
-  tier: 1
-- title: Failed Iranian attack on Diego Garcia raises alarm about missile range reaching Europe
-  url: https://www.cnbc.com/2026/03/21/iran-diego-garcia-missile-range-europe-alarm.html
-  outlet: CNBC
-  date: '2026-03-21'
-  tier: 1
-- title: Iran denies targeting Diego Garcia as NATO assesses missile capabilities
-  url: https://www.aljazeera.com/news/2026/3/21/iran-denies-targeting-diego-garcia-nato-assesses-missile-capabilities
-  outlet: Al Jazeera
-  date: '2026-03-21'
-  tier: 1
-- title: Iran missile launch toward Indian Ocean base raises specter of ICBM capability
-  url: https://www.bloomberg.com/news/articles/2026-03-21/iran-missile-launch-diego-garcia-icbm-capability
-  outlet: Bloomberg
-  date: '2026-03-21'
-  tier: 1
-- title: Diego Garcia attack attempt shows Iran's missiles can reach far beyond Middle East
-  url: https://www.timesofisrael.com/diego-garcia-attack-attempt-iran-missiles-range/
-  outlet: Times of Israel
+- title: Iran fires missiles at remote U.K.-U.S. base, claiming long-range capabilities it previously denied
+  url: https://www.nbcnewyork.com/news/national-international/iran-fires-missiles-remote-uk-us-base-diego-garcia/6479414/
+  outlet: NBC New York
   date: '2026-03-21'
   tier: 2
-status: confirmed
+- title: Did Iran launch missiles at US-UK base on Diego Garcia? Here’s what to know
+  url: https://aljazeera.com/news/2026/3/22/did-iran-launch-missiles-at-us-uk-base-on-diego-garcia-heres-what-to-know
+  outlet: Al Jazeera
+  date: '2026-03-22'
+  tier: 2
+status: reported
 capture_lanes:
 - Military Capture
+corrections:
+- date: '2026-12-25'
+  was: The entry is dated March 21, 2026.
+  now: The attempted strike was on Friday, March 20. The entry is still filed under March 21.
+  why: https://www.nbcnewyork.com/news/national-international/iran-fires-missiles-remote-uk-us-base-diego-garcia/6479414/
+  found_by: editorial verification, 2026-12-25
+- date: '2026-12-25'
+  was: Both missiles splashed down in the Indian Ocean short of the target.
+  now: The Wall Street Journal, citing officials, reported that a U.S. warship shot down one and the other failed in flight.
+  why: https://www.nbcnewyork.com/news/national-international/iran-fires-missiles-remote-uk-us-base-diego-garcia/6479414/
+  found_by: editorial verification, 2026-12-25
+- date: '2026-12-25'
+  was: U.S. and allied intelligence confirmed the launches came from Iranian territory.
+  now: As of the Al Jazeera account the U.S. had not commented officially, and NATO’s chief said the alliance could not confirm Israel's claim that the projectiles were Iranian intercontinental missiles.
+  why: https://aljazeera.com/news/2026/3/22/did-iran-launch-missiles-at-us-uk-base-on-diego-garcia-heres-what-to-know
+  found_by: editorial verification, 2026-12-25
+- date: '2026-12-25'
+  was: NATO convened an emergency assessment and classed the missiles as intermediate-range; European members began talks on faster missile defense; the base was tied to Operation Epic Fury and every U.S. engagement since 1991.
+  now: Removed. No source read supports these; they are unsupported rather than disproved.
+  why: https://aljazeera.com/news/2026/3/22/did-iran-launch-missiles-at-us-uk-base-on-diego-garcia-heres-what-to-know
+  found_by: editorial verification, 2026-12-25
 ---
 
-On March 21, 2026, Iran launched two intermediate-range ballistic missiles toward Diego Garcia, a critical U.S.-UK military base in the Indian Ocean approximately 4,000 kilometers from Iranian territory. Both missiles failed to reach their target, splashing down in the Indian Ocean. Iran denied conducting the attack, but U.S. and allied intelligence confirmed the launches originated from Iranian territory.
+Two missiles were fired on Friday, March 20, toward Diego Garcia, a joint U.S.-U.K. base in the Indian Ocean about 4,000km from Iran. Neither reached the base. The Wall Street Journal, citing multiple officials, reported that a U.S. warship shot down one and the other failed in flight.
 
-The failed strike was militarily insignificant but strategically alarming. Iran had previously declared a maximum ballistic missile range of 2,000 kilometers, a limit it maintained was self-imposed and not the result of technical constraints. The Diego Garcia launch demonstrated that Iran possessed missiles with ranges far exceeding that declared limit — potentially putting Western European capitals within striking distance. NATO convened an emergency assessment but stopped short of confirming the missiles constituted intercontinental ballistic missiles (ICBMs), classifying them instead as intermediate-range systems that had exceeded their expected performance envelope.
+A spokesperson for the U.K. Ministry of Defense blamed Iran. The spokesperson said "Iran’s reckless attacks, lashing out across the region and holding hostage the Strait of Hormuz, are a threat to British interests and British allies." The U.S. had not commented officially in the days after.
 
-Diego Garcia hosts a major U.S. Air Force bomber base and naval support facility that had played a role in power projection during every American military engagement in the Middle East and Central Asia since the 1991 Gulf War. The base was widely believed to be involved in supporting Operation Epic Fury, making it a logical Iranian target. The attempted strike signaled Iran's willingness to extend the conflict's geographic scope far beyond the Persian Gulf region.
+Iran denied it. Its Foreign Ministry spokesperson called the launches a "false flag" operation and suggested Israel might be behind them. On March 8, Iran's foreign minister had said Iran had "intentionally limited ourselves to below 2,000km of range."
 
-The revelation of Iran's extended missile range sent shockwaves through European capitals, which had previously assessed themselves as beyond the reach of Iranian ballistic missiles. European NATO members immediately began discussions about accelerated missile defense deployments, and the incident added urgency to diplomatic efforts to contain the conflict before it triggered a broader security crisis extending well beyond the Middle East.
+Israel's military chief claimed Iran used "a two-stage intercontinental ballistic missile with a range of 4,000km." NATO's secretary-general said the alliance "cannot confirm" Israel's claim that the projectiles were Iranian intercontinental missiles. Britain's housing secretary said the U.K. had "no assessment to substantiate" fears that Iran intended to reach Britain.

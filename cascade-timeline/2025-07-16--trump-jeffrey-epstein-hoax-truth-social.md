@@ -3,7 +3,7 @@ type: timeline_event
 id: 2025-07-16--trump-jeffrey-epstein-hoax-truth-social
 date: 2025-07-16
 importance: 6
-title: Trump Calls Issue "Jeffrey Epstein Hoax" and Attacks Own Supporters
+title: "Superseded: Trump Truth Social Post on Epstein, July 16, 2025"
 actors:
 - Donald Trump
 tags:
@@ -13,7 +13,7 @@ tags:
 - base-alienation
 capture_lanes:
 - Intelligence Penetration
-status: confirmed
+status: superseded
 sources:
 - title: Trump calls Epstein files issue a 'hoax,' attacks disappointed supporters
   outlet: NBC News
@@ -31,6 +31,13 @@ sources:
   url: https://www.axios.com/2025/07/17/trump-epstein-hoax-truth-social-base
   tier: 2
 notes: Trump's attack on his own base for demanding he keep campaign promises marked unprecedented political self-harm.
+corrections:
+- date: '2026-12-25'
+  was: "The entry called the post a complete reversal of a campaign promise."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225x entry rebuild"
+superseded_by: 2025-07-16--trump-attacks-supporters-epstein-transparency-weaklings
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
 
-Trump posted on Truth Social on July 16, 2025, calling the Epstein files issue the "Jeffrey Epstein Hoax" and attacking disappointed supporters as "weaklings" and "past supporters" whose support he no longer wanted. This represented a complete reversal from his campaign promises of "100% transparency."
+Superseded. See [[2025-07-16--trump-attacks-supporters-epstein-transparency-weaklings]].

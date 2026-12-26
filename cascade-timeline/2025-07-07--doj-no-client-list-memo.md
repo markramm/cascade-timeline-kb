@@ -3,7 +3,7 @@ type: timeline_event
 id: 2025-07-07--doj-no-client-list-memo
 date: 2025-07-07
 importance: 6
-title: DOJ Releases Memo Declaring No Epstein "Client List" Exists
+title: "Superseded: Justice Department Epstein Memo, July 2025"
 actors:
 - Department of Justice
 - Pam Bondi
@@ -14,7 +14,7 @@ tags:
 - transparency-failure
 capture_lanes:
 - Intelligence Penetration
-status: confirmed
+status: superseded
 sources:
 - title: DOJ memo claims no Epstein 'client list' exists, contradicting Bondi
   outlet: The Hill
@@ -32,6 +32,13 @@ sources:
   url: https://apnews.com/article/doj-epstein-memo-bondi-contradiction
   tier: 1
 notes: This memo represented the administration's complete reversal on transparency.
+corrections:
+- date: '2026-12-25'
+  was: "The entry said the memo directly contradicted what Attorney General Bondi said in February."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1225x entry rebuild"
+superseded_by: 2025-07-07--doj-blocks-further-epstein-file-releases
+gate_note: Same event as the surviving entry; body cut 2026-12-25.
 ---
 
-The DOJ released a two-page memo on July 7, 2025, declaring "no incriminating 'client list'" existed, that Epstein died by suicide, and that "no further disclosure would be appropriate or warranted." This directly contradicted Attorney General Bondi's February statement about having a "client list" on her desk.
+Superseded. See [[2025-07-07--doj-blocks-further-epstein-file-releases]].

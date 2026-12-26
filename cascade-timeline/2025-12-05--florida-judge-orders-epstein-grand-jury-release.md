@@ -1,30 +1,27 @@
 ---
 type: timeline_event
 id: 2025-12-05--florida-judge-orders-epstein-grand-jury-release
-date: 2025-12-05
-title: Federal Judge Orders Release of Epstein Grand Jury Materials from 2005-2007 Florida Investigations
-importance: 9
-actors:
-- Rodney Smith
-- Donald Trump
-- Pam Bondi
-- Todd Blanche
-- Alexander Acosta
-- Jeffrey Epstein
-- Ghislaine Maxwell
+date: '2025-12-05'
+title: Federal Judge Grants Motion to Unseal Florida Epstein Grand Jury Transcripts
+status: reported
+event_date_claim: c1
+source_published_date: '2025-12-05'
+importance: 8
 tags:
-- justice-department
-- transparency
-- sexual-abuse
+- epstein-files
 - grand-jury
 - federal-courts
-- epstein-files
-- victim-rights
-- government-accountability
+- justice-department
+actors:
+- Rodney Smith
+- Jeffrey Epstein
+- Department of Justice
+capture_lanes:
+- Judicial Capture
 sources:
-- title: Judge orders Jeffrey Epstein-related grand jury records in Florida to be released publicly
-  url: https://www.nbcnews.com/politics/justice-department/judge-orders-jeffrey-epstein-related-grand-jury-transcripts-florida-re-rcna247624
-  outlet: NBC News
+- title: Order granting motion to unseal grand jury transcripts, In re Grand Jury 05-02 (WPB), 07-103 (WPB), ECF 8
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.693993/gov.uscourts.flsd.693993.8.0.pdf
+  outlet: U.S. District Court, S.D. Fla.
   date: '2025-12-05'
   tier: 1
 - title: Judge orders unsealing of grand jury transcripts from Epstein case in Florida
@@ -32,24 +29,76 @@ sources:
   outlet: CBS News
   date: '2025-12-05'
   tier: 1
-- title: Judge orders release of grand jury transcripts from abandoned Epstein investigation in Florida
-  url: https://www.pbs.org/newshour/nation/judge-orders-release-of-grand-jury-transcripts-from-abandoned-epstein-investigation-in-florida
-  outlet: PBS News
-  date: '2025-12-05'
-  tier: 1
 - title: Florida judge grants DOJ motion to unseal Epstein grand jury transcripts
   url: https://abcnews.go.com/US/florida-judge-grants-doj-motion-unseal-epstein-grand/story?id=128153706
   outlet: ABC News
   date: '2025-12-05'
   tier: 1
-capture_lanes:
-- Environmental Capture
-- Judicial Capture
-status: reported
+- title: Deputy Attorney General letter to Congress on the Act production
+  url: https://www.justice.gov/letter-to-congress.pdf
+  outlet: U.S. Department of Justice
+  date: '2026-01-30'
+  tier: 1
+corrections:
+- date: '2026-12-25'
+  was: The entry said the judge held that the law's language "overrides" grand jury secrecy.
+  now: The entry had said the judge held that the Act overrides grand jury secrecy. In the order, that word describes the government's argument. The holding quoted is that the Act "trumps Rule 6's prohibition on disclosure."
+  why: https://storage.courtlistener.com/recap/gov.uscourts.flsd.693993/gov.uscourts.flsd.693993.8.0.pdf
+  found_by: entry rebuild, 2026-12-25
+claims:
+- id: c1
+  type: date
+  value: Friday
+  qualifier: ''
+  span: A federal judge on Friday granted the Justice Department's request to unseal grand jury transcripts from a federal investigation in Florida
+  url: https://www.cbsnews.com/news/jeffrey-epstein-grand-jury-transcripts-unsealed-florida/
+  read: fetched
+  source_kind: secondary
+  event_date: true
+- id: c2
+  type: quote
+  value: the later-enacted and specific language of the Act trumps Rule 6’s prohibition on disclosure
+  qualifier: ''
+  span: the later-enacted and specific language of the Act trumps Rule 6’s prohibition on disclosure.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.693993/gov.uscourts.flsd.693993.8.0.pdf
+  read: fetched
+  source_kind: primary
+- id: c3
+  type: date
+  value: 2005 and 2007
+  qualifier: ''
+  span: Grand juries were convened in West Palm Beach in 2005 and 2007 to investigate Epstein.
+  url: https://www.cbsnews.com/news/jeffrey-epstein-grand-jury-transcripts-unsealed-florida/
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: attribution
+  value: That request was denied
+  qualifier: ''
+  span: The Government previously sought to unseal the grand jury transcripts. That request was denied
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.693993/gov.uscourts.flsd.693993.8.0.pdf
+  read: fetched
+  source_kind: primary
+- id: c5
+  type: date
+  value: January 30, 2026
+  qualifier: ''
+  span: 'January 30, 2026 Re: Epstein Files Transparency Act - Production of Department Materials'
+  url: https://www.justice.gov/letter-to-congress.pdf
+  read: fetched
+  source_kind: primary
+- id: c6
+  type: figure
+  value: nearly 3.5 million pages
+  qualifier: ''
+  span: this makes the total production nearly 3.5 million pages released in compliance with the Act.
+  url: https://www.justice.gov/letter-to-congress.pdf
+  read: fetched
+  source_kind: primary
 ---
 
-U.S. District Judge Rodney Smith of the Southern District of Florida ordered the unsealing of grand jury transcripts and records from the 2005-2007 federal investigations into Jeffrey Epstein's alleged sex trafficking of underage girls. The ruling marked the first judicial enforcement of the Epstein Files Transparency Act, which President Trump signed into law on November 19, 2025, and set a December 19 deadline for the Department of Justice to release materials related to Epstein and his convicted co-conspirator Ghislaine Maxwell.
+On Friday, U.S. District Judge Rodney Smith of the Southern District of Florida granted the Justice Department's motion to unseal grand jury transcripts from federal investigations of Jeffrey Epstein. The grand juries met in West Palm Beach in 2005 and 2007.
 
-Judge Smith's December 5 order specifically held that the newly enacted law's language 'overrides' traditional grand jury secrecy protections under Federal Rule of Criminal Procedure 6(e), writing that 'the later-enacted and specific language of the Act trumps Rule 6's prohibition on disclosure.' This represented a significant reversal: earlier in 2025, federal judges had denied similar DOJ requests to unseal the materials, citing strict grand jury confidentiality rules. The Transparency Act's passage fundamentally changed the legal landscape by requiring disclosure of 'unclassified records, documents, communications, and investigative materials' related to Epstein and Maxwell within 30 days.
+An earlier government request had been denied under the grand jury secrecy rule. Smith held that "the later-enacted and specific language of the Act trumps Rule 6’s prohibition on disclosure." The Act is the Epstein Files Transparency Act.
 
-The grand jury investigations in question were conducted in West Palm Beach, near Epstein's Palm Beach mansion, examining whether the financier had sexually exploited scores of underage girls. Despite a 2007 draft 60-count federal indictment prepared by prosecutors, no federal charges were filed. Instead, then-U.S. Attorney Alexander Acosta negotiated a controversial 2008 agreement that allowed Epstein to plead guilty to two state solicitation charges involving a single minor, while securing a secret federal non-prosecution agreement. A federal judge later ruled this arrangement violated the Crime Victims' Rights Act by failing to inform victims, and a 2020 Justice Department review found Acosta exercised 'poor judgment' in the matter. Judge Smith was the first of three federal judges to rule on DOJ motions to unseal Epstein-related grand jury materials, with two New York judges expected to issue decisions the following week.
+In a letter to Congress dated January 30, 2026, the Justice Department said its total production had reached nearly 3.5 million pages.

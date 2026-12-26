@@ -111,6 +111,6 @@ It continues: "There will be no withholdings or limitations to my or your access
 
 The letter also directs Patel to deliver a report of his findings with "proposed personnel action within 14 days."
 
-See [[2025-02-27--bondi-patel-epstein-files-influencer-stunt]] and [[2025-02-27--bondi-declassifies-epstein-files-multi-phase-releases]] for the same day's release events.
+See [[2025-02-27--bondi-declassifies-epstein-files-multi-phase-releases]] for the same day's release events.
 
 **Revision note (revised Dec. 2026).** The personnel-action order is now bound to the DOJ letter itself rather than to Fox News, and the earlier paraphrase of it is replaced by the letter's own words.
