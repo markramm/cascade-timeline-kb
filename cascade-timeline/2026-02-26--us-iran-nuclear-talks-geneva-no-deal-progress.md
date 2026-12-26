@@ -134,6 +134,15 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-26'
+- id: c13
+  type: quote
+  value: at times direct
+  span: In Geneva today, the U.S. and Iran concluded a third round of indirect and at times direct negotiations.
+  url: https://www.pbs.org/newshour/show/no-deal-reached-as-u-s-iran-talks-conclude-but-mediator-says-progress-made
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
 sources:
 - url: https://genevasolutions.news/peace-humanitarian/negotiators-mount-last-ditch-attempt-in-geneva-to-prevent-us-iran-war
   title: Negotiators mount one more attempt in Geneva to prevent US-Iran war
@@ -160,6 +169,11 @@ sources:
   outlet: Security Council Report
   date: '2026-02-28'
   tier: 2
+- url: https://www.pbs.org/newshour/show/no-deal-reached-as-u-s-iran-talks-conclude-but-mediator-says-progress-made
+  title: No deal reached as U.S.-Iran talks conclude, but mediator says progress made
+  outlet: PBS NewsHour
+  date: '2026-02-26'
+  tier: 2
 corrections:
 - date: '2026-12-26'
   was: The entry said both sides described the talks as the longest and most serious yet and that negotiators identified the main elements of a possible agreement, and quoted "Main Elements" in the title.
@@ -173,7 +187,7 @@ corrections:
   found_by: editorial verification, 2026-12-26
 ---
 
-Iranian and U.S. negotiators held a third round of indirect nuclear talks in Geneva on February 26, 2026, mediated by Oman. Steve Witkoff and Jared Kushner represented the United States, and Foreign Minister Abbas Araghchi represented Iran. No agreement was signed.
+Iranian and U.S. negotiators held a third round of nuclear talks in Geneva on February 26, 2026, mediated by Oman. PBS NewsHour described the round as indirect and "at times direct." Steve Witkoff and Jared Kushner represented the United States, and Foreign Minister Abbas Araghchi represented Iran. No agreement was signed.
 
 Oman's account: Foreign Minister Badr bin Hamad Al Busaidi said the day ended "after significant progress."
 
