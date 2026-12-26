@@ -1,49 +1,106 @@
 ---
 type: timeline_event
 id: 2026-03-19--24-states-sue-epa-endangerment-finding-repeal
-date: '2026-03-19'
-title: 24 States and 15 Local Governments Sue EPA Over Repeal of Greenhouse Gas Endangerment Finding
+date: 2026-03-19
+status: confirmed
+title: "40 States, Counties and Cities Petition the D.C. Circuit Over EPA's Endangerment Finding Repeal"
 importance: 9
 actors:
-- AG Letitia James
-- EPA
-- Trump Administration
+- Letitia James
+- New York
+- Massachusetts
+- California
+- Connecticut
+- U.S. Environmental Protection Agency
 tags:
 - environmental-policy
 - climate-change
 - state-resistance
 - endangerment-finding
 sources:
-- title: 24 states sue EPA over repeal of greenhouse gas endangerment finding
-  url: https://www.mprnews.org/story/2026/03/19/24-states-sue-epa-endangerment-finding
-  outlet: MPR News
-  date: '2026-03-19'
-  tier: 2
-- title: Coalition of states challenges Trump EPA's rollback of foundational climate rule
-  url: https://www.washingtonpost.com/climate-environment/2026/03/19/states-sue-epa-endangerment-finding/
-  outlet: Washington Post
+- title: "Attorney General James Leads Challenge to Trump Administration's Climate Rollback"
+  url: https://ag.ny.gov/press-release/2026/attorney-general-james-leads-challenge-trump-administrations-climate-rollback
+  outlet: New York Attorney General
   date: '2026-03-19'
   tier: 1
-- title: US states launch legal battle over gutted emissions standards
-  url: https://www.aljazeera.com/news/2026/3/19/us-states-launch-legal-battle-over-gutted-emissions-standards
-  outlet: Al Jazeera
-  date: '2026-03-19'
+- title: "Rescission of the Greenhouse Gas Endangerment Finding and Motor Vehicle Greenhouse Gas Emission Standards Under the Clean Air Act (91 FR 7686)"
+  url: https://www.govinfo.gov/content/pkg/FR-2026-02-18/pdf/2026-03157.pdf
+  outlet: Federal Register
+  date: '2026-02-18'
   tier: 1
-- title: Tracking EPA endangerment finding lawsuits
-  url: https://ballotpedia.org/Tracking_EPA_endangerment_finding_lawsuits
-  outlet: Ballotpedia
-  date: '2026-03-19'
-  tier: 3
-status: confirmed
+- title: "Briefing order, No. 26-1037"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.42878/gov.uscourts.cadc.42878.1208919529.0.pdf
+  outlet: U.S. Court of Appeals for the D.C. Circuit
+  date: '2026-12-18'
+  tier: 1
 capture_lanes:
 - Environmental Capture
 - Democratic Erosion
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: "March 19, 2026"
+  qualifier: ""
+  span: "March 19, 2026 NEW YORK \u2013 New York Attorney General Letitia James today released the following statement after co-leading a coalition of 39 other states, counties, and cities in filing a petition"
+  url: https://ag.ny.gov/press-release/2026/attorney-general-james-leads-challenge-trump-administrations-climate-rollback
+  read: fetched
+  source_kind: primary
+- id: c2
+  type: figure
+  value: "40"
+  qualifier: ""
+  span: "40 States, Counties, and Cities Petition the D.C. Circuit to Overturn the Administration\u2019s Endangerment Finding Repeal"
+  url: https://ag.ny.gov/press-release/2026/attorney-general-james-leads-challenge-trump-administrations-climate-rollback
+  read: fetched
+  source_kind: primary
+- id: c3
+  type: attribution
+  value: "co-led"
+  qualifier: ""
+  span: "Attorney General James co-led this petition with the attorneys general of Massachusetts, California, and Connecticut."
+  url: https://ag.ny.gov/press-release/2026/attorney-general-james-leads-challenge-trump-administrations-climate-rollback
+  read: fetched
+  source_kind: primary
+- id: c4
+  type: posture
+  value: "vacating"
+  qualifier: ""
+  span: "The coalition is asking the D.C. Circuit to reinstate the endangerment finding by vacating the administration\u2019s rescission."
+  url: https://ag.ny.gov/press-release/2026/attorney-general-james-leads-challenge-trump-administrations-climate-rollback
+  read: fetched
+  source_kind: primary
+- id: c5
+  type: attribution
+  value: "202(a)(1)"
+  qualifier: ""
+  span: "The EPA determines that CAA section 202(a)(1) does not authorize the Agency to prescribe emission standards in response to global climate change concerns"
+  url: https://www.federalregister.gov/documents/full_text/text/2026/02/18/2026-03157.txt
+  read: fetched
+  source_kind: primary
+- id: c6
+  type: date
+  value: "October 2027"
+  qualifier: ""
+  span: "The Clerk is directed to schedule these consolidated cases for oral argument on the first appropriate date in October 2027."
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.42878/gov.uscourts.cadc.42878.1208919529.0.pdf
+  read: fetched
+  source_kind: primary
+corrections:
+- date: '2026-12-26'
+  was: "A coalition of 24 states, 10 cities and 5 counties filed suit."
+  now: "New York's attorney general describes a coalition of 40 states, counties and cities."
+  why: "The filer's own count and list."
+  found_by: research worker b, tick 1226o
+- date: '2026-12-26'
+  was: "The state petition was the second major challenge and the largest coalition of government plaintiffs, on an expedited timeline."
+  now: "Removed; the court's schedule runs final briefs to July 2027, with argument in October 2027."
+  why: "No primary source for the ranking; the schedule contradicts the expected speed."
+  found_by: research worker b, tick 1226o
 ---
 
-On March 19, 2026, a coalition of 24 states, 10 cities, and 5 counties filed suit in the D.C. Circuit Court of Appeals challenging the Trump EPA's repeal of the 2009 endangerment finding — the foundational scientific determination that greenhouse gas emissions endanger public health and welfare. The lawsuit represented the second major legal challenge to the repeal and the largest coalition of government plaintiffs assembled against the administration's environmental agenda.
+On March 19, 2026, a coalition of 40 states, counties and cities petitioned the U.S. Court of Appeals for the D.C. Circuit to overturn EPA's repeal of the 2009 greenhouse gas endangerment finding.
 
-The coalition was led by New York Attorney General Letitia James, joined by attorneys general from Massachusetts, California, Connecticut, and 20 additional states. Their petition argued that the EPA had acted arbitrarily and capriciously by disregarding decades of scientific evidence, ignoring the agency's own prior findings, and failing to provide a reasoned explanation for reversing a determination that had survived multiple rounds of judicial review. The repeal had eliminated the legal foundation for all federal greenhouse gas emission standards for cars and trucks, effectively removing the federal government from vehicle emissions regulation.
+New York Attorney General Letitia James co-led the petition with the attorneys general of Massachusetts, California and Connecticut. The coalition asked the court to vacate the rescission and reinstate the finding. EPA's position in the rule is that the Clean Air Act's vehicle provision, section 202(a)(1), does not authorize it to set standards in response to global climate change.
 
-The endangerment finding, originally issued under the Obama administration in response to the Supreme Court's 2007 ruling in Massachusetts v. EPA, had been the legal prerequisite for all subsequent federal regulation of greenhouse gas emissions from motor vehicles. Its repeal was the Trump administration's most consequential single action on climate policy — more far-reaching than any individual regulatory rollback because it removed the legal basis on which an entire architecture of emissions standards had been built.
-
-Legal experts noted that the case would likely turn on whether courts applied a deferential standard to the EPA's scientific judgment or scrutinized the agency's reasoning more closely given the overwhelming scientific consensus on climate change. The D.C. Circuit had upheld the original endangerment finding in 2012, and petitioners argued that the underlying science had only grown stronger in the intervening years. The case was expected to move on an expedited timeline given the ongoing environmental consequences of the regulatory vacuum created by the repeal.
+The challenges are consolidated, and the court has directed that oral argument be scheduled on the first appropriate date in October 2027.

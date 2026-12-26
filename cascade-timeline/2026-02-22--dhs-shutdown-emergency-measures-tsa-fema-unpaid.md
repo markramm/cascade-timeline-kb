@@ -1,45 +1,187 @@
 ---
 type: timeline_event
 id: 2026-02-22--dhs-shutdown-emergency-measures-tsa-fema-unpaid
-date: 2026-02-22
-title: 'DHS Shutdown Emergency Measures: 63,000 TSA Agents Working Without Pay'
-importance: 8
+date: '2026-02-22'
 status: confirmed
+title: DHS Shutdown Cuts Global Entry and Drops a Plan to Close TSA PreCheck Lanes
+importance: 7
 actors:
-- Kristi Noem
 - DHS (Department of Homeland Security)
+- Kristi Noem
 - TSA
 - Federal Emergency Management Agency (FEMA)
-- U.S. Coast Guard
-sources:
-- url: 'https://www.dhs.gov/news/2026/02/22/dhs-shutdown-emergency-measures'
-  title: 'DHS Implements Emergency Resource Conservation Measures During Lapse in Appropriations'
-  date: '2026-02-22'
-  outlet: DHS
-  tier: 1
-- url: 'https://www.military.com/daily-news/2026/02/15/coast-guard-families-face-loss-utilities-housing-services-shutdown.html'
-  title: 'Coast Guard Families Face Loss of Utilities, Housing Services in Shutdown'
-  date: '2026-02-15'
-  outlet: Military.com
-  tier: 2
-- url: 'https://www.crfb.org/blogs/dhs-shutdown-impacts'
-  title: 'DHS Shutdown Impacts on Federal Services and Workers'
-  date: '2026-02-22'
-  outlet: Committee for a Responsible Federal Budget
-  tier: 2
 tags:
 - dhs-shutdown
 - government-shutdown
-- labor-rights
 - essential-workers
-- immigration-enforcement
 capture_lanes:
-- Immigration System Capture
-- Labor Rights Capture
-- Democratic Backsliding
+- Legislative Capture
+sources:
+- url: https://abc7chicago.com/amp/post/tsa-says-precheck-operational-previous-announcement-suspension-amid-partial-government-shutdown/18634978/
+  title: DHS suspends Global Entry as partial government shutdown drags on; TSA PreCheck still operational
+  outlet: Associated Press via ABC7 Chicago
+  date: '2026-02-22'
+  tier: 1
+- url: https://abc7.com/post/homeland-security-suspends-tsa-precheck-global-entry-airport-programs/18632502/
+  title: Homeland Security suspends TSA PreCheck, Global Entry airport programs
+  outlet: ABC7
+  date: '2026-02-22'
+  tier: 1
+- url: https://news.bloomberglaw.com/bloomberg-government-news/dhs-reverses-suspension-of-precheck-as-it-takes-shutdown-steps
+  title: DHS Reverses Suspension of PreCheck as It Takes Shutdown Steps
+  outlet: Bloomberg Government
+  date: '2026-02-22'
+  tier: 1
+- url: https://federalnewsnetwork.com/government-shutdown/2026/03/many-dhs-employees-miss-first-full-paychecks-as-shutdown-continues/
+  title: Many DHS employees miss first full paychecks as shutdown continues
+  outlet: Federal News Network
+  date: '2026-03-13'
+  tier: 1
+- url: https://www.govexec.com/pay-benefits/2026/03/tsa-workers-receive-back-pay-after-4-week-delay-dhs-shutdown-continues/412502/
+  title: TSA workers receive back pay after 4-week delay as DHS shutdown continues
+  outlet: Government Executive
+  date: '2026-03-30'
+  tier: 1
+claims:
+- id: c1
+  type: date
+  value: Sunday, February 22, 2026
+  span: Sunday, February 22, 2026 DHS said Sunday that the Global Entry program would be shut down as long as the partial government shutdown continues.
+  url: https://abc7chicago.com/amp/post/tsa-says-precheck-operational-previous-announcement-suspension-amid-partial-government-shutdown/18634978/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: attribution
+  value: Global Entry program would be shut down
+  span: DHS said Sunday that the Global Entry program would be shut down as long as the partial government shutdown continues.
+  url: https://abc7chicago.com/amp/post/tsa-says-precheck-operational-previous-announcement-suspension-amid-partial-government-shutdown/18634978/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: attribution
+  value: canceled the PreCheck closure
+  span: It comes after the department said it planned to shut down TSA PreCheck as well, but DHS later canceled the PreCheck closure.
+  url: https://abc7chicago.com/amp/post/tsa-says-precheck-operational-previous-announcement-suspension-amid-partial-government-shutdown/18634978/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: quote
+  value: suspending courtesy and special privilege escorts
+  span: She also said that "TSA and CBP are prioritizing the general traveling population at our airports and ports of entry and suspending courtesy and special privilege escorts."
+  url: https://abc7.com/post/homeland-security-suspends-tsa-precheck-global-entry-airport-programs/18632502/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: attribution
+  value: non-disaster-related responses
+  span: DHS will suspend all non-disaster-related responses
+  url: https://news.bloomberglaw.com/bloomberg-government-news/dhs-reverses-suspension-of-precheck-as-it-takes-shutdown-steps
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: figure
+  value: 90%
+  span: The vast majority, about 90%, of the more than 260,000 DHS employees are continuing to work without pay throughout the funding lapse, which began Feb. 14.
+  url: https://federalnewsnetwork.com/government-shutdown/2026/03/many-dhs-employees-miss-first-full-paychecks-as-shutdown-continues/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+  qualifier: about
+- id: c7
+  type: attribution
+  value: Coast Guard and Secret Service
+  span: That includes employees at the Transportation Security Administration, Federal Emergency Management Agency, Cybersecurity and Infrastructure Security Agency, Coast Guard and Secret Service.
+  url: https://federalnewsnetwork.com/government-shutdown/2026/03/many-dhs-employees-miss-first-full-paychecks-as-shutdown-continues/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: attribution
+  value: One Big Beautiful Bill Act
+  span: are continuing to pay at least a portion of their workforces without delay, using discretionary funding from the One Big Beautiful Bill Act.
+  url: https://federalnewsnetwork.com/government-shutdown/2026/03/many-dhs-employees-miss-first-full-paychecks-as-shutdown-continues/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+  qualifier: at least a portion
+- id: c9
+  type: attribution
+  value: retroactive paycheck
+  span: Most TSA employees received a retroactive paycheck today that included at least two full paychecks
+  url: https://www.govexec.com/pay-benefits/2026/03/tsa-workers-receive-back-pay-after-4-week-delay-dhs-shutdown-continues/412502/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+  qualifier: Most
+- id: c10
+  type: date
+  value: March 13, 2026
+  span: March 13, 2026 5:32 pm
+  url: https://federalnewsnetwork.com/government-shutdown/2026/03/many-dhs-employees-miss-first-full-paychecks-as-shutdown-continues/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c11
+  type: date
+  value: March 30, 2026
+  span: TSA workers assist travelers through security while an ICE agent patrols at BWI Airport on March 30, 2026 in Baltimore.
+  url: https://www.govexec.com/pay-benefits/2026/03/tsa-workers-receive-back-pay-after-4-week-delay-dhs-shutdown-continues/412502/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c12
+  type: figure
+  value: 260,000
+  span: The vast majority, about 90%, of the more than 260,000 DHS employees are continuing to work without pay
+  url: https://federalnewsnetwork.com/government-shutdown/2026/03/many-dhs-employees-miss-first-full-paychecks-as-shutdown-continues/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+  qualifier: more than
+event_date_claim: c1
+corrections:
+- date: '2026-12-26'
+  was: Approximately 63,000 TSA agents were screening passengers without pay.
+  now: The figure is removed.
+  why: 'Unbound: none of the pages read gives it.'
+  found_by: research worker c, tick 1226o
+- date: '2026-12-26'
+  was: FEMA froze all non-disaster grant processing, and Coast Guard families faced the loss of utilities and housing services.
+  now: Removed. DHS said it would suspend non-disaster-related responses.
+  why: Unbound.
+  found_by: research worker c, tick 1226o
+- date: '2026-12-26'
+  was: The entry cited pages at dhs.gov, military.com and crfb.org.
+  now: Replaced by AP, ABC7, Bloomberg Government, Federal News Network and Government Executive reports.
+  why: Each returned a not-found page on December 26, and the Internet Archive index listed no capture.
+  found_by: research worker c, tick 1226o
+- date: '2026-12-26'
+  was: The entry said critics accused the administration of deliberately structuring demands to be unacceptable, and that government functions were hostage to the dispute.
+  now: Removed.
+  why: Unbound.
+  found_by: research worker c, tick 1226o
+verification: source-verified
 ---
-One week into the Department of Homeland Security shutdown that began on February 14, 2026, DHS implemented emergency resource-conservation measures affecting hundreds of thousands of workers and the communities that depend on federal services. Approximately 63,000 TSA agents continued screening passengers at airports nationwide without pay, classified as "essential" workers who could not be furloughed despite the lapse in appropriations. Roughly 90 percent of DHS's workforce fell under this essential designation, meaning the vast majority of the department's employees were compelled to work with no guarantee of when they would next receive a paycheck.
 
-The shutdown's effects rippled far beyond airport security lines. Coast Guard families faced the loss of utilities and housing services as support programs went unfunded. FEMA froze all non-disaster grant processing, blocking billions of dollars from reaching local first responders and emergency management agencies across the country. Communities that depended on FEMA preparedness grants found themselves unable to access funds already allocated but not yet disbursed.
+On Sunday, February 22, 2026, during the DHS funding lapse, the department said Global Entry would be shut down for as long as the lapse continued. It had announced on Saturday night that TSA PreCheck would close too, then canceled that closure. Secretary Kristi Noem also suspended courtesy airport escorts for members of Congress. DHS said it would suspend non-disaster-related responses.
 
-Secretary Kristi Noem framed the funding lapse as a "Democrat shutdown," attributing blame to Senate Democrats who had blocked DHS appropriations bills over disputes about immigration enforcement provisions. Critics countered that the administration had deliberately structured its legislative demands to be unacceptable, using the pain inflicted on federal workers and the traveling public as political leverage. The spectacle of tens of thousands of essential government employees working without pay while political leaders traded blame underscored the degree to which basic government functions had become hostage to immigration policy disputes.
+As of March 13, about 90% of the more than 260,000 DHS employees were working without pay, according to Federal News Network. They included staff of TSA, FEMA, the Cybersecurity and Infrastructure Security Agency, the Coast Guard and the Secret Service. ICE and Customs and Border Protection were paying at least a portion of their workforces on time with money from the One Big Beautiful Bill Act.
+
+Most TSA employees received back pay on March 30, while the lapse was still under way.

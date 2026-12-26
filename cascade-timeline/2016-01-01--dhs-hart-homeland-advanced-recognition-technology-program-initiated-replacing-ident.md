@@ -58,6 +58,10 @@ capture_lanes:
   - Detention Industrial Complex
 coverage: []
 corrections:
+- date: '2026-12-26'
+  was: "Said DHS's February 2026 matching engine was built on HART, with 1.2 billion images, and read a lineage into the databases."
+  now: "Cut. The February 2026 document was a request for information; no source shows a system built on HART."
+  found_by: "tick 1226o conductor"
 - date: '2026-10-08'
   was: "ICE operates a parallel 200-million-identity facial recognition database separate from OBIM's HART, per FedScoop (2025)."
   now: "FedScoop (August 2025) reported that a 200-million-identity database used by ICE, highlighted by 404 Media, \"likely relies on OBIM systems, one source told FedScoop.\""
@@ -133,35 +137,10 @@ In 2016, the Department of Homeland Security's Office of Biometric Identity Mana
 - Only 5 of 12 OMB privacy requirements were fully implemented
 - GAO issued nine recommendations
 
-## Why This Event Matters
-
-HART is the intermediate node in the database-consolidation spine connecting the 2007 FBI watchlist error-rate scandal to the 2026 DHS unified biometric matching engine. The GAO-23-105959 governance finding — "significant shortcomings in program management and privacy" — directly echoes the 2007 Inspector General finding of 35% error rates and no formal record-removal processes in the TSDB watchlist. Both findings document the same structural pattern: a massive population-scale database built and expanded before governance frameworks catch up, with the accountability surface thinning as the data scale grows.
-
-The biometric scope of HART marks a qualitative shift from the IDENT model. Where IDENT was primarily a fingerprint and photograph repository for individuals who had crossed DHS's enforcement perimeter, HART's planned additions (voice prints, DNA and other modalities) and data-sharing architecture extend the collection surface to routine civilian encounters — employment verification, travel, and DMV photographs held in FBI's NGI — regardless of any enforcement contact. The system enables identification "absent notice and consent" in public spaces, per advocacy synthesis.
-
-The third-party doctrine cover (United States v. Miller, 1976, authored by Lewis Powell) makes biometric data "voluntarily conveyed" to state and federal agencies — driver's license photos, border crossing fingerprints, employment verification scans — constitutionally unprotected from database consolidation. HART is the infrastructure that operationalizes that doctrine at 290M+ identity scale.
-
-## Broader Context
-
-HART sits between two committed timeline nodes in the database-consolidation lineage:
-- **Upstream:** [[2007-09-01--fbi-watchlist-35-percent-error-rate]] — TSDB 1M+ records, 35% error rate, no removal process; same governance-gap pattern
-- **Downstream:** [[2026-02-20--dhs-unified-biometric-matching-engine-facial-recognition]] — DHS plans unified matching engine across agencies; 1.2B images (Bloomberg); directly built on HART/OBIM infrastructure
-
-The consolidation latency continues to collapse: 41 years (1966 HUAC→2007 TSDB) → 9 years (2007→2016 HART initiation) → 10 years (2016→2026 unified engine). Each consolidation event expands the target population (suspects → watchlisted → all border crossers → all government-document holders) while governance mechanisms lag.
-
-FedScoop (August 2025) reported that a 200-million-identity database used by ICE, highlighted by 404 Media, "likely relies on OBIM systems, one source told FedScoop." The August 2025 centralization under DHS CIO McCord (see [[timeline-write-obim-centralized-under-dhs-cio-mccord-2025-08-14]] — *needs entry*) is the bridge between HART's development phase and the 2026 unified engine announcement.
-
-## Research Gaps
-
-- [ ] Exact month in 2016 when HART program was formally initiated (GAO reports confirm year; specific date not publicly sourced)
-- [ ] Whether Palantir Foundry and the HART/IDENT backbone interoperate at the contract/data layer
-- [ ] DHS PIA-004 full text (403 Forbidden on direct fetch) — detailed collection categories and data-sharing partner list
-- [ ] Smith v. Maryland (1979) as second third-party doctrine pillar — not yet a committed timeline node
-
 ## Related Entries
 
 - [[2007-09-01--fbi-watchlist-35-percent-error-rate]] — upstream database-consolidation node; same governance-gap pattern
 - [[2025-01-29--dhs-st-pia-044-cloud-based-biometric-analytic-environment-cbae-update]] — CBAE R&D pipeline feeding into HART architecture
-- [[2026-02-20--dhs-unified-biometric-matching-engine-facial-recognition]] — downstream consolidation; 1.2B image unified engine
+- [[2026-02-20--dhs-unified-biometric-matching-engine-facial-recognition]] — DHS request for information on a biometric matching engine, reported February 2026
 - [[obim-office-of-biometric-identity-management]] — *needs entry* — OBIM is the operational home of both IDENT and HART
 - [[surveillance-mega-database-lineage-connector-1966-2026-dossier-consolidation-cointelpro-to-palantir]] — parent theme

@@ -201,7 +201,7 @@ The two March letters are parallel but distinct: Warren-Shaheen targets the **Na
 - [[2026-04-15--judge-halts-williamsport-ice-construction-nepa]] — judicial pause on WEXMAC-funded Williamsport site
 - [[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]] — first documented WEXMAC-TITUS rollback
 - [[2026-04-20--wypr-exposes-williamsport-wexmac-contracting-method]] — WYPR coverage citing this letter
-- [[2026-02-24--trammell-crow-merrimack-ice-deal-scuttled-ayotte]] — first successful community block
+- [[2026-02-24--trammell-crow-merrimack-ice-deal-scuttled-ayotte]] — governor says DHS will not proceed in Merrimack
 - [[2026-01-29--dhs-purchases-blue-owl-tremont-warehouse]] — parallel WEXMAC-TITUS transaction
 - [[2026-01-09--pnk-social-circle-dhs-detention-sale]] — parallel WEXMAC-TITUS transaction
 - [[wexmac-titus-military-procurement-bypass]] — mechanism profile (detention-industrial KB)
