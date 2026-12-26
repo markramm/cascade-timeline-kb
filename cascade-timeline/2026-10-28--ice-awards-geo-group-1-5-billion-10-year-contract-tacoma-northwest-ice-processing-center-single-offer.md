@@ -190,7 +190,7 @@ related_events:
 - 2026-08-16--tacoma-nipc-fourth-hunger-strike-congressional-inspection-ice-takeover
 - 2026-09-11--ice-turnkey-detention-solicitation-four-aors-deadline-extended
 - 2026-09-29--ice-turnkey-detention-rfp-auto-archived-no-award-notice
-- 2026-07-29--ice-issues-emergency-solicitation-5500-beds-four-cities
+- 2026-07-10--ice-request-for-information-5500-detention-beds-four-areas
 sources:
 - title: GEO Group gets $1.5 billion contract to keep running Tacoma immigration detention center
   url: https://www.projectsaltbox.com/p/geo-group-gets-15-billion-contract

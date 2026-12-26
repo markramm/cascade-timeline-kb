@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-03-10--washington-post-ice-defied-court-orders-minneapolis
 date: '2026-03-10'
-title: Washington Post Investigation Details How ICE Systematically Defied Court Orders During Minneapolis Enforcement Surge
+title: Washington Post reports on ICE and court orders during the Minneapolis enforcement surge
 importance: 9
 actors:
 - U.S. Immigration and Customs Enforcement
@@ -39,17 +39,18 @@ sources:
   outlet: Wikipedia
   date: '2026-03-10'
   tier: 3
-status: confirmed
+status: reported
 capture_lanes:
 - Democratic Erosion
 - Judicial Capture
 - Executive Power Expansion
 ---
 
-On March 10, 2026, The Washington Post published an investigation documenting how U.S. Immigration and Customs Enforcement officers systematically defied federal court orders as immigrant arrests soared during Operation Metro Surge in Minneapolis. The reporting provided granular detail on specific cases, including a 62-year-old dishwasher who had fled El Salvador decades ago with a valid work permit and temporary protected status who was nonetheless swept up in the operation.
+On March 10, 2026, The Washington Post published an investigation of how U.S. Immigration and Customs Enforcement responded to federal court orders during Operation Metro Surge in Minneapolis. We have not been able to re-read the article, so this entry does not describe its findings.
 
-The investigation came as the scale of judicial noncompliance was becoming clear: Chief U.S. District Judge Patrick Schiltz had tallied 210 violations of court orders across 143 cases arising from Operation Metro Surge, writing that the court was "not aware of another occasion in the history of the United States in which a federal court has had to threaten contempt — again and again and again — to force the United States government to comply with court orders."
+The court's own count is in a separate entry: on February 26, Chief U.S. District Judge Patrick Schiltz listed orders he said ICE had violated and warned that the court could turn to criminal contempt. See [[2026-02-26--chief-judge-schiltz-criminal-contempt-threat-ice-96-violations]].
 
-A separate federal judge, Jerry W. Blackwell, had found that "the overwhelming majority" of ICE cases brought before him involved people lawfully present in the United States. ICE reported it had arrested approximately 3,000 people in the Minneapolis area since the start of the operation. More than 400 habeas corpus petitions had been filed challenging detentions in Minnesota in January alone.
+## Corrections (2026-12-25)
 
-Also on March 10, an MPR News report revealed that another judge had denied a temporary halt to alleged racially and ethnically biased ICE enforcement tactics but called the evidence "troubling." The Washington Post investigation and the concurrent MPR reporting together provided the most comprehensive public accounting to date of how the administration had treated court orders as obstacles rather than binding legal obligations during the enforcement surge.
+- The statement that ICE "systematically defied" court orders was our wording, given as the Post's finding. It is cut.
+- Details of individual cases, a second judge's remark and a petition count are cut because we could not check them at their sources.

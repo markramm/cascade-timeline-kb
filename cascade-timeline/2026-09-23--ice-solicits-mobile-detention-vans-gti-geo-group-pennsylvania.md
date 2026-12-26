@@ -29,7 +29,7 @@ sources:
 related_events:
   - 2026-09-21--dhs-awards-7-3b-idiq-detention-contracts-five-states
   - 2026-09-22--clearfield-county-approves-moshannon-igsa-extension-2-1-over-protest
-  - 2026-07-29--ice-issues-emergency-solicitation-5500-beds-four-cities
+  - 2026-07-10--ice-request-for-information-5500-detention-beds-four-areas
 coverage:
   - daily-capture-reports/headline/2026-09-23--ice-mobile-detention-vans-geo-group-2026.md
   - daily-capture-reports/feed/2026-09-23--ice-pivot-mobile-van-detention-dri-collapse.md

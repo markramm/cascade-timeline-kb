@@ -209,4 +209,4 @@ Data for the first 11 days of July averaged 1,593 a day and more than 65,600 peo
 
 On beds, ICE had posted a request for information on July 10 about contractor-run detention near Denver, Miami, Seattle and in central Pennsylvania. NBC News reported that the planned facilities would hold 5,500 people. These were beds sought, not added. The notice said: "No solicitation is being issued at this time and the Government makes no assertion that a solicitation will be issued."
 
-On money, the 2025 reconciliation law appropriated $45,000,000,000 for detention capacity for adults and families. See [[2026-07-29--ice-issues-emergency-solicitation-5500-beds-four-cities]].
+On money, the 2025 reconciliation law appropriated $45,000,000,000 for detention capacity for adults and families. See [[2026-07-10--ice-request-for-information-5500-detention-beds-four-areas]].
