@@ -44,7 +44,7 @@ related_events:
   - 2026-06-22--arizona-illinois-data-center-tax-moratoriums-300-bills-nationally
   - 2026-06-03--new-york-legislature-passes-statewide-data-center-moratorium-s10642
   - 2025-07-23--eo-accelerating-federal-permitting-data-center-infrastructure
-  - 2025-11-01--pjm-capacity-auction-record-data-center-40-percent-costs
+  - 2025-12-17--pjm-capacity-auction-record-data-center-40-percent-costs
 coverage: []
 ---
 

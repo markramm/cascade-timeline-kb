@@ -274,7 +274,7 @@ The Commission finds that "certain aspects of PJM’s proposal are just and reas
 
 Northern Virginia Electric Cooperative (NOVEC) is a protester, not a finding: the order summarises NOVEC's argument that its highest possible collateral requirement, estimated at about $1.95 billion, would exceed its total assets, and that it is uncertain whether it could secure $2 billion in collateral.
 
-Chairman Laura Swett wrote in a concurring statement: "This Commission will not be forced into accepting a deeply flawed, eleventh-hour procurement mechanism with billion-dollar implications for consumers." Chairman Swett and Commissioners Rosner, See and LaCerte each concur with a separate statement, and the order attaches no dissent. Related canon: [[2025-11-01--pjm-capacity-auction-record-data-center-40-percent-costs]].
+Chairman Laura Swett wrote in a concurring statement: "This Commission will not be forced into accepting a deeply flawed, eleventh-hour procurement mechanism with billion-dollar implications for consumers." Chairman Swett and Commissioners Rosner, See and LaCerte each concur with a separate statement, and the order attaches no dissent. Related canon: [[2025-12-17--pjm-capacity-auction-record-data-center-40-percent-costs]].
 
 ## Update (2026-10-29, announcement date (PJM's own news post on its filing)): PJM files an amended backstop proposal with FERC, targeting a March 1, 2027 start
 

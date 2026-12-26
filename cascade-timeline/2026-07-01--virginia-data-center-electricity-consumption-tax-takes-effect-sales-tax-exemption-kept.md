@@ -103,4 +103,4 @@ According to Holland & Knight, the 2026 budget preserves the existing sales and 
 
 ## Related Entries
 
-- [[2025-11-01--pjm-capacity-auction-record-data-center-40-percent-costs]]
+- [[2025-12-17--pjm-capacity-auction-record-data-center-40-percent-costs]]

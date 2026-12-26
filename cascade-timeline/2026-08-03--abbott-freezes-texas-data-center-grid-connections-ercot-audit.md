@@ -2,46 +2,155 @@
 type: timeline_event
 id: 2026-08-03--abbott-freezes-texas-data-center-grid-connections-ercot-audit
 date: '2026-08-03'
-title: "Gov. Abbott Freezes Texas Data Center Grid Connections, Orders ERCOT/PUCT Audit"
+title: Gov. Abbott Orders an Audit Before Any Data Center Project Advances to the Texas Grid; ERCOT Pauses Its Large-Load Study and New Energizations
 importance: 9
 status: confirmed
 tags:
-  - data-colonialism
-  - regulatory-capture
-  - grid-infrastructure
-  - texas
+- data-colonialism
+- regulatory-capture
+- grid-infrastructure
+- texas
 actors:
-  - Greg Abbott
-  - ERCOT
-  - Public Utility Commission of Texas
-  - Meta Platforms
-  - Google
-  - Microsoft
-  - Amazon
-  - xAI
-sources:
-  - title: "Gov. Greg Abbott pauses new data centers until ERCOT, PUCT audit energy, water usage"
-    url: "https://www.houstonpublicmedia.org/articles/news/energy-environment/2026/08/03/558529/gov-greg-abbott-pauses-new-data-centers-until-ercot-puct-audit-energy-water-usage/"
-    publisher: "Houston Public Media"
-    date: '2026-08-03'
-    tier: 1
-  - title: "Texas halts new data centers as governor calls for audits"
-    url: "https://techcrunch.com/2026/08/04/texas-halts-new-data-centers-as-governor-calls-for-audits/"
-    publisher: "TechCrunch"
-    date: '2026-08-04'
-    tier: 1
-  - title: "Data center approvals in Texas halted until audits completed"
-    url: "https://www.keranews.org/news/2026-08-04/data-center-approvals-in-texas-halted-until-audits-completed-gov-greg-abbott-says/"
-    publisher: "KERA News"
-    date: '2026-08-04'
-    tier: 1
+- Greg Abbott
+- ERCOT
+- Public Utility Commission of Texas
 coverage:
-  - url: "https://theramm.transparencycascade.org/p/the-electric-bill-how-texas-consumers"
-    title: "The Electric Bill: How Texas Consumers Pay for Industrial Capacity"
+- url: https://theramm.transparencycascade.org/p/the-electric-bill-how-texas-consumers
+  title: 'The Electric Bill: How Texas Consumers Pay for Industrial Capacity'
+sources:
+- title: Governor Abbott Directs Comprehensive Data Center Audit
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit
+  publisher: Office of the Texas Governor
+  date: '2026-08-03'
+  tier: 1
+- title: ERCOT Publishes Data Center State and Community Impact Report and Batch Zero Eligibility Verification Report
+  url: https://www.ercot.com/news/release/12102026-ercot-publishes-data
+  publisher: ERCOT
+  date: '2026-12-10'
+  tier: 1
+- title: Batch Zero Verification, PUCT Open Meeting presentation
+  url: https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf
+  publisher: ERCOT
+  date: '2026-12-17'
+  tier: 1
+- title: Gov. Greg Abbott pauses new data centers until ERCOT, PUCT audit energy, water usage
+  url: https://www.houstonpublicmedia.org/articles/news/energy-environment/2026/08/03/558529/gov-greg-abbott-pauses-new-data-centers-until-ercot-puct-audit-energy-water-usage/
+  publisher: Houston Public Media
+  date: '2026-08-03'
+  tier: 2
+verification: captured
+claims:
+- id: c1
+  type: date
+  value: August 3, 2026
+  span: ERCOT developed these reports in response to Governor Greg Abbott’s August 3, 2026 letter directing the Public Utility Commission of Texas (PUCT) and ERCOT to conduct a comprehensive verification and audit
+  url: https://www.ercot.com/news/release/12102026-ercot-publishes-data
+  read: fetched
+  source_kind: primary
+- id: c2
+  type: attribution
+  value: must complete this audit before any data center project moves forward
+  span: must complete this audit before any data center project moves forward
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit
+  read: fetched
+  source_kind: primary
+- id: c3
+  type: quote
+  value: Any project that fails to comply with the requirements set forth by the PUCT and ERCOT, and by state law, must be denied connection to the Texas grid.
+  span: Any project that fails to comply with the requirements set forth by the PUCT and ERCOT, and by state law, must be denied connection to the Texas grid.
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit
+  read: fetched
+  source_kind: primary
+- id: c4
+  type: figure
+  value: 474 gigawatts
+  span: 474 gigawatts of requests to connect to the Texas grid
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit
+  read: fetched
+  source_kind: primary
+- id: c5
+  type: figure
+  value: 90 percent
+  span: Approximately 90 percent of the new power requests are data centers.
+  url: https://gov.texas.gov/news/post/governor-abbott-directs-comprehensive-data-center-audit
+  read: fetched
+  source_kind: primary
+- id: c6
+  type: attribution
+  value: '75'
+  span: In response to Governor Abbott’s August 3 directive, ERCOT paused its Batch Zero study and new energizations of data centers and crypto-mining facilities of 75 MW or greater
+  url: https://www.ercot.com/news/release/12102026-ercot-publishes-data
+  read: fetched
+  source_kind: primary
+- id: c7
+  type: figure
+  value: '252'
+  span: ERCOT’s report concludes that 234 (totaling 155,555 MW) of the 252 (overall peak demand capacity of 166,798 MW) proposed large load facilities in the Batch Zero process met the criteria for proceeding under their selected interconnection paths.
+  url: https://www.ercot.com/news/release/12102026-ercot-publishes-data
+  read: fetched
+  source_kind: primary
+- id: c8
+  type: attribution
+  value: resume work on the Batch Zero study in January
+  span: ERCOT will resume work on the Batch Zero study in January
+  url: https://www.ercot.com/news/release/12102026-ercot-publishes-data
+  read: fetched
+  source_kind: primary
+- id: c9
+  type: attribution
+  value: energization process resumes
+  span: The energization process resumes for Large Loads classified as Base Load
+  url: https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf
+  read: fetched
+  source_kind: primary
+- id: c10
+  type: quote
+  value: we are hopeful this directive from the Governor will help separate those who are responsible water and energy stewards from those who are not
+  span: we are hopeful this directive from the Governor will help separate those who are responsible water and energy stewards from those who are not
+  url: https://www.houstonpublicmedia.org/articles/news/energy-environment/2026/08/03/558529/gov-greg-abbott-pauses-new-data-centers-until-ercot-puct-audit-energy-water-usage/
+  read: fetched
+  source_kind: secondary
+- id: c11
+  type: date
+  value: Dec. 10, 2026
+  span: 'Source: ERCOT Batch Zero Eligibility Verification and Audit Report, Dec. 10, 2026, Table 1.'
+  url: https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf
+  read: fetched
+  source_kind: primary
+- id: c12
+  type: date
+  value: December 17
+  span: ERCOT will discuss the reports with the PUCT at its December 17 open meeting.
+  url: https://www.ercot.com/news/release/12102026-ercot-publishes-data
+  read: fetched
+  source_kind: primary
+- id: c13
+  type: figure
+  value: '234'
+  span: ERCOT’s report concludes that 234 (totaling 155,555 MW) of the 252 (overall peak demand capacity of 166,798 MW) proposed large load facilities in the Batch Zero process met the criteria for proceeding under their selected interconnection paths.
+  url: https://www.ercot.com/news/release/12102026-ercot-publishes-data
+  read: fetched
+  source_kind: primary
+event_date_claim: c1
+corrections:
+- date: '2026-12-26'
+  was: The entry said the order halted grid access for active Texas projects from Meta, Google, Microsoft, Amazon and xAI.
+  now: 'Unbound: none of the sources read names those companies’ projects as halted. ERCOT paused new energizations of data center and crypto-mining facilities of 75 MW or greater.'
+  why: https://www.ercot.com/news/release/12102026-ercot-publishes-data
+  found_by: investigation-conductor rebuild, worker 1226f-c
+- date: '2026-12-26'
+  was: The entry gave no outcome and expected a test of the pause on August 20.
+  now: ERCOT published its audit reports December 10, 2026 and said on December 17 that energization resumes for large loads classified as Base Load that meet its conditions.
+  why: https://www.ercot.com/files/docs/2026/12/17/ERCOT_Batch_Zero_Verification_PUC_OM_2026-12-17.pdf
+  found_by: investigation-conductor rebuild, worker 1226f-c
+- date: '2026-12-26'
+  was: The entry carried an update about a Brazos County tax-abatement vote on the RELLIS data center.
+  now: 'Removed: a county tax-abatement vote is a separate event.'
+  why: https://www.kbtx.com/2026/08/05/brazos-county-commissioners-table-tax-abatement-vote-rellis-data-center/
+  found_by: investigation-conductor rebuild, worker 1226f-c
 ---
+On August 3, 2026, Gov. Greg Abbott directed the Public Utility Commission of Texas and the Electric Reliability Council of Texas (ERCOT) to audit all data centers advancing through ERCOT's grid interconnection process, and to finish before any data center project moves forward. "Any project that fails to comply with the requirements set forth by the PUCT and ERCOT, and by state law, must be denied connection to the Texas grid," he said. His office said ERCOT was considering more than 474 gigawatts of connection requests, about 90 percent of the new requests from data centers. The audit was to cover public incentives, power and water use, effects on neighbors and ownership. In response ERCOT paused its "Batch Zero" study of large loads and new energizations of data centers and crypto-mining facilities of 75 megawatts or more. The Data Center Coalition, an industry group, said it was hopeful the directive would help separate responsible operators from those who are not.
 
-Gov. Greg Abbott directed the Public Utility Commission of Texas and ERCOT on August 3, 2026 to audit every data center in the grid interconnection queue before approving new connections, immediately freezing large-load tie-ins statewide. ERCOT suspended its "Batch Zero Large Load" classification notifications that had been scheduled for August 7, halting grid access for active Texas projects from Meta, Google, Microsoft, Amazon, and xAI.
+ERCOT published its audit reports on December 10, 2026, finding that 234 of 252 proposed large-load facilities in Batch Zero met its criteria, and said the study would resume in January. In a December 17 presentation to the utility commission, ERCOT said the energization process resumes for large loads classified as Base Load that meet its conditions.
 
-This escalates the ratepayer-cost-shift fight Abbott himself opened two months earlier when he directed PUCT and ERCOT to require data centers to fully fund their own infrastructure costs ([[2026-06-10--abbott-directive-puct-ercot-data-center-infrastructure-costs]]) — that directive set a study process in motion; this freeze stops new grid connections outright while the audit runs. It follows the same demand-side logic Texas set in SB 6's large-load interconnection reform ([[2025-06-20--texas-sb-6-large-load-interconnection-signed]]) and lands amid the broader multistate pattern of grid operators and utility commissions confronting hyperscaler-driven ratepayer cost shifts, from Pennsylvania's PPL settlement ([[2026-03-13--ppl-electric-pa-puc-275m-rate-hike-large-load-data-center-tariff]]) to PJM's record capacity-auction costs ([[2025-11-01--pjm-capacity-auction-record-data-center-40-percent-costs]]). ERCOT is expected to seek a "good cause exception" to its own suspension at a PUCT open meeting August 20 — the next test of whether the freeze holds or becomes another negotiated carve-out.
-
-**Coverage update (2026-08-05):** One day after Abbott's order, Brazos County commissioners tabled a tax-abatement vote for the RELLIS Campus data center — a project already four years behind schedule after its original developer's November 2025 Chapter 11 filing. A vote is now expected August 18, after Abbott's audit disclosure requirements (tax incentives, power, water, cooling) apply. Source: KBTX, "Brazos County commissioners table tax abatement vote on RELLIS data center" (tier 2) — https://www.kbtx.com/2026/08/05/brazos-county-commissioners-table-tax-abatement-vote-rellis-data-center/
+Related: [[2026-06-10--abbott-directive-puct-ercot-data-center-infrastructure-costs]] and [[2026-09-21--abbott-directs-tceq-halt-all-data-center-permits-ercot-twdb-audits]].

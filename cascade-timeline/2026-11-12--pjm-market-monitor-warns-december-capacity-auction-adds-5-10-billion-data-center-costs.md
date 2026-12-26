@@ -134,4 +134,4 @@ Monitoring Analytics, the independent market monitor for PJM Interconnection, wa
 
 The $5 billion to $10 billion figure is the monitor's projection for an auction not yet held. The Ratepayer Protection Pledge was the administration's accord under which major tech companies agreed to obtain their own power supplies.
 
-Related events: [[2025-11-01--pjm-capacity-auction-record-data-center-40-percent-costs]], [[2026-09-29--ferc-rejects-elements-of-pjm-backstop-procurement-plan-data-center-capacity-shortfall]], [[2026-07-28--pjm-and-transmission-owners-move-90-day-abeyance-large-load-show-cause-el26-67]]
+Related events: [[2025-12-17--pjm-capacity-auction-record-data-center-40-percent-costs]], [[2026-09-29--ferc-rejects-elements-of-pjm-backstop-procurement-plan-data-center-capacity-shortfall]], [[2026-07-28--pjm-and-transmission-owners-move-90-day-abeyance-large-load-show-cause-el26-67]]

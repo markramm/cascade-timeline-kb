@@ -2,13 +2,13 @@
 type: timeline_event
 id: 2026-02-24--trump-sotu-christian-nationalist-religious-revival
 date: '2026-02-24'
-title: Trump Declares Christian Religious Revival in State of the Union, Frames Nation as God's Chosen Instrument
+title: Trump Tells Congress the Country Has Seen "a Tremendous Renewal in Religion" in State of the Union
+  Address
 importance: 8
 actors:
 - Donald Trump
 - Charlie Kirk
-- Melissa Deckman
-- Paul Raushenbush
+- Ryan Burge
 tags:
 - christian-nationalism
 - state-of-the-union
@@ -17,41 +17,135 @@ tags:
 - religious-right
 - white-evangelical-politics
 sources:
-- title: Christian nationalism in the State of the Union? Trump's speech unpacked
-  url: https://www.yahoo.com/news/articles/christian-nationalism-state-union-trumps-010431106.html
-  outlet: Religion News Service
-  date: '2026-02-27'
+- title: Address Before a Joint Session of the Congress on the State of the Union (DCPD-202600136)
+  url: https://www.govinfo.gov/content/pkg/DCPD-202600136/pdf/DCPD-202600136.pdf
+  outlet: Compilation of Presidential Documents, GovInfo
+  date: '2026-02-24'
   tier: 1
-- title: The State of Trump's Prosperity Gospel Christian Nationalism
-  url: https://wordandway.org/2026/02/26/the-state-of-trumps-prosperity-gospel-christian-nationalism/
-  outlet: Word & Way
-  date: '2026-02-26'
-  tier: 2
 - title: Trump's SOTU Heralded a Revival. The Data Is Mixed.
   url: https://www.christianitytoday.com/2026/02/donald-trump-state-of-the-union-revival-charlie-kirk/
   outlet: Christianity Today
   date: '2026-02-26'
-  tier: 2
-- title: Trump National Prayer Breakfast address
-  url: https://rollcall.com/factbase/trump/transcript/donald-trump-remarks-national-prayer-breakfast-capitol-february-5-2026/
-  outlet: Roll Call / Factbase
-  date: '2026-02-05'
   tier: 2
 status: confirmed
 capture_lanes:
 - Church-State Capture
 - Democratic Backsliding
 coverage:
-  - url: https://theramm.substack.com/p/a-house-of-prayer-for-all-the-nations
-    title: "A House of Prayer for All the Nations"
+- url: https://theramm.substack.com/p/a-house-of-prayer-for-all-the-nations
+  title: A House of Prayer for All the Nations
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: February 24, 2026
+  qualifier: ''
+  span: Address Before a Joint Session of the Congress on the State of the Union February 24, 2026
+  url: https://www.govinfo.gov/content/pkg/DCPD-202600136/pdf/DCPD-202600136.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: quote
+  value: in particular, this last year, there has been a tremendous renewal in religion, faith, Christianity,
+    and belief in God
+  qualifier: ''
+  span: in particular, this last year, there has been a tremendous renewal in religion, faith, Christianity,
+    and belief in God
+  url: https://www.govinfo.gov/content/pkg/DCPD-202600136/pdf/DCPD-202600136.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: quote
+  value: especially true among young people
+  qualifier: ''
+  span: This is especially true among young people.
+  url: https://www.govinfo.gov/content/pkg/DCPD-202600136/pdf/DCPD-202600136.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: quote
+  value: we must all come together to reaffirm that America is one nation under God, and we must totally
+    reject political violence of any kind
+  qualifier: ''
+  span: we must all come together to reaffirm that America is one nation under God, and we must totally
+    reject political violence of any kind.
+  url: https://www.govinfo.gov/content/pkg/DCPD-202600136/pdf/DCPD-202600136.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: quote
+  value: when God needs a nation to work His miracles, He knows exactly who to ask
+  qualifier: ''
+  span: when God needs a nation to work His miracles, He knows exactly who to ask.
+  url: https://www.govinfo.gov/content/pkg/DCPD-202600136/pdf/DCPD-202600136.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: quote
+  value: our destiny is written by the hand of providence
+  qualifier: ''
+  span: our destiny is written by the hand of providence
+  url: https://www.govinfo.gov/content/pkg/DCPD-202600136/pdf/DCPD-202600136.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: quote
+  value: nothing that points to the conclusion that Gen Z is seeing a revival
+  qualifier: ''
+  span: there’s nothing that points to the conclusion that Gen Z is seeing a revival.
+  url: https://www.christianitytoday.com/2026/02/donald-trump-state-of-the-union-revival-charlie-kirk/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: figure
+  value: 60 and 64 percent
+  qualifier: ''
+  span: the share of Americans who identify as Christians has stayed somewhere around 60 and 64 percent
+    from 2019 to 2024.
+  url: https://www.christianitytoday.com/2026/02/donald-trump-state-of-the-union-revival-charlie-kirk/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+corrections:
+- date: '2026-12-26'
+  was: The title and body said Trump declared a Christian religious revival, framed the nation as God's
+    chosen instrument and delivered a series of religious statements as a capstone to administration programs.
+  now: Trump said there had been "a tremendous renewal in religion, faith, Christianity, and belief in
+    God." Word&Way reported that he made few religious comments.
+  why: Transcript in DCPD-202600136; Word&Way, Feb. 26, 2026.
+  found_by: research worker 1226f-g
+- date: '2026-12-26'
+  was: Ryan Burge was quoted as saying there is no empirical evidence for the revival claim.
+  now: His remark, in full, was about whether Gen Z is seeing a revival.
+  why: Christianity Today, Feb. 26, 2026; the shortened quotation dropped that.
+  found_by: research worker 1226f-g
+- date: '2026-12-26'
+  was: The entry quoted Melissa Deckman, Barbara Perry and Paul Raushenbush, reported an Interfaith Alliance
+    lawsuit and listed other administration actions.
+  now: Removed.
+  why: 'Unbound: the Religion News Service repost could not be read (HTTP 429), and the other items are
+    not part of the address.'
+  found_by: research worker 1226f-g
 ---
 
-In his February 24, 2026 State of the Union address — the longest in recorded history at nearly two hours — President Trump delivered a series of statements framing the United States as a divinely chosen nation undergoing a Christian religious revival, using language that religious studies experts characterized as distinctly different from the generic civil religion of previous presidents.
+In his State of the Union address on February 24, 2026, President Donald Trump said that during his time in office, "in particular, this last year, there has been a tremendous renewal in religion, faith, Christianity, and belief in God." He said this was especially true among young people and credited Charlie Kirk, the conservative activist assassinated in 2025. In Kirk's memory, Trump said, "we must all come together to reaffirm that America is one nation under God, and we must totally reject political violence of any kind."
 
-Trump declared that since taking office the United States had experienced "a tremendous renewal in religion, faith, Christianity and belief in God." He attributed American national achievements to divine selection, stating "when God needs a nation to work his miracles, he knows exactly who to ask." In tribute to recently deceased conservative activist Charlie Kirk — whom Trump awarded the Presidential Medal of Freedom — he called on Americans to "reaffirm that America is one nation under God." He framed American destiny as "written by the hand of Providence."
+Near the end he said that "when God needs a nation to work His miracles, He knows exactly who to ask," and that "our destiny is written by the hand of providence."
 
-Religious studies scholars and civil liberties advocates noted the theological specificity of the address. Melissa Deckman, CEO of the Public Religion Research Institute, observed the speech contained both overt religious references and "smaller, more subtle" nods to Christian nationalist sentiments. Barbara Perry of the University of Virginia's Miller Center stated the address "was meant to appeal to a base largely composed of white evangelical Christians," contrasting it with the more ecumenical spiritual language of earlier presidents. Ryan Burge, a professor at Washington University's John C. Danforth Center on Religion and Politics, directly disputed Trump's revival claim: "There's just no empirical evidence that points to that conclusion."
-
-Rev. Paul Raushenbush, president of Interfaith Alliance, characterized the administration as "the most hostile to religious freedom in generations" and accused it of having "weaponized religion for their white Christian nationalist crusade." Interfaith Alliance had filed suit just two weeks earlier challenging the constitutionality of the Trump-created Religious Liberty Commission.
-
-The SOTU's religious framing was not incidental rhetorical flourish. It was delivered simultaneously with the administration's active deployment of multiple institutional mechanisms to embed Christian nationalist priorities in federal governance: the White House Faith Office, the Task Force to Eradicate Anti-Christian Bias chaired by Attorney General Bondi, new Department of Education guidance on school prayer issued February 5, and Defense Secretary Pete Hegseth's ongoing program of monthly Christian worship services at the Pentagon. The State of the Union provided the ideological capstone narrative — a presidential declaration that Christian revival was a measurable, government-affirmed national achievement — to accompany the bureaucratic infrastructure already being built.
+Ryan Burge, a professor at Washington University, told Christianity Today that no measure of belief, attendance or affiliation points to the conclusion that Gen Z is seeing a revival. Christianity Today reported, citing Pew, that the share of Americans identifying as Christian had stayed at about 60 to 64 percent from 2019 to 2024.
