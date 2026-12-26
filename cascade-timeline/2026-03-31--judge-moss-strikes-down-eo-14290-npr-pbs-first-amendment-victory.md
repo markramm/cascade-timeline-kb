@@ -60,11 +60,11 @@ sources:
     tier: 1
     note: "PRIMARY. Added 2026-10-19 for the finality update; ECF 85 is gov.uscourts.dcd.280953.85.0.pdf and ECF 86 is .86.0.pdf on the same host. Nine spans (dates and quotes in the update note) were verified against these three PDFs with check_sourcing.py --claims in a scratch copy; the legacy entry itself carries no claims block."
 related:
-  - 2025-12-05--npr-court-hearing-first-amendment-trump-executive-order
+  - 2025-12-04--npr-court-hearing-first-amendment-trump-executive-order
   - 2026-01-05--cpb-announces-board-vote-to-dissolve-after-congress-rescinds-all-funding
 ---
 
-**Continuation of the arc documented in [[2025-12-05--npr-court-hearing-first-amendment-trump-executive-order]].** On **March 31, 2026**, U.S. District Judge **Randolph Moss** (D.D.C. — the same judge who presided over the December 5, 2025 hearing) issued a **62-page ruling** in **NPR v. Trump**, striking down the operative provision of **Executive Order 14290** ("Ending Taxpayer Subsidy of Biased Media") as unconstitutional viewpoint discrimination and retaliation against protected First Amendment activity.
+**Continuation of the arc documented in [[2025-12-04--npr-court-hearing-first-amendment-trump-executive-order]].** On **March 31, 2026**, U.S. District Judge **Randolph Moss** (D.D.C. — the same judge who presided over the December 4, 2025 hearing) issued a **62-page ruling** in **NPR v. Trump**, striking down the operative provision of **Executive Order 14290** ("Ending Taxpayer Subsidy of Biased Media") as unconstitutional viewpoint discrimination and retaliation against protected First Amendment activity.
 
 **The ruling's core holding**, quoted directly: "the First Amendment draws a line, which the government may not cross, at efforts to use government power — including the power of the purse — 'to punish or suppress disfavored expression' by others. Executive Order 14290 crosses that line."
 

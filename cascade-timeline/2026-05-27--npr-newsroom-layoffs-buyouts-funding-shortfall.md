@@ -40,7 +40,7 @@ sources:
     date: '2026-05-28'
     tier: 2
 related:
-  - 2025-12-05--npr-court-hearing-first-amendment-trump-executive-order
+  - 2025-12-04--npr-court-hearing-first-amendment-trump-executive-order
   - 2026-03-31--judge-moss-strikes-down-eo-14290-npr-pbs-first-amendment-victory
 corrections:
 - date: '2026-12-23'
