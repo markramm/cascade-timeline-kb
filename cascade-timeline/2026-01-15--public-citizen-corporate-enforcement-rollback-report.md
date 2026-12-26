@@ -2,8 +2,14 @@
 type: timeline_event
 id: 2026-01-15--public-citizen-corporate-enforcement-rollback-report
 date: 2026-01-15
+title: "Public Citizen Counts 159 Canceled or Frozen Corporate Enforcement Actions Against 166 Corporations"
 status: confirmed
-title: Public Citizen Report Documents 159 Cancelled Corporate Enforcement Actions Worth $3.1 Billion
+type: timeline_event
+type: timeline_event
+type: timeline_event
+type: timeline_event
+type: timeline_event
+type: timeline_event
 importance: 8
 actors:
 - Public Citizen
@@ -12,25 +18,216 @@ tags:
 - corruption
 - regulatory-capture
 - conflicts-of-interest
-sources:
-- url: https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf
-  title: Canceled Corporate Enforcement
-  outlet: Public Citizen
-  date: '2026-01-15'
-  tier: 2
-- url: https://www.citizen.org/article/trump-loves-tariffs-just-not-for-the-rich-and-well-connected/
-  title: Trump Loves Tariffs, Just Not for the Rich and Well-Connected
-  outlet: Public Citizen
-  date: '2026-02-01'
-  tier: 2
 capture_lanes:
 - Regulatory Capture
 - Systematic Corruption
 - Corporate Capture
+sources:
+- title: "Canceled Corporate Enforcement"
+  url: https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf
+  outlet: "Public Citizen"
+  date: "2026-01-15"
+  tier: 2
+corrections:
+- date: "2026-12-26"
+  was: "The title said 159 cancelled enforcement actions were worth $3.1 billion."
+  now: "145 actions were canceled and 14 frozen. The $3.1 billion is Public Citizen's figure for penalties avoided by at least 18 corporations, counting both canceled actions and reduced settlements."
+  why: "Report: https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  found_by: "editorial verification, 2026-12-26"
+- date: "2026-12-26"
+  was: "The report revealed a systematic pattern of favoritism and a two-tiered system."
+  now: "The report counts ties between corporations and the administration, and says that investigations and allegations do not necessarily mean laws were broken."
+  why: "Report: https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  found_by: "editorial verification, 2026-12-26"
+- date: "2026-12-26"
+  was: "The entry added federal lobbying spending totals and cited a separate Public Citizen article on tariffs."
+  now: "Both are removed. They are not part of the report on canceled enforcement."
+  why: "Report: https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  found_by: "editorial verification, 2026-12-26"
+event_date_claim: c1
+claims:
+- id: "c1"
+  type: "date"
+  value: "January 15, 2026"
+  qualifier: ""
+  span: "January 15, 2026 Canceled Corporate Enforcement During the First Year"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c2"
+  type: "figure"
+  value: "145"
+  qualifier: ""
+  span: "The Trump administration canceled 145 enforcement actions against 153 corporations"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c3"
+  type: "figure"
+  value: "159"
+  qualifier: ""
+  span: "a total of 159 canceled or halted enforcement actions against 166 corporations."
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c4"
+  type: "figure"
+  value: "14"
+  qualifier: ""
+  span: "enforcement actions against 14 corporations have been frozen"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c5"
+  type: "figure"
+  value: "$3.1 billion"
+  qualifier: ""
+  span: "at least eighteen corporations accused of lawbreaking avoided paying $3.1 billion in penalties"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c6"
+  type: "figure"
+  value: "12"
+  qualifier: ""
+  span: "including 12 that benefited from canceled enforcement and six that settled enforcement actions with penalties significantly reduced from those sought under Biden."
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c7"
+  type: "figure"
+  value: "58%"
+  qualifier: ""
+  span: "58% of this unpaid penalty amount is from the U.S. Securities and Exchange Commission (SEC) case against Ripple"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c8"
+  type: "figure"
+  value: "$1.95 billion"
+  qualifier: ""
+  span: "Biden’s SEC sought $1.95 billion in penalties, Trump’s SEC agreed to a $125 million settlement."
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c9"
+  type: "figure"
+  value: "55"
+  qualifier: ""
+  span: "One third of the corporations benefiting from canceled or frozen enforcement (55) have ties with the administration"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c10"
+  type: "figure"
+  value: "31"
+  qualifier: ""
+  span: "31 that made donations to fund Trump’s inauguration or White House ballroom"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c11"
+  type: "figure"
+  value: "17"
+  qualifier: ""
+  span: "17 with revolving door or insider connections with the administration"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c12"
+  type: "figure"
+  value: "12"
+  qualifier: ""
+  span: "12 that hired lobbyists closely allied with the administration"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c13"
+  type: "figure"
+  value: "10"
+  qualifier: ""
+  span: "10 with a business relationship with Trump’s private businesses"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c14"
+  type: "figure"
+  value: "9"
+  qualifier: ""
+  span: "9 whose executives or the corporations themselves made political contributions backing Trump’s presidential campaign."
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c15"
+  type: "attribution"
+  value: "Corporate Enforcement Tracker"
+  qualifier: ""
+  span: "Public Citizen’s Corporate Enforcement Tracker has monitored federal enforcement actions brought against corporations that Trump inherited from the Biden administration."
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c16"
+  type: "quote"
+  value: "do not necessarily mean that any laws were broken, or that an enforcement action necessarily would have been brought under a different administration"
+  qualifier: ""
+  span: "do not necessarily mean that any laws were broken, or that an enforcement action necessarily would have been brought under a different administration."
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c17"
+  type: "attribution"
+  value: "investigations, enforcement lawsuits, and other accountability measures"
+  qualifier: ""
+  span: "These enforcement actions include investigations, enforcement lawsuits, and other accountability measures"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c19"
+  type: "figure"
+  value: "166"
+  qualifier: ""
+  span: "a total of 159 canceled or halted enforcement actions against 166 corporations."
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c20"
+  type: "figure"
+  value: "$125 million"
+  qualifier: ""
+  span: "Biden’s SEC sought $1.95 billion in penalties, Trump’s SEC agreed to a $125 million settlement."
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c21"
+  type: "figure"
+  value: "eighteen"
+  qualifier: ""
+  span: "at least eighteen corporations accused of lawbreaking avoided paying $3.1 billion in penalties"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c22"
+  type: "figure"
+  value: "six"
+  qualifier: ""
+  span: "including 12 that benefited from canceled enforcement and six that settled enforcement actions with penalties significantly reduced"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c18"
+  type: "attribution"
+  value: "not comprehensive"
+  qualifier: ""
+  span: "The database is not comprehensive, as not all government enforcement data is publicly disclosed"
+  url: "https://www.citizen.org/wp-content/uploads/canceled-corporate-enforcement-trump-2026.pdf"
+  read: "fetched"
+  source_kind: "primary"
 ---
 
-Public Citizen released a comprehensive report documenting that 159 enforcement actions against 166 corporations were either cancelled or stopped during Trump's second term, with 18 corporations avoiding a combined $3.1 billion in fines and penalties. The report revealed significant patterns of favoritism: among the corporations that benefited from cancelled enforcement actions, 17 had revolving door or insider connections with the administration, 12 hired lobbyists closely allied with the administration, 10 had business relationships with Trump's private businesses, and 9 had executives or corporations that made political contributions backing Trump's presidential campaign.
+Public Citizen, an advocacy group, reported on January 15, 2026, that the Trump administration had canceled or frozen 159 enforcement actions against 166 corporations. It counted 145 actions canceled and said actions against 14 corporations were frozen and could resume.
 
-The analysis found that one-third of the corporations escaping punishment have ties to the Trump administration through donations to Trump's inauguration, White House ballroom project, or presidential campaign; relationships with Trump's private businesses; or revolving door connections through lobbyists and former staffers. The report documented enforcement rollbacks spanning multiple agencies and sectors, representing a systematic pattern of reduced corporate accountability.
+The count comes from the group's Corporate Enforcement Tracker, which follows federal enforcement actions inherited from the Biden administration. These include investigations, lawsuits and other accountability measures. The group says the database is not comprehensive. It also says the investigations and allegations “do not necessarily mean that any laws were broken, or that an enforcement action necessarily would have been brought under a different administration.”
 
-The findings emerged amid sustained growth in corporate lobbying of the federal government: total federal lobbying spending was approximately $4.4 billion in 2024 and roughly $4.37 billion in 2025 (OpenSecrets sector data; Statista, sourcing OpenSecrets/Senate LDA filings), continuing a steady year-over-year climb from about $4.1 billion in 2023 — a claim in an earlier version of this entry that lobbying "surpassed $5 billion for the first time in 2025" does not hold; total federal lobbying spending has not yet crossed $5 billion in any year through 2025. The report highlights how the Trump administration's approach to corporate enforcement has created a two-tiered system favoring politically connected corporations while ordinary Americans face increased costs and reduced protections. The cancellation of enforcement actions represents a significant departure from established regulatory oversight and raises serious questions about the integrity of government institutions responsible for corporate accountability.
+The group also estimated that at least eighteen corporations avoided $3.1 billion in penalties: 12 through canceled enforcement and six through settlements well below what had been sought under Biden. It put 58% of that sum on one SEC case, against Ripple, where the agency had sought $1.95 billion and settled for $125 million.
+
+By the group's count, 55 of the corporations benefiting from canceled or frozen enforcement had ties to the administration. The categories it listed were 31 donors to the inauguration or White House ballroom, 17 with revolving-door or insider connections, 12 that hired closely allied lobbyists, 10 with business relationships with Trump's private businesses, and 9 tied to campaign contributions.

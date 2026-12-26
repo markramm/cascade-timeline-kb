@@ -1,40 +1,48 @@
 ---
 type: timeline_event
 id: 2026-01-13--ice-agents-afraid-minneapolis-deployment-internal-documents
-date: 2026-01-13
-title: Internal Documents Reveal ICE Agents Afraid of Minneapolis Deployment After Good Shooting
+date: '2026-01-13'
+title: Leaked Border Patrol Memo Seeks 300 Volunteers for Minneapolis; Unnamed Sources Tell Klippenstein Some Agents Don't Want to Go
 importance: 7
+status: reported
 actors:
 - DHS (Department of Homeland Security)
-- Immigration and Customs Enforcement (ICE)
 - U.S. Customs and Border Protection
+- Ken Klippenstein
+- Gregory Bovino
 tags:
 - operation-metro-surge
 - minneapolis
 - ice-morale
 - 2026-cascade
+capture_lanes:
+- Civil Rights Suppression
+coverage:
+- url: https://theramm.substack.com/p/the-science-of-watching-why-ice-observation
+  title: 'The Science of Watching: Why ICE Observation Works'
 sources:
-- title: Immigration Agents Terrified by ICE
+- title: Immigration Agents Terrified of ICE Backlash After Shooting
   url: https://www.kenklippenstein.com/p/immigration-agents-terrified-by-ice
   outlet: Ken Klippenstein
   date: '2026-01-13'
   tier: 2
-- title: 2,000 federal agents sent to Minneapolis area to carry out 'largest immigration operation ever,' ICE says
-  url: https://www.pbs.org/newshour/politics/2000-federal-agents-sent-to-minneapolis-area-to-carry-out-largest-immigration-operation-ever-ice-says
-  outlet: PBS NewsHour
-  date: '2026-01-06'
-  tier: 1
-status: confirmed
-capture_lanes:
-- Civil Rights Suppression
+corrections:
+- date: '2026-12-26'
+  was: Internal Documents Reveal ICE Agents Afraid of Minneapolis Deployment After Good Shooting (title); 'Internal DHS documents revealed significant hesitation among federal agents'.
+  now: A leaked memo asks Border Patrol for volunteers; the reluctance is what unnamed sources told one reporter.
+  why: The documents as described show a volunteer request and guidance, not agents' fear; the quoted agent is Border Patrol, not ICE.
+  found_by: cascade-research worker d, tick 1226l
+- date: '2026-12-26'
+  was: The entry said Border Patrol issued the operational security guidance, and cut the official's quotation before 'rather than the other way around'.
+  now: The guidance is attributed to DHS memos and the quotation is complete.
+  why: Klippenstein's text.
+  found_by: cascade-research worker d, tick 1226l
 ---
 
-Internal DHS documents revealed significant hesitation among federal agents about deployment to Minneapolis under Operation Metro Surge following the fatal shooting of Renee Good. A memo from Border Patrol's Acting Assistant Chief Joshua Andrew Post sought 300 volunteer personnel (200 Border Patrol Agents and 100 Processing Coordinators) by January 11, but sources noted: "We do have personnel but some just don't want to go."
+On January 13, 2026, reporter Ken Klippenstein published an article on DHS's surge into Minneapolis, citing "documents leaked to me". The account rests on his reporting alone, and his sources are unnamed.
 
-A high-level DHS official stated there was "genuine fear that indeed ICE's heavy handedness and the rhetoric from Washington is more creating a condition where the officers' lives are in danger." Border Patrol issued "legal refresher" memos on use-of-force policies and operational security guidance, including instructions to remove law enforcement identification near hotels and disable location tracking.
+One memo, from Border Patrol Acting Assistant Chief Joshua Andrew Post, sought 300 additional personnel for Operation Metro Surge by January 11. The request covered 200 Border Patrol agents and 100 processing coordinators.
 
-Agents also expressed concerns that inexperienced personnel could escalate situations, with one noting: "If no experienced senior agents step up, they send the new guys straight out of the academy. Not a good idea." The internal resistance revealed tensions between Washington's aggressive enforcement posture and ground-level concerns about community backlash and officer safety.
+A Border Patrol agent told Klippenstein, "We do have personnel but some just don’t want to go." The same agent warned, "If no experienced senior agents step up, they send the new guys straight out of the academy. Not a good idea." An official at Homeland Security headquarters told him: "There is genuine fear that indeed ICE’s heavy handedness and the rhetoric from Washington is more creating a condition where the officers’ lives are in danger rather than the other way around."
 
-coverage:
-  - url: https://theramm.substack.com/p/the-science-of-watching-why-ice-observation
-    title: "The Science of Watching: Why ICE Observation Works"
+Klippenstein also reported that DHS memos told volunteers to remove signs of law enforcement affiliation around their hotels and to turn off phone location settings. DHS and Customs and Border Protection did not respond to his request for comment.

@@ -174,6 +174,6 @@ Noem said 130 miles were already under contract and that installation was beginn
 
 On September 27, 2025, CBP awarded BCCG Joint Venture about 17 miles in the Rio Grande Valley. The award was for $96 million. More awards followed, including about 126 miles to Cochrane USA on March 6, 2026.
 
-CBP's Smart Wall map, showed, as of late December, 406.4 miles of waterborne barrier under construction and 126.3 miles completed. CBP counts as under construction barrier that "is currently being constructed/deployed."
+CBP's Smart Wall map showed, as of late December, 406.4 miles of waterborne barrier under construction and 126.3 miles completed. CBP counts as under construction barrier that "is currently being constructed/deployed."
 
 In July 2026, flooding broke more than 100 federal buoys loose, and they floated toward Eagle Pass.

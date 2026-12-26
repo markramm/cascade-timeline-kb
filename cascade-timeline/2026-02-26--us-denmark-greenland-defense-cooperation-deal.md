@@ -2,9 +2,9 @@
 type: timeline_event
 id: 2026-02-26--us-denmark-greenland-defense-cooperation-deal
 date: 2026-02-26
-title: 'US-Denmark Announce "Greenland Victory" Defense Cooperation Deal with Mining Rights and Military Access'
+title: 'Superseded: No US-Denmark Greenland Defense Deal Was Announced on February 26, 2026'
 importance: 8
-status: confirmed
+status: superseded
 actors:
 - Donald Trump
 - Mette Frederiksen
@@ -12,20 +12,10 @@ actors:
 - Mark Rutte
 - North Atlantic Treaty Organization
 sources:
-- url: 'https://www.legendarylandscapes.com/greenland-victory-defense-deal-2026'
-  title: 'Greenland Victory Defense Cooperation Agreement Announced'
+- title: Denmark calls an early election following tense US-Greenland standoff
+  url: https://www.rcinet.ca/eye-on-the-arctic/2026/02/26/denmark-calls-an-early-election-following-tense-us-greenland-standoff/
+  publisher: Eye on the Arctic (AP)
   date: '2026-02-26'
-  outlet: Legendary Landscapes
-  tier: 3
-- url: 'https://markets.financialcontent.com/2026/02/25/greenland-defense-deal-critical-minerals'
-  title: 'US-Denmark Greenland Deal Includes Critical Minerals and Defense Access'
-  date: '2026-02-25'
-  outlet: Markets/FinancialContent
-  tier: 3
-- url: 'https://en.wikipedia.org/wiki/Greenland%E2%80%93United_States_relations'
-  title: 'Greenland-United States Relations'
-  date: '2026-02-26'
-  outlet: Wikipedia
   tier: 2
 tags:
 - greenland
@@ -37,9 +27,13 @@ tags:
 capture_lanes:
 - Military-Industrial Capture
 - Corporate Capture
+superseded_by: 2026-09-22--us-denmark-greenland-sign-amendment-1951-defense-agreement
+corrections:
+- date: '2026-12-26'
+  was: Said the US and Denmark announced a "Greenland Victory" defense deal on February 26, 2026, with US mining rights to critical minerals, a SHIELD contract worth over $150 billion, Greenland Premier Mute Egede taking part and NATO endorsement.
+  now: No such deal was announced that day. The Associated Press reported on February 26 that Denmark had called an early election and that technical talks on an Arctic security deal had started. The agreement was signed September 22, 2026, and its text grants no mining rights and states no contract value.
+  why: The February account is contradicted by same-day reporting and by the signed text.
+  found_by: tick 1226i entry rebuild
 ---
-The United States and Denmark formally announced a sweeping defense cooperation agreement on February 26, 2026, centering on Greenland and rebranded by the Trump administration as "Greenland Victory." The agreement was structured as a defense modernization and resource cooperation deal rather than a sovereignty transfer, allowing Denmark to maintain formal authority over Greenland while granting the United States expansive new privileges. Key provisions included expanded US military access to Pituffik Space Base, modernized radar and surveillance infrastructure across Greenland's Arctic territory, US mining rights to critical minerals in Greenland's resource-rich interior, and legal frameworks for rapid US force deployment through Danish territory.
 
-The agreement was framed around legitimate security concerns—reinforcing the GIUK Gap naval chokepoint against Russian submarine activity and countering Chinese encroachment on Arctic resources and shipping routes. The SHIELD defense contract associated with the deal was valued at over $150 billion, with funding tranches directed to major US defense contractors. But the path to the agreement had been paved by Trump's coercive economic threats, including tariff pressure on Danish goods, which had forced Copenhagen to negotiate under duress. Greenland Premier Mute Egede participated in the announcement but had limited leverage to shape terms that would primarily benefit US military and mining interests.
-
-NATO Secretary General Mark Rutte endorsed the agreement as strengthening the alliance's northern flank, though the circumstances of its negotiation—with one NATO member effectively coercing another through economic threats—sat uneasily with the alliance's foundational principle of voluntary cooperation among sovereign equals. The deal's critical minerals provisions were particularly significant, opening Greenland's rare earth deposits to US extraction at a time when competition with China for these resources was intensifying. Critics noted that the agreement prioritized US corporate access to Greenland's resources over the environmental and indigenous concerns of Greenland's population, continuing a long colonial pattern in which Arctic peoples had little say in decisions made about their homeland by distant capitals.
+Superseded. See [[2026-09-22--us-denmark-greenland-sign-amendment-1951-defense-agreement]].
