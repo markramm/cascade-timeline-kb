@@ -27,11 +27,6 @@ sources:
   outlet: Fortune
   date: '2025-05-16'
   tier: 2
-- title: Vietnam approves Trump Organization's $1.5 billion golf, real estate project
-  url: https://apnews.com/article/vietnam-trump-golf-estate-investment-f2aa09af5467654dff4dcf19fcdc25c9
-  outlet: AP
-  date: '2025-05-16'
-  tier: 1
 - title: Trump Organization breaks ground on $1.5 billion golf club in Vietnam
   url: https://www.nbcnews.com/world/asia/trump-organization-breaks-ground-15-billion-golf-club-vietnam-rcna208169
   outlet: NBC News (Reuters)
@@ -54,16 +49,6 @@ claims:
   qualifier: ''
   span: On Friday, Deputy Prime Minister Tran Hong Ha approved the plan, according to same reports.
   url: https://fortune.com/2025/05/16/trump-organization-vietnam-golf-resort/
-  read: fetched
-  source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
-- id: c2
-  type: attribution
-  value: Tran Hong Ha
-  qualifier: ''
-  span: The decision approving the investment was signed by Deputy Prime Minister Tran Hong Ha, the VN Express newspaper reported.
-  url: https://apnews.com/article/vietnam-trump-golf-estate-investment-f2aa09af5467654dff4dcf19fcdc25c9
   read: fetched
   source_kind: secondary
   outcome: verified
@@ -102,18 +87,18 @@ claims:
   type: figure
   value: 2,446 acres
   qualifier: ''
-  span: The project spanning 990 hectares (2,446 acres)
-  url: https://apnews.com/article/vietnam-trump-golf-estate-investment-f2aa09af5467654dff4dcf19fcdc25c9
+  span: As currently planned, it will stretch across 2,446 acres, or roughly 3.8 square miles.
+  url: https://fortune.com/2025/05/16/trump-organization-vietnam-golf-resort/
   read: fetched
   source_kind: secondary
   outcome: verified
   checked: '2026-12-25'
 - id: c5
   type: attribution
-  value: Kinhbac City
+  value: Kinh Bac City
   qualifier: ''
-  span: The investment project was announced by Vietnamese real estate developer Kinhbac City, which partnered with Trump’s family business in October.
-  url: https://apnews.com/article/vietnam-trump-golf-estate-investment-f2aa09af5467654dff4dcf19fcdc25c9
+  span: The Trump Organization first announced the project alongside Vietnamese developer Kinh Bac City in October 2024, according to a press release.
+  url: https://fortune.com/2025/05/16/trump-organization-vietnam-golf-resort/
   read: fetched
   source_kind: secondary
   outcome: verified
@@ -170,7 +155,7 @@ claims:
   checked: '2026-12-25'
 ---
 
-On Friday, May 16, 2025, Vietnamese state media reported that Deputy Prime Minister Tran Hong Ha had approved a $1.5 billion golf, residential and commercial project of the Trump Organization and its partner, the developer Kinhbac City. The project spans 2,446 acres in Hung Yen province. They had partnered the previous October.
+On Friday, May 16, 2025, Vietnamese state media reported that Deputy Prime Minister Tran Hong Ha had approved a $1.5 billion golf, residential and commercial project of the Trump Organization and its partner, the developer Kinh Bac City. The project spans 2,446 acres in Hung Yen province. They had partnered the previous October.
 
 The approval came while Vietnam was negotiating with the Trump administration to avoid a 46% U.S. tariff. The Trump Organization did not respond to Fortune's request for comment.
 
