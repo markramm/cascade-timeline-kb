@@ -2,120 +2,226 @@
 type: timeline_event
 id: 2026-03-24--michigan-romulus-sue-ice-dhs-detention-warehouse
 date: '2026-03-24'
-title: "Michigan AG Nessel and City of Romulus Sue DHS/ICE Over $34.7M Romulus Warehouse Detention Conversion; DHS Under New Secretary Mullin Opens Review April 2"
+title: Michigan and Romulus Sue DHS and ICE to Stop a Romulus Warehouse From Becoming a Detention Center
 importance: 7
 status: confirmed
 tags:
-  - detention-industrial
-  - wexmac-titus
-  - romulus-mi
-  - michigan
-  - state-litigation
-  - state-resistance
-  - dana-nessel
-  - mullin-review
+- detention-industrial
+- wexmac-titus
+- romulus-mi
+- michigan
+- state-litigation
+- state-resistance
+- dana-nessel
+- mullin-review
 actors:
-  - Dana Nessel
-  - Robert McCraight
-  - City of Romulus
-  - State of Michigan
-  - Department of Homeland Security
-  - ICE
-  - Markwayne Mullin
+- Dana Nessel
+- Robert McCraight
+- City of Romulus
+- State of Michigan
+- Department of Homeland Security
+- ICE
+- Markwayne Mullin
 sources:
-  - title: "Romulus, Michigan, and state sue to block proposed ICE detention facility in warehouse"
-    url: https://www.clickondetroit.com/news/local/2026/03/24/romulus-michigan-and-state-sue-to-block-proposed-ice-detention-facility-in-warehouse/
-    publisher: ClickOnDetroit (WDIV)
-    date: '2026-03-24'
-    tier: 1
-  - title: "Romulus Complaint ICE DHS"
-    url: https://www.michigan.gov/ag/-/media/Project/Websites/AG/releases/2026/March/Romulus-Complaint-ICE-DHS.pdf
-    publisher: Michigan Attorney General
-    date: '2026-03-24'
-    tier: 1
-  - title: "AG Nessel Demands ICE Halt Plan to Use Romulus Warehouse as Mass Detention Facility"
-    url: https://www.michigan.gov/ag/news/press-releases/2026/02/27/ag-nessel-demands-ice-halt-plan-to-use-romulus-warehouse-as-mass-detention-facility
-    publisher: Michigan Attorney General
-    date: '2026-02-27'
-    tier: 1
-  - title: "AG Nessel Seeks Transparency on ICE's Plans to Convert Romulus Warehouse into Mass Immigration Detention Center"
-    url: https://www.michigan.gov/ag/news/press-releases/2026/03/05/ag-nessel-seeks-transparency-on-ice
-    publisher: Michigan Attorney General
-    date: '2026-03-05'
-    tier: 1
-  - title: "Feds buy Romulus warehouse as ICE detention facility worries grow"
-    url: https://www.crainsdetroit.com/real-estate/feds-buy-romulus-warehouse-ice-detention-facility-worries-grow/
-    publisher: Crain's Detroit Business
-    date: '2026-02-?'
-    tier: 1
-  - title: "DHS reviewing Michigan warehouse purchase for ICE detention center"
-    url: https://www.wnem.com/2026/04/02/dhs-reviewing-michigan-warehouse-purchase-ice-detention-center/
-    publisher: WNEM
-    date: '2026-04-02'
-    tier: 2
+- title: Complaint, ECF No. 1, State of Michigan v. DHS, No. 2:26-cv-10968 (E.D. Mich.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.1.0.pdf
+  publisher: U.S. District Court, E.D. Mich. (via RECAP storage)
+  date: '2026-03-24'
+  tier: 1
+- title: Romulus, Michigan, and state sue to block proposed ICE detention facility in warehouse
+  url: https://www.clickondetroit.com/news/local/2026/03/24/romulus-michigan-and-state-sue-to-block-proposed-ice-detention-facility-in-warehouse/
+  publisher: ClickOnDetroit (WDIV)
+  date: '2026-03-24'
+  tier: 1
+- title: DHS reviewing Michigan warehouse purchase for ICE detention center
+  url: https://www.wnem.com/2026/04/02/dhs-reviewing-michigan-warehouse-purchase-ice-detention-center/
+  publisher: WNEM
+  date: '2026-04-02'
+  tier: 2
+- title: Order Staying Case, ECF No. 45
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.45.0.pdf
+  publisher: U.S. District Court, E.D. Mich. (via RECAP storage)
+  date: '2026-09-17'
+  tier: 1
+- title: Joint Status Report, ECF No. 46
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.46.0.pdf
+  publisher: U.S. District Court, E.D. Mich. (via RECAP storage)
+  date: '2026-11-09'
+  tier: 1
 capture_lanes:
-  - Detention Industrial Complex
-  - Military-Industrial Complex
+- Detention Industrial Complex
+- Military-Industrial Complex
 relocated_lanes:
-  - State-Level Resistance
+- State-Level Resistance
 coverage:
-  - url: https://theramm.transparencycascade.org/p/a-federal-agent-investigated-the
-    title: "A Federal Agent investigated the Collection Basket at Zion Lutheran in Ann Arbor"
-  - url: https://theramm.substack.com/p/detention-pipeline-the-may-inflection
-    title: "Detention Pipeline: The May Inflection"
-    date: '2026-05-05'
-    publication: theramm
+- url: https://theramm.transparencycascade.org/p/a-federal-agent-investigated-the
+  title: A Federal Agent investigated the Collection Basket at Zion Lutheran in Ann Arbor
+- url: https://theramm.substack.com/p/detention-pipeline-the-may-inflection
+  title: 'Detention Pipeline: The May Inflection'
+  date: '2026-05-05'
+  publication: theramm
 corrections:
 - date: '2026-12-23'
-  was: "Romulus described as a WEXMAC-TITUS acquisition."
-  now: "A warehouse purchase by deed. The state's complaint alleges a planned WEXMAC task order for retrofit work, not for the purchase."
-  why: "Michigan and Romulus complaint, ECF 1 paragraph 61 (retrofit task order, on information and belief); Wayne County warranty deed index, doc 2026045477."
-  found_by: "research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac"
+  was: Romulus described as a WEXMAC-TITUS acquisition.
+  now: A warehouse purchase by deed. The state's complaint alleges a planned WEXMAC task order for retrofit work, not for the purchase.
+  why: Michigan and Romulus complaint, ECF 1 paragraph 61 (retrofit task order, on information and belief); Wayne County warranty deed index, doc 2026045477.
+  found_by: research task fix-timeline-entries-that-say-dhs-bought-warehouses-through-wexmac
+- date: '2026-12-26'
+  was: DHS announced its review on April 2, two days after Mullin was sworn in on March 31; Romulus was one of the first purchases to get a formal review.
+  now: WNEM reported the review on April 2. Mullin was already secretary when the suit was filed on March 24.
+  why: The complaint names Mullin as secretary; DHS said he was sworn in March 24.
+  found_by: sourcing rebuild, investigation-conductor tick1226c-f
+- date: '2026-12-26'
+  was: The outcome of the DHS review was unknown.
+  now: DHS dropped the detention plan and is moving the building to GSA as excess property; the case is stayed, not dismissed.
+  why: ECF 45 and 46.
+  found_by: sourcing rebuild, investigation-conductor tick1226c-f
+- date: '2026-12-26'
+  was: A Forst internal timeline recorded Romulus at about $104 million; the gap with $34.7 million might reflect retrofit costs. Romulus was the smallest acquisition in the warehouse cohort.
+  now: Removed.
+  why: No source for either is cited.
+  found_by: sourcing rebuild, investigation-conductor tick1226c-f
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: 03/24/26
+  qualifier: Filed
+  span: Case 2:26-cv-10968-JJCG-EAS ECF No. 1, PageID.1 Filed 03/24/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: figure
+  value: $34,671,500
+  qualifier: on or around
+  span: Defendants purchased the Romulus Warehouse on or around February 4, 2026, for $34,671,500
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: figure
+  value: 500 detainees
+  qualifier: aims
+  span: DHS aims to convert the Romulus Warehouse into an immigration detention center to house 500 detainees.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: quote
+  value: without notice to any State or City officials
+  qualifier: without notice
+  span: without notice to any State or City officials
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: quote
+  value: within a mile of an elementary school and a middle school
+  qualifier: within a mile
+  span: The Romulus Warehouse is located within a mile of an elementary school and a middle school and abuts residential neighborhoods.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: quote
+  value: outbid an automotive supplier
+  qualifier: outbid
+  span: ICE outbid an automotive supplier that had already submitted renovation plans to the city.
+  url: https://www.clickondetroit.com/news/local/2026/03/24/romulus-michigan-and-state-sue-to-block-proposed-ice-detention-facility-in-warehouse/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: quote
+  value: carefully evaluated the use of existing facilities to help minimize environmental impacts
+  qualifier: carefully
+  span: carefully evaluated the use of existing facilities to help minimize environmental impacts
+  url: https://www.clickondetroit.com/news/local/2026/03/24/romulus-michigan-and-state-sue-to-block-proposed-ice-detention-facility-in-warehouse/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: quote
+  value: reviewing its purchase
+  qualifier: reviewing
+  span: The Department of Homeland Security is reviewing its purchase of a warehouse in Romulus
+  url: https://www.wnem.com/2026/04/02/dhs-reviewing-michigan-warehouse-purchase-ice-detention-center/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c12
+  type: date
+  value: March 24, 2026
+  qualifier: Published
+  span: 'Published: March 24, 2026 at 5:42 PM'
+  url: https://www.clickondetroit.com/news/local/2026/03/24/romulus-michigan-and-state-sue-to-block-proposed-ice-detention-facility-in-warehouse/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c13
+  type: figure
+  value: '10968'
+  qualifier: No.
+  span: Case 2:26-cv-10968-JJCG-EAS ECF No. 1, PageID.1 Filed 03/24/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c9
+  type: quote
+  value: intention to no longer convert the Romulus Warehouse into an immigration detention facility
+  qualifier: intention
+  span: In light of Defendants’ intention to no longer convert the Romulus Warehouse into an immigration detention facility
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.45.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c10
+  type: date
+  value: June 22, 2026
+  qualifier: uploading
+  span: Defendants began the Report of Excess (ROE) process by uploading documents related to the property into the GSA ROE Portal on June 22, 2026, but the ROE process has not been fully completed yet.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.46.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c11
+  type: figure
+  value: 60 days
+  qualifier: requested
+  span: the parties request that this Court continue the stay of proceedings for 60 days
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mied.392993/gov.uscourts.mied.392993.46.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
 ---
 
-On March 24, 2026, the City of Romulus (Mayor Robert McCraight) and the State of Michigan (Attorney General Dana Nessel) jointly filed **Case 2:26-cv-10968-JJCG-EAS** in the U.S. District Court for the Eastern District of Michigan challenging the Department of Homeland Security's purchase and planned conversion of a ~250,000-square-foot warehouse at **7525 Cogswell Street, Romulus** into a 500-detainee ICE facility. DHS acquired the property on February 4, 2026 for **$34.7 million** — the smallest acquisition in the warehouse cohort.
+On March 24, 2026, the State of Michigan and the City of Romulus sued the Department of Homeland Security and Immigration and Customs Enforcement in the U.S. District Court for the Eastern District of Michigan, No. 2:26-cv-10968. They sought to stop a commercial warehouse on Cogswell Street from being turned into an immigration detention center.
 
-## The Transaction
+According to the complaint, DHS bought the building on or around Feb. 4, 2026, for $34,671,500, without notice to state or city officials, and aimed to hold 500 detainees there. The plaintiffs allege the site is within a mile of an elementary school and a middle school. The complaint pleads counts under the Administrative Procedure Act that invoke the immigration statute on places of detention, the National Environmental Policy Act and the Intergovernmental Cooperation Act. Attorney General Dana Nessel said that ICE outbid an automotive supplier that had already submitted renovation plans to the city. ICE said it had "carefully evaluated the use of existing facilities to help minimize environmental impacts."
 
-Per Crain's Detroit Business reporting and the Michigan AG complaint, DHS acquired the Romulus warehouse on February 4, 2026 without notice to state or city officials. ICE outbid an automotive supplier that had already submitted renovation plans to the city — suggesting the federal acquisition was time-compressed to preempt the competing private-sector purchase. Signage at the site now identifies the U.S. Department of Homeland Security as owner.
+By early April, DHS was reviewing the purchase.
 
-## The State's Legal Theory
+DHS later dropped the detention plan in favor of disposing of the warehouse as excess property through the General Services Administration. The court stayed the case and barred any conversion work during the stay. In November the excess process, begun June 22, was still incomplete, and both sides asked the court for another 60 days of stay.
 
-AG Nessel's February 27 letter to ICE and the March 24 complaint focus on DHS's failure to:
-
-1. **Provide advance notification to state and local authorities** before acquisition
-2. **Conduct environmental review** (likely NEPA, paralleling Maryland's successful theory at Williamsport)
-3. **Engage in consultation with state and municipal governments** regarding infrastructure, public safety, and zoning
-
-Mayor McCraight and AG Nessel asked the court to pause the plan while the city and state challenge the purchase and intended use of the building.
-
-## The Post-Noem DHS Review
-
-On **April 2, 2026** — roughly a week after the complaint was filed and two days after Secretary Markwayne Mullin was sworn in (March 31) — DHS announced it was **reviewing the Romulus purchase** and had paused acquisitions of other warehouses nationwide pending Mullin's scrutiny of Noem-era detention-procurement decisions. This made Romulus one of the first warehouse purchases to trigger a formal post-acquisition administrative review.
-
-## Why This Matters
-
-1. **The smallest price, still challenged.** At $34.7M — roughly one-third the average of the 11 warehouse acquisitions — Romulus demonstrates that state-level resistance is not proportional to deal size. The principle at stake (federal bypass of state consultation for detention siting) applies equally at every dollar level.
-
-2. **First administrative review acknowledged by DHS.** Unlike the Stateline-reported scale-backs at Williamsport and Surprise, which came via litigation and settlement pressure, the Romulus review was announced as an administrative decision under Mullin. This creates a category of "voluntary" DHS retreat that may spread to other sites.
-
-3. **Private-sector preemption pattern.** The outbidding of an automotive supplier with existing renovation plans is a specific instance of federal-procurement muscle overriding private-sector real estate functioning. This pattern — federal acquisition crowding out legitimate private commerce — parallels the Choctaw Nation's defensive purchase at Durant OK (see [[2026-03-25--choctaw-nation-purchases-durant-warehouse]]), though in inverse direction.
-
-4. **Price-reconciliation gap with Forst timeline.** The Forst internal timeline ([[forst-edward]]) records Romulus at approximately $104M. Public reporting uniformly confirms $34.7M acquisition cost. The ~$70M gap may reflect anticipated retrofit costs bundled into the Forst reconciliation, but this requires further sourcing to resolve.
-
-## Related Entries
-
-- [[forst-edward]] — Romulus price-reconciliation gap
-- [[2026-04-17--stateline-dhs-compromises-warehouse-detention-centers]]
-- [[2026-04-15--judge-halts-williamsport-ice-construction-nepa]]
-- [[2026-04-08--ice-appeals-pa-dep-orders-tremont-upper-bern]]
-- [[2026-03-20--nj-roxbury-sue-ice-dhs-detention-warehouse]]
-- [[wexmac-titus-warehouse-census]]
-
-## Research Gaps
-
-- [ ] The identity of the automotive supplier that ICE outbid (Romulus is near Detroit Metro Airport and has substantial auto-supply-chain industry)
-- [ ] The specific seller LLC for the Romulus property
-- [ ] The outcome of the April 2 DHS review — whether the purchase has been reversed, the plan abandoned, or the retrofit proceeding in modified form
-- [ ] Whether Nessel's complaint incorporates NEPA claims that would parallel the Maryland theory
-- [ ] The Forst-timeline $104M vs. public $34.7M reconciliation
+See [[2026-09-17--michigan-v-dhs-romulus-warehouse-case-stayed-again-while-gsa-excess-process-runs]].
