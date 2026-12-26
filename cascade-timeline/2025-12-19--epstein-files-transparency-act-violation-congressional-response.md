@@ -2,40 +2,11 @@
 type: timeline_event
 id: 2025-12-19--epstein-files-transparency-act-violation-congressional-response
 date: 2025-12-19
-title: Bipartisan Lawmakers Accuse DOJ of Violating Epstein Files Transparency Act
+title: Lawmakers of Both Parties Say Justice Department's Initial Epstein Release Does Not Comply With the Law
 importance: 9
-tags:
-- obstruction-of-justice
-- congressional-oversight
-- institutional-capture
-- elite-impunity
-- epstein-connections
-sources:
-- url: https://www.democracydocket.com/news-alerts/justice-department-fail-epstein-files-deadline-blanche/
-  title: DOJ Chickens Out on Epstein Files in Violation of New Law
-  date: '2025-12-19'
-  tier: 2
-  outlet: Democracy Docket
-- url: https://www.nbcnews.com/politics/justice-department/live-blog/epstein-files-release-trump-congress-live-updates-rcna245032
-  title: Epstein files include redacted records, more photographs as Trump DOJ criticized for handling
-  date: '2025-12-19'
-  tier: 1
-  outlet: NBC News
-- url: https://abcnews.go.com/Politics/democrats-examining-legal-options-after-doj-full-epstein/story?id=128561229
-  title: Some lawmakers criticize DOJ release of Epstein files, say 'fails to comply' with law
-  date: '2025-12-19'
-  tier: 1
-  outlet: ABC News
-- url: https://www.cbsnews.com/live-updates/epstein-files-released-2025/
-  title: New Epstein files include photos, documents with redactions as DOJ releases initial trove of records
-  date: '2025-12-19'
-  tier: 1
-  outlet: CBS News
-- url: https://theramm.substack.com/p/the-epstein-files
-  title: The Epstein Files
-  date: '2025-12-19'
-  tier: 2
-  outlet: The RAMM
+status: confirmed
+event_date_claim: c1
+source_published_date: '2025-12-19'
 actors:
 - Ro Khanna
 - Thomas Massie
@@ -43,36 +14,188 @@ actors:
 - Marjorie Taylor Greene
 - Senate Judiciary Committee Democrats
 - Department of Justice
-- Pam Bondi
 - Todd Blanche
-status: confirmed
+tags:
+- obstruction-of-justice
+- congressional-oversight
+- institutional-capture
+- elite-impunity
+- epstein-connections
 capture_lanes:
 - Legislative Capture
 coverage:
-  - url: https://theramm.substack.com/p/the-law-they-wont-follow-johnsons
-    title: "The Law They Won't Follow: Johnson's January, Part 2"
+- url: https://theramm.substack.com/p/the-law-they-wont-follow-johnsons
+  title: 'The Law They Won''t Follow: Johnson''s January, Part 2'
+sources:
+- url: https://abcnews.go.com/Politics/democrats-examining-legal-options-after-doj-full-epstein/story?id=128561229
+  title: Some lawmakers criticize DOJ release of Epstein files, say 'fails to comply' with law
+  date: '2025-12-19'
+  tier: 1
+  outlet: ABC News
+- url: https://www.nbcnews.com/politics/justice-department/live-blog/epstein-files-release-trump-congress-live-updates-rcna245032
+  title: Epstein files include redacted records, more photographs (live blog)
+  date: '2025-12-19'
+  tier: 1
+  outlet: NBC News
+- url: https://www.cbsnews.com/news/epstein-files-redaction-over-500-pages-entirely-blacked-out/
+  title: Over 500 pages in initial Epstein files release were entirely blacked out, CBS News finds
+  date: '2025-12-19'
+  tier: 1
+  outlet: CBS News
+- url: https://rollcall.com/2026/01/21/judge-denies-lawmaker-request-for-compliance-on-epstein-files-law/
+  title: Judge denies lawmaker request for compliance on Epstein files law
+  date: '2026-01-21'
+  tier: 1
+  outlet: Roll Call
+- url: https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency
+  title: Congress overrides Trump veto, passes second Epstein bill
+  date: '2026-12-17'
+  tier: 1
+  outlet: NPR
+corrections:
+- date: '2026-12-25'
+  was: The entry stated as fact that the department violated the law, withheld more than the law required, protected powerful people and defied Congress.
+  now: These are now attributed to the lawmakers who said them, with the department's answer. No court had ruled on compliance.
+  why: https://abcnews.go.com/Politics/democrats-examining-legal-options-after-doj-full-epstein/story?id=128561229
+  found_by: editorial verification, 2026-12-25
+- date: '2026-12-25'
+  was: Khanna and Massie were said to have jointly "threatened" contempt, impeachment and prosecution referrals.
+  now: Khanna said he and Massie were exploring those options.
+  why: https://www.nbcnews.com/politics/justice-department/live-blog/epstein-files-release-trump-congress-live-updates-rcna245032
+  found_by: editorial verification, 2026-12-25
+- date: '2026-12-25'
+  was: The Judiciary Committee Democrats were said to have released a formal statement.
+  now: The words were a statement by a spokesperson for Sen. Durbin and the committee Democrats.
+  why: https://www.nbcnews.com/politics/justice-department/live-blog/epstein-files-release-trump-congress-live-updates-rcna245032
+  found_by: editorial verification, 2026-12-25
+claims:
+- id: c1
+  type: date
+  value: Friday
+  qualifier: ''
+  span: Schumer charged that the administration is "hell-bent on hiding the truth" while asserting that failure to release all of the Epstein documents by Friday's deadline would be "breaking the law.
+  url: https://abcnews.go.com/Politics/democrats-examining-legal-options-after-doj-full-epstein/story?id=128561229
+  read: fetched
+  source_kind: secondary
+  event_date: true
+- id: c2
+  type: quote
+  value: does not comply with Thomas Massie and my Epstein Transparency Act
+  qualifier: ''
+  span: The Justice Department's document dump this afternoon does not comply with Thomas Massie and my Epstein Transparency Act," Khanna said in a video statement posted to X.
+  url: https://www.nbcnews.com/politics/justice-department/live-blog/epstein-files-release-trump-congress-live-updates-rcna245032
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: quote
+  value: grossly fails to comply with both the spirit and the letter of the law
+  qualifier: ''
+  span: Republican Kentucky Rep. Thomas Massie, who led the charge to force the vote to compel the Justice Department to release the files, said on X the document release "grossly fails to comply with both the spirit and the letter of the law" mandating the release of the files.
+  url: https://abcnews.go.com/Politics/democrats-examining-legal-options-after-doj-full-epstein/story?id=128561229
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: quote
+  value: Thomas Massie and I are exploring all options. It can be the impeachment of people at Justice, inherent contempt, or referring for prosecution those who are obstructing justice.
+  qualifier: ''
+  span: Thomas Massie and I are exploring all options. It can be the impeachment of people at Justice, inherent contempt, or referring for prosecution those who are obstructing justice.
+  url: https://www.nbcnews.com/politics/justice-department/live-blog/epstein-files-release-trump-congress-live-updates-rcna245032
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: quote
+  value: Simply releasing a mountain of blacked out pages violates the spirit of transparency and the letter of the law.
+  qualifier: ''
+  span: 'Senate Minority Leader Chuck Schumer, a New York Democrat, said: "Simply releasing a mountain of blacked out pages violates the spirit of transparency and the letter of the law. For example, all 119 pages of one document were completely blacked out. We need answers as to why.'
+  url: https://www.cbsnews.com/news/epstein-files-redaction-over-500-pages-entirely-blacked-out/
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: quote
+  value: NOT MAGA
+  qualifier: ''
+  span: Rep. Marjorie Taylor Greene, R-Ga., ripped the Department of Justice in an X post tonight for its execution in releasing the Epstein files today, calling it “NOT MAGA.”
+  url: https://www.nbcnews.com/politics/justice-department/live-blog/epstein-files-release-trump-congress-live-updates-rcna245032
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: quote
+  value: ongoing Bondi-Patel cover up at the expense of Epstein’s survivors
+  qualifier: ''
+  span: “The Justice Department’s failure to fully comply with the Epstein Files Transparency Act not only violates the law, it continues this Administration’s pattern of protecting President Trump and other perpetrators and perpetuating the ongoing Bondi-Patel cover up at the expense of Epstein’s survivors,” Josh Sorbe, a spokesperson for Durbin and Senate Judiciary Committee Democrats, said.
+  url: https://www.nbcnews.com/politics/justice-department/live-blog/epstein-files-release-trump-congress-live-updates-rcna245032
+  read: fetched
+  source_kind: secondary
+- id: c8
+  type: quote
+  value: The Department has worked diligently to meet the Act's deadline
+  qualifier: ''
+  span: '"The Department has worked diligently to meet the Act''s deadline," the letter said. "But the volume of the materials to be reviewed -- many of which continue to be produced to [Justice Management Division] -- means that the Department must publicly produce responsive documents on a rolling basis. The Department''s need to perform rolling productions is consistent with well-settled caselaw that statutes should be interpreted to not require the impossible," the letter states.'
+  url: https://abcnews.go.com/Politics/democrats-examining-legal-options-after-doj-full-epstein/story?id=128561229
+  read: fetched
+  source_kind: secondary
+- id: c9
+  type: date
+  value: Wednesday
+  qualifier: ''
+  span: A federal judge in New York on Wednesday denied a request from the main backers of legislation requiring release of files related to the late sex offender Jeffrey Epstein to appoint someone to oversee the Justice Department’s efforts to comply with the law.
+  url: https://rollcall.com/2026/01/21/judge-denies-lawmaker-request-for-compliance-on-epstein-files-law/
+  read: fetched
+  source_kind: secondary
+- id: c10
+  type: quote
+  value: raise legitimate concerns about whether DOJ is faithfully complying with federal law
+  qualifier: ''
+  span: Engelmayer wrote that questions raised by the lawmakers and the victims “are undeniably important and timely,” and “raise legitimate concerns about whether DOJ is faithfully complying with federal law.”
+  url: https://rollcall.com/2026/01/21/judge-denies-lawmaker-request-for-compliance-on-epstein-files-law/
+  read: fetched
+  source_kind: secondary
+- id: c11
+  type: attribution
+  value: no authority to enforce the Epstein law
+  qualifier: ''
+  span: But he wrote that he has no authority to enforce the Epstein law in the essentially closed criminal case, United States v. Ghislaine Maxwell, the place lawmakers sought the court action.
+  url: https://rollcall.com/2026/01/21/judge-denies-lawmaker-request-for-compliance-on-epstein-files-law/
+  read: fetched
+  source_kind: secondary
+- id: c12
+  type: figure
+  value: 415 to 5 in the House and 98 to 1 in the Senate
+  qualifier: ''
+  span: The final vote counts — 415 to 5 in the House and 98 to 1 in the Senate — easily surpassed the two-thirds majority threshold needed to override Trump's decision.
+  url: https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency
+  read: fetched
+  source_kind: secondary
+- id: c13
+  type: date
+  value: Thursday
+  qualifier: ''
+  span: Lawmakers in the House and Senate on Thursday overturned President Trump's veto of the bill.
+  url: https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency
+  read: fetched
+  source_kind: secondary
+- id: c14
+  type: date
+  value: Dec. 17, 2026
+  qualifier: ''
+  span: Sen. Jeff Merkley, D-Ore., Rep. Teresa Leger Fernandez, D-N.M., and Rep. Thomas Massie, R-Ky., speak to reporters about the Epstein Files Transparency Act II, at the U.S. Capitol on Dec. 17, 2026.
+  url: https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency
+  read: fetched
+  source_kind: secondary
 ---
 
-Lawmakers from both parties immediately condemned the Department of Justice's December 19, 2025 Epstein files release as violating the Epstein Files Transparency Act, which had passed the House 427-1 and the Senate by unanimous consent before President Trump signed it into law on November 19, 2025. The law gave the Attorney General exactly 30 days to release all documents related to Jeffrey Epstein's sex trafficking network, yet the DOJ released only a fraction of existing materials with extensive redactions that lawmakers characterized as unlawful.
+Lawmakers of both parties objected on Friday to the Justice Department's initial release of Epstein files.
 
-Representative Ro Khanna (D-CA), co-author of the Epstein Files Transparency Act, posted a detailed video on social media explaining why the DOJ release "does not comply" with the legislation. Khanna specifically highlighted the 119-page grand jury transcript that was completely redacted, stating: "Our law requires them to explain redactions. There is not a single explanation for why that entire document was redacted." He characterized the release as "at very best incomplete" and said he was "exploring all options," including impeachment or referrals for prosecution of Justice Department officials.
+Rep. Ro Khanna, a California Democrat and co-author of the Epstein Files Transparency Act, said the release "does not comply with Thomas Massie and my Epstein Transparency Act." Rep. Thomas Massie, a Kentucky Republican, said it "grossly fails to comply with both the spirit and the letter of the law." Khanna said: "Thomas Massie and I are exploring all options. It can be the impeachment of people at Justice, inherent contempt, or referring for prosecution those who are obstructing justice."
 
-Representative Thomas Massie (R-KY), who cosponsored the legislation with Khanna, declared the release "grossly fails to comply with both the spirit and the letter of the law." The bipartisan co-authors jointly threatened "contempt, impeachment, and prosecution referrals" for the DOJ's non-compliance with the law's 30-day deadline and full disclosure requirements, demonstrating rare cross-party unity on transparency regarding elite sex trafficking networks.
+Senate Minority Leader Chuck Schumer said: "Simply releasing a mountain of blacked out pages violates the spirit of transparency and the letter of the law." Rep. Marjorie Taylor Greene, a Georgia Republican, called the department's handling "NOT MAGA." A spokesperson for Senate Judiciary Committee Democrats alleged an "ongoing Bondi-Patel cover up at the expense of Epstein’s survivors."
 
-Senate Minority Leader Chuck Schumer (D-NY) issued a scathing statement criticizing the Justice Department's handling: "Simply releasing a mountain of blacked out pages violates the spirit of transparency and the letter of the law." Schumer called the partial disclosure "just a fraction of the whole body of evidence" and demanded fuller compliance with Congressional mandates.
+Deputy Attorney General Todd Blanche answered in a letter to Congress: "The Department has worked diligently to meet the Act's deadline." He said the volume of material meant releases would have to continue on a rolling basis.
 
-Even Representative Marjorie Taylor Greene (R-GA), typically aligned with the Trump administration, characterized the execution as "NOT MAGA," citing the heavy redactions and missed deadlines as failures to deliver on transparency promises to the American people.
+What happened next: the following month, U.S. District Judge Paul Engelmayer refused Khanna and Massie's request for a court-appointed monitor. He wrote that they "raise legitimate concerns about whether DOJ is faithfully complying with federal law," but that he had no authority to enforce the Epstein law in the Maxwell criminal case. On Dec. 17, 2026, Congress overrode Trump's veto of a second Epstein records law, 415 to 5 in the House and 98 to 1 in the Senate.
 
-Senate Judiciary Committee Democrats released a formal statement declaring the Justice Department "failed to fully comply with the Epstein Files Transparency Act" and characterizing the release as an "ongoing Bondi-Patel cover up at the expense of Epstein's survivors." The statement alleged the administration was protecting Trump and other powerful individuals from disclosure of their connections to Epstein's sex trafficking network.
+## Corrections (2026-12-25)
 
-The law had specifically targeted the release of information about "entities (corporate, nonprofit, academic, or governmental) with known or alleged ties to Epstein's trafficking or financial networks." Yet the DOJ withheld more from the documents than required by law, particularly information about financial institutions and powerful individuals who may have facilitated or participated in Epstein's operations.
-
-Representative Khanna noted that the release failed to include critical materials he had specifically sought: a draft indictment from the first Epstein case that "implicates other rich and powerful men," and FBI witness interviews regarding individuals at "Epstein's rape island" and parties with underage girls. These omissions suggested the DOJ was deliberately protecting powerful individuals from exposure rather than providing the comprehensive transparency Congress mandated.
-
-Senate Democrats announced they were working with attorneys for Epstein victims and legal experts "to assess what documents are being withheld and what is being covered up by Pam Bondi," Trump's Attorney General. This raised the prospect of Congressional contempt proceedings, additional legislation with stronger enforcement mechanisms, or potential court challenges to compel full disclosure.
-
-The bipartisan criticism highlighted the extraordinary failure of the Trump Justice Department to comply with a law that had received overwhelming support from both parties. The Epstein Files Transparency Act had passed with near-unanimous votes precisely because lawmakers recognized the public interest in understanding the full scope of elite sex trafficking networks and the institutional failures that allowed Epstein's crimes to continue for decades.
-
-Deputy Attorney General Todd Blanche's admission during a Fox News interview that "final stages of review of some material remain ongoing" effectively acknowledged the DOJ had violated the law's explicit 30-day deadline. His statement that remaining files would be released "over the next several weeks" represented a unilateral extension of Congressional timelines without legal authority.
-
-The violation of the Epstein Files Transparency Act represented a significant assertion of executive power to defy explicit Congressional mandates for disclosure, raising fundamental questions about separation of powers and whether the Justice Department would face any consequences for failing to comply with democratically enacted transparency legislation.
+- The title and body now attribute the charge of non-compliance to the lawmakers, and give the department's answer.
+- Khanna said he and Massie were exploring impeachment, contempt and referrals; they had not jointly threatened them.
+- Removed unsourced statements about what the department withheld and why, and added the judge's later ruling and the second law.
