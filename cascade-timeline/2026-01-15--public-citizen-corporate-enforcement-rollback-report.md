@@ -4,12 +4,6 @@ id: 2026-01-15--public-citizen-corporate-enforcement-rollback-report
 date: 2026-01-15
 title: "Public Citizen Counts 159 Canceled or Frozen Corporate Enforcement Actions Against 166 Corporations"
 status: confirmed
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
 importance: 8
 actors:
 - Public Citizen

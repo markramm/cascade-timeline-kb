@@ -5,12 +5,6 @@ date: 2026-01-12
 date_is_publication_date: true
 title: "News Outlets Report Bessent Told Trump the Powell Investigation Was a Problem; Treasury Says the Sources Do Not Speak for Him"
 status: confirmed
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
 importance: 8
 actors:
 - Scott Bessent

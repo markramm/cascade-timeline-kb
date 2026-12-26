@@ -4,12 +4,6 @@ id: 2026-01-14--scotus-bost-v-illinois-expands-candidate-standing-election-chall
 date: 2026-01-14
 title: "Supreme Court Rules 7-2 in Bost v. Illinois That Congressman Has Standing to Challenge Vote-Counting Rules"
 status: confirmed
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
 importance: 8
 actors:
 - U.S. Supreme Court

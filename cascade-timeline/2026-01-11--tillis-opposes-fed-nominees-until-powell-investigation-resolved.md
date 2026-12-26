@@ -6,12 +6,6 @@ previous_ids:
 date: 2026-01-11
 title: "Sen. Tillis Says He Will Oppose Any Fed Nominee Until the Powell Legal Matter Is Fully Resolved"
 status: confirmed
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
-type: timeline_event
 importance: 8
 actors:
 - Thom Tillis
