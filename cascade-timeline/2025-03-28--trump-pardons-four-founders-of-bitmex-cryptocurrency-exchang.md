@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2025-03-28--trump-pardons-four-founders-of-bitmex-cryptocurrency-exchang
 date: 2025-03-28
-title: Trump pardons four founders of BitMEX cryptocurrency exchange convicted of money laundering
+title: "Trump pardons BitMEX's three founders and a former executive, who had pleaded guilty to violating the Bank Secrecy Act"
 description: 'Trump has granted full pardons to BitMEX co-founders Arthur Hayes, Benjamin Delo, and Samuel Reed, who were convicted of violating the Bank Secrecy Act for failing to implement anti-money laundering controls'
 status: confirmed
 importance: 9
@@ -50,3 +50,7 @@ capture_lanes:
 - Financial Capture
 ---
 Trump has granted full pardons to BitMEX co-founders Arthur Hayes, Benjamin Delo, and Samuel Reed, who were convicted of violating the Bank Secrecy Act for failing to implement anti-money laundering controls
+
+## Correction (2026-12-25)
+
+The title said four founders convicted of money laundering. BitMEX had three founders; the fourth person pardoned was a former executive. All pleaded guilty to violating the Bank Secrecy Act, not to money laundering.

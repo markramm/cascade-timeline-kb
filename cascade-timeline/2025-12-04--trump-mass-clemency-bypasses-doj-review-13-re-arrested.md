@@ -129,9 +129,9 @@ Legal experts documented systematic violations of Justice Department clemency st
 
 ## $1.3 Billion Cost to Victims and Taxpayers
 
-On June 17, 2025, Rep. Jamie Raskin released a House Judiciary Committee analysis revealing that Trump's pardons eliminated approximately $1.3 billion in court-ordered restitution and fines owed to crime victims and taxpayers. Democrats noted that presidents can issue conditional pardons requiring restitution payments, but Trump's clemency orders explicitly cancelled all restitution obligations. Former Pardon Attorney Liz Oyer documented that "these convicted criminals now get to keep $1.3 billion in ill-gotten gains they stole from their victims and American taxpayers."
+On June 17, 2025, Rep. Jamie Raskin released a memo by the committee's Democratic staff estimating that Trump's pardons could deprive victims and taxpayers of approximately $1.3 billion in restitution and fines. Democrats noted that presidents can issue conditional pardons requiring restitution payments. Former Pardon Attorney Liz Oyer documented that "these convicted criminals now get to keep $1.3 billion in ill-gotten gains they stole from their victims and American taxpayers."
 
-Notable examples included Todd Chrisley ($17.7 million tax fraud restitution eliminated), Carlos Watson ($36.7 million investor fraud), Lawrence Duran (up to $87 million Medicare fraud), and Ross Ulbricht ($184 million). Only 15% of the $3 million in Capitol riot damages was recovered before Trump's January 6 pardons absolved rioters from further payments. The committee warned this would impact funding for Victims of Crime Act (VOCA) grants.
+Notable examples included Todd Chrisley ($17.3 million in restitution), Carlos Watson ($36.7 million investor fraud), Lawrence Duran (up to $87 million Medicare fraud), and Ross Ulbricht ($184 million). Only 15% of the $3 million in Capitol riot damages was recovered before Trump's January 6 pardons absolved rioters from further payments. The committee warned this would impact funding for Victims of Crime Act (VOCA) grants.
 
 ## Institutional Degradation and Public Safety Erosion
 
@@ -142,3 +142,7 @@ Duke University law professor Brandon Garrett noted that "The Supreme Court deci
 No previous president initiated a term with such widespread violations of pardon policy. Prior controversial pardons (Clinton's Marc Rich pardon, Biden's Hunter Biden pardon, Bush Sr.'s Iran-Contra pardons) typically occurred at term's end. Legal experts agreed that Trump's systematic abandonment of clemency standards represented unprecedented institutional degradation with long-term consequences for public trust in equal justice under law.
 
 The 13 re-arrests—including multiple child sexual abuse cases, a life sentence for conspiracy to murder FBI agents, and a $35 million fraud resulting in 37 years imprisonment—provided concrete evidence that the traditional DOJ review process served essential public safety functions. By eliminating these safeguards in favor of a "No MAGA left behind" political patronage system, Trump created a clemency regime that prioritized political loyalty over victim protection, rehabilitation verification, and community safety.
+
+## Correction (2026-12-25)
+
+The $1.3 billion is a Democratic staff estimate, not a finding that court-ordered restitution was eliminated; it includes forfeiture, fines and amounts no court had ordered. The clemency warrants differ, and not all of them mention restitution.

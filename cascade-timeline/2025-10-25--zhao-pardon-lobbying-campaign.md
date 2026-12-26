@@ -61,4 +61,8 @@ corrections:
   found_by: random-sample check of unsourced entries, 2026-12-23
 ---
 
-Binance paid $450,000 to lobbying firm Checkmate Government Relations, run by Donald Trump Jr.'s ally Ches McDowell, for work in September 2025, weeks before Trump pardoned Binance founder Changpeng Zhao. Zhao had pleaded guilty in 2023 to failing to maintain an effective anti-money-laundering program. The lobbying campaign coincided with Binance forming a high-level task force to negotiate with World Liberty Financial—the Trump family's crypto venture—and facilitating a $2 billion Emirati investment using Trump stablecoins. The pardon followed a clear transactional pattern: Binance enriched Trump family businesses, hired Trump-connected lobbyists, and its founder received a presidential pardon. The pardon was Zhao's; Binance's own 2023 guilty plea was separate. The arrangement demonstrates how Trump's pardon power functions as a commodity available for purchase through his family's business ventures and political allies. The Zhao pardon exemplifies systematic corruption where legal accountability evaporates for those who financially benefit Trump's interests.
+Binance paid $450,000 to lobbying firm Checkmate Government Relations, run by Donald Trump Jr.'s ally Ches McDowell, for work in September 2025, weeks before Trump pardoned Binance founder Changpeng Zhao. Zhao had pleaded guilty in 2023 to failing to maintain an effective anti-money-laundering program. The lobbying campaign coincided with Binance forming a high-level task force to negotiate with World Liberty Financial—the Trump family's crypto venture—and facilitating a $2 billion Emirati investment using Trump stablecoins. The pardon was Zhao's; Binance's own 2023 guilty plea was separate.
+
+## Correction (2026-12-25)
+
+Statements that the pardon was bought are cut: no source shows a transaction. The filing lists "executive relief" as a lobbying subject.

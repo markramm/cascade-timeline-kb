@@ -13,7 +13,7 @@ connections:
 - Trump pardon power abuse
 - White-collar criminal networks
 date: 2025-05-02
-description: 'Trump''s pardons for white-collar criminals and January 6 defendants eliminated $1.3 billion in court-ordered restitution, impacting victims and taxpayers.'
+description: 'Trump''s pardons for white-collar criminals and January 6 defendants could cost victims and taxpayers an estimated $1.3 billion in restitution and fines, House Judiciary Committee Democrats said.'
 id: 2025-05-02--trump-pardons-eliminate-1b-restitution
 importance: 9
 location: 'Washington, D.C.'
@@ -44,6 +44,10 @@ tags:
 - justice-weaponization
 - white-collar-crime
 - judicial-abuse
-title: 'Trump Pardons Eliminate $1.3 Billion in Restitution, Costing Victims and Taxpayers'
+title: 'House Judiciary Democrats Estimate Trump Clemency Could Cost Victims and Taxpayers $1.3 Billion in Restitution and Fines'
 ---
-A House Judiciary Committee review revealed that Trump's pardons eliminated $1.3 billion in restitution from white-collar criminals and January 6 defendants. Notable cases include Todd Chrisley's $17.7 million tax fraud pardon, Carlos Watson's $36.7 million investor fraud clemency, and Lawrence Duran's $87 million Medicare fraud pardon. Only 15% of $3 million in Capitol riot damages had been recovered before these pardons.
+Democratic staff of the House Judiciary Committee estimated in a June 2025 memo that Trump's clemency for white-collar offenders and January 6 defendants could cost victims and taxpayers $1.3 billion in restitution, forfeiture and fines. Notable cases include Todd Chrisley's $17.3 million restitution order, Carlos Watson's $36.7 million investor fraud clemency, and Lawrence Duran's $87 million Medicare fraud commutation. Only 15% of $3 million in Capitol riot damages had been recovered before these pardons.
+
+## Correction (2026-12-25)
+
+The entry presented a Democratic staff estimate as a committee finding that restitution had been eliminated. The estimate also counts forfeiture and fines, and more than $676 million of the restitution had not been ordered by a court.
