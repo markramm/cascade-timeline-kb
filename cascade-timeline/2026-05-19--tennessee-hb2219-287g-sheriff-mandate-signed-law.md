@@ -4,7 +4,7 @@ id: 2026-05-19--tennessee-hb2219-287g-sheriff-mandate-signed-law
 previous_ids:
   - 2026-05-10--tennessee-hb2219-287g-sheriff-mandate-signed-law
 date: '2026-05-19'
-title: "Tennessee Governor Lee Signs HB2219, Requiring Each County Sheriff to Enter a 287(g) Agreement by Jan. 1, 2027"
+title: "Tennessee Governor Lee Signs HB2219, Requiring POST-Certified County Sheriffs to Enter 287(g) Agreements by Jan. 1, 2027"
 importance: 8
 status: confirmed
 source_published_date: '2026-05-26'
@@ -37,6 +37,24 @@ sources:
   title: "Texas SB 8 (89th Legislature), bill history"
   publisher: "Texas Legislature"
   tier: 1
+- url: https://www.capitol.tn.gov/Bills/114/Amend/HA1032.pdf
+  title: "HB2219, House Amendment 2 (HA1032), adopted April 20, 2026"
+  publisher: "Tennessee General Assembly"
+  tier: 1
+coverage:
+- url: https://theramm.substack.com/p/the-charge-is-always-something-else
+  title: "The Charge Is Always Something Else"
+corrections:
+- date: '2026-11-17'
+  was: The entry was dated before the signing, gave an earlier House vote figure, put an ordinal in the title, cited a Project 2025 page, gave earlier agency totals and spoke of county jails.
+  now: Date and id are set to the signing date in the bill history (earlier id kept in previous_ids), and those statements are removed.
+  why: The bill history dates the signature May 19, 2026.
+  found_by: earlier correction pass
+- date: '2026-12-26'
+  was: The title and body said the law requires each county sheriff to enter a 287(g) agreement, with no end date.
+  now: The requirement applies only to a sheriff who is POST-certified, and it ends Feb. 1, 2029.
+  why: The adopted House amendment, HA1032, states both limits.
+  found_by: investigation-conductor tick 1226i worker b
 tags:
 - immigration-enforcement
 - ice
@@ -257,14 +275,30 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-11-17'
+- id: c22
+  type: posture
+  value: POST-certified
+  qualifier: only
+  span: This subdivision (b)(1) only applies to a sheriff who is POST-certified.
+  url: https://www.capitol.tn.gov/Bills/114/Amend/HA1032.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c23
+  type: date
+  value: February 1, 2029
+  qualifier: terminates
+  span: Section 1 terminates on February 1, 2029, and the law in effect prior to this act's effective date must be restored.
+  url: https://www.capitol.tn.gov/Bills/114/Amend/HA1032.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
 ---
 
-Gov. Bill Lee signed HB2219 on 05/19/2026. It became Public Chapter 1015. The amendment that rewrote the bill requires, by January 1, 2027, the sheriff of each county to enter into an agreement under an available federal 287(g) program. The Senate passed it with 24 ayes and 7 nays. The legislature's summary of the amendment says a violation may result in the state withholding all funds of the state allotted to the sheriff's office or to the local government for use by the sheriff's office. The kind of law is a mandate to sign agreements.
+Gov. Bill Lee signed HB2219 on 05/19/2026. It became Public Chapter 1015. The amendment that rewrote the bill requires, by January 1, 2027, the sheriff of each county to enter into an agreement under an available federal 287(g) program. The Senate passed it with 24 ayes and 7 nays. The legislature's summary of the amendment says a violation may result in the state withholding all funds of the state allotted to the sheriff's office or to the local government for use by the sheriff's office. The requirement applies only to a sheriff who is POST-certified. It terminates on February 1, 2029. The kind of law is a mandate to sign agreements.
 
 WTVF reported that 69 of Tennessee's 95 counties were enrolled in 287(g) at the time, and quoted Davidson County Sheriff Daron Hall: "It's all politics."
 
-Other states enacted mandates of this kind earlier. Florida's law, approved June 17, 2022, requires each law enforcement agency that operates a county detention facility to enter into a written agreement with ICE by January 1, 2023. Texas SB 8, signed 06/20/2025 and effective January 1, 2026, says the sheriff of each county that operates a jail or contracts with a private vendor to operate one shall request and enter into an immigration law enforcement agreement. Tennessee's text speaks of the sheriff of each county, not only those who run jails, which is a difference in scope among these laws.
-
-## Correction (2026-11-17)
-
-Changed: date and id re-set to the signing date in the bill history (earlier id kept in `previous_ids`); the earlier House vote figure removed. Removed: the ordinal in the title, the Project 2025 page reference, the earlier agency totals, the statement about county jails.
+Other states enacted mandates of this kind earlier. Florida's law, approved June 17, 2022, requires each law enforcement agency that operates a county detention facility to enter into a written agreement with ICE by January 1, 2023. Texas SB 8, signed 06/20/2025 and effective January 1, 2026, says the sheriff of each county that operates a jail or contracts with a private vendor to operate one shall request and enter into an immigration law enforcement agreement. Tennessee's requirement does not turn on running a jail; it turns on the sheriff being POST-certified, which is a difference in scope among these laws.

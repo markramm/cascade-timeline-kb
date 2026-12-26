@@ -2,57 +2,157 @@
 type: timeline_event
 id: 2025-02-11--vance-paris-ai-summit-rejects-ai-safety-for-opportunity-excessive-regulation-could-kill-industry
 date: '2025-02-11'
-title: "VP Vance at Paris AI Action Summit Rejects 'AI Safety' for 'AI Opportunity'; Warns 'Excessive Regulation Could Kill' the Industry; Lays Out Four-Pillar AI-Dominance Agenda"
+title: Vance Tells Paris AI Summit He Is There to Talk 'AI Opportunity,' Not 'AI Safety,' and Warns Excessive Regulation Could Kill the Industry
 importance: 7
 status: confirmed
 tags:
-  - artificial-intelligence
-  - ai-deregulation
-  - vance-jd
-  - tech-right
-  - surveillance-industrial-complex
-  - crypto-christology
-  - second-sermon
-  - regulatory-capture
+- artificial-intelligence
+- ai-deregulation
+- vance-jd
+- tech-right
 actors:
-  - J.D. Vance
-  - Donald Trump
-  - European Union
-  - Emmanuel Macron
+- J.D. Vance
+- Donald Trump
+- European Union
+- Emmanuel Macron
 sources:
-  - title: "Remarks by the Vice President at the Artificial Intelligence Action Summit in Paris, France"
-    url: https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france
-    publisher: The American Presidency Project (White House transcript)
-    date: '2025-02-11'
-    tier: 1
-  - title: "Excessive regulation could 'kill' AI industry, JD Vance tells government leaders at Paris summit"
-    url: https://www.cnn.com/2025/02/11/tech/jd-vance-ai-regulation-paris-intl
-    publisher: CNN Business
-    date: '2025-02-11'
-    tier: 1
-  - title: "Vance rails against 'excessive' regulation at Paris AI summit"
-    url: https://www.pbs.org/newshour/politics/vance-rails-against-excessive-regulation-at-paris-ai-summit
-    publisher: PBS NewsHour
-    date: '2025-02-11'
-    tier: 1
+- title: Remarks by the Vice President at the Artificial Intelligence Action Summit in Paris, France
+  url: https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-the-artificial-intelligence-action-summit-paris-france
+  publisher: The American Presidency Project (White House transcript)
+  date: '2025-02-11'
+  tier: 1
+- title: Excessive regulation could 'kill' AI industry, JD Vance tells government leaders at Paris summit
+  url: https://www.cnn.com/2025/02/11/tech/jd-vance-ai-regulation-paris-intl
+  publisher: CNN Business
+  date: '2025-02-11'
+  tier: 1
+- title: Vance rails against 'excessive' regulation at Paris AI summit
+  url: https://www.pbs.org/newshour/politics/vance-rails-against-excessive-regulation-at-paris-ai-summit
+  publisher: PBS NewsHour
+  date: '2025-02-11'
+  tier: 1
+- title: 'Read: JD Vance''s full speech on AI and the EU'
+  url: https://spectator.com/article/read-jd-vances-full-speech-on-ai-and-the-eu/
+  publisher: The Spectator
+  date: 2025-02
+  tier: 2
 coverage:
-  - url: https://theramm.substack.com/p/augustine-against-augustine
-    title: "Augustine Against Augustine"
+- url: https://theramm.substack.com/p/augustine-against-augustine
+  title: Augustine Against Augustine
 corrections:
 - date: '2026-12-25'
-  note: "Removed 'the popes who teach AI ethics' as a target of Thiel's lectures. The phrase is ours; the published 2025 excerpts do not have him speaking about a pope and AI. His criticism of Leo XIV over AI dates from June 2026."
+  note: Removed 'the popes who teach AI ethics' as a target of Thiel's lectures. The phrase is ours; the published 2025 excerpts do not have him speaking about a pope and AI. His criticism of Leo XIV over AI dates from June 2026.
+- date: '2026-12-26'
+  was: Vance rejected AI safety and called for removing safety and oversight constraints.
+  now: He said he was not there to talk about AI safety but about AI opportunity, and later that this did not mean all concerns about safety go out the window.
+  why: White House transcript at the American Presidency Project.
+  found_by: research worker, investigation tick 1226i, 2026-12-26
+- date: '2026-12-26'
+  was: The speech laid out an 'AI dominance' agenda.
+  now: The transcript does not use the word 'dominance'.
+  why: White House transcript.
+  found_by: research worker, investigation tick 1226i, 2026-12-26
+- date: '2026-12-26'
+  was: The entry presented the speech as a counter to Pope Leo XIV, as the Thiel framing of AI-safety researchers, and as the policy behind defense-AI concentration and the Iran war.
+  now: Those comparisons are removed. No source read ties the speech to them.
+  why: Vance did not mention them in the speech; Leo XIV was not yet pope on the date.
+  found_by: research worker, investigation tick 1226i, 2026-12-26
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: February 11, 2025
+  qualifier: ''
+  span: US Vice President JD Vance speaks at the Artificial Intelligence Action Summit in Paris on February 11, 2025.
+  url: https://www.cnn.com/2025/02/11/tech/jd-vance-ai-regulation-paris-intl
+  read: fetched
+  source_kind: secondary
+- id: c2
+  type: quote
+  value: I'm not here this morning to talk about AI safety, which was the title of the conference a couple of years ago. I'm here to talk about AI opportunity
+  qualifier: ''
+  span: I’m not here this morning to talk about AI safety, which was the title of the conference a couple of years ago. I’m here to talk about AI opportunity.
+  url: https://spectator.com/article/read-jd-vances-full-speech-on-ai-and-the-eu/
+  read: fetched
+  source_kind: secondary
+- id: c11
+  type: figure
+  value: four
+  qualifier: ''
+  span: I’d like to make four main points today.
+  url: https://spectator.com/article/read-jd-vances-full-speech-on-ai-and-the-eu/
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: quote
+  value: excessive regulation of the AI sector could kill a transformative industry just as it’s taking off
+  qualifier: ''
+  span: Number two, we believe that excessive regulation of the AI sector could kill a transformative industry just as it’s taking off,
+  url: https://spectator.com/article/read-jd-vances-full-speech-on-ai-and-the-eu/
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: quote
+  value: gold standard worldwide
+  qualifier: ''
+  span: Number one, this administration will ensure that American AI technology continues to be the gold standard worldwide
+  url: https://spectator.com/article/read-jd-vances-full-speech-on-ai-and-the-eu/
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: quote
+  value: AI must remain free from ideological bias
+  qualifier: ''
+  span: Number three, we feel very strongly that AI must remain free from ideological bias and that American AI will not be co-opted into a tool for authoritarian censorship.
+  url: https://spectator.com/article/read-jd-vances-full-speech-on-ai-and-the-eu/
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: quote
+  value: pro-worker growth path
+  qualifier: ''
+  span: And finally, number four, the Trump administration will maintain a pro-worker growth path for AI so it can be a potent tool for job creation in the United States
+  url: https://spectator.com/article/read-jd-vances-full-speech-on-ai-and-the-eu/
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: quote
+  value: that all concerns about safety go out the window
+  qualifier: ''
+  span: that all concerns about safety go out the window,
+  url: https://spectator.com/article/read-jd-vances-full-speech-on-ai-and-the-eu/
+  read: fetched
+  source_kind: secondary
+- id: c8
+  type: quote
+  value: whether that safety regulation is for the benefit of our people
+  qualifier: ''
+  span: And when a massive incumbent comes to us asking us for safety regulations, we’d ought to ask whether that safety regulation is for the benefit of our people or whether it’s for the benefit of the incumbent
+  url: https://spectator.com/article/read-jd-vances-full-speech-on-ai-and-the-eu/
+  read: fetched
+  source_kind: secondary
+- id: c9
+  type: quote
+  value: prevent discrimination by AI systems
+  qualifier: ''
+  span: Vance’s address followed the repeal by Trump last month of a sweeping executive order signed by former President Joe Biden that set out actions to manage AI’s national security risks and prevent discrimination by AI systems, among other goals.
+  url: https://www.cnn.com/2025/02/11/tech/jd-vance-ai-regulation-paris-intl
+  read: fetched
+  source_kind: secondary
+- id: c10
+  type: figure
+  value: '60'
+  qualifier: ''
+  span: The U.S. was noticeably absent from an international document signed by more than 60 nations, including China, making the Trump administration an outlier in a global pledge to promote responsible AI development. The United Kingdom also declined to sign the pledge.
+  url: https://www.pbs.org/newshour/politics/vance-rails-against-excessive-regulation-at-paris-ai-summit
+  read: fetched
+  source_kind: secondary
 ---
 
-On February 11, 2025, Vice President JD Vance delivered the Trump administration's signature AI-policy address at the **Artificial Intelligence Action Summit in Paris**, reframing the international AI agenda from *safety* to *opportunity* and *dominance*. The speech's defining line: **"I'm not here this morning to talk about AI safety, which was the title of the conference a couple of years ago. I'm here to talk about AI opportunity."** Vance warned that **"excessive regulation of the AI sector could kill a transformative industry just as it's taking off,"** and declared, **"The United States of America is the leader in AI, and our administration plans to keep it that way."**
+Vice President JD Vance addressed the Artificial Intelligence Action Summit in Paris on February 11, 2025. "I'm not here this morning to talk about AI safety, which was the title of the conference a couple of years ago. I'm here to talk about AI opportunity," he said.
 
-Vance laid out **four administration priorities** for AI: (1) American AI technology must remain **"the gold standard worldwide"**; (2) avoid **"excessive regulation"**; (3) **"AI must remain free from ideological bias"** and never restrict "our citizens' right to free speech"; (4) a **"pro-worker growth path"** promising "higher wages, better benefits." The address was a pointed rejection of European-style precautionary AI regulation and followed Trump's rescission (January 2025) of President Biden's October 2023 AI executive order — which had emphasized safety, oversight, and anti-discrimination — in favor of an "AI dominance" framing (White House transcript via the American Presidency Project; CNN; PBS).
+Vance made four points. The administration would ensure American AI technology remained the "gold standard worldwide." He said "excessive regulation of the AI sector could kill a transformative industry just as it's taking off." He said "AI must remain free from ideological bias." And the administration would keep a "pro-worker growth path" for AI.
 
-**Structural significance — the documented Vance-on-AI record, and the deregulation posture his own Pope would later condemn.** This is the load-bearing entry establishing what Vance *actually said and did* on AI, distinct from the analytical framing built on top of it. Three connections:
+He warned that when a large incumbent asks for safety regulation, officials ought to ask whether it is for the benefit of the public or of the incumbent. Near the end he said this did not mean "that all concerns about safety go out the window."
 
-1. **The Vance side of the Pope-vs-tech-right confrontation.** Fifteen months later, [[2026-05-25--pope-leo-xiv-magnifica-humanitas-encyclical-disarm-ai-concentration-tech-power|Leo XIV's first encyclical]] called to "disarm" AI from "logics of domination" and condemned "the concentration of technological power among a handful of corporations." Vance's Paris agenda is the documented antithesis: a Catholic Vice President publicly championing AI *dominance* and the removal of the safety/oversight constraints the encyclical later elevated to magisterial teaching. The cross-pressure is structural, not a direct exchange — Paris (Feb 2025) precedes the encyclical (May 2026) — but it is the concrete record behind "Vance cross-pressured by his own Pope." NOTE: Vance did not address the Pope or Catholic teaching at Paris; the juxtaposition is RAMM's framing, anchored to what Vance verifiably said.
-
-2. **The "AI safety researcher as luddite" framing, in office.** [[crypto-christology-as-legitimation-layer]] documents Thiel's 2025 Antichrist lectures, in which people who would slow technology, among them the AI-safety researcher Eliezer Yudkowsky, are "legionnaires of the Antichrist." Vance's "I'm not here to talk about AI safety... I'm here to talk about AI opportunity" is, in our reading, the same framing stated from the podium of US power — the safety/precaution posture recast as the thing to be cleared away.
-
-3. **The deregulation that the wartime-AI buildout runs on.** The "remove excessive regulation / AI dominance" posture is the policy environment in which the defense-AI concentration documented across the [[six-layer-thiel-network-vertical-stack-23-year-first|six-layer stack]] and the Iran war-demo ([[iran-war-2026-timeline-synthesis-defense-ai-validating-event]]) proceeds.
-
-NOTE — discipline: all four pillars and the headline quotes are verbatim from the White House transcript (tier-1), corroborated by CNN/PBS. Documented = what Vance said at Paris + the Biden-EO rescission context. Analytical = the Pope-confrontation and antichrist-as-luddite readings (flagged as RAMM framing). The "free from ideological bias / free speech" pillar is Vance's stated rationale; whether it functions as content-neutral or as its own ideological program is a separate analytical question not resolved here.
+The speech followed Trump's repeal in January of Joe Biden's executive order on AI, which CNN described as setting out actions to manage national security risks and prevent discrimination by AI systems. The United States did not sign the summit's international statement on AI, which more than 60 nations signed, including China. The United Kingdom also declined.

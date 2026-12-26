@@ -48,7 +48,7 @@ sources:
     tier: 2
 related_events:
   - 2026-07-14--merrillville-in-tables-rescission-defies-rokita
-  - 2026-05-09--tennessee-hb2219-287g-mandatory-sheriff-enrollment-awaiting-signature
+  - 2026-05-19--tennessee-hb2219-287g-sheriff-mandate-signed-law
 coverage:
   - daily-capture-reports/detention/2026-09-01--monroe-county-in-rokita-marte-consent-decree-ice-detainer-oct27-hearing.md
 claims:
