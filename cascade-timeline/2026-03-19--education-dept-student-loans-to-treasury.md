@@ -2,49 +2,141 @@
 type: timeline_event
 id: 2026-03-19--education-dept-student-loans-to-treasury
 date: '2026-03-19'
-title: Education Dept Announces Transfer of $1.6 Trillion Student Loan Portfolio to Treasury
-importance: 9
+title: Education Department agrees to hand Treasury collection of defaulted student loans, with later phases planned for the rest of the portfolio
+importance: 8
 actors:
 - Linda McMahon
 - Scott Bessent
 - Department of Education
-- Treasury Department
+- Department of the Treasury
 tags:
 - education
-- institutional-capture
 - student-loans
 - agency-dismantling
-sources:
-- title: Education Dept. to transfer $1.6 trillion in student loans to Treasury in dismantling push
-  url: https://www.washingtonpost.com/education/2026/03/19/education-department-student-loans-treasury-transfer/
-  outlet: Washington Post
-  date: '2026-03-19'
-  tier: 1
-- title: Student loan portfolio headed to Treasury as Education Department dismantled
-  url: https://www.npr.org/2026/03/19/student-loans-treasury-education-department/
-  outlet: NPR
-  date: '2026-03-19'
-  tier: 1
-- title: Education Department begins transferring student loan servicing to Treasury
-  url: https://federalnewsnetwork.com/education/2026/03/education-department-student-loans-treasury/
-  outlet: Federal News Network
-  date: '2026-03-19'
-  tier: 1
-- title: McMahon announces plan to 'break up' Education Department, send loans to Treasury
-  url: https://thehill.com/homenews/education/mcmahon-education-department-breakup-treasury-loans/
-  outlet: The Hill
-  date: '2026-03-19'
-  tier: 1
-status: confirmed
 capture_lanes:
 - Institutional Capture
-- Regulatory Capture
+sources:
+- title: Federal Student Assistance Partnership announcement
+  url: https://home.treasury.gov/news/press-releases/sb0419
+  outlet: U.S. Department of the Treasury
+  date: '2026-03-19'
+  tier: 1
+- title: 'Fact Sheet: Federal Student Assistance Partnership'
+  url: https://home.treasury.gov/system/files/136/Fact-Sheet-Department-of-Education-and-Department-of-the-Treasury.pdf
+  outlet: U.S. Department of the Treasury
+  date: '2026-03-19'
+  tier: 1
+- title: Transition of Servicing Defaulted Federal Student Loans to the Department of the Treasury (R48962)
+  url: https://www.everycrsreport.com/reports/R48962.html
+  outlet: Congressional Research Service
+  date: '2026-05-29'
+  tier: 1
+- title: Treasury Department begins taking over federal student loans from Education Department
+  url: https://pbs.org/newshour/politics/treasury-department-begins-taking-over-federal-student-loans-from-education-department
+  outlet: PBS News (AP)
+  date: '2026-03-19'
+  tier: 2
+status: confirmed
+event_date_claim: c1
+corrections:
+- date: '2026-12-27'
+  was: The title and body said the department would transfer its entire $1.6 trillion student loan portfolio to Treasury.
+  now: The first phase covers collection on defaulted loans, about $180 billion of a $1.7 trillion portfolio. Treasury is to take on non-defaulted loans later, to the extent practicable and permitted by law.
+  why: https://home.treasury.gov/news/press-releases/sb0419 and https://pbs.org/newshour/politics/treasury-department-begins-taking-over-federal-student-loans-from-education-department
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: The entry said 10 interagency agreements would move more than 100 grant programs and called the move the most consequential unilateral restructuring of a department in modern history.
+  now: Both are cut; no source read carries them. The department says it keeps all statutory responsibilities.
+  why: https://home.treasury.gov/system/files/136/Fact-Sheet-Department-of-Education-and-Department-of-the-Treasury.pdf
+  found_by: editorial verification, 2026-12-27
+claims:
+- id: c1
+  type: date
+  value: March 19, 2026
+  qualifier: ''
+  span: On March 19, 2026, ED and Treasury entered into an interagency agreement
+  url: https://www.everycrsreport.com/reports/R48962.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: quote
+  value: operational responsibility for collecting on defaulted Federal student loan debt
+  qualifier: ''
+  span: Treasury will assume operational responsibility for collecting on defaulted Federal student loan debt
+  url: https://home.treasury.gov/news/press-releases/sb0419
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: quote
+  value: to the extent practicable and permitted by law
+  qualifier: ''
+  span: over non-defaulted Federal student loan debt, to the extent practicable and permitted by law
+  url: https://home.treasury.gov/news/press-releases/sb0419
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: figure
+  value: $180 billion
+  qualifier: about
+  span: Those loans add up to about $180 billion, or 11% of the government’s $1.7 trillion student loan portfolio.
+  url: https://pbs.org/newshour/politics/treasury-department-begins-taking-over-federal-student-loans-from-education-department
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: figure
+  value: $1.7 trillion
+  qualifier: ''
+  span: Those loans add up to about $180 billion, or 11% of the government’s $1.7 trillion student loan portfolio.
+  url: https://pbs.org/newshour/politics/treasury-department-begins-taking-over-federal-student-loans-from-education-department
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: quote
+  value: breaking up the Federal education bureaucracy
+  qualifier: ''
+  span: historic step toward breaking up the Federal education bureaucracy
+  url: https://home.treasury.gov/news/press-releases/sb0419
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: quote
+  value: will maintain all statutory responsibilities including policy development
+  qualifier: ''
+  span: will maintain all statutory responsibilities including policy development.
+  url: https://home.treasury.gov/system/files/136/Fact-Sheet-Department-of-Education-and-Department-of-the-Treasury.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c8
+  type: quote
+  value: does not set forth a specific timeline
+  qualifier: ''
+  span: it does not set forth a specific timeline for when any of the phases, including Phase 1, are to be implemented.
+  url: https://www.everycrsreport.com/reports/R48962.html
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+verification: source-verified
 ---
 
-On March 19, 2026, the Department of Education announced it would transfer its entire $1.6 trillion student loan portfolio to the Treasury Department — the largest single step yet in the Trump administration's campaign to dismantle the Education Department. Education Secretary Linda McMahon declared the move part of a plan to "break up the federal education bureaucracy," framing the transfer as an efficiency measure that would consolidate financial management under Treasury Secretary Scott Bessent.
+On March 19, 2026, the Education Department and the Treasury Department signed an interagency agreement on federal student aid. Under it, Treasury takes on "operational responsibility for collecting on defaulted Federal student loan debt." The Associated Press reported that those loans add up to about $180 billion of a $1.7 trillion portfolio.
 
-The transfer would proceed in phases. Treasury would first assume responsibility for the 9.2 million borrowers currently in default, then take over servicing for the much larger population of non-defaulted borrowers, and finally absorb administration of the Free Application for Federal Student Aid (FAFSA). The student loan transfer was one component of 10 interagency agreements that would redistribute more than 100 grant programs currently housed in the Education Department to other federal agencies.
+Later phases are to give Treasury a role over loans that are not in default, "to the extent practicable and permitted by law." The agencies also said they would look for ways for Treasury to support other student aid functions, including the application for federal aid.
 
-Critics warned that the transfer would cause massive disruption for tens of millions of borrowers and that Treasury lacked the institutional expertise to manage a consumer lending portfolio of this scale and complexity. Student loan servicing required specialized knowledge of income-driven repayment plans, disability discharge processes, public service loan forgiveness, and dozens of other programs — none of which fell within Treasury's traditional competencies. Legal experts questioned whether the transfer could be accomplished without congressional authorization, as the department's loan servicing authority was established by statute.
+Education Secretary Linda McMahon called the agreement a step toward "breaking up the Federal education bureaucracy." The agencies' fact sheet says the Education Department "will maintain all statutory responsibilities including policy development." The Associated Press reported that some opponents say federal law requires the Education Department to oversee student loans.
 
-The announcement marked a watershed in the administration's approach to federal restructuring. Rather than seeking congressional approval to close the Education Department — a goal Republican presidents had articulated since the Reagan era but never achieved through legislation — the Trump administration was effectively dismantling it through executive action, parceling out its functions to agencies across the government. Democrats and education advocates described the move as the most consequential unilateral restructuring of a Cabinet department in modern American history.
+A Congressional Research Service report later said the agreement "does not set forth a specific timeline" for any of the phases.

@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-03-28--no-kings-iii-protest-planned-march
 date: '2026-03-28'
-title: No Kings III Protest Announced for March 28 as Movement Plans Third Nationwide Mobilization
+title: "Superseded: No Kings March 28 Events Announced"
 importance: 7
 actors:
 - No Kings Movement
@@ -36,16 +36,17 @@ sources:
   outlet: American Association of University Professors
   date: '2026-03-05'
   tier: 2
-status: reported
+status: superseded
 capture_lanes:
 - Democratic Erosion
 - Executive Power Expansion
+corrections:
+- date: '2026-12-27'
+  was: "Dated an early-March announcement to the day of the protests and gave earlier turnout figures without saying whose they were."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1226r entry rebuild"
+superseded_by: 2026-03-18--no-kings-iii-3000-events-confirmed
+gate_note: Same event as the surviving entry; body cut 2026-12-27.
 ---
 
-In the first week of March 2026, organizers formally announced the third installment of the No Kings protest series — "No Kings III" — scheduled for March 28, 2026, across cities, towns, and suburbs in every U.S. state. The announcement came amid escalating concerns over immigration enforcement shootings and the administration's continued expansion of executive power.
-
-The No Kings movement had grown into one of the largest recurring protest movements in American history. The June 2025 inaugural event drew more than five million participants nationwide, followed by the October 2025 edition which drew over seven million across at least 2,700 simultaneous events. The March 28 mobilization was expected to surpass both prior turnouts.
-
-Organizers framed the March action around multiple grievances: ICE agents shooting civilians during immigration enforcement operations, rapidly rising costs of living, threats to families from mass deportation, and the administration's consolidation of executive power without democratic accountability. The movement's messaging — "America does not belong to strongmen, greedy billionaires, or those who rule through fear" — spoke directly to concerns about authoritarian drift.
-
-Supporting organizations included Indivisible chapters nationwide, the New York Civil Liberties Union, the American Association of University Professors, and hundreds of local civic groups. The No Kings organization had also launched immigration observer trainings, with 260,000 people completing the program by March 2026, equipping volunteers to monitor and document immigration enforcement operations in their communities.
+Superseded. See [[2026-03-18--no-kings-iii-3000-events-confirmed]].

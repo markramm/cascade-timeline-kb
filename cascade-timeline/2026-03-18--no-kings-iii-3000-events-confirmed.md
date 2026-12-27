@@ -2,47 +2,157 @@
 type: timeline_event
 id: 2026-03-18--no-kings-iii-3000-events-confirmed
 date: '2026-03-18'
-title: No Kings Coalition Confirms 3,000+ Events for March 28, Targeting 9 Million Participants
-importance: 9
+title: No Kings organizers report more than 3,000 events planned for March 28
+importance: 8
 actors:
-- No Kings Movement
+- No Kings coalition
 - Indivisible
 - MoveOn
 - ACLU
-- AFT
-- NEA
+- American Federation of Teachers
+- National Education Association
 - SEIU
 tags:
 - protest
-- democratic-resistance
 - mass-mobilization
 - civil-society
+capture_lanes:
+- Democratic Erosion
 sources:
-- title: No Kings III Organizers Confirm Over 3,000 Events, Aim for Largest Protest in US History
-  url: https://www.commondreams.org/news/no-kings-iii-3000-events-march-28
+- title: 3,000+ No Kings Protests to 'Reject Corruption, Senseless War, and Division' on March 28
+  url: https://www.commondreams.org/news/no-kings-2026
   outlet: Common Dreams
   date: '2026-03-18'
   tier: 2
-- title: March 28 No Kings III Event Map and RSVP
-  url: https://nokings.org/march-28
-  outlet: NoKings.org
-  date: '2026-03-18'
+- title: More Than 3000 No Kings Events are Planned for March 28, Including One in Downtown Amherst
+  url: https://www.amherstindy.org/2026/03/27/more-than-3000-no-kings-events-are-planned-for-march-28-including-one-in-downtown-amherst/
+  outlet: Amherst Indy
+  date: '2026-03-27'
+  tier: 3
+- title: '''No Kings!'' 8 Million Rally Against Trump in Largest Single-Day Protest in US History'
+  url: https://www.commondreams.org/news/no-kings-nationwide-rallies
+  outlet: Common Dreams
+  date: '2026-03-28'
   tier: 2
-- title: No Kings Movement Sets Sights on Historic Turnout for Third National Mobilization
-  url: https://www.reuters.com/world/us/no-kings-movement-targets-9-million-march-28-2026-03-18/
-  outlet: Reuters
-  date: '2026-03-18'
-  tier: 1
 status: confirmed
-capture_lanes:
-- Democratic Erosion
-- Executive Power Expansion
+event_date_claim: c1
+corrections:
+- date: '2026-12-27'
+  was: The title and body said organizers set a target of 9 million participants.
+  now: No source read for this date states a target; it is cut.
+  why: https://www.commondreams.org/news/no-kings-2026
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: The entry listed 260,000 trained observers, legal observer networks in all 50 states, a unified list of demands, and events confirmed in all 50 states as of March 18.
+  now: The March 18 report carries none of these; they are cut. The event count was planned events, not attendance.
+  why: https://www.commondreams.org/news/no-kings-2026
+  found_by: editorial verification, 2026-12-27
+claims:
+- id: c1
+  type: date
+  value: Mar 18, 2026
+  qualifier: ''
+  span: Mar 18, 2026 As President Donald Trump on Wednesday continued to wage war on Iran
+  url: https://www.commondreams.org/news/no-kings-2026
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: figure
+  value: more than 3,000 events
+  qualifier: ''
+  span: As of Wednesday, just 10 days away from the upcoming mobilization, more than 3,000 events are planned.
+  url: https://www.commondreams.org/news/no-kings-2026
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c10
+  type: figure
+  value: 10 days
+  qualifier: ''
+  span: As of Wednesday, just 10 days away from the upcoming mobilization, more than 3,000 events are planned.
+  url: https://www.commondreams.org/news/no-kings-2026
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: figure
+  value: 2,100
+  qualifier: ''
+  span: There were more than 2,100 demonstrations during the coalition's first day of action last June.
+  url: https://www.commondreams.org/news/no-kings-2026
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: figure
+  value: over 2,700
+  qualifier: ''
+  span: over 2,700 events were held last October.
+  url: https://www.commondreams.org/news/no-kings-2026
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: quote
+  value: ACLU, American Federation of Teachers
+  qualifier: ''
+  span: across the country include ACLU, American Federation of Teachers, Common Defense, 50501, Human Rights Campaign, Indivisible, League of Conservation Voters, MoveOn, National Education Association, National Nurses United, Public Citizen, SEIU, United We Dream, among others.
+  url: https://www.amherstindy.org/2026/03/27/more-than-3000-no-kings-events-are-planned-for-march-28-including-one-in-downtown-amherst/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: figure
+  value: 8 million
+  qualifier: ''
+  span: Organizers called it "the largest single-day nationwide demonstrations in US history," with an estimate 8 million people coming out for events in communities and cities nationwide.
+  url: https://www.commondreams.org/news/no-kings-nationwide-rallies
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: figure
+  value: more than 3,300
+  qualifier: ''
+  span: The rally in Minneapolis was one of more than 3,300 No Kings events across the US and internationally
+  url: https://www.commondreams.org/news/no-kings-nationwide-rallies
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c9
+  type: date
+  value: March 28
+  qualifier: ''
+  span: The March 28 mobilization is the next step in this growing movement
+  url: https://www.amherstindy.org/2026/03/27/more-than-3000-no-kings-events-are-planned-for-march-28-including-one-in-downtown-amherst/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c8
+  type: quote
+  value: were not available as of this writing
+  qualifier: ''
+  span: Attendance estimates for Saturday's No Kings protests were not available as of this writing.
+  url: https://www.commondreams.org/news/no-kings-nationwide-rallies
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+verification: source-verified
 ---
 
-On March 18, 2026, the No Kings Coalition announced that more than 3,000 events had been confirmed across all 50 states for the March 28 day of action, with organizers setting an explicit target of 9 million participants. If achieved, it would constitute the largest single-day protest in United States history, surpassing the estimated 7 million who joined the October 2025 No Kings II mobilization.
+On March 18, 2026, the No Kings day of action on March 28 was 10 days away, with more than 3,000 events planned. There had been more than 2,100 demonstrations on the coalition's first day of action, in June 2025, and over 2,700 events in October 2025.
 
-The coalition backing the protests had grown into a broad alliance of progressive organizations spanning labor, civil rights, education, and immigrant advocacy. Confirmed coalition partners included Indivisible, MoveOn, the ACLU, the American Federation of Teachers, the National Education Association, SEIU, National Nurses United, United We Dream, Public Citizen, the Human Rights Campaign, and the League of Conservation Voters. The breadth of the coalition reflected how opposition to the administration's policies had united constituencies that did not always coordinate at this scale.
+The organizing groups included the ACLU, the American Federation of Teachers, Indivisible, MoveOn, the National Education Association and SEIU, among others.
 
-Organizers emphasized the infrastructure undergirding the mobilization. The No Kings movement had trained more than 260,000 immigration observers, established formal de-escalation protocols at every major event site, and coordinated with legal observer networks in all 50 states. Solidarity schools and teach-ins had been running for weeks in advance, and event marshals had completed standardized safety training through Indivisible's rapid-response network.
-
-The March 28 protests were being organized around a unified set of demands: an end to ICE enforcement operations that had killed civilians, reversal of DOGE-driven federal workforce dismantling, restoration of congressional authority over war powers amid the Iran conflict, and accountability for executive overreach. The movement's slogan — "No Kings" — had become shorthand for a broad-based democratic resistance that organizers described as the most sustained civic mobilization since the civil rights era.
+What happened next: organizers put turnout on March 28 at an estimate of 8 million people. The rally in Minneapolis was one of more than 3,300 No Kings events in the United States and abroad. Attendance estimates from outside the organizers "were not available as of this writing," Common Dreams wrote that day.
