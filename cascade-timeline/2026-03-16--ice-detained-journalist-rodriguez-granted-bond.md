@@ -191,6 +191,6 @@ Her lawyers alleged that officers had no warrant and that ICE was retaliating ag
 
 Rodriguez fled Colombia in 2021 after death threats connected to her reporting. She had applied for asylum in the United States.
 
-ICE reserved the right to appeal the bond but did not do so. She was released on March 19 ([[2026-03-19--estefany-rodriguez-released-ice-custody]]).
+ICE reserved the right to appeal the bond but did not do so. She was released on March 19.
 
 Her lawyers had also challenged the detention in federal court. U.S. District Judge Eli Richardson dismissed that petition on Sept. 9, 2026. He held that her release made the request for release moot, and that the other relief she sought was not properly sought.

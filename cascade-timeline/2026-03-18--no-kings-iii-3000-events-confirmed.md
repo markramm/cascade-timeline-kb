@@ -34,9 +34,19 @@ sources:
   outlet: Common Dreams
   date: '2026-03-28'
   tier: 2
+- title: Minnesota serves as the flagship for nationwide 'No Kings' protests against Trump
+  url: https://abc7.com/post/no-kings-protests-today-bruce-springsteen-perform-streets-minneapolis-st-paul-minnesota-protest/18795613/
+  outlet: ABC7 (Associated Press)
+  date: '2026-03-28'
+  tier: 1
 status: confirmed
 event_date_claim: c1
 corrections:
+- date: '2026-12-27'
+  was: The body said the rally in Minneapolis was one of the March 28 events, meaning the flagship rally.
+  now: The flagship rally was at the Minnesota Capitol in St. Paul.
+  why: https://abc7.com/post/no-kings-protests-today-bruce-springsteen-perform-streets-minneapolis-st-paul-minnesota-protest/18795613/
+  found_by: editorial verification, 2026-12-27
 - date: '2026-12-27'
   was: The title and body said organizers set a target of 9 million participants.
   now: No source read for this date states a target; it is cut.
@@ -122,7 +132,7 @@ claims:
   type: figure
   value: more than 3,300
   qualifier: ''
-  span: The rally in Minneapolis was one of more than 3,300 No Kings events across the US and internationally
+  span: one of more than 3,300 No Kings events across the US and internationally
   url: https://www.commondreams.org/news/no-kings-nationwide-rallies
   read: fetched
   source_kind: secondary
@@ -148,6 +158,36 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-27'
+- id: c11
+  type: quote
+  value: "national flagship event"
+  qualifier: ''
+  span: "they've designated the rally at the Minnesota Capitol in St. Paul as the national flagship event"
+  url: https://abc7.com/post/no-kings-protests-today-bruce-springsteen-perform-streets-minneapolis-st-paul-minnesota-protest/18795613/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c14
+  type: figure
+  value: "100,000"
+  qualifier: ''
+  span: "Minnesota organizers have told state officials they expect 100,000 people could converge on the Capitol grounds"
+  url: https://abc7.com/post/no-kings-protests-today-bruce-springsteen-perform-streets-minneapolis-st-paul-minnesota-protest/18795613/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c15
+  type: figure
+  value: "over 200,000"
+  qualifier: ''
+  span: "The flagship No Kings rally in Saint Paul, which organizers Indivisible estimated drew over 200,000 demonstrators"
+  url: https://www.commondreams.org/news/no-kings-nationwide-rallies
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
 verification: source-verified
 ---
 
@@ -155,4 +195,6 @@ On March 18, 2026, the No Kings day of action on March 28 was 10 days away, with
 
 The organizing groups included the ACLU, the American Federation of Teachers, Indivisible, MoveOn, the National Education Association and SEIU, among others.
 
-What happened next: organizers put turnout on March 28 at an estimate of 8 million people. The rally in Minneapolis was one of more than 3,300 No Kings events in the United States and abroad. Attendance estimates from outside the organizers "were not available as of this writing," Common Dreams wrote that day.
+The national flagship rally was set for the Minnesota Capitol in St. Paul. The Associated Press reported that Minnesota organizers had told state officials they expected 100,000 people. Indivisible, an organizer, later estimated that the St. Paul rally drew over 200,000.
+
+What happened next: organizers put turnout on March 28 at an estimate of 8 million people. There were more than 3,300 No Kings events in the United States and abroad. Attendance estimates from outside the organizers "were not available as of this writing," Common Dreams wrote that day.

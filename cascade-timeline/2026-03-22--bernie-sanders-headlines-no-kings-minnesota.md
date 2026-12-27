@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-03-22--bernie-sanders-headlines-no-kings-minnesota
 date: '2026-03-22'
-title: Sanders Confirmed as Headliner for Flagship No Kings Rally at Minnesota State Capitol
+title: "Superseded: Flagship No Kings Rally in St. Paul Announced"
 importance: 8
 actors:
 - Bernie Sanders
@@ -39,15 +39,16 @@ sources:
   outlet: MPR News
   date: '2026-03-22'
   tier: 2
-status: confirmed
+status: superseded
 capture_lanes:
 - Democratic Erosion
+corrections:
+- date: '2026-12-27'
+  was: "Folded into the No Kings entry. No source read supports the March 22 date, and organizers told AP they expected 100,000 people, not hundreds of thousands."
+  now: "Superseded; unsourced readings removed."
+  found_by: "tick 1227e entry rebuild"
+superseded_by: 2026-03-18--no-kings-iii-3000-events-confirmed
+gate_note: Same event as the surviving entry; body cut 2026-12-27.
 ---
 
-On March 22, 2026, organizers confirmed that Sen. Bernie Sanders would headline the flagship No Kings rally at the Minnesota State Capitol on March 28. The event was positioned as the centerpiece of the nationwide day of protest, with Minnesota chosen for its significance as the epicenter of the ICE enforcement killings that had catalyzed the movement.
-
-The rally lineup reflected the convergence of elected officials, labor leaders, cultural figures, and activist organizations that had come to define the No Kings coalition. Joining Sanders were Minnesota Lt. Gov. Peggy Flanagan and Attorney General Keith Ellison, both of whom had been among the earliest state officials to challenge the administration's immigration enforcement operations. Actress and activist Jane Fonda and folk icon Joan Baez were announced as featured speakers, alongside singer-songwriter Maggie Rogers.
-
-The labor movement's top leadership was also confirmed for the stage. AFL-CIO President Liz Shuler, SEIU President April Verrett, and AFT President Randi Weingarten would all address the crowd, underscoring organized labor's central role in the resistance coalition. The presence of three major union presidents at a single rally event was described by labor historians as highly unusual and indicative of the depth of labor's commitment to the movement.
-
-Three separate march routes were planned to converge on the State Capitol, each originating from a different neighborhood in the Twin Cities metro area. Organizers expected the Minnesota event alone to draw hundreds of thousands of participants, with extensive security coordination involving state and local law enforcement, trained volunteer marshals, and legal observer teams stationed along each route.
+Superseded. See [[2026-03-18--no-kings-iii-3000-events-confirmed]].
