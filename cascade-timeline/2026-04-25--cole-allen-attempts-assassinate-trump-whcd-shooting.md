@@ -2,61 +2,67 @@
 type: timeline_event
 id: 2026-04-25--cole-allen-attempts-assassinate-trump-whcd-shooting
 date: '2026-04-25'
-title: "Gunman Cole Allen Attempts Assassination of Trump at White House Correspondents' Dinner; Secret Service Officer Shot"
+title: Secret Service officer shot at White House Correspondents' Dinner; Cole Allen charged with trying to assassinate Trump
 importance: 9
-status: confirmed
+status: reported
 tags:
-  - political-violence
-  - secret-service
-  - fbi
-  - trump
-  - assassination-attempt
-  - washington-hilton
+- political-violence
+- secret-service
+- assassination-attempt
+- washington-hilton
+- prosecution
 actors:
-  - Cole Tomas Allen
-  - Donald Trump
-  - Melania Trump
-  - J.D. Vance
-  - U.S. Secret Service
-  - DC Metropolitan Police
-  - Federal Bureau of Investigation
-  - Department of Justice
-  - Todd Blanche
+- Cole Tomas Allen
+- Donald Trump
+- U.S. Secret Service
+- Federal Bureau of Investigation
+- Department of Justice
 sources:
-  - title: "Suspect in White House Correspondents' Dinner Shooting Charged with Attempt to Assassinate the President"
-    url: https://www.justice.gov/opa/pr/suspect-white-house-correspondents-dinner-shooting-charged-attempt-assassinate-president
-    publisher: U.S. Department of Justice
-    date: '2026-04-27'
-    tier: 1
-  - title: "Assassin Wasn't on FBI's Radar, Sources Say"
-    url: https://www.kenklippenstein.com/p/assassin-wasnt-on-fbis-radar-sources
-    publisher: Ken Klippenstein
-    date: '2026-04-26'
-    tier: 1
-  - title: "What we know about Cole Tomas Allen, suspect in White House Correspondents' Dinner shooting"
-    url: https://www.nbcnews.com/news/us-news/shooting-suspect-white-house-correspondents-dinner-cole-thomas-allen-rcna342146
-    publisher: NBC News
-    date: '2026-04-26'
-    tier: 1
-  - title: "What we know about the suspect in shooting at White House Correspondents' Dinner"
-    url: https://www.cbsnews.com/news/white-house-correspondents-dinner-shooting-suspect-cole-allen/
-    publisher: CBS News
-    date: '2026-04-26'
-    tier: 1
-  - title: "2026 White House Correspondents' Dinner shooting"
-    url: https://en.wikipedia.org/wiki/2026_White_House_Correspondents%27_Dinner_shooting
-    publisher: Wikipedia
-    date: '2026-04-27'
-    tier: 3
-  - title: "April 27, 2026: White House Correspondents' Dinner shooting suspect charged with attempting to assassinate the president"
-    url: https://www.cnn.com/2026/04/27/politics/live-news/correspondents-dinner-shooting-suspect-court
-    publisher: CNN
-    date: '2026-04-27'
-    tier: 1
+- title: Suspect in White House Correspondents' Dinner Shooting Charged with Attempt to Assassinate the President
+  url: https://www.justice.gov/opa/pr/suspect-white-house-correspondents-dinner-shooting-charged-attempt-assassinate-president
+  outlet: U.S. Department of Justice
+  date: '2026-04-27'
+  tier: 1
+- title: Man accused in White House correspondents' dinner shooting charged with terrorism
+  url: https://abcnews.com/Politics/man-accused-white-house-correspondents-association-dinner-shooting/story?id=138118021
+  outlet: ABC News
+  date: '2026-11-13'
+  tier: 2
+- title: New Terrorism Charge Filed Against Alleged Shooter at White House Correspondents' Association Dinner
+  url: https://www.justice.gov/api/v1/press_releases.json?parameters[title]=New%20Terrorism%20Charge%20Filed%20Against%20Alleged%20Shooter%20at%20White%20House%20Correspondents%E2%80%99%20Association%20Dinner
+  outlet: U.S. Attorney's Office, District of Columbia
+  date: '2026-11-13'
+  tier: 1
+- title: Man charged in Correspondents' Dinner case pleads not guilty
+  url: https://www.wkyt.com/2026/12/16/man-charged-correspondents-dinner-case-pleads-not-guilty/
+  outlet: WKYT (Gray DC)
+  date: '2026-12-16'
+  tier: 2
+- title: Suspect in White House Correspondents' Dinner shooting wrote of targeting Trump administration
+  url: https://www.nbcnews.com/news/us-news/shooting-suspect-white-house-correspondents-dinner-cole-thomas-allen-rcna342146
+  outlet: NBC News
+  date: '2026-04-26'
+  tier: 2
+corrections:
+- date: '2026-12-27'
+  was: The title and body stated as fact that Cole Allen attempted to assassinate Trump.
+  now: The charges are allegations; Allen pleaded not guilty on Dec. 16, 2026, and has not been convicted.
+  why: Justice Department releases and WKYT report of the arraignment
+  found_by: tick 1227g worker D
+- date: '2026-12-27'
+  was: The case stood at three counts arraigned April 27.
+  now: A later indictment and a November superseding indictment brought it to five counts, including terrorism while armed, with trial set for September 2027.
+  why: Justice Department releases; WKYT, Dec. 16, 2026
+  found_by: tick 1227g worker D
+- date: '2026-12-27'
+  was: The body said video showed officers were inattentive, described a manifesto invoking Christian theology and a Bluesky post, and tied the attack to reporting about the FBI director and other unrelated events.
+  now: Those lines are removed; no source read here establishes the officers' inattention or connects the attack to those events.
+  why: Justice Department releases; unbound material cut
+  found_by: tick 1227g worker D
 ---
 
-At approximately 8:40 p.m. on April 25, 2026, Cole Tomas Allen, a 31-year-old Caltech-educated mechanical engineer from Torrance, California, approached a security checkpoint on the Terrace Level of the Washington Hilton — the venue hosting the White House Correspondents' Dinner — and ran through the magnetometer holding a 12-gauge pump-action shotgun. A U.S. Secret Service officer, wearing a ballistic vest, was shot once in the chest. The officer drew his service weapon and fired multiple times at Allen, who fell to the ground with minor non-gunshot injuries. President Trump, First Lady Melania Trump, Vice President JD Vance, and Cabinet members were evacuated by Secret Service. Allen had purchased the shotgun on August 17, 2025; he also possessed a .38 caliber semi-automatic pistol purchased October 6, 2023. He had driven cross-country from California with the weapons.
+On April 25, 2026, a man ran through a Secret Service security checkpoint outside the White House Correspondents' Dinner at the Washington Hilton, holding a long gun. Prosecutors say the man was Cole Tomas Allen, 31, of Torrance, California, and that he fired a shotgun, hitting a Secret Service officer once in the chest. The officer was wearing a ballistic vest. According to the Justice Department, the officer fired back, and Allen fell to the ground with minor injuries but was not shot.
 
-Per Ken Klippenstein's reporting (April 26, citing a senior FBI official), Allen had not been flagged by the FBI's domestic counterterrorism apparatus. Acting Attorney General Todd Blanche confirmed Sunday: "There's not any indication yet" that Allen was on law enforcement's radar. Allen left a 1,000+ word manifesto invoking Christian theology to justify the attack — addressing turning-the-other-cheek and "render unto Caesar" passages — and identifying his targets as administration officials "prioritized from highest-ranking to lowest, *not including Mr. Patel*." Allen was a graduate of the Caltech Christian Fellowship and served as president of Caltech's Nerf club, where he reportedly resisted realistic weapon modifications. He had compared Trump to the Antichrist on Bluesky on April 13.
+The government alleges that shortly before the shooting Allen emailed family members and a former employer to explain what he was about to do. NBC News, quoting writings provided by a senior administration official, reported the line "Administration officials (not including Mr. Patel): they are targets, prioritized from highest-ranking to lowest."
 
-The Washington Hilton was the site of the 1981 Reagan assassination attempt. Video evidence reviewed by reporters showed Secret Service and DC Metropolitan Police were inattentive as Allen ran past the magnetometer with a long gun. The case is being investigated by the FBI Washington Field Office. Allen was arraigned April 27 on three counts: attempt to assassinate the President, transportation of a firearm and ammunition in interstate commerce with intent to commit a felony, and discharge of a firearm during a crime of violence. The attack occurred during the FBI's most public crisis of confidence in modern memory — eight days after The Atlantic's reporting on Patel's drinking and absences (April 17), four days after the SPLC indictment (April 21), and one day after the Intercept surfaced Patel's 2005 alcohol-arrest disclosure (April 24). See also [[2026-04-17--atlantic-patel-mia-fitzgerald-fbi-staff-sources-drinking-absences]] and [[2026-03-03--kash-patel-fires-fbi-iran-counterintelligence-unit]].
+Allen was charged by complaint and arraigned on April 27. A grand jury later returned an indictment that included attempting to assassinate the President and assaulting a federal officer with a deadly weapon. A superseding indictment announced in November added a D.C. count of committing an act of terrorism while armed. On Dec. 16, Allen pleaded not guilty to all five counts. As of that date trial was set for September 2027. He could face life in prison if convicted.

@@ -2,111 +2,221 @@
 type: timeline_event
 id: 2026-04-20--chavez-deremer-resigns-labor-secretary-misconduct-probe
 date: '2026-04-20'
-title: Labor Secretary Lori Chavez-DeRemer Resigns Amid DOL Inspector General Misconduct Investigation
+title: Labor Secretary Lori Chavez-DeRemer resigns during inspector general misconduct probe
 importance: 8
 actors:
 - Lori Chavez-DeRemer
-- Shawn DeRemer
-- Anthony D'Esposito
 - Keith Sonderling
+- Anthony D'Esposito
 - Jeanine Pirro
-- Donald Trump
 - Steven Cheung
 tags:
 - cabinet-resignation
 - labor-department
 - inspector-general
 - misconduct-investigation
-- travel-fraud
-- workplace-misconduct
-- sexual-assault-allegations
-- ethics-violations
 - cabinet-turnover
 sources:
 - title: Labor Secretary Lori Chavez-DeRemer resigns amid misconduct probe
   url: https://www.nbcnews.com/politics/trump-administration/labor-secretary-lori-chavez-deremer-resigns-rcna266579
   outlet: NBC News
   date: '2026-04-20'
-  tier: 1
-- title: Lori Chavez-DeRemer out as Labor secretary
-  url: https://www.cnn.com/2026/04/20/politics/lori-chavez-deremer-labor-secretary-out-trump
-  outlet: CNN
-  date: '2026-04-20'
-  tier: 1
+  tier: 2
 - title: Labor Secretary Lori Chavez-DeRemer out amid misconduct investigation
   url: https://www.npr.org/2026/04/20/nx-s1-5739251/labor-secretary-trump-chavez-deremer
   outlet: NPR
   date: '2026-04-20'
-  tier: 1
-- title: Labor Secretary Lori Chavez-DeRemer to exit Trump administration
-  url: https://www.axios.com/2026/04/20/labor-secretary-lori-chavez-deremer-leaving
-  outlet: Axios
-  date: '2026-04-20'
-  tier: 1
-- title: "Trump's Labor Secretary Lori Chavez-DeRemer Resigns"
-  url: https://time.com/article/2026/04/20/labor-secretary-lori-chavez-deremer-out-trump-administration/
-  outlet: Time
-  date: '2026-04-20'
-  tier: 1
-- title: Labor Secretary Lori Chavez-DeRemer leaves Trump Cabinet, Keith Sonderling takes over
-  url: https://www.cnbc.com/2026/04/20/labor-secretary-lori-chavez-deremer-resignation-keith-sonderling.html
-  outlet: CNBC
-  date: '2026-04-20'
-  tier: 1
-- title: Inside the Collapse of Trump's Scandal-Plagued Labor Secretary
-  url: https://news.bloomberglaw.com/daily-labor-report/inside-the-collapse-of-trumps-scandal-plagued-labor-secretary
-  outlet: Bloomberg Law
-  date: '2026-04-20'
-  tier: 1
+  tier: 2
 - title: Labor secretary's husband won't face charges after being banned from Labor Dept. building
   url: https://www.cbsnews.com/news/labor-secretary-lori-chavez-deremer-husband-shawn-sexual-assault-accusation/
   outlet: CBS News
   date: '2026-02-19'
-  tier: 1
-- title: Labor secretary's husband barred from HQ after sexual assault claims
-  url: https://www.cnbc.com/2026/02/19/labor-secretary-chavez-deremer-husband-barred-sexual-assault-claims.html
-  outlet: CNBC
-  date: '2026-02-19'
-  tier: 1
-- title: "Trump's Labor Secretary's Impressive Legacy of Sleaze"
-  url: https://newrepublic.com/article/209341/lori-chavez-deremer-resign-sleaze
-  outlet: The New Republic
-  date: '2026-04-21'
   tier: 2
-- title: Labor Secretary Lori Chavez-DeRemer Has Resigned
-  url: https://www.notus.org/trump-white-house/lori-chavez-deremer-ousted
-  outlet: NOTUS
-  date: '2026-04-20'
-  tier: 1
+- title: Report finds Trump's labor secretary oversaw hostile work environment
+  url: https://www.npr.org/2026/09/04/nx-s1-5958601/labor-department-inspector-general-secretary-chavez-deremer
+  outlet: NPR
+  date: '2026-09-04'
+  tier: 2
 status: confirmed
 capture_lanes:
 - Executive Branch Ethics Erosion
 - Cabinet Instability
 related_events:
 - 2026-04-21--sonderling-acting-labor-secretary-shadow-running-dol
+corrections:
+- date: '2026-12-27'
+  was: The body said her departure cut the investigation short.
+  now: The inspector general completed the inquiry without interviewing her and released findings in September.
+  why: NPR, Sept. 4, 2026
+  found_by: tick 1227g worker D
+- date: '2026-12-27'
+  was: The body said the allegations included sexual assault claims involving her husband without recording that the matter closed, and named him.
+  now: The entry now records that police and federal prosecutors closed it without charges, and leaves him unnamed.
+  why: NPR, April 20, 2026
+  found_by: tick 1227g worker D
+- date: '2026-12-27'
+  was: The body added claims about union support, confirmation votes, the inspector general's swearing-in date and the number of staff forced out.
+  now: Removed as unbound in the sources read.
+  why: NBC News; NPR
+  found_by: tick 1227g worker D
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: April 20, 2026
+  qualifier: ''
+  span: April 20, 2026, 5:21 PM EDT / Updated April 20, 2026, 11:01 PM EDT
+  url: https://www.nbcnews.com/politics/trump-administration/labor-secretary-lori-chavez-deremer-resigns-rcna266579
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: quote
+  value: will be leaving the Administration to take a position in the private sector
+  qualifier: ''
+  span: '"Labor Secretary Lori Chavez-DeRemer will be leaving the Administration to take a position in the private sector," Cheung said in a post on X, adding that Keith Sonderling will be acting labor secretary.'
+  url: https://www.nbcnews.com/politics/trump-administration/labor-secretary-lori-chavez-deremer-resigns-rcna266579
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: attribution
+  value: third Cabinet member
+  qualifier: ''
+  span: the third Cabinet member to depart during President Donald Trump's second term.
+  url: https://www.nbcnews.com/politics/trump-administration/labor-secretary-lori-chavez-deremer-resigns-rcna266579
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: attribution
+  value: drinking alcohol on the job
+  qualifier: ''
+  span: complaints that Chavez-DeRemer was having an affair with a subordinate, drinking alcohol on the job and using taxpayer-funded travel to visit with friends and family members.
+  url: https://www.npr.org/2026/04/20/nx-s1-5739251/labor-secretary-trump-chavez-deremer
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: attribution
+  value: resigned in early March
+  qualifier: ''
+  span: Chavez-DeRemer's chief of staff and deputy chief of staff, who had been on leave since January, resigned in early March.
+  url: https://www.npr.org/2026/04/20/nx-s1-5739251/labor-secretary-trump-chavez-deremer
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: attribution
+  value: touched them inappropriately
+  qualifier: ''
+  span: after at least two staffers reported he had touched them inappropriately. Washington, D.C. police and federal prosecutors closed the investigations without bringing charges.
+  url: https://www.npr.org/2026/04/20/nx-s1-5739251/labor-secretary-trump-chavez-deremer
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c15
+  type: figure
+  value: two
+  qualifier: ''
+  span: after at least two staffers reported he had touched them inappropriately.
+  url: https://www.npr.org/2026/04/20/nx-s1-5739251/labor-secretary-trump-chavez-deremer
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: quote
+  value: categorically denies every allegation
+  qualifier: ''
+  span: said in a March 12 statement that he “categorically denies every allegation.”
+  url: https://www.nbcnews.com/politics/trump-administration/labor-secretary-lori-chavez-deremer-resigns-rcna266579
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c8
+  type: quote
+  value: peddled by high-ranked deep state actors
+  qualifier: ''
+  span: have been peddled by high-ranked deep state actors
+  url: https://www.nbcnews.com/politics/trump-administration/labor-secretary-lori-chavez-deremer-resigns-rcna266579
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c9
+  type: quote
+  value: not the result of legal wrongdoings
+  qualifier: ''
+  span: her resignation “is not the result of legal wrongdoings.
+  url: https://www.nbcnews.com/politics/trump-administration/labor-secretary-lori-chavez-deremer-resigns-rcna266579
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c10
+  type: attribution
+  value: violated her own department's policy prohibiting harassment
+  qualifier: ''
+  span: violated her own department's policy prohibiting harassment in the workplace, according to a new report by the Labor Department's Office of Inspector General (OIG), released Thursday.
+  url: https://www.npr.org/2026/09/04/nx-s1-5958601/labor-department-inspector-general-secretary-chavez-deremer
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c11
+  type: quote
+  value: inappropriately close and unprofessional relationship
+  qualifier: ''
+  span: the evidence collected did not prove a romantic or sexual relationship, it did establish that Chavez-DeRemer "developed and maintained an inappropriately close and unprofessional relationship"
+  url: https://www.npr.org/2026/09/04/nx-s1-5958601/labor-department-inspector-general-secretary-chavez-deremer
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c12
+  type: attribution
+  value: a day before she was to be interviewed
+  qualifier: ''
+  span: She resigned her position a day before she was to be interviewed, the report revealed.
+  url: https://www.npr.org/2026/09/04/nx-s1-5958601/labor-department-inspector-general-secretary-chavez-deremer
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c13
+  type: attribution
+  value: perform personal tasks
+  qualifier: ''
+  span: repeatedly directing her subordinates to perform personal tasks for her while on the clock
+  url: https://www.npr.org/2026/09/04/nx-s1-5958601/labor-department-inspector-general-secretary-chavez-deremer
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c14
+  type: attribution
+  value: broke any laws
+  qualifier: ''
+  span: the report did not find that Chavez-DeRemer broke any laws.
+  url: https://www.npr.org/2026/09/04/nx-s1-5958601/labor-department-inspector-general-secretary-chavez-deremer
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
 ---
 
-On April 20, 2026, Labor Secretary Lori Chavez-DeRemer resigned amid an ongoing Department of Labor Office of Inspector General investigation into professional misconduct. She is the third Cabinet member to depart Donald Trump's second-term Cabinet. Deputy Labor Secretary Keith Sonderling assumed the role of acting secretary. White House Communications Director Steven Cheung announced the departure, stating Chavez-DeRemer was "leaving the administration to take a position in the private sector." Chavez-DeRemer had been scheduled for an extended interview with the OIG in the days following her resignation; her departure cut the investigation short.
+On April 20, 2026, Labor Secretary Lori Chavez-DeRemer left the Cabinet while the Labor Department's inspector general was investigating complaints against her. White House communications director Steven Cheung said she was taking a job in the private sector and that Deputy Secretary Keith Sonderling would be acting secretary. NBC News called her the third Cabinet member to depart in Trump's second term.
 
-## The Investigation
+The complaints alleged a relationship with a member of her security detail, drinking on the job and taxpayer-funded travel for personal visits. Her chief of staff and deputy chief of staff had resigned in early March. Separately, at least two staffers had reported that her husband touched them inappropriately. He denied every allegation through his lawyers. Washington police and federal prosecutors closed the matter without charges.
 
-The DOL Inspector General, former Republican Representative Anthony D'Esposito, had opened the investigation earlier in 2026 after whistleblower complaints alleged:
+Chavez-DeRemer said on April 20 that the allegations had been "peddled by high-ranked deep state actors." Her attorney said the resignation was "not the result of legal wrongdoings."
 
-- **Relationship with a subordinate:** Chavez-DeRemer was accused of pursuing a romantic relationship with a member of her security detail, including visits to her DC apartment and a Las Vegas hotel room in 2025 captured on security footage.
-- **Travel fraud:** Whistleblowers alleged she directed chief of staff Jihun Han and deputy chief of staff Rebecca Wright to fabricate official justifications for taxpayer-funded travel that served personal purposes — visits to family and friends.
-- **Workplace misconduct:** A "stash" of alcohol (champagne, bourbon, Kahlua) was alleged to be kept in her office, with allegations of drinking during work hours. She was reported to have taken subordinates to an Oregon strip club during official travel and to have treated staff as personal errand-runners.
-- **Sexual assault allegations involving her husband:** In February 2026, at least two female Labor Department staffers accused Chavez-DeRemer's husband, Portland anesthesiologist Shawn DeRemer, of inappropriate touching at DOL headquarters on Constitution Avenue. At least one incident was captured on security camera. A Labor Department staffer filed a police report with the Washington Metropolitan Police Department. Shawn DeRemer was banned from entering DOL headquarters. U.S. Attorney Jeanine Pirro declined to prosecute in February 2026 after reviewing the evidence. DeRemer's attorney said he "categorically denies every allegation" in a March 12 statement.
-
-At least four DOL personnel were forced out during the probe, including the deputy chief of staff and the security official at the center of the relationship allegation.
-
-## Chavez-DeRemer's Response
-
-Chavez-DeRemer attributed the allegations to a "deep state" conspiracy against her — a framing flagged by multiple outlets as unsupported by the public record. The investigation was led by a Trump-nominated Republican IG sworn in January 5, 2026.
-
-## Succession
-
-Keith Sonderling, Deputy Labor Secretary and formerly an EEOC commissioner during Trump's first term, became acting Secretary. No permanent nominee was announced at the time of resignation.
-
-## Significance
-
-Chavez-DeRemer was one of three Republicans confirmed with labor-Democratic backing (she received Teamsters president Sean O'Brien's endorsement at the 2024 RNC and was seen as the administration's gesture toward organized labor). Her resignation removes the most union-friendly voice from the Cabinet at the same moment the administration is pursuing aggressive workforce deregulation and federal-workforce reductions. Three Republican senators had voted against her confirmation. Her exit is the third Cabinet-level departure of the second Trump term, following Pam Bondi (fired April 2, 2026) and one prior.
+The inspector general finished the inquiry and released the report in September. It found she violated the department's anti-harassment policy and directed staff to do personal tasks. It did not prove a romantic relationship but found an "inappropriately close and unprofessional relationship" with a member of her detail. According to the report, she resigned a day before she was to be interviewed. Her attorney noted that the report did not find she broke any law.

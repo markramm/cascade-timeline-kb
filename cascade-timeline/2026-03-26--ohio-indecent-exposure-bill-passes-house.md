@@ -1,75 +1,76 @@
 ---
+type: timeline_event
 id: 2026-03-26--ohio-indecent-exposure-bill-passes-house
 date: '2026-03-26'
-type: timeline_event
-title: Ohio House Passes "Indecent Exposure Modernization Act" That Critics Say Could Criminalize Sports Bras and Cheerleading Uniforms
-importance: 7
+title: "Ohio House Passes Indecent Exposure Bill That Critics Warned Could Reach Sports Bras; Final Law Drops the Undergarment Language"
+importance: 6
+status: reported
 actors:
-- Ohio House of Representatives
-- Equality Ohio
+- "Ohio House of Representatives"
+- "Equality Ohio"
+- "Center for Christian Virtue"
+- "Mike DeWine"
+- "Angie King"
+- "Josh Williams"
 tags:
-- christian-nationalism
 - womens-rights
 - ohio
 - indecent-exposure
-- project-2025
 - drag-shows
 - state-legislation
-sources:
-- title: Indecent exposure bill passes Ohio House, as critics say it could criminalize some drag shows
-  url: https://www.statenews.org/government-politics/2026-03-26/indecent-exposure-bill-passes-ohio-house-as-critics-say-it-could-criminalize-some-drag-shows
-  outlet: The Statehouse News Bureau
-  date: '2026-03-26'
-  tier: 1
-- title: Indecent exposure bill passes Ohio House, as critics say it could criminalize some drag shows
-  url: https://www.ideastream.org/2026-03-26/indecent-exposure-bill-passes-ohio-house-as-critics-say-it-could-criminalize-some-drag-shows
-  outlet: Ideastream Public Media
-  date: '2026-03-26'
-  tier: 2
-- title: This Indecent Exposure Bill Tells Women What They CAN'T Wear in Public
-  url: https://andrawatkins.substack.com/p/this-indecent-exposure-bill-tells
-  outlet: For Such a Time as This (Substack)
-  date: '2026-04-03'
-  tier: 3
-- title: How Informal Female Dress Codes Become Extremist Anti-Female Laws
-  url: https://andrawatkins.substack.com/p/how-informal-female-dress-codes-become
-  outlet: For Such a Time as This (Substack)
-  date: '2026-04-03'
-  tier: 3
-status: confirmed
 capture_lanes:
 - Civil Rights Suppression
+sources:
+- title: "Indecent exposure bill passes Ohio House, as critics say it could criminalize some drag shows"
+  url: https://www.statenews.org/government-politics/2026-03-26/indecent-exposure-bill-passes-ohio-house-as-critics-say-it-could-criminalize-some-drag-shows
+  outlet: "The Statehouse News Bureau"
+  date: '2026-03-25'
+  tier: 1
+- title: "Ohio lawmakers pass bill changing indecency laws that opponents called a 'ban on drag'"
+  url: https://www.statenews.org/government-politics/2026-12-02/ohio-lawmakers-pass-bill-changing-indecency-laws-that-opponents-called-a-ban-on-drag
+  outlet: "The Statehouse News Bureau"
+  date: '2026-12-02'
+  tier: 1
+- title: "Signed: DeWine Signs HB 249, the Indecent Exposure Modernization Act"
+  url: https://mercercountyoutlook.net/2026/12/16/signed-dewine-signs-hb-249-the-indecent-exposure-modernization-act/
+  outlet: "Mercer County Outlook"
+  date: '2026-12-16'
+  tier: 2
+- title: "Drag queens? Trans people in bathrooms? Shakespeare? No one is sure who Ohio 'Adult Cabaret' bill targets"
+  url: https://reason.com/2026/12/07/drag-queens-trans-people-in-bathrooms-shakespeare-no-one-is-sure-who-ohios-adult-cabaret-bill-targets/
+  outlet: "Reason"
+  date: '2026-12-07'
+  tier: 2
+- title: "This Indecent Exposure Bill Tells Women What They CAN'T Wear in Public"
+  url: https://andrawatkins.substack.com/p/this-indecent-exposure-bill-tells
+  outlet: "Andra Watkins (Substack)"
+  date: '2026-04-03'
+  tier: 3
+corrections:
+- date: '2026-12-27'
+  was: "Dated March 26, 2026."
+  now: "The House passed the bill on March 25, 2026."
+  why: "https://www.statenews.org/government-politics/2026-03-26/indecent-exposure-bill-passes-ohio-house-as-critics-say-it-could-criminalize-some-drag-shows"
+  found_by: "research worker E, tick 1227g"
+- date: '2026-12-27'
+  was: "Presented the House text's undergarment language as the law, with its reach ambiguous by design."
+  now: "The Senate changed the bill; the enacted text defines private parts without covered-by-undergarment language. It was signed Dec. 15, 2026."
+  why: "https://reason.com/2026/12/07/drag-queens-trans-people-in-bathrooms-shakespeare-no-one-is-sure-who-ohios-adult-cabaret-bill-targets/"
+  found_by: "research worker E, tick 1227g"
+- date: '2026-12-27'
+  was: "Gave a 63-32 vote and 42 cosponsors, said the SPLC lists the Center for Christian Virtue as a hate group and that the center hosted Kevin Roberts, quoted Rep. Mark Sigrist and the ACLU, and said West Virginia passed a similar law."
+  now: "Removed pending a source."
+  why: "Not found in the news reports read."
+  found_by: "research worker E, tick 1227g"
+- date: '2026-12-27'
+  was: "Filed and dated 2026-03-26."
+  now: "The true date is March 25, 2026; the entry stays filed under March 26 for now."
+  why: "The sources listed above give the true date."
+  found_by: "research worker E, tick 1227g"
 ---
 
-On March 26, 2026, the Ohio House of Representatives passed **House Bill 249**, the "Indecent Exposure Modernization Act," by a vote of **63-32** — nearly party-line, with only one Republican (Rep. Jamie Callender of Concord) voting no. Sponsored by Rep. Angie King (R-Celina) and Rep. Josh Williams (R-Sylvania Twp.) with 42 Republican cosponsors, the bill creates a new offense of "unlawful adult cabaret performance" restricting performances deemed obscene to adults-only venues. But the bill's language modifications extend far beyond drag shows, redrawing the line of what constitutes criminal exposure in ways that critics say could criminalize ordinary women's clothing.
+On March 25, 2026, the Ohio House passed House Bill 249, the Indecent Exposure Modernization Act, sponsored by Reps. Angie King and Josh Williams. Rep. Jamie Callender was the only Republican to vote no, joining all Democrats.
 
-## Key Changes
+The House version replaced "private parts" in the public indecency law with "private area," covering genitals, the pubic area, buttocks and part of the female breast when nude or covered by an undergarment, with an exception for breastfeeding. Equality Ohio said it was vague and could subject cheerleaders, artists and anyone wearing a sports bra to criminal charges. The bill also restricted "adult cabaret performances." The Center for Christian Virtue called it "common-sense legislation."
 
-The bill modifies Ohio's public indecency statute by replacing the term "private parts" with "private area," defined as genitals, the pubic area, buttocks, or the female breast below the top of the areola — whether nude or **covered by an undergarment**. Mothers who are breastfeeding are exempt.
-
-The critical word "undergarment" is left undefined. Because the new statute criminalizes exposure of "private areas" even when covered by an undergarment — and does not define what constitutes an undergarment — the law's reach is ambiguous by design.
-
-## Critics' Concerns
-
-**Equality Ohio** warned the bill was "vague and could subject cheerleaders, artists and anyone wearing a sports bra to criminal charges." By replacing "private parts" (which requires actual exposure of specific body parts) with "private area" (which includes completely covered regions), criminal liability would no longer depend on visibility of body parts — effectively policing what women wear rather than what they expose.
-
-Potential scenarios under the new language include:
-- A woman jogging in a sports bra
-- Cheerleading uniforms
-- Certain swimwear in public spaces
-- Dance and theatrical performances
-
-## Pattern
-
-West Virginia passed a similar law in March 2026. Substack writer Andra Watkins — who covers Project 2025 and Christian nationalist legislation — analyzed the Ohio bill as part of a broader pattern connecting informal religious dress codes to legally enforceable modesty standards, tracing the legislative lineage from evangelical purity culture through state-level criminalization.
-
-## Center for Christian Virtue Connection
-
-The **Center for Christian Virtue (CCV)**, Ohio's largest Christian public policy organization, praised HB 249 as "common-sense legislation." CCV hosted Kevin Roberts — head of Project 2025 — as a keynote speaker at their Essential Summit. The SPLC lists CCV as a hate group. The ACLU of Ohio warned the bill "shifts power from the individual to the observer to decide how that individual's identity should be expressed."
-
-Rep. Mark Sigrist (D-Grove City) called the bill "performative neutrality" masking discrimination: "Let's be honest about what this bill does. It singles out our neighbors and tells them: you are different, and you are not welcome in our community."
-
-## Research Gaps
-
-- Whether the Ohio Senate has scheduled hearings
-- Comprehensive count of similar bills introduced in other states beyond West Virginia and Tennessee
+The Senate changed the bill and passed it 21-9 on Dec. 2; the House agreed the same day. As passed, it defines "private parts" as "the genitals, pubic area, buttocks, or female areola or nipple," Reason reported. Gov. Mike DeWine signed it on Dec. 15, saying it "no longer includes language that had the effect of targeting transgender persons." Opponents still call it a drag ban. It takes effect in early March 2027.

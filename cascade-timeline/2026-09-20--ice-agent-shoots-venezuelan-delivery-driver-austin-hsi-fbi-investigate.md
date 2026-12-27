@@ -39,7 +39,7 @@ related_events:
   - 2026-09-04--ice-officer-castro-pleads-not-guilty-six-false-statement-counts-minneapolis-shooting
   - 2026-07-17--geo-group-employee-shoots-protester-aurora
   - 2026-08-07--ice-arrests-75-uvisa-crime-victims-operation-metro-surge
-  - 2026-04-08--ice-data-reveals-1300-collateral-arrests-operation-metro-surge
+  - 2026-03-31--ice-data-reveals-1300-collateral-arrests-operation-metro-surge
 coverage:
   - daily-capture-reports/feed/2026-09-20--ice-agent-shoots-venezuelan-doordash-driver-austin-tx.md
   - daily-capture-reports/feed/2026-09-20--ice-austin-shooting-wilber-garces-no-body-camera-conflicting-accounts.md

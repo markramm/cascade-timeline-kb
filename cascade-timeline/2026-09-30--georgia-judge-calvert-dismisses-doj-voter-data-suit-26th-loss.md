@@ -119,7 +119,7 @@ related_events:
   - "2026-08-06--aclu-doj-voter-database-12-states-complied-5-suits-dismissed"
   - "2026-06-24--sixth-circuit-doj-first-appellate-loss-voter-rolls-michigan"
   - "2026-06-18--doj-voter-roll-suit-maryland-dismissed-with-prejudice"
-  - "2026-04-06--doj-voter-data-campaign-reaches-31-suits-30-states-dc"
+  - "2026-04-01--doj-voter-data-campaign-reaches-31-suits-30-states-dc"
   - "2026-01-24--bondi-voter-rolls-request-minnesota-ice-enforcement"
 coverage:
   - url: https://theramm.transparencycascade.org/p/the-election-is-a-homeland-security

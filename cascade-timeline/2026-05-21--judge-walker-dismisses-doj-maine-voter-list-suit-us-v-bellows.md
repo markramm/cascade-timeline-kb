@@ -124,7 +124,7 @@ sources:
     date: '2026-12-15'
     tier: 2
 related_events:
-  - "2026-04-06--doj-voter-data-campaign-reaches-31-suits-30-states-dc"
+  - "2026-04-01--doj-voter-data-campaign-reaches-31-suits-30-states-dc"
 ---
 
 Chief U.S. District Judge Lance E. Walker dismissed the Justice Department's voter list suit against Maine on May 21, 2026.

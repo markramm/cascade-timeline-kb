@@ -19,7 +19,7 @@ actors:
 related_events:
   - 2026-05-13--aclu-memphis-safe-task-force-first-amendment-lawsuit
   - 2025-11-04--memphis-safe-task-force-racial-profiling
-  - 2026-04-08--ice-data-reveals-1300-collateral-arrests-operation-metro-surge
+  - 2026-03-31--ice-data-reveals-1300-collateral-arrests-operation-metro-surge
   - 2026-07-13--ice-world-cup-sweeps-kansas-city
 sources:
   - title: "More than 120 detained in Memphis ICE raid, one of the largest nationwide this year"
@@ -40,6 +40,6 @@ Federal agents from **ICE New Orleans**, operating as **Operation Corral Light**
 
 **The warrant-scope question is the open one.** DHS states agents entered on a warrant to search for drugs and illegal gambling. What followed was the mass arrest of 121 people on immigration grounds. Whether the warrant authorized that is not established on the public record, and the actual warrant has not been obtained — a lead is open to pull it and compare its scope against who was actually detained. The subsequent releases are the tell worth tracking: people released after arrest are people the operation could not sustain a basis to hold.
 
-This continues the pattern documented in Memphis since the SAFE Task Force racial-profiling findings ([[2025-11-04--memphis-safe-task-force-racial-profiling]]) and the ACLU's First Amendment suit against it ([[2026-05-13--aclu-memphis-safe-task-force-first-amendment-lawsuit]]), and it matches the collateral-arrest structure measured in Operation Metro Surge, where 1,300 arrests were of people who were not the named targets ([[2026-04-08--ice-data-reveals-1300-collateral-arrests-operation-metro-surge]]). A venue raid is a collateral-arrest engine by construction: everyone present is screened, and the predicate that opened the door is not the one most arrests rest on.
+This continues the pattern documented in Memphis since the SAFE Task Force racial-profiling findings ([[2025-11-04--memphis-safe-task-force-racial-profiling]]) and the ACLU's First Amendment suit against it ([[2026-05-13--aclu-memphis-safe-task-force-first-amendment-lawsuit]]), and it matches the collateral-arrest structure measured in Operation Metro Surge, where about 35 percent of arrests were of people who were not the named targets ([[2026-03-31--ice-data-reveals-1300-collateral-arrests-operation-metro-surge]]). A venue raid is a collateral-arrest engine by construction: everyone present is screened, and the predicate that opened the door is not the one most arrests rest on.
 
 **Sourcing note.** A Tennessee Lookout article (2026-09-02) corroborating the 121 figure returned **HTTP 403 on 2026-09-16 and has no archive.org capture** — recorded as an access blocker, not a retraction. The 121 figure is independently carried by both NPR and DHS's own release, which are cited here. The 157-arrest Florence, Arizona comparison and the "largest in city history" characterization come from advocacy analysis relayed in the capture ledger and are **not independently verified**; treat the second-largest-of-2026 ranking as reported rather than established.

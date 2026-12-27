@@ -2,41 +2,53 @@
 type: timeline_event
 id: 2026-04-24--intercept-palantir-irs-130-million-data-mining-contract
 date: '2026-04-24'
-title: "Intercept Reports Palantir Paid $130M+ by IRS for 'Massive-Scale' Data Mining of Federal Databases"
+title: 'The Intercept: records indicate the IRS has paid Palantir more than $130 million to analyze federal data for criminal investigators'
 importance: 8
-status: confirmed
+status: reported
 tags:
-  - palantir
-  - irs
-  - surveillance
-  - government-contract
-  - no-bid-contract
-  - data-mining
-  - retaliatory-prosecution
-  - institutional-capture
+- palantir
+- irs
+- surveillance
+- government-contract
+- data-mining
 actors:
-  - Palantir Technologies
-  - Internal Revenue Service
-  - IRS Criminal Investigation Division
-  - The Intercept
+- Palantir Technologies
+- Internal Revenue Service
+- IRS Criminal Investigation Division
+- The Intercept
 sources:
-  - title: "Palantir Is Helping Trump's IRS Conduct 'Massive-Scale' Data Mining"
-    url: https://theintercept.com/2026/04/24/palantir-irs-contract-data/
-    publisher: The Intercept
-    date: '2026-04-24'
-    tier: 1
-  - title: "USAspending: Contract to Palantir Technologies Inc. (692M1525F00024)"
-    url: https://www.usaspending.gov/award/CONT_AWD_692M1525F00024_6920_47QTCA24D004L_4732
-    publisher: USAspending.gov
-    date: '2026-04-24'
-    tier: 1
-  - title: "Palantir Contracts Under Scrutiny Amid IRS Tax Data Controversy"
-    url: https://www.taxnotes.com/featured-news/palantir-contracts-under-scrutiny-amid-irs-tax-data-controversy/2026/02/18/7tzns
-    publisher: Tax Notes
-    date: '2026-02-18'
-    tier: 2
+- title: Palantir Is Helping Trump’s IRS Conduct “Massive-Scale” Data Mining
+  url: https://theintercept.com/2026/04/24/palantir-irs-contract-data/
+  publisher: The Intercept
+  date: '2026-04-24'
+  tier: 2
+- title: Palantir Helping IRS Investigate Financial Crimes (media clip)
+  url: https://americanoversight.org/media-clip/70972/
+  publisher: American Oversight
+  date: '2026-04-24'
+  tier: 2
+- title: Lead and Case Analytics order 2023H226F00067
+  url: https://api.usaspending.gov/api/v2/awards/CONT_AWD_2023H226F00067_2050_2023H225A00002_2050/
+  publisher: USAspending.gov
+  date: '2026-09-25'
+  tier: 1
+corrections:
+- date: '2026-12-27'
+  was: A USAspending record, 692M1525F00024, was cited as the IRS contract.
+  now: Citation removed. The record is a Department of Transportation order with $3.2 million obligated and outlaid and a $12.2 million ceiling.
+  why: It is not an IRS award.
+  found_by: research worker, investigation tick 1227g
+- date: '2026-12-27'
+  was: The body listed Palantir USDA awards, an ImmigrationOS contract and a count of Trump appointees with Palantir ties.
+  now: Removed.
+  why: The cited Intercept article does not tie them to the IRS contract.
+  found_by: research worker, investigation tick 1227g
 ---
 
-The Intercept reported that Palantir Technologies has been paid more than $130 million by the IRS to analyze sensitive federal databases, with the IRS Criminal Investigation Division using Palantir's Lead and Case Analytics platform to aggregate dozens of datasets on Americans for "massive-scale" data mining of financial-crime suspects. The IRS contract, first launched under Trump's first term and expanded under Biden, is now operated by an IRS Criminal Investigation office that — under Trump's second-term direction — has scaled back its pursuit of tax cheats and pivoted toward investigating "left-leaning groups" per the Intercept's reporting.
+The Intercept reported on April 24, 2026 that the IRS Criminal Investigation division has used Palantir's Lead and Case Analytics platform since 2018 to combine and analyze sensitive federal databases. Documents indicate the IRS had paid Palantir more than $130 million for the services, The Intercept wrote. The American Oversight group obtained the records.
 
-The IRS contract sits alongside Palantir's $300 million USDA "National Farm Security Action Plan" (April 22, 2026), a separate USDA no-bid order with a $13.3M ceiling for tracking federal employee return-to-office compliance, and Palantir's $30 million ImmigrationOS contract for ICE. The Intercept's reporting documents Palantir's expansion from foreign-intelligence analytics to domestic federal-employee surveillance and IRS-criminal-investigation data mining — an architecture aligned with the [[2026-03-05--propublica-palantir-search-141-results]] disclosure pattern showing 144 Trump administration appointees with Palantir holdings, compensation, or employment ties. The cumulative federal contract footprint now visibly includes IRS, USDA, ICE, DOD, HHS, and OMB. See also [[2026-04-10--trump-truthsocial-palantir-pltr-endorsement]] and [[2026-04-18--palantir-22-point-manifesto-published]].
+The contract paperwork describes "analysis of massive-scale data to find the needle in the hay stack," according to the article. The data includes tax returns and bank transactions.
+
+The Intercept cited Wall Street Journal reporting from October 2025 that the investigations office had pivoted toward "left-leaning groups."
+
+The work continued. A Lead and Case Analytics order signed in September 2026 obligated $11,380,365.83.

@@ -2,14 +2,15 @@
 id: 2026-04-01--scotus-birthright-citizenship-oral-arguments
 date: '2026-04-01'
 type: timeline_event
-title: Supreme Court Hears Birthright Citizenship Arguments; Gorsuch Exposes Government's Inability to Protect Native American Citizenship
+title: Supreme Court Hears Birthright Citizenship Arguments as Trump Attends; Gorsuch Presses Solicitor General on Native American Citizenship
 importance: 10
+status: confirmed
+verification: source-verified
 actors:
 - U.S. Supreme Court
 - Neil Gorsuch
 - D. John Sauer
 - Donald Trump
-- Ketanji Brown Jackson
 tags:
 - birthright-citizenship
 - scotus
@@ -17,81 +18,177 @@ tags:
 - native-americans
 - judicial-capture
 - gorsuch
+capture_lanes:
+- Judicial Capture
+- Executive Power Expansion
+- Civil Rights Suppression
 sources:
-- title: "April 1, 2026: Supreme Court oral arguments on Trump's birthright citizenship order"
-  url: https://www.cnn.com/2026/04/01/politics/live-news/supreme-court-birthright-trump
-  outlet: CNN
+- title: Trump v. Barbara, No. 25-365, oral argument transcript
+  url: https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-365_m648.pdf
+  outlet: Supreme Court of the United States
   date: '2026-04-01'
   tier: 1
-- title: Supreme Court justices grill both sides on Trump birthright citizenship order
-  url: https://www.foxnews.com/live-news/supreme-court-oral-arguments-trump-birthright-citizenship-april-1
-  outlet: Fox News
-  date: '2026-04-01'
-  tier: 2
-- title: Justice Neil Gorsuch asks Solicitor General Sauer if Native Americans are birthright citizens
-  url: https://thehill.com/homenews/administration/5811785-gorsuch-asks-sauer-if-native-americans-are-birthright-citizens/
-  outlet: The Hill
-  date: '2026-04-01'
+- title: Trump v. Barbara, 609 U.S. 719 (opinion, preliminary print)
+  url: https://www.supremecourt.gov/opinions/25pdf/609us2r66_o7kq.pdf
+  outlet: Supreme Court of the United States
+  date: '2026-06-30'
   tier: 1
-- title: Ketanji Brown Jackson, Supreme Court justices question birthright citizenship case
-  url: https://19thnews.org/2026/04/supreme-court-birthright-citizenship-oral-arguments/
-  outlet: The 19th
-  date: '2026-04-01'
-  tier: 2
 - title: Takeaways from the Supreme Court arguments on Trump's effort to end automatic birthright citizenship
   url: https://www.cnn.com/2026/04/01/politics/takeaways-birthright-citizenship-supreme-court-trump
   outlet: CNN
-  date: '2026-04-01'
-  tier: 1
-- title: Supreme Court heard arguments on birthright citizenship; Trump attended
-  url: https://www.washingtonpost.com/politics/2026/04/01/supreme-court-birthright-citizenship-trump-live-updates/
-  outlet: Washington Post
-  date: '2026-04-01'
-  tier: 1
-- title: DOJ Lawyer Face-Plants on Native Americans and Birthright Citizenship
-  url: https://newrepublic.com/post/208485/doj-native-americans-birthright-citizenship-supreme-court
-  outlet: The New Republic
   date: '2026-04-01'
   tier: 2
 - title: Law professor shares his takeaways from SCOTUS hearing on birthright citizenship
   url: https://www.npr.org/2026/04/02/nx-s1-5769996/law-professor-shares-his-takeaways-from-scotus-hearing-on-birthright-citizenship
   outlet: NPR
   date: '2026-04-02'
-  tier: 1
-- title: Supreme Court questions curtailing of birthright citizenship
-  url: https://rollcall.com/2026/04/01/supreme-court-questions-curtailing-of-birthright-citizenship/
-  outlet: Roll Call
-  date: '2026-04-01'
   tier: 2
-status: confirmed
-capture_lanes:
-- Judicial Capture
-- Executive Power Expansion
-- Civil Rights Suppression
+- title: Trump signs new orders targeting birthright citizenship, weeks after SCOTUS ruling
+  url: https://www.npr.org/2026/08/06/g-s1-137686/trump-birthright-citizenship-immigration-curb
+  outlet: NPR
+  date: '2026-08-06'
+  tier: 2
+- title: Judge blocks Trump's second birthright citizenship order
+  url: https://www.scotusblog.com/2026/09/judge-blocks-trump-second-birthright-citizenship-order/
+  outlet: SCOTUSblog
+  date: '2026-09-03'
+  tier: 2
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: April 1, 2026
+  qualifier: ''
+  span: 'Pages: 1 through 140 Place: Washington, D.C. Date: April 1, 2026'
+  url: https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-365_m648.pdf
+  read: fetched
+  source_kind: primary
+- id: c2
+  type: quote
+  value: Americans today are birthright citizens under
+  qualifier: ''
+  span: Americans today are birthright citizens under
+  url: https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-365_m648.pdf
+  read: fetched
+  source_kind: primary
+- id: c3
+  type: quote
+  value: obviously, they've been granted citizenship by
+  qualifier: ''
+  span: obviously, they've been granted citizenship by
+  url: https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-365_m648.pdf
+  read: fetched
+  source_kind: primary
+- id: c4
+  type: quote
+  value: of tribal Indians are not birthright citizens
+  qualifier: ''
+  span: of tribal Indians are not birthright citizens.
+  url: https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-365_m648.pdf
+  read: fetched
+  source_kind: primary
+- id: c6
+  type: quote
+  value: if they're lawfully domiciled here
+  qualifier: ''
+  span: test, yeah, if they're lawfully domiciled here.
+  url: https://www.supremecourt.gov/oral_arguments/argument_transcripts/2025/25-365_m648.pdf
+  read: fetched
+  source_kind: primary
+- id: c7
+  type: attribution
+  value: 75 minutes
+  qualifier: ''
+  span: with Trump himself in attendance for roughly 75 minutes
+  url: https://www.cnn.com/2026/04/01/politics/takeaways-birthright-citizenship-supreme-court-trump
+  read: fetched
+  source_kind: secondary
+- id: c8
+  type: attribution
+  value: no sitting president
+  qualifier: ''
+  span: no sitting president has previously attended an argument, according to the Supreme Court Historical Society.
+  url: https://www.cnn.com/2026/04/01/politics/takeaways-birthright-citizenship-supreme-court-trump
+  read: fetched
+  source_kind: secondary
+- id: c9
+  type: quote
+  value: especially pointed
+  qualifier: ''
+  span: Justice Neil Gorsuch was especially pointed in some of his questioning of Solicitor General Sauer
+  url: https://www.npr.org/2026/04/02/nx-s1-5769996/law-professor-shares-his-takeaways-from-scotus-hearing-on-birthright-citizenship
+  read: fetched
+  source_kind: secondary
+- id: c10
+  type: date
+  value: June 30, 2026
+  qualifier: ''
+  span: No. 25–365. Argued April 1, 2026—Decided June 30, 2026
+  url: https://www.supremecourt.gov/opinions/25pdf/609us2r66_o7kq.pdf
+  read: fetched
+  source_kind: primary
+- id: c11
+  type: quote
+  value: subject to the jurisdiction
+  qualifier: ''
+  span: Children born in the United States to parents unlawfully or temporarily present are “subject to the jurisdiction” of the United States and are citizens at birth
+  url: https://www.supremecourt.gov/opinions/25pdf/609us2r66_o7kq.pdf
+  read: fetched
+  source_kind: primary
+- id: c12
+  type: attribution
+  value: Gorsuch
+  qualifier: ''
+  span: and Gorsuch, J., post, p. 904, fled dissenting opinions.
+  url: https://www.supremecourt.gov/opinions/25pdf/609us2r66_o7kq.pdf
+  read: fetched
+  source_kind: primary
+- id: c13
+  type: date
+  value: Aug. 6, 2026
+  qualifier: ''
+  span: President Donald Trump speaks in the Oval Office of the White House, Thursday, Aug. 6, 2026, in Washington.
+  url: https://www.npr.org/2026/08/06/g-s1-137686/trump-birthright-citizenship-immigration-curb
+  read: fetched
+  source_kind: secondary
+- id: c14
+  type: attribution
+  value: Boardman
+  qualifier: ''
+  span: U.S. District Judge Deborah Boardman in Maryland "blocked the Trump administration from enforcing a new executive order limiting the number of people eligible for birthright citizenship
+  url: https://www.scotusblog.com/2026/09/judge-blocks-trump-second-birthright-citizenship-order/
+  read: fetched
+  source_kind: secondary
+- id: c15
+  type: attribution
+  value: argued
+  qualifier: ''
+  span: Solicitor General Sauer argued the cause for petitioners.
+  url: https://www.supremecourt.gov/opinions/25pdf/609us2r66_o7kq.pdf
+  read: fetched
+  source_kind: primary
+corrections:
+- date: '2026-12-27'
+  was: Sauer could not clearly say that Native American children born today would be birthright citizens under the government's test.
+  now: 'Sauer first said tribal Indians'' children were not birthright citizens in the congressional debates, then answered of tribal members born today: "I think so on our test, yeah, if they''re lawfully domiciled here," adding that he would have to think it through.'
+  why: The official transcript contradicts the earlier account.
+  found_by: old-entry rebuild at sources, 2026-12-27 (worker A, tick 1227g)
+- date: '2026-12-27'
+  was: The title said Gorsuch exposed the government's inability to protect Native American citizenship.
+  now: Gorsuch pressed Sauer on the point; in June Gorsuch dissented from the ruling against the government.
+  why: The transcript and the opinion.
+  found_by: old-entry rebuild at sources, 2026-12-27 (worker A, tick 1227g)
+- date: '2026-12-27'
+  was: The case was described as pending, with a decision expected by June or July 2026.
+  now: The Court ruled against the government on June 30, 2026.
+  why: Overtaken.
+  found_by: old-entry rebuild at sources, 2026-12-27 (worker A, tick 1227g)
 ---
 
-On April 1, 2026, the Supreme Court heard oral arguments in *Trump v. Barbara* — the constitutional challenge to President Trump's [[2025-01-20--birthright-citizenship-order|January 20, 2025 executive order]] ending birthright citizenship for children born to undocumented parents. Trump attended the arguments in person. The most consequential exchange came when Justice Neil Gorsuch exposed a devastating logical flaw in the government's position: under the test Solicitor General D. John Sauer was proposing, the administration could not guarantee that Native American children born today would be birthright citizens.
+On April 1, 2026, the Supreme Court heard argument in *Trump v. Barbara*, the challenge to President Trump's [[2025-01-20--birthright-citizenship-order|executive order on birthright citizenship]]. Solicitor General D. John Sauer argued for the government. Trump attended, in the courtroom for roughly 75 minutes; CNN reported that, according to the Supreme Court Historical Society, no sitting president had previously attended an argument.
 
-## The Gorsuch-Sauer Exchange
+Justice Neil Gorsuch asked Sauer whether Native Americans today are birthright citizens under the government's test. Sauer's answer was that he thought so, because citizenship had been granted by statute. Told to put the statute aside, he said no: the understanding in the congressional debates was that children "of tribal Indians are not birthright citizens." Gorsuch replied that the government's own test turned on the parents' domicile and asked about tribal members born today. Sauer then said he thought so under that test, "if they're lawfully domiciled here," and added that he would have to think it through. Gorsuch said he would "take the yes."
 
-Gorsuch asked directly: "Do you think Native Americans today are birthright citizens under your test?"
+Law professor Stephen Vladeck told NPR the next day that Gorsuch was "especially pointed" with Sauer on what the government's position would mean for Native Americans.
 
-Sauer initially responded: "I think so. I mean obviously they've been granted citizenship by statute" — referring to the Indian Citizenship Act of 1924. But Gorsuch pressed the question: under the *constitutional* test the government was proposing — which would limit birthright citizenship to children of noncitizens who intend to live permanently in the United States — would newly born Native American babies be entitled to citizenship *without* relying on the 1924 statute?
-
-Sauer could not clearly answer yes.
-
-The exchange was damaging because it revealed that the government's proposed reinterpretation of the 14th Amendment's citizenship clause — "All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens" — would strip constitutional protection from a group whose citizenship was already fragile. Native Americans on reservations, who the government has historically argued are subject to tribal rather than U.S. jurisdiction, would fall into precisely the constitutional gap the administration was trying to create.
-
-## Broader Context of the Arguments
-
-The Trump administration leaned heavily on an 1884 precedent, *Elk v. Wilkins*, which held that a Native American born on a reservation was not a U.S. citizen by birth — a ruling predating the Indian Citizenship Act. But the Court's 1898 decision in *Wong Kim Ark v. United States* established the broad principle that virtually anyone born on U.S. soil is a citizen, and every lower court that examined Trump's executive order found it unconstitutional under this precedent.
-
-Law professor Stephen Vladeck noted that Gorsuch — who has a strong track record defending Native American sovereignty and rights, including authoring the landmark *McGirt v. Oklahoma* (2020) decision — was "especially pointed" in his questioning and that Sauer's inability to protect Native American citizenship "may have been the most damaging moment for the government."
-
-## Trump's Attendance
-
-Trump's decision to attend oral arguments in person was unprecedented for a sitting president in a case challenging his own executive order. The optics were striking: the president who signed the order sat watching as justices interrogated whether his administration's legal theory could strip citizenship from Native Americans.
-
-## Outlook
-
-The case is expected to be decided by June or July 2026. The oral arguments appeared unfavorable for the government, with multiple conservative justices — not just the liberal bloc — pressing skeptical questions. If the Court rules against the administration, it would reaffirm 125+ years of settled constitutional interpretation. If it rules in favor, it would be the first time in American history that the Supreme Court narrowed the scope of birthright citizenship — affecting an estimated 150,000 children born annually.
+The government lost. On June 30, 2026, the Court held that children born in the United States to parents unlawfully or temporarily present are "subject to the jurisdiction" of the United States and are citizens at birth; Gorsuch was among the dissenters ([[2026-06-30--scotus-strikes-down-trump-birthright-citizenship-executive-order]]). Trump signed [[2026-08-06--trump-signs-two-new-birthright-citizenship-orders-weeks-after-scotus-ruling|new orders]] on Aug. 6, 2026, and a federal judge in Maryland, Deborah Boardman, later [[2026-09-03--boardman-blocks-second-birthright-eo-no-order-can-undo-what-supreme-court-has-done|blocked enforcement]] of the order limiting who is eligible for citizenship at birth.

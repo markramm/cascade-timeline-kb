@@ -2,55 +2,83 @@
 type: timeline_event
 id: 2026-03-09--kyle-shideler-antifa-expert-witness-credentials-pro-israel-advocacy-background
 date: '2026-03-09'
-title: "Prosecution's Antifa Expert Witness Kyle Shideler Helped Shape Indictment He Later Testified For, Lacks Academic/Government Credentials"
+title: "Prosecution's Antifa Expert Kyle Shideler Testifies Prosecutors Used His Definition of Antifa in the Prairieland Indictment"
 importance: 8
-status: confirmed
-tags:
-  - domestic-terrorism-framework
-  - antifa-designation
-  - prosecutorial-weaponization
-  - expert-witness-capture
-  - prairieland
-  - think-tank-to-indictment-pipeline
+status: reported
 actors:
-  - Kyle Shideler
-  - Center for Security Policy
-  - Frank Gaffney
-  - Department of Justice
-  - Anne Speckhard
+- "Kyle Shideler"
+- "Center for Security Policy"
+- "Frank Gaffney"
+- "Department of Justice"
+- "Anne Speckhard"
+- "Mark Pittman"
+tags:
+- domestic-terrorism-framework
+- antifa-designation
+- prosecutorial-weaponization
+- expert-witness-capture
+- prairieland
+- think-tank-to-indictment-pipeline
+capture_lanes:
+- Judicial Capture
 sources:
-  - title: "Islamophobic Think Tank Helped Write Indictment Against ICE Protesters"
-    url: https://theintercept.com/2026/03/09/prairieland-antifa-ice-protest-frank-gaffney-islamophobic/
-    publisher: The Intercept
-    date: '2026-03-09'
-    tier: 1
-  - title: "How the Prairieland 'Antifa' Verdict Threatens the Anti-Trump Resistance"
-    url: https://www.texasobserver.org/prairieland-antifa-verdict-threatens-anti-trump-resistance/
-    publisher: Texas Observer
-    date: '2026-06-27'
-    tier: 1
-  - title: "Exclusive: FBI Files Counter Government Argument in Texas 'Antifa' Trial"
-    url: https://inthesetimes.com/article/prairieland-antifa-trial-protest-repression-fbi
-    publisher: In These Times / Type Investigations
-    date: '2026-03-26'
-    tier: 1
-  - title: "Jury selection begins again in Fort Worth for Prairieland shooting defendants after mistrial"
-    url: https://www.keranews.org/criminal-justice/2026-02-23/prairieland-detention-center-shooting-trial-antifa-jury-selection-judge-mark-pittman-fort-worth-texas
-    publisher: KERA News
-    date: '2026-02-23'
-    tier: 2
-  - title: "450 Years in Prison for Saying 'Anti-Fascist'"
-    url: https://www.kenklippenstein.com/p/450-years-in-prison-for-saying-anti
-    publisher: Ken Klippenstein (Substack)
-    date: '2026-07-02'
-    tier: 3
-coverage: []
+- title: "Islamophobic Think Tank Helped Write Indictment Against ICE Protesters"
+  url: https://theintercept.com/2026/03/09/prairieland-antifa-ice-protest-frank-gaffney-islamophobic/
+  outlet: "The Intercept"
+  date: '2026-03-09'
+  tier: 1
+- title: "Exclusive: FBI Files Counter Government Argument in Texas 'Antifa' Trial"
+  url: https://inthesetimes.com/article/prairieland-antifa-trial-protest-repression-fbi
+  outlet: "In These Times / Type Investigations"
+  date: '2026-03-26'
+  tier: 1
+- title: "Report of Dr. Anne Speckhard, US v. Evetts (Doc. 223-3, filed Feb. 3, 2026)"
+  url: https://storage.courtlistener.com/recap/gov.uscourts.txnd.410488/gov.uscourts.txnd.410488.223.3_3.pdf
+  outlet: "U.S. District Court, N.D. Tex. (RECAP)"
+  date: '2026-02-03'
+  tier: 1
+- title: "Kyle Shideler, author page"
+  url: https://centerforsecuritypolicy.org/author/kshideler/
+  outlet: "Center for Security Policy"
+  tier: 2
+- title: "Kyle Shideler, author page"
+  url: https://emetonline.org/author/kyle-shideler/
+  outlet: "Endowment for Middle East Truth"
+  tier: 2
+- title: "450 Years in Prison for Saying 'Anti-Fascist'"
+  url: https://www.kenklippenstein.com/p/450-years-in-prison-for-saying-anti
+  outlet: "Ken Klippenstein"
+  date: '2026-07-02'
+  tier: 3
+corrections:
+- date: '2026-12-27'
+  was: "The title said Shideler helped shape the indictment and lacks academic and government credentials; the text stated as established that he had never held a government or academic research position."
+  now: "The title reports his testimony that prosecutors used his definition. Criticisms of his qualifications are attributed to a defense expert or to his own acknowledgments."
+  why: "https://theintercept.com/2026/03/09/prairieland-antifa-ice-protest-frank-gaffney-islamophobic/"
+  found_by: "research worker E, tick 1227g"
+- date: '2026-12-27'
+  was: "He conferred with prosecutors in October 2025, a month before the original indictment."
+  now: "He said he conferred in October, a month before prosecutors obtained an indictment; the first charges were unsealed in October."
+  why: "https://theintercept.com/2026/03/09/prairieland-antifa-ice-protest-frank-gaffney-islamophobic/"
+  found_by: "research worker E, tick 1227g"
+- date: '2026-12-27'
+  was: "His bachelor's degree was in English."
+  now: "The subject of the degree is removed."
+  why: "No source read gives it."
+  found_by: "research worker E, tick 1227g"
+- date: '2026-12-27'
+  was: "The case rested on a think-tank analyst as a capture structure with no independent check, and the Justice Department's statement used the language he supplied nearly a dozen times."
+  now: "Removed the verdict on the case. The reporting says the statement cited his testimony and used the phrase 'North Texas Antifa Cell' nearly a dozen times."
+  why: "https://inthesetimes.com/article/prairieland-antifa-trial-protest-repression-fbi"
+  found_by: "research worker E, tick 1227g"
 ---
 
-Kyle Shideler, Director for Homeland Security and Counterterrorism at the Center for Security Policy (CSP) — a Frank Gaffney-founded think tank the Southern Poverty Law Center has designated an anti-Muslim hate group — served as the Department of Justice's expert witness on "antifa" in the Prairieland material-support-for-terrorism prosecution ([[2026-02-23--prairieland-trial-begins-fort-worth]]). The Intercept reported on March 9, 2026 that CSP's involvement predated the trial: Shideler authored a September 2025 article, "How to Dismantle Far-Left Extremist Networks: A Roadmap for the Trump Administration," and conferred with prosecutors in October 2025 — a month before the original indictment — before testifying at trial that he had supplied prosecutors the definitional language for "antifa" that appeared in the indictment itself.
+Kyle Shideler of the Center for Security Policy testified on March 9, 2026, as the government's expert on antifa in the Prairieland terrorism trial in Fort Worth. Under defense questioning he said he had supplied language prosecutors used: "I told them what I believed to be an accurate definition of antifa, and they used it." He said the decision to use it was the government's, and that he had conferred with prosecutors in October 2025, a month before they obtained an indictment. In September 2025 he had published an article titled "How to Dismantle Far-Left Extremist Networks: A Roadmap for the Trump Administration."
 
-At trial, defense attorneys challenged Shideler's qualifications on cross-examination and were overruled by Judge Mark Pittman. The credentials record established at trial: Shideler holds a bachelor's degree (in English) and has never held a government or academic research position; his analytical work has not been peer-reviewed, does not employ verifiable/empirical data methods, and has not been presented to a critical academic audience. Anne Speckhard, director of the International Center for the Study of Violent Extremism, filed a report with the court stating Shideler "lacks the academic training, professional credentialing, and empirical research background required for expertise in criminology, extremism studies, social-movement analysis."
+U.S. District Judge Mark Pittman overruled defense objections and let him testify. It was Shideler's first time as an expert witness at trial, he said. The Intercept reported that he acknowledged he does not use academic social science methods or submit his research for peer review, and relies largely on open-source material whose authenticity is difficult to verify.
 
-Shideler's pre-CSP career ran through pro-Israel advocacy and Islamism-focused organizations rather than counterterrorism scholarship or government service: he worked at StandWithUs (the Los Angeles pro-Israel group, managing its database of "extremist groups and individuals"), then at the Endowment for Middle East Truth (EMET, self-described as operating from "an unabashedly pro-America and pro-Israel stance") studying the Muslim Brotherhood, before joining CSP in 2014. This career trajectory is independently corroborated by Shideler's own author bio at emetonline.org and CSP's public biography, which confirms the bachelor's-only academic credential and the absence of any government or peer-reviewed academic post — both consistent with the Klippenstein report's framing, though Klippenstein is not the source of record here; each element above is drawn from tier-1 reporting (The Intercept, Texas Observer, In These Times/Type Investigations) or primary organizational bios.
+A defense expert, Anne Speckhard, wrote in a report filed with the court that Shideler "lacks the academic training, professional credentialing, and empirical research background required" for expertise in extremism studies and related fields, and that his highest degree is a bachelor's from 2004. His employer's biography says he graduated from Boston University. Before joining the center he worked for Stand With Us, a pro-Israel group, according to testimony quoted by Ken Klippenstein, and for the Endowment for Middle East Truth.
 
-In its post-verdict statement, the Department of Justice cited Shideler's testimony and the "North Texas Antifa Cell" language he supplied nearly a dozen times. Attorney General Pam Bondi stated "Antifa is a domestic terrorist organization" and that the Prairieland case marked the start of an effort to "systematically dismantle" the group, explicitly invoking Trump's September 2025 executive order designating Antifa a Domestic Terrorist Organization. The Prairieland convictions and sentencing ([[2026-06-23--prairieland-defendants-sentenced-30-100-years-antifa-terrorism]]) thus function as the DOJ's founding precedent for prosecuting the antifa designation — built substantially on testimony from a think-tank analyst with no government or academic credential, who had a documented hand in drafting the charging language he then validated as an expert witness. This is a textbook capture-structure instance: a movement-advocacy think tank (Islamophobia-focused, itself an SPLC-designated hate group) supplies both the definitional predicate for a domestic-terrorism prosecution and the "expert" testimony validating it, with no independent academic or governmental check in the loop.
+The center was founded by Frank Gaffney. The Southern Poverty Law Center lists it as a hate group; Shideler testified that the SPLC "has mislabeled many people as a hate group."
+
+Later that week the jury convicted all nine defendants on a variety of charges. The Justice Department's statement that day cited Shideler's testimony, In These Times and Type Investigations reported. The same outlets reported that FBI records show a Dallas investigation of "Antifa DFW," closed in 2018, found no threat to national security, and that defense lawyers said the records had not been turned over. Shideler declined to answer their questions. For the sentences, see [[2026-06-23--prairieland-defendants-sentenced-30-100-years-antifa-terrorism]].

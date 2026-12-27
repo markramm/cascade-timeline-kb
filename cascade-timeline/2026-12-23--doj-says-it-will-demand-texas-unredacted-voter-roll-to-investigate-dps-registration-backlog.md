@@ -153,4 +153,4 @@ The Texas Tribune and Votebeat reported that neither the Secretary of State's of
 - [[2026-10-09--lwv-texas-move-texas-sue-howden-dps-stringer-ii-breach-593000-late-voter-registrations]]
 - [[2026-10-09--sooknanan-vacates-doj-voter-list-maintenance-policy]]
 - [[2026-10-16--doj-moves-stay-pending-appeal-sooknanan-voter-list-maintenance-vacatur]]
-- [[2026-04-06--doj-voter-data-campaign-reaches-31-suits-30-states-dc]]
+- [[2026-04-01--doj-voter-data-campaign-reaches-31-suits-30-states-dc]]

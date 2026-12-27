@@ -148,7 +148,7 @@ sources:
     date: '2026-12-15'
     tier: 2
 related_events:
-  - "2026-04-06--doj-voter-data-campaign-reaches-31-suits-30-states-dc"
+  - "2026-04-01--doj-voter-data-campaign-reaches-31-suits-30-states-dc"
 ---
 
 U.S. District Judge Mustafa T. Kasubhai dismissed the Justice Department's voter list suit against Oregon on February 5, 2026.

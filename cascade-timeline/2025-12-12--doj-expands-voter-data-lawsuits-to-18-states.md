@@ -56,7 +56,7 @@ status: reported
 coverage:
   - url: https://theramm.substack.com/p/trumps-campaign-to-decide-who-counts
     title: "Trump's Campaign to Decide \"Who Counts?\""
-  - id: 2026-04-06--doj-voter-data-campaign-reaches-31-suits-30-states-dc
+  - id: 2026-04-01--doj-voter-data-campaign-reaches-31-suits-30-states-dc
     note: "Successor canon entry: the same campaign at 31 suits / 30 states + DC by April 2026, with DOJ threatening criminal charges against non-complying state officials."
 ---
 

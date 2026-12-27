@@ -114,7 +114,7 @@ sources:
     date: '2026-07-14'
     tier: 1
 related_events:
-  - "2026-04-06--doj-voter-data-campaign-reaches-31-suits-30-states-dc"
+  - "2026-04-01--doj-voter-data-campaign-reaches-31-suits-30-states-dc"
 ---
 
 U.S. District Judge Judith C. Herrera dismissed the Justice Department's voter list suit against New Mexico on July 14, 2026.
