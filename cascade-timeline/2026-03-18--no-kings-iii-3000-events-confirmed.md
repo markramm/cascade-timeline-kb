@@ -168,6 +168,26 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-27'
+- id: c12
+  type: quote
+  value: "Bruce Springsteen"
+  qualifier: ''
+  span: "Headlining that observance will be Bruce Springsteen, performing \"Streets of Minneapolis,\""
+  url: https://abc7.com/post/no-kings-protests-today-bruce-springsteen-perform-streets-minneapolis-st-paul-minnesota-protest/18795613/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c13
+  type: quote
+  value: "Joan Baez"
+  qualifier: ''
+  span: "The St. Paul rally will also feature singer Joan Baez, actor Jane Fonda,Sen. Bernie Sanders and a long list of other activists, labor leaders and elected officials."
+  url: https://abc7.com/post/no-kings-protests-today-bruce-springsteen-perform-streets-minneapolis-st-paul-minnesota-protest/18795613/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
 - id: c14
   type: figure
   value: "100,000"
@@ -189,12 +209,16 @@ claims:
   outcome: verified
   checked: '2026-12-27'
 verification: source-verified
+approved_names:
+- "Bruce Springsteen"
+- "Joan Baez"
+- "Jane Fonda"
 ---
 
 On March 18, 2026, the No Kings day of action on March 28 was 10 days away, with more than 3,000 events planned. There had been more than 2,100 demonstrations on the coalition's first day of action, in June 2025, and over 2,700 events in October 2025.
 
 The organizing groups included the ACLU, the American Federation of Teachers, Indivisible, MoveOn, the National Education Association and SEIU, among others.
 
-The national flagship rally was set for the Minnesota Capitol in St. Paul. The Associated Press reported that Minnesota organizers had told state officials they expected 100,000 people. Indivisible, an organizer, later estimated that the St. Paul rally drew over 200,000.
+The national flagship rally was set for the Minnesota Capitol in St. Paul. The Associated Press reported that Bruce Springsteen would headline, with Joan Baez, Jane Fonda and Sen. Bernie Sanders also featured, and that Minnesota organizers had told state officials they expected 100,000 people. Indivisible, an organizer, later estimated that the St. Paul rally drew over 200,000.
 
 What happened next: organizers put turnout on March 28 at an estimate of 8 million people. There were more than 3,300 No Kings events in the United States and abroad. Attendance estimates from outside the organizers "were not available as of this writing," Common Dreams wrote that day.

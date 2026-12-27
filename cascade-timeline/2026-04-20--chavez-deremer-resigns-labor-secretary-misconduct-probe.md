@@ -42,7 +42,7 @@ capture_lanes:
 - Executive Branch Ethics Erosion
 - Cabinet Instability
 related_events:
-- 2026-04-21--sonderling-acting-labor-secretary-shadow-running-dol
+- 2026-04-20--sonderling-acting-labor-secretary-shadow-running-dol
 corrections:
 - date: '2026-12-27'
   was: The body said her departure cut the investigation short.

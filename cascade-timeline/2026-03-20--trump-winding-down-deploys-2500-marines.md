@@ -4,7 +4,7 @@ id: 2026-03-20--trump-winding-down-deploys-2500-marines
 date: '2026-03-20'
 title: "Trump Says He Is Considering 'Winding Down' Iran War as 2,500 More Marines Head to the Region"
 importance: 8
-status: reported
+status: confirmed
 actors:
 - "Donald Trump"
 - "Pentagon"
@@ -43,6 +43,111 @@ corrections:
   now: "These are cut as unbound, not called false. Al Jazeera reported the Marines were redirected from the Pacific."
   why: "https://www.aljazeera.com/news/2026/3/21/trump-hints-at-winding-down-iran-war-as-us-deploys-more-troops-to-region"
   found_by: "investigation-conductor tick 1227e rebuild"
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: "March 20"
+  qualifier: ""
+  span: "Trump posted on Truth Social on March 20."
+  url: https://www.rferl.org/a/trump-winding-down-war-iran-israel-oil-sanctions/33711926.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: quote
+  value: "We are getting very close to meeting our objectives as we consider winding down our great Military efforts in the Middle East with respect to the Terrorist Regime of Iran"
+  qualifier: ""
+  span: "We are getting very close to meeting our objectives as we consider winding down our great Military efforts in the Middle East with respect to the Terrorist Regime of Iran"
+  url: https://www.rferl.org/a/trump-winding-down-war-iran-israel-oil-sanctions/33711926.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: attribution
+  value: "says he is considering"
+  qualifier: ""
+  span: "President Donald Trump says he is considering “winding down” the military operations in Iran"
+  url: https://www.aljazeera.com/news/2026/3/21/trump-hints-at-winding-down-iran-war-as-us-deploys-more-troops-to-region
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: figure
+  value: "three"
+  qualifier: ""
+  span: "the administration announced it was sending three more warships to the Middle East with about 2,500 additional Marines"
+  url: https://www.adn.com/nation-world/2026/03/21/trumps-mixed-messages-on-iran-winding-down-the-war-and-easing-sanctions-but-adding-more-troops/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: figure
+  value: "2,500"
+  qualifier: ""
+  span: "the administration announced it was sending three more warships to the Middle East with about 2,500 additional Marines"
+  url: https://www.adn.com/nation-world/2026/03/21/trumps-mixed-messages-on-iran-winding-down-the-war-and-easing-sanctions-but-adding-more-troops/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: figure
+  value: "50,000"
+  qualifier: ""
+  span: "The military says some 50,000 are supporting the war effort."
+  url: https://www.adn.com/nation-world/2026/03/21/trumps-mixed-messages-on-iran-winding-down-the-war-and-easing-sanctions-but-adding-more-troops/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: figure
+  value: "$200 billion"
+  qualifier: ""
+  span: "news emerged that the Pentagon was seeking an additional $200 billion from Congress to fund the war"
+  url: https://www.adn.com/nation-world/2026/03/21/trumps-mixed-messages-on-iran-winding-down-the-war-and-easing-sanctions-but-adding-more-troops/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c8
+  type: quote
+  value: "approximately 4-6 weeks"
+  qualifier: ""
+  span: "predicted it would take approximately 4-6 weeks to achieve this mission"
+  url: https://www.aljazeera.com/news/2026/3/21/trump-hints-at-winding-down-iran-war-as-us-deploys-more-troops-to-region
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c9
+  type: date
+  value: "March 21"
+  qualifier: ""
+  span: "Israel Katz, Israel's defense minister, said on March 21 that military operations against Iran are expected to increase in intensity in the coming days."
+  url: https://www.rferl.org/a/trump-winding-down-war-iran-israel-oil-sanctions/33711926.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c10
+  type: attribution
+  value: "significantly"
+  qualifier: ""
+  span: "saying that Israeli forces and the US would “significantly” increase the “intensity of the strikes” against Iran"
+  url: https://www.aljazeera.com/news/2026/3/21/trump-hints-at-winding-down-iran-war-as-us-deploys-more-troops-to-region
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+approved_names:
+- "Israel Katz"
 ---
 
 On March 20, 2026, President Trump wrote on Truth Social: "We are getting very close to meeting our objectives as we consider winding down our great Military efforts in the Middle East with respect to the Terrorist Regime of Iran."

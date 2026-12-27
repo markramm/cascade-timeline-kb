@@ -1,10 +1,13 @@
 ---
 type: timeline_event
-id: 2026-03-22--epa-weakens-haze-rule-national-parks
-date: '2026-03-22'
-title: "EPA Weakens National Park Haze Rule, Shields Coal Plants from Pollution Control Evaluations"
+id: 2025-06-30--epa-weakens-haze-rule-national-parks
+date: '2025-06-30'
+title: "EPA Approves West Virginia Haze Plan Under New Policy That Lets States Skip Coal-Plant Control Reviews"
 importance: 7
-status: reported
+status: confirmed
+verification: source-verified
+previous_ids:
+- 2026-03-22--epa-weakens-haze-rule-national-parks
 actors:
 - "EPA"
 - "Lee Zeldin"
@@ -33,6 +36,64 @@ sources:
   url: https://earthjustice.org/press/2026/environmental-groups-issue-reply-to-epa-in-west-virginia-regional-haze-lawsuit
   outlet: "Earthjustice"
   tier: 2
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: "June 30, 2025"
+  span: "Utilizing New Commonsense Approach June 30, 2025 Contact Information"
+  url: https://www.epa.gov/newsreleases/epa-approves-west-virginias-regional-haze-state-implementation-plan-utilizing-new
+  read: fetched
+  source_kind: primary
+- id: c2
+  type: attribution
+  value: "EPA determined that West Virginia"
+  span: "EPA determined that West Virginia has completed all the required analyses under the Clean Air Act"
+  url: https://www.epa.gov/newsreleases/epa-approves-west-virginias-regional-haze-state-implementation-plan-utilizing-new
+  read: fetched
+  source_kind: primary
+- id: c3
+  type: attribution
+  value: "Under its new policy, EPA"
+  span: "Under its new policy, EPA has found that West Virginia is already exceeding its timeline to improve visibility conditions"
+  url: https://www.epa.gov/newsreleases/epa-approves-west-virginias-regional-haze-state-implementation-plan-utilizing-new
+  read: fetched
+  source_kind: primary
+- id: c4
+  type: attribution
+  value: "dozen coal plants"
+  span: "their plan to clear sulfur and smog from skies over the state's national wilderness areas wasn't good enough because a dozen coal plants didn't analyze whether they needed better pollution controls"
+  url: https://www.kunc.org/news/2026-03-23/trumps-epa-is-paving-the-way-for-haze-to-return-to-national-parks-conservationists-warn
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: attribution
+  value: "saying technology evaluations wouldn't be"
+  span: "saying technology evaluations wouldn't be necessary as long as visibility hit projected benchmarks"
+  url: https://www.kunc.org/news/2026-03-23/trumps-epa-is-paving-the-way-for-haze-to-return-to-national-parks-conservationists-warn
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: quote
+  value: "can't approve state plans that don't follow the law"
+  span: "the agency is committed to following the law and can't approve state plans that don't follow the law"
+  url: https://www.kunc.org/news/2026-03-23/trumps-epa-is-paving-the-way-for-haze-to-return-to-national-parks-conservationists-warn
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: attribution
+  value: "Fourth Circuit"
+  span: "has advanced in the United States Court of Appeals for the Fourth Circuit"
+  url: https://earthjustice.org/press/2026/environmental-groups-issue-reply-to-epa-in-west-virginia-regional-haze-lawsuit
+  read: fetched
+  source_kind: primary
+- id: c8
+  type: attribution
+  value: "September"
+  span: "This lawsuit, first filed in September 2025, marked the first challenge to the policy change."
+  url: https://earthjustice.org/press/2026/environmental-groups-issue-reply-to-epa-in-west-virginia-regional-haze-lawsuit
+  read: fetched
+  source_kind: primary
 corrections:
 - date: '2026-12-27'
   was: "Dated March 22, 2026, as the day EPA adopted a new policy and acted on the West Virginia and Colorado plans."
@@ -49,11 +110,8 @@ corrections:
   now: "Removed."
   why: "No source read carries either."
   found_by: "research worker E, tick 1227g"
-- date: '2026-12-27'
-  was: "Filed and dated 2026-03-22."
-  now: "The true date is June 30, 2025; the entry stays filed under March 22, 2026, for now."
-  why: "The sources listed above give the true date."
-  found_by: "research worker E, tick 1227g"
+approved_names:
+- "Skip Coal-Plant"
 ---
 
 On June 30, 2025, EPA announced it was approving West Virginia's regional haze plan under a new policy. The Regional Haze Rule requires states to plan reductions in the pollution that obscures views in national parks and wilderness areas. EPA said West Virginia had completed all required analyses and was ahead of its timeline for improving visibility.
