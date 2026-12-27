@@ -2,38 +2,27 @@
 type: timeline_event
 id: 2026-03-09--senate-democrats-iran-war-powers-hegseth-rubio-testify
 date: '2026-03-09'
-title: Senate Democrats Demand Hegseth and Rubio Testify on Iran War, Threaten Repeated War Powers Votes
+title: Six Senate Democrats Threaten Repeated War Powers Votes Unless Hegseth and Rubio Testify on Iran War
 importance: 8
 actors:
-- Pete Hegseth
-- Marco Rubio
+- Cory Booker
 - Tim Kaine
 - Chris Murphy
 - Adam Schiff
-- Chuck Schumer
-- Tammy Duckworth
 - Tammy Baldwin
-- Cory Booker
-- U.S. Senate
-- U.S. Department of Defense
-- U.S. Department of State
+- Tammy Duckworth
+- Pete Hegseth
+- Marco Rubio
+- John Thune
 tags:
 - iran-war
 - war-powers
-- executive-power-expansion
-- democratic-erosion
-- legislative-capture
 - congressional-oversight
 - operation-epic-fury
 sources:
-- title: Democrats threaten more Iran war powers votes, call for Hegseth, Rubio to testify
-  url: https://www.cnbc.com/2026/03/09/iran-war-powers-votes-congress.html
-  outlet: CNBC
-  date: '2026-03-09'
-  tier: 1
-- title: Senate Democrats vow to force repeated War Powers votes on Iran conflict
-  url: https://thehill.com/homenews/senate/5776021-democrats-iran-conflict-war-powers/
-  outlet: The Hill
+- title: Senate Democrats vow to force Iran war votes if Republicans don't hold hearings
+  url: https://www.semafor.com/article/03/09/2026/senate-democrats-vow-to-force-iran-war-votes-if-republicans-dont-hold-hearings
+  outlet: Semafor
   date: '2026-03-09'
   tier: 2
 - title: Senate Democrats ramp up pressure campaign for public hearings on war with Iran
@@ -41,29 +30,138 @@ sources:
   outlet: NPR
   date: '2026-03-10'
   tier: 1
-- title: Democratic US Senators Demand Immediate Hearings on Iran War
-  url: https://www.usnews.com/news/world/articles/2026-03-09/democratic-us-senators-demand-immediate-hearings-on-iran-war
-  outlet: U.S. News and World Report
-  date: '2026-03-09'
-  tier: 2
-- title: Murphy vows to stall Senate business until war in Iran is addressed
+- title: Booker, Kaine, Murphy, Schiff, Baldwin, Duckworth Lay Out Demand to Thune for Immediate Hearings on Iran War
+  url: https://www.kaine.senate.gov/press-releases/booker-kaine-murphy-schiff-baldwin-duckworth-lay-out-demand-to-thune-for-immediate-hearings-on-iran-war-following-introduction-of-new-war-powers-resolutions
+  outlet: Sen. Tim Kaine
+  date: '2026-03-11'
+  tier: 1
+- title: Sen. Chris Murphy vows to stall Senate business until war in Iran is addressed
   url: https://ctmirror.org/2026/03/10/sen-chris-murphy-vows-to-stall-senate-business-until-war-in-iran-is-addressed/
   outlet: CT Mirror
   date: '2026-03-10'
-  tier: 3
+  tier: 2
+- title: Letter to Majority Leader Thune requesting public hearings
+  url: https://www.duckworth.senate.gov/imo/media/doc/letter_to_thune_-_iran_war_public_hearings_request.pdf
+  outlet: Sen. Tammy Duckworth
+  date: '2026-03-11'
+  tier: 1
+- title: U.S. Senate Roll Call Vote 119th Congress, 2nd Session, vote 58
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00058.htm
+  outlet: U.S. Senate
+  date: '2026-03-18'
+  tier: 1
 status: confirmed
 capture_lanes:
 - Executive Power Expansion
 - Democratic Erosion
 - Legislative Capture
+corrections:
+- date: '2026-12-27'
+  was: The text listed Minority Leader Chuck Schumer among seven senators leading the war powers effort.
+  now: 'The group was six senators: Booker, Kaine, Murphy, Baldwin, Duckworth and Schiff.'
+  why: https://www.npr.org/2026/03/10/g-s1-113167/democrats-iran-trump
+  found_by: research worker rebuild, tick 1227c, 2026-12-27
+- date: '2026-12-27'
+  was: The text said the administration maintained that prior authorizations for the use of military force and Article II powers were sufficient, and that the demand assigned Hegseth to the Armed Services Committee and Rubio to the Foreign Relations Committee.
+  now: These statements are removed.
+  why: No source read carries them.
+  found_by: research worker rebuild, tick 1227c, 2026-12-27
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: Mar 9, 2026
+  qualifier: ''
+  span: Mar 9, 2026, 12:04pm EDT
+  url: https://www.semafor.com/article/03/09/2026/senate-democrats-vow-to-force-iran-war-votes-if-republicans-dont-hold-hearings
+  read: fetched
+  source_kind: secondary
+- id: c2
+  type: quote
+  value: force repeated votes
+  qualifier: threatening
+  span: Senate Democrats are threatening to force repeated votes on President Donald Trump’s war with Iran unless Republicans agree to hold committee hearings about the ongoing war
+  url: https://www.semafor.com/article/03/09/2026/senate-democrats-vow-to-force-iran-war-votes-if-republicans-dont-hold-hearings
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: figure
+  value: Six
+  qualifier: ''
+  span: Six Senate Democrats are joining in the push for public hearings on the Iran conflict
+  url: https://www.semafor.com/article/03/09/2026/senate-democrats-vow-to-force-iran-war-votes-if-republicans-dont-hold-hearings
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: quote
+  value: must immediately come before Congress for a public hearing and explain why we’re in this war, how it will end
+  qualifier: ''
+  span: “Pete Hegseth and Marco Rubio must immediately come before Congress for a public hearing and explain why we’re in this war, how it will end,
+  url: https://www.semafor.com/article/03/09/2026/senate-democrats-vow-to-force-iran-war-votes-if-republicans-dont-hold-hearings
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: quote
+  value: largest state sponsor of terrorism
+  qualifier: ''
+  span: they continued -- Iran -- to be the largest state sponsor of terrorism in the world.
+  url: https://www.npr.org/2026/03/10/g-s1-113167/democrats-iran-trump
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: quote
+  value: limited in scope and in mission
+  qualifier: ''
+  span: '"I think that this current operation was by design limited in scope and in mission," Johnson said.'
+  url: https://www.npr.org/2026/03/10/g-s1-113167/democrats-iran-trump
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: quote
+  value: hold hearings with Secretaries Hegseth and Rubio immediately
+  qualifier: ''
+  span: We therefore urge you to ensure the Senate committees of jurisdiction hold hearings with Secretaries Hegseth and Rubio immediately.
+  url: https://www.duckworth.senate.gov/imo/media/doc/letter_to_thune_-_iran_war_public_hearings_request.pdf
+  read: fetched
+  source_kind: primary
+- id: c8
+  type: figure
+  value: Five
+  qualifier: ''
+  span: those five senators and Sen. Tammy Duckworth, D-Ill., said in a statement for this story.
+  url: https://www.semafor.com/article/03/09/2026/senate-democrats-vow-to-force-iran-war-votes-if-republicans-dont-hold-hearings
+  read: fetched
+  source_kind: secondary
+- id: c9
+  type: date
+  value: March 18, 2026
+  qualifier: Vote Date
+  span: 'Vote Date: March 18, 2026, 07:07 PM'
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00058.htm
+  read: fetched
+  source_kind: primary
+- id: c10
+  type: figure
+  value: '47'
+  qualifier: YEAs
+  span: 'Vote Counts: YEAs 47 NAYs 53'
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00058.htm
+  read: fetched
+  source_kind: primary
+- id: c11
+  type: figure
+  value: '53'
+  qualifier: NAYs
+  span: 'Vote Counts: YEAs 47 NAYs 53'
+  url: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00058.htm
+  read: fetched
+  source_kind: primary
 ---
 
-On March 9, 2026, a group of Senate Democrats escalated their opposition to the Trump administration's undeclared war on Iran by announcing they would force a series of repeated War Powers Act votes unless Defense Secretary Pete Hegseth and Secretary of State Marco Rubio agreed to testify publicly before Senate committees. The effort was led by Senators Cory Booker (D-NJ), Tim Kaine (D-VA), Chris Murphy (D-CT), Tammy Baldwin (D-WI), Tammy Duckworth (D-IL), Adam Schiff (D-CA), and Minority Leader Chuck Schumer (D-NY).
+Six Senate Democrats threatened on March 9 to force repeated war powers votes on Iran unless Republicans agreed to hold committee hearings. They were Cory Booker, Tim Kaine, Chris Murphy, Tammy Baldwin, Tammy Duckworth and Adam Schiff.
 
-The Democrats demanded that Hegseth appear before the Senate Armed Services Committee and Rubio appear before the Senate Foreign Relations Committee to answer questions about the expected duration of the conflict, its cost to American taxpayers, the absence of a clear endgame, the lack of transparent rules of engagement, and growing civilian casualties in Iran -- including the deaths of more than 170 people (mostly children) in what was widely attributed to a U.S. strike on a girls' school in Minab, Iran.
+The group said Hegseth, the defense secretary, and Rubio, the secretary of state, "must immediately come before Congress for a public hearing and explain why we're in this war, how it will end". Five of them had filed war powers resolutions the week before.
 
-Senator Murphy separately announced he would use procedural tools to stall Senate business until Republicans agreed to hold public hearings on the war, warning that Congress was abdicating its constitutional war-making authority.
+Republican leaders backed the war. Speaking the next day, Senate Majority Leader John Thune called it an important mission, and House Speaker Mike Johnson said it was "limited in scope and in mission".
 
-This pressure campaign came after the Senate had already voted down a War Powers Resolution on approximately March 4, with the motion failing 47-53, largely along party lines, with only Sen. Rand Paul (R-KY) crossing the aisle to support Democratic efforts and Sen. John Fetterman (D-PA) voting with Republicans against it. The House had separately rejected a similar resolution 212-219 on approximately March 5.
-
-The refusal of Hegseth and Rubio to appear voluntarily before Congress exemplified a broader pattern of executive branch stonewalling on the war's legality and strategic rationale, with the Trump administration maintaining that existing legal authorities -- including prior AUMFs and the president's Article II powers -- provided sufficient authorization for the campaign.
+The six repeated the demand in a letter to Thune. On March 18, the Senate rejected a motion to discharge Booker's resolution, with 47 yeas and 53 nays. See [[2026-03-18--booker-iran-war-powers-motion-to-discharge-fails-47-53]].

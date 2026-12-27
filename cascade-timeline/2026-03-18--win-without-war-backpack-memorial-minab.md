@@ -2,49 +2,138 @@
 type: timeline_event
 id: 2026-03-18--win-without-war-backpack-memorial-minab
 date: '2026-03-18'
-title: Win Without War Places 168 Children's Backpacks on Capitol Lawn Memorializing Minab School Victims
+title: Win Without War Sets Backpacks and Shoes Outside the Capitol for the Minab School Dead
 importance: 8
 actors:
 - Win Without War
 - Chris Van Hollen
 - Pramila Jayapal
-- Rep. Sara Jacobs
+- Sara Jacobs
+- Delia Ramirez
 tags:
 - anti-war
 - iran-war
 - protest
 - congressional-opposition
 sources:
-- title: 168 Backpacks on the Capitol Lawn — Memorializing the Children Killed at Minab
-  url: https://www.commondreams.org/news/win-without-war-backpacks-minab-memorial
+- title: Memorializing Children Massacred in Minab, Progressive Lawmakers Demand 'Not One More Bomb' Be Dropped on Iran
+  url: https://www.commondreams.org/news/progressive-congress-minab-memorial
   outlet: Common Dreams
   date: '2026-03-18'
   tier: 2
-- title: Lawmakers Join Backpack Memorial for Children Killed in US Strike on Iranian School
-  url: https://www.democracynow.org/2026/3/18/minab_school_backpack_memorial_capitol
-  outlet: Democracy Now
-  date: '2026-03-18'
-  tier: 2
-- title: Van Hollen, Jayapal Demand Accountability for Minab School Strike
-  url: https://zeteo.com/p/van-hollen-jayapal-minab-school-accountability
+- title: 'First Draft: I Went to the Congressional Memorial for the Massacred Iranian Schoolgirls'
+  url: https://zeteo.com/p/i-went-to-the-congressional-memorial
   outlet: Zeteo
-  date: '2026-03-18'
+  date: '2026-03-19'
   tier: 2
-- title: Anti-War Groups Stage Emotional Memorials Across Washington
-  url: https://www.newsfromthestates.com/article/anti-war-groups-stage-emotional-memorials-washington
-  outlet: News From The States
-  date: '2026-03-18'
-  tier: 2
+- title: Win Without War
+  url: https://en.wikipedia.org/wiki/Win_Without_War
+  outlet: Wikipedia
+  date: '2026-12-27'
+  tier: 3
 status: confirmed
 capture_lanes:
 - Democratic Erosion
 - Military Capture
+corrections:
+- date: '2026-12-27'
+  was: The title and text said 168 children's backpacks were placed on the Capitol lawn.
+  now: The display was made of backpacks and pairs of shoes.
+  why: https://www.commondreams.org/news/progressive-congress-minab-memorial
+  found_by: research worker rebuild, tick 1227c, 2026-12-27
+- date: '2026-12-27'
+  was: The text said the memorial came one week after the school strike.
+  now: The strike was Feb. 28 and the memorial was March 18.
+  why: https://www.commondreams.org/news/progressive-congress-minab-memorial
+  found_by: research worker rebuild, tick 1227c, 2026-12-27
+- date: '2026-12-27'
+  was: The text quoted Van Hollen as saying each backpack was a child who should be in a classroom, not memorialized on the lawn, and quoted Jayapal as saying 168 children were dead because of decisions made without democratic accountability.
+  now: Replaced with the words Common Dreams reported. It reported Van Hollen saying the children were struck down by a Tomahawk missile, and Jayapal saying there was no imminent threat, plan or authorization.
+  why: https://www.commondreams.org/news/progressive-congress-minab-memorial
+  found_by: research worker rebuild, tick 1227c, 2026-12-27
+- date: '2026-12-27'
+  was: The text said the memorial drew hundreds of people, that matching memorials were held in New York, Los Angeles, Chicago and San Francisco, and that Jacobs demanded declassification of the targeting intelligence.
+  now: These statements are removed. Zeteo reported about 30 people attending at once.
+  why: https://zeteo.com/p/i-went-to-the-congressional-memorial
+  found_by: research worker rebuild, tick 1227c, 2026-12-27
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: March 18, 2026
+  qualifier: ''
+  span: Rep. Yassamin Ansari (D-AZ) speaks in front of a memorial of 168 pairs of shoes representing those killed in the US strike on an Iranian school, on March 18, 2026.
+  url: https://zeteo.com/p/i-went-to-the-congressional-memorial
+  read: fetched
+  source_kind: secondary
+- id: c2
+  type: quote
+  value: Win Without War organized
+  qualifier: ''
+  span: On March 18, 2026, amidst the Iran war and US-Israel airstrikes against Iran, Win Without War organized a protest
+  url: https://en.wikipedia.org/wiki/Win_Without_War
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: figure
+  value: '168'
+  qualifier: ''
+  span: I began my Wednesday on Capitol Hill looking at 168 pairs of shoes and backpacks representing the children the Trump-Vance administration just killed in Iran.
+  url: https://zeteo.com/p/i-went-to-the-congressional-memorial
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: quote
+  value: an Iranian child who should still be with us today... but they were struck down by a Tomahawk missile.
+  qualifier: ''
+  span: '"an Iranian child who should still be with us today... but they were struck down by a Tomahawk missile."'
+  url: https://www.commondreams.org/news/progressive-congress-minab-memorial
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: quote
+  value: no imminent threat
+  qualifier: ''
+  span: '"There was no imminent threat" from Iran, said Rep. Pramila Jayapal (D-Wash.).'
+  url: https://www.commondreams.org/news/progressive-congress-minab-memorial
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: quote
+  value: any defense supplemental package
+  qualifier: ''
+  span: Jacobs said she would oppose "any defense supplemental package"
+  url: https://www.commondreams.org/news/progressive-congress-minab-memorial
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: quote
+  value: Not one more excuse, not one more bomb
+  qualifier: ''
+  span: '"Not one more dollar for a war with Iran," Ramirez said. "Not one more excuse, not one more bomb."'
+  url: https://www.commondreams.org/news/progressive-congress-minab-memorial
+  read: fetched
+  source_kind: secondary
+- id: c8
+  type: date
+  value: Feb. 28
+  qualifier: ''
+  span: in Minab on February 28 in the opening salvo of a war
+  url: https://www.commondreams.org/news/progressive-congress-minab-memorial
+  read: fetched
+  source_kind: secondary
+- id: c9
+  type: figure
+  value: '30'
+  qualifier: about
+  span: A memorial honoring one of the most horrific US war crimes in modern history had about 30 people in attendance at once.
+  url: https://zeteo.com/p/i-went-to-the-congressional-memorial
+  read: fetched
+  source_kind: secondary
 ---
 
-On March 18, 2026, the anti-war organization Win Without War placed 168 children's backpacks on the Capitol lawn in Washington, D.C., each one representing a child killed in the U.S. Tomahawk missile strike on the school in Minab, Iran. The memorial came one week after the strike, which had drawn international condemnation and prompted calls for a war crimes investigation from Amnesty International and multiple foreign governments.
+The antiwar group Win Without War organized a memorial of backpacks and shoes outside the Capitol on March 18, 2026. It stood for the dead of the Feb. 28 strike on a girls' school in Minab, Iran. Zeteo counted the display as 168 pairs of shoes and backpacks and reported about 30 people there at once.
 
-Sen. Chris Van Hollen stood among the backpacks and delivered remarks that became one of the most widely shared moments of anti-war protest since the conflict began. "Each of these backpacks represents an Iranian child who should still be with us — who should be in a classroom right now, not memorialized on this lawn," Van Hollen said. He called on Congress to exercise its war powers authority and demand a full, independent investigation into the strike.
+Members of Congress spoke at the memorial. Sen. Chris Van Hollen said each item stood for "an Iranian child who should still be with us today... but they were struck down by a Tomahawk missile." Rep. Pramila Jayapal said there was "no imminent threat" from Iran. Rep. Sara Jacobs said she would oppose "any defense supplemental package" for the war. Rep. Delia Ramirez said, "Not one more excuse, not one more bomb."
 
-Rep. Pramila Jayapal used the memorial to challenge the legal and strategic foundations of the entire Iran campaign. "There was no imminent threat from Iran that justified this war," Jayapal said. "There is no authorization from Congress. And now 168 children are dead because of decisions made in this city without democratic accountability." Rep. Sara Jacobs, who had been among the first members of Congress to call for a ceasefire, joined Jayapal in demanding that the administration declassify the intelligence used to select the Minab target.
-
-The backpack memorial drew hundreds of congressional staffers, journalists, and anti-war activists to the Capitol grounds throughout the day. Win Without War had coordinated simultaneous smaller memorials at federal buildings in New York, Los Angeles, Chicago, and San Francisco. The visual power of the display — rows of small, brightly colored backpacks arranged on the grass below the Capitol dome — became one of the defining images of the growing domestic opposition to the Iran war.
+The figure of 168 matches the total dead reported by Iranian state media, which included adults. Counts are compared in [[2026-02-28--minab-girls-school-struck-iran-dead-counted-150-to-175]].
