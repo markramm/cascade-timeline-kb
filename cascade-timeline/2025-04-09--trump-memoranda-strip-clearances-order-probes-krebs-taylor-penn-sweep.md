@@ -44,7 +44,7 @@ sources:
 related_events:
   - 2025-08-19--gabbard-revokes-37-security-clearances
   - 2025-09-25--nspm-7-domestic-terrorism-targets-anti-capitalist-beliefs
-  - 2026-03-09--doj-appeals-law-firm-executive-order-rulings
+  - 2026-03-06--doj-appeals-law-firm-executive-order-blocks
 coverage:
   - daily-capture-reports/feed/2026-09-11--miles-taylor-security-machine-turned-inward-9-11-anniversary.md
 ---
