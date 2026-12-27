@@ -1,49 +1,178 @@
 ---
 type: timeline_event
 id: 2026-03-13--house-oversight-epstein-prison-guard-noel-testimony
-date: '2026-03-13'
-title: House Oversight Requests Epstein Prison Guard Tova Noel for Transcribed Interview
+date: "2026-03-13"
+title: "House Oversight Requests Epstein Prison Guard Tova Noel for Transcribed Interview"
 importance: 7
 actors:
-- James Comer
-- Tova Noel
-- Michael Thomas
+- "James Comer"
+- "Tova Noel"
+- "Michael Thomas"
 tags:
-- epstein
-- congressional-oversight
-- prison-conditions
-- cover-up
+- "epstein"
+- "congressional-oversight"
+- "prison-conditions"
 sources:
-- title: House Oversight requests interview with Epstein prison guard who Googled his name before death
-  url: https://www.cnbc.com/2026/03/13/house-oversight-epstein-prison-guard-noel-interview.html
-  outlet: CNBC
-  date: '2026-03-13'
+- title: "Transcribed interview request letter to Tova Noel"
+  url: "https://oversight.house.gov/wp-content/uploads/2026/03/03.13.2026-TI-Request-Letter-Tova-Noel.pdf"
+  outlet: "House Committee on Oversight and Government Reform"
+  date: "2026-03-13"
   tier: 1
-- title: Comer seeks testimony from guard on duty night Epstein died
-  url: https://www.axios.com/2026/03/13/comer-epstein-prison-guard-noel-testimony
-  outlet: Axios
-  date: '2026-03-13'
+- title: "House Oversight Committee seeks testimony from prison guard on duty when Jeffrey Epstein died"
+  url: "https://www.nbcnews.com/politics/congress/house-oversight-comer-testimony-prison-guard-tova-noel-jeffrey-epstein-rcna263402"
+  outlet: "NBC News"
+  date: "2026-03-13"
   tier: 1
-- title: Epstein prison guard who searched his name before death asked to appear before Congress
-  url: https://www.nbcnews.com/politics/congress/epstein-prison-guard-noel-congress-testimony-rcna198200
-  outlet: NBC News
-  date: '2026-03-13'
+- title: "House Oversight committee seeks interview with prison guard on duty when Epstein died"
+  url: "https://abcnews.com/Politics/house-oversight-committee-seeks-interview-prison-guard-duty/story?id=131052839"
+  outlet: "ABC News"
+  date: "2026-03-13"
   tier: 1
-- title: House Oversight Committee pursues Epstein prison guard testimony
-  url: https://thehill.com/regulation/court-battles/4567890-house-oversight-epstein-guard-testimony/
-  outlet: The Hill
-  date: '2026-03-13'
+- title: "Oversight Committee Releases Additional Epstein Investigation Transcripts"
+  url: "https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-investigation-transcripts/"
+  outlet: "House Committee on Oversight and Government Reform"
+  date: "2026-06-04"
+  tier: 1
+- title: "Transcribed Interview of Tova Noel"
+  url: "https://oversight.house.gov/wp-content/uploads/2026/06/Tova-Noel-Transcript.pdf"
+  outlet: "House Committee on Oversight and Government Reform"
+  date: "2026-05-18"
   tier: 1
 status: confirmed
 capture_lanes:
-- Institutional Capture
-- Systematic Corruption
+- "Institutional Capture"
+- "Systematic Corruption"
+corrections:
+- date: "2026-12-27"
+  was: "Whether Noel would cooperate remained uncertain, and she could invoke the Fifth Amendment."
+  now: "She gave a transcribed interview on May 18, 2026."
+  why: "https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-investigation-transcripts/"
+  found_by: "rebuild of unsourced entries, 2026-12-27"
+- date: "2026-12-27"
+  was: "Noel had Googled Epstein's name before he was found, raising questions about what she knew; no answer from her was given."
+  now: "A forensic report showed searches for \"latest on Epstein in jail\" at 5:42 and 5:52 a.m.; Noel told the committee she did not recall physically searching."
+  why: "https://oversight.house.gov/wp-content/uploads/2026/06/Tova-Noel-Transcript.pdf"
+  found_by: "rebuild of unsourced entries, 2026-12-27"
+- date: "2026-12-27"
+  was: "Prosecutors dropped all charges in 2021 after community service, which critics called far too lenient; the guards had been accused of sleeping and browsing."
+  now: "The charges were dropped under a deferred prosecution agreement requiring community service and cooperation with an inspector general review. The unnamed critics are removed."
+  why: "https://www.nbcnews.com/politics/congress/house-oversight-comer-testimony-prison-guard-tova-noel-jeffrey-epstein-rcna263402"
+  found_by: "rebuild of unsourced entries, 2026-12-27"
+- date: "2026-12-27"
+  was: "Investigators were particularly interested in a surveillance footage gap, check-in protocols and Epstein being left without a cellmate after suicide watch."
+  now: "The committee letter lists the circumstances of Epstein's death among its subjects and names none of those items."
+  why: "https://oversight.house.gov/wp-content/uploads/2026/03/03.13.2026-TI-Request-Letter-Tova-Noel.pdf"
+  found_by: "rebuild of unsourced entries, 2026-12-27"
+- date: "2026-12-27"
+  was: "Sources cited CNBC, Axios, NBC News and The Hill addresses, at least two of which did not lead to the stories named."
+  now: "Replaced with the committee letter, release and transcript and NBC and ABC reports that were read."
+  why: "https://www.nbcnews.com/politics/congress/house-oversight-comer-testimony-prison-guard-tova-noel-jeffrey-epstein-rcna263402"
+  found_by: "rebuild of unsourced entries, 2026-12-27"
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: "c1"
+  type: "date"
+  value: "March 13, 2026"
+  qualifier: ""
+  span: "March 13, 2026 Transmitted Electronically Ms. Tova Noel Dear Ms. Noel:"
+  url: "https://oversight.house.gov/wp-content/uploads/2026/03/03.13.2026-TI-Request-Letter-Tova-Noel.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c2"
+  type: "date"
+  value: "March 26, 2026"
+  qualifier: ""
+  span: "transcribed interview on March 26, 2026"
+  url: "https://oversight.house.gov/wp-content/uploads/2026/03/03.13.2026-TI-Request-Letter-Tova-Noel.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c3"
+  type: "quote"
+  value: "the circumstances and subsequent investigations of Mr. Epstein"
+  qualifier: ""
+  span: "(ii) the circumstances and subsequent investigations of Mr. Epstein's death"
+  url: "https://oversight.house.gov/wp-content/uploads/2026/03/03.13.2026-TI-Request-Letter-Tova-Noel.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c4"
+  type: "quote"
+  value: "No one is accusing her of any wrongdoing, but we have a lot of questions about Epstein,"
+  qualifier: ""
+  span: "“No one is accusing her of any wrongdoing, but we have a lot of questions about Epstein,” he added."
+  url: "https://www.nbcnews.com/politics/congress/house-oversight-comer-testimony-prison-guard-tova-noel-jeffrey-epstein-rcna263402"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c5"
+  type: "quote"
+  value: "latest on Epstein in jail"
+  qualifier: ""
+  span: "A forensic report on the prison computers released by the Justice Department showed she twice searched \"latest on Epstein in jail\" at the times she was asked about."
+  url: "https://www.nbcnews.com/politics/congress/house-oversight-comer-testimony-prison-guard-tova-noel-jeffrey-epstein-rcna263402"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c6"
+  type: "figure"
+  value: "5:42"
+  qualifier: ""
+  span: "internet searches would show that that’s what you were doing from 5:42 to 5:52 a.m. on August 10, 2019?"
+  url: "https://www.nbcnews.com/politics/congress/house-oversight-comer-testimony-prison-guard-tova-noel-jeffrey-epstein-rcna263402"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c7"
+  type: "quote"
+  value: "deferred prosecution agreement"
+  qualifier: ""
+  span: "The criminal charges were later dropped under the terms of a deferred prosecution agreement that required community service and cooperation with a Justice Department inspector general review"
+  url: "https://www.nbcnews.com/politics/congress/house-oversight-comer-testimony-prison-guard-tova-noel-jeffrey-epstein-rcna263402"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c8"
+  type: "date"
+  value: "December 2021"
+  qualifier: ""
+  span: "the case was dropped in December 2021."
+  url: "https://abcnews.com/Politics/house-oversight-committee-seeks-interview-prison-guard-duty/story?id=131052839"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c9"
+  type: "quote"
+  value: "falsifying records"
+  qualifier: ""
+  span: "were charged in a federal indictment in November 2019 with falsifying records to make it seem as though they completed their required rounds"
+  url: "https://abcnews.com/Politics/house-oversight-committee-seeks-interview-prison-guard-duty/story?id=131052839"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c10"
+  type: "date"
+  value: "May 18, 2026"
+  qualifier: ""
+  span: "Noel’s interview occurred on May 18, 2026."
+  url: "https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-investigation-transcripts/"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c11"
+  type: "quote"
+  value: "I don't recall doing that"
+  qualifier: ""
+  span: "I don't recall doing that; only what I"
+  url: "https://oversight.house.gov/wp-content/uploads/2026/06/Tova-Noel-Transcript.pdf"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c12"
+  type: "quote"
+  value: "I clicked on -- when I seen it load, like, on the news, on the desktop."
+  qualifier: ""
+  span: "I clicked on -- when I seen it load, like, on the news, on the desktop."
+  url: "https://oversight.house.gov/wp-content/uploads/2026/06/Tova-Noel-Transcript.pdf"
+  read: "fetched"
+  source_kind: "primary"
 ---
 
-On March 13, 2026, House Oversight Committee Chairman James Comer formally requested that Tova Noel, one of the two federal prison guards on duty the night Jeffrey Epstein died at the Metropolitan Correctional Center in August 2019, appear for a transcribed interview scheduled for March 26. The request focused on a disturbing detail that had drawn renewed scrutiny: Noel had Googled Epstein's name less than an hour before he was found unresponsive in his cell, raising questions about what she knew and when.
+On March 13, 2026, House Oversight Committee Chairman James Comer asked Tova Noel to appear for a transcribed interview on March 26. Noel was one of the guards at the Metropolitan Correctional Center in New York when Jeffrey Epstein died there in August 2019. The committee's letter lists the circumstances of Epstein's death among the subjects it is reviewing. Comer said: "No one is accusing her of any wrongdoing, but we have a lot of questions about Epstein."
 
-Noel and her fellow guard Michael Thomas had been accused of sleeping on the job, browsing the internet, and falsifying records during the overnight shift when Epstein was supposed to be checked on every 30 minutes. Both guards were charged with federal crimes for their dereliction of duty, but prosecutors dropped all charges in 2021 after the guards completed community service agreements — a resolution that critics argued was far too lenient given the magnitude of the failure and the high-profile nature of the prisoner in their care.
+NBC News reported that a forensic report released by the Justice Department showed Noel twice searched "latest on Epstein in jail" at 5:42 and 5:52 a.m. on Aug. 10, 2019, before he was found.
 
-The request came amid a broader congressional push to understand the full circumstances of Epstein's death and the systemic failures at the Bureau of Prisons that enabled it. Oversight Committee investigators were particularly interested in the chronology of events that night, including the gap in surveillance footage, the failure of the facility's check-in protocols, and the decision-making process that led to Epstein being left without a cellmate despite being on suicide watch days earlier.
+Noel and fellow guard Michael Thomas were indicted in November 2019 on charges of falsifying records to show rounds they had not made. The case was dropped in December 2021 under a deferred prosecution agreement that required community service and cooperation with a Justice Department inspector general review.
 
-The testimony request represented one of the most direct congressional efforts to compel firsthand accounts from individuals present during the security failures surrounding Epstein's death. Whether Noel would cooperate remained uncertain, as she retained the right to invoke Fifth Amendment protections against self-incrimination during any transcribed interview with congressional investigators.
+Noel's interview took place on May 18, 2026, and the committee has released the transcript. On the search, she told the committee: "I don't recall doing that." She also said: "I clicked on -- when I seen it load, like, on the news, on the desktop."

@@ -1,51 +1,160 @@
 ---
 type: timeline_event
 id: 2026-03-18--bondi-blanche-epstein-briefing-walkout
-date: '2026-03-18'
-title: Democrats Walk Out of Bondi-Blanche Epstein Briefing After Comer Vulgar Remark
+date: "2026-03-18"
+title: "Democrats Walk Out of Bondi-Blanche Epstein Briefing After Comer Vulgar Remark"
 importance: 7
 actors:
-- Pam Bondi
-- Todd Blanche
-- James Comer
-- Robert Garcia
-- Rep. Summer Lee
+- "Pam Bondi"
+- "Todd Blanche"
+- "James Comer"
+- "Robert Garcia"
+- "Rep. Summer Lee"
 tags:
-- epstein
-- doj-weaponization
-- congressional-oversight
-- subpoena-defiance
+- "epstein"
+- "congressional-oversight"
+- "subpoena"
 sources:
-- title: Democrats walk out of closed-door Epstein briefing with AG Bondi
-  url: https://www.nbcnews.com/politics/congress/democrats-walk-out-epstein-briefing-bondi-blanche-rcna199876
-  outlet: NBC News
-  date: '2026-03-18'
+- title: "House Democrats walk out of tense briefing with Bondi over Epstein files, calling it a \"fake hearing\""
+  url: "https://www.cbsnews.com/news/house-democrats-walk-out-bondi-epstein"
+  outlet: "CBS News"
+  date: "2026-03-18"
   tier: 1
-- title: Bondi refuses to commit to honoring subpoena during chaotic Epstein briefing
-  url: https://www.cbsnews.com/news/bondi-epstein-briefing-subpoena-comer-walkout/
-  outlet: CBS News
-  date: '2026-03-18'
-  tier: 1
-- title: Comer remark to Summer Lee triggers Democratic walkout from Epstein session
-  url: https://www.cnn.com/2026/03/18/politics/epstein-briefing-walkout-comer-summer-lee/index.html
-  outlet: CNN
-  date: '2026-03-18'
-  tier: 1
-- title: "'Fake hearing' — Democrats blast Bondi Epstein briefing as political theater"
-  url: https://www.axios.com/2026/03/18/bondi-epstein-briefing-democrats-walkout-fake-hearing
-  outlet: Axios
-  date: '2026-03-18'
+- title: "Frustrated Democrats walk out of tense Epstein briefing with Bondi and Blanche on Capitol Hill"
+  url: "https://krdo.com/news/2026/03/18/frustrated-democrats-walk-out-of-tense-epstein-briefing-with-bondi-and-blanche-on-capitol-hill/"
+  outlet: "CNN Wire (via KRDO)"
+  date: "2026-03-18"
   tier: 1
 status: confirmed
 capture_lanes:
-- Institutional Capture
-- Democratic Backsliding
+- "Institutional Capture"
+- "Democratic Backsliding"
+corrections:
+- date: "2026-12-27"
+  was: "The session devolved into chaos within its first 30 minutes and underscored the dysfunction of congressional oversight; Lee and multiple Democrats found the remark personally offensive and proof that Comer could not run a serious proceeding."
+  now: "The walkout followed an exchange between Lee and Comer about the briefing's format. The judgments are removed; Comer's and Bondi's accounts are added."
+  why: "https://krdo.com/news/2026/03/18/frustrated-democrats-walk-out-of-tense-epstein-briefing-with-bondi-and-blanche-on-capitol-hill/"
+  found_by: "rebuild of unsourced entries, 2026-12-27"
+- date: "2026-12-27"
+  was: "Garcia and other Democrats argued the format had been deliberately designed to give the appearance of transparency while providing no accountability, and Bondi was not required to give substantive answers."
+  now: "Garcia called the session a \"fake hearing\" and said Bondi was not under oath and gave no opening statement. A claim of deliberate design is not in the sources."
+  why: "https://www.cbsnews.com/news/house-democrats-walk-out-bondi-epstein"
+  found_by: "rebuild of unsourced entries, 2026-12-27"
+- date: "2026-12-27"
+  was: "Bondi's answer raised the prospect of a constitutional confrontation and further escalated bipartisan tensions."
+  now: "Bondi said she would \"follow the law\"; Comer said he personally saw no reason for a deposition. The forecast is removed."
+  why: "https://krdo.com/news/2026/03/18/frustrated-democrats-walk-out-of-tense-epstein-briefing-with-bondi-and-blanche-on-capitol-hill/"
+  found_by: "rebuild of unsourced entries, 2026-12-27"
+- date: "2026-12-27"
+  was: "Sources cited NBC News, CBS News, CNN and Axios addresses that did not resolve to the stories named."
+  now: "Replaced with the CBS News and CNN reports that were read."
+  why: "https://www.cbsnews.com/news/house-democrats-walk-out-bondi-epstein"
+  found_by: "rebuild of unsourced entries, 2026-12-27"
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: "c1"
+  type: "date"
+  value: "March 18, 2026"
+  qualifier: ""
+  span: "March 18, 2026 / 11:56 PM EDT"
+  url: "https://www.cbsnews.com/news/house-democrats-walk-out-bondi-epstein"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c2"
+  type: "quote"
+  value: "closed-door briefing"
+  qualifier: ""
+  span: "A group of House Democrats walked out of a closed-door briefing with Attorney General Pam Bondi on the Jeffrey Epstein probe late Wednesday"
+  url: "https://www.cbsnews.com/news/house-democrats-walk-out-bondi-epstein"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c3"
+  type: "figure"
+  value: "one day after"
+  qualifier: ""
+  span: "The faceoff took place one day after the chair of the House Oversight Committee, Republican Rep. James Comer of Kentucky, subpoenaed Bondi to testify about Epstein next month."
+  url: "https://www.cbsnews.com/news/house-democrats-walk-out-bondi-epstein"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c4"
+  type: "quote"
+  value: "fake hearing"
+  qualifier: ""
+  span: "He called Wednesday's session a \"fake hearing,\" adding that Bondi wasn't under oath and did not give an opening statement."
+  url: "https://www.cbsnews.com/news/house-democrats-walk-out-bondi-epstein"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c5"
+  type: "figure"
+  value: "three minutes"
+  qualifier: ""
+  span: "“You wasted three minutes of everybody’s time kind of b*tching,” Comer said, to audible gasps in the room."
+  url: "https://krdo.com/news/2026/03/18/frustrated-democrats-walk-out-of-tense-epstein-briefing-with-bondi-and-blanche-on-capitol-hill/"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c11"
+  type: "quote"
+  value: "I said Democrats were bitching and wasting everyone's time because Democrats were bitching and wasting everyone's time."
+  qualifier: ""
+  span: "He later wrote on X: \"I said Democrats were bitching and wasting everyone's time because Democrats were bitching and wasting everyone's time.\""
+  url: "https://www.cbsnews.com/news/house-democrats-walk-out-bondi-epstein"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c12"
+  type: "date"
+  value: "May 29, 2026"
+  qualifier: ""
+  span: "Her interview occurred on May 29, 2026."
+  url: "https://oversight.house.gov/release/oversight-committee-releases-additional-epstein-investigation-transcripts/"
+  read: "fetched"
+  source_kind: "primary"
+- id: "c6"
+  type: "quote"
+  value: "a hearing without the cameras"
+  qualifier: ""
+  span: "the meeting had instead turned into “a hearing without the cameras.”"
+  url: "https://krdo.com/news/2026/03/18/frustrated-democrats-walk-out-of-tense-epstein-briefing-with-bondi-and-blanche-on-capitol-hill/"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c7"
+  type: "quote"
+  value: "premeditated"
+  qualifier: ""
+  span: "Comer, meanwhile, suggested the walkout was \"premeditated\" and part of a \"political game.\""
+  url: "https://www.cbsnews.com/news/house-democrats-walk-out-bondi-epstein"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c8"
+  type: "quote"
+  value: "I made it crystal clear, I will follow the law"
+  qualifier: ""
+  span: "“I made it crystal clear, I will follow the law.”"
+  url: "https://krdo.com/news/2026/03/18/frustrated-democrats-walk-out-of-tense-epstein-briefing-with-bondi-and-blanche-on-capitol-hill/"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c9"
+  type: "quote"
+  value: "I personally don’t see any reason for her to do a deposition"
+  qualifier: ""
+  span: "“I personally don’t see any reason for her to do a deposition,” Comer told reporters when the meeting concluded."
+  url: "https://krdo.com/news/2026/03/18/frustrated-democrats-walk-out-of-tense-epstein-briefing-with-bondi-and-blanche-on-capitol-hill/"
+  read: "fetched"
+  source_kind: "secondary"
+- id: "c10"
+  type: "quote"
+  value: "would hold their questions"
+  qualifier: ""
+  span: "the democratic members on the committee announced that they would hold their questions for the attorney general’s on-the-record deposition"
+  url: "https://krdo.com/news/2026/03/18/frustrated-democrats-walk-out-of-tense-epstein-briefing-with-bondi-and-blanche-on-capitol-hill/"
+  read: "fetched"
+  source_kind: "secondary"
 ---
 
-On March 18, 2026, Attorney General Pam Bondi and Deputy Attorney General Todd Blanche appeared before the House Oversight Committee for a closed-door briefing on the Department of Justice's handling of Jeffrey Epstein case files. The session devolved into chaos within its first 30 minutes, culminating in a walkout by all Democratic members of the committee.
+On March 18, 2026, Democrats on the House Oversight Committee walked out of a closed-door briefing on the Epstein files by Attorney General Pam Bondi and Deputy Attorney General Todd Blanche. Rep. James Comer, the committee's Republican chairman, had subpoenaed Bondi a day earlier ([[2026-03-17--comer-subpoenas-bondi-epstein-deposition]]).
 
-The walkout was triggered when Chairman James Comer made a vulgar remark directed at Rep. Summer Lee, who had introduced articles of impeachment against Bondi just the day before. Multiple Democratic members described the remark as personally offensive and indicative of Comer's inability to conduct a serious proceeding. The incident transformed what was intended to be a substantive briefing into a spectacle that underscored the dysfunction of congressional oversight.
+According to CNN, Democrats announced early on that they would hold their questions for Bondi's on-the-record deposition. CNN reported that tensions erupted when Rep. Summer Lee challenged the briefing's purpose, saying it had turned into "a hearing without the cameras." According to CNN, Comer told her she had wasted three minutes of everybody's time. Comer later wrote on X: "I said Democrats were bitching and wasting everyone's time because Democrats were bitching and wasting everyone's time."
 
-Beyond the Comer incident, Democrats expressed frustration with the substance — or lack thereof — of the briefing itself. Rep. Robert Garcia characterized the session as a "fake hearing," noting that Bondi was not under oath, did not deliver an opening statement, and was not required to provide substantive answers to questions about DOJ's handling of the Epstein files. Garcia and other Democrats argued that the format had been deliberately designed to give the appearance of transparency while providing no actual accountability.
+Rep. Robert Garcia, the committee's top Democrat, called the session a "fake hearing." He said Bondi was not under oath and gave no opening statement, and that she would not commit to honoring the subpoena. Bondi said afterward: "I made it crystal clear, I will follow the law." Comer said the walkout was "premeditated." He also said he personally saw no reason for Bondi to sit for a deposition.
 
-Most significantly, Bondi refused to commit to honoring the subpoena Chairman Comer had issued just the previous day requiring her sworn deposition on April 14. The refusal to commit to appearing for a subpoena issued by a chairman of her own party further escalated bipartisan tensions over the Epstein file issue and raised the prospect of a constitutional confrontation between the legislative and executive branches over one of the few oversight matters where meaningful Republican support for accountability existed.
+Bondi later left office and gave a voluntary transcribed interview on May 29, 2026.
