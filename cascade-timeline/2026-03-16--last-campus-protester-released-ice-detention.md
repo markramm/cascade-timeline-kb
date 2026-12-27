@@ -26,10 +26,152 @@ sources:
   outlet: Al Jazeera
   date: '2026-03-16'
   tier: 2
-status: reported
+status: confirmed
 capture_lanes:
 - Immigration System Capture
 - Democratic Erosion
+claims:
+- id: c1
+  type: date
+  value: March 16, 2026
+  span: after being released from the Prairieland Detention Center in Alvarado, Texas, Monday, March 16, 2026.
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: attribution
+  value: last person
+  span: A Palestinian woman who was the last person still in immigration detention after the Trump administration's
+    2025 crackdown on pro-Palestinian activism on college campuses was freed Monday after a year in custody.
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: figure
+  value: $100,000
+  span: The government challenged the first two rulings, but Kordia was freed Monday on $100,000 bond after it did
+    not challenge the third.
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: date
+  value: March 13, 2025
+  span: Kordia was arrested during a March 13, 2025, check-in with U.S. Immigration and Customs Enforcement in New
+    Jersey.
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: attribution
+  value: overstaying her visa
+  span: Federal officials have accused Kordia of overstaying her visa, while scrutinizing payments she sent to relatives
+    in the Middle East.
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: quote
+  value: 'The facts of this case have not changed: Leqaa Kordia is in the country illegally after violating the
+    terms of her visa.'
+  span: '"The facts of this case have not changed: Leqaa Kordia is in the country illegally after violating the
+    terms of her visa."'
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: attribution
+  value: dismissed
+  span: She was around 100 people arrested by city police at that protest, but the charges against her were dismissed
+    and sealed.
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c8
+  type: attribution
+  value: money laundering
+  span: Information about her arrest was later given to the Trump administration by the New York City Police Department,
+    which said it was told the records were needed as part of a money laundering investigation.
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c9
+  type: quote
+  value: I’ve heard testimony. I’ve seen thousands of pages of evidence presented by the respondent, and very little
+    evidence presented by the government in any of this
+  span: “I’ve heard testimony. I’ve seen thousands of pages of evidence presented by the respondent, and very little
+    evidence presented by the government in any of this,” Naselow-Nahas said.
+  url: https://www.aljazeera.com/news/2026/3/16/pro-palestine-protester-leqaa-kordia-freed-from-us-immigration-detention
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c10
+  type: attribution
+  value: did not challenge
+  span: Immigration officials appealed the first two rulings, but Kordia was freed on a $100,000 bond after government
+    lawyers did not challenge the third.
+  url: https://www.aljazeera.com/news/2026/3/16/pro-palestine-protester-leqaa-kordia-freed-from-us-immigration-detention
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c11
+  type: attribution
+  value: '2016'
+  span: Leqaa Kordia, a 33-year-old from the West Bank who has lived in New Jersey since 2016, had been held in
+    a U.S. immigration detention center in Texas since last March.
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c12
+  type: attribution
+  value: immigration case
+  span: The charges against Kordia stemming from the 2024 protests have been dropped, but the immigration case against
+    her will continue.
+  url: https://www.aljazeera.com/news/2026/3/16/pro-palestine-protester-leqaa-kordia-freed-from-us-immigration-detention
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c13
+  type: figure
+  value: three
+  span: An immigration judge had ordered her released on bond three times.
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c14
+  type: figure
+  value: two
+  span: The government challenged the first two rulings, but Kordia was freed
+  url: https://www.npr.org/2026/03/17/g-s1-114023/last-protester-campus-crackdown-released
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+event_date_claim: c1
+verification: source-verified
 corrections:
 - date: '2026-12-27'
   was: All three cited links (NPR, KPBS, Washington Post) returned errors or could not be opened.
