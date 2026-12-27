@@ -150,7 +150,7 @@ corrections:
   found_by: research worker R, tick 1227e
 ---
 
-Iranian President Masoud Pezeshkian wrote on X on March 11, 2026, after speaking with his counterparts in Russia and Pakistan: "The only way to end this war – ignited by the Zionist regime & US – is recognizing Iran’s legitimate rights, payment of reparations, and firm int’l guarantees against future aggression."
+Iranian President Masoud Pezeshkian wrote on X on Wednesday, after speaking with his counterparts in Russia and Pakistan: "The only way to end this war – ignited by the Zionist regime & US – is recognizing Iran’s legitimate rights, payment of reparations, and firm int’l guarantees against future aggression."
 
 Earlier in the week, Deputy Foreign Minister Kazem Gharibabadi had said that countries including China, Russia and France had contacted Iran about a ceasefire, and that "there must be guarantees that aggressive actions against Iran will not be repeated." Parliament Speaker Mohammad Bagher Ghalibaf said on Tuesday that Tehran was "definitely not looking for a ceasefire."
 
