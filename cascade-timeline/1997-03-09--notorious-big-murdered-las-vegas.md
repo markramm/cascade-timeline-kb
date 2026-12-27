@@ -22,9 +22,7 @@ sources:
   outlet: Wikipedia
   date: '2025-01-27'
   tier: 2
-- title: 'One Label Under Blackmail: The Early Intersections of Diddy and the Epstein
-  tier: 2
-    Network'
+- title: 'One Label Under Blackmail: The Early Intersections of Diddy and the Epstein tier: 2 Network'
   url: https://unlimitedhangout.com/2025/04/investigative-series/one-label-under-blackmail-the-early-intersections-of-diddy-and-the-epstein-network/
   outlet: Unlimited Hangout
   date: '2025-04-01'

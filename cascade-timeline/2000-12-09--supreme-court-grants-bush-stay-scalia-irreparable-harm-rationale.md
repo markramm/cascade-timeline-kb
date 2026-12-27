@@ -39,9 +39,7 @@ sources:
   outlet: Oyez
   date: '2000-12-12'
   tier: 1
-- title: 'Irreparable Harm: The U.S. Supreme Court and the Decision That Made George
-  tier: 2
-    W. Bush President'
+- title: 'Irreparable Harm: The U.S. Supreme Court and the Decision That Made George tier: 2 W. Bush President'
   url: https://www.brookings.edu/books/bush-v-gore/
   outlet: Brookings Institution Press
   date: '2001-02-01'

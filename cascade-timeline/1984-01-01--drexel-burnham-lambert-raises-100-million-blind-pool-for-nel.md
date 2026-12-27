@@ -1,8 +1,7 @@
 ---
 type: timeline_event
 date: 1984-01-01
-title: Drexel Burnham Lambert Raises $100 Million Blind Pool for Nelson Peltz Corporate
-  Raids
+title: Drexel Burnham Lambert Raises $100 Million Blind Pool for Nelson Peltz Corporate Raids
 importance: 8
 actors:
 - Michael Milken
@@ -10,9 +9,7 @@ actors:
 - Drexel Burnham Lambert
 - Triangle Industries
 sources:
-- title: 'The Predators'' Ball: The Inside Story of Drexel Burnham and the Rise of
-  tier: 2
-    the JunkBond Raiders'
+- title: 'The Predators'' Ball: The Inside Story of Drexel Burnham and the Rise of tier: 2 the JunkBond Raiders'
   url: https://www.amazon.com/Predators-Ball-Burnham-JunkBond-Raiders/dp/0140120904
   outlet: Connie Bruck
 - title: 'Private Equity in The 1980s: Corporate Raiders, Hostile Takeovers and Greenmail'

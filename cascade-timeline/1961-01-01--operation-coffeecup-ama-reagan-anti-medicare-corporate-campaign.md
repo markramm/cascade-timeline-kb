@@ -2,8 +2,7 @@
 type: timeline_event
 id: 1961-01-01--operation-coffeecup-ama-reagan-anti-medicare-corporate-campaign
 date: 1961-01-01
-title: AMA Launches Operation Coffee Cup with Reagan Recording to Defeat Medicare
-  Through Grassroots Deception
+title: AMA Launches Operation Coffee Cup with Reagan Recording to Defeat Medicare Through Grassroots Deception
 importance: 8
 status: confirmed
 tags:
@@ -23,9 +22,7 @@ actors:
 - Women's Auxiliary of the AMA
 sources:
 - url: https://muse.jhu.edu/article/671508/summary
-  title: 'Operation Coffeecup: Ronald Reagan, Rugged Individualism, and the Debate
-  tier: 1
-    over "Socialized Medicine"'
+  title: 'Operation Coffeecup: Ronald Reagan, Rugged Individualism, and the Debate tier: 1 over "Socialized Medicine"'
   outlet: Project MUSE / Journal of Policy History
   date: '2017-10-01'
   verified: true
@@ -53,8 +50,7 @@ sources:
   tier: 3
   date: '2024-01-01'
 - url: https://www.goldmansachs.com/our-firm/history/moments/1933-sidney-weinberg-and-business-council
-  title: Sidney J. Weinberg Begins Decades-Long Tenure With Business Advisory and
-    Planning Council
+  title: Sidney J. Weinberg Begins Decades-Long Tenure With Business Advisory and Planning Council
   outlet: Goldman Sachs
   tier: 2
   date: '2024-01-01'

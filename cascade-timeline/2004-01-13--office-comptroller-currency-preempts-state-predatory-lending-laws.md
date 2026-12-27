@@ -35,9 +35,7 @@ sources:
   outlet: OCC News Release
   date: '2004-01-15'
   tier: 1
-- title: 'In Pursuit of Safety and Soundness: An Analysis of the OCC''s Anti-Predatory
-  tier: 2
-    Lending Standard'
+- title: 'In Pursuit of Safety and Soundness: An Analysis of the OCC''s Anti-Predatory tier: 2 Lending Standard'
   url: https://ir.lawnet.fordham.edu/ulj/vol31/iss6/7/
   outlet: Fordham Urban Law Journal
   date: '2013'

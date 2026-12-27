@@ -27,14 +27,11 @@ tags:
 - opposition-neutralization
 status: confirmed
 sources:
-- title: 'The Way to Win: Clinton, Bush, Rove, and How to Take the White House in
-  tier: 2
-    2008'
+- title: 'The Way to Win: Clinton, Bush, Rove, and How to Take the White House in tier: 2 2008'
   url: https://www.amazon.com/Way-Win-Clinton-Rove-White/dp/0812975413
   outlet: Random House
   date: '2006-10-03'
-- title: 'The Argument: Billionaires, Bloggers, and the Battle to Remake Democratic
-    Politics'
+- title: 'The Argument: Billionaires, Bloggers, and the Battle to Remake Democratic Politics'
   url: https://www.amazon.com/Argument-Billionaires-Bloggers-Democratic-Politics/dp/1594201323
   outlet: Penguin Press
   date: '2007-08-07'

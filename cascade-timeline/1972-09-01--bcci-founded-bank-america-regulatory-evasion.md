@@ -30,9 +30,7 @@ sources:
   outlet: Wikipedia
   date: '1972-09-01'
   tier: 2
-- title: 'Structural Sources of International Crime: Policy Lessons from the BCCI
-  tier: 2
-    Affair'
+- title: 'Structural Sources of International Crime: Policy Lessons from the BCCI tier: 2 Affair'
   url: https://www.ojp.gov/ncjrs/virtual-library/abstracts/structural-sources-international-crime-policy-lessons-bcci-affair
   outlet: U.S. Department of Justice
   date: '1992-12-01'
