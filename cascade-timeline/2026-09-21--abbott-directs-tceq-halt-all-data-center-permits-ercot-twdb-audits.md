@@ -102,6 +102,70 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-26'
+- id: u2
+  type: quote
+  value: agency has resumed its normal permit review process
+  speaker: TCEQ
+  span: “agency has resumed its normal permit review process and will evaluate applications under all applicable state and federal laws and regulations.”
+  url: https://www.reedsmith.com/our-insights/blogs/ehs-law-insights/102oahf/tceq-resumes-permitting-data-centers-after-governors-pause-lifted/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: u3
+  type: date
+  value: November 16
+  span: the TCEQ issued an air permit for a data center and gas-fired power plant on November 16
+  url: https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: u4
+  type: quote
+  value: Texans were promised a pause on these data centers
+  span: '"I think that Texans were promised a pause on these data centers so that we could understand the community impacts'
+  url: https://abc13.com/story/texas-commission-environmental-quality-resumes-data-center-permits-before-ordered-review-is-completed/20057236/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: u5
+  type: attribution
+  value: issued the attached Data Center State and Community Impact Report
+  span: issued the attached Data Center State and Community Impact Report
+  url: https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Data-Center-State-and-Community-Impact-Report.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: u8
+  type: attribution
+  value: before a community impact review
+  span: (TCEQ) has resumed approving data center permits before a community impact review ordered by Gov. Greg Abbott is finished
+  url: https://abc13.com/story/texas-commission-environmental-quality-resumes-data-center-permits-before-ordered-review-is-completed/20057236/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: u6
+  type: figure
+  value: '465'
+  span: ERCOT issued the RFI to 465 developers and received responses from 433.
+  url: https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Data-Center-State-and-Community-Impact-Report.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: u7
+  type: figure
+  value: '433'
+  span: ERCOT issued the RFI to 465 developers and received responses from 433.
+  url: https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Data-Center-State-and-Community-Impact-Report.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
 tags:
 - datacenter-buildout
 - texas
@@ -119,10 +183,6 @@ related_events:
 - 2026-08-03--abbott-freezes-texas-data-center-grid-connections-ercot-audit
 - 2026-06-10--abbott-directive-puct-ercot-data-center-infrastructure-costs
 sources:
-- title: TCEQ resumes permitting data centers after governor's pause lifted
-  url: https://www.reedsmith.com/our-insights/blogs/ehs-law-insights/102oahf/tceq-resumes-permitting-data-centers-after-governors-pause-lifted/
-  publisher: Reed Smith
-  tier: 3
 - title: Gov. Greg Abbott broadens moratorium on data center approvals to include environmental permits
   url: https://www.texastribune.org/2026/09/21/texas-data-center-moratorium-water-energy/
   publisher: The Texas Tribune
@@ -133,10 +193,38 @@ sources:
   publisher: KBTX
   date: '2026-09-22'
   tier: 2
+- title: TCEQ resumes permitting data centers after Governor’s pause lifted
+  url: https://www.reedsmith.com/our-insights/blogs/ehs-law-insights/102oahf/tceq-resumes-permitting-data-centers-after-governors-pause-lifted/
+  publisher: Reed Smith
+  date: '2026-11-19'
+  tier: 2
+- title: TCEQ resumes data center permits before ordered review is completed
+  url: https://abc13.com/story/texas-commission-environmental-quality-resumes-data-center-permits-before-ordered-review-is-completed/20057236/
+  publisher: ABC13 Houston
+  date: '2026-11-19'
+  tier: 2
+- title: Texas Data Center Critical Dates and Procedures Following the 2026 Elections
+  url: https://www.gibsondunn.com/texas-data-center-critical-dates-and-procedures-following-the-2026-elections/
+  publisher: Gibson Dunn
+  date: '2026-11-30'
+  tier: 2
+- title: Cover Letter for PUC Filing of Data Center State and Community Impact Report
+  url: https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Data-Center-State-and-Community-Impact-Report.pdf
+  publisher: ERCOT
+  date: '2026-12-10'
+  tier: 1
+corrections:
+- date: '2026-12-26'
+  was: The entry ended with the permit halt in force.
+  now: TCEQ resumed permit review in mid-November, before ERCOT issued its community impact report on Dec. 10, 2026.
+  why: https://www.reedsmith.com/our-insights/blogs/ehs-law-insights/102oahf/tceq-resumes-permitting-data-centers-after-governors-pause-lifted/
+  found_by: research worker 1226g-f
+approved_names:
+- "Kathryn Guerra"
 ---
 
-Gov. Greg Abbott directed the Texas Commission on Environmental Quality to halt all permits to data centers until the Electric Reliability Council of Texas and the Texas Water Development Board complete an audit of data centers (The Texas Tribune). Abbott wrote: "Data centers must pay their own way, protect our grid and water and complete the ERCOT and TWDB audits. Until they do, TCEQ will issue no permits sought by data center projects." In a letter to TCEQ dated Sept. 21, Abbott said no state agency should move forward with regulatory approvals related to data center development until information from the audits is available to the PUC, ERCOT and TWDB (KBTX). TCEQ is required to update the governor's office on its compliance by Monday, Oct. 19, 2026.
+Gov. Greg Abbott directed the Texas Commission on Environmental Quality to halt all permits to data centers until the Electric Reliability Council of Texas and the Texas Water Development Board complete an audit of data centers (The Texas Tribune). Abbott wrote: "Data centers must pay their own way, protect our grid and water and complete the ERCOT and TWDB audits. Until they do, TCEQ will issue no permits sought by data center projects." In a letter to TCEQ dated Sept. 21, Abbott said no state agency should move forward with regulatory approvals related to data center development until information from the audits is available to the PUC, ERCOT and TWDB (KBTX). The directive required TCEQ to update the governor's office on its compliance by Monday, Oct. 19, 2026.
 
 On Sept. 14, Abbott directed TWDB to compel data centers to comply with water-use reporting requirements, after as few as 28% of data centers responded to a state-mandated water usage survey (The Texas Tribune, KBTX). The Texas Tribune reports the earlier step: Abbott ordered ERCOT on Aug. 3 as part of his moratorium on new data centers connecting to the state's electric grid. KBTX reports Abbott also said he will work with the Legislature next session to eliminate financial incentives for data centers. Earlier steps: [[2026-08-03--abbott-freezes-texas-data-center-grid-connections-ercot-audit]] and [[2026-06-10--abbott-directive-puct-ercot-data-center-infrastructure-costs]].
 
-Abbott's office notified TCEQ on November 13 that the pause had been lifted, according to the law firm Reed Smith.
+TCEQ resumed approving permits while the community impact review was not yet complete, ABC13 reported. Abbott's office notified TCEQ on November 13 that the pause had been lifted, according to the law firm Reed Smith. TCEQ told reporters the "agency has resumed its normal permit review process." TCEQ issued an air permit for a data center and gas-fired power plant on November 16, according to the law firm Gibson Dunn. Kathryn Guerra of Public Citizen told ABC13 that "Texans were promised a pause on these data centers" to understand the community impacts. ERCOT later issued its Data Center State and Community Impact Report. It had asked 465 developers for information and received responses from 433.

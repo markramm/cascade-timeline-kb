@@ -4,7 +4,7 @@ id: 2026-03-09--iran-retaliation-gulf-missiles-drones-wave-37
 date: '2026-03-09'
 title: Iranian Strikes Hit Bahrain's Refinery Complex and Sitra as Gulf States Report New Attacks
 importance: 9
-status: reported
+status: confirmed
 actors:
 - Islamic Revolutionary Guard Corps
 - Iran
@@ -72,6 +72,120 @@ corrections:
   now: Removed.
   why: No source supports it.
   found_by: editorial verification, 2026-12-27
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: March 8 and 9
+  qualifier: ''
+  span: Iran continued to target Gulf countries on March 8 and 9.
+  url: https://www.criticalthreats.org/analysis/iran-update-evening-special-report-march-9-2026
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: quote
+  value: force majeure
+  qualifier: ''
+  span: Bahrain’s state-owned energy company Bapco declared force majeure after waves of Iranian strikes targeted its energy installations.
+  url: https://www.aljazeera.com/news/2026/3/9/reprehensible-new-wave-of-iranian-missiles-drones-target-gulf-nations
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: quote
+  value: Al Ma'ameer
+  qualifier: ''
+  span: Bahrain's sprawling Al Ma'ameer oil facility was hit, causing a fire and damage
+  url: https://www.onmanorama.com/news/world/2026/03/09/iran-launch-fresh-attacks-against-middle-east-nations.amp.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: figure
+  value: '32'
+  qualifier: at least
+  span: In Bahrain, at least 32 citizens, including children, were injured in an Iranian drone attack on Sitra
+  url: https://www.aljazeera.com/news/2026/3/9/reprehensible-new-wave-of-iranian-missiles-drones-target-gulf-nations
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: figure
+  value: four drones
+  qualifier: ''
+  span: Saudi Arabia intercepted four drones headed for Shaybah oilfield, while the United Arab Emirates, Qatar and Kuwait reported missile attacks.
+  url: https://www.aljazeera.com/news/2026/3/9/reprehensible-new-wave-of-iranian-missiles-drones-target-gulf-nations
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: quote
+  value: big sense of betrayal
+  qualifier: ''
+  span: He described the attacks on Qatar as a “big sense of betrayal” by the Iranian leadership.
+  url: https://www.aljazeera.com/news/2026/3/9/reprehensible-new-wave-of-iranian-missiles-drones-target-gulf-nations
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: figure
+  value: $100
+  qualifier: beyond
+  span: the benchmark price for a barrel of crude soared beyond $100 for the first time since Russia’s invasion of Ukraine four years ago
+  url: https://www.aljazeera.com/news/2026/3/9/reprehensible-new-wave-of-iranian-missiles-drones-target-gulf-nations
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c8
+  type: figure
+  value: 94 percent
+  qualifier: around
+  span: Gulf countries have reportedly been able to intercept and destroy around 94 percent of Iran’s missiles and drones.
+  url: https://www.criticalthreats.org/analysis/iran-update-evening-special-report-march-9-2026
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c9
+  type: quote
+  value: 37th wave
+  qualifier: ''
+  span: In a statement on Tuesday, the Corps' Public Relations Office reported taking place of the "37th wave" of the operation.
+  url: https://en.eghtesadonline.com/en/news/2002883/irgc-conducts-3-waves-of-op-true-promise-4-in-minutes
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c10
+  type: quote
+  value: Fifth Fleet
+  qualifier: ''
+  span: hostile targets in Erbil in Iraqi Kurdistan, the US Navy's Fifth Fleet in Bahrain, and military centers in Be’er Ya’akov in the heart of Tel Aviv were struck, it said.
+  url: https://en.eghtesadonline.com/en/news/2002883/irgc-conducts-3-waves-of-op-true-promise-4-in-minutes
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c11
+  type: quote
+  value: the Corps stated
+  qualifier: ''
+  span: The latest wave "was carried out over more than three hours, with continuous, multi-layered missile strikes, including the heaviest type of missiles," the Corps stated, according to Press TV.
+  url: https://en.eghtesadonline.com/en/news/2002883/irgc-conducts-3-waves-of-op-true-promise-4-in-minutes
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+approved_names:
+- "Be’er Ya’akov"
 ---
 
 Iranian missiles and drones kept striking at Gulf states on March 8 and 9, 2026.

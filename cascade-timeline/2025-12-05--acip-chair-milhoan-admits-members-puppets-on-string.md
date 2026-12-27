@@ -2,109 +2,214 @@
 type: timeline_event
 id: 2025-12-05--acip-chair-milhoan-admits-members-puppets-on-string
 date: 2025-12-05
-importance: 9
-title: 'ACIP Chair Admits Vaccine Panel Members Feel Like "Puppets on a String," Exposing Political Manipulation'
-location: 'Atlanta, Georgia'
+importance: 7
+title: ACIP chair, heard on an open Zoom feed, said members felt 'a little bit like puppets on a string'
+location: Atlanta, Georgia
 actors:
-- Dr. Kirk Milhoan
+- Kirk Milhoan
+- Cody Meissner
 - Advisory Committee on Immunization Practices
-- Robert F. Kennedy Jr.
-- Dr. Cody Meissner
-- American Academy of Pediatrics
-- American Medical Association
-- Infectious Diseases Society of America
+- Department of Health and Human Services
 tags:
 - public-health
-- rfk-jr
 - cdc
 - acip
 - vaccine-policy
-- political-manipulation
 - scientific-integrity
-- expertise-purge
-- healthcare
 capture_lanes:
 - Regulatory Capture
 - Federal Workforce Capture
 - Democratic Erosion
 sources:
-- title: '''Puppets on a string'': ACIP chair airs independence concerns'
-  url: 'https://www.yahoo.com/news/articles/puppets-string-acip-chair-airs-204933381.html'
-  outlet: Yahoo News (POLITICO)
+- title: Supplemental declaration of Dr. Jason M. Goldman, with Zoom transcript excerpt, AAP v. Kennedy, No. 1:25-cv-11916, Doc. 147
+  url: https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/07/American-Academy-of-Pediatrics_2025.12.09_DECLARATION-OF-JASON-GOLDMAN.pdf
+  outlet: U.S. District Court, D. Mass. (Georgetown litigation tracker copy)
+  date: '2025-12-09'
+  tier: 1
+- title: 'December 5, 2025: CDC advisers vote in support of major change to childhood vaccination'
+  url: https://www.cnn.com/health/live-news/cdc-vaccine-meeting-hepatitis-b-12-05-25
+  outlet: CNN
   date: '2025-12-05'
   tier: 2
-  archive_url: null
+- title: As vaccine orthodoxy crumbles, cancel culture allegedly hits federal immunization advisory panel
+  url: https://justthenews.com/accountability/cancel-culture/vaccine-orthodoxy-crumbles-cancel-culture-allegedly-hits-federal
+  outlet: Just the News
+  date: '2025-12-12'
+  tier: 3
+- title: ACIP Chair Dr. Kirk Milhoan on the Future of America’s Vaccine Policy (interview transcript)
+  url: https://whyshoulditrustyou.substack.com/p/acip-chair-dr-kirk-milhoan-on-the
+  outlet: Why Should I Trust You?
+  date: '2026-01-22'
+  tier: 2
+- title: Top CDC vaccine adviser questions need for polio shot, other longstanding recommendations
+  url: https://www.statnews.com/2026/01/22/vaccine-policy-adviser-kirk-milhoan-individual-rights-trump-public-health/
+  outlet: STAT
+  date: '2026-01-22'
+  tier: 2
 - title: CDC vaccine panel votes to stop recommending birth dose of hepatitis B vaccine for all newborns
-  url: 'https://www.cbsnews.com/news/cdc-acip-vaccine-panel-hepatitis-b-birth-dose/'
+  url: https://www.cbsnews.com/news/cdc-acip-vaccine-panel-hepatitis-b-birth-dose/
   outlet: CBS News
   date: '2025-12-05'
-  archive_url: null
-  tier: 1
-- title: 'RFK Jr.''s vaccine advisory panel is beset by incompetence, bias, and procedural chaos'
-  url: 'https://www.statnews.com/2025/12/06/acip-vaccine-advisory-panel-incompetence-bias-expert/'
-  outlet: STAT News
-  date: '2025-12-06'
-  archive_url: null
-  tier: 1
-- title: 'CDC''s ACIP changes recommendations for hepatitis B vaccination for infants'
-  url: 'https://www.npr.org/sections/shots-health-news/2025/12/05/nx-s1-5634004/cdc-hepatitis-b-vaccine-acip-meeting'
-  outlet: NPR
-  date: '2025-12-05'
-  archive_url: null
-  tier: 1
-- title: CDC advisory panel rolls back hepatitis B vaccine guidelines
-  url: 'https://www.nbcnews.com/health/kids-health/cdc-panel-vote-hepatitis-b-vaccine-babies-rfk-jr-rcna247482'
-  outlet: NBC News
-  date: '2025-12-05'
-  archive_url: null
-  tier: 1
-- title: 'RFK Jr. removes all members of the CDC''s vaccine advisory committee'
-  url: 'https://www.npr.org/sections/shots-health-news/2025/06/09/nx-s1-5428533/rfk-jr-vaccine-advisory-committee-acip'
-  outlet: NPR
-  date: '2025-06-09'
-  archive_url: null
-  tier: 1
-- title: 'Latest ACIP move is dangerous to nation''s health'
-  url: 'https://www.ama-assn.org/public-health/prevention-wellness/latest-acip-move-dangerous-nation-s-health'
-  outlet: American Medical Association
-  date: '2025-12-05'
-  archive_url: null
   tier: 2
-notes: Extraordinary admission of political control over scientific advisory process. First public acknowledgment by ACIP leadership that committee lacks independence. Occurred same day as hepatitis B vote reversing 34-year policy. Multiple medical organizations boycotted meeting citing lack of credibility.
+- title: Memorandum and order on preliminary relief, AAP v. Kennedy, Doc. 291
+  url: https://www.aacp.org/sites/default/files/2026-03/3.16.26%20AAP%20v.%20HHS%20Federal%20Judge%20Ruling.pdf
+  outlet: U.S. District Court, D. Mass. (AACP copy)
+  date: '2026-03-16'
+  tier: 1
+- title: 'A year under revision: US vaccine policy in 2026'
+  url: https://www.contemporarypediatrics.com/view/a-year-under-revision-us-vaccine-policy-in-2026
+  outlet: Contemporary Pediatrics
+  date: '2026-12-07'
+  tier: 2
 status: confirmed
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: December 5
+  qualifier: ''
+  span: On December 5, the second day of the ACIP meeting, after a lunch break but before
+  url: https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/07/American-Academy-of-Pediatrics_2025.12.09_DECLARATION-OF-JASON-GOLDMAN.pdf
+  read: fetched
+  source_kind: primary
+- id: c2
+  type: quote
+  value: we feel like a little bit like puppets on a string as opposed to really being independent advisory
+  qualifier: ''
+  span: You know, I feel like, you know, it’s, sort of like we feel like a little bit like puppets on a string as opposed to really being independent advisory
+  url: https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/07/American-Academy-of-Pediatrics_2025.12.09_DECLARATION-OF-JASON-GOLDMAN.pdf
+  read: fetched
+  source_kind: primary
+- id: c3
+  type: quote
+  value: chatting with each other
+  qualifier: ''
+  span: Dr. Kirk Milhoan, the ACIP Chair, and Dr. Cody Meissner started chatting with each other.
+  url: https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/07/American-Academy-of-Pediatrics_2025.12.09_DECLARATION-OF-JASON-GOLDMAN.pdf
+  read: fetched
+  source_kind: primary
+- id: c4
+  type: quote
+  value: I wanna talk to some of the higher ups.
+  qualifier: ''
+  span: I wanna talk to some of the higher ups.
+  url: https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/07/American-Academy-of-Pediatrics_2025.12.09_DECLARATION-OF-JASON-GOLDMAN.pdf
+  read: fetched
+  source_kind: primary
+- id: c5
+  type: quote
+  value: was referring to the treatment of the committee by the liaison representatives who continuously attacked the committee the last two days
+  qualifier: ''
+  span: was referring to the treatment of the committee by the liaison representatives who continuously attacked the committee the last two days
+  url: https://www.cnn.com/health/live-news/cdc-vaccine-meeting-hepatitis-b-12-05-25
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: quote
+  value: 'pressures from many organizations: federal, industry, medical organizations that are trying to influence by ad hominem attacks, when we are trying to look at and ask for data'
+  qualifier: ''
+  span: 'pressures from many organizations: federal, industry, medical organizations that are trying to influence by ad hominem attacks, when we are trying to look at and ask for data'
+  url: https://justthenews.com/accountability/cancel-culture/vaccine-orthodoxy-crumbles-cancel-culture-allegedly-hits-federal
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: quote
+  value: I was referring to what it’s like to be a committee member when there are lots of different pressures and threats coming in
+  qualifier: ''
+  span: I was referring to what it’s like to be a committee member when there are lots of different pressures and threats coming in
+  url: https://www.statnews.com/2026/01/22/vaccine-policy-adviser-kirk-milhoan-individual-rights-trump-public-health/
+  read: fetched
+  source_kind: secondary
+- id: c8
+  type: quote
+  value: I haven’t had anyone say. Kirk, this is what we want you to make sure is voted on
+  qualifier: ''
+  span: I haven’t had anyone say. Kirk, this is what we want you to make sure is voted on
+  url: https://whyshoulditrustyou.substack.com/p/acip-chair-dr-kirk-milhoan-on-the
+  read: fetched
+  source_kind: primary
+- id: c9
+  type: figure
+  value: 8-3
+  qualifier: ''
+  span: The panel voted, in a 8-3 decision
+  url: https://www.cbsnews.com/news/cdc-acip-vaccine-panel-hepatitis-b-birth-dose/
+  read: fetched
+  source_kind: secondary
+- id: c10
+  type: date
+  value: March 16
+  qualifier: ''
+  span: On March 16, US District Judge Brian E. Murphy in Boston, Massachusetts, stayed the January schedule, the appointments of 13 Kennedy-picked ACIP members
+  url: https://www.contemporarypediatrics.com/view/a-year-under-revision-us-vaccine-policy-in-2026
+  read: fetched
+  source_kind: secondary
+- id: c11
+  type: quote
+  value: STAYS all votes taken by the now-stayed ACIP
+  qualifier: ''
+  span: STAYS all votes taken by the now-stayed ACIP
+  url: https://www.aacp.org/sites/default/files/2026-03/3.16.26%20AAP%20v.%20HHS%20Federal%20Judge%20Ruling.pdf
+  read: fetched
+  source_kind: primary
+- id: c12
+  type: date
+  value: April 29
+  qualifier: ''
+  span: The government appealed on April 29
+  url: https://www.contemporarypediatrics.com/view/a-year-under-revision-us-vaccine-policy-in-2026
+  read: fetched
+  source_kind: secondary
+- id: c13
+  type: date
+  value: October 6
+  qualifier: ''
+  span: The First Circuit heard arguments on October 6
+  url: https://www.contemporarypediatrics.com/view/a-year-under-revision-us-vaccine-policy-in-2026
+  read: fetched
+  source_kind: secondary
+- id: c14
+  type: figure
+  value: '13'
+  qualifier: ''
+  span: stayed the January schedule, the appointments of 13 Kennedy-picked ACIP members
+  url: https://www.contemporarypediatrics.com/view/a-year-under-revision-us-vaccine-policy-in-2026
+  read: fetched
+  source_kind: secondary
+- id: c15
+  type: posture
+  value: liaison representative
+  qualifier: ''
+  span: Dr. Jason Goldman, current President of the ACP, serves as the ACP’s liaison representative to the ACIP.
+  url: https://litigationtracker.law.georgetown.edu/wp-content/uploads/2025/07/American-Academy-of-Pediatrics_2025.12.09_DECLARATION-OF-JASON-GOLDMAN.pdf
+  read: fetched
+  source_kind: primary
+corrections:
+- date: '2026-12-26'
+  was: The title and body said the chair 'admitted' that members were puppets and that this exposed political manipulation by the administration.
+  now: 'Milhoan made the remark, and he and HHS said it was not about the administration: he cited pressure from outside organizations and threats, and HHS cited the liaison representatives.'
+  why: CNN, Just the News and STAT report the answers; the transcript excerpt does not say who was pulling strings.
+  found_by: research worker, 2026-12-26
+- date: '2026-12-26'
+  was: The body called the remark proof that the committee lacked independence and added assessments of its members, a maturity rating, a dismissal report and reactions from medical groups.
+  now: Those passages are removed; no source read for this check ties them to the remark.
+  why: Unbound commentary.
+  found_by: research worker, 2026-12-26
+- date: '2026-12-26'
+  was: The entry did not record what happened to the committee's votes.
+  now: A federal judge stayed 13 appointments and the committee's votes on March 16, 2026; the government appealed.
+  why: https://www.aacp.org/sites/default/files/2026-03/3.16.26%20AAP%20v.%20HHS%20Federal%20Judge%20Ruling.pdf
+  found_by: research worker, 2026-12-26
+approved_names:
+- "Jason Goldman"
 ---
-Dr. Kirk Milhoan, the newly appointed chair of the CDC's Advisory Committee on Immunization Practices (ACIP), tells fellow panel member Dr. Cody Meissner during a lunch break that committee members feel like "puppets on a string" rather than an independent advisory group, according to a transcript captured on the meeting's audio feed. The extraordinary admission, overheard by medical associations and health care providers attending the December 4-5 meeting remotely, publicly exposes concerns about political manipulation of the nation's premier vaccine advisory panel under HHS Secretary Robert F. Kennedy Jr.'s control.
 
-According to a transcript obtained by The Washington Post and confirmed by POLITICO, Milhoan stated: "You know, I feel like, you know, it's, sort of like we feel like a little bit like puppets on a string as opposed to really being an independent advisory panel." The comment was made on what participants believed was a private conversation but was actually broadcast over the videoconferencing sound feed used by liaison representatives from medical associations, pharmaceutical industry representatives, and health care providers participating remotely in the meeting.
+On December 5, 2025, the second day of a meeting of the CDC's Advisory Committee on Immunization Practices (ACIP), chair Kirk Milhoan and member Cody Meissner, both attending remotely, chatted over Zoom after a lunch break. Liaison representatives of medical organizations could hear them. That is the account in a sworn declaration by Jason Goldman, president of the American College of Physicians and its liaison to the committee, filed by plaintiffs suing Health Secretary Robert F. Kennedy Jr.
 
-Two sources who were on the call confirmed Milhoan's "puppet" remark to POLITICO. The remarks were captured by the videoconferencing software and viewed by multiple major news outlets including The Washington Post, The Wall Street Journal, and POLITICO. The inadvertent public disclosure reveals internal concerns about committee independence that panel leadership had not previously acknowledged publicly.
+According to the Zoom transcript excerpt attached to the declaration, Milhoan told Meissner, "I wanna talk to some of the higher ups." He then said, "we feel like a little bit like puppets on a string as opposed to really being independent advisory" panel.
 
-When asked about the remarks by reporters, Milhoan clarified via text message: "There are pressures from many organizations: federal, industry, medical organizations that are trying to influence by ad hominem attacks, when we are trying to look at and ask for data." He stated he was "not referring to the administration" and claimed he has not faced pressure from Kennedy. An HHS spokesperson later stated that Milhoan was referring to treatment of the committee by liaison representatives who criticized the panel during the two-day meeting.
+The Department of Health and Human Services told CNN that Milhoan "was referring to the treatment of the committee by the liaison representatives who continuously attacked the committee the last two days." Milhoan told The Wall Street Journal, as quoted by Just the News, that he meant "pressures from many organizations: federal, industry, medical organizations that are trying to influence by ad hominem attacks, when we are trying to look at and ask for data." In a January 2026 interview he said, "I was referring to what it’s like to be a committee member when there are lots of different pressures and threats coming in." He denied that Kennedy or HHS was directing the votes: "I haven’t had anyone say. Kirk, this is what we want you to make sure is voted on."
 
-However, the context of Milhoan's appointment and the committee's composition directly contradicts claims of independence from the administration. Kennedy personally selected Milhoan and every other ACIP member after firing all 17 sitting members in June 2025, an unprecedented purge that Kennedy justified by claiming a "clean sweep is necessary to reestablish public confidence in vaccine science." Milhoan, a pediatric cardiologist and former Air Force flight surgeon, became chair on December 2, 2025, just days before the meeting.
+The same day, the panel voted 8-3 to end its recommendation of a hepatitis B birth dose for all newborns, favoring individual decisions for babies of mothers who test negative.
 
-The "puppets on a string" admission occurred during the most controversial ACIP meeting in the committee's history. The same day, the panel voted 8-3 to end universal hepatitis B vaccination at birth, reversing a 34-year policy that reduced pediatric infections by 99%. The meeting was characterized by what STAT News described as "incompetence, bias, and procedural chaos," with concerns that most committee members "don't understand their job."
-
-Major medical organizations had already expressed alarm about the panel's lack of independence and credibility before Milhoan's admission. The American Academy of Pediatrics boycotted the December meeting entirely, with AAP President Dr. Susan Kressly stating "it is no longer a credible process" and "We won't lend our name to a system that is being politicized at the expense of children's health." The American Medical Association warned that excluding physician liaisons from ACIP work groups is "irresponsible, dangerous to our nation's health and will further undermine public and clinician trust in vaccines."
-
-Dr. Cody Meissner, the only panel member with prior ACIP service before Kennedy's June purge, voted against the hepatitis B policy change and warned: "We are doing harm by changing this wording." Meissner is the sole remaining connection to the committee's previous scientific expertise and independence. His presence on the panel makes him a particularly significant audience for Milhoan's admission, as Meissner represents the institutional knowledge of how ACIP functioned before political reconstitution.
-
-The new ACIP composition includes individuals described by NBC News as having "largely expressed skepticism of vaccines" and by PBS as "noted vaccine skeptics and conspiracy theorists." Panel members include Dr. Robert Malone, a prominent vaccine critic, and were selected by Kennedy despite his history of promoting debunked theories linking vaccines to autism. A lawsuit filed in July 2025 by a coalition of medical professional groups alleged that Kennedy barred registered Democrats from serving on the panel and that candidates would not be allowed to join if they previously criticized Trump.
-
-Scientific analysis of ACIP's functioning under the new leadership confirms deteriorating standards. Between April and September 2025, ACIP's policymaking maturity rating fell from an overall score of 100% to 58%, according to research published in a peer-reviewed journal. Three former CDC leaders who resigned in protest warned that ACIP "appears poised to raise vaccine risks while burying their benefits" and that "loosely defined sessions" for the December meeting "could invite misapplied risk framing."
-
-The "puppets on a string" comment reveals what public health experts have warned about since Kennedy's June purge: that the committee no longer functions as an independent scientific body. Dr. Jonathan Temte, former ACIP chair from 2012-2015, warned after the June firings that "we are heading in the direction of U.S. vaccine policy becoming the laughing stock of the globe." The Infectious Diseases Society of America called Kennedy's allegations about the previous committee's integrity "completely unfounded" and labeled the reconstitution "reckless, shortsighted and severely harmful."
-
-During the December meeting, the panel heard a presentation from Aaron Siri, a vaccine lawsuit attorney with no medical training, representing a significant departure from ACIP's traditional reliance on peer-reviewed scientific evidence and medical expertise. Epidemiologist Jennifer Nuzzo criticized the committee's reliance on "personal stories" rather than epidemiological evidence, noting that "anecdotes may be misleading." STAT News reported that public health experts expressed concerns that many committee members operate on "a very steep learning curve" lacking vaccine expertise.
-
-The American College of Physicians warned that "individuals appointed to ACIP serve overlapping terms that are not tied to specific presidential administrations" and that "children born under one presidential administration should not be better protected from death and serious illness than children who happen to be born under the next." The organization demanded "the preservation of ACIP's independence, valuing the voices of experienced liaisons, resisting political interference, and reinforcing the role of the CDC as a scientific, not a political, institution."
-
-Milhoan's admission that panel members feel manipulated comes as the broader medical community has already lost confidence in ACIP's credibility. The AAP's instruction to its 67,000 members to ignore ACIP's hepatitis B recommendation and continue vaccinating all newborns represents an extraordinary breach in the traditional relationship between federal health authorities and medical professional organizations. Multiple states including New York announced they will not follow ACIP guidance, an unprecedented rejection of CDC vaccine recommendations.
-
-The "puppets on a string" comment also emerged amid reports of personal retaliation against Milhoan for his ACIP service. According to his wife, Milhoan was dismissed from his pediatric cardiology practice shortly before the panel voted on hepatitis B policy, allegedly "solely because of his service as Chair of ACIP." This raises additional questions about the pressures facing panel members and the professional risks of serving on Kennedy's reconstituted committee.
-
-Public health experts view Milhoan's inadvertent admission as confirmation of their concerns about political control over vaccine policy. The comment reveals that even committee leadership selected by Kennedy recognizes the panel lacks independence, contradicting official claims that the reconstituted ACIP represents evidence-based decision-making free from political interference. The fact that such concerns were expressed privately but captured on an open audio feed demonstrates the disconnect between the committee's public posture and internal reality.
-
-The exposure of ACIP members feeling like "puppets on a string" represents a crisis of scientific integrity at the nation's most influential vaccine advisory body. By personally selecting every member after an unprecedented purge, Kennedy created conditions where panel members lack genuine independence regardless of their individual intentions. Milhoan's admission validates warnings from the broader medical community that ACIP has been compromised as a credible scientific institution, replaced by a politically controlled body that prioritizes anti-vaccine ideology over evidence-based public health policy.
-
-The incident crystallizes the broader pattern of expertise purges and political interference in public health institutions under the Trump administration. When the chair of a reconstituted advisory panel admits members feel manipulated, it exposes the fundamental corruption of the scientific advisory process and confirms that vaccine policy decisions are now driven by political objectives rather than independent medical expertise and child safety.
+On March 16, 2026, a federal judge in Boston stayed the appointments of 13 ACIP members and the votes taken by the stayed committee. The government appealed on April 29. The First Circuit heard argument on October 6, and a December review in Contemporary Pediatrics described the appeal as still undecided.

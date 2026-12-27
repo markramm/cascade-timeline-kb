@@ -2,10 +2,10 @@
 type: timeline_event
 id: 2026-03-17--pentagon-plans-ai-training-classified-data
 date: '2026-03-17'
-title: Pentagon Plans to Let AI Companies Train Military Models on Classified Intelligence Data — OpenAI and xAI Already Have Agreements
+title: Pentagon Is Discussing Secure Environments Where AI Companies Could Train Military Models on Classified Data
 importance: 9
 actors:
-- Pentagon CDAO
+- U.S. Department of Defense
 - OpenAI
 - xAI
 tags:
@@ -15,20 +15,158 @@ tags:
 - surveillance
 - autonomous-weapons
 sources:
-- title: The Pentagon wants AI companies to train models on classified military data
-  url: https://www.technologyreview.com/2026/03/17/pentagon-ai-training-classified-military-data/
+- title: The Pentagon is planning for AI companies to train on classified data, defense official says
+  url: https://www.technologyreview.com/2026/03/17/1134351/the-pentagon-is-planning-for-ai-companies-to-train-on-classified-data-defense-official-says/
   outlet: MIT Technology Review
   date: '2026-03-17'
   tier: 1
+- title: DoD strikes deals with major tech firms to deploy AI on classified networks
+  url: https://federalnewsnetwork.com/defense-news/2026/05/dod-strikes-deals-with-major-tech-firms-to-deploy-ai-on-classified-networks/
+  outlet: Federal News Network
+  date: '2026-05-01'
+  tier: 2
 status: confirmed
 capture_lanes:
 - Digital and Tech Capture
 - Surveillance Infrastructure
 - Military-Industrial Capture
+date_is_publication_date: true
+claims:
+- id: c1
+  type: date
+  value: '2026-03-17'
+  qualifier: ''
+  span: 'Published: 2026-03-17 (jsonld:datePublished)'
+  url: https://www.technologyreview.com/2026/03/17/1134351/the-pentagon-is-planning-for-ai-companies-to-train-on-classified-data-defense-official-says/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: posture
+  value: discussing plans
+  qualifier: ''
+  span: The Pentagon is discussing plans to set up secure environments for generative AI companies to train military-specific versions of their models on classified data
+  url: https://www.technologyreview.com/2026/03/17/1134351/the-pentagon-is-planning-for-ai-companies-to-train-on-classified-data-defense-official-says/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: posture
+  value: surveillance reports or battlefield assessments
+  qualifier: ''
+  span: It would mean sensitive intelligence like surveillance reports or battlefield assessments could become embedded into the models themselves
+  url: https://www.technologyreview.com/2026/03/17/1134351/the-pentagon-is-planning-for-ai-companies-to-train-on-classified-data-defense-official-says/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: posture
+  value: operate their models
+  qualifier: ''
+  span: The Pentagon has reached agreements with OpenAI and Elon Musk’s xAI to operate their models in classified settings
+  url: https://www.technologyreview.com/2026/03/17/1134351/the-pentagon-is-planning-for-ai-companies-to-train-on-classified-data-defense-official-says/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: attribution
+  value: accredited
+  qualifier: ''
+  span: Training would be done in a secure data center that’s accredited to host classified government projects
+  url: https://www.technologyreview.com/2026/03/17/1134351/the-pentagon-is-planning-for-ai-companies-to-train-on-classified-data-defense-official-says/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: attribution
+  value: nonclassified data
+  qualifier: ''
+  span: Before allowing this new training, though, the official said, the Pentagon intends to evaluate how accurate and effective models are when trained on nonclassified data
+  url: https://www.technologyreview.com/2026/03/17/1134351/the-pentagon-is-planning-for-ai-companies-to-train-on-classified-data-defense-official-says/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: attribution
+  value: resurfaced
+  qualifier: ''
+  span: The biggest of these, he says, is that classified information these models train on could be resurfaced to anyone using the model.
+  url: https://www.technologyreview.com/2026/03/17/1134351/the-pentagon-is-planning-for-ai-companies-to-train-on-classified-data-defense-official-says/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: figure
+  value: Two
+  qualifier: ''
+  span: according to two people familiar with how such operations work
+  url: https://www.technologyreview.com/2026/03/17/1134351/the-pentagon-is-planning-for-ai-companies-to-train-on-classified-data-defense-official-says/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c9
+  type: date
+  value: May 1
+  qualifier: ''
+  span: May 1, 2026 12:16 pm
+  url: https://federalnewsnetwork.com/defense-news/2026/05/dod-strikes-deals-with-major-tech-firms-to-deploy-ai-on-classified-networks/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c10
+  type: figure
+  value: eight
+  qualifier: ''
+  span: bringing the total number of participating companies to eight.
+  url: https://federalnewsnetwork.com/defense-news/2026/05/dod-strikes-deals-with-major-tech-firms-to-deploy-ai-on-classified-networks/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c11
+  type: posture
+  value: classified networks
+  qualifier: ''
+  span: The Defense Department has struck agreements with some of the nation’s largest technology companies to deploy their advanced artificial intelligence capabilities on its classified networks
+  url: https://federalnewsnetwork.com/defense-news/2026/05/dod-strikes-deals-with-major-tech-firms-to-deploy-ai-on-classified-networks/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+event_date_claim: c1
+corrections:
+- date: '2026-12-26'
+  was: OpenAI and xAI had already signed agreements to participate in the training program; the title said the same.
+  now: Their agreements, as reported on March 17, were to operate their models in classified settings. The training was a plan under discussion.
+  why: MIT Technology Review says the agreements are to operate models in classified settings and calls training a new development.
+  found_by: timeline rebuild, 2026-12-26
+- date: '2026-12-26'
+  was: The entry said the plan alarmed AI safety researchers and civil liberties groups, that training would make independent safety evaluation impossible, and that the Pentagon was rewarding companies that dropped safety positions.
+  now: Those statements are removed. One named expert, Aalok Mehta, is reported on the risk of classified information resurfacing.
+  why: The only source does not report them.
+  found_by: timeline rebuild, 2026-12-26
+verification: source-verified
+approved_names:
+- "Aalok Mehta"
 ---
 
-On March 17, 2026, MIT Technology Review revealed that the Pentagon was planning a significant expansion of AI companies' access to classified intelligence data — moving beyond the current practice of running queries against classified databases to allowing companies to train military-specific AI models directly on classified information. The shift would embed surveillance reports, battlefield assessments, signals intelligence, and other sensitive material into the actual weights of foundation models, representing a fundamental change in how classified data interfaces with commercial AI systems.
+The Pentagon was discussing plans for secure environments where AI companies could train military-specific versions of their models on classified data, MIT Technology Review reported. A U.S. defense official spoke to the publication on background.
 
-The plan called for training to take place in accredited secure data centers meeting stringent government security requirements. OpenAI and Elon Musk's xAI had already signed agreements to participate in the program, positioning them to build specialized military AI models that would internalize classified knowledge rather than merely accessing it at query time. The distinction was technically significant: a model trained on classified data would carry that information in its parameters permanently, raising novel questions about data security, model portability, and the risk of classified information leaking through model outputs.
+Under such training, intelligence such as surveillance reports or battlefield assessments could become embedded in the models themselves, the publication reported.
 
-The reporting raised alarm among AI safety researchers and civil liberties organizations. Training on classified data would create models whose behavior was shaped by surveillance and intelligence information that no external auditor could review, making independent safety evaluation effectively impossible. The plan also deepened concerns about the merger of commercial AI companies with the intelligence apparatus — once model weights contained classified data, the companies building them would be permanently entangled with the national security state in ways that could not be easily unwound. Critics noted that the Pentagon was simultaneously blacklisting the one major AI company that had pushed back on unrestricted military use while fast-tracking classified data access for companies that had raised no objections, creating powerful incentives for the industry to abandon safety positions.
+Two people familiar with such operations said training would take place in a data center accredited to host classified government projects. The official said the Pentagon intended to test how well models perform on unclassified data before allowing the training.
+
+Aalok Mehta of the Center for Strategic and International Studies told the publication that the biggest risk was that classified information could resurface to anyone using the model.
+
+The Pentagon had reached agreements with OpenAI and xAI to operate their models in classified settings, the publication reported.
+
+On May 1, the Defense Department announced agreements to deploy AI on its classified networks, with eight companies by the end of the day, according to Federal News Network.

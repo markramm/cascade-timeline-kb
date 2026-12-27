@@ -2,8 +2,8 @@
 type: timeline_event
 id: 2025-12-31--ice-enters-minneapolis-hospital-without-warrant
 date: '2025-12-31'
-date_kind: day agents were confronted and removed, per Rep. Aisha Gomez as reported by NewsOne; CBS Minnesota gives only the holiday period
-title: ICE Agents Enter Minneapolis Hospital Without Warrant, Handcuff Patient to Bed for 24 Hours
+date_kind: day the patient arrived, according to Unidos MN as reported by Sahan Journal; sources differ on when the agents left
+title: Unidos MN Says ICE Agents Without a Judicial Warrant Stayed at a Patient's Bedside at Hennepin County Medical Center for More Than a Day
 importance: 8
 actors:
 - Immigration and Customs Enforcement (ICE)
@@ -15,6 +15,11 @@ tags:
 - sensitive-locations
 - healthcare
 sources:
+- title: Advocates, health care workers demand change at HCMC after ICE guarded patient's bedside
+  url: https://sahanjournal.com/immigration/hcmc-patient-arrested-immigration-agents-ice-unidos-mn/
+  outlet: Sahan Journal
+  date: '2026-01-06'
+  tier: 2
 - title: ICE entered Minneapolis hospital without warrant, handcuffed patient to bed
   url: https://www.cbsnews.com/minnesota/news/hcmc-hennepin-healthcare-ice-patient-handcuffed/
   outlet: CBS Minnesota
@@ -116,13 +121,54 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-11-15'
-event_date_claim: c7
+- id: c8
+  type: date
+  value: "Dec. 31"
+  span: "The patient arrived at the HCMC Emergency Department on Dec. 31 seeking medical care"
+  url: https://sahanjournal.com/immigration/hcmc-patient-arrested-immigration-agents-ice-unidos-mn/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c9
+  type: figure
+  value: "28 hours"
+  span: "sat at the patient’s bedside for approximately 28 hours while medical staff provided care"
+  url: https://sahanjournal.com/immigration/hcmc-patient-arrested-immigration-agents-ice-unidos-mn/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c10
+  type: quote
+  value: "presented appropriate identification, adhered to our established processes, and left after Security asked for documentation to support their continued presence."
+  span: "We can confirm that any federal agents arriving with a patient presented appropriate identification, adhered to our established processes, and left after Security asked for documentation to support their continued presence."
+  url: https://www.cbsnews.com/minnesota/news/hcmc-hennepin-healthcare-ice-patient-handcuffed/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+- id: c11
+  type: attribution
+  value: "has not responded"
+  span: "The Department of Homeland Security has not responded to WCCO's request for comment on the incident."
+  url: https://www.cbsnews.com/minnesota/news/hcmc-hennepin-healthcare-ice-patient-handcuffed/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-25'
+event_date_claim: c8
 previous_ids: ['2025-12-24--ice-enters-minneapolis-hospital-without-warrant', '2025-12-28--ice-enters-minneapolis-hospital-without-warrant']
+approved_names:
+- "Hennepin Healthcare"
+- "Added Hennepin Healthcare"
 ---
 
-ICE agents entered Hennepin County Medical Center's emergency department without a judicial warrant over the holiday, remaining at a patient's bedside for more than 24 hours, according to a spokesperson for Unidos MN, and handcuffing the patient to the hospital bed. Agents gained access to staff-only areas including break rooms and parking lots before hospital security confronted them and confirmed no judicial warrant existed, at which point they were told to leave and complied.
+A patient arrived at the Hennepin County Medical Center emergency department on Dec. 31, according to Unidos MN, an immigrant advocacy group. The group said federal immigration agents without a judicial warrant stayed at the patient's bedside for more than 24 hours. The group put the stay at about 28 hours. NewsOne reported that Rep. Aisha Gomez confirmed agents were confronted and removed on Dec. 31, which does not fit a stay of that length beginning the same day.
 
-Rep. Aisha Gomez stated: "Our Hennepin County commissioners worked with leadership of the hospital, including the leadership of security, established that there was no judicial warrant, and told them that they had to leave and they left." Rep. Mohamud Noor noted: "This is an individual with a high medical risk that that individual, if he was detained, he could have lost his life," per CBS Minnesota's transcription.
+Rep. Gomez said: "Our Hennepin County commissioners worked with leadership of the hospital, including the leadership of security, established that there was no judicial warrant, and told them that they had to leave and they left." Rep. Mohamud Noor said: "This is an individual with a high medical risk that that individual, if he was detained, he could have lost his life."
+
+Hennepin Healthcare said that any federal agents arriving with a patient "presented appropriate identification, adhered to our established processes, and left after Security asked for documentation to support their continued presence." The Department of Homeland Security had not responded to WCCO's request for comment.
 
 Other reporting, not tied to this incident, records fear of care among Twin Cities and Minnesota families that winter. Dr. Janna Gewirtz O'Brien, president-elect of the Minnesota Chapter of the American Academy of Pediatrics, said ICE raids were leading a growing number of people across Minnesota to cancel medical appointments (CIDRAP). Nurse practitioner Munira Maalimisaq told CBS Minnesota in an earlier report, published before the hospital episode: "My patients are canceling. They're afraid to come out of their home."
 
@@ -131,4 +177,10 @@ Other reporting, not tied to this incident, records fear of care among Twin Citi
 - Rep. Noor's quote now matches the CBS Minnesota text word for word.
 - Cut the sentence on a chilling effect, and the sentence on missed checkups, vaccines and cancer care.
 - The Gewirtz O'Brien and Maalimisaq quotes were on neither cited page. Maalimisaq's words come from an earlier CBS Minnesota report and Gewirtz O'Brien's from CIDRAP. They now appear as separate reporting.
-- Date: the entry had been filed under earlier days that no source gives. It now carries the day Rep. Gomez confirmed the agents were removed (NewsOne). The start of the stay is not reported. The file and id were renamed to match.
+- Date: the entry had been filed under earlier days that no source gives. It now carries the day Rep. Gomez confirmed the agents were removed (NewsOne).
+
+## Corrections (2026-12-25)
+
+- The title stated the advocates' account as fact. It now attributes it.
+- Added Hennepin Healthcare's account of how the agents left, and that DHS had not answered.
+- The date is now tied to the patient's arrival, as Unidos MN reported it to Sahan Journal. The earlier basis, the day agents were removed, conflicts with a stay of more than 24 hours.

@@ -153,9 +153,11 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-25'
+approved_names:
+- "Khoai Chau"
 ---
 
-On Friday, May 16, 2025, Vietnamese state media reported that Deputy Prime Minister Tran Hong Ha had approved a $1.5 billion golf, residential and commercial project of the Trump Organization and its partner, the developer Kinh Bac City. The project spans 2,446 acres in Hung Yen province. They had partnered the previous October.
+On Friday, May 16, 2025, Vietnamese state media reported that Deputy Prime Minister Tran Hong Ha had approved a $1.5 billion golf, residential and commercial project of the Trump Organization and its partner, the developer Kinh Bac City. The project spans 2,446 acres in Khoai Chau district, Hung Yen province. They had partnered the previous October.
 
 The approval came while Vietnam was negotiating with the Trump administration to avoid a 46% U.S. tariff. The Trump Organization did not respond to Fortune's request for comment.
 

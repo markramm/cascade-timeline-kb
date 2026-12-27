@@ -2,14 +2,15 @@
 type: timeline_event
 id: 2026-03-03--mrff-commanders-iran-war-armageddon-end-times
 date: '2026-03-03'
-title: MRFF Documents Over 200 Complaints of Military Commanders Framing Iran War as Biblical Armageddon
+title: "Advocacy group MRFF says service members report commanders casting the Iran war as part of a biblical end-times plan"
 importance: 8
 actors:
-- Pete Hegseth
-- Mikey Weinstein
-- Military Religious Freedom Foundation
-- CAIR
-- Freedom From Religion Foundation
+- "Mikey Weinstein"
+- "Military Religious Freedom Foundation"
+- "Pete Hegseth"
+- "Jared Huffman"
+- "Jamie Raskin"
+- "Chrissy Houlahan"
 tags:
 - christian-nationalism
 - iran
@@ -17,71 +18,231 @@ tags:
 - end-times-theology
 - religious-coercion
 - church-state-separation
-- institutional-capture
 - first-amendment
-sources:
-- title: MRFF Inundated with Complaints of Gleeful Commanders Telling Troops Iran War is "Part of God's Divine Plan" to Usher in the Return of Jesus Christ
-  url: https://www.militaryreligiousfreedom.org/2026/03/mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-gods-divine-plan-to-usher-in-the-return-of-jesus-christ/
-  outlet: Military Religious Freedom Foundation
-  date: '2026-03-02'
-  tier: 2
-- title: Military Leaders Say Iran War Is So Trump Can Bring About "Armageddon"
-  url: https://newrepublic.com/post/207270/military-leaders-iran-war-donald-trump-jesus-armageddon
-  outlet: The New Republic
-  date: '2026-03-03'
-  tier: 1
-- title: US Commanders Want to Make War With Iran as 'Bloody' as Possible to Bring About Biblical End Times, Officers Report
-  url: https://www.commondreams.org/news/iran-armageddon-military
-  outlet: Common Dreams
-  date: '2026-03-03'
-  tier: 2
-- title: US troops were told Iran war 'anointed by Jesus' to bring on Armageddon, watchdog says
-  url: https://www.middleeasteye.net/news/us-troops-told-iran-war-anointed-jesus-bring-armageddon-watchdog-says
-  outlet: Middle East Eye
-  date: '2026-03-03'
-  tier: 2
-- title: Troops Being Told To Prepare for 'Armageddon' In Iran
-  url: https://www.huffpost.com/entry/troops-being-told-to-prepare-for-armageddon-in-iran_n_69a6ffe3e4b076ac5d63c82c
-  outlet: HuffPost
-  date: '2026-03-03'
-  tier: 1
-- title: CAIR Condemns Pentagon's Use of Dangerous Anti-Muslim 'Holy War' Rhetoric to Justify Iran Bombing
-  url: https://www.cair.com/press_releases/cair-condemns-pentagons-use-of-dangerous-anti-muslim-holy-war-rhetoric-to-justify-iran-bombing/
-  outlet: CAIR
-  date: '2026-03-02'
-  tier: 2
-- title: Military leaders pushing 'Armageddon views' on troops as Iran war begins
-  url: https://www.rawstory.com/military-2675544403/
-  outlet: Raw Story
-  date: '2026-03-03'
-  tier: 2
-- title: US military personnel object to Armageddon talk
-  url: https://baptistnews.com/article/us-military-personnel-object-to-armageddon-talk/
-  outlet: Baptist News Global
-  date: '2026-03-03'
-  tier: 2
-status: confirmed
 capture_lanes:
-- Church-State Capture
-- Military Capture
-- Institutional Capture
+- "Church-State Capture"
+- "Military Capture"
+- "Institutional Capture"
+sources:
+- title: "MRFF Inundated with Complaints of Gleeful Commanders Telling Troops Iran War is \"Part of God's Divine Plan\""
+  url: "https://www.militaryreligiousfreedom.org/2026/03/mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-gods-divine-plan-to-usher-in-the-return-of-jesus-christ/"
+  outlet: "Military Religious Freedom Foundation"
+  date: '2026-03-03'
+  tier: 2
+- title: "U.S. Troops Were Told Iran War Is for \"Armageddon,\" Return of Jesus"
+  url: "https://jonathanlarsen.substack.com/p/us-troops-were-told-iran-war-is-for"
+  outlet: "Jonathan Larsen (Substack)"
+  date: '2026-03-03'
+  tier: 2
+- title: "Commanders Accused of Framing Iran War as Biblical Mandate"
+  url: "https://www.military.com/daily-news/2026/03/03/military-officers-accused-of-framing-iran-war-biblical-mandate.html"
+  outlet: "Military.com"
+  date: '2026-03-03'
+  tier: 2
+- title: "US commander said Trump \"anointed by Jesus\" to attack Iran: report"
+  url: "https://www.newsweek.com/us-commander-said-trump-anointed-by-jesus-to-attack-iran-report-11615046"
+  outlet: "Newsweek"
+  date: '2026-03-03'
+  tier: 2
+- title: "What We Know About the Alleged Quote of a US Commander"
+  url: "https://leadstories.com/hoax-alert/2026/03/fact-check-mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-g.html"
+  outlet: "Lead Stories"
+  date: '2026-03-04'
+  tier: 2
+- title: "Letter to the Defense Department Inspector General"
+  url: "https://huffman.house.gov/imo/media/doc/letter_to_dod_ig_in_response_to_iran_war_comments.pdf"
+  outlet: "Office of Rep. Jared Huffman"
+  date: '2026-03-06'
+  tier: 1
+- title: "Democrats requested probe into complaints military commanders used Christian rhetoric"
+  url: "https://www.snopes.com/fact-check/hegseth-iran-war-christian-rhetoric/"
+  outlet: "Snopes"
+  date: '2026-03-12'
+  tier: 2
+status: reported
 coverage:
-  - url: https://theramm.substack.com/p/gods-plan-for-iran
-    title: "God's Plan for Iran"
-  - url: "https://theramm.substack.com/p/the-second-theater-the-moral-battlefield"
-    title: "The Second Theater: The Moral Battlefield, Part 5"
-    date: '2026-03-27'
-    publication: theramm
+- url: "https://theramm.substack.com/p/gods-plan-for-iran"
+  title: "God's Plan for Iran"
+- url: "https://theramm.substack.com/p/the-second-theater-the-moral-battlefield"
+  title: "The Second Theater: The Moral Battlefield, Part 5"
+  date: '2026-03-27'
+  publication: theramm
+corrections:
+- date: '2026-12-26'
+  was: "Two noncommissioned officers reported two commanders: one spoke of \"God's divine plan\" and another said Trump was anointed by Jesus."
+  now: "Both quotations come from one complaint by one noncommissioned officer about one commander."
+  why: "MRFF post: https://www.militaryreligiousfreedom.org/2026/03/mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-gods-divine-plan-to-usher-in-the-return-of-jesus-christ/"
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: "Complainants documented commanders \"especially delighted\" at how bloody the battle would be."
+  now: "Those words are MRFF founder Mikey Weinstein's own summary, not a quoted complaint."
+  why: "Jonathan Larsen: https://jonathanlarsen.substack.com/p/us-troops-were-told-iran-war-is-for"
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: "More than 200 complaints arrived from more than 40 units on at least 30 installations."
+  now: "The 40 units and 30 installations went with MRFF's Monday-night count of more than 110. The count of more than 200 came with more than 50 installations."
+  why: "Jonathan Larsen: https://jonathanlarsen.substack.com/p/us-troops-were-told-iran-war-is-for and Military.com: https://www.military.com/daily-news/2026/03/03/military-officers-accused-of-framing-iran-war-biblical-mandate.html"
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: "The entry stated as fact that commanders in every branch were telling troops the war was divinely ordained, in a systematic pattern communicated through the chain of command."
+  now: "These are anonymous reports to one advocacy group, which declined to show Lead Stories the original email."
+  why: "Lead Stories: https://leadstories.com/hoax-alert/2026/03/fact-check-mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-g.html"
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: "The entry recorded no Pentagon answer and added legal judgments, a CAIR condemnation and a list of Hegseth's religious statements."
+  now: "The Pentagon's responses are recorded. The other material is cut as not tied to the reports by a source read here; the CAIR page refused the request."
+  why: "Military.com: https://www.military.com/daily-news/2026/03/03/military-officers-accused-of-framing-iran-war-biblical-mandate.html and Lead Stories: https://leadstories.com/hoax-alert/2026/03/fact-check-mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-g.html"
+  found_by: editorial verification, 2026-12-26
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: "March 3, 2026"
+  qualifier: ""
+  span: "post on the MRFF website on March 3, 2026"
+  url: "https://leadstories.com/hoax-alert/2026/03/fact-check-mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-g.html"
+  read: fetched
+  source_kind: secondary
+- id: c2
+  type: figure
+  value: "over 200 calls"
+  qualifier: ""
+  span: "MRFF has received over 200 calls from more than 50 military installations across all the services since Saturday"
+  url: "https://www.militaryreligiousfreedom.org/2026/03/mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-gods-divine-plan-to-usher-in-the-return-of-jesus-christ/"
+  read: fetched
+  source_kind: primary
+- id: c3
+  type: quote
+  value: "all part of God’s divine plan"
+  qualifier: ""
+  span: "“all part of God’s divine plan”"
+  url: "https://www.military.com/daily-news/2026/03/03/military-officers-accused-of-framing-iran-war-biblical-mandate.html"
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: quote
+  value: "has been anointed by Jesus to light the signal fire in Iran"
+  qualifier: ""
+  span: "“President Trump has been anointed by Jesus to light the signal fire in Iran to cause Armageddon and mark his return to Earth."
+  url: "https://www.militaryreligiousfreedom.org/2026/03/mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-gods-divine-plan-to-usher-in-the-return-of-jesus-christ/"
+  read: fetched
+  source_kind: primary
+- id: c5
+  type: attribution
+  value: "15"
+  qualifier: ""
+  span: "writing on behalf of themself and 15 other unit members"
+  url: "https://www.militaryreligiousfreedom.org/2026/03/mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-gods-divine-plan-to-usher-in-the-return-of-jesus-christ/"
+  read: fetched
+  source_kind: primary
+- id: c6
+  type: attribution
+  value: "declined"
+  qualifier: ""
+  span: "Asked to provide the original email or identifying information, the organization declined, citing client confidentiality"
+  url: "https://leadstories.com/hoax-alert/2026/03/fact-check-mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-g.html"
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: attribution
+  value: "did not directly respond to the question"
+  qualifier: ""
+  span: "A Pentagon spokesperson, when asked about the complaints and the ties to the ongoing mission in the Middle East, did not directly respond to the question."
+  url: "https://www.military.com/daily-news/2026/03/03/military-officers-accused-of-framing-iran-war-biblical-mandate.html"
+  read: fetched
+  source_kind: secondary
+- id: c8
+  type: quote
+  value: "We have nothing further to provide on this."
+  qualifier: ""
+  span: "A duty officer with Pentagon Press Operations said, \"We have nothing further to provide on this.\""
+  url: "https://leadstories.com/hoax-alert/2026/03/fact-check-mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-g.html"
+  read: fetched
+  source_kind: secondary
+- id: c9
+  type: date
+  value: "March 6, 2026"
+  qualifier: ""
+  span: "March 6, 2026 The Honorable Platte B. Moring III Inspector General"
+  url: "https://huffman.house.gov/imo/media/doc/letter_to_dod_ig_in_response_to_iran_war_comments.pdf"
+  read: fetched
+  source_kind: primary
+- id: c10
+  type: quote
+  value: "request a full investigation"
+  qualifier: ""
+  span: "We write to request a full investigation"
+  url: "https://huffman.house.gov/imo/media/doc/letter_to_dod_ig_in_response_to_iran_war_comments.pdf"
+  read: fetched
+  source_kind: primary
+- id: c11
+  type: quote
+  value: "We have responded to the Congressional request letter and have no further comment."
+  qualifier: ""
+  span: "We have responded to the Congressional request letter and have no further comment."
+  url: "https://www.snopes.com/fact-check/hegseth-iran-war-christian-rhetoric/"
+  read: fetched
+  source_kind: secondary
+- id: c12
+  type: date
+  value: "March 12, 2026"
+  qualifier: ""
+  span: "Published March 12, 2026 Image courtesy of Getty Images"
+  url: "https://www.snopes.com/fact-check/hegseth-iran-war-christian-rhetoric/"
+  read: fetched
+  source_kind: secondary
+- id: c13
+  type: figure
+  value: "50"
+  qualifier: "installations"
+  span: "MRFF has received over 200 calls from more than 50 military installations across all the services since Saturday"
+  url: "https://www.militaryreligiousfreedom.org/2026/03/mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-gods-divine-plan-to-usher-in-the-return-of-jesus-christ/"
+  read: fetched
+  source_kind: primary
+- id: c14
+  type: posture
+  value: "reporting similar disturbing pronouncements"
+  qualifier: ""
+  span: "MRFF has received over 200 calls from more than 50 military installations across all the services since Saturday reporting similar disturbing pronouncements from their Christian zealot commanders."
+  url: "https://www.militaryreligiousfreedom.org/2026/03/mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-gods-divine-plan-to-usher-in-the-return-of-jesus-christ/"
+  read: fetched
+  source_kind: primary
+- id: c15
+  type: posture
+  value: "without providing verifiable evidence"
+  qualifier: ""
+  span: "This claim rests on allegations made by a single organization, citing several anonymous sources, but without providing verifiable evidence."
+  url: "https://leadstories.com/hoax-alert/2026/03/fact-check-mrff-inundated-with-complaints-of-gleeful-commanders-telling-troops-iran-war-is-part-of-g.html"
+  read: fetched
+  source_kind: secondary
+- id: c16
+  type: posture
+  value: "part of God’s plan"
+  qualifier: ""
+  span: "A combat-unit commander told non-commissioned officers at a briefing Monday that the Iran war is part of God’s plan"
+  url: "https://www.military.com/daily-news/2026/03/03/military-officers-accused-of-framing-iran-war-biblical-mandate.html"
+  read: fetched
+  source_kind: secondary
+- id: c17
+  type: posture
+  value: "commanders linking Christianity"
+  qualifier: ""
+  span: "received more than 200 complaints from roughly 50 military installations since Saturday involving reports of U.S. commanders linking Christianity to the \"biblically sanctioned\" war in Iran."
+  url: "https://www.newsweek.com/us-commander-said-trump-anointed-by-jesus-to-attack-iran-report-11615046"
+  read: fetched
+  source_kind: secondary
+approved_names:
+- "Jared Huffman"
+- "Jamie Raskin"
+- "Chrissy Houlahan"
 ---
 
-By March 3, 2026, the Military Religious Freedom Foundation (MRFF) had received more than 200 complaints from active-duty military personnel documenting a systemic pattern: commanders across every branch of the U.S. military were framing Operation Epic Fury — the U.S.-Israeli strikes on Iran launched February 28 — in explicitly Christian end-times theological terms, telling troops the war was divinely ordained to trigger Armageddon and the Second Coming of Jesus Christ.
+The Military Religious Freedom Foundation (MRFF), an advocacy group, posted on March 3, 2026 that it had received over 200 calls from more than 50 military installations since the strikes on Iran began. It said callers reported that commanders linked the war to Christianity. The callers are anonymous. Lead Stories found that the claim came from a single organization without verifiable evidence.
 
-Complaints arrived from more than 40 units stationed across at least 30 military installations throughout the Middle East. One noncommissioned officer reported that their commander "opened up the combat readiness status briefing by urging us to not be 'afraid'" and informed troops "this was 'all part of God's divine plan,'" referencing the Book of Revelation and the imminent return of Jesus Christ. Another NCO documented a commander stating directly: "President Trump has been anointed by Jesus to light the signal fire in Iran to cause Armageddon and mark his return to Earth."
+The account the group quoted came from a noncommissioned officer writing for themself and 15 other unit members. The officer wrote that their commander urged them to tell troops the war was "all part of God’s divine plan." The officer also wrote that the commander said Trump "has been anointed by Jesus to light the signal fire in Iran" to cause Armageddon.
 
-MRFF president Mikey Weinstein described a culture of "unrestricted euphoria" among commanders, with many expressing particular enthusiasm about the anticipated casualties — framing the war's bloodiness as a theological requirement. Complainants documented commanders who were "especially delighted with how graphic this battle will be, zeroing in on how bloody all of this must become in order to fulfill and be in 100% accordance with fundamentalist Christian end of the world eschatology."
+MRFF declined to give Lead Stories the original email, citing client confidentiality.
 
-MRFF attributed the pattern directly to Defense Secretary Pete Hegseth's systematic campaign to embed evangelical Christianity throughout Pentagon command culture: his monthly Christian prayer services at the Pentagon, his statement at the National Prayer Breakfast that U.S. soldiers who die for their country "find eternal life," his declaration that America "remains a Christian nation in our DNA," and his invitation of self-described Christian nationalist pastor Doug Wilson — who advocates repealing women's suffrage and criminalizing homosexuality — to lead an official Pentagon worship service in February 2026.
+A Pentagon spokesperson did not directly answer Military.com's question about the complaints and pointed to Defense Secretary Pete Hegseth's remarks on the operation. A Pentagon press duty officer told Lead Stories, "We have nothing further to provide on this."
 
-CAIR issued a formal condemnation of what it characterized as the Pentagon's use of "dangerous anti-Muslim 'holy war' rhetoric to justify Iran bombing," noting that framing a war against a majority-Muslim nation as a biblically mandated Christian crusade constituted both a First Amendment violation and a strategic liability that inflamed anti-American sentiment across the Muslim world.
-
-The complaints represented the most documented evidence to date of Christian nationalist theology penetrating the operational command culture of the U.S. military — not merely as the personal beliefs of individual service members, but as official ideological framing communicated through the chain of command in pre-combat briefings. Military law experts noted that commanders using their authority to advance specific religious interpretations of a military operation likely violated regulations prohibiting the use of official positions to endorse religion, as well as the First Amendment's Establishment Clause.
+On March 6, House Democrats including Jared Huffman, Jamie Raskin and Chrissy Houlahan asked the Defense Department Inspector General for a full investigation. As of March 12, the Inspector General's office said it had responded to the request and had no further comment ([[2026-03-06--congress-demands-dod-investigation-armageddon-iran-war-claims]]).

@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-02-11--atkins-grilled-congress-crypto-enforcement-pullback
 date: '2026-02-11'
-status: reported
+status: confirmed
 title: House Democrats press SEC Chair Atkins on the crypto enforcement pullback and the paused Justin Sun case
 importance: 8
 actors:
@@ -48,6 +48,137 @@ capture_lanes:
 - Regulatory Capture
 - Financial Capture
 - Systematic Corruption
+verification: captured
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: Feb. 11, 2026
+  qualifier: ''
+  span: Testimony Before the U.S. House Financial Services Committee Paul S. Atkins, Chairman Washington D.C. Feb. 11, 2026
+  url: https://www.sec.gov/newsroom/speeches-statements/atkins-testimony-hfsc-021126
+  read: fetched
+  source_kind: primary
+- id: c2
+  type: quote
+  value: Justin Sun
+  qualifier: ''
+  span: At a House Financial Services Committee hearing on Wednesday, Democratic members pressed Atkins about the agency’s decisions to pause its case against Tron founder Justin Sun and drop its lawsuit against Binance, raising concerns about connections to Trump.
+  url: https://www.theblock.co/post/389503/democrats-press-secs-atkins-over-dropped-crypto-cases-trump-industry-ties-as-agency-shifts-strategy
+  read: fetched
+  source_kind: secondary
+- id: c3
+  type: posture
+  value: declined to comment
+  qualifier: ''
+  span: But the SEC chair declined to comment on the case, or any others brought up during the hearing.
+  url: https://decrypt.co/357766
+  read: fetched
+  source_kind: secondary
+- id: c4
+  type: quote
+  value: The reputational damage that the SEC is suffering right now is unbelievable
+  qualifier: ''
+  span: '"The reputational damage that the SEC is suffering right now is unbelievable," Lynch added.'
+  url: https://www.theblock.co/post/389503/democrats-press-secs-atkins-over-dropped-crypto-cases-trump-industry-ties-as-agency-shifts-strategy
+  read: fetched
+  source_kind: secondary
+- id: c5
+  type: quote
+  value: robust enforcement effort
+  qualifier: Atkins
+  span: Atkins defended the agency, saying that the SEC has a "robust enforcement effort" and is continuing to bring cases.
+  url: https://www.theblock.co/post/389503/democrats-press-secs-atkins-over-dropped-crypto-cases-trump-industry-ties-as-agency-shifts-strategy
+  read: fetched
+  source_kind: secondary
+- id: c6
+  type: quote
+  value: Atkins said "no."
+  qualifier: ''
+  span: Rep. Sylvia Garcia, D-Texas, also asked about the president's crypto ties and asked Atkins if Trump, his family, members of his cabinet, or White House staff ever asked Atkins to take or decline any enforcement action. Atkins said "no."
+  url: https://www.theblock.co/post/389503/democrats-press-secs-atkins-over-dropped-crypto-cases-trump-industry-ties-as-agency-shifts-strategy
+  read: fetched
+  source_kind: secondary
+- id: c7
+  type: figure
+  value: 60%
+  qualifier: ''
+  span: the SEC initiated only 13 actions in 2025, a 60% decline from 33 actions in 2024.
+  url: https://cornerstone.com/insights/press-releases/sec-cryptocurrency-enforcement-declined-atkins-administration/
+  read: fetched
+  source_kind: secondary
+- id: c8
+  type: figure
+  value: '13'
+  qualifier: ''
+  span: the SEC initiated only 13 actions in 2025, a 60% decline from 33 actions in 2024.
+  url: https://cornerstone.com/insights/press-releases/sec-cryptocurrency-enforcement-declined-atkins-administration/
+  read: fetched
+  source_kind: secondary
+- id: c9
+  type: figure
+  value: '33'
+  qualifier: ''
+  span: the SEC initiated only 13 actions in 2025, a 60% decline from 33 actions in 2024.
+  url: https://cornerstone.com/insights/press-releases/sec-cryptocurrency-enforcement-declined-atkins-administration/
+  read: fetched
+  source_kind: secondary
+- id: c10
+  type: posture
+  value: initiated only 13 actions
+  qualifier: ''
+  span: the SEC initiated only 13 actions in 2025, a 60% decline from 33 actions in 2024.
+  url: https://cornerstone.com/insights/press-releases/sec-cryptocurrency-enforcement-declined-atkins-administration/
+  read: fetched
+  source_kind: secondary
+- id: c11
+  type: figure
+  value: five
+  qualifier: ''
+  span: Of the 13 actions initiated in 2025, five were brought under Chair Gensler before his departure in January.
+  url: https://cornerstone.com/insights/press-releases/sec-cryptocurrency-enforcement-declined-atkins-administration/
+  read: fetched
+  source_kind: secondary
+- id: c12
+  type: figure
+  value: $142 million
+  qualifier: ''
+  span: Monetary penalties imposed against digital-asset market participants totaled $142 million in 2025, representing less than 3% of the monetary penalties imposed in 2024.
+  url: https://cornerstone.com/insights/press-releases/sec-cryptocurrency-enforcement-declined-atkins-administration/
+  read: fetched
+  source_kind: secondary
+- id: c13
+  type: figure
+  value: 3%
+  qualifier: ''
+  span: Monetary penalties imposed against digital-asset market participants totaled $142 million in 2025, representing less than 3% of the monetary penalties imposed in 2024.
+  url: https://cornerstone.com/insights/press-releases/sec-cryptocurrency-enforcement-declined-atkins-administration/
+  read: fetched
+  source_kind: secondary
+- id: c14
+  type: date
+  value: February 2025
+  qualifier: ''
+  span: Later in February 2025, the SEC requested a stay to explore a potential settlement.
+  url: https://www.theblock.co/post/389503/democrats-press-secs-atkins-over-dropped-crypto-cases-trump-industry-ties-as-agency-shifts-strategy
+  read: fetched
+  source_kind: secondary
+- id: c15
+  type: date
+  value: March 5, 2026
+  qualifier: ''
+  span: Litigation Release No. 26496 / March 5, 2026
+  url: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496
+  read: fetched
+  source_kind: primary
+- id: c16
+  type: figure
+  value: $10 million
+  qualifier: ''
+  span: order Rainberry to pay a civil penalty in the amount of $10 million.
+  url: https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496
+  read: fetched
+  source_kind: primary
 corrections:
 - date: '2026-12-26'
   was: New SEC lawsuits had declined 60% since Atkins took office in April 2025.
@@ -69,6 +200,8 @@ corrections:
   now: Removed.
   why: No study or document supporting the pairing has been found.
   found_by: research worker, old-entry rebuild
+approved_names:
+- "S. Atkins"
 ---
 
 On Feb. 11, 2026, SEC Chairman Paul Atkins testified before the House Financial Services Committee. Democratic members pressed him on the agency's pause of its case against Tron founder Justin Sun and its dropped lawsuit against Binance, and raised concerns about connections to President Trump.

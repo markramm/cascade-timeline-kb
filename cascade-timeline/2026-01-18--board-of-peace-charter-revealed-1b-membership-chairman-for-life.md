@@ -1,7 +1,7 @@
 ---
 type: timeline_event
 id: 2026-01-18--board-of-peace-charter-revealed-1b-membership-chairman-for-life
-date: 2026-01-18
+date: '2026-01-18'
 title: 'Board of Peace charter text published: $1 billion in the first year lifts the three-year membership limit, and Trump is named chairman with no stated term'
 importance: 8
 actors:
@@ -31,7 +31,7 @@ tags:
 capture_lanes:
 - International Kleptocracy
 - Executive Power Expansion
-status: reported
+status: confirmed
 corrections:
 - date: '2026-12-26'
   was: Trump had "sole authority to invite new members and appoint his own successor" plus "absolute veto power" over all strategic board decisions, with no external check.
@@ -48,6 +48,120 @@ corrections:
   now: The count of 35 came from reporting after the Jan. 22 signing. It was not a figure known on Jan. 18.
   why: https://www.jns.org/board-of-peace-explained-how-it-works-and-who-is-running-it/
   found_by: editorial verification, 2026-12-26
+claims:
+- id: c1
+  type: date
+  value: January 18, 2026
+  qualifier: ''
+  span: 'Jacob Magid, “Full text: Charter of Trump’s Board of Peace,” Times of Israel, (January 18, 2026).'
+  url: https://jewishvirtuallibrary.org/charter-of-the-board-of-peace
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: quote
+  value: Each Member State shall serve a term of no more than three years
+  qualifier: ''
+  span: Each Member State shall serve a term of no more than three years from this Charter’s entry into force, subject to renewal by the Chairman.
+  url: https://jewishvirtuallibrary.org/charter-of-the-board-of-peace
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: figure
+  value: $1,000,000,000
+  qualifier: ''
+  span: The three-year membership term shall not apply to Member States that contribute more than USD $1,000,000,000 in cash funds to the Board of Peace within the first year of the Charter’s entry into force.
+  url: https://jewishvirtuallibrary.org/charter-of-the-board-of-peace
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: attribution
+  value: Donald J. Trump
+  qualifier: ''
+  span: Donald J. Trump shall serve as inaugural Chairman of the Board of Peace, and he shall separately serve as inaugural representative of the United States of America
+  url: https://jewishvirtuallibrary.org/charter-of-the-board-of-peace
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: quote
+  value: Replacement of the Chairman may occur only following voluntary resignation or as a result of incapacity
+  qualifier: ''
+  span: Replacement of the Chairman may occur only following voluntary resignation or as a result of incapacity, as determined by a unanimous vote of the Executive Board
+  url: https://jewishvirtuallibrary.org/charter-of-the-board-of-peace
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: attribution
+  value: veto
+  qualifier: ''
+  span: Such decisions shall go into effect immediately, subject to veto by the Chairman at any time thereafter.
+  url: https://jewishvirtuallibrary.org/charter-of-the-board-of-peace
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: attribution
+  value: approval of the Chairman
+  qualifier: ''
+  span: Decisions shall be made by a majority of the Member States present and voting, subject to the approval of the Chairman
+  url: https://jewishvirtuallibrary.org/charter-of-the-board-of-peace
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: attribution
+  value: final authority
+  qualifier: ''
+  span: the Chairman is the final authority regarding the meaning, interpretation, and application of this Charter.
+  url: https://jewishvirtuallibrary.org/charter-of-the-board-of-peace
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c9
+  type: date
+  value: November 21
+  qualifier: ''
+  span: or at the end of every odd-numbered calendar year, unless renewed by the Chairman no later than November 21 of such odd-numbered calendar year
+  url: https://jewishvirtuallibrary.org/charter-of-the-board-of-peace
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c10
+  type: attribution
+  value: official
+  qualifier: ''
+  span: will receive a permanent seat if they pay $1 billion, according to a US official.
+  url: https://www.cnn.com/2026/01/18/politics/board-of-peace-gaza-trump-payment-membership
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c11
+  type: attribution
+  value: does not mention Gaza
+  qualifier: ''
+  span: However, the organisation’s 11-page charter, comprising eight chapters and 13 articles, does not mention Gaza once.
+  url: https://www.aljazeera.com/news/2026/1/21/trumps-board-of-peace-who-has-joined-who-hasnt-and-why
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+event_date_claim: c1
+approved_names:
+- "Jacob Magid"
 ---
 
 The Times of Israel published the text of the Board of Peace charter on Jan. 18, 2026. CNN reported, citing a US official, that members would receive a permanent seat for $1 billion.

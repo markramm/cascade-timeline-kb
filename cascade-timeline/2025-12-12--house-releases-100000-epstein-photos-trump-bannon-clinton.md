@@ -17,6 +17,7 @@ actors:
 - Woody Allen
 - Richard Branson
 - Alan Dershowitz
+- Andrew Mountbatten-Windsor
 - Jeffrey Epstein
 - Ghislaine Maxwell
 tags:
@@ -60,7 +61,6 @@ corrections:
   now: Coverage places photos of them in the Justice Department's Dec. 19 release. NBC and CNN do not list them for this one.
   why: https://www.pbs.org/newshour/politics/at-least-16-files-disappear-from-doj-site-for-epstein-documents-including-trump-photo
   found_by: editorial verification, 2026-12-25
-verification: source-verified
 claims:
 - id: c1
   type: date
@@ -71,8 +71,6 @@ claims:
   read: fetched
   source_kind: secondary
   event_date: true
-  outcome: verified
-  checked: '2026-12-25'
 - id: c2
   type: figure
   value: '19'
@@ -81,8 +79,6 @@ claims:
   url: https://www.nbcnews.com/politics/politics-news/new-epstein-photos-show-trump-clinton-bill-gates-woody-allen-steve-ban-rcna248819
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c3
   type: figure
   value: 95,000
@@ -91,8 +87,6 @@ claims:
   url: https://www.nbcnews.com/politics/politics-news/new-epstein-photos-show-trump-clinton-bill-gates-woody-allen-steve-ban-rcna248819
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c4
   type: figure
   value: '70'
@@ -101,8 +95,6 @@ claims:
   url: https://www.cnn.com/2025/12/12/politics/epstein-photos-trump-clinton-bannon
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c5
   type: attribution
   value: Trump, former President Bill Clinton, Steve Bannon, Bill Gates, Richard Branson
@@ -111,8 +103,6 @@ claims:
   url: https://www.cnn.com/2025/12/12/politics/epstein-photos-trump-clinton-bannon
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c6
   type: attribution
   value: Larry Summers and lawyer Alan Dershowitz
@@ -121,8 +111,6 @@ claims:
   url: https://www.cnn.com/2025/12/12/politics/epstein-photos-trump-clinton-bannon
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c7
   type: attribution
   value: movie director Woody Allen
@@ -131,8 +119,6 @@ claims:
   url: https://www.nbcnews.com/politics/politics-news/new-epstein-photos-show-trump-clinton-bill-gates-woody-allen-steve-ban-rcna248819
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c8
   type: quote
   value: do not appear to show illegal activity
@@ -141,8 +127,6 @@ claims:
   url: https://www.nbcnews.com/politics/politics-news/new-epstein-photos-show-trump-clinton-bill-gates-woody-allen-steve-ban-rcna248819
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c9
   type: attribution
   value: None of the released images depict any sexual misconduct
@@ -151,8 +135,6 @@ claims:
   url: https://www.cnn.com/2025/12/12/politics/epstein-photos-trump-clinton-bannon
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c10
   type: quote
   value: Well, I haven't seen it, but, I mean, everybody knew this man. He was all over Palm Beach, he has photos with everybody.
@@ -161,8 +143,6 @@ claims:
   url: https://www.nbcnews.com/politics/politics-news/new-epstein-photos-show-trump-clinton-bill-gates-woody-allen-steve-ban-rcna248819
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c11
   type: quote
   value: Nothing in the documents we’ve received shows any wrongdoing.
@@ -171,8 +151,6 @@ claims:
   url: https://www.cnn.com/2025/12/12/politics/epstein-photos-trump-clinton-bannon
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c12
   type: quote
   value: I did nothing improper
@@ -181,8 +159,6 @@ claims:
   url: https://www.nbcnews.com/politics/politics-news/new-epstein-photos-show-trump-clinton-bill-gates-woody-allen-steve-ban-rcna248819
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c13
   type: quote
   value: Neither batch of photos implicates any of those pictured in Epstein
@@ -191,8 +167,6 @@ claims:
   url: https://www.cbsnews.com/live-updates/epstein-files-photos-house-democrats-estate
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
 - id: c14
   type: figure
   value: '68'
@@ -201,13 +175,13 @@ claims:
   url: https://www.cbsnews.com/live-updates/epstein-files-photos-house-democrats-estate
   read: fetched
   source_kind: secondary
-  outcome: verified
-  checked: '2026-12-25'
+approved_names:
+- "Andrew Mountbatten-Windsor"
 ---
 
-Democrats on the House Oversight Committee released photographs from Jeffrey Epstein's estate on Friday. They put out 19, from a batch of about 95,000 the committee said it had received, and about 70 more later that day. The committee redacted some faces.
+Democrats on the House Oversight Committee released photographs from Jeffrey Epstein's estate on Friday. They put out 19 before the rest, from a batch of about 95,000 the committee said it had received, and later about 70 additional pictures. The committee redacted some faces.
 
-The pictures included Trump, former President Bill Clinton, Steve Bannon, Bill Gates, Richard Branson, former Harvard President Larry Summers, lawyer Alan Dershowitz and movie director Woody Allen.
+The pictures included Trump, former President Bill Clinton, Steve Bannon, Bill Gates, Richard Branson, former Harvard President Larry Summers, lawyer Alan Dershowitz and movie director Woody Allen. One showed Gates with former Prince Andrew Mountbatten-Windsor.
 
 Appearing in a photo with Epstein is not evidence of wrongdoing. NBC News reported that the images "do not appear to show illegal activity" by the people pictured. CNN reported that none of the released images depicted any sexual misconduct, and that none are believed to depict underage girls.
 
