@@ -2,51 +2,170 @@
 type: timeline_event
 id: 2026-03-13--judge-orders-doge-deposition-videos-removed
 date: '2026-03-13'
-title: Judge Orders Plaintiffs to Remove Viral DOGE Deposition Videos from YouTube
-importance: 7
+title: Judge Orders Plaintiffs to Take Down DOGE Deposition Videos While She Weighs a Government Request
+importance: 6
 actors:
 - Colleen McMahon
 - Nate Cavanaugh
 - Justin Fox
 - Department of Government Efficiency
+- American Council of Learned Societies
+- Modern Language Association
+- American Historical Association
 tags:
 - doge
-- institutional-capture
 - neh
 - chatgpt
 - free-speech
+- transparency
+capture_lanes:
+- Institutional Capture
+- Democratic Backsliding
 sources:
-- title: Judge orders removal of viral DOGE deposition videos showing staffers' ChatGPT testimony
-  url: https://nationaltoday.com/judge-orders-doge-deposition-videos-removed/
-  outlet: National Today
+- title: Interim Order, ECF 262, ACLS v. NEH, No. 25-cv-3657 (S.D.N.Y.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.262.0.pdf
+  outlet: U.S. District Court, S.D.N.Y. (RECAP)
   date: '2026-03-13'
-  tier: 2
-- title: DOGE deposition videos taken down after judge order and widespread mockery
+  tier: 1
+- title: Opinion and Order, ECF 270, ACLS v. NEH
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.270.0.pdf
+  outlet: U.S. District Court, S.D.N.Y. (RECAP)
+  date: '2026-03-23'
+  tier: 1
+- title: ACLS Plaintiffs' Emergency Motion for Reconsideration, ECF 263
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.263.0.pdf
+  outlet: ACLS plaintiffs (RECAP)
+  date: '2026-03-13'
+  tier: 1
+- title: DOGE Deposition Videos Taken Down After Judge Order and Widespread Mockery
   url: https://www.404media.co/doge-deposition-videos-taken-down-after-judge-order-and-widespread-mockery
   outlet: 404 Media
   date: '2026-03-13'
   tier: 2
-- title: DOGE staffers showed no regrets in deposition videos now ordered off YouTube
-  url: https://www.404media.co/doge-deposition-videos-youtube-removal/
-  outlet: 404 Media
-  date: '2026-03-13'
-  tier: 2
-- title: Judge orders takedown of DOGE deposition videos that went viral
-  url: https://abcnews.go.com/Politics/judge-orders-takedown-doge-deposition-videos/story
-  outlet: ABC News
-  date: '2026-03-13'
-  tier: 1
 status: confirmed
-capture_lanes:
-- Institutional Capture
-- Democratic Backsliding
-gate_note: 'Corrected 2026-10-16 (D10 pilot defect): ''more than $100 million'' replaced with 404 Media''s wording; scope of the two figures is unresolved. Also: the order was reversed (protective order denied, videos restored) around March 23, 2026, per a 404 Media related-headline and Wikipedia via search (superseded-after-entry, not re-verified from a full text); the National Today and ABC URLs returned 404/403-redirect on re-check and the 404 Media URL cited was dead, replaced with the live 404 Media article (taken down after judge order). Judge/witness names not confirmable from retrievable sources beyond the search-result description.'
+corrections:
+- date: '2026-12-27'
+  was: The entry presented the takedown as standing and did not say what became of it.
+  now: It was an interim order to hold things in place. Judge McMahon dissolved it on March 23, 2026, and denied the government's request for a protective order.
+  why: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.270.0.pdf
+  found_by: research worker U, tick 1227f
+- date: '2026-12-27'
+  was: The entry said the judge issued no broader restriction on the underlying testimony.
+  now: The interim order also barred plaintiffs from further disseminating any discovery materials in the case until the court could rule.
+  why: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.262.0.pdf
+  found_by: research worker U, tick 1227f
+- date: '2026-12-27'
+  was: The entry said the videos had been viewed millions of times, that the two DOGE staffers expressed "no regrets", that civil liberties groups criticized the order, that AI was used with no oversight, and that the canceled grants were worth hundreds of millions of dollars.
+  now: Removed. No readable source showed the first four as stated. The court later put the canceled grants at over $100 million.
+  why: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.291.0.pdf
+  found_by: research worker U, tick 1227f
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: March 13, 2026
+  qualifier: ''
+  span: On March 13, 2026, the Court issued an interim order directing Plaintiffs to remove the
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.270.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: quote
+  value: claw back
+  qualifier: ''
+  span: Plaintiffs shall immediately take any and all possible steps to claw back the
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.262.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: posture
+  value: preserve the status quo
+  qualifier: ''
+  span: This Order is entered solely to preserve the status quo pending the Court’s consideration
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.262.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: figure
+  value: four
+  qualifier: ''
+  span: Plaintiffs deposed four witnesses, all of whom
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.270.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: attribution
+  value: death threats
+  qualifier: ''
+  span: at least one witness had been subjected to significant harassment, including reported death threats.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.270.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: quote
+  value: there is no legal basis
+  qualifier: ''
+  span: there is no legal basis for ordering ACLS Plaintiffs to take down
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.263.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: posture
+  value: not available on YouTube
+  qualifier: ''
+  span: the depositions are not available on YouTube, where the Modern Language Association had uploaded them
+  url: https://www.404media.co/doge-deposition-videos-taken-down-after-judge-order-and-widespread-mockery
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c8
+  type: posture
+  value: further steps to disseminate any discovery materials
+  qualifier: ''
+  span: Plaintiffs shall take no further steps to disseminate any discovery materials
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.262.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c9
+  type: date
+  value: March 23, 2026
+  qualifier: ''
+  span: 'This constitutes the decision and order of the Court. It is a written decision. Dated: March 23, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.270.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c10
+  type: posture
+  value: dissolved
+  qualifier: ''
+  span: the temporary restraint imposed by the Court’s March 13, 2026 interim order is hereby DISSOLVED.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.nysd.641679/gov.uscourts.nysd.641679.270.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-27'
+verification: source-verified
 ---
 
-On March 13, 2026, federal Judge Colleen McMahon ordered plaintiffs in a lawsuit challenging DOGE's cancellation of National Endowment for the Humanities grants to remove viral deposition videos from YouTube. The videos, which had been viewed millions of times, showed DOGE staffers Nate Cavanaugh and Justin Fox testifying under oath about their use of ChatGPT to evaluate and cancel NEH grants — and expressing "no regrets" about the impact on people who lost their income as a result.
+On March 13, 2026, U.S. District Judge Colleen McMahon ordered plaintiffs suing the National Endowment for the Humanities (NEH) over canceled grants to "claw back" videos of depositions they had posted online. The interim order also barred them from further disseminating any discovery materials in the case until she could rule. She said it was entered solely to preserve the status quo.
 
-The deposition footage had become a flashpoint in the national debate over DOGE's methods. In the videos, Cavanaugh and Fox described feeding grant descriptions into ChatGPT with a single, undefined prompt to determine whether grants were "DEI-related," a process that led to the cancellation of NEH grants (404 Media: cuts of "hundreds of millions of dollars worth of grants"; the plaintiffs' suits cover a wider set of grants, and no single cancelled-grant total was confirmed). Their cavalier demeanor and lack of remorse struck a nerve with the public and went viral across social media platforms.
+The plaintiffs deposed four current or former senior officials, among them Nate Cavanaugh and Justin Fox of the Department of Government Efficiency (DOGE) team. The government told the court that the videos had spread widely and that at least one witness had faced significant harassment, including reported death threats. The American Council of Learned Societies and its co-plaintiffs asked McMahon the same day to reconsider, arguing there was no legal basis for the takedown. The videos came off YouTube.
 
-The Trump administration argued that the videos' wide dissemination had caused harassment of the DOGE staffers and their families, and that continued public access posed a safety risk. Judge McMahon agreed to order the takedown, though she did not issue a broader gag order on the underlying testimony itself. Civil liberties groups immediately criticized the decision as a troubling restriction on public access to court proceedings.
-
-The order ignited a fierce debate about transparency and the public's right to see how federal employees carrying out DOGE's mission described their own work. Critics argued that the deposition testimony was a matter of overwhelming public interest — showing government officials using AI tools with no oversight to cancel grants worth, per 404 Media, hundreds of millions of dollars — and that suppressing it served only to shield the administration from accountability.
+McMahon dissolved the order on March 23, 2026.
