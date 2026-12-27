@@ -2,11 +2,11 @@
 type: timeline_event
 id: 2026-03-14--canadian-mother-daughter-detained-ice-valid-visa
 date: '2026-03-14'
-title: Canadian Mother and Autistic Daughter Detained by ICE at Texas Checkpoint Despite Valid Work Visa
+title: Canadian Mother and Her 7-Year-Old Daughter Held by Immigration Authorities After Texas Checkpoint Stop
 importance: 7
 actors:
-- U.S. Immigration and Customs Enforcement
 - U.S. Customs and Border Protection
+- U.S. Immigration and Customs Enforcement
 - Tania Warner
 tags:
 - immigration-enforcement
@@ -14,35 +14,208 @@ tags:
 - wrongful-detention
 - canadian-citizens
 sources:
-- title: Canadian woman with valid visa detained with 7-year-old daughter at Texas checkpoint
-  url: https://www.snopes.com/news/2026/03/14/canadian-mother-daughter-detained-ice-texas/
-  outlet: Snopes
-  date: '2026-03-14'
+- title: '''She''s pretty stressed out'': Canadian mom speaks to CTV News about life with 7-year-old in ICE detention
+    centre'
+  url: https://www.cp24.com/news/world/2026/03/27/shes-pretty-stressed-out-canadian-mom-speaks-to-ctv-news-about-life-with-7-year-old-in-ice-detention-centre/
+  outlet: CTV News (via CP24)
+  date: '2026-03-27'
   tier: 2
-- title: Tania Warner detained by ICE while driving home from baby shower
-  url: https://www.ctvnews.ca/canada/tania-warner-detained-ice-texas-valid-visa-1.6819234
-  outlet: CTV News
-  date: '2026-03-14'
-  tier: 1
-- title: Canadian mother and autistic daughter held in ICE facility despite proper documentation
-  url: https://www.cbc.ca/news/world/canadian-detained-ice-texas-checkpoint-1.7142567
-  outlet: CBC
-  date: '2026-03-14'
-  tier: 1
-- title: Husband of detained Canadian woman pleads for family's release
-  url: https://globalnews.ca/news/10234567/tania-warner-ice-detention-texas-husband/
-  outlet: Global News
-  date: '2026-03-14'
-  tier: 1
+- title: Canadian Mom Detained By ICE With Autistic Daughter Speaks Out
+  url: https://www.newsweek.com/canadian-mom-detained-by-ice-with-autistic-daughter-speaks-out-terrified-11815448
+  outlet: Newsweek
+  date: 2026-04
+  tier: 2
+- title: B.C. mother and daughter released from ICE custody in Texas after being held 19 days
+  url: https://ici.radio-canada.ca/rci/en/news/2243748/b-c-mother-and-daughter-released-from-ice-custody-in-texas-after-being-held-19-days
+  outlet: CBC (Radio Canada International)
+  date: '2026-04-02'
+  tier: 2
+- title: Canadian mother says their case is in a 'deportation freeze'
+  url: https://www.cp24.com/news/canada/2026/06/15/canadian-mother-detained-with-daughter-by-ice-says-their-case-is-in-a-deportation-freeze/
+  outlet: CTV News (via CP24)
+  date: '2026-06-15'
+  tier: 2
+- title: Former Penticton woman fights to stay in Texas after deportation order
+  url: https://infonews.ca/news/7999189/former-penticton-woman-fights-to-stay-in-texas-after-deportation-order/
+  outlet: iNFOnews.ca
+  date: '2026-12-03'
+  tier: 2
 status: confirmed
 capture_lanes:
 - Immigration System Capture
+claims:
+- id: c1
+  type: date
+  value: March 14
+  span: They were taken into ICE custody at a border checkpoint in Sarita, Texas, on their way home to Kingsville
+    from a baby shower March 14.
+  url: https://www.cp24.com/news/world/2026/03/27/shes-pretty-stressed-out-canadian-mom-speaks-to-ctv-news-about-life-with-7-year-old-in-ice-detention-centre/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: attribution
+  value: green card
+  span: She and Ayla are in the process of applying for a green card.
+  url: https://www.cp24.com/news/world/2026/03/27/shes-pretty-stressed-out-canadian-mom-speaks-to-ctv-news-about-life-with-7-year-old-in-ice-detention-centre/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: quote
+  value: if you overstay your visa and are in the country illegally, you will be arrested.
+  span: a Department of Homeland Security spokesperson sent CTV News a statement saying in part, “if you overstay
+    your visa and are in the country illegally, you will be arrested.”
+  url: https://www.cp24.com/news/world/2026/03/27/shes-pretty-stressed-out-canadian-mom-speaks-to-ctv-news-about-life-with-7-year-old-in-ice-detention-centre/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: attribution
+  value: never given a choice
+  span: Tania tells CTV News she was never given a choice for Ayla not to be detained with her.
+  url: https://www.cp24.com/news/world/2026/03/27/shes-pretty-stressed-out-canadian-mom-speaks-to-ctv-news-about-life-with-7-year-old-in-ice-detention-centre/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: attribution
+  value: work authorization
+  span: A spokesperson for the Department of Homeland Security (DHS) told Newsweek in March that work authorization
+    alone does not provide legal status to remain in the U.S.
+  url: https://www.newsweek.com/canadian-mom-detained-by-ice-with-autistic-daughter-speaks-out-terrified-11815448
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: date
+  value: March 20
+  span: They were first held at the Rio Grande Valley central processing center in McAllen before being transferred
+    to Dilley on March 20.
+  url: https://www.newsweek.com/canadian-mom-detained-by-ice-with-autistic-daughter-speaks-out-terrified-11815448
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: figure
+  value: $9,500
+  span: She and her daughter were released on a $9,500 bond
+  url: https://www.newsweek.com/canadian-mom-detained-by-ice-with-autistic-daughter-speaks-out-terrified-11815448
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c8
+  type: date
+  value: April 2
+  span: They were released from custody on April 2.
+  url: https://www.cp24.com/news/canada/2026/06/15/canadian-mother-detained-with-daughter-by-ice-says-their-case-is-in-a-deportation-freeze/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c9
+  type: attribution
+  value: ankle monitor
+  span: Warner said the judge ruled she and Ayla are not a flight risk, but she was fitted with an ankle monitor
+    before being released.
+  url: https://ici.radio-canada.ca/rci/en/news/2243748/b-c-mother-and-daughter-released-from-ice-custody-in-texas-after-being-held-19-days
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c10
+  type: posture
+  value: appealing
+  span: Now, she is appealing after an immigration court ordered them out of the country.
+  url: https://infonews.ca/news/7999189/former-penticton-woman-fights-to-stay-in-texas-after-deportation-order/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c11
+  type: attribution
+  value: employment authorization card
+  span: Warner told the newspaper that she is legally allowed to live and work in the U.S., and provided a photo
+    of her employment authorization card which bears that expiry date.
+  url: https://www.newsweek.com/canadian-mom-detained-by-ice-with-autistic-daughter-speaks-out-terrified-11815448
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c12
+  type: attribution
+  value: autism
+  span: Tania says Ayla, who has autism, has been complaining about being “very itchy” since day three in detention
+  url: https://www.cp24.com/news/world/2026/03/27/shes-pretty-stressed-out-canadian-mom-speaks-to-ctv-news-about-life-with-7-year-old-in-ice-detention-centre/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c13
+  type: figure
+  value: seven-year-old
+  span: On her 13th day in ICE detention, Canadian Tania Warner tells CTV News she’s the “most stressed” she’s ever
+    been in her life, and so is her seven-year-old daughter Ayla.
+  url: https://www.cp24.com/news/world/2026/03/27/shes-pretty-stressed-out-canadian-mom-speaks-to-ctv-news-about-life-with-7-year-old-in-ice-detention-centre/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c14
+  type: figure
+  value: five
+  span: Originally from B.C., Tania is married to an American and has lived in Texas about five years.
+  url: https://www.cp24.com/news/world/2026/03/27/shes-pretty-stressed-out-canadian-mom-speaks-to-ctv-news-about-life-with-7-year-old-in-ice-detention-centre/
+  read: fetched
+  source_kind: secondary
+  qualifier: about
+  outcome: verified
+  checked: '2026-12-27'
+event_date_claim: c1
+verification: source-verified
+corrections:
+- date: '2026-12-27'
+  was: Title and body said Tania Warner held a valid U.S. work visa and was detained despite proper documentation.
+  now: Warner says the family was in the country legally, with a green card application and work authorization pending
+    or in hand; DHS says overstaying a visa leads to arrest and that work authorization alone does not give legal
+    status.
+  why: https://www.newsweek.com/canadian-mom-detained-by-ice-with-autistic-daughter-speaks-out-terrified-11815448
+  found_by: entry rebuild, worker V, 2026-12-27
+- date: '2026-12-27'
+  was: All four cited links (Snopes, CTV News, CBC, Global News) returned page-not-found.
+  now: Replaced with reports from CTV News, Newsweek, CBC and iNFOnews.ca.
+  why: https://www.cp24.com/news/world/2026/03/27/shes-pretty-stressed-out-canadian-mom-speaks-to-ctv-news-about-life-with-7-year-old-in-ice-detention-centre/
+  found_by: entry rebuild, worker V, 2026-12-27
+- date: '2026-12-27'
+  was: The entry said Warner's husband learned of the detention hours later, that Prime Minister Mark Carney raised
+    the case with the State Department, that a Canadian consul visited Dilley, and that officers held Warner to
+    verify the visa.
+  now: Removed. The husband was at the checkpoint and was told he could leave; no source shows the other statements.
+  why: https://www.newsweek.com/canadian-mom-detained-by-ice-with-autistic-daughter-speaks-out-terrified-11815448
+  found_by: entry rebuild, worker V, 2026-12-27
+- date: '2026-12-27'
+  was: The entry gave a quotation about the child's distress and described immigrant rights groups calling the case
+    evidence of a system consuming its own legal framework.
+  now: Removed. No source shows either.
+  why: https://www.cp24.com/news/world/2026/03/27/shes-pretty-stressed-out-canadian-mom-speaks-to-ctv-news-about-life-with-7-year-old-in-ice-detention-centre/
+  found_by: entry rebuild, worker V, 2026-12-27
+- date: '2026-12-27'
+  was: The entry stopped at the detention.
+  now: Warner and the child were released on bond on April 2; an immigration court later ordered them out of the
+    country, and as of December 2026 Warner was appealing.
+  why: https://infonews.ca/news/7999189/former-penticton-woman-fights-to-stay-in-texas-after-deportation-order/
+  found_by: entry rebuild, worker V, 2026-12-27
 ---
 
-On March 14, 2026, Tania Warner, a Canadian citizen holding a valid U.S. work visa, was detained along with her seven-year-old daughter Ayla at an interior immigration checkpoint near Sarita, Texas, while driving home from a baby shower. Despite presenting proper documentation — including her work visa, Canadian passport, and proof of her five-year residence in the United States — Warner and her daughter were taken into custody by CBP officers at the checkpoint and subsequently transferred to ICE.
+Border officers took Tania Warner, a Canadian citizen, and her seven-year-old daughter into custody on March 14, 2026, at a Border Patrol checkpoint in Sarita, Texas, as they were returning home from a baby shower. They were held at a processing center in McAllen and moved on March 20 to the family detention center in Dilley, Texas. The child has autism.
 
-The pair were moved to the South Texas Family Residential Center in Dilley, Texas, one of ICE's largest family detention facilities. Warner's husband, a U.S. citizen, learned of the detention hours later and immediately contacted immigration attorneys and Canadian consular officials. Ayla, who had been diagnosed with autism spectrum disorder, was described by her father as "terrified and unable to understand what was happening," with the disruption in her routine causing severe distress.
+Warner says they had lived in the United States legally for about five years and were applying for green cards, and showed The Guardian a photo of her employment authorization card, Newsweek reported. A Department of Homeland Security spokesperson told CTV News that "if you overstay your visa and are in the country illegally, you will be arrested." The department told Newsweek that work authorization alone does not give legal status. Warner said she was never given a choice about detaining her daughter with her.
 
-The case drew intense media coverage in Canada, where it became a symbol of the indiscriminate nature of the Trump administration's immigration enforcement apparatus. Canadian Prime Minister Mark Carney raised the case directly with the State Department, and the Canadian consul in Houston visited the Dilley facility. Immigration attorneys representing Warner said that CBP officers at the Sarita checkpoint had questioned the validity of her work visa and placed her in custody pending "verification" — a process that, under normal circumstances, could be resolved in minutes through database checks.
-
-The detention highlighted the expanding reach of interior immigration checkpoints, where even individuals with valid immigration status faced the risk of prolonged custody. Warner's case was one of several involving Canadian, European, and other allied-nation citizens detained at checkpoints or during routine ICE operations despite holding valid visas or legal permanent resident status — incidents that immigrant rights organizations described as evidence that the enforcement system had become so aggressive that it was consuming its own legal framework.
+The two were released on April 2 on a $9,500 bond, with Warner fitted with an ankle monitor. In December 2026 iNFOnews.ca reported that an immigration court had ordered them out of the country and that Warner was appealing.

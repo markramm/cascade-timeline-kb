@@ -2,32 +2,66 @@
 type: timeline_event
 id: 2026-03-21--dhs-shutdown-blocks-family-detention-access
 date: '2026-03-21'
-title: DHS Shutdown Hurts Families Visiting Detained Relatives as Oversight Gutted Amid 26 ICE Deaths
+title: Families of Detained Immigrants Had Harder Time Reaching Them During DHS Shutdown, Congresswoman Says
 importance: 7
 actors:
-- DHS
-- Democratic lawmakers
+- U.S. Department of Homeland Security
+- Rep. Julie Johnson
 tags:
 - immigration-enforcement
 - dhs-shutdown
 - detention-oversight
 - deaths-in-custody
 sources:
-- title: DHS shutdown hurting families' ability to visit detained relatives
-  url: https://www.npr.org/2026/03/21/dhs-shutdown-family-detention-access-oversight
+- title: DHS shutdown hurts families' access to detention facilities, Democrat says (station copy, dated)
+  url: https://www.houstonpublicmedia.org/npr/2026/03/21/g-s1-114578/dhs-shutdown-hurts-families-access-to-detention-facilities-democrat-says/
+  outlet: Houston Public Media (NPR)
+  date: '2026-03-21'
+  tier: 2
+- title: DHS shutdown hurts families' access to detention facilities, Democrat says
+  url: https://www.npr.org/2026/03/21/g-s1-114578/homeland-security-shutdown-oversight-detention
   outlet: NPR
   date: '2026-03-21'
   tier: 1
-status: confirmed
+- title: DHS blames funding lapse for shutdown of internal detention oversight
+  url: https://www.npr.org/2026/05/07/g-s1-120834/trump-immigration-detention-ombudsman-shutdown
+  outlet: NPR
+  date: '2026-05-07'
+  tier: 1
+status: reported
 capture_lanes:
 - Immigration System Capture
 - Institutional Capture
+corrections:
+- date: '2026-12-27'
+  was: Title and body said 26 people had died in ICE custody, with causes including inadequate medical care and
+    suicide.
+  now: Removed. The count is not in the NPR report, and no other source was cited for it.
+  why: https://www.npr.org/2026/03/21/g-s1-114578/homeland-security-shutdown-oversight-detention
+  found_by: entry rebuild, worker V, 2026-12-27
+- date: '2026-12-27'
+  was: The entry said the shutdown cut visiting hours, limited communication, left inquiries unanswered and furloughed
+    the staff involved, and that families faced automated phone systems with no human backup.
+  now: A Democratic congresswoman said constituents had been unable to locate detained relatives or secure medical
+    treatment for them; the rest is not shown.
+  why: https://www.npr.org/2026/03/21/g-s1-114578/homeland-security-shutdown-oversight-detention
+  found_by: entry rebuild, worker V, 2026-12-27
+- date: '2026-12-27'
+  was: The entry said civil liberties organizations called it a perfect storm, that administrative dysfunction could
+    serve as a way to reduce accountability, and that the civil rights office was effectively gutted and unable
+    to do its work.
+  now: Removed. NPR reported earlier staff cuts to oversight offices and printed the department's defense of them.
+  why: https://www.npr.org/2026/03/21/g-s1-114578/homeland-security-shutdown-oversight-detention
+  found_by: entry rebuild, worker V, 2026-12-27
+- date: '2026-12-27'
+  was: The cited NPR link returned page-not-found.
+  now: Replaced with the NPR report published March 21, 2026.
+  why: https://www.npr.org/2026/03/21/g-s1-114578/homeland-security-shutdown-oversight-detention
+  found_by: entry rebuild, worker V, 2026-12-27
 ---
 
-On March 21, 2026, NPR reported that the partial shutdown of the Department of Homeland Security was directly impacting families' ability to visit relatives held in immigration detention. The shutdown, which had furloughed non-essential DHS personnel and disrupted normal operations, created additional barriers for family members attempting to navigate an already opaque detention system — reducing visiting hours, limiting communication access, and leaving inquiries about detained individuals unanswered.
+NPR reported on March 21, 2026 that families were having an even harder time than usual reaching relatives in immigration detention or finding where they were held during the Department of Homeland Security shutdown, according to a Texas Democrat. Rep. Julie Johnson said: "I have had numerous constituents reach out to my office who have been unable to locate family members or secure medical treatments for those held in detention." Johnson was let into the Dallas ICE field office on an unannounced visit, but her staff were not.
 
-Democratic lawmakers raised urgent concerns that the shutdown was compounding a far more dangerous problem: the reduction of oversight at immigration detention facilities during a period when 26 people had died in ICE custody. The deaths, which included cases attributed to inadequate medical care, suicide, and conditions of confinement, had already prompted calls for enhanced monitoring. Instead, the shutdown was moving in the opposite direction, reducing the already limited capacity of oversight bodies to inspect facilities, interview detainees, and investigate complaints.
+NPR reported that DHS had not answered whether its internal oversight offices were working, including the Office of Immigration Detention Ombudsman and the civil rights office. A DHS spokesperson, defending earlier cuts, said: "DHS remains committed to civil rights protections and is streamlining oversight." Immigration enforcement appeared to continue uninterrupted.
 
-The civil rights oversight office within DHS — the Office for Civil Rights and Civil Liberties — had been effectively gutted even before the shutdown, with staffing reductions and leadership vacancies leaving it unable to fulfill its core mandate of investigating abuse complaints and ensuring compliance with detention standards. The shutdown accelerated this erosion, leaving detained individuals with even fewer avenues to report mistreatment or seek help. Advocates described a system operating with near-total opacity, where the government's ability to monitor conditions had been systematically dismantled.
-
-The convergence of the shutdown, rising custody deaths, and reduced oversight created what civil liberties organizations called a perfect storm of accountability failure. Families described being unable to reach detained relatives for days, receiving no information about transfers or legal proceedings, and encountering automated phone systems with no human backup. The situation illustrated how administrative dysfunction — whether intentional or not — could serve as a de facto mechanism for reducing transparency and accountability in the immigration enforcement system.
+In May NPR reported that the ombudsman's office was winding down. DHS said: "DHS did not shut down the Office of Immigration Detention Ombudsman—Congress did." NPR noted that the funding law did not require closing it.
