@@ -2,17 +2,18 @@
 type: timeline_event
 id: 2026-03-09--iran-retaliation-gulf-missiles-drones-wave-37
 date: '2026-03-09'
-title: Iran Launches Missiles and Drones at Gulf Nations and US Bases in Escalating Retaliation
+title: Iranian Strikes Hit Bahrain's Refinery Complex and Sitra as Gulf States Report New Attacks
 importance: 9
+status: reported
 actors:
 - Islamic Revolutionary Guard Corps
-- Islamic Republic of Iran
-- U.S. Department of Defense
-- U.S. Central Command
-- Bahrain Ministry of Defense
-- Kuwait Armed Forces
-- Al Udeid Air Base
-- U.S. Navy Fifth Fleet
+- Iran
+- Bapco Energies
+- Bahrain
+- Saudi Arabia
+- Qatar
+- Kuwait
+- United Arab Emirates
 tags:
 - iran-war
 - operation-epic-fury
@@ -21,37 +22,64 @@ tags:
 - gulf-security
 - oil-supply
 - strait-of-hormuz
+capture_lanes:
+- Military Capture
+- Executive Power Expansion
 sources:
-- title: "'Reprehensible': New wave of Iranian missiles, drones target Gulf nations"
-  url: https://www.aljazeera.com/news/2026/3/9/reprehensible-new-wave-of-iranian-missiles-drones-target-gulf-nations
-  outlet: Al Jazeera
-  date: '2026-03-09'
-  tier: 2
 - title: Iran Update Evening Special Report, March 9, 2026
   url: https://www.criticalthreats.org/analysis/iran-update-evening-special-report-march-9-2026
   outlet: Critical Threats
   date: '2026-03-09'
   tier: 2
-- title: Iran continues striking civilian infrastructure and US bases in the Gulf (March 7-8 updates)
-  url: https://www.longwarjournal.org/archives/2026/03/iran-continues-striking-civilian-infrastructure-and-us-bases-in-the-gulf-march-7-8-updates.php
-  outlet: Long War Journal
-  date: '2026-03-08'
+- title: '''Reprehensible'': New wave of Iranian missiles, drones target Gulf nations'
+  url: https://www.aljazeera.com/news/2026/3/9/reprehensible-new-wave-of-iranian-missiles-drones-target-gulf-nations
+  outlet: Al Jazeera
+  date: '2026-03-09'
   tier: 2
-- title: Iran's Attack Drones and Missiles Put US Military Under Unexpected Strain
-  url: https://www.bloomberg.com/news/features/2026-03-10/iran-s-attack-drones-and-missiles-put-us-military-under-unexpected-strain
-  outlet: Bloomberg
-  date: '2026-03-10'
-  tier: 1
-status: confirmed
-capture_lanes:
-- Military Capture
-- Executive Power Expansion
+- title: Iran attacks energy installations in Gulf; 32 injured in Bahrain
+  url: https://www.onmanorama.com/news/world/2026/03/09/iran-launch-fresh-attacks-against-middle-east-nations.amp.html
+  outlet: Onmanorama (AFP)
+  date: '2026-03-09'
+  tier: 2
+- title: IRGC conducts 3 waves of Op. True Promise 4 in minutes
+  url: https://en.eghtesadonline.com/en/news/2002883/irgc-conducts-3-waves-of-op-true-promise-4-in-minutes
+  outlet: Eghtesad Online (Iran), citing the IRGC
+  date: '2026-03-11'
+  tier: 3
+corrections:
+- date: '2026-12-27'
+  was: An Iranian drone struck the Millennium Tower in Manama.
+  now: Removed. No source was found for it.
+  why: The entry's sources and a web search.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: On March 9 Kuwait intercepted five of six drones and one struck fuel tanks at Kuwait International Airport.
+  now: The strike on the airport fuel tanks appears in a roundup of March 7-8. The six-drone count was not found.
+  why: Long War Journal, March 8, 2026.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: The Guard claimed strikes on Al Udeid Air Base on March 9 in its 37th wave.
+  now: The Guard's 37th-wave statement, dated Tuesday, March 10, names the Fifth Fleet, Erbil and Tel Aviv-area sites, not Al Udeid.
+  why: Eghtesad Online, March 11, 2026.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: THAAD and Patriot batteries intercepted 94 percent of projectiles that day, Bahrain declared a national emergency, and interceptor stockpiles were strained by named weapon types.
+  now: The 94 percent figure is Critical Threats' undated cumulative report. The other claims are removed as unsupported by a readable source.
+  why: Critical Threats, March 9, 2026. The Bloomberg page was not readable.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: The campaign was one of the most extensive uses of missiles and drones by any state in modern warfare.
+  now: Removed.
+  why: No source supports it.
+  found_by: editorial verification, 2026-12-27
 ---
 
-On March 9, 2026 -- Day 10 of Operation Epic Fury -- Iran's Islamic Revolutionary Guard Corps launched what Iranian state media called its 37th wave of retaliatory missile and drone attacks against U.S. military installations and Gulf nation infrastructure. The sustained campaign represented one of the most extensive uses of ballistic and cruise missiles and unmanned aerial vehicles by any state actor in modern warfare.
+Iranian missiles and drones kept striking at Gulf states on March 8 and 9, 2026.
 
-Key strikes on March 9 included: an Iranian UAV striking the Millennium Tower in Manama, Bahrain's capital business district; an Iranian UAV damaging the Bapco national oil refinery in Bahrain, prompting the state company to declare force majeure on oil shipments; six UAVs launched toward Kuwait, with five intercepted and one striking aviation fuel storage tanks at Kuwait International Airport; and Iran claiming strikes on the Al Udeid Air Base in Qatar and the U.S. Navy Fifth Fleet headquarters in Bahrain.
+In Bahrain, an attack on the Al Ma'ameer oil facility caused a fire and damage, and Bahrain's state energy company, Bapco, declared force majeure on its operations. Bahrain said a drone attack on Sitra, south of Manama, injured at least 32 people overnight, including children.
 
-Gulf air defense systems, supported by U.S. THAAD and Patriot batteries, intercepted approximately 94 percent of incoming projectiles. However, the volume and variety of Iranian attack drones -- including Shahed-136 loitering munitions, Arash-2 long-range drones, and Fattah-1 hypersonic missiles -- were placing significant strain on U.S. and allied interceptor stockpiles, according to Bloomberg's reporting based on defense officials who spoke anonymously.
+Saudi Arabia said it intercepted four drones headed for the Shaybah oilfield. The United Arab Emirates, Qatar and Kuwait reported missile attacks. Qatar's prime minister described the attacks on his country as a "big sense of betrayal" by Iran's leadership.
 
-Bahrain declared a national emergency in response to the refinery strike. Oil prices climbed back above $100 per barrel on March 9 amid the attacks and concerns about Strait of Hormuz transit. Iran's Bahrain offensive was particularly significant given Bahrain hosts the U.S. Fifth Fleet, which coordinates all U.S. naval operations in the Middle East and Central Asia.
+The price of crude passed $100 a barrel for the first time in four years. Gulf states had reportedly intercepted about 94 percent of Iran's missiles and drones, according to Critical Threats.
+
+Iran's Revolutionary Guard, in a statement the next day, announced a "37th wave" of its operation. The Guard stated that targets including the U.S. Fifth Fleet in Bahrain, Erbil in Iraqi Kurdistan and sites near Tel Aviv were struck.

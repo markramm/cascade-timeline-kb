@@ -2,17 +2,17 @@
 type: timeline_event
 id: 2026-03-07--pezeshkian-apology-irgc-split-iran-war
 date: '2026-03-07'
-title: Iran's President Apologizes for Strikes on Neighbors While IRGC Continues Independent Military Operations, Revealing Leadership Split
+title: Iran's President Apologizes to Neighbors for Strikes as Attacks Continue and Hard-Liners Signal No Change
 importance: 9
+status: reported
 actors:
 - Masoud Pezeshkian
 - Islamic Revolutionary Guard Corps
 - Iran
-- Abbas Araghchi
 - Donald Trump
-- Qatar
-- Bahrain
 - United Arab Emirates
+- Bahrain
+- Saudi Arabia
 tags:
 - iran
 - war
@@ -24,56 +24,48 @@ tags:
 - diplomacy
 - escalation
 - middle-east
+capture_lanes:
+- Executive Power Expansion
 sources:
-- title: "Iran's president apologizes for strikes on neighbors as strikes pound their cities"
-  url: https://www.npr.org/2026/03/07/g-s1-112858/iran-president-statement
-  outlet: NPR
-  date: '2026-03-07'
-  tier: 1
-- title: "Iran's president apologizes for strikes on neighboring countries even as its missiles and drones target their cities"
-  url: https://www.pbs.org/newshour/world/irans-president-apologizes-for-strikes-on-neighboring-countries-even-as-its-missiles-and-drones-target-their-cities
-  outlet: PBS NewsHour
-  date: '2026-03-07'
-  tier: 1
-- title: Iran to halt strikes on neighbours unless attacks from there - Pezeshkian
-  url: https://www.aljazeera.com/news/2026/3/7/iran-to-halt-strikes-on-neighbours-unless-attacks-from-there-pezeshkian
-  outlet: Al Jazeera
-  date: '2026-03-07'
-  tier: 2
-- title: "Iran war updates: Trump vows hard strikes; Tehran says will not surrender"
+- title: Iran war updates, March 7
   url: https://www.aljazeera.com/news/liveblog/2026/3/7/iran-war-live-trump-says-no-deal-with-iran-until-unconditional-surrender
   outlet: Al Jazeera
   date: '2026-03-07'
   tier: 2
-- title: "Iran war: Iran vows it won't surrender as U.S.-Israeli conflict enters second week"
-  url: https://www.cnbc.com/2026/03/07/not-slowing-down-one-week-on-us-israeli-strikes-on-iran-continue.html
-  outlet: CNBC
+- title: Iran's president apologizes for strikes on neighboring countries even as its missiles and drones target their cities
+  url: https://www.pbs.org/newshour/world/irans-president-apologizes-for-strikes-on-neighboring-countries-even-as-its-missiles-and-drones-target-their-cities
+  outlet: PBS NewsHour (AP)
   date: '2026-03-07'
   tier: 1
-- title: "Live Updates: Iran backs off regional strikes unless provoked, mocks Trump's surrender demand"
-  url: https://www.foxnews.com/live-news/us-iran-israel-war-latest-march-7
-  outlet: Fox News
-  date: '2026-03-07'
-  tier: 1
-- title: "Pezeshkian apologizes for attacks on Gulf neighbors even as Iran forces step up strikes"
-  url: https://www.timesofisrael.com/pezeshkian-apologizes-for-attacks-on-gulf-neighbors-even-as-iran-forces-step-up-strikes/
-  outlet: Times of Israel
+- title: 'Iran to halt strikes on neighbours unless attacks from there: Pezeshkian'
+  url: https://www.aljazeera.com/news/2026/3/7/iran-to-halt-strikes-on-neighbours-unless-attacks-from-there-pezeshkian
+  outlet: Al Jazeera
   date: '2026-03-07'
   tier: 2
-- title: "Iran's president apologizes for strikes on neighbors even as missiles, drones target their cities"
-  url: https://www.inquirer.com/news/nation-world/iran-us-war-president-pezeshkian-apology-strikes-trump-20260307.html
-  outlet: Philadelphia Inquirer
-  date: '2026-03-07'
-  tier: 2
-status: confirmed
-capture_lanes:
-- Executive Power Expansion
+corrections:
+- date: '2026-12-27'
+  was: Foreign Minister Abbas Araghchi was one of the three members of the interim leadership council and differed with the IRGC.
+  now: The other council member who spoke against a change was the judiciary chief. Araghchi is removed.
+  why: PBS NewsHour (AP), March 7, 2026.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: Qatar, Bahrain and the United Arab Emirates all reported interceptions the same day, proving the government could not command the IRGC and that centralized authority had collapsed.
+  now: The sources report attacks on Bahrain and Saudi Arabia and a death in the Emirates. AP reported the apology showed limited civilian power over the Guard; the collapse verdict is removed.
+  why: PBS NewsHour (AP), March 7, 2026.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: The Guard's answer and Pezeshkian's later clarification were omitted.
+  now: Both are added.
+  why: Al Jazeera, March 7, 2026.
+  found_by: editorial verification, 2026-12-27
 ---
 
-On March 7, 2026 — as the Iran war entered its second week — Iranian President Masoud Pezeshkian publicly apologized for Iran's attacks on neighboring countries and announced that Iran would cease striking Gulf states unless those states themselves attacked Iranian territory. "I should apologize to the neighboring countries that were attacked by Iran, on my own behalf," Pezeshkian said, adding, "From now on, they should not attack neighboring countries or fire missiles at them, unless we are attacked by those countries."
+On March 7, 2026, Iranian President Masoud Pezeshkian apologized for attacks on neighboring countries. He said the interim leadership council had been in touch with the armed forces, and that "from now on, they should not attack neighboring countries or fire missiles at them, unless we are attacked by those countries."
 
-The statement revealed a fundamental and dangerous fracture within Iran's post-Khamenei command structure. Even as Pezeshkian spoke, Iranian missiles and drones continued to fly toward Gulf Arab states. Qatar, Bahrain, and the United Arab Emirates all reported intercepting Iranian projectiles on the same day the Iranian president declared they would no longer be targeted. The disconnect between Pezeshkian's political leadership and the Islamic Revolutionary Guard Corps's ongoing independent military operations demonstrated that Iran's civilian government could not exercise effective command and control over the IRGC — which had historically operated with significant operational autonomy and whose senior leadership viewed itself as the guardian of the Islamic Revolution, not subject to presidential direction.
+Iranian missiles and drones kept flying toward Gulf Arab states that day. Sirens sounded in Bahrain. Saudi Arabia said it destroyed drones headed for its Shaybah oil field. Hours after the apology, the United Arab Emirates said debris from an interception killed a driver.
 
-The split had strategic implications for any potential diplomatic resolution. With two of the three members of Iran's interim leadership council — Pezeshkian (civilian president) and Abbas Araghchi (foreign minister) — expressing different degrees of diplomatic openness while the IRGC continued escalatory strikes, international interlocutors had no clear authoritative channel through which a ceasefire or negotiated end to hostilities could be reached. Foreign Minister Araghchi had previously stated Iran was "not asking for a ceasefire or negotiations," but Pezeshkian's apology and restraint pledge suggested at least some civilian leaders sought to limit the conflict's geographic expansion.
+Others in Iran's leadership signaled no change. Iran's judiciary chief, one of the three members of the leadership council, suggested the war strategy would stay the same. The parliament speaker said the countries would not enjoy peace while U.S. bases remained in the region.
 
-Trump rejected the partial de-escalation signal, vowing Iran "will be hit very hard." The episode illustrated that the war had produced not only military destruction but the effective collapse of centralized Iranian political authority, creating conditions of extreme unpredictability that military analysts warned could dramatically increase the risk of miscalculation and uncontrolled escalation.
+The Revolutionary Guard said it respected its neighbors' sovereignty and had committed no aggression against them. It warned that U.S. and Israeli bases and interests across the region would be primary targets if hostile actions continued. Pezeshkian later wrote on X that Iran had not attacked its neighbors but had targeted U.S. military bases and facilities.
+
+President Trump said the same day that Iran would be "hit very hard."

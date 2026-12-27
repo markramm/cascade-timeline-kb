@@ -2,14 +2,13 @@
 type: timeline_event
 id: 2026-03-06--trump-demands-iran-unconditional-surrender
 date: '2026-03-06'
-title: Trump Demands Iran's "Unconditional Surrender," Refuses Any Negotiated End to War
+title: Trump Says There Will Be No Deal With Iran Except "Unconditional Surrender"
 importance: 9
+status: confirmed
 actors:
 - Donald Trump
 - Karoline Leavitt
 - Masoud Pezeshkian
-- Pete Hegseth
-- U.S. Department of Defense
 - Iran
 tags:
 - iran
@@ -20,51 +19,220 @@ tags:
 - diplomacy
 - regime-change
 - escalation
+capture_lanes:
+- Executive Power Expansion
 sources:
-- title: "Trump demands 'UNCONDITIONAL SURRENDER' from Iran; U.S. evacuates citizens from Middle East"
-  url: https://www.washingtonpost.com/national-security/2026/03/06/iran-war-us-israel-strikes/
-  outlet: Washington Post
-  date: '2026-03-06'
-  tier: 1
-- title: "'No deal with Iran except unconditional surrender,' Trump says"
-  url: https://www.aljazeera.com/news/2026/3/6/no-deal-with-iran-except-unconditional-surrender-trump-says
-  outlet: Al Jazeera
+- title: Iran Update Evening Special Report, March 6, 2026
+  url: https://www.criticalthreats.org/analysis/iran-update-evening-special-report-march-6-2026
+  outlet: Critical Threats
   date: '2026-03-06'
   tier: 2
-- title: "Trump to Axios: 'Unconditional surrender' is when Iran 'can't fight any longer'"
-  url: https://www.axios.com/2026/03/06/trump-iran-war-unconditional-surrender
-  outlet: Axios
-  date: '2026-03-06'
-  tier: 2
-- title: "Trump says no deal with Iran to end war without 'unconditional surrender'"
-  url: https://www.cnbc.com/2026/03/06/trump-iran-oil-surrender.html
-  outlet: CNBC
-  date: '2026-03-06'
-  tier: 1
-- title: Day 7 of Middle East conflict - Trump says no deal with Iran until 'unconditional surrender'
-  url: https://www.cnn.com/world/live-news/iran-war-us-israel-trump-03-06-26
-  outlet: CNN
-  date: '2026-03-06'
-  tier: 1
 - title: Israel strikes Beirut and Tehran as Trump demands Iran's 'unconditional surrender'
   url: https://www.npr.org/2026/03/06/nx-s1-5738448/iran-us-israel-war
   outlet: NPR
   date: '2026-03-06'
   tier: 1
-- title: "Trump's demands for ending Iran war shift as US military works through its target list"
+- title: '''No deal with Iran except unconditional surrender,'' Trump says'
+  url: https://www.aljazeera.com/news/2026/3/6/no-deal-with-iran-except-unconditional-surrender-trump-says
+  outlet: Al Jazeera
+  date: '2026-03-06'
+  tier: 2
+- title: Trump's demands for ending Iran war shift as US military works through its target list
   url: https://www.cnn.com/2026/03/07/politics/donald-trump-iran-war-endgame-demands
   outlet: CNN
   date: '2026-03-07'
   tier: 1
-status: confirmed
-capture_lanes:
-- Executive Power Expansion
+- title: 'Live Updates: Iran war, March 7'
+  url: https://www.foxnews.com/live-news/us-iran-israel-war-latest-march-7
+  outlet: Fox News
+  date: '2026-03-07'
+  tier: 2
+- title: Iran's president apologizes for strikes on neighboring countries even as its missiles and drones target their cities
+  url: https://www.pbs.org/newshour/world/irans-president-apologizes-for-strikes-on-neighboring-countries-even-as-its-missiles-and-drones-target-their-cities
+  outlet: PBS NewsHour (AP)
+  date: '2026-03-07'
+  tier: 1
+- title: Iran, US presidents sign deal to extend ceasefire, reopen Strait of Hormuz
+  url: https://www.aljazeera.com/news/2026/6/17/iran-confirms-that-mou-has-been-signed-electronically-by-both-sides
+  outlet: Al Jazeera
+  date: '2026-06-17'
+  tier: 2
+- title: Iran war updates, March 7
+  url: https://www.aljazeera.com/news/liveblog/2026/3/7/iran-war-live-trump-says-no-deal-with-iran-until-unconditional-surrender
+  outlet: Al Jazeera
+  date: '2026-03-07'
+  tier: 2
+corrections:
+- date: '2026-12-27'
+  was: Trump defined "unconditional surrender" in an interview with Axios, and the administration refused any negotiated end.
+  now: The quoted definition is from Trump's March 7 remarks to reporters. The title now states what the post said.
+  why: Fox News, March 7, 2026. The Axios page was not readable.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: Trump escalated from four stated military objectives, deliberately echoing World War II terms, with no diplomatic framework or political strategy.
+  now: The claims about motive and planning are removed; CNN's account of the narrower Pentagon briefings is kept.
+  why: CNN, March 7, 2026.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: Pezeshkian's rejection was presented as a same-day answer.
+  now: His "dream" remark was made March 7.
+  why: PBS NewsHour (AP), March 7, 2026.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: The entry ended with the war open.
+  now: A ceasefire was announced April 7 and a memorandum signed June 17.
+  why: Al Jazeera, April 7 and June 17, 2026.
+  found_by: editorial verification, 2026-12-27
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: March 6
+  qualifier: ''
+  span: US President Donald Trump said on March 6 that the United States would only accept Iranian “unconditional surrender.”
+  url: https://www.criticalthreats.org/analysis/iran-update-evening-special-report-march-6-2026
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: quote
+  value: There will be no deal with Iran except UNCONDITIONAL SURRENDER!
+  qualifier: ''
+  span: '"There will be no deal with Iran except UNCONDITIONAL SURRENDER!" Trump wrote on Truth Social.'
+  url: https://www.npr.org/2026/03/06/nx-s1-5738448/iran-us-israel-war
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: quote
+  value: the selection of a GREAT & ACCEPTABLE Leader(s)
+  qualifier: ''
+  span: After that, and the selection of a GREAT & ACCEPTABLE Leader(s)
+  url: https://www.aljazeera.com/news/2026/3/6/no-deal-with-iran-except-unconditional-surrender-trump-says
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: quote
+  value: mediation
+  qualifier: ''
+  span: Iranian President Masoud Pezeshkian had said earlier that some countries are engaging in mediation efforts to end the war
+  url: https://www.aljazeera.com/news/2026/3/6/no-deal-with-iran-except-unconditional-surrender-trump-says
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: quote
+  value: whether they say it themselves or not
+  qualifier: ''
+  span: “What the president means is that when he, as commander in chief of the US Armed Forces, determines that Iran no longer poses a threat to the United States of America and the goals of Operation Epic Fury has been fully realized, then Iran will essentially be in a place of unconditional surrender, whether they say it themselves or not,”
+  url: https://www.cnn.com/2026/03/07/politics/donald-trump-iran-war-endgame-demands
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: figure
+  value: four to six
+  qualifier: approximately
+  span: the war to go on for approximately four to six more weeks
+  url: https://www.aljazeera.com/news/2026/3/6/no-deal-with-iran-except-unconditional-surrender-trump-says
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: quote
+  value: narrowly focused
+  qualifier: ''
+  span: Pentagon officials have leaned into the US military mission being narrowly focused on destroying Iran’s ballistic missile launchers
+  url: https://www.cnn.com/2026/03/07/politics/donald-trump-iran-war-endgame-demands
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c8
+  type: quote
+  value: where they cry uncle or when they can’t fight any longer
+  qualifier: ''
+  span: “It’s where they cry uncle or when they can’t fight any longer,” Trump said.
+  url: https://www.foxnews.com/live-news/us-iran-israel-war-latest-march-7
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c9
+  type: quote
+  value: That's a dream that they should take to their grave
+  qualifier: ''
+  span: 'saying: "That''s a dream that they should take to their grave."'
+  url: https://www.pbs.org/newshour/world/irans-president-apologizes-for-strikes-on-neighboring-countries-even-as-its-missiles-and-drones-target-their-cities
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c10
+  type: quote
+  value: temporary ceasefire
+  qualifier: ''
+  span: a temporary ceasefire suspended much of the most intense fighting on April 8
+  url: https://www.aljazeera.com/news/2026/6/17/iran-confirms-that-mou-has-been-signed-electronically-by-both-sides
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c11
+  type: quote
+  value: memorandum of understanding
+  qualifier: ''
+  span: The United States and Iran have electronically signed a memorandum of understanding to extend their ceasefire and reopen the Strait of Hormuz.
+  url: https://www.aljazeera.com/news/2026/6/17/iran-confirms-that-mou-has-been-signed-electronically-by-both-sides
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c12
+  type: date
+  value: March 7
+  qualifier: ''
+  span: These were the updates for Saturday, March 7, 2026.
+  url: https://www.aljazeera.com/news/liveblog/2026/3/7/iran-war-live-trump-says-no-deal-with-iran-until-unconditional-surrender
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c13
+  type: date
+  value: April 8
+  qualifier: ''
+  span: a temporary ceasefire suspended much of the most intense fighting on April 8
+  url: https://www.aljazeera.com/news/2026/6/17/iran-confirms-that-mou-has-been-signed-electronically-by-both-sides
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c14
+  type: quote
+  value: Karoline Leavitt said
+  qualifier: ''
+  span: White House press secretary Karoline Leavitt said on Friday that when Trump determines Iran “no longer poses a threat to the United States”
+  url: https://www.aljazeera.com/news/2026/3/6/no-deal-with-iran-except-unconditional-surrender-trump-says
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
 ---
 
-On March 6, 2026 — the seventh day of Operation Epic Fury — President Trump posted on social media that "There will be no deal with Iran except UNCONDITIONAL SURRENDER!" The declaration escalated the administration's stated war aims from the four military objectives announced at the conflict's outset (denuclearization, missile destruction, naval elimination, proxy degradation) to a maximalist demand with no clearly defined conditions for fulfillment.
+On March 6, 2026, President Trump wrote on Truth Social: "There will be no deal with Iran except UNCONDITIONAL SURRENDER!" The post went on to say that after that, and "the selection of a GREAT & ACCEPTABLE Leader(s)," the U.S. and its allies would help rebuild Iran. Iranian President Masoud Pezeshkian had said earlier that some countries were trying to mediate an end to the war.
 
-In an interview with Axios, Trump defined "unconditional surrender" not as a formal legal or diplomatic act but as a state of affairs in which Iran "can't fight any longer." White House press secretary Karoline Leavitt echoed this framing, stating that when Trump determines Iran no longer poses a threat and the goals of Operation Epic Fury have been "fully realized," Iran will be in a state of unconditional surrender. The vagueness of these definitions left the endpoint of the conflict entirely subject to Trump's personal determination, with no benchmarks, verification mechanisms, or diplomatic framework.
+White House press secretary Karoline Leavitt said Trump would decide when the condition was met. When he determined that Iran no longer posed a threat and the goals of the U.S. operation had been fully realized, she said, Iran would be in that position "whether they say it themselves or not." She said the administration expected the war to last about four to six more weeks.
 
-Iranian President Masoud Pezeshkian publicly rejected the demand, calling it "a dream." The Iranian government maintained that the country would not surrender and was prepared to continue defending itself indefinitely. Foreign Minister Abbas Araghchi had already made clear that Iran saw no reason to negotiate, citing what he described as a pattern of U.S. and Israeli attacks launched in the middle of diplomatic processes.
+The demand went further than what Pentagon officials had been telling Congress. They had described the military mission as narrowly focused on destroying Iran's ballistic missile launchers, CNN reported.
 
-CNN reported that Trump's stated war aims had "shifted" as the military worked through its target list, suggesting the endgame conditions were evolving in response to battlefield developments rather than being driven by a pre-established political strategy. The Intercept's reporting, based on sources briefed on the war, indicated the administration had no detailed plan for what political outcome it sought after achieving military dominance. The "unconditional surrender" framing — deliberately echoing the World War II terminology applied to Japan and Germany — indicated a maximum-pressure approach that foreclosed negotiated settlement while leaving the definition of victory entirely undefined.
+On March 7, Trump told reporters that surrender would come "where they cry uncle or when they can't fight any longer." Pezeshkian rejected it the same day: "That's a dream that they should take to their grave."
+
+A temporary ceasefire suspended much of the fighting on April 8. In June Washington and Tehran signed a memorandum of understanding to extend the ceasefire and reopen the Strait of Hormuz.
