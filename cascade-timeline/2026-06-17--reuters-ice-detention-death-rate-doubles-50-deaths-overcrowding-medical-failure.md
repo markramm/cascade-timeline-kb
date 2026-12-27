@@ -62,7 +62,7 @@ On June 17, 2026, Reuters published a data-driven investigation — using ICE mo
 
 **Expert assessment**: Three independent experts in detention deaths who reviewed ICE records and autopsies for Reuters concluded that the rising rate and other data points "raised concerns about the quality of supervision and medical care in detention centers that have seen their populations balloon under Trump." Advocates linked the rise to overcrowding and strained medical services.
 
-**Data methodology**: The underlying records were processed by the Deportation Data Project and the Vera Institute — reflecting the same pattern the corpus has documented at [[2026-06-12--eighteenth-ice-detention-death-of-2026-denny-adan-gonzalez-deadliest-year]]: official disclosure lags so far that the running death count is reconstructed from civil-society data requests.
+**Data methodology**: The underlying records were processed by the Deportation Data Project and the Vera Institute — reflecting the same pattern the corpus has documented at [[2026-04-28--denny-adan-gonzalez-dies-stewart-detention-center-ice-custody]]: official disclosure lags so far that the running death count is reconstructed from civil-society data requests.
 
 ## Structural capture-relevance
 
@@ -72,4 +72,4 @@ This Reuters analysis is the first tier-1 systemic mortality study to quantify t
 - The April 2026 Venturella memo (ICE's elimination of post-release death reporting, [[2026-06-04--venturella-memo-eliminates-post-release-death-reporting-ice-accountability-erasure]]) simultaneously reduced disclosure, creating a documented feedback loop: expand → deaths rise → reduce reporting → accountability erased
 - Private contractors (GEO Group posted ~$250M profit in 2025, roughly 700% year-over-year) profit from the bed count, not from medical outcomes — the incentive structure is working as designed
 
-This event extends and numerically grounds the pattern documented across [[2025-12-15--ice-seven-deaths-four-days-deadliest-month]], [[2026-05-15--california-ice-detention-deaths-record-high-staffing-crisis-reduced-disclosure]], and [[2026-06-12--eighteenth-ice-detention-death-of-2026-denny-adan-gonzalez-deadliest-year]], providing a systematic mortality rate to anchor future substrate on the warehouse-detention-as-carceral-system frame.
+This event extends and numerically grounds the pattern documented across [[2025-12-15--ice-seven-deaths-four-days-deadliest-month]], [[2026-05-15--california-ice-detention-deaths-record-high-staffing-crisis-reduced-disclosure]], and [[2026-04-28--denny-adan-gonzalez-dies-stewart-detention-center-ice-custody]], providing a systematic mortality rate to anchor future substrate on the warehouse-detention-as-carceral-system frame.

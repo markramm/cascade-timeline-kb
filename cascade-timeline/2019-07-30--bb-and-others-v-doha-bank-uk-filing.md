@@ -171,4 +171,4 @@ In July 2019, eight Syrians brought a claim in the High Court of England and Wal
 
 The bank has said the claim against it is groundless. A spokesman for the brothers said they denied all the "baseless" allegations.
 
-The claimants in the case, known as the BB Proceedings, later discontinued or had their claims struck out; the claims effectively came to an end in July 2024. See [[2023-03-08--bb-v-doha-bank-court-of-appeal-state-immunity]] and [[2026-01-05--bb-v-doha-bank-dismissed-failure-to-prosecute]].
+The claimants in the case, known as the BB Proceedings, later discontinued or had their claims struck out; the claims effectively came to an end in July 2024. See [[2023-03-08--bb-v-doha-bank-court-of-appeal-state-immunity]] and [[2025-12-18--judge-strikes-out-330-syrians-claim-against-al-khayyat-brothers-doha-bank]].

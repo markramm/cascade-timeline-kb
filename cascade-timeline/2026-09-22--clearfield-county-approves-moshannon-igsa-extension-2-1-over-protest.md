@@ -41,7 +41,7 @@ sources:
   date: '2026-09-23'
   tier: 1
 related_events:
-- 2026-09-09--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22
+- 2026-09-08--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22
 - 2026-08-10--ice-weighs-buying-moshannon-valley-clearfield-county-contract-expires
 - 2026-04-16--moshannon-ice-detainee-solitary-then-transferred-louisiana-after-protest
 - 2026-09-11--ice-turnkey-detention-solicitation-four-aors-deadline-extended

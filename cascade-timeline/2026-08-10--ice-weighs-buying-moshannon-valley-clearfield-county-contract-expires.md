@@ -33,7 +33,7 @@ previous_ids:
 - 2026-08-05--ice-weighs-buying-moshannon-valley-clearfield-county-contract-expires
 related_events:
 - 2026-04-16--moshannon-ice-detainee-solitary-then-transferred-louisiana-after-protest
-- 2026-09-09--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22
+- 2026-09-08--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22
 corrections:
 - date: '2026-12-26'
   was: Dated August 5, 2026.

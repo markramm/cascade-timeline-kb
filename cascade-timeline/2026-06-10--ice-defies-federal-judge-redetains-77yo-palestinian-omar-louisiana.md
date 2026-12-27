@@ -49,7 +49,7 @@ sources:
 related_events:
   - 2026-06-13--ice-hsi-attempt-raid-legal-aid-offices-migrant-children-files
   - 2026-06-01--marshall-project-ice-transfers-disappear-immigrants-attorneys-opacity-architecture
-  - 2026-06-12--eighteenth-ice-detention-death-of-2026-denny-adan-gonzalez-deadliest-year
+  - 2026-04-28--denny-adan-gonzalez-dies-stewart-detention-center-ice-custody
 coverage: []
 ---
 
@@ -76,5 +76,5 @@ Akram Mahmoud Omar is named in tier-1-equivalent reporting (The Lens, Louisiana 
 ## Related
 
 - [[2026-06-13--ice-hsi-attempt-raid-legal-aid-offices-migrant-children-files]] — same week, same lane: coercion aimed at the legal-representation layer rather than the judiciary
-- [[2026-06-12--eighteenth-ice-detention-death-of-2026-denny-adan-gonzalez-deadliest-year]] — the detention-conditions / mortality context
+- [[2026-04-28--denny-adan-gonzalez-dies-stewart-detention-center-ice-custody]] — the detention-conditions / mortality context
 - [[2026-06-01--marshall-project-ice-transfers-disappear-immigrants-attorneys-opacity-architecture]] — transfer-opacity counterpart

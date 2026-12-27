@@ -66,4 +66,4 @@ Whether subsequent remediation has resolved these deficiencies, or whether post-
 - [[power-international-holding]]
 - [[2019-07-30--bb-and-others-v-doha-bank-uk-filing]]
 - [[2023-03-08--bb-v-doha-bank-court-of-appeal-state-immunity]]
-- [[2026-01-05--bb-v-doha-bank-dismissed-failure-to-prosecute]]
+- [[2025-12-18--judge-strikes-out-330-syrians-claim-against-al-khayyat-brothers-doha-bank]]

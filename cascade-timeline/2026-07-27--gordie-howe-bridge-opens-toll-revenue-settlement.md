@@ -87,7 +87,7 @@ The Gordie Howe International Bridge, the publicly-funded Detroit-Windsor crossi
 
 ## What Happened / Key Facts
 
-Major construction on the bridge finished in February 2026 — the same month Trump publicly threatened to block its opening after Moroun's donation and a same-day meeting with Commerce Secretary Howard Lutnick (see [[2026-02-20--ambassador-bridge-owner-1m-maga-donation-gordie-howe-attack]]). Canada funded the bridge's entire CA$6.4 billion construction cost. The dispute that emerged from the February 2026 episode was addressed via a new toll-governance arrangement **announced** July 10, 2026 (confirmed 2026-09-01 against a primary WDBA/Housing Infrastructure and Communities Canada news release, dateline "Windsor, Ontario, July 10, 2026" — this is the announcement date, not a signing, effective, or press-pickup date, and no other date-kind for the settlement has been located): Canada and the U.S. agreed to "cooperative measures focused on toll governance and transparency," including the establishment of a **15-year economic development fund tied to a portion of profits from bridge operations**, plus a U.S. concurrence role on future "non-market related toll changes." **The specific "Canada retains half" 50/50 split is not stated in this primary document** — it appears to originate in secondary (tier-3 Wikipedia) reporting not independently verified this pass; treat it as unconfirmed pending a document that states an exact split. The bridge opened to traffic at noon local time on July 27, 2026.
+Major construction on the bridge finished in February 2026 — the same month Trump publicly threatened to block its opening after Moroun's donation and a same-day meeting with Commerce Secretary Howard Lutnick (see [[2026-02-09--ambassador-bridge-owner-1m-maga-donation-gordie-howe-attack]]). Canada funded the bridge's entire CA$6.4 billion construction cost. The dispute that emerged from the February 2026 episode was addressed via a new toll-governance arrangement **announced** July 10, 2026 (confirmed 2026-09-01 against a primary WDBA/Housing Infrastructure and Communities Canada news release, dateline "Windsor, Ontario, July 10, 2026" — this is the announcement date, not a signing, effective, or press-pickup date, and no other date-kind for the settlement has been located): Canada and the U.S. agreed to "cooperative measures focused on toll governance and transparency," including the establishment of a **15-year economic development fund tied to a portion of profits from bridge operations**, plus a U.S. concurrence role on future "non-market related toll changes." **The specific "Canada retains half" 50/50 split is not stated in this primary document** — it appears to originate in secondary (tier-3 Wikipedia) reporting not independently verified this pass; treat it as unconfirmed pending a document that states an exact split. The bridge opened to traffic at noon local time on July 27, 2026.
 
 ## Why This Event Matters
 
@@ -108,7 +108,7 @@ This event closes the specific "will Trump block the bridge" question raised by 
 
 ## Related Entries
 
-- [[2026-02-20--ambassador-bridge-owner-1m-maga-donation-gordie-howe-attack]]
+- [[2026-02-09--ambassador-bridge-owner-1m-maga-donation-gordie-howe-attack]]
 - [[detroit-international-bridge-company]]
 
 ## Update (2026-06-22, statement date (interview with The Detroit News, run the same day)): Mike Rogers tells The Detroit News "I would use that leverage" on the bridge opening

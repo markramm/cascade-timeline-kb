@@ -47,7 +47,7 @@ coverage:
   - url: https://theramm.transparencycascade.org/p/the-county-gets-200000-nobody-will
     title: "The County Gets $200,000. Nobody Will Tell It What It's Giving Up."
 related_events:
-  - 2026-09-09--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22
+  - 2026-09-08--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22
   - 2026-03-19--mullin-committee-vote-8-7-fetterman-decisive
   - 2026-05-13--venturella-geo-group-executive-named-acting-ice-director
   - 2026-06-04--venturella-memo-eliminates-post-release-death-reporting-ice-accountability-erasure
@@ -137,7 +137,7 @@ David J. Venturella is not a neutral bureaucratic addressee. Per [[2026-05-13--v
 
 ## Why This Event Matters
 
-This is a named, dated, dollar-denominated congressional demand landing directly on the mechanism this corpus has tracked since the October 2025 VA/ICE contract termination: a federal detention system that generates emergency medical calls it has no functioning system to pay for, pushed onto rural providers with no scale to absorb the float. MVEMS's $236,124.91 receivable is not an isolated billing dispute — it is the same fiscal-asymmetry pattern documented in [[2026-09-09--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22]], where the uncompensated cost falls on a rural EMS provider while Clearfield County, the contract intermediary, receives a $200,000-a-year administrative fee from GEO Group (Spotlight PA, Oct 2025). Fetterman's letter converts that pattern into a specific, falsifiable federal accountability question — a number, a deadline, a named recipient — that ICE either answers or does not.
+This is a named, dated, dollar-denominated congressional demand landing directly on the mechanism this corpus has tracked since the October 2025 VA/ICE contract termination: a federal detention system that generates emergency medical calls it has no functioning system to pay for, pushed onto rural providers with no scale to absorb the float. MVEMS's $236,124.91 receivable is not an isolated billing dispute — it is the same fiscal-asymmetry pattern documented in [[2026-09-08--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22]], where the uncompensated cost falls on a rural EMS provider while Clearfield County, the contract intermediary, receives a $200,000-a-year administrative fee from GEO Group (Spotlight PA, Oct 2025). Fetterman's letter converts that pattern into a specific, falsifiable federal accountability question — a number, a deadline, a named recipient — that ICE either answers or does not.
 
 ## Broader Context
 
@@ -152,7 +152,7 @@ The letter sits inside an eleven-month arc already in canon: VA/ICE contract ter
 
 ## Related Entries
 
-- [[2026-09-09--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22]]
+- [[2026-09-08--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22]]
 - [[2026-03-19--mullin-committee-vote-8-7-fetterman-decisive]]
 - [[2026-05-13--venturella-geo-group-executive-named-acting-ice-director]]
 - [[2026-06-04--venturella-memo-eliminates-post-release-death-reporting-ice-accountability-erasure]]

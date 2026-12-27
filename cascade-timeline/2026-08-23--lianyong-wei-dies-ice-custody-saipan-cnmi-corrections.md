@@ -47,7 +47,7 @@ sources:
 related_events:
   - 2026-08-10--ice-lexisnexis-palantir-bulk-facial-recognition-contract
   - 2026-04-16--moshannon-ice-detainee-solitary-then-transferred-louisiana-after-protest
-  - 2026-09-09--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22
+  - 2026-09-08--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22
 coverage:
   - daily-capture-reports/feed/2026-08-30--lianyong-wei-ice-death-saipan-57th.md
 ---

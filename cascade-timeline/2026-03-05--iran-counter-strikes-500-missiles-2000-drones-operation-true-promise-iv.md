@@ -149,4 +149,4 @@ In a video posted on X that Tuesday, Cooper had said Iran had launched over 500 
 
 Iran's Revolutionary Guards call their retaliation Operation True Promise 4. In a statement reported by Iran's Press TV, they claimed hits on U.S. bases and ships and "hundreds of American military casualties". NBC News reported on March 5 that six Americans had been killed in the conflict.
 
-See also [[2026-03-03--iran-drones-strike-us-embassy-riyadh]] and [[2026-03-04--iran-strikes-al-udeid-airbase-qatar]].
+See also [[2026-03-03--iran-drones-strike-us-embassy-riyadh]] and [[2026-03-03--iran-strikes-al-udeid-airbase-qatar]].

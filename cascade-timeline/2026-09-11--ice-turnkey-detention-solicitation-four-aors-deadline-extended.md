@@ -63,7 +63,7 @@ related_events:
   - 2026-06-23--ice-detention-reengineering-initiative-100k-warehouse-network
   - 2026-08-19--ice-detention-reengineering-initiative-stalls-program-wide-11-purchased-sites
   - 2026-07-09--ice-solicits-in-house-detention-construction-contract-abandoning-navy-wexmac
-  - 2026-09-09--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22
+  - 2026-09-08--clearfield-county-tables-moshannon-six-month-extension-vote-sept-22
 coverage:
   - daily-capture-reports/headline/2026-09-11--ice-10b-solicitation-phase1-bids-due.md
   - daily-capture-reports/headline/2026-07-17--ice-10-billion-own-land-construction-contractors-scout-sites.md

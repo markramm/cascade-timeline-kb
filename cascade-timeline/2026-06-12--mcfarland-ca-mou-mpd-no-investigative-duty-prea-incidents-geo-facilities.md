@@ -50,7 +50,7 @@ sources:
     tier: primary
 related_events:
   - 2026-06-02--nj-sues-geo-group-delaney-hall-health-inspector-access
-  - 2026-06-12--eighteenth-ice-detention-death-of-2026-denny-adan-gonzalez-deadliest-year
+  - 2026-04-28--denny-adan-gonzalez-dies-stewart-detention-center-ice-custody
 coverage: []
 ---
 
@@ -73,7 +73,7 @@ Capital & Main documented (June 12, 2026) that in **McFarland**, a small agricul
 
 This is **privatized police power as oversight-elimination**, but the precise mechanism is narrower than a blanket "GEO polices itself" — it is a **carve-out for sexual-assault/PREA response specifically**, embedded inside an MOU whose general framing is MPD providing (reimbursed) policing services to GEO facilities for ordinary law violations. The structural move: the one category of harm most likely to be under-reported and hardest to substantiate from inside a closed facility — sexual assault — is exactly the category where the contract text removes the outside police department's investigative obligation, leaving the facility operator's own staff and a county forensic-services line as the only response. There is no external law-enforcement party obligated to investigate a PREA complaint at the McFarland Complex; MPD's contractual duty stops at an event number.
 
-It is the same accountability-evasion architecture documented elsewhere in this timeline, here achieved through a **municipal MOU** rather than a federal memo, and precisely bounded to the incident category (PREA) where independent investigation matters most. It converges with the New Jersey GEO inspector-access fight ([[2026-06-02--nj-sues-geo-group-delaney-hall-health-inspector-access]]) — both are GEO facilities where the contested question is **who is allowed to look inside** — and with the deadliest-year detention-death pattern ([[2026-06-12--eighteenth-ice-detention-death-of-2026-denny-adan-gonzalez-deadliest-year]]), where the absence of independent oversight is the precondition for unaccountable harm.
+It is the same accountability-evasion architecture documented elsewhere in this timeline, here achieved through a **municipal MOU** rather than a federal memo, and precisely bounded to the incident category (PREA) where independent investigation matters most. It converges with the New Jersey GEO inspector-access fight ([[2026-06-02--nj-sues-geo-group-delaney-hall-health-inspector-access]]) — both are GEO facilities where the contested question is **who is allowed to look inside** — and with the deadliest-year detention-death pattern ([[2026-04-28--denny-adan-gonzalez-dies-stewart-detention-center-ice-custody]]), where the absence of independent oversight is the precondition for unaccountable harm.
 
 ## Verified Absences / Attribution
 
@@ -86,7 +86,7 @@ It is the same accountability-evasion architecture documented elsewhere in this 
 ## Related
 
 - [[2026-06-02--nj-sues-geo-group-delaney-hall-health-inspector-access]] — GEO oversight-access counterpart (different state, same "who can look inside" question)
-- [[2026-06-12--eighteenth-ice-detention-death-of-2026-denny-adan-gonzalez-deadliest-year]] — detention-conditions / mortality context
+- [[2026-04-28--denny-adan-gonzalez-dies-stewart-detention-center-ice-custody]] — detention-conditions / mortality context
 
 
 ---

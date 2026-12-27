@@ -54,7 +54,7 @@ sources:
     date: '2026-09-15'
     tier: 2
 related_events:
-  - 2025-11-18--trump-reinstates-public-charge-rule-immigrant-wealth-test
+  - 2025-11-19--dhs-proposes-rescinding-2022-public-charge-rule
   - 2026-09-14--twenty-two-states-sue-block-expanded-public-charge-rule-before-sept-18
 coverage: []
 ---
@@ -74,7 +74,7 @@ Press coverage from the filing date described the suits as seeking to block the 
 
 ## Why this matters: a fourth instance of the operational-gate pattern, with a variant mechanism
 
-The corpus tracks a class of cases — EPA's GHG endangerment-finding rescission, CMS's Medicaid work-requirements interim final rule, and the SAVE/USPS voter-list-matching program — where a rule's operational effect crystallizes inside a window that judicial review structurally cannot reach in time. Each of those instances involved petitioners who **did seek** emergency relief and were foreclosed by a procedural mechanism (ripeness, exclusive-jurisdiction channels, an interim-final-rule design). The public charge rule is a variant: the foreclosure was not adjudicated at all. Two well-resourced coalitions of state attorneys general and city law departments — the same office (California DOJ under Bonta) that successfully enjoined the first Trump administration's 2019 version of this rule — filed comprehensive APA merits complaints but did not ask a court to stop the clock. The rule's chilling-effect mechanism (documented in the companion entry [[2025-11-18--trump-reinstates-public-charge-rule-immigrant-wealth-test]] as households leaving or avoiding benefit programs) began operating on September 18 by default, not by any court's decision that it should.
+The corpus tracks a class of cases — EPA's GHG endangerment-finding rescission, CMS's Medicaid work-requirements interim final rule, and the SAVE/USPS voter-list-matching program — where a rule's operational effect crystallizes inside a window that judicial review structurally cannot reach in time. Each of those instances involved petitioners who **did seek** emergency relief and were foreclosed by a procedural mechanism (ripeness, exclusive-jurisdiction channels, an interim-final-rule design). The public charge rule is a variant: the foreclosure was not adjudicated at all. Two well-resourced coalitions of state attorneys general and city law departments — the same office (California DOJ under Bonta) that successfully enjoined the first Trump administration's 2019 version of this rule — filed comprehensive APA merits complaints but did not ask a court to stop the clock. The rule's chilling-effect mechanism (documented in the companion entry [[2025-11-19--dhs-proposes-rescinding-2022-public-charge-rule]] as households leaving or avoiding benefit programs) began operating on September 18 by default, not by any court's decision that it should.
 
 ## The rule's structural expansion over the 2019/2022 baseline
 
@@ -88,7 +88,7 @@ The final rule text confirms the mechanism of expansion is deregulatory in a spe
 
 ## Related Entries
 
-- [[2025-11-18--trump-reinstates-public-charge-rule-immigrant-wealth-test]]
+- [[2025-11-19--dhs-proposes-rescinding-2022-public-charge-rule]]
 - [[2026-09-14--twenty-two-states-sue-block-expanded-public-charge-rule-before-sept-18]]
 
 **Basis of the no-motion finding (as of 2026-09-24).** This is an absence finding, drawn from the CourtListener/RECAP copies of both dockets as updated through September 23. A RECAP docket can lag or omit entries. Contemporaneous reporting (Spectrum News, September 18; CNN, September 14) describes the suits only as seeking to block the rule and mentions no TRO or PI motion, and the rule took effect with no order. It has not been confirmed against the PACER docket or the plaintiffs' own filings list.
