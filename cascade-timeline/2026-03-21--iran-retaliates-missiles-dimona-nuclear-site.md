@@ -2,10 +2,112 @@
 type: timeline_event
 id: 2026-03-21--iran-retaliates-missiles-dimona-nuclear-site
 date: '2026-03-21'
-title: Iran Launches Ballistic Missiles at Dimona Nuclear Site — Two Penetrate Israeli Defenses, 180+ Injured
+title: Iranian Missiles Hit Dimona and Arad, Near Israeli Nuclear Center; Health Ministry Reports at Least 180 Wounded
+status: confirmed
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: March 21
+  span: Iranian missile barrages struck Dimona, March 21, 2026
+  url: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: figure
+  value: '180'
+  span: The Israeli Ministry of Health says at least 180 people have been wounded in Iranian missile attacks on the southern city of Dimona
+  url: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  read: fetched
+  source_kind: secondary
+  qualifier: Ministry of Health
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: attribution
+  value: response
+  span: Iranian state television framed Saturday’s strikes as a “response” to an attack on Iran’s Natanz nuclear enrichment complex
+  url: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  read: fetched
+  source_kind: secondary
+  qualifier: Iranian state television
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: attribution
+  value: intercept
+  span: An Israeli military spokesman said air defence systems were activated during the attacks, but failed to intercept some of the missiles
+  url: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  read: fetched
+  source_kind: secondary
+  qualifier: military spokesman
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: quote
+  value: two direct hits by ballistic missiles
+  span: resulting in two direct hits by ballistic missiles with warheads weighing hundreds of kilograms
+  url: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  read: fetched
+  source_kind: secondary
+  qualifier: direct hits
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: attribution
+  value: no indication of damage
+  span: said it had received no indication of damage to the Shimon Peres Negev Nuclear Research Center in Dimona, and that no abnormal radiation levels had been detected
+  url: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  read: fetched
+  source_kind: secondary
+  qualifier: no abnormal radiation
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: quote
+  value: usurping Zionist regime
+  span: Following the criminal attacks by the United States and the usurping Zionist regime against our country
+  url: https://www.aljazeera.com/news/2026/3/21/iran-says-us-and-israel-attacked-natanz-nuclear-facility
+  read: fetched
+  source_kind: secondary
+  qualifier: criminal attacks
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: attribution
+  value: Israel
+  span: Israel on Saturday denied responsibility for the strike on Iran's Natanz nuclear facility
+  url: https://www.cbsnews.com/amp/news/iranian-strikes-southern-israel-arad-dimona
+  read: fetched
+  source_kind: secondary
+  qualifier: denied responsibility
+  outcome: verified
+  checked: '2026-12-26'
+- id: c9
+  type: attribution
+  value: first time
+  span: It was the first time Israel's nuclear research center has been targeted in the war
+  url: https://www.cbsnews.com/amp/news/iranian-strikes-southern-israel-arad-dimona
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c10
+  type: quote
+  value: due to luck
+  span: Israeli Prime Minister Benjamin Netanyahu said on Sunday the fact that no one was killed in either city was "due to luck."
+  url: https://www.cbsnews.com/amp/news/iranian-strikes-southern-israel-arad-dimona
+  read: fetched
+  source_kind: secondary
+  qualifier: Netanyahu
+  outcome: verified
+  checked: '2026-12-26'
 importance: 10
 actors:
-- Islamic Revolutionary Guard Corps
+- Iran
 - Israel
 - International Atomic Energy Agency
 tags:
@@ -14,40 +116,50 @@ tags:
 - israel
 - military-escalation
 sources:
-- title: Iranian missiles strike near Israel's Dimona nuclear facility for first time
-  url: https://www.aljazeera.com/news/2026/3/21/iranian-missiles-strike-near-israel-dimona-nuclear-facility
+- title: Iran strikes towns near Israel's key nuclear site, at least 180 wounded
+  url: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
   outlet: Al Jazeera
   date: '2026-03-21'
-  tier: 1
-- title: Two Iranian missiles penetrate Israeli defenses near Dimona in unprecedented attack
-  url: https://www.nbcnews.com/world/iran-missiles-dimona-israeli-defenses-rcna264801
-  outlet: NBC News
-  date: '2026-03-21'
-  tier: 1
-- title: Iran retaliates for Natanz by targeting Israel's nuclear crown jewel at Dimona
-  url: https://www.pbs.org/newshour/world/iran-retaliates-natanz-targeting-israel-dimona-nuclear
-  outlet: PBS NewsHour
-  date: '2026-03-21'
-  tier: 1
-- title: IAEA says no damage to Dimona facility after Iranian missile attack
-  url: https://www.timesofisrael.com/iaea-says-no-damage-to-dimona-facility-after-iranian-missile-attack/
-  outlet: Times of Israel
+  tier: 2
+- title: 2 Iranian strikes on towns near Israel's main nuclear research center injure more than 100 people
+  url: https://www.cbsnews.com/amp/news/iranian-strikes-southern-israel-arad-dimona
+  outlet: CBS News
+  date: '2026-03-22'
+  tier: 2
+- title: Iran says US and Israel attacked Natanz nuclear facility
+  url: https://www.aljazeera.com/news/2026/3/21/iran-says-us-and-israel-attacked-natanz-nuclear-facility
+  outlet: Al Jazeera
   date: '2026-03-21'
   tier: 2
-- title: 180+ injured as Iranian missiles reach Dimona area in dangerous nuclear escalation
-  url: https://www.cbsnews.com/news/iran-missiles-dimona-nuclear-site-israel/
-  outlet: CBS News
-  date: '2026-03-21'
-  tier: 1
-status: confirmed
 capture_lanes:
 - Military Capture
+corrections:
+- date: '2026-12-26'
+  was: Iran retaliated for a U.S. strike on Natanz.
+  now: Iranian state television called the strikes a response to the Natanz attack, which Iran blamed on the US and Israel; Israel denied it.
+  why: https://www.cbsnews.com/amp/news/iranian-strikes-southern-israel-arad-dimona
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: Eleven of the injured had serious wounds.
+  now: Removed. The Health Ministry figures reported by Al Jazeera give seven serious in Arad and one in Dimona.
+  why: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: It was the most dangerous day of the war and the first time in history nuclear facilities on both sides came under direct attack.
+  now: Removed. The IAEA reported no damage to the Israeli center; the missiles hit the towns of Dimona and Arad.
+  why: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: The entry cited 5 links as its sources.
+  now: Replaced with pages that were read. None of the old links returned a page when tried on 2026-12-26.
+  why: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  found_by: editorial verification, 2026-12-26
 ---
 
-On March 21, 2026, Iran launched a salvo of ballistic missiles at the cities of Dimona and Arad in Israel's Negev desert, in the vicinity of the Negev Nuclear Research Center — Israel's primary nuclear weapons facility. In a first, two Iranian missiles penetrated Israeli missile defense systems and struck the area near the complex. More than 180 people were injured, including 11 with serious wounds. The International Atomic Energy Agency subsequently confirmed that the nuclear facility itself sustained no damage.
+Iranian missiles hit the Israeli towns of Dimona and Arad on March 21, 2026. Both are near Israel's main nuclear research center. CBS News reported it was the first time the center had been targeted in the war.
 
-The attack was an immediate retaliation for the U.S. strike on Iran's Natanz enrichment facility earlier that day, and it marked the most dangerous nuclear escalation of the conflict. The fact that Iranian missiles reached the Dimona area — one of the most heavily defended points on Earth, protected by multiple layers of Arrow, David's Sling, and Iron Dome interceptors — shocked Israeli defense planners and raised urgent questions about the saturation limits of missile defense systems under sustained attack.
+Israel's Health Ministry said at least 180 people were wounded. An Israeli military spokesman said air defences failed to intercept some of the missiles. Firefighters reported two direct hits by ballistic missiles.
 
-Iran's targeting of Dimona carried enormous symbolic and strategic weight. Israel has never officially confirmed or denied possessing nuclear weapons, maintaining a policy of deliberate ambiguity, but the Negev Nuclear Research Center is widely understood to be the production site for Israel's estimated arsenal of 80-90 nuclear warheads. By demonstrating the ability to strike near this facility, Iran sent a message that any further attacks on Iranian nuclear infrastructure would be met with escalating responses against Israel's own nuclear assets.
+Iranian state television called the strikes a response to the attack earlier that day on the Natanz enrichment complex. Iran blamed that attack on the United States and Israel, and Israel denied responsibility.
 
-The Natanz-Dimona exchange on March 21 represented the most dangerous day of the war, with nuclear facilities on both sides coming under direct military attack for the first time in history. Nonproliferation experts worldwide warned that the conflict had entered territory with no precedent, and that the mutual targeting of nuclear sites risked catastrophic miscalculation — including the possibility that one side might interpret a conventional strike near a nuclear facility as a prelude to a nuclear attack and respond accordingly.
+The International Atomic Energy Agency said it had no indication of damage to the research center and that no abnormal radiation levels had been detected. Prime Minister Benjamin Netanyahu said it was due to luck that no one was killed.

@@ -2,65 +2,67 @@
 type: timeline_event
 id: 2026-03-11--iran-missiles-ships-strait-of-hormuz
 date: '2026-03-11'
-title: Iran Strikes Cargo Ship in Strait of Hormuz, IRGC Vows "Not One Litre of Oil" to Pass
+title: Cargo ship set ablaze in Strait of Hormuz; Iran's Guards say they will not allow 'a litre of oil' through
 importance: 9
 actors:
 - Islamic Revolutionary Guard Corps
 - Islamic Republic of Iran
-- U.S. Department of Defense
-- U.S. Navy
-- Israel Defense Forces
+- U.S. Central Command
+- Donald Trump
 - International Energy Agency
 tags:
 - iran-war
 - operation-epic-fury
 - strait-of-hormuz
 - oil-supply
-- economic-warfare
-- iran-retaliation
-- global-economy
-- military-escalation
+- shipping
+capture_lanes:
+- Military Capture
+- Executive Power Expansion
 sources:
+- title: Thai-Owned Bulker Ablaze in the Straits of Hormuz With Three Crew Missing
+  url: https://maritime-executive.com/article/thai-owned-bulker-ablaze-in-the-straits-of-hormuz-as-oman-rescues-crew
+  outlet: The Maritime Executive
+  date: '2026-03-11'
+  tier: 2
+- title: Iran admits strike on Thai vessel in Strait of Hormuz
+  url: https://www.nationthailand.com/news/general/40063649
+  outlet: The Nation Thailand
+  date: '2026-03-12'
+  tier: 2
+- title: 'Not a litre of oil to pass Strait of Hormuz, expect $200 price tag: Iran'
+  url: https://www.aljazeera.com/news/2026/3/11/irans-irgc-says-not-one-litre-of-oil-will-get-through-strait-of-hormuz
+  outlet: Al Jazeera
+  date: '2026-03-11'
+  tier: 2
 - title: Iran fires missiles, drones at Gulf nations as ship hit in Strait of Hormuz
   url: https://www.aljazeera.com/news/2026/3/11/iran-fires-missiles-drones-at-gulf-nations-as-ship-hit-in-strait-of-hormuz
   outlet: Al Jazeera
   date: '2026-03-11'
   tier: 2
-- title: "Not 'a litre of oil' to pass Strait of Hormuz, expect $200 price tag: Iran"
-  url: https://www.aljazeera.com/news/2026/3/11/irans-irgc-says-not-one-litre-of-oil-will-get-through-strait-of-hormuz
-  outlet: Al Jazeera
-  date: '2026-03-11'
-  tier: 2
-- title: How Strait of Hormuz closure can become tipping point for global economy
-  url: https://www.cnbc.com/2026/03/11/strait-of-hormuz-closure-shipping-economy-oil.html
-  outlet: CNBC
-  date: '2026-03-11'
-  tier: 1
-- title: LIVE UPDATES -- Cargo ship struck in Strait of Hormuz as Iran launches drone, missile attacks
-  url: https://www.foxnews.com/live-news/us-iran-israel-war-latest-march-11-live-updates
-  outlet: Fox News
-  date: '2026-03-11'
-  tier: 1
-- title: US military releases footage of strikes on Iranian naval vessels
-  url: https://www.euronews.com/video/2026/03/11/us-military-releases-footage-of-strikes-on-iranian-naval-vessels
-  outlet: Euronews
-  date: '2026-03-11'
-  tier: 2
-- title: Israel Defense Forces said missiles were launched from Iran toward Israeli territory
-  url: https://www.aljazeera.com/news/2026/3/12/iran-war-live-oil-tankers-hit-in-iraq-tehran-sets-3-conditions-for-peace
-  outlet: Al Jazeera
-  date: '2026-03-12'
-  tier: 2
-status: confirmed
-capture_lanes:
-- Military Capture
-- Executive Power Expansion
+status: reported
+corrections:
+- date: '2026-12-26'
+  was: A single quotation read "Not one litre of oil will get through the Strait of Hormuz. Expect oil at $200 per barrel."
+  now: The source gives the Guards' words 'a litre of oil' and, separately, 'Expect oil at $200 per barrel.'
+  why: https://www.aljazeera.com/news/2026/3/11/irans-irgc-says-not-one-litre-of-oil-will-get-through-strait-of-hormuz
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: A 400 million barrel release had already failed to stabilize markets.
+  now: The International Energy Agency announced the release that same day.
+  why: https://www.aljazeera.com/news/2026/3/11/irans-irgc-says-not-one-litre-of-oil-will-get-through-strait-of-hormuz
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: The IEA called the closure the largest oil supply disruption in history, traffic was down about 70 percent, oil was $100-$120, the White House had claimed Iran's navy was 90 percent destroyed, and Israel reported missiles that day.
+  now: Cut.
+  why: No source read for this check supports them for this date (unbound, not shown false). https://www.aljazeera.com/news/2026/3/11/irans-irgc-says-not-one-litre-of-oil-will-get-through-strait-of-hormuz
+  found_by: editorial verification, 2026-12-26
 ---
 
-On March 11, 2026 -- Day 12 of Operation Epic Fury -- Iran's Islamic Revolutionary Guard Corps struck a cargo ship in the Strait of Hormuz with drone and missile fire, further disrupting the critical chokepoint through which approximately 20 percent of the world's seaborne oil trade transits daily. The IRGC simultaneously launched its latest wave of attacks on Gulf nations, with the Israel Defense Forces reporting that ballistic missiles were launched from Iranian territory toward Israel, triggering air raid sirens and interception operations across multiple Israeli cities.
+On March 11, 2026, a Thai-owned bulk carrier was set ablaze off Oman. The vessel reported being struck by two projectiles. The Omani Navy rescued 20 crewmembers, and three were reported still aboard.
 
-An IRGC spokesperson issued a stark economic ultimatum: "Not one litre of oil will get through the Strait of Hormuz. Expect oil at $200 per barrel." The statement reflected Iran's explicit strategy of weaponizing its geographic position to impose global economic costs on the U.S.-led military campaign. Since the war's start, tanker traffic through the Strait had declined by approximately 70 percent, with over 150 ships anchoring in international waters outside the strait to avoid attack.
+Iran's Islamic Revolutionary Guard Corps said it fired on the ship after it had "ignored warnings" and tried to pass through the Strait of Hormuz illegally. Maritime security and risk firms said three ships were hit by projectiles in the strait that day.
 
-The International Energy Agency described the Strait of Hormuz closure as the largest oil supply disruption in history. An emergency coordinated release of 400 million barrels from strategic petroleum reserves by dozens of countries had failed to stabilize markets. Oil prices hovered between $100-$120 per barrel, threatening a global recession.
+The Guards said they would not allow "a litre of oil" through the strait. A spokesperson for their Khatam al-Anbiya headquarters said: "Expect oil at $200 per barrel."
 
-The U.S. military simultaneously released footage of naval strikes on remaining Iranian ships, claiming continued degradation of Iran's naval forces. Operation Epic Fury's White House communications apparatus had initially claimed Iran's navy was 90 percent destroyed within the first week of the conflict; the ongoing ship attacks and IRGC maritime harassment suggested Iran had dispersed smaller vessels and fast attack craft that survived the initial strikes.
+The U.S. military said the previous day that it had destroyed 16 Iranian minelayers near the strait. Asked on March 11 whether ships should pass through, President Trump said: "I think they should." The International Energy Agency announced the same day that its member countries had agreed to release 400 million barrels of oil from emergency reserves.

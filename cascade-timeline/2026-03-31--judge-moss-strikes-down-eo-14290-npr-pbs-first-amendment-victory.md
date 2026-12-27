@@ -2,88 +2,204 @@
 type: timeline_event
 id: 2026-03-31--judge-moss-strikes-down-eo-14290-npr-pbs-first-amendment-victory
 date: '2026-03-31'
-title: "Judge Randolph Moss Strikes Down EO 14290 as Unconstitutional Viewpoint Discrimination Against NPR and PBS"
+title: Judge Moss Rules Trump's Order Cutting Off NPR and PBS Funding Violates the First Amendment in Sections 1 and 3(a)
 importance: 9
 status: confirmed
 tags:
-  - press-freedom
-  - first-amendment
-  - npr
-  - public-media
-  - viewpoint-discrimination
-  - constitutional-violation
-  - judicial-check
-  - weaponization-of-government
+- press-freedom
+- first-amendment
+- npr
+- public-media
+- viewpoint-discrimination
+- judicial-check
 actors:
-  - U.S. District Judge Randolph D. Moss
-  - NPR
-  - PBS
-  - Donald Trump
-  - Reporters Committee for Freedom of the Press
-  - Lisa Zycherman
+- U.S. District Judge Randolph D. Moss
+- NPR
+- PBS
+- Donald Trump
 sources:
-  - title: "NPR, Inc. v. Trump / PBS v. Trump — Memorandum Opinion (Judge Randolph D. Moss)"
-    url: https://ecf.dcd.uscourts.gov/cgi-bin/show_public_doc?2025cv1722-33
-    publisher: "U.S. District Court for the District of Columbia"
-    date: '2026-03-31'
-    tier: 1
-    note: "PRIMARY SOURCE — the opinion itself. Civil Action No. 25-1674 (RDM), consolidated with No. 25-1722. Retrieved 2026-08-19 to re-anchor this entry off secondary synthesis. Both disputed quotes verified verbatim; PBS co-plaintiff status confirmed."
-  - title: "Federal Court delivers victory for press freedom and the First Amendment in NPR's challenge to Executive Order"
-    url: https://www.npr.org/2026/03/31/g-s1-115996/federal-court-delivers-victory-for-press-freedom-and-the-first-amendment-in-nprs-challenge-to-executive-order
-    publisher: NPR
-    date: '2026-03-31'
-    tier: 1
-  - title: "Federal Court delivers victory for press freedom and the First Amendment in NPR's challenge to Executive Order"
-    url: https://www.vpm.org/npr-news/2026-03-31/federal-court-delivers-victory-for-press-freedom-and-the-first-amendment-in-nprs-challenge-to-executive-order
-    publisher: VPM (NPR wire)
-    date: '2026-03-31'
-    tier: 1
-  - title: "Judge blocks Trump's attempt to defund NPR and PBS"
-    url: https://www.rawstory.com/npr-2676645343/
-    publisher: Raw Story
-    date: '2026-03-31'
-    tier: 2
-  - title: "Federal judge cites First Amendment in blocking Trump order to end funding to NPR and PBS"
-    url: https://www.cpr.org/2026/03/31/npr-pbs-trump-federal-funding/
-    publisher: Colorado Public Radio
-    date: '2026-03-31'
-    tier: 1
-  - title: "Trump executive order targeting NPR, PBS is unconstitutional, judge rules"
-    url: https://www.rcfp.org/trump-executive-order-npr-pbs-ruling/
-    publisher: Reporters Committee for Freedom of the Press
-    date: '2026-03-31'
-    tier: 1
-  - title: "NPR v. Trump, No. 1:25-cv-01674 (D.D.C.): Entry of Partial Final Judgment (ECF 85), Joint Status Report (ECF 86), Joint Stipulation of Dismissal of Remaining Claims (ECF 87)"
-    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.87.0_1.pdf
-    publisher: "U.S. District Court for the District of Columbia (via CourtListener RECAP)"
-    date: '2026-07-16'
-    tier: 1
-    note: "PRIMARY. Added 2026-10-19 for the finality update; ECF 85 is gov.uscourts.dcd.280953.85.0.pdf and ECF 86 is .86.0.pdf on the same host. Nine spans (dates and quotes in the update note) were verified against these three PDFs with check_sourcing.py --claims in a scratch copy; the legacy entry itself carries no claims block."
+- title: NPR v. Trump, No. 1:25-cv-01674, Memorandum Opinion and Order (Doc. 81)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.81.0.pdf
+  outlet: U.S. District Court for the District of Columbia
+  date: '2026-03-31'
+  tier: 1
+- title: NPR v. Trump, Joint Stipulation of Dismissal of Remaining Claims (Doc. 87)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.87.0_1.pdf
+  outlet: U.S. District Court for the District of Columbia
+  date: '2026-07-16'
+  tier: 1
+- title: Federal Court delivers victory for press freedom and the First Amendment in NPR's challenge to Executive Order
+  url: https://www.npr.org/2026/03/31/g-s1-115996/federal-court-delivers-victory-for-press-freedom-and-the-first-amendment-in-nprs-challenge-to-executive-order
+  outlet: NPR
+  date: '2026-03-31'
+  tier: 2
+- title: Judge blocks Trump's executive order to end federal funding for NPR and PBS
+  url: https://www.cbsnews.com/news/npr-pbs-federal-funding-trump-first-amendment/
+  outlet: CBS News
+  date: '2026-03-31'
+  tier: 2
 related:
-  - 2025-12-04--npr-court-hearing-first-amendment-trump-executive-order
-  - 2026-01-05--cpb-announces-board-vote-to-dissolve-after-congress-rescinds-all-funding
+- 2025-12-04--npr-court-hearing-first-amendment-trump-executive-order
+- 2026-01-05--cpb-announces-board-vote-to-dissolve-after-congress-rescinds-all-funding
+capture_lanes:
+- Media Capture and Control
+corrections:
+- date: '2026-12-26'
+  was: The entry said NPR was joined as plaintiff by 29 NPR member stations.
+  now: The NPR-side plaintiffs were NPR and three Colorado station licensees (Aspen Public Radio, Colorado Public Radio, KSUT); PBS and Lakeland PBS sued separately and the cases were consolidated. The 29 member stations joined a friend-of-the-court brief by the Reporters Committee.
+  why: Stipulation, Doc. 87; Reporters Committee account, https://www.rcfp.org/trump-executive-order-npr-pbs-ruling/
+  found_by: research worker a, tick 1226r
+- date: '2026-12-26'
+  was: The title and body said the judge struck down Executive Order 14290 and permanently enjoined the government from enforcing it.
+  now: The judgment and injunction cover Sections 1 and 3(a). Cross-motions on Sections 3(b) and 3(c) were denied without prejudice and those claims were later dropped. Claims against the dissolved Corporation for Public Broadcasting were held moot.
+  why: Opinion, Doc. 81, and stipulation, Doc. 87
+  found_by: research worker a, tick 1226r
+- date: '2026-12-26'
+  was: The entry added remarks on the precedent cited, a Reporters Committee statement, commentary on institutional resistance and a link to NPR layoffs.
+  now: Cut to keep the entry on the ruling and what followed; the cuts are not shown false. The White House response was added.
+  why: Sources reread
+  found_by: research worker a, tick 1226r
+event_date_claim: c1
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: March 31, 2026
+  qualifier: ''
+  span: on March 31, 2026, the Court entered a Memorandum Opinion and Order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.87.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: quote
+  value: Executive Order 14290 crosses that line.
+  qualifier: ''
+  span: Executive Order 14290 crosses that line.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.81.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: quote
+  value: difficult to conceive of clearer evidence that a government action is targeted at viewpoints that the President does not like and seeks to squelch
+  qualifier: ''
+  span: It is difficult to conceive of clearer evidence that a government action is targeted at viewpoints that the President does not like and seeks to squelch.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.81.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: posture
+  value: Section 1 or Section 3(a)
+  qualifier: ''
+  span: from taking any action to implement or enforce Section 1 or Section 3(a) of the Executive Order
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.87.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: posture
+  value: without prejudice
+  qualifier: ''
+  span: the Court denied both Plaintiffs’ and the Federal Defendants’ motions for summary judgment without prejudice
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.87.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: posture
+  value: no longer exists
+  qualifier: ''
+  span: The CPB no longer exists, and no Court order declaring the Executive Order unlawful
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.81.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: quote
+  value: a ridiculous ruling by an activist judge attempting to undermine the law
+  qualifier: ''
+  span: '"This is a ridiculous ruling by an activist judge attempting to undermine the law," she said in a statement.'
+  url: https://www.cbsnews.com/news/npr-pbs-federal-funding-trump-first-amendment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: quote
+  value: Congress already voted to defund them
+  qualifier: ''
+  span: '"NPR and PBS have no right to receive taxpayer funds, and Congress already voted to defund them."'
+  url: https://www.cbsnews.com/news/npr-pbs-federal-funding-trump-first-amendment/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c9
+  type: posture
+  value: does not reinstate
+  qualifier: ''
+  span: However this ruling does not reinstate the federal funding that was clawed back by Congress in a July 2025 rescission vote
+  url: https://www.npr.org/2026/03/31/g-s1-115996/federal-court-delivers-victory-for-press-freedom-and-the-first-amendment-in-nprs-challenge-to-executive-order
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c10
+  type: quote
+  value: First Amendment
+  qualifier: ''
+  span: in violation of the First Amendment’s Free Speech Clause
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.87.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c11
+  type: posture
+  value: moot
+  qualifier: ''
+  span: “Plaintiffs’ claims seeking injunctive or declaratory relief against the CPB” moot
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.87.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c12
+  type: date
+  value: April 23, 2026
+  qualifier: partial final judgment
+  span: on April 23, 2026, the Court entered partial final judgment
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.87.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c13
+  type: posture
+  value: did not appeal
+  qualifier: ''
+  span: the Federal Defendants did not appeal from that partial final judgment.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.280953/gov.uscourts.dcd.280953.87.0_1.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-26'
 ---
 
-**Continuation of the arc documented in [[2025-12-04--npr-court-hearing-first-amendment-trump-executive-order]].** On **March 31, 2026**, U.S. District Judge **Randolph Moss** (D.D.C. — the same judge who presided over the December 4, 2025 hearing) issued a **62-page ruling** in **NPR v. Trump**, striking down the operative provision of **Executive Order 14290** ("Ending Taxpayer Subsidy of Biased Media") as unconstitutional viewpoint discrimination and retaliation against protected First Amendment activity.
+U.S. District Judge Randolph Moss ruled on March 31, 2026, that Sections 1 and 3(a) of Executive Order 14290, which directed federal agencies to stop funding NPR and PBS, violate the First Amendment. "Executive Order 14290 crosses that line," he wrote.
 
-**The ruling's core holding**, quoted directly: "the First Amendment draws a line, which the government may not cross, at efforts to use government power — including the power of the purse — 'to punish or suppress disfavored expression' by others. Executive Order 14290 crosses that line."
+Moss found it "difficult to conceive of clearer evidence that a government action is targeted at viewpoints that the President does not like and seeks to squelch."
 
-**Plaintiffs:** NPR and **29 NPR member stations** (a larger coalition than the three Colorado stations — CPR, Aspen Public Radio, KSUT — that filed the original May 27, 2025 suit; **PBS is a named plaintiff in its own consolidated action** — *Public Broadcasting Service v. Donald J. Trump*, No. 25-1722, consolidated with NPR's No. 25-1674; confirmed against the opinion caption 2026-08-19).
+He permanently enjoined the federal defendants from implementing or enforcing Sections 1 and 3(a). He denied both sides' motions on Sections 3(b) and 3(c) without prejudice. Claims for relief against the Corporation for Public Broadcasting were moot, since the corporation no longer exists.
 
-**Relief granted:** the order **permanently enjoined** the federal government from implementing or enforcing EO 14290. The ruling does **not** restore the $1.1 billion in federal public-media funding Congress separately voted to claw back in summer 2025, nor does it reverse the Corporation for Public Broadcasting's wind-down (already documented elsewhere in this KB) — it blocks only the executive order's mechanism, leaving a path for Congress to resume funding in the future.
+White House spokeswoman Abigail Jackson called it "a ridiculous ruling by an activist judge attempting to undermine the law." She said Congress had already voted to defund NPR and PBS. NPR said the ruling does not reinstate the funding Congress rescinded in July 2025.
 
-**Reaction:** Reporters Committee for Freedom of the Press Vice President of Legal Programs **Lisa Zycherman** stated the ruling "affirms that the government cannot use its power to punish reporting that it does not like."
-
-**The ruling's language on viewpoint targeting is verified from the opinion itself.** The phrase *"difficult to conceive of clearer evidence that a government action is targeted at viewpoints…"* appears verbatim at page 52 of the opinion (retrieved from the court's own ECF public-document URL):
-
-> "It is difficult to conceive of clearer evidence that a government action is targeted at viewpoints that the President does not like and seeks to squelch. The Executive Order seeks to exclude NPR and PBS from receiving federal grants or other funding because they have provided more positive coverage of his political opponents than of his party and allies…"
-
-The "draws a line" quote used above is likewise verified verbatim — and the opinion attributes its internal quotation to **Nat'l Rifle Ass'n of Am. v. Vullo, 602 U.S. 175, 188 (2024)**, a citation none of the secondary coverage carried. That matters: the court grounds its "power of the purse" holding in a recent unanimous Supreme Court precedent on government coercion of private intermediaries.
-
-**This entry no longer depends on secondary synthesis.** Its quotes and case details were originally sourced partly to an Engadget (tier 2) rendering; they are anchored to the primary document. See [[npr-pbs-v-trump-moss-opinion-2026-03-31]].
-
-**Structural significance.** This is a genuine institutional-resistance win: a Trump-administration executive order aimed explicitly at defunding disfavored press coverage was struck down on First Amendment grounds by a federal judge, with the "power of the purse" reasoning explicitly foreclosing viewpoint-based funding retaliation as a workaround for direct censorship. It sits alongside the NPR staff layoffs (see companion 2026-05-27 entry) as evidence that the funding damage from the underlying congressional clawback and CPB wind-down was not undone by this ruling — the legal principle was vindicated, but the institutional damage (job losses, station-fee revenue loss) proceeds regardless, because the injunction reaches only the executive order, not the funding clawback that preceded and outlasts it.
-
-**Update (2026-10-19): finality of the NPR/PBS case, and a scope correction.** Sequence only, with date kinds, from the court's own docket filings. On April 23, 2026 (order date) Judge Moss entered partial final judgment under Rule 54(b) on the claims against Sections 1 and 3(a) of the executive order. The parties' joint status report (filing date July 6, 2026) states: "No appeal was taken from the partial final judgment." The later joint stipulation (filing date July 16, 2026) repeats that "the Federal Defendants did not appeal from that partial final judgment" and dismisses the remaining claims.
-
-**Scope correction to the paragraphs above.** The permanent injunction, as the parties' stipulation recites it, bars action "from taking any action to implement or enforce Section 1 or Section 3(a) of the Executive Order." For Sections 3(b) and 3(c) the court "denied both Plaintiffs’ and the Federal Defendants’ motions for summary judgment without prejudice," and those remaining claims were then "voluntarily dismissed without prejudice." The text above that describes the injunction as covering the whole of EO 14290 is therefore broader than the order. CPB's own dissolution, which the stipulation also recites, is in [[2026-01-05--cpb-announces-board-vote-to-dissolve-after-congress-rescinds-all-funding]].
+The court entered partial final judgment on April 23, 2026. The government did not appeal that judgment.

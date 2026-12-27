@@ -2,49 +2,173 @@
 type: timeline_event
 id: 2026-03-13--us-bombs-kharg-island-oil-hub
 date: '2026-03-13'
-title: US Air Force Bombs Kharg Island Oil Hub, Strikes 90+ Military Targets Across Iran
+title: U.S. strikes more than 90 military targets on Iran's Kharg Island; Central Command says oil infrastructure was preserved
 importance: 9
 actors:
 - Donald Trump
 - U.S. Central Command
 - Islamic Republic of Iran
-- U.S. Air Force
 tags:
 - iran-war
 - operation-epic-fury
 - oil-supply
 - military-escalation
-sources:
-- title: U.S. strikes Kharg Island, Iran's main oil export terminal, in major escalation
-  url: https://www.washingtonpost.com/national-security/2026/03/13/kharg-island-us-strikes-iran-oil/
-  outlet: Washington Post
-  date: '2026-03-13'
-  tier: 1
-- title: US bombs Kharg Island but spares oil infrastructure — for now
-  url: https://www.npr.org/2026/03/13/nx-s1-5748201/us-bombs-kharg-island-iran-oil-infrastructure
-  outlet: NPR
-  date: '2026-03-13'
-  tier: 1
-- title: US warplanes hit Kharg Island military targets as Trump warns Iran over Hormuz attacks
-  url: https://www.aljazeera.com/news/2026/3/13/us-warplanes-hit-kharg-island-military-targets-trump-warns-iran
-  outlet: Al Jazeera
-  date: '2026-03-13'
-  tier: 1
-- title: US strikes Iran's Kharg Island in dramatic escalation of Operation Epic Fury
-  url: https://www.cnn.com/2026/03/13/politics/kharg-island-us-strikes-iran-war/index.html
-  outlet: CNN
-  date: '2026-03-13'
-  tier: 1
-status: confirmed
 capture_lanes:
 - Military Capture
 - Executive Power Expansion
+sources:
+- title: The US struck Kharg Island in Iran. What to know
+  url: https://www.cbsnews.com/amp/news/kharg-island-iran-war-what-to-know/
+  outlet: CBS News
+  date: '2026-03-14'
+  tier: 2
+- title: US attacks military sites on Iran's Kharg island, home to vast oil facility
+  url: https://www.aljazeera.com/news/2026/3/14/us-attacks-military-sites-on-irans-kharg-island-home-to-vast-oil-facility
+  outlet: Al Jazeera
+  date: '2026-03-14'
+  tier: 2
+- title: US hits more than 90 Iranian military targets on Kharg Island
+  url: https://www.thenationalnews.com/news/mena/2026/03/14/us-hits-more-than-90-iranian-military-targets-on-kharg-island
+  outlet: The National
+  date: '2026-03-14'
+  tier: 2
+- title: US strikes more than 90 Iranian military targets on Kharg Island, CENTCOM says
+  url: https://www.arabnews.com/node/2636330
+  outlet: Arab News
+  date: '2026-03-14'
+  tier: 2
+- title: US Targets Military on Iran's Kharg Island Demanding Opening of Hormuz
+  url: https://maritime-executive.com/article/us-targets-military-on-iran-s-kharg-island-demanding-opening-of-hormuz
+  outlet: The Maritime Executive
+  date: '2026-03-13'
+  tier: 2
+status: confirmed
+corrections:
+- date: '2026-12-26'
+  was: The title and body said the U.S. Air Force carried out the strikes and listed IRGC naval positions, air defense batteries and command-and-control facilities as the targets.
+  now: U.S. forces struck; Central Command named naval mine storage, missile storage bunkers and other military sites.
+  why: No source read for this check names the Air Force or those target types (unbound, not shown false). https://www.thenationalnews.com/news/mena/2026/03/14/us-hits-more-than-90-iranian-military-targets-on-kharg-island
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: Commentary called it the war's most symbolically significant targeting decision, recited the 1980-88 war and reported unnamed analysts and critics.
+  now: Cut; Iran's account of the damage and its threat are added.
+  why: No source was shown for the commentary. https://www.aljazeera.com/news/2026/3/14/us-attacks-military-sites-on-irans-kharg-island-home-to-vast-oil-facility
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: The cited Washington Post, NPR, Al Jazeera (March 13) and CNN links were listed as sources.
+  now: Replaced with pages that were read.
+  why: The NPR, Al Jazeera and CNN links returned 404 and the Washington Post page did not load.
+  found_by: editorial verification, 2026-12-26
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: March 13
+  qualifier: ''
+  span: strikes on March 13 had "totally obliterated" every military target on Kharg Island
+  url: https://www.cbsnews.com/amp/news/kharg-island-iran-war-what-to-know/
+  read: fetched
+  source_kind: secondary
+  event_date: true
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: quote
+  value: successfully struck more than 90 Iranian military targets on Kharg Island, while preserving the oil infrastructure
+  qualifier: ''
+  span: “US forces successfully struck more than 90 Iranian military targets on Kharg Island, while preserving the oil infrastructure,” US Central Command said.
+  url: https://www.thenationalnews.com/news/mena/2026/03/14/us-hits-more-than-90-iranian-military-targets-on-kharg-island
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: attribution
+  value: naval mine storage facilities, missile storage bunkers
+  qualifier: ''
+  span: The strike destroyed naval mine storage facilities, missile storage bunkers and multiple other military sites
+  url: https://www.thenationalnews.com/news/mena/2026/03/14/us-hits-more-than-90-iranian-military-targets-on-kharg-island
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: quote
+  value: wipe out
+  qualifier: ''
+  span: The US president said he had chosen not to “wipe out” oil infrastructure on the Iranian island, for now.
+  url: https://www.aljazeera.com/news/2026/3/14/us-attacks-military-sites-on-irans-kharg-island-home-to-vast-oil-facility
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: quote
+  value: I will immediately reconsider this decision
+  qualifier: ''
+  span: “However, should Iran, or anyone else, do anything to interfere with the Free and Safe Passage of Ships through the Strait of Hormuz, I will immediately reconsider this decision,” he added.
+  url: https://www.aljazeera.com/news/2026/3/14/us-attacks-military-sites-on-irans-kharg-island-home-to-vast-oil-facility
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: quote
+  value: totally obliterated
+  qualifier: ''
+  span: Trump said on Friday that US forces had “totally obliterated” all military targets on Iran’s Kharg island oil export hub, describing it in a social media post as “one of the most powerful bombing raids in the History of the Middle East”. He provided no evidence of that.
+  url: https://www.aljazeera.com/news/2026/3/14/us-attacks-military-sites-on-irans-kharg-island-home-to-vast-oil-facility
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: attribution
+  value: no damage to oil infrastructure
+  qualifier: ''
+  span: but caused no damage to oil infrastructure
+  url: https://www.aljazeera.com/news/2026/3/14/us-attacks-military-sites-on-irans-kharg-island-home-to-vast-oil-facility
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: attribution
+  value: exports from the island were continuing normally
+  qualifier: ''
+  span: State media outlet IRNA, citing a senior provincial official, said exports from the island were continuing normally despite the US attack.
+  url: https://www.aljazeera.com/news/2026/3/14/us-attacks-military-sites-on-irans-kharg-island-home-to-vast-oil-facility
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c9
+  type: quote
+  value: a pile of ashes
+  qualifier: ''
+  span: Iran, in turn, threatened on Saturday to reduce US-linked oil facilities to “a pile of ashes” if oil structures on the island were attacked
+  url: https://www.aljazeera.com/news/2026/3/14/us-attacks-military-sites-on-irans-kharg-island-home-to-vast-oil-facility
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c10
+  type: figure
+  value: 90 percent
+  qualifier: ''
+  span: Kharg island is where more than 90 percent of Iran’s oil is exported.
+  url: https://www.aljazeera.com/news/2026/3/14/us-attacks-military-sites-on-irans-kharg-island-home-to-vast-oil-facility
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+verification: source-verified
 ---
 
-On March 13, 2026 — Day 14 of Operation Epic Fury — the U.S. Air Force conducted strikes on Kharg Island, the transit point for approximately 90 percent of Iran's oil exports. The strikes hit more than 90 military targets on and around the island, including IRGC naval positions, air defense batteries, and command-and-control facilities. Notably, the U.S. deliberately spared the oil loading terminals and storage infrastructure on the island itself.
+On March 13, 2026, U.S. forces struck Kharg Island, where more than 90 percent of Iran's oil is exported.
 
-President Trump issued a public warning that the restraint on oil infrastructure was conditional, stating he would "reconsider" if Iran continued attacking commercial shipping in the Strait of Hormuz. The threat represented a significant escalation in the economic dimension of the conflict — a full strike on Kharg's oil terminals would effectively eliminate Iran's ability to export crude, with cascading consequences for global energy markets already under severe strain from the Hormuz closure.
+U.S. Central Command said its forces "successfully struck more than 90 Iranian military targets on Kharg Island, while preserving the oil infrastructure." The strike destroyed naval mine storage facilities, missile storage bunkers and other military sites, according to the U.S. military.
 
-The Kharg Island strikes were the most symbolically significant targeting decision of the war to date. The island has long been considered Iran's most strategically vulnerable point, and its targeting in the 1980-88 Iran-Iraq War contributed to Iran's eventual acceptance of a ceasefire. By demonstrating the ability and willingness to strike Kharg while holding back on oil infrastructure, the administration appeared to be sending a coercive signal designed to pressure Tehran into reopening the strait without triggering the catastrophic global oil price spike that destroying export capacity would cause.
+President Trump said U.S. forces had "totally obliterated" all military targets on the island; Al Jazeera reported that he provided no evidence of that. He said he had chosen not to "wipe out" the oil infrastructure for now. He wrote that if Iran or anyone else interfered with shipping through the Strait of Hormuz, "I will immediately reconsider this decision."
 
-Military analysts noted that the precision of the targeting — hitting dozens of military installations while avoiding adjacent oil facilities — demonstrated significant intelligence preparation and deliberate restraint, though critics questioned whether the escalatory trajectory of the war made such restraint sustainable.
+Iran's semi-official Fars news agency, citing sources, reported that the strikes caused no damage to oil infrastructure. IRNA, citing a senior provincial official, said exports from the island were continuing normally. Iran threatened to reduce U.S.-linked oil facilities to "a pile of ashes" if oil structures on Kharg were attacked.

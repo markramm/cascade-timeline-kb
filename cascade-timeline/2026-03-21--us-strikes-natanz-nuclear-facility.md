@@ -2,43 +2,142 @@
 type: timeline_event
 id: 2026-03-21--us-strikes-natanz-nuclear-facility
 date: '2026-03-21'
-title: US Military Strikes Natanz Uranium Enrichment Facility in Major Nuclear Escalation
+title: Iran Says US and Israel Struck Natanz Enrichment Site; Israel Denies It, Pentagon Declines to Comment
+status: confirmed
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: March 21
+  span: Iranian missile barrages struck Dimona, March 21, 2026
+  url: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-26'
+- id: c2
+  type: quote
+  value: targeted this morning
+  span: Natanz enrichment complex was targeted this morning,” the organisation said in a statement carried by the Tasnim news agency on Saturday.
+  url: https://www.aljazeera.com/news/2026/3/21/iran-says-us-and-israel-attacked-natanz-nuclear-facility
+  read: fetched
+  source_kind: secondary
+  qualifier: organisation
+  outcome: verified
+  checked: '2026-12-26'
+- id: c3
+  type: quote
+  value: no leakage of radioactive materials reported
+  span: It added that there was “no leakage of radioactive materials reported”
+  url: https://www.aljazeera.com/news/2026/3/21/iran-says-us-and-israel-attacked-natanz-nuclear-facility
+  read: fetched
+  source_kind: secondary
+  qualifier: reported
+  outcome: verified
+  checked: '2026-12-26'
+- id: c4
+  type: attribution
+  value: radiation
+  span: No increase ⁠in off-site radiation ⁠levels was reported
+  url: https://www.aljazeera.com/news/2026/3/21/iran-says-us-and-israel-attacked-natanz-nuclear-facility
+  read: fetched
+  source_kind: secondary
+  qualifier: reported
+  outcome: verified
+  checked: '2026-12-26'
+- id: c5
+  type: quote
+  value: call for military restraint
+  span: IAEA head Rafael Grossi repeated his “call for military restraint to avoid any risk of a nuclear accident”
+  url: https://www.aljazeera.com/news/2026/3/21/iran-says-us-and-israel-attacked-natanz-nuclear-facility
+  read: fetched
+  source_kind: secondary
+  qualifier: Grossi
+  outcome: verified
+  checked: '2026-12-26'
+- id: c6
+  type: quote
+  value: usurping Zionist regime
+  span: Following the criminal attacks by the United States and the usurping Zionist regime against our country
+  url: https://www.aljazeera.com/news/2026/3/21/iran-says-us-and-israel-attacked-natanz-nuclear-facility
+  read: fetched
+  source_kind: secondary
+  qualifier: criminal attacks
+  outcome: verified
+  checked: '2026-12-26'
+- id: c7
+  type: attribution
+  value: Israel
+  span: Israel on Saturday denied responsibility for the strike on Iran's Natanz nuclear facility
+  url: https://www.cbsnews.com/amp/news/iranian-strikes-southern-israel-arad-dimona
+  read: fetched
+  source_kind: secondary
+  qualifier: denied
+  outcome: verified
+  checked: '2026-12-26'
+- id: c8
+  type: attribution
+  value: Pentagon
+  span: The Pentagon declined to comment on the strike on Natanz
+  url: https://www.cbsnews.com/amp/news/iranian-strikes-southern-israel-arad-dimona
+  read: fetched
+  source_kind: secondary
+  qualifier: declined to comment
+  outcome: verified
+  checked: '2026-12-26'
 importance: 10
 actors:
-- U.S. Department of Defense
-- Iran Atomic Energy Organization
+- Atomic Energy Organization of Iran
 - International Atomic Energy Agency
+- Israel
+- U.S. Department of Defense
 tags:
 - iran-war
 - nuclear-weapons
 - military-escalation
 - natanz
 sources:
-- title: US strikes Iran's Natanz nuclear facility in dramatic escalation
-  url: https://www.aljazeera.com/news/2026/3/21/us-strikes-iran-natanz-nuclear-facility
+- title: Iran says US and Israel attacked Natanz nuclear facility
+  url: https://www.aljazeera.com/news/2026/3/21/iran-says-us-and-israel-attacked-natanz-nuclear-facility
   outlet: Al Jazeera
   date: '2026-03-21'
-  tier: 1
-- title: US bombs Natanz enrichment site — no radioactive leak reported
-  url: https://www.euronews.com/2026/03/21/us-bombs-natanz-enrichment-site-iran
-  outlet: Euronews
+  tier: 2
+- title: 2 Iranian strikes on towns near Israel's main nuclear research center injure more than 100 people
+  url: https://www.cbsnews.com/amp/news/iranian-strikes-southern-israel-arad-dimona
+  outlet: CBS News
+  date: '2026-03-22'
+  tier: 2
+- title: Iran strikes towns near Israel's key nuclear site, at least 180 wounded
+  url: https://www.aljazeera.com/news/2026/3/21/iran-strikes-towns-near-israels-nuclear-site-in-escalating-tit-for-tat
+  outlet: Al Jazeera
   date: '2026-03-21'
   tier: 2
-- title: Strike on Natanz crosses nuclear red line, experts warn
-  url: https://www.reuters.com/world/middle-east/us-strike-natanz-nuclear-red-line-experts-warn-2026-03-21/
-  outlet: Reuters
-  date: '2026-03-21'
-  tier: 1
-status: confirmed
 capture_lanes:
 - Military Capture
 - Executive Power Expansion
+corrections:
+- date: '2026-12-26'
+  was: The U.S. military struck Natanz, and Pentagon officials said the strikes were designed to render it inoperable without a radiological release.
+  now: The strike is Iran's account, naming the US and Israel. Israel denied responsibility and the Pentagon declined to comment.
+  why: https://www.cbsnews.com/amp/news/iranian-strikes-southern-israel-arad-dimona
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: The strike hit above-ground support structures and entrance points, not the underground enrichment halls.
+  now: Removed. The reports cited here do not say what was hit or how badly.
+  why: https://www.aljazeera.com/news/2026/3/21/iran-says-us-and-israel-attacked-natanz-nuclear-facility
+  found_by: editorial verification, 2026-12-26
+- date: '2026-12-26'
+  was: The entry cited 3 links as its sources.
+  now: Replaced with pages that were read. None of the old links returned a page when tried on 2026-12-26.
+  why: https://www.aljazeera.com/news/2026/3/21/iran-says-us-and-israel-attacked-natanz-nuclear-facility
+  found_by: editorial verification, 2026-12-26
 ---
 
-On March 21, 2026, the U.S. military struck Iran's Natanz uranium enrichment facility — formally known as the Shahid Ahmadi Roshan Uranium Enrichment Facility — marking the most provocative nuclear-related targeting decision of the war. The deeply buried facility, located in Isfahan province, is one of the most sensitive nuclear sites in the world and had been the subject of decades of diplomatic negotiations, IAEA inspections, and covert sabotage operations. Initial assessments indicated no radioactive leakage from the strike.
+Iran's atomic energy organization said the United States and Israel struck the Natanz enrichment complex on the morning of March 21, 2026. It said no leakage of radioactive materials had been reported.
 
-The Natanz facility housed thousands of centrifuges capable of enriching uranium and had been the centerpiece of the international community's nonproliferation concerns about Iran for more than two decades. The strike targeted above-ground support structures and entrance points rather than the deeply buried enrichment halls themselves, which are located under meters of reinforced concrete and earth. Pentagon officials stated the strikes were designed to render the facility inoperable without causing a radiological release.
+The International Atomic Energy Agency said Iran had informed it of the attack and that no increase in off-site radiation levels was reported. Director General Rafael Grossi repeated his call for military restraint.
 
-The targeting of Natanz represented a crossing of what nuclear arms control experts had long described as a bright red line. While the administration had cited Iran's nuclear program as a primary justification for the war, actually striking nuclear infrastructure raised extraordinary risks — including the potential for radiological contamination, the precedent of military attacks on safeguarded nuclear facilities, and the certainty of Iranian retaliation against comparable targets. The International Atomic Energy Agency issued a statement noting it was monitoring the situation and calling for restraint.
+Israel denied responsibility. The Pentagon declined to comment.
 
-The strike triggered an immediate Iranian retaliatory response targeting Israel's Dimona nuclear complex, inaugurating a dangerous phase of nuclear tit-for-tat that alarmed nonproliferation experts worldwide. Arms control organizations warned that the mutual targeting of nuclear facilities established a catastrophic precedent that would undermine the global nonproliferation regime for decades.
+Hours later, Iranian missiles hit the Israeli towns of Dimona and Arad, near Israel's main nuclear research center.

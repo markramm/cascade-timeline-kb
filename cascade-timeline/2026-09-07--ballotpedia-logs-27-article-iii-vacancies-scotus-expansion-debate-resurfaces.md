@@ -28,7 +28,7 @@ related_events:
   - 1937-02-05--fdr-announces-court-packing-plan
   - 1937-07-22--senate-defeats-court-packing-plan
   - 2025-06-27--supreme-court-restricts-nationwide-injunctions-trump-v-casa
-  - 2026-08-22--ap-analysis-97-percent-doj-emergency-scotus-filings-claim-judicial-interference
+  - 2026-03-07--trump-pushes-supreme-court-to-limit-federal-judge-power
 coverage:
   - daily-capture-reports/headline/2026-09-07--federal-judicial-vacancies-court-expansion-debate-sept2026.md
 ---
