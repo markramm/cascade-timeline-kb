@@ -2,65 +2,127 @@
 type: timeline_event
 id: 2026-03-07--trump-warns-iran-will-be-hit-hard-war-enters-week-two
 date: '2026-03-07'
-title: War Enters Second Week as Trump Warns Iran "Will Be Hit Very Hard" and U.S. Evacuates Citizens from Middle East
+title: Trump Threatens to Expand Iran Targets to "Areas and Groups of People" Not Previously Considered
 importance: 8
 actors:
 - Donald Trump
-- U.S. Department of State
-- U.S. Central Command
-- Pete Hegseth
-- Iran
 - Masoud Pezeshkian
+- Iran
 tags:
 - iran
 - war
 - operation-epic-fury
 - escalation
 - trump
-- evacuation
 - middle-east
 - civilian-impact
-sources:
-- title: "Trump warns Iran 'will be hit very hard' as war enters second week"
-  url: https://www.npr.org/2026/03/07/nx-s1-5739242/iran-war-oil-trump-israel-spain-economy-one-week
-  outlet: NPR
-  date: '2026-03-07'
-  tier: 1
-- title: "Trump says no deal with Iran to end war without 'unconditional surrender'"
-  url: https://www.cnbc.com/2026/03/06/trump-iran-oil-surrender.html
-  outlet: CNBC
-  date: '2026-03-06'
-  tier: 1
-- title: "Iran War Live: Trump Says Iran Will Be Hit 'Very Hard' Today"
-  url: https://www.newsweek.com/iran-war-live-president-trump-demand-unconditional-surrender-11638304
-  outlet: Newsweek
-  date: '2026-03-07'
-  tier: 2
-- title: "Iran war: Iran vows it won't surrender as U.S.-Israeli conflict enters second week"
-  url: https://www.cnbc.com/2026/03/07/not-slowing-down-one-week-on-us-israeli-strikes-on-iran-continue.html
-  outlet: CNBC
-  date: '2026-03-07'
-  tier: 1
-- title: "Iran war updates: Trump vows hard strikes; Tehran says will not surrender"
-  url: https://www.aljazeera.com/news/liveblog/2026/3/7/iran-war-live-trump-says-no-deal-with-iran-until-unconditional-surrender
-  outlet: Al Jazeera
-  date: '2026-03-07'
-  tier: 2
-- title: Iran is 'confident' it could counter a U.S. ground invasion, foreign minister says
-  url: https://www.nbcnews.com/world/iran/iran-foreign-minister-interview-rcna261920
-  outlet: NBC News
-  date: '2026-03-07'
-  tier: 1
 status: confirmed
 capture_lanes:
 - Executive Power Expansion
 - Military Capture
+source_published_date: '2026-03-07'
+sources:
+- title: Trump warns Iran 'will be hit very hard' as war enters second week
+  url: https://www.npr.org/2026/03/07/nx-s1-5739242/iran-war-oil-trump-israel-spain-economy-one-week
+  outlet: NPR
+  date: '2026-03-07'
+  tier: 1
+- title: Iran, US presidents sign deal to extend ceasefire, reopen Strait of Hormuz
+  url: https://www.aljazeera.com/news/2026/6/17/iran-confirms-that-mou-has-been-signed-electronically-by-both-sides
+  outlet: Al Jazeera
+  date: '2026-06-17'
+  tier: 2
+corrections:
+- date: '2026-12-27'
+  was: The title and body led with the war's second week and a State Department evacuation of Americans from several countries, and left out the threat to widen targeting.
+  now: The entry now records the threat. The evacuation claim is removed as unsupported by the sources read.
+  why: NPR, March 7, 2026.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: Khamenei's death, six U.S. deaths, an Araghchi interview and a fractured Iranian leadership were summarized as that day's developments.
+  now: Removed. The Araghchi interview was published March 5.
+  why: NBC News, March 5, 2026.
+  found_by: editorial verification, 2026-12-27
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: Saturday
+  qualifier: ''
+  span: President Trump escalated his rhetoric in a post on social media Saturday, saying Iran "will be hit very hard" and warned that the U.S. is weighing an expanded target list.
+  url: https://www.npr.org/2026/03/07/nx-s1-5739242/iran-war-oil-trump-israel-spain-economy-one-week
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: quote
+  value: Under serious consideration for complete destruction and certain death, because of Iran's bad behavior
+  qualifier: ''
+  span: '"Under serious consideration for complete destruction and certain death, because of Iran''s bad behavior," he wrote, "are areas and groups of people that were not considered for targeting up until this moment in time."'
+  url: https://www.npr.org/2026/03/07/nx-s1-5739242/iran-war-oil-trump-israel-spain-economy-one-week
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: quote
+  value: are areas and groups of people that were not considered for targeting up until this moment in time.
+  qualifier: ''
+  span: '"are areas and groups of people that were not considered for targeting up until this moment in time."'
+  url: https://www.npr.org/2026/03/07/nx-s1-5739242/iran-war-oil-trump-israel-spain-economy-one-week
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: quote
+  value: will be hit very hard
+  qualifier: ''
+  span: saying Iran "will be hit very hard" and warned that the U.S. is weighing an expanded target list
+  url: https://www.npr.org/2026/03/07/nx-s1-5739242/iran-war-oil-trump-israel-spain-economy-one-week
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: quote
+  value: was only made because of the relentless U.S. and Israeli attack.
+  qualifier: ''
+  span: Trump claimed Iran's promise to stop attacking its neighbors "was only made because of the relentless U.S. and Israeli attack."
+  url: https://www.npr.org/2026/03/07/nx-s1-5739242/iran-war-oil-trump-israel-spain-economy-one-week
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: figure
+  value: More than 1,300
+  qualifier: more than
+  span: More than 1,300 people in Iran have been killed as a result of the ongoing fighting, according to the Iranian Red Crescent Society.
+  url: https://www.npr.org/2026/03/07/nx-s1-5739242/iran-war-oil-trump-israel-spain-economy-one-week
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: date
+  value: April 8
+  qualifier: ''
+  span: a temporary ceasefire suspended much of the most intense fighting on April 8
+  url: https://www.aljazeera.com/news/2026/6/17/iran-confirms-that-mou-has-been-signed-electronically-by-both-sides
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
 ---
 
-As the U.S.-Israeli war on Iran entered its second week on March 7, 2026, President Trump declared that Iran "will be hit very hard" and refused to consider any diplomatic resolution short of what he described as unconditional surrender. The U.S. State Department simultaneously moved to evacuate American citizens from multiple Middle Eastern countries, reflecting growing concern that the conflict was spreading beyond initial boundaries and putting civilians at risk across the region.
+On Saturday, one week into the war, President Trump wrote on social media that Iran "will be hit very hard" and that the United States was weighing a wider target list.
 
-The cumulative military toll by week's end was significant: U.S. Central Command had conducted more than 3,000 strikes inside Iran; 43 Iranian ships had been damaged or destroyed; Iranian ballistic and missile attacks on U.S. and allied positions had been reduced by approximately 90 percent according to Pentagon claims; and Khamenei, Iran's supreme leader, had been killed in the opening strikes. Six U.S. service members had been killed in the conflict, and Iranian strikes on neighboring countries had produced casualties in Israel, Lebanon, and Gulf states.
+"Under serious consideration for complete destruction and certain death, because of Iran's bad behavior," he wrote, "are areas and groups of people that were not considered for targeting up until this moment in time."
 
-Iranian Foreign Minister Abbas Araghchi, in an interview with NBC News, stated that Iran was "confident" it could counter a U.S. ground invasion, calling it a "big disaster" for American forces. The comment reflected the Iranian government's awareness that while its conventional military had been severely degraded, the prospect of a ground invasion — which the Trump administration had not announced — would shift the conflict into terrain where conventional air and naval superiority would be less decisive.
+The post came shortly after Iranian President Masoud Pezeshkian apologized to neighboring countries for firing on them. Trump claimed that Iran's promise to stop "was only made because of the relentless U.S. and Israeli attack."
 
-Global economic effects were becoming pronounced. Oil markets had been volatile since the first strikes, with significant disruption to shipping in the Persian Gulf and Arabian Sea. The conflict's expansion into a second week with no defined endgame, no diplomatic channel, and an Iranian leadership that was fractured between civilian officials willing to explore de-escalation and an IRGC operating with considerable autonomy set the conditions for an extended and potentially wider war.
+More than 1,300 people in Iran had been killed by then, according to the Iranian Red Crescent Society.
+
+A temporary ceasefire suspended much of the fighting on April 8.

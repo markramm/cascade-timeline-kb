@@ -2,15 +2,14 @@
 type: timeline_event
 id: 2026-03-05--us-targets-iran-space-capabilities-natanz
 date: '2026-03-05'
-title: U.S. Strikes Target Iran's Space and Remaining Nuclear Infrastructure as Campaign Enters Second Week
-importance: 8
+title: CENTCOM Commander Says U.S. Struck Iran's Space Operations and Hit a Drone Carrier
+importance: 7
 actors:
-- U.S. Central Command
-- U.S. Department of Defense
+- Brad Cooper
 - Pete Hegseth
+- U.S. Central Command
 - Iran
 - International Atomic Energy Agency
-- Israel Defense Forces
 tags:
 - iran
 - war
@@ -20,42 +19,53 @@ tags:
 - centcom
 - iaea
 - military-strikes
+status: reported
+capture_lanes:
+- Executive Power Expansion
+- Military Capture
 sources:
 - title: U.S. targeting Iran's space capabilities early into Operation Epic Fury
   url: https://defensescoop.com/2026/03/05/operation-epic-fury-targeting-iran-space-capabilities/
   outlet: DefenseScoop
   date: '2026-03-05'
   tier: 2
-- title: US-Israeli strikes hit Iran's missile, nuclear, political, and repression sites
-  url: https://www.fdd.org/analysis/2026/03/03/us-israeli-strikes-hit-irans-missile-nuclear-political-and-repression-sites/
-  outlet: Foundation for Defense of Democracies
+- title: IAEA confirms buildings damaged at Iran's Natanz nuclear facility
+  url: https://www.aljazeera.com/news/2026/3/3/iaea-confirms-some-damage-to-irans-natanz-nuclear-facility
+  outlet: Al Jazeera
   date: '2026-03-03'
-  tier: 3
-- title: "3,000 strikes, 43 ships hit: US operations against Iran by the numbers"
+  tier: 2
+- title: '3,000 strikes, 43 ships hit: US operations against Iran by the numbers'
   url: https://breakingdefense.com/2026/03/2000-strikes-30-ships-down-us-operations-against-iran-by-the-numbers/
   outlet: Breaking Defense
   date: '2026-03-06'
   tier: 2
-- title: US and Israel attacking Iran at 'record pace', war monitor says
-  url: https://www.aljazeera.com/news/2026/3/6/us-and-israel-attacking-iran-at-record-pace-war-monitor-says
-  outlet: Al Jazeera
-  date: '2026-03-06'
-  tier: 2
-- title: US has destroyed Iranian 'drone carrier,' CENTCOM commander says
-  url: https://www.navytimes.com/news/2026/03/05/us-has-destroyed-iranian-drone-carrier-centcom-commander-says/
-  outlet: Navy Times
-  date: '2026-03-05'
-  tier: 2
-status: confirmed
-capture_lanes:
-- Executive Power Expansion
-- Military Capture
+corrections:
+- date: '2026-12-27'
+  was: CENTCOM targeted satellite launch facilities and rocket research sites.
+  now: Cooper described the target only as Iran's space operations and gave no further details.
+  why: DefenseScoop, March 5, 2026.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: The war was entering its second week, and more than 3,000 U.S. and Israeli strikes had been made.
+  now: March 5 was the sixth day of the operation. The figure of more than 3,000 targets was a U.S. figure.
+  why: DefenseScoop, March 5, and Breaking Defense, March 6, 2026.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: The U.S. had destroyed the drone carrier.
+  now: Cooper said on March 5 that U.S. forces had hit it and that it was on fire.
+  why: DefenseScoop, March 5, 2026.
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: The entry reported a destroyed site called Min Zadai, analysts' warnings, and an Intercept report on postwar planning.
+  now: 'These are removed: none was supported by a source that could be read.'
+  why: The cited FDD page was not readable; no Intercept source was listed.
+  found_by: editorial verification, 2026-12-27
 ---
 
-As Operation Epic Fury entered its second week, U.S. Central Command expanded the target set beyond Iran's navy and ballistic missile infrastructure to include Iran's space program and dual-use aerospace capabilities. DefenseScoop reported on March 5 that CENTCOM had targeted Iranian satellite launch facilities, rocket research sites, and associated infrastructure, reflecting a campaign strategy aimed at comprehensively degrading any Iranian capability that could eventually support long-range strike or weapons delivery systems.
+On Thursday, March 5, 2026, Adm. Brad Cooper, the commander of U.S. Central Command, said at a briefing in Tampa with Defense Secretary Pete Hegseth that U.S. forces had attacked Iran's space operations. No further details of the target were given.
 
-By March 5-6, the cumulative scale of the campaign had grown to more than 3,000 U.S. and Israeli strikes inside Iran, with 43 Iranian ships damaged or destroyed. The International Atomic Energy Agency confirmed that entrance buildings at Iran's underground Natanz Fuel Enrichment Plant had been damaged in earlier strikes, though the agency reported no additional impacts on the main underground facility and no radiological effects. A separate facility identified by Israeli officials as an underground nuclear weapons site called Min Zadai had reportedly been destroyed in strikes on March 3.
+Cooper also said U.S. forces had by then sunk or destroyed over 30 Iranian ships. "And in just the last few hours, we hit an Iranian drone carrier." He said Iran's ballistic missile attacks had fallen 90% since day one and its drone attacks 83%.
 
-The CENTCOM commander separately announced that the U.S. had destroyed an Iranian "drone carrier" vessel — a ship configured to launch and recover unmanned aerial vehicles in the Persian Gulf and Arabian Sea — representing a significant blow to Iran's ability to project drone power beyond its borders at range.
+The next day, the U.S. said it had hit more than 3,000 targets.
 
-Hegseth stated that the U.S. and Israel would achieve "complete, uncontested control" of Iranian airspace "under a week." Independent military analysts cautioned that while Iranian conventional military capabilities had been severely degraded, the IRGC retained dispersed assets and the conflict showed no clear trajectory toward a defined end state. The Intercept reported that sources briefed on the war were uncertain that any post-conflict governance framework for Iran had been developed by the administration.
+Separately, the International Atomic Energy Agency had said on Tuesday of that week that it had confirmed damage to entrance buildings at the underground fuel enrichment plant at Natanz. "No radiological consequence expected and no additional impact detected at FEP itself," the agency said. It said the plant had been "severely damaged" in the war the year before.
