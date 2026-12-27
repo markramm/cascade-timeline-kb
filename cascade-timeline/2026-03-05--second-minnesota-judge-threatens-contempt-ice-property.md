@@ -1,52 +1,188 @@
 ---
-type: timeline_event
-id: 2026-03-05--second-minnesota-judge-threatens-contempt-ice-property
-date: '2026-03-05'
-title: Second Minnesota Federal Judge Threatens Contempt Against Feds Over ICE Detainees'
-  Missing Property
+type: "timeline_event"
+id: "2026-03-05--second-minnesota-judge-threatens-contempt-ice-property"
+date: "2026-03-05"
+title: "Second Minnesota Judge, John Tunheim, Threatens Contempt Over ICE Detainees' Missing Property"
 importance: 8
+status: "confirmed"
 actors:
-- U.S. Immigration and Customs Enforcement
-- U.S. Department of Justice
-- Patrick Schiltz
-- Jeffrey Bryan
+- "John Tunheim"
+- "Daniel Rosen"
+- "U.S. Immigration and Customs Enforcement"
+- "U.S. Department of Justice"
 tags:
-- contempt-of-court
-- rule-of-law-crisis
-- ice-violations
-- immigration-enforcement
-- judicial-defiance
-- institutional-accountability
-sources:
-- title: Second judge threatens feds with contempt over ICE detainees' missing property
-  url: https://www.mprnews.org/story/2026/03/05/second-judge-threatens-feds-with-contempt-over-ice-detainees-missing-property
-  outlet: MPR News
-  date: '2026-03-05'
-  tier: 2
-- title: Judges blast ICE for violating court orders in Minnesota, threaten contempt
-  url: https://www.courthousenews.com/judges-blast-ice-for-violating-court-orders-in-minnesota-threaten-contempt/
-  outlet: Courthouse News Service
-  date: '2026-03-05'
-  tier: 2
-status: confirmed
+- "contempt-of-court"
+- "ice-violations"
+- "immigration-enforcement"
+- "operation-metro-surge"
+- "identity-documents"
 capture_lanes:
-- Judicial Capture
-- Executive Power Expansion
-- Democratic Erosion
+- "Judicial Capture"
+- "Executive Defiance of Courts"
+event_date_claim: "c1"
+verification: "source-verified"
+related:
+- "2026-03-03--judge-bryan-contempt-hearing-ice-property-us-attorney-rosen"
+- "2026-03-06--tunheim-orders-ice-replace-eads-free-and-pay-ftca-claims-jbco-v-bondi"
+sources:
+- title: "Second judge threatens feds with contempt over ICE detainees' missing property"
+  url: "https://www.mprnews.org/story/2026/03/05/second-judge-threatens-feds-with-contempt-over-ice-detainees-missing-property"
+  outlet: "MPR News"
+  date: "2026-03-05"
+  tier: 1
+- title: "Second judge questions U.S. attorney on failure to return vital items to ICE detainees"
+  url: "https://sahanjournal.com/public-safety/minnesota-contempt-hearing-attorney-daniel-rosen-ice/"
+  outlet: "Sahan Journal"
+  date: "2026-03-05"
+  tier: 2
+- title: "Judge orders feds to return ICE detainees' missing property within 30 days"
+  url: "https://www.mprnews.org/story/2026/03/07/judge-orders-feds-to-return-ice-detainees-missing-property-within-30-days"
+  outlet: "MPR News"
+  date: "2026-03-07"
+  tier: 1
+corrections:
+- date: "2026-12-27"
+  was: "The entry did not name the second judge and listed Chief Judge Patrick Schiltz among the actors."
+  now: "The judge was John Tunheim."
+  why: "MPR News; Sahan Journal"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry said the Minnesota bench had a coordinated posture, recited Schiltz’s separate warning and a New Jersey dispute, and said some property was permanently lost after mass seizures of cash, clothing and jewelry."
+  now: "Cut as not carried by the sources on this hearing."
+  why: "Cited sources reread"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry left out the government’s response and what the judge did next."
+  now: "Added Rosen’s promise and argument and the March 6 order."
+  why: "MPR News; Sahan Journal"
+  found_by: "research worker i, tick 1227a"
+claims:
+- id: "c1"
+  type: "date"
+  value: "March 5, 2026"
+  qualifier: ""
+  span: "March 5, 2026 7:30 PM"
+  url: "https://www.mprnews.org/story/2026/03/05/second-judge-threatens-feds-with-contempt-over-ice-detainees-missing-property"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c2"
+  type: "posture"
+  value: "five cases"
+  qualifier: ""
+  span: "Immigration and Customs Enforcement (ICE) officials on Thursday to answer for five cases in which people were released from immigration custody without their personal property, including critical documents needed to drive and work."
+  url: "https://sahanjournal.com/public-safety/minnesota-contempt-hearing-attorney-daniel-rosen-ice/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c3"
+  type: "posture"
+  value: "two days after"
+  qualifier: ""
+  span: "The hearing came two days after Rosen was grilled by U.S."
+  url: "https://sahanjournal.com/public-safety/minnesota-contempt-hearing-attorney-daniel-rosen-ice/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c4"
+  type: "posture"
+  value: "not threatening to hold Rosen in contempt personally"
+  qualifier: ""
+  span: "District Judge John Tunheim is not threatening to hold Rosen in contempt personally, but he ordered him to appear in court Thursday afternoon after lawyers for former immigration detainees said that they’ve had difficulty communicating with the U.S."
+  url: "https://www.mprnews.org/story/2026/03/05/second-judge-threatens-feds-with-contempt-over-ice-detainees-missing-property"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c5"
+  type: "posture"
+  value: "still weighing a civil contempt of court charge"
+  qualifier: ""
+  span: "Tunheim did not issue a ruling Thursday afternoon, but said he is still weighing a civil contempt of court charge and will set a deadline to ensure the government compensates people whose property is lost."
+  url: "https://sahanjournal.com/public-safety/minnesota-contempt-hearing-attorney-daniel-rosen-ice/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c6"
+  type: "quote"
+  value: "I am serious about this, I want to get this over with"
+  qualifier: ""
+  span: "“I am serious about this, I want to get this over with,”"
+  url: "https://sahanjournal.com/public-safety/minnesota-contempt-hearing-attorney-daniel-rosen-ice/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c7"
+  type: "quote"
+  value: "inexcusable"
+  qualifier: ""
+  span: "Tunheim said, adding that the lack of communication from the government in the cases has been “inexcusable.”"
+  url: "https://sahanjournal.com/public-safety/minnesota-contempt-hearing-attorney-daniel-rosen-ice/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c8"
+  type: "quote"
+  value: "I don’t believe there’s any coercive remedy that will actually speed up that search"
+  qualifier: ""
+  span: "“I don’t believe there’s any coercive remedy that will actually speed up that search,” the U.S."
+  url: "https://www.mprnews.org/story/2026/03/05/second-judge-threatens-feds-with-contempt-over-ice-detainees-missing-property"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c9"
+  type: "posture"
+  value: "replace missing personal items taken from detainees or pay compensation"
+  qualifier: ""
+  span: "Immigration and Customs Enforcement would replace missing personal items taken from detainees or pay compensation to them."
+  url: "https://www.mprnews.org/story/2026/03/05/second-judge-threatens-feds-with-contempt-over-ice-detainees-missing-property"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c10"
+  type: "quote"
+  value: "We have no faith that the government will be able to follow through on these representations"
+  qualifier: ""
+  span: "“We have no faith that the government will be able to follow through on these representations,” attorney Mary Kaczorek said."
+  url: "https://sahanjournal.com/public-safety/minnesota-contempt-hearing-attorney-daniel-rosen-ice/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c11"
+  type: "quote"
+  value: "not the appropriate action yet"
+  qualifier: ""
+  span: "District Judge John Tunheim stopped short of holding the government in contempt for refusing to return the property – including identification and work permits – to former detainees, saying it was “not the appropriate action yet.”"
+  url: "https://www.mprnews.org/story/2026/03/07/judge-orders-feds-to-return-ice-detainees-missing-property-within-30-days"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c12"
+  type: "date"
+  value: "April 6"
+  qualifier: ""
+  span: "April 6 hearing, though he did not specify which officials would have to pay civil fines."
+  url: "https://www.mprnews.org/story/2026/03/07/judge-orders-feds-to-return-ice-detainees-missing-property-within-30-days"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
 ---
 
-On March 5, 2026, a second federal judge in Minnesota issued contempt threats against federal immigration authorities over the government's failure to return property seized from ICE detainees who had been released under court orders. The development came two days after U.S. District Judge Jeffrey Bryan had convened a widely reported contempt hearing against Minnesota U.S. Attorney Daniel Rosen on the same property issue, and signaled that the judicial resistance to ICE noncompliance was broader than a single courtroom confrontation.
+U.S. District Judge John Tunheim questioned U.S. Attorney Daniel Rosen on March 5, 2026, about property that ICE had not returned to people released from immigration detention. Tunheim had ordered Rosen and ICE officials to answer for five cases. It was Rosen's second such hearing that week, two days after a similar one before U.S. District Judge Jeffrey Bryan.
 
-## Pattern of Contempt Threats Across the Minnesota Bench
+MPR News reported that Tunheim was not threatening to hold Rosen in contempt personally. Sahan Journal reported that the judge was still weighing civil contempt. "I am serious about this, I want to get this over with," Tunheim said. He called the government's lack of communication "inexcusable."
 
-The Minnesota federal judiciary had by early March 2026 developed a coordinated posture of escalating pressure on the executive branch. Chief U.S. District Judge Patrick Schiltz had previously warned that ICE had violated court orders in at least 96 cases across 74 individual proceedings since January 1, 2026, and had declared the situation "an extraordinary constitutional moment" with "no parallel in the history of the United States." Schiltz's warnings addressed ICE's failure to hold bond hearings and comply with release orders; Bryan's proceedings targeted the separate but related failure to return seized personal property.
+Rosen promised that ICE would replace missing items or pay compensation. He argued against contempt, saying, "I don’t believe there’s any coercive remedy that will actually speed up that search." One of the released people's lawyers said, "We have no faith that the government will be able to follow through on these representations."
 
-The emergence of a second judge issuing contempt threats over the property issue — in cases independent of Bryan's consolidated docket — indicated that the noncompliance was systemic across ICE's operational footprint in the district, not confined to the specific cases Bryan had consolidated.
-
-## The Property Issue
-
-ICE's enforcement surge had resulted in the mass seizure of personal property from detained immigrants. When courts ordered detainees released, the government in many cases failed to return the seized items — in some instances for weeks, and in a small number of cases permanently. The items included identification documents, immigration paperwork, phones, cash, clothing, and jewelry. The property seizures compounded the harm of unlawful detention by leaving released individuals without the means to travel, communicate, or establish their immigration status.
-
-## Significance
-
-The fact that two federal judges on the same district court were simultaneously threatening contempt against federal officials over related but distinct categories of ICE noncompliance illustrated the breadth of the institutional breakdown. The contempt proceedings were not isolated docket disputes; they represented the federal judiciary's attempt, through its available institutional tools, to impose individual consequences on named executive branch officials for what judges in both Minnesota and New Jersey characterized as a pattern of willful noncompliance — noncompliance that, as Schiltz had noted, had no known precedent in U.S. legal history.
+The next day, Tunheim ruled that contempt was "not the appropriate action yet." He said he would levy contempt charges and daily civil fines if the government had not complied by an April 6 hearing. See [[2026-03-06--tunheim-orders-ice-replace-eads-free-and-pay-ftca-claims-jbco-v-bondi]].

@@ -1,54 +1,231 @@
 ---
-type: timeline_event
-id: 2026-03-10--leavenworth-commission-4-1-permit-corecivic-ice-detention-reopening
-date: '2026-03-10'
-title: "Leavenworth Commission Votes 4-1 to Let CoreCivic Reopen the Prison a Judge Called a 'Hellhole'"
+type: "timeline_event"
+id: "2026-03-10--leavenworth-commission-4-1-permit-corecivic-ice-detention-reopening"
+date: "2026-03-10"
+title: "Leavenworth Commission Votes 4 to 1 to Let CoreCivic Reopen the Prison a Judge Called a 'Hellhole'"
 importance: 8
-status: confirmed
-lane: immigration-detention
-tags:
-  - immigration-detention
-  - private-prisons
-  - corecivic
-  - local-government
-  - kansas
-  - community-resistance
+status: "confirmed"
 actors:
-  - CoreCivic
-  - Leavenworth City Commission
-  - U.S. Immigration and Customs Enforcement
-  - Marcia Levering
-sources:
-  - title: "Leavenworth officials approve permit for CoreCivic to reopen prison after agonizing yearlong fight"
-    url: https://kansasreflector.com/2026/03/11/leavenworth-officials-approve-permit-for-corecivic-to-reopen-prison-after-agonizing-yearlong-fight/
-    publisher: Kansas Reflector
-    date: '2026-03-11'
-    tier: 1
-  - title: "ICE detention center in Kansas can open after Leavenworth granted a private prison company's permit"
-    url: https://www.kcur.org/politics-elections-and-government/2026-03-10/ice-detention-center-in-kansas-can-open-after-leavenworth-granted-a-private-prison-companys-permit
-    publisher: KCUR
-    date: '2026-03-10'
-    tier: 1
-  - title: "ICE Revives Former Hellhole Prison — And Hires the Same Company To Run It"
-    url: https://theintercept.com/2026/09/18/leavenworth-kansas-corecivic-prison-ice-staffing/
-    publisher: The Intercept
-    date: '2026-09-18'
-    tier: 1
+- "CoreCivic"
+- "Leavenworth City Commission"
+- "U.S. Immigration and Customs Enforcement"
+- "Julie Robinson"
+tags:
+- "immigration-detention"
+- "private-prisons"
+- "corecivic"
+- "local-government"
+- "kansas"
+- "community-resistance"
+capture_lanes:
+- "Corporate Capture"
+- "Immigration System Capture"
+event_date_claim: "c1"
+verification: "source-verified"
+lane: "immigration-detention"
 related_events:
-  - 2025-10-01--corecivic-wins-300-million-ice-contracts
-  - 2026-08-04--corecivic-536m-contract-reopen-appleton-mn-prairie-correctional
-  - 2026-07-20--ice-private-prison-acquisition-14-sites-rfei-2026
-  - 2026-05-27--ap-investigation-ice-detention-suicides-record-fy-pace-corecivic-geo-facilities
+- "2025-10-01--corecivic-wins-300-million-ice-contracts"
+- "2026-08-04--corecivic-536m-contract-reopen-appleton-mn-prairie-correctional"
+- "2026-08-04--corecivic-sells-prairie-appleton-and-midwest-leavenworth-to-dhs-734m-sec-filings"
 coverage:
-  - daily-capture-reports/feed/2026-03-10--leavenworth-corecivic-ice-hellhole-revived.md
+- "daily-capture-reports/feed/2026-03-10--leavenworth-corecivic-ice-hellhole-revived.md"
+sources:
+- title: "ICE detention center in Kansas can open after Leavenworth granted a private prison company’s permit"
+  url: "https://www.kcur.org/politics-elections-and-government/2026-03-10/ice-detention-center-in-kansas-can-open-after-leavenworth-granted-a-private-prison-companys-permit"
+  outlet: "KCUR"
+  date: "2026-03-10"
+  tier: 1
+- title: "ICE Revives Former “Hellhole” Prison — And Hires the Same Company To Run It"
+  url: "https://theintercept.com/2026/09/18/leavenworth-kansas-corecivic-prison-ice-staffing/"
+  outlet: "The Intercept"
+  date: "2026-09-18"
+  tier: 2
+- title: "Leavenworth's for-profit ICE detention center under scrutiny from new community board"
+  url: "https://www.kcur.org/politics-elections-and-government/2026-05-06/leavenworths-for-profit-ice-detention-center-under-scrutiny-from-new-community-board"
+  outlet: "KCUR"
+  date: "2026-05-06"
+  tier: 1
+- title: "CoreCivic Form 8-K, sale of Midwest Regional Reception Center"
+  url: "https://www.sec.gov/Archives/edgar/data/1070985/000119312526335068/d174637d8k.htm"
+  outlet: "SEC EDGAR"
+  date: "2026-08-04"
+  tier: 1
+corrections:
+- date: "2026-12-27"
+  was: "The entry gave a planned capacity of 1,104 and a May population of roughly 250 with no readable source."
+  now: "Cut the 1,104 figure; the facility held 249 detainees in early May, and CoreCivic’s filing calls it a 1,033-bed center."
+  why: "KCUR; SEC 8-K"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry called CoreCivic the county’s largest available employer and drew conclusions about what a local veto is worth and a pattern of reopenings without fixes."
+  now: "Cut: no cited source states these."
+  why: "Cited sources reread"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry carried internal capture notes and named a private person injured in a 2021 attack."
+  now: "Removed: the notes were not reporting, and the attack is not part of the vote."
+  why: "Editorial rule on private people"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry did not mention the later sale."
+  now: "Added that CoreCivic sold the facility to DHS in August 2026."
+  why: "SEC 8-K; The Intercept"
+  found_by: "research worker i, tick 1227a"
+claims:
+- id: "c1"
+  type: "date"
+  value: "March 10, 2026"
+  qualifier: ""
+  span: "Published March 10, 2026 at 10:21 PM CDT"
+  url: "https://www.kcur.org/politics-elections-and-government/2026-03-10/ice-detention-center-in-kansas-can-open-after-leavenworth-granted-a-private-prison-companys-permit"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c2"
+  type: "posture"
+  value: "Four out of five city commissioners voted"
+  qualifier: ""
+  span: "Four out of five city commissioners voted to grant CoreCivic’s application for a special use permit."
+  url: "https://www.kcur.org/politics-elections-and-government/2026-03-10/ice-detention-center-in-kansas-can-open-after-leavenworth-granted-a-private-prison-companys-permit"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c3"
+  type: "figure"
+  value: "4 to 1"
+  qualifier: ""
+  span: "The City Commission granted final approval on March 10 by a vote of 4 to 1."
+  url: "https://theintercept.com/2026/09/18/leavenworth-kansas-corecivic-prison-ice-staffing/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c4"
+  type: "posture"
+  value: "not a vote on federal immigration policy"
+  qualifier: ""
+  span: "“It is not a vote on federal immigration policy."
+  url: "https://www.kcur.org/politics-elections-and-government/2026-03-10/ice-detention-center-in-kansas-can-open-after-leavenworth-granted-a-private-prison-companys-permit"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c5"
+  type: "posture"
+  value: "after a year of legal wrangling and public outcry"
+  qualifier: ""
+  span: "LEAVENWORTH, Kansas — This historic Kansas prison town will allow CoreCivic to hold federal immigration detainees after a year of legal wrangling and public outcry from opponents."
+  url: "https://www.kcur.org/politics-elections-and-government/2026-03-10/ice-detention-center-in-kansas-can-open-after-leavenworth-granted-a-private-prison-companys-permit"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c6"
+  type: "quote"
+  value: "Tonight’s vote is about a special use permit"
+  qualifier: ""
+  span: "“Tonight’s vote is about a special use permit,” commissioner Holly Pittman said during the meeting."
+  url: "https://www.kcur.org/politics-elections-and-government/2026-03-10/ice-detention-center-in-kansas-can-open-after-leavenworth-granted-a-private-prison-companys-permit"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c7"
+  type: "figure"
+  value: "Well over 100"
+  qualifier: ""
+  span: "Well over 100 protesters gathered outside city hall, chanting and waving signs underneath a replica Statue of Liberty."
+  url: "https://www.kcur.org/politics-elections-and-government/2026-03-10/ice-detention-center-in-kansas-can-open-after-leavenworth-granted-a-private-prison-companys-permit"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c8"
+  type: "figure"
+  value: "$60 million"
+  qualifier: ""
+  span: "The company estimates its Leavenworth facility will bring in $60 million per year once it starts fulfilling its federal immigration contract."
+  url: "https://www.kcur.org/politics-elections-and-government/2026-03-10/ice-detention-center-in-kansas-can-open-after-leavenworth-granted-a-private-prison-companys-permit"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c9"
+  type: "posture"
+  value: "temporary injunction"
+  qualifier: ""
+  span: "In June 2025, a Leavenworth State District Court judge granted a temporary injunction barring CoreCivic from operating without a special use permit."
+  url: "https://theintercept.com/2026/09/18/leavenworth-kansas-corecivic-prison-ice-staffing/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c10"
+  type: "posture"
+  value: "closed later that year after a Biden executive order"
+  qualifier: ""
+  span: "The facility, which had long been plagued by overcrowding, chronic understaffing, and deadly violence, closed later that year after a Biden executive order against all private prison profiteering put its century-long run to an end."
+  url: "https://theintercept.com/2026/09/18/leavenworth-kansas-corecivic-prison-ice-staffing/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c11"
+  type: "quote"
+  value: "an absolute hell hole"
+  qualifier: ""
+  span: "Marshals Service contract, Kansas federal Judge Julie Robinson called the facility “an absolute hell hole.”"
+  url: "https://theintercept.com/2026/09/18/leavenworth-kansas-corecivic-prison-ice-staffing/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c12"
+  type: "date"
+  value: "Nine days after"
+  qualifier: ""
+  span: "Nine days after the city commission vote on March 10, CoreCivic reopened its doors and began housing ICE detainees."
+  url: "https://theintercept.com/2026/09/18/leavenworth-kansas-corecivic-prison-ice-staffing/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c13"
+  type: "figure"
+  value: "249"
+  qualifier: ""
+  span: "The 1,000-bed facility is currently holding 249 detainees."
+  url: "https://www.kcur.org/politics-elections-and-government/2026-05-06/leavenworths-for-profit-ice-detention-center-under-scrutiny-from-new-community-board"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c14"
+  type: "figure"
+  value: "$238.4 million"
+  qualifier: ""
+  span: "the Company sold to Buyer its 1,033-bed Midwest Regional Reception Center in Leavenworth, Kansas (the “Midwest Facility”) and certain related assets for an aggregate purchase price of approximately $238.4 million"
+  url: "https://www.sec.gov/Archives/edgar/data/1070985/000119312526335068/d174637d8k.htm"
+  read: "fetched"
+  source_kind: "primary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c15"
+  type: "posture"
+  value: "expects to keep operating"
+  qualifier: ""
+  span: "Last month, CoreCivic sold the facility to the Department of Homeland Security for $238.4 million, although it expects to keep operating the site under its existing ICE arrangement."
+  url: "https://theintercept.com/2026/09/18/leavenworth-kansas-corecivic-prison-ice-staffing/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
 ---
 
-The **Leavenworth City Commission** voted **4-1 on March 10, 2026** to grant **CoreCivic** a special-use permit to reopen its medium-security private prison in Leavenworth, Kansas as an ICE detention facility. The vote followed an hour of public comment in which speakers ran heavily against the reopening, at the end of what the Kansas Reflector called an "agonizing yearlong fight."  The facility had been closed in 2021 under a Biden executive order winding down federal private-prison contracts, after a federal judge described conditions there as a "hellhole." CoreCivic — the same operator — was rehired to run it. By May 2026 the facility held roughly **250 immigration detainees**, against a planned capacity of **1,104**. The Intercept's September 18 investigation centers the staffing record that produced the original characterization: guard **Marcia Levering** was severely burned at the facility in 2021 when an overwhelmed colleague accidentally released a high-risk prisoner.
+The Leavenworth, Kansas, City Commission voted 4 to 1 on March 10, 2026, to grant CoreCivic a special use permit to hold federal immigration detainees at its shuttered prison. The vote followed a year of legal wrangling and public outcry. Well over 100 protesters gathered outside city hall. Commissioner Holly Pittman said, "Tonight’s vote is about a special use permit," and not a vote on federal immigration policy. CoreCivic estimates the facility will bring it $60 million a year.
 
-A public-comment period running lopsidedly against a permit the commission granted anyway is the structure worth recording, and it is not a story about persuasion failing. Special-use permitting is the one point in this pipeline where a local body holds a genuine veto, which is precisely why the yearlong fight concentrated there — and the outcome shows what that veto is worth when the applicant is the county's largest available employer and the alternative is a vacant building. The reopening belongs to the wider reactivation of shuttered private capacity that the corpus has tracked through CoreCivic's $300M in ICE contracts ([[2025-10-01--corecivic-wins-300-million-ice-contracts]]), the $536M Appleton, Minnesota reopening ([[2026-08-04--corecivic-536m-contract-reopen-appleton-mn-prairie-correctional]]), and the 14-site private-prison acquisition RFEI ([[2026-07-20--ice-private-prison-acquisition-14-sites-rfei-2026]]). The pattern is consistent: facilities closed on documented conditions grounds are reopened by the same operators without the conditions record being addressed, in a procurement track where the closure reason is not a disqualifier.
+The city had sued to force CoreCivic through the permit process, and in June 2025 a state district judge temporarily barred the company from operating without a permit. The prison had closed in 2021 after a Biden executive order on private prisons. That year U.S. District Judge Julie Robinson called it "an absolute hell hole."
 
-*Dating note: the entry is dated to the March 10 commission vote — the operative event — not to the September 18 Intercept publication that resurfaced it.*
-
-**Named harm-subject:** Marcia Levering, the injured guard, is a **documented-act** entry for the victim-story index — the record establishes what happened to her, sourced through The Intercept, and she is a worker rather than a detainee, which places her in a different deployment category than the facility's detained population.
-
-*Sourcing note: the capture ledger reported the public-comment split as 42 speakers against and 3 in favor. Those specific counts could not be confirmed in any of the three cited sources on a full-text check, so they are not carried in this entry. The 4-1 commission vote is confirmed in the Kansas Reflector. Anyone needing the speaker counts should pull the March 10 commission minutes directly.*
+CoreCivic began taking ICE detainees nine days after the vote. The facility held 249 detainees in early May. In August, CoreCivic sold it to DHS for approximately $238.4 million and said it expected to keep operating it.

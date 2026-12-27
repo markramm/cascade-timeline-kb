@@ -2,43 +2,195 @@
 type: timeline_event
 id: 2026-03-16--ice-detained-journalist-rodriguez-granted-bond
 date: '2026-03-16'
-title: ICE-Detained Journalist Estefany Rodriguez Granted $10K Bond After 12 Days in Custody
+title: "Immigration Judge Grants $10,000 Bond to Detained Nashville Journalist Estefany Rodriguez"
 importance: 8
 actors:
-- Estefany Rodriguez
-- ICE
-- Nashville Noticias
+- "Estefany Rodriguez"
+- "ICE"
+- "Nashville Noticias"
+- "Eli Richardson"
 tags:
-- press-freedom
-- ice
-- journalist-detention
-- retaliation
+- "press-freedom"
+- "ice"
+- "journalist-detention"
+- "retaliation"
 sources:
-- title: Nashville Noticias reporter detained by ICE granted bond after two weeks in custody
-  url: https://tennesseelookout.com/2026/03/16/nashville-noticias-reporter-rodriguez-granted-bond/
-  outlet: Tennessee Lookout
+- title: "CPJ calls for Estefany Rodríguez’s release from ICE custody after immigration judge grants bond"
+  url: https://cpj.org/2026/03/cpj-calls-for-estefany-rodriguezs-release-from-ice-custody-after-immigration-judge-grants-bond/
+  outlet: "Committee to Protect Journalists"
   date: '2026-03-16'
   tier: 2
-- title: Lawyers argue ICE detained journalist in retaliation for immigration coverage
-  url: https://www.washingtonpost.com/immigration/2026/03/16/estefany-rodriguez-ice-detention-retaliation/
-  outlet: Washington Post
+- title: "Nashville Noticias reporter granted bond, but release may be delayed by ICE appeal"
+  url: https://www.newschannel5.com/news/newschannel-5-investigates/nashville-noticias-reporter-granted-bond-but-release-may-be-delayed-by-ice-appeal
+  outlet: "NewsChannel 5"
   date: '2026-03-16'
-  tier: 1
-- title: CPJ calls for immediate release of Nashville reporter detained by ICE
-  url: https://cpj.org/2026/03/cpj-calls-release-nashville-reporter-rodriguez/
-  outlet: Committee to Protect Journalists
+  tier: 2
+- title: "Nashville Journalist Estefany Rodríguez Granted Bond, But Not Released"
+  url: https://nashvillebanner.com/2026/03/16/ice-detention-nashville-journalist-estefany-rodriguez-bond/
+  outlet: "Nashville Banner"
   date: '2026-03-16'
+  tier: 2
+- title: "Nashville Journalist Estefany Rodríguez Released from Louisiana Detention Facility"
+  url: https://nashvillebanner.com/2026/03/19/estefany-rodriguez-ice-custody-bond-release/
+  outlet: "Nashville Banner"
+  date: '2026-03-19'
+  tier: 2
+- title: "Nashville journalist released from ICE custody after 16 days"
+  url: https://wpln.org/post/nashville-journalist-released-from-ice-custody-after-16-days/
+  outlet: "WPLN News"
+  date: '2026-03-19'
+  tier: 2
+- title: "Judge dismisses Nashville reporter’s petition against ICE"
+  url: https://www.wbko.com/2026/09/14/judge-dismisses-nashville-reporters-petition-against-ice-which-claimed-her-detention-was-illegal-retaliatory/
+  outlet: "WSMV via WBKO"
+  date: '2026-09-14'
   tier: 2
 status: confirmed
 capture_lanes:
-- Media Capture and Control
-- Immigration System Capture
+- "Media Capture and Control"
+- "Immigration System Capture"
+corrections:
+- date: '2026-12-27'
+  was: "She was detained while covering immigration enforcement operations, while visibly engaged in journalism, by agents who recognized her from her reporting."
+  now: "She was taken into custody on March 4 outside a gym. No source read says she was reporting at the time or that agents recognized her. Her lawyers allege retaliation; ICE lawyers denied it."
+  why: "https://www.wbko.com/2026/09/14/judge-dismisses-nashville-reporters-petition-against-ice-which-claimed-her-detention-was-illegal-retaliatory/"
+  found_by: editorial verification, 2026-12-27
+- date: '2026-12-27'
+  was: "ICE was considering an appeal of the bond, and the entry ended there."
+  now: "ICE did not appeal and she was released on March 19. A federal judge dismissed her petition on Sept. 9, 2026."
+  why: "https://nashvillebanner.com/2026/03/19/estefany-rodriguez-ice-custody-bond-release/"
+  found_by: editorial verification, 2026-12-27
+verification: source-verified
+event_date_claim: c1
+claims:
+- id: c1
+  type: date
+  value: "March 16, 2026"
+  qualifier: "order"
+  span: "Washington, D.C., March 16, 2026—The Committee to Protect Journalists welcomes Monday’s order to release on bond journalist Estefany Rodríguez"
+  url: https://cpj.org/2026/03/cpj-calls-for-estefany-rodriguezs-release-from-ice-custody-after-immigration-judge-grants-bond/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c2
+  type: figure
+  value: "$10,000"
+  qualifier: "bond"
+  span: "On Monday, an immigration judge ordered the journalist to be released on $10,000 bond, an unusually high amount."
+  url: https://cpj.org/2026/03/cpj-calls-for-estefany-rodriguezs-release-from-ice-custody-after-immigration-judge-grants-bond/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c3
+  type: date
+  value: "March 4"
+  qualifier: "taken into custody"
+  span: "who was taken into custody by ICE agents outside a gym on Murfreesboro Pike on March 4"
+  url: https://www.wbko.com/2026/09/14/judge-dismisses-nashville-reporters-petition-against-ice-which-claimed-her-detention-was-illegal-retaliatory/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c4
+  type: date
+  value: "March 12"
+  qualifier: ""
+  span: "before arriving at the South Louisiana ICE processing center on March 12"
+  url: https://nashvillebanner.com/2026/03/19/estefany-rodriguez-ice-custody-bond-release/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c5
+  type: attribution
+  value: "did not have a warrant"
+  qualifier: ""
+  span: "alleging that officers did not have a warrant when they arrested her. ICE officials have denied that argument"
+  url: https://wpln.org/post/nashville-journalist-released-from-ice-custody-after-16-days/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c6
+  type: attribution
+  value: "retaliating"
+  qualifier: ""
+  span: "Her attorneys have alleged that ICE is retaliating against Rodriguez for her reporting on immigration enforcement."
+  url: https://wpln.org/post/nashville-journalist-released-from-ice-custody-after-16-days/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c7
+  type: attribution
+  value: "overstayed"
+  qualifier: "ICE attorneys"
+  span: "ICE attorneys denied claims that Rodriguez was targeted for her reporting, saying that even though she had a valid work permit and applied for political asylum, she still overstayed her original visa."
+  url: https://www.newschannel5.com/news/newschannel-5-investigates/nashville-noticias-reporter-granted-bond-but-release-may-be-delayed-by-ice-appeal
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c8
+  type: attribution
+  value: "death threats"
+  qualifier: ""
+  span: "fled her native Colombia in 2021 after facing death threats in connection with her reporting"
+  url: https://cpj.org/2026/03/cpj-calls-for-estefany-rodriguezs-release-from-ice-custody-after-immigration-judge-grants-bond/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c9
+  type: attribution
+  value: "did not"
+  qualifier: ""
+  span: "ICE attorneys’ reserving their right to appeal, although they eventually did not"
+  url: https://nashvillebanner.com/2026/03/19/estefany-rodriguez-ice-custody-bond-release/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c10
+  type: date
+  value: "September 9"
+  qualifier: ""
+  span: "was dismissed by a judge on September 9"
+  url: https://www.wbko.com/2026/09/14/judge-dismisses-nashville-reporters-petition-against-ice-which-claimed-her-detention-was-illegal-retaliatory/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c11
+  type: quote
+  value: "mooted"
+  qualifier: ""
+  span: "has been mooted by (Rodriguez’s) release from that physical confinement"
+  url: https://www.wbko.com/2026/09/14/judge-dismisses-nashville-reporters-petition-against-ice-which-claimed-her-detention-was-illegal-retaliatory/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
+- id: c12
+  type: date
+  value: "March 19"
+  qualifier: ""
+  span: "Plus, she had already been released on March 19."
+  url: https://www.wbko.com/2026/09/14/judge-dismisses-nashville-reporters-petition-against-ice-which-claimed-her-detention-was-illegal-retaliatory/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-27'
 ---
 
-On March 16, 2026, an immigration judge granted a $10,000 bond to Estefany Rodriguez, a reporter for Nashville Noticias who had been detained by ICE on March 4 without a warrant while covering immigration enforcement operations in Nashville. The bond ruling came after Rodriguez had spent 12 days in federal custody, during which she was transferred to a detention facility in Louisiana far from her legal counsel and community.
+On March 16, 2026, an immigration judge ordered Estefany Rodriguez, a reporter for Nashville Noticias, released on a $10,000 bond. U.S. Immigration and Customs Enforcement, or ICE, had taken her into custody outside a Nashville gym on March 4. She was held in Alabama and moved to Louisiana on March 12.
 
-Rodriguez's lawyers argued that her detention was retaliatory — that ICE had targeted her specifically because of her journalism covering immigration enforcement in Nashville's Latino community. They presented evidence that Rodriguez had been identified by ICE agents who recognized her from her reporting, and that her detention occurred while she was visibly engaged in journalistic activity. ICE officials maintained that Rodriguez, a Colombian asylum seeker, was subject to routine immigration enforcement and that her occupation was irrelevant to the agency's actions.
+Her lawyers alleged that officers had no warrant and that ICE was retaliating against her for reporting on immigration enforcement. ICE denied that it lacked a warrant. ICE attorneys denied that she was targeted for her reporting and said she had overstayed her visa.
 
-Rodriguez had fled Colombia after receiving death threats related to her reporting there, and her asylum case was pending at the time of her detention. Her lawyers argued that detaining an asylum-seeking journalist who had fled persecution for her reporting — and then detaining her again in the United States for covering similar subject matter — represented a particularly egregious violation of press freedom norms. The case drew comparisons to the treatment of journalists in the authoritarian regimes that the United States had historically condemned.
+Rodriguez fled Colombia in 2021 after death threats connected to her reporting. She had applied for asylum in the United States.
 
-ICE was reportedly considering appealing the bond decision, which would have kept Rodriguez in custody pending further proceedings. Press freedom organizations including the Committee to Protect Journalists and Reporters Without Borders issued statements demanding her immediate release and calling the case emblematic of a broader pattern of immigration enforcement being used to intimidate journalists covering the administration's deportation campaign.
+ICE reserved the right to appeal the bond but did not do so. She was released on March 19 ([[2026-03-19--estefany-rodriguez-released-ice-custody]]).
+
+Her lawyers had also challenged the detention in federal court. U.S. District Judge Eli Richardson dismissed that petition on Sept. 9, 2026. He held that her release made the request for release moot, and that the other relief she sought was not properly sought.

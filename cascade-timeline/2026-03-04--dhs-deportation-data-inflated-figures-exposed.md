@@ -1,63 +1,132 @@
 ---
-type: timeline_event
-id: 2026-03-04--dhs-deportation-data-inflated-figures-exposed
-date: '2026-03-04'
-title: Internal ICE Data Exposes Vast Inflation in DHS Deportation Figures
+type: "timeline_event"
+id: "2026-03-04--dhs-deportation-data-inflated-figures-exposed"
+date: "2026-03-04"
+title: "Internal ICE Figures Reported by the Daily Caller Show 35,500 Judge-Ordered Deportations Since October, Against DHS Headline Totals"
 importance: 8
+status: "confirmed"
 actors:
-- Kristi Noem
-- U.S. Department of Homeland Security
-- U.S. Immigration and Customs Enforcement
+- "Kristi Noem"
+- "U.S. Department of Homeland Security"
+- "U.S. Immigration and Customs Enforcement"
 tags:
-- disinformation
-- government-data-manipulation
-- immigration-enforcement
-- institutional-corruption
-- propaganda
-- systematic-corruption
-sources:
-- title: 'SCOOP: There''s More Than Meets The Eye In Noem DHS'' Deportation Figures'
-  url: https://dailycaller.com/2026/03/04/scoop-ice-internal-data-deportations/
-  outlet: Daily Caller
-  date: '2026-03-04'
-  tier: 3
-- title: Internal Data Raises Questions About DHS Deportation Totals as Trump Administration
-    Expands Immigration Crackdown
-  url: https://yournews.com/2026/03/05/6592304/internal-data-raises-questions-about-dhs-deportation-totals-as-trump/
-  outlet: YourNews
-  date: '2026-03-05'
-  tier: 3
-- title: The Two Million Deportation Myth Explained
-  url: https://cmsny.org/two-million-deportation-myth-ice-enforcement-distorting-data/
-  outlet: Center for Migration Studies
-  date: '2026-03-04'
-  tier: 2
-- title: Is the government really deporting the 'worst of the worst'?
-  url: https://www.npr.org/2026/02/27/nx-s1-5720167/trump-ice-immigration-social-media-deportation-dhs-immigrants-detained-disputes
-  outlet: NPR
-  date: '2026-02-27'
-  tier: 1
-status: confirmed
+- "immigration-enforcement"
+- "government-data"
+- "transparency"
 capture_lanes:
-- Systematic Corruption
-- Media Capture
-- Executive Power Expansion
+- "Executive Power Expansion"
+- "Media Capture"
+event_date_claim: "c1"
+verification: "source-verified"
+related:
+- "2026-03-15--deportation-data-transparency-crisis"
+sources:
+- title: "SCOOP: There's More Than Meets The Eye In Noem DHS' Deportation Figures (syndicated copy)"
+  url: "https://www.aol.com/articles/scoop-more-meets-eye-noem-132312179.html"
+  outlet: "Daily Caller News Foundation via AOL"
+  date: "2026-03-04"
+  tier: 3
+- title: "SCOOP: There's More Than Meets The Eye In Noem DHS' Deportation Figures"
+  url: "https://dailycaller.com/2026/03/04/scoop-ice-internal-data-deportations/"
+  outlet: "Daily Caller"
+  date: "2026-03-04"
+  tier: 3
+corrections:
+- date: "2026-12-27"
+  was: "The title and text said the data exposed vast inflation and called it government statistical manipulation that systematically misled Congress, the press and the public."
+  now: "Cut: no cited source reaches that verdict, and the two totals count different things."
+  why: "Cited sources reread"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry said 85,000 was less than 13 percent of the publicly cited total."
+  now: "Cut: it compares a fiscal-year projection of judge-ordered removals with a broader total for a different period."
+  why: "Daily Caller News Foundation"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry added figures on detainees without criminal records, a 2,500 percent rise and a Minnesota Corrections dispute over a DHS website."
+  now: "Cut: not part of the reporting on the internal deportation figures."
+  why: "Cited sources reread"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry left out ICE’s response."
+  now: "Added that ICE declined to confirm or deny the figures and gave its own broader count."
+  why: "Daily Caller News Foundation"
+  found_by: "research worker i, tick 1227a"
+claims:
+- id: "c1"
+  type: "date"
+  value: "March 4, 2026"
+  qualifier: ""
+  span: "Updated Wed, March 4, 2026 at 2:10 PM UTC"
+  url: "https://www.aol.com/articles/scoop-more-meets-eye-noem-132312179.html"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c2"
+  type: "figure"
+  value: "35,500"
+  qualifier: ""
+  span: "Immigration and Customs Enforcement (ICE) conducted slightly over 35,500 deportations from Oct. 1, 2025 to late February, according to internal figures obtained by the Daily Caller News Foundation."
+  url: "https://www.aol.com/articles/scoop-more-meets-eye-noem-132312179.html"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c3"
+  type: "posture"
+  value: "order of removal by an immigration judge"
+  qualifier: ""
+  span: "Unlike publicly available figures that conflate deportation with border turnarounds and voluntary departures, the internal data only pertains to deportations of foreigners under an order of removal by an immigration judge. (RELATED: Notorious Trucking Industry Practice Under Spotlight As Deadly Crashes Pile Up)"
+  url: "https://www.aol.com/articles/scoop-more-meets-eye-noem-132312179.html"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c4"
+  type: "figure"
+  value: "85,000"
+  qualifier: ""
+  span: "At its current pace, ICE's Enforcement and Removal Operations (ERO) will have only deported slightly over 85,000 illegal migrants with final orders of removal by the end of fiscal year 2026."
+  url: "https://www.aol.com/articles/scoop-more-meets-eye-noem-132312179.html"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c5"
+  type: "figure"
+  value: "675,000"
+  qualifier: ""
+  span: "Homeland Security Secretary Kristi Noem declared in January that her department deported roughly 675,000 illegals in 2025."
+  url: "https://www.aol.com/articles/scoop-more-meets-eye-noem-132312179.html"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c6"
+  type: "posture"
+  value: "declined to confirm or deny"
+  qualifier: ""
+  span: "ICE declined to confirm or deny the validity of the internal deportation numbers in a statement to the DCNF."
+  url: "https://www.aol.com/articles/scoop-more-meets-eye-noem-132312179.html"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c7"
+  type: "figure"
+  value: "530,000"
+  qualifier: ""
+  span: "ICE removed nearly 530,000 non-citizens between Jan. 20, 2025 and March 1, which include returns and expulsions, according to information provided by the agency."
+  url: "https://www.aol.com/articles/scoop-more-meets-eye-noem-132312179.html"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
 ---
 
-Reporting on March 4, 2026 surfaced internal U.S. Immigration and Customs Enforcement data that revealed a dramatic gap between the deportation totals publicly claimed by the Department of Homeland Security and the operational reality of actual physical removals. DHS Secretary Kristi Noem had declared in January 2026 that her department had deported roughly 675,000 people in 2025. Internal ICE data told a sharply different story.
+The Daily Caller News Foundation reported on March 4, 2026, that ICE had carried out slightly over 35,500 deportations from October 1, 2025, to late February, according to internal figures it obtained. The outlet said the figures count only deportations under an immigration judge's order of removal. It projected that ICE's Enforcement and Removal Operations would deport slightly over 85,000 people with final orders by the end of fiscal year 2026.
 
-## The Gap Between Claims and Reality
+Homeland Security Secretary Kristi Noem had said in January that her department deported roughly 675,000 people in 2025. The figures measure different things. The outlet said publicly available figures combine deportations with border turnarounds and voluntary departures.
 
-ICE's internal Enforcement and Removal Operations (ERO) figures measured only physical removals of individuals following formal orders issued by immigration judges or through administrative proceedings — what the agency described as "deportation in the truest sense." At the pace documented in internal data, ICE's ERO division was projected to physically deport approximately 85,000 people with final removal orders by the end of fiscal year 2026 — a figure less than 13 percent of the publicly cited total.
-
-The discrepancy arose from how DHS constructed its public-facing deportation statistics. The administration's widely promoted numbers combined multiple enforcement categories: voluntary departures, expedited removals at the border, migrants turned back before official entry, and actual court-ordered deportations. By aggregating these legally and procedurally distinct outcomes into a single headline number, DHS created figures that dramatically overstated the scope of interior immigration removals.
-
-## Criminal Record Misrepresentation
-
-The data further undercut the administration's consistent claim that it was targeting the "worst of the worst." Internal figures showed that over 70 percent of individuals detained by ICE did not have criminal records. Among those arrested by ICE itself — as opposed to Border Patrol transfers — there had been a 2,500 percent surge in non-criminal detainees, from 945 on January 26, 2025, to 24,644 by January 7, 2026.
-
-The Minnesota Department of Corrections separately documented that dozens of individuals DHS listed on its public "Worst of the Worst" website had not been arrested as described, but had instead been transferred to ICE from state custody where they were already incarcerated — a categorization DHS applied to inflate the apparent severity of its enforcement targets. The department launched a dedicated webpage to "correct the Department of Homeland Security's repeated false claims."
-
-## Significance
-
-The exposure of inflated deportation data represented a textbook case of government statistical manipulation deployed in service of a political enforcement narrative. By constructing headline numbers that conflated voluntary and compelled departures, border encounters and interior removals, the Trump administration's DHS systematically misled Congress, the press, and the public about the actual scale and character of its deportation apparatus. The episode paralleled the administration's broader pattern of using institutional communications infrastructure to generate false impressions of operational achievement.
+ICE declined to confirm or deny the internal numbers. ICE told the outlet it had removed nearly 530,000 noncitizens from January 20, 2025, to March 1, 2026, a count that includes returns and expulsions.

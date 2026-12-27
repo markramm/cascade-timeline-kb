@@ -1,43 +1,171 @@
 ---
-type: timeline_event
-id: 2026-03-15--deportation-data-transparency-crisis
-date: '2026-03-15'
-title: AP and Washington Post Investigation Exposes Wildly Inconsistent DHS Deportation Numbers
+type: "timeline_event"
+id: "2026-03-15--deportation-data-transparency-crisis"
+date: "2026-03-15"
+title: "AP: Deportation Data Has Grown Less Reliable as DHS Totals Range From 622,000 to 700,000"
 importance: 8
+status: "confirmed"
 actors:
-- U.S. Department of Homeland Security
-- Associated Press
+- "U.S. Department of Homeland Security"
+- "U.S. Immigration and Customs Enforcement"
+- "Kristi Noem"
+- "Associated Press"
 tags:
-- immigration-enforcement
-- data-integrity
-- transparency
-- inflated-data
-sources:
-- title: DHS gave three different deportation numbers in three days
-  url: https://www.washingtonpost.com/immigration/2026/03/15/dhs-deportation-numbers-inconsistent/
-  outlet: Washington Post
-  date: '2026-03-15'
-  tier: 1
-- title: Analysis shows actual deportation figure closer to 400,000
-  url: https://www.chicagotribune.com/2026/03/15/ap-analysis-deportation-numbers-inflated/
-  outlet: Chicago Tribune
-  date: '2026-03-15'
-  tier: 1
-- title: "Immigration data has become 'functionally unavailable,' researchers say"
-  url: https://cmsny.org/publications/2026-deportation-data-transparency-crisis/
-  outlet: Center for Migration Studies of New York
-  date: '2026-03-15'
-  tier: 2
-status: confirmed
+- "immigration-enforcement"
+- "data-integrity"
+- "transparency"
 capture_lanes:
-- Immigration System Capture
-- Systematic Corruption
+- "Immigration System Capture"
+- "Executive Power Expansion"
+event_date_claim: "c1"
+verification: "source-verified"
+related:
+- "2026-03-04--dhs-deportation-data-inflated-figures-exposed"
+- "2026-07-21--ice-data-blackout-since-april-2026"
+sources:
+- title: "As Trump pushes deportations, immigration data becomes harder to find"
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  outlet: "Associated Press via KPRC"
+  date: "2026-03-15"
+  tier: 1
+corrections:
+- date: "2026-12-27"
+  was: "The title and text described a joint AP and Washington Post investigation."
+  now: "The reporting was by the Associated Press."
+  why: "AP story as carried by KPRC"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry said DHS gave three different totals in three days."
+  now: "The 675,000 and 622,000 figures were a day apart in January; 700,000 was testimony on March 4."
+  why: "AP"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry said the AP estimate used court records, charter flight manifests and receiving-country data and covered the whole administration."
+  now: "It was an analysis of ICE’s congressionally required removal figures over the first year."
+  why: "AP"
+  found_by: "research worker i, tick 1227a"
+- date: "2026-12-27"
+  was: "The entry said quarterly statistics published since 2003 had stalled, quoted a “functional blackout” and cited Washington Post, Chicago Tribune and Center for Migration Studies pages."
+  now: "Cut: AP does not carry these, and the cited pages could not be read."
+  why: "AP; fetch of the cited links returned errors"
+  found_by: "research worker i, tick 1227a"
+claims:
+- id: "c1"
+  type: "date"
+  value: "March 15, 2026"
+  qualifier: ""
+  span: "Published: March 15, 2026 at 7:02 AM"
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c2"
+  type: "posture"
+  value: "less reliable, carefully vetted data"
+  qualifier: ""
+  span: "For all the boasting, the administration has been releasing less reliable, carefully vetted data than its predecessors on a signature policy that has become one of the most contentious of Trump's second term."
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c3"
+  type: "figure"
+  value: "675,000"
+  qualifier: ""
+  span: "In a Jan. 20 news release, DHS said it had deported more than 675,000 people since Trump returned to the White House."
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c4"
+  type: "figure"
+  value: "622,000"
+  qualifier: ""
+  span: "A day later, in a second release, the department put the figure at 622,000."
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c5"
+  type: "figure"
+  value: "700,000"
+  qualifier: ""
+  span: "In congressional testimony March 4, Homeland Security Secretary Kristi Noem said the figure was 700,000."
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c6"
+  type: "figure"
+  value: "400,000"
+  qualifier: ""
+  span: "An Associated Press analysis of the figures put that number at roughly 400,000 over Trump's first year."
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c7"
+  type: "figure"
+  value: "2.2 million"
+  qualifier: ""
+  span: "DHS has said 2.2 million people who were in the U.S. illegally have gone home on their own, but the department has given no explanation for the count."
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c8"
+  type: "posture"
+  value: "have not been updated since early last year"
+  qualifier: ""
+  span: "But key enforcement metrics on its website have not been updated since early last year."
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c9"
+  type: "posture"
+  value: "latest data is from January 2025"
+  qualifier: ""
+  span: "Though intended for quarterly updates, the latest data is from January 2025."
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c10"
+  type: "posture"
+  value: "most recent visa issuance data is from August"
+  qualifier: ""
+  span: "The State Department’s most recent visa issuance data is from August."
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
+- id: "c11"
+  type: "quote"
+  value: "This is the most transparent Administration in history, we release new data multiple times a week and upon reporter request"
+  qualifier: ""
+  span: "“This is the most transparent Administration in history, we release new data multiple times a week and upon reporter request,” the department said in a statement."
+  url: "https://www.click2houston.com/news/politics/2026/03/15/as-trump-pushes-deportations-immigration-data-becomes-harder-to-find/"
+  read: "fetched"
+  source_kind: "secondary"
+  outcome: "verified"
+  checked: "2026-12-27"
 ---
 
-A joint investigation by the Associated Press and the Washington Post published on March 15, 2026, documented a crisis of data integrity at the Department of Homeland Security. Reporters found that DHS had publicly cited three different deportation figures over a span of just three days: 675,000, 622,000, and 700,000. None of these numbers were accompanied by methodology, time period specifications, or consistent definitions of what counted as a "deportation."
+The Associated Press reported on March 15, 2026, that the Trump administration had been releasing less reliable, carefully vetted data on immigration enforcement than its predecessors.
 
-The AP conducted its own independent analysis using available federal court records, airline manifests for ICE charter flights, and data from receiving countries. That analysis put the actual number of completed removals from the United States at approximately 400,000 since the start of the administration — a significant figure by historical standards but far below the numbers DHS was claiming. The discrepancy appeared to stem from the administration's practice of counting border turnaways, Title 42-style expulsions, and voluntary departures as "deportations," a definitional choice that inflated the figures substantially.
+DHS said in a January 20 news release that it had deported more than 675,000 people since Trump returned to the White House. A second release a day later put the figure at 622,000. Noem told Congress on March 4 that it was 700,000. An AP analysis of the removal figures that Congress requires ICE to release put the number at roughly 400,000 over Trump's first year. DHS also said 2.2 million people had left on their own, and AP reported that it gave no explanation for the count.
 
-The investigation also revealed that standard government data pipelines had gone dark. DHS's quarterly enforcement statistics, which had been published continuously since 2003 under administrations of both parties, had stalled at January 2025 data. The State Department had stopped publishing visa issuance data after August 2025. The Center for Migration Studies of New York described the situation as a "functional blackout" of immigration data that made independent analysis nearly impossible.
+Key enforcement metrics on the website of the Office of Homeland Security Statistics had not been updated since early 2025. The latest data on ICE's public dashboard was from January 2025. The State Department's newest visa issuance data was from August 2025.
 
-Despite the documented inconsistencies, DHS spokesperson continued to describe the administration as "the most transparent in history" on immigration enforcement. The administration pointed to the president's social media posts and press briefings as evidence of transparency, while declining to restore the standardized data reporting systems that previous administrations had maintained. Researchers warned that without reliable data, Congress and the public had no way to evaluate whether the government's massive investment in immigration enforcement was producing the results it claimed.
+DHS did not answer detailed questions about why it stopped releasing some data. It said, "This is the most transparent Administration in history, we release new data multiple times a week and upon reporter request."
