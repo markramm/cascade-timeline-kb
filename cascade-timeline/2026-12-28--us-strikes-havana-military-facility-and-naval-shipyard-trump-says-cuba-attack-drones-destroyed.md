@@ -113,6 +113,42 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-28'
+- type: date
+  value: Monday
+  span: Trump indicated in a press conference on Monday that the US had not intercepted any communications amongst the Cubans suggesting that they were planning an imminent attack against the US.
+  url: https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk?post-id=cmy7gyay300013b6tenw8mjac
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-28'
+- type: attribution
+  value: two sources familiar with US intelligence
+  span: Cuba had been trying to ramp up its drone capabilities in recent months as a way to retaliate if it were targeted by the US military in a Venezuela-like attack, two sources familiar with US intelligence on the issue told CNN.
+  url: https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk?post-id=cmy7gyay300013b6tenw8mjac
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-28'
+- type: attribution
+  value: defensive
+  span: The sources said the crux of the Cubans’ drone manufacturing was defensive and that they had not seen intelligence to suggest that the Cubans were planning to attack the US pre-emptively.
+  url: https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk?post-id=cmy7gyay300013b6tenw8mjac
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-28'
+- type: attribution
+  value: no military assessment
+  span: A military source separately told CNN that there is no military assessment that they are aware of indicating a specific threat to the US from Cuba involving drones and/or missiles.
+  url: https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk?post-id=cmy7gyay300013b6tenw8mjac
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-28'
 coverage:
   - url: https://theramm.transparencycascade.org/p/trump-bombed-cuba-over-weapons-it
     title: "Trump Bombed Cuba Over Weapons It 'Could Have Potentially' Used"
@@ -127,6 +163,24 @@ sources:
   outlet: CNBC
   date: '2026-12-28'
   tier: 2
+- title: Cuba was trying to build up its drone capabilities, but no threat was imminent, sources say
+  url: https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk?post-id=cmy7gyay300013b6tenw8mjac
+  publisher: CNN
+  date: '2026-12-28'
+  tier: 2
+updates:
+- date: '2026-12-28'
+  date_kind: publication date
+  heading: 'CNN: sources familiar with U.S. intelligence say Cuba''s drone manufacturing was defensive'
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: cuba-strike
 ---
 
 President Donald Trump said on Monday that the U.S. military had launched "a precision strike" against Cuba to "eliminate its offensive drone and missile program," NPR reported. In a Truth Social post shortly after 2 a.m. ET, he said the strike "destroyed the Military Facility and Naval Shipyard in the Port of Havana." Defense Secretary Pete Hegseth said the strikes were carried out by F-35 fighter jets.
@@ -134,3 +188,7 @@ President Donald Trump said on Monday that the U.S. military had launched "a pre
 Cuban President Miguel Díaz-Canel said one person was injured and called the strike "a limited but completely unjustified attack." He said: "Cuba has neither acquired nor developed offensive weapons to attack U.S. territory, and will not do so in the future." NPR described the strikes as the first time the United States has bombed Cuba since the failed Bay of Pigs invasion in 1961.
 
 The strike follows the national emergency Trump declared on Cuba earlier in the year ([[2026-01-29--trump-cuba-oil-tariff-executive-order-national-emergency]]).
+
+## Update (2026-12-28, publication date): CNN: sources familiar with U.S. intelligence say Cuba's drone manufacturing was defensive
+
+CNN reported on Monday that Cuba had been trying to build up its drone capabilities as a way to retaliate if the U.S. military attacked it as it attacked Venezuela, citing two sources familiar with US intelligence. The sources said the crux of the manufacturing was defensive and that they had not seen intelligence suggesting Cuba planned to attack the United States pre-emptively. A military source separately told CNN there was no military assessment they were aware of indicating a specific threat to the United States from Cuban drones or missiles.
