@@ -81,7 +81,9 @@ sources:
   tier: 1
 capture_lanes:
 - AI industry capture
-coverage: []
+coverage:
+  - url: https://theramm.transparencycascade.org/p/lutnicks-mail-from-congress-the-files
+    title: "Lutnick's mail from Congress: the files the new Congress can demand from the Commerce Secretary"
 links:
 - target: lutnick-howard
   relation: involves

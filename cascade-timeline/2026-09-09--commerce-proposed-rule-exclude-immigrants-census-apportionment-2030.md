@@ -76,6 +76,8 @@ related_events:
 - 2026-05-29--landry-signs-louisiana-map-eliminating-second-black-district-under-callais
 coverage:
 - daily-capture-reports/headline/2026-09-09--trump-census-exclude-immigrants-apportionment-2030.md
+- url: https://theramm.transparencycascade.org/p/lutnicks-mail-from-congress-the-files
+  title: "Lutnick's mail from Congress: the files the new Congress can demand from the Commerce Secretary"
 corrections:
 - date: '2026-12-11'
   was: The proposal adds a citizenship question to the questionnaire; the Census Bureau submitted the rule September 9; comment deadline and the 'durable and indefinite' phrasing not established.

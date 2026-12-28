@@ -33,7 +33,9 @@ sources:
   tier: 1
 capture_lanes:
 - Financial Capture
-coverage: []
+coverage:
+  - url: https://theramm.transparencycascade.org/p/lutnicks-mail-from-congress-the-files
+    title: "Lutnick's mail from Congress: the files the new Congress can demand from the Commerce Secretary"
 event_date_claim: c1
 claims:
 - id: c1

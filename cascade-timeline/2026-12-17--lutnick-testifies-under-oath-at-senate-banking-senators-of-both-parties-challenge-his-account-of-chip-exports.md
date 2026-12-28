@@ -390,6 +390,9 @@ sources:
   publisher: CBS News
   date: '2026-12-21'
   tier: 2
+coverage:
+  - url: https://theramm.transparencycascade.org/p/lutnicks-mail-from-congress-the-files
+    title: "Lutnick's mail from Congress: the files the new Congress can demand from the Commerce Secretary"
 updates:
 - date: '2026-12-17'
   date_kind: hearing date

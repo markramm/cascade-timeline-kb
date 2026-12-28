@@ -181,6 +181,8 @@ source_published_date: '2026-11-25'
 coverage:
   - url: https://theramm.transparencycascade.org/p/too-big-to-fail-who-decides-which
     title: "Too Big to Fail: Who Decides Which Chips Go to China"
+  - url: https://theramm.transparencycascade.org/p/lutnicks-mail-from-congress-the-files
+    title: "Lutnick's mail from Congress: the files the new Congress can demand from the Commerce Secretary"
 updates:
 - date: '2026-11-25'
   date_kind: publication date (law-firm analysis)
