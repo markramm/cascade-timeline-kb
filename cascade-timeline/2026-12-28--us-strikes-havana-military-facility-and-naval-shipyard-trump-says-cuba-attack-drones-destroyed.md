@@ -113,6 +113,9 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-28'
+coverage:
+  - url: https://theramm.transparencycascade.org/p/trump-bombed-cuba-over-weapons-it
+    title: "Trump Bombed Cuba Over Weapons It 'Could Have Potentially' Used"
 sources:
 - title: "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'"
   url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
