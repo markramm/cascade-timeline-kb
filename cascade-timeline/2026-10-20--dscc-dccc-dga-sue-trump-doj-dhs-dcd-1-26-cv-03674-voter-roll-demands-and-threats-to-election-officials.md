@@ -904,6 +904,24 @@ claims:
   id: u75
   outcome: verified
   checked: '2026-11-02'
+- type: date
+  value: December 23, 2026
+  span: 'Document 39 Dated: December 23, 2026 Filed 12/23/26 Page 2 of 2 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297829/gov.uscourts.dcd.297829.39.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u76
+  outcome: verified
+  checked: '2026-12-28'
+- type: posture
+  value: voluntarily dismiss this action without prejudice
+  span: Plaintiffs, by and through their undersigned counsel, hereby voluntarily dismiss this action without prejudice, under Federal Rule of Civil Procedure 41(a)(1)(A)(i), as no Answer or Motion for Summary Judgment has been filed.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297829/gov.uscourts.dcd.297829.39.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u77
+  outcome: verified
+  checked: '2026-12-28'
 tags:
   - election-capture
   - electoral-manipulation
@@ -987,6 +1005,11 @@ sources:
     url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297829/gov.uscourts.dcd.297829.33.0.pdf
     publisher: U.S. District Court, D.D.C.
     date: '2026-11-02'
+    tier: 1
+  - title: Notice of Voluntary Dismissal, DSCC v. Trump, No. 1:26-cv-03674 (D.D.C.), ECF 39
+    url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.297829/gov.uscourts.dcd.297829.39.0.pdf
+    publisher: U.S. District Court for the District of Columbia (RECAP)
+    date: '2026-12-23'
     tier: 1
 updates:
 - date: '2026-10-23'
@@ -1144,6 +1167,16 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: voter-roll-suits
+- date: '2026-12-23'
+  date_kind: filing date
+  heading: Plaintiffs voluntarily dismiss the case without prejudice
+  claims:
+  - u76
+  - u77
+  event_date_claim: u76
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: voter-roll-suits
 ---
 
 On October 20, three national Democratic committees, the Senate and House Democratic leaders, the Nevada State Democratic Party and a California voter filed a complaint in the U.S. District Court for the District of Columbia (*DSCC v. Trump*, No. 1:26-cv-03674) against President Trump, the Justice Department, Attorney General Blanche, DHS and Secretary Mullin. They seek declaratory and injunctive relief against the administration's demands that states remove voters from their rolls, refuse or segregate ballots, and against threats to state election officials. It pleads ultra vires executive action (Count I), a vertical separation-of-powers violation (Count II), an anticommandeering violation (Count III) and a Voting Rights Act section 11(b) violation (Count IV). The complaint alleges DHS said it had found nearly 16,000 noncitizens on Nevada's rolls, cut that to just 185 voters, and did not substantiate the narrower claim after Nevada officials indicated every single one appeared to be a citizen. It alleges California was told on 48 hours' notice to refuse ballots to more than 20,000 registered voters, and that Los Angeles County's sample review found more than a quarter of the entries listed a birthplace within the United States. It quotes the President saying California officials "will all go to jail." It opens: "None of this is lawful." The Justice Department's spokeswoman told the Post that every action it has taken is "grounded in the law and being litigated in open court."
@@ -1197,3 +1230,7 @@ In a response filed November 1, 2026, the government says its interrogatory answ
 ## Update (2026-11-02, order date): Boasberg denies the TRO and preliminary injunction; plaintiffs have not shown standing
 
 On November 2, 2026, Chief Judge James Boasberg ordered that the plaintiffs' "Motion for Temporary Restraining Order and Preliminary Injunction is DENIED." He wrote that "Plaintiffs have not established that they have standing to seek such relief" and stressed "the narrowness of this holding": "The demand letters issued to the state elections officials may indeed be unlawful." He added: "Had state officials capitulated in the face of the Administration's browbeating, this may well have been a different case." He noted that the same day, in a related case brought by California plaintiffs, he issued a TRO "barring the federal government from continuing to make demands of officials in California."
+
+## Update (2026-12-23, filing date): Plaintiffs voluntarily dismiss the case without prejudice
+
+On December 23, 2026, the plaintiffs filed a [notice of voluntary dismissal](https://storage.courtlistener.com/recap/gov.uscourts.dcd.297829/gov.uscourts.dcd.297829.39.0.pdf), ending the action without prejudice. The notice says no answer or motion for summary judgment had been filed.
