@@ -212,6 +212,87 @@ claims:
   id: u11
   outcome: verified
   checked: '2026-12-28'
+- type: date
+  value: Monday
+  span: President Donald Trump said Monday that some of the weapons stockpiled in Cuba were delivered by another nation or nations, but stopped short of saying which country or countries delivered them.
+  url: https://www.breitbart.com/national-security/2026/12/28/trump-says-sophisticated-weapons-stockpiled-in-havana-port-werent-made-by-cuba/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-28'
+- type: date
+  value: Christmas Eve
+  span: “We don’t know, but over the next couple of weeks we’ll figure it out,” the president told NBC News in a phone call on Christmas Eve.
+  url: https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-28'
+- type: quote
+  value: We don’t know if they are making weapons or anything, but we’ll figure it out.
+  span: “We don’t know if they are making weapons or anything, but we’ll figure it out.”
+  url: https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-28'
+- type: quote
+  value: proof probably two months ago.
+  span: Trump said he had been hearing about a threat for months and that the U.S. received “proof probably two months ago.”
+  url: https://www.breitbart.com/national-security/2026/12/28/trump-says-sophisticated-weapons-stockpiled-in-havana-port-werent-made-by-cuba/
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2026-12-28'
+- type: quote
+  value: The bottom line is they’ll do as we say.
+  span: “We have a lot of asks. We’ll let you know and you’ll be following it,” he said. “The bottom line is they’ll do as we say.”
+  url: https://www.thewrap.com/media-platforms/politics/trump-plays-dumb-cuba-attack-outcry-press-conference/
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-28'
+- type: quote
+  value: bob and weave
+  span: Asked Monday what his asks for the Cuban government are following the strikes, Trump refused to specify, arguing that he likes to “bob and weave” as a negotiating tactic.
+  url: https://www.thewrap.com/media-platforms/politics/trump-plays-dumb-cuba-attack-outcry-press-conference/
+  read: fetched
+  source_kind: secondary
+  id: u17
+  outcome: verified
+  checked: '2026-12-28'
+- type: attribution
+  value: did not have payloads or propulsion installed
+  span: However, the drones appear to be in the process of assembly and did not have payloads or propulsion installed.
+  url: https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say
+  read: fetched
+  source_kind: secondary
+  id: u18
+  outcome: verified
+  checked: '2026-12-28'
+- type: attribution
+  value: appears capable of supporting an anti-shipping mission
+  span: According to the released photo, the UUV appears capable of supporting an anti-shipping mission based on the contact fuzes on its forward section.
+  url: https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2026-12-28'
+- type: figure
+  value: 57%
+  span: Shares in Canada-based ​miner Sherritt International, which suspended its participation in a mining joint ‌venture in Cuba this year due to US sanctions, jumped 57% on the Tradegate retail platform following the strikes.
+  url: https://kfgo.com/2026/12/28/factbox-key-mineral-exports-from-cuba/
+  read: fetched
+  source_kind: secondary
+  id: u20
+  outcome: verified
+  checked: '2026-12-28'
 coverage:
   - url: https://theramm.transparencycascade.org/p/trump-bombed-cuba-over-weapons-it
     title: "Trump Bombed Cuba Over Weapons It 'Could Have Potentially' Used"
@@ -234,6 +315,31 @@ sources:
 - title: 'US strikes on Cuba: live updates'
   url: https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk
   publisher: CNN
+  date: '2026-12-28'
+  tier: 2
+- title: 'Live updates: Trump says Phase 1 of military strikes on Cuba ‘is not the end’'
+  url: https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709
+  publisher: NBC News
+  date: '2026-12-28'
+  tier: 2
+- title: Trump Says 'Sophisticated' Weapons Stockpiled in Havana Port 'Weren't Made by Cuba'
+  url: https://www.breitbart.com/national-security/2026/12/28/trump-says-sophisticated-weapons-stockpiled-in-havana-port-werent-made-by-cuba/
+  publisher: Breitbart
+  date: '2026-12-28'
+  tier: 3
+- title: Trump Plays Dumb on Outcry Over Cuba Attack, Says Americans Have an ‘Appetite for Victory’
+  url: https://www.thewrap.com/media-platforms/politics/trump-plays-dumb-cuba-attack-outcry-press-conference/
+  publisher: TheWrap
+  date: '2026-12-28'
+  tier: 2
+- title: 'UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana'
+  url: https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say
+  publisher: USNI News
+  date: '2026-12-28'
+  tier: 2
+- title: Factbox-Key mineral exports from Cuba
+  url: https://kfgo.com/2026/12/28/factbox-key-mineral-exports-from-cuba/
+  publisher: Reuters via KFGO
   date: '2026-12-28'
   tier: 2
 updates:
@@ -264,6 +370,23 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: cuba-strike
+- date: '2026-12-28'
+  date_kind: publication date
+  heading: Trump says proof came months earlier; USNI News says the pictured sea drones had no payloads or propulsion
+  claims:
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  event_date_claim: u12
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: cuba-strike
 ---
 
 President Donald Trump said on Monday that the U.S. military had launched "a precision strike" against Cuba to "eliminate its offensive drone and missile program," NPR reported. In a Truth Social post shortly after 2 a.m. ET, he said the strike "destroyed the Military Facility and Naval Shipyard in the Port of Havana." Defense Secretary Pete Hegseth said the strikes were carried out by F-35 fighter jets.
@@ -279,3 +402,7 @@ CNN reported on Monday that Cuba had been trying to build up its drone capabilit
 ## Update (2026-12-28, publication date): Republican senators ask whether the threat was imminent; Justice Department says its legal memos are classified
 
 CNN reported on Monday that the US Justice Department was consulted before the strikes, citing a person familiar with the matter, and that the department says any memos detailing the rationale are classified. Republican Sens. John Curtis of Utah and Todd Young of Indiana urged Congress to conduct further oversight. Curtis said the administration should explain what justified acting without congressional authorization, “specifically, whether the threat was imminent.” Young wrote that “when Congress returns next week, we should immediately hold hearings on why these strikes were necessary now.” Sen. Mike Lee of Utah asked “why no AUMF or declaration of war was sought from Congress.”
+
+## Update (2026-12-28, publication date): Trump says proof came months earlier; USNI News says the pictured sea drones had no payloads or propulsion
+
+In a phone call with NBC News on Christmas Eve, Trump said, “We don’t know if they are making weapons or anything, but we’ll figure it out.” At his press conference on Monday he said the United States received “proof probably two months ago.” Asked what he wanted from Cuba’s government, he said he likes to “bob and weave” and added, “The bottom line is they’ll do as we say.” USNI News reported that the small unmanned surface vessels in one released photograph appeared to be in the process of assembly and did not have payloads or propulsion installed, and that the larger underwater vehicle in another photograph appears capable of supporting an anti-shipping mission. Reuters reported that shares in Sherritt International, the Canadian miner that suspended its part in a Cuban joint venture this year because of US sanctions, jumped 57% on the Tradegate retail platform following the strikes.
