@@ -1,0 +1,133 @@
+---
+type: timeline_event
+id: 2026-12-28--us-strikes-havana-military-facility-and-naval-shipyard-trump-says-cuba-attack-drones-destroyed
+date: '2026-12-28'
+date_kind: event date (strike and announcement)
+title: U.S. Strikes Havana Military Facility and Naval Shipyard; Trump Says Cuba's Attack Drones Were Destroyed
+importance: 10
+status: confirmed
+event_date_claim: c1
+source_published_date: '2026-12-28'
+tags:
+- cuba
+- military-action
+- war-powers
+- executive-power
+actors:
+- Donald Trump
+- Pete Hegseth
+- Marco Rubio
+- Miguel Díaz-Canel
+- U.S. Southern Command
+verification: source-verified
+claims:
+- id: c1
+  type: date
+  value: Monday
+  span: President Trump said Monday the U.S. military launched "a precision strike" against Cuba to "eliminate its offensive drone and missile program."
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  read: fetched
+  source_kind: secondary
+  event_date: true
+  outcome: verified
+  checked: '2026-12-28'
+- id: c2
+  type: quote
+  value: a precision strike
+  span: President Trump said Monday the U.S. military launched "a precision strike" against Cuba to "eliminate its offensive drone and missile program."
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-28'
+- id: c3
+  type: quote
+  value: eliminate its offensive drone and missile program
+  span: President Trump said Monday the U.S. military launched "a precision strike" against Cuba to "eliminate its offensive drone and missile program."
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-28'
+- id: c4
+  type: quote
+  value: destroyed the Military Facility and Naval Shipyard in the Port of Havana
+  span: In a post on Truth Social shortly after 2 a.m. ET, Trump said it "destroyed the Military Facility and Naval Shipyard in the Port of Havana
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-28'
+- id: c5
+  type: figure
+  value: 2 a.m. ET
+  span: In a post on Truth Social shortly after 2 a.m. ET, Trump said it "destroyed the Military Facility and Naval Shipyard in the Port of Havana
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-28'
+- id: c6
+  type: figure
+  value: one person
+  span: Cuban President Miguel Díaz-Canel condemned the attack and said one person was injured and that a Cuban military facility's infrastructure was damaged.
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-28'
+- id: c7
+  type: quote
+  value: a limited but completely unjustified attack
+  span: He said the strike was "a limited but completely unjustified attack" and called the reasoning behind it "utterly slanderous and false."
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-28'
+- id: c8
+  type: quote
+  value: Cuba has neither acquired nor developed offensive weapons to attack U.S. territory, and will not do so in the future
+  span: '"Cuba has neither acquired nor developed offensive weapons to attack U.S. territory, and will not do so in the future," Díaz-Canel said.'
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-28'
+- id: c9
+  type: figure
+  value: F-35
+  span: adding that the strikes were carried out by F-35 fighter jets.
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-28'
+- id: c10
+  type: posture
+  value: first
+  qualifier: since the failed Bay of Pigs invasion in 1961
+  span: the first time the United States has bombed Cuba since the failed Bay of Pigs invasion in 1961.
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-28'
+sources:
+- title: "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'"
+  url: https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike
+  outlet: NPR
+  date: '2026-12-28'
+  tier: 2
+- title: "Trump says U.S. launched a 'precision strike' against Cuba"
+  url: https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html
+  outlet: CNBC
+  date: '2026-12-28'
+  tier: 2
+---
+
+President Donald Trump said on Monday that the U.S. military had launched "a precision strike" against Cuba to "eliminate its offensive drone and missile program," NPR reported. In a Truth Social post shortly after 2 a.m. ET, he said the strike "destroyed the Military Facility and Naval Shipyard in the Port of Havana." Defense Secretary Pete Hegseth said the strikes were carried out by F-35 fighter jets.
+
+Cuban President Miguel Díaz-Canel said one person was injured and called the strike "a limited but completely unjustified attack." He said: "Cuba has neither acquired nor developed offensive weapons to attack U.S. territory, and will not do so in the future." NPR described the strikes as the first time the United States has bombed Cuba since the failed Bay of Pigs invasion in 1961.
+
+The strike follows the national emergency Trump declared on Cuba earlier in the year ([[2026-01-29--trump-cuba-oil-tariff-executive-order-national-emergency]]).
