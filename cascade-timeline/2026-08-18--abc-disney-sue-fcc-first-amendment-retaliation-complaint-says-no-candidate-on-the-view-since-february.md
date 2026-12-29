@@ -61,6 +61,16 @@ sources:
     publisher: Associated Press
     date: '2026-12-02'
     tier: 2
+  - title: FCC appeals ruling blocking early review of ABC station licenses
+    url: https://www.newscaststudio.com/2026/12/23/fcc-appeal-abc-licenses/
+    publisher: NewscastStudio
+    date: '2026-12-23'
+    tier: 2
+  - title: FCC Appeals Judge's Block Against Early ABC License Renewal
+    url: https://www.tvtechnology.com/regulatory-legal/fcc/fcc-appeals-judges-block-against-early-abc-license-renewal
+    publisher: TV Tech
+    date: '2026-12-23'
+    tier: 2
 related_events:
   - 2026-04-28--fcc-media-bureau-da-26-416-calls-in-abc-eight-station-licenses-for-early-renewal
   - 2026-02-18--fcc-investigates-abc-the-view-equal-time-violations
@@ -479,6 +489,51 @@ claims:
   id: u24
   outcome: verified
   checked: '2026-12-02'
+- type: date
+  value: Dec. 21, 2026
+  span: The FCC filed its notice of appeal Dec. 21, 2026, challenging a preliminary injunction issued in November that found ABC was likely to succeed in demonstrating that the agency’s actions constituted retaliation for constitutionally protected speech.
+  url: https://www.newscaststudio.com/2026/12/23/fcc-appeal-abc-licenses/
+  read: fetched
+  source_kind: secondary
+  id: u25
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: November
+  span: The FCC filed its notice of appeal Dec. 21, 2026, challenging a preliminary injunction issued in November that found ABC was likely to succeed in demonstrating that the agency’s actions constituted retaliation for constitutionally protected speech.
+  url: https://www.newscaststudio.com/2026/12/23/fcc-appeal-abc-licenses/
+  read: fetched
+  source_kind: secondary
+  id: u26
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: U.S. Court of Appeals for the District of Columbia Circuit
+  span: The case will proceed to the U.S. Court of Appeals for the District of Columbia Circuit
+  url: https://www.newscaststudio.com/2026/12/23/fcc-appeal-abc-licenses/
+  read: fetched
+  source_kind: secondary
+  id: u27
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: does not itself lift the injunction
+  span: The appeal does not itself lift the injunction or allow the FCC to resume the accelerated license renewal proceedings.
+  url: https://www.newscaststudio.com/2026/12/23/fcc-appeal-abc-licenses/
+  read: fetched
+  source_kind: secondary
+  id: u28
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: agreeing to freeze discovery and related deadlines
+  span: The notice of appeal was filed in a DC District Court on Monday and yesterday ABC and the FCC submitted a filing agreeing to freeze discovery and related deadlines pending the appeal.
+  url: https://www.tvtechnology.com/regulatory-legal/fcc/fcc-appeals-judges-block-against-early-abc-license-renewal
+  read: fetched
+  source_kind: secondary
+  id: u29
+  outcome: verified
+  checked: '2026-12-29'
 event_date_claim: c1
 coverage:
 - url: https://theramm.substack.com/p/abc-says-no-candidate-has-been-on
@@ -540,6 +595,19 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: platform-power-2026
+- date: '2026-12-21'
+  date_kind: filing date
+  heading: FCC appeals the injunction protecting ABC's licenses
+  claims:
+  - u25
+  - u26
+  - u27
+  - u28
+  - u29
+  event_date_claim: u25
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-at-polls
 ---
 
 On August 18, 2026 (filing date), ABC, Disney and ABC's eight owned stations sued the FCC, Chairman Brendan Carr, Commissioners Anna Gomez and Olivia Trusty, and unnamed commissioners in the U.S. District Court for the District of Columbia, *American Broadcasting Companies, Inc. v. FCC*, No. 1:26-cv-02902 (Judge Loren L. AliKhan). The single count is First Amendment retaliation: the plaintiffs ask the court to declare the April early-renewal order retaliatory and to bar further action on the renewal applications, "including issuing a Hearing Designation Order." They moved for a TRO and preliminary injunction the same day. Statements attributed to ABC below are pleadings, not findings.
@@ -577,3 +645,7 @@ On November 25, 2026, Judge Loren L. AliKhan denied the FCC's motion to dismiss 
 ## Update (2026-12-02, order date): Judge AliKhan blocks the FCC's early review of ABC's licenses
 
 On Wednesday, U.S. District Judge Loren AliKhan granted ABC's request for a temporary restraining order and a preliminary injunction on First Amendment grounds, blocking the FCC's early review of ABC's broadcast licenses, AP reported. AliKhan wrote that the network was likely to succeed on its First Amendment claim. She rejected ABC's broader request to bar the FCC from any formal or informal action to coerce it, saying the network had not specified what those future threats might be beyond the early license renewal proceedings.
+
+## Update (2026-12-21, filing date): FCC appeals the injunction protecting ABC's licenses
+
+The FCC filed its notice of appeal Dec. 21, 2026, challenging the November preliminary injunction. The case goes to the U.S. Court of Appeals for the District of Columbia Circuit. The appeal does not itself lift the injunction or allow the FCC to resume the accelerated renewal proceedings. ABC and the FCC then filed an agreement to freeze discovery and related deadlines while the appeal is pending, TV Tech reported.
