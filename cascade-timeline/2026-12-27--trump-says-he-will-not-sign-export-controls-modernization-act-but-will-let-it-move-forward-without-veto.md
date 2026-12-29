@@ -22,6 +22,11 @@ actors:
 capture_lanes:
 - Regulatory Capture
 sources:
+- title: "Donald J. Trump, Truth Social post, December 27, 2026, 4:26 PM (archived copy)"
+  url: https://www.trumpstruth.org/statuses/44092
+  publisher: Trump's Truth (Defending Democracy Together)
+  date: '2026-12-27'
+  tier: 2
 - title: Trump says he will not sign chip export controls bill but will let it become law (AP, via The Philadelphia Inquirer)
   url: https://www.inquirer.com/news/nation-world/trump-reject-bipartisan-bill-chip-security-foreign-adversaries-lutnick-20261227.html
   publisher: Associated Press via The Philadelphia Inquirer
@@ -59,9 +64,9 @@ claims:
   checked: '2026-12-29'
 - id: c3
   type: quote
-  value: Therefore, I will allow this misguided Legislation to move forward
-  span: Therefore, I will allow this misguided Legislation to move forward.”
-  url: https://www.inquirer.com/news/nation-world/trump-reject-bipartisan-bill-chip-security-foreign-adversaries-lutnick-20261227.html
+  value: Therefore, I will allow this misguided Legislation to move forward, but will not sign it
+  span: Therefore, I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security.
+  url: https://www.trumpstruth.org/statuses/44092
   read: fetched
   source_kind: secondary
   outcome: verified
@@ -133,7 +138,7 @@ claims:
 
 President Trump said on Sunday that he would not sign the Export Controls Modernization Act of 2026, according to the Associated Press, which published the report on Dec. 27, 2026. GovInfo's bill status records that the bill was presented to the President. The House passed it 331-0, and the Associated Press reported that it had passed Congress unanimously.
 
-Trump wrote on his social media platform: "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China". The Associated Press reported that Trump chose neither to sign nor veto it. In the same post he wrote: "Therefore, I will allow this misguided Legislation to move forward".
+Trump wrote on his social media platform: "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China". The Associated Press reported that Trump chose neither to sign nor veto it. In the same post he wrote: "Therefore, I will allow this misguided Legislation to move forward, but will not sign it".
 
 The Associated Press reported that the new export controls will become law on Jan. 1. It counted the bill as the third enacted without Trump's signature across his two terms.
 
