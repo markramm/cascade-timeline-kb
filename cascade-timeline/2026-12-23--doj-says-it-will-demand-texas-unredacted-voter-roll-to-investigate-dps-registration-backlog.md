@@ -45,6 +45,11 @@ sources:
   publisher: CourtListener RECAP
   date: '2026-12-28'
   tier: 1
+- title: Defendants' Notice in Response to Minute Order of December 28, ECF 67, Common Cause v. DOJ, No. 1:26-cv-01352-SLS (D.D.C.)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.67.0.pdf
+  publisher: U.S. District Court for the District of Columbia (RECAP)
+  date: '2026-12-29'
+  tier: 1
 claims:
 - type: date
   value: December 23, 2026
@@ -226,6 +231,60 @@ claims:
   id: u9
   outcome: verified
   checked: '2026-12-28'
+- type: date
+  value: December 29, 2026
+  span: 'Dated: December 29, 2026 Respectfully submitted,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.67.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: January 6, 2027
+  span: Court that they will delay transmission of their forthcoming request to Texas until January 6, 2027, to facilitate scheduling of a status conference early next week.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.67.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: delay
+  span: Court that they will delay transmission of their forthcoming request to Texas until January 6, 2027, to facilitate scheduling of a status conference early next week.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.67.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: December 28
+  span: response to the Court’s Minute Order, dated December 28, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.67.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: January 4–5
+  span: status conference at any time convenient for the Court on January 4–5 and during the morning of January 6.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.67.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: January 8
+  span: advising the Court whether they are willing to delay sending their forthcoming demand to Texas until January 8, 2027
+  url: https://www.courtlistener.com/docket/73218916/common-cause-v-us-department-of-justice/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-29'
 updates:
 - date: '2026-12-28'
   date_kind: filing and order date
@@ -242,6 +301,20 @@ updates:
   - u9
   event_date_claim: u1
   verification: captured
+  captured_by: capture-watch
+  cluster: voter-roll-suits
+- date: '2026-12-29'
+  date_kind: filing date
+  heading: DOJ agrees to hold the Texas demand until January 6
+  claims:
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  event_date_claim: u10
+  verification: source-verified
   captured_by: capture-watch
   cluster: voter-roll-suits
 ---
@@ -269,3 +342,7 @@ The Texas Tribune and Votebeat reported that neither the Secretary of State's of
 Common Cause and its co-plaintiffs filed an emergency motion on December 28, 2026 asking the court to pause the department’s demand for Texas’s complete unredacted voter list, enforce its October 9 judgment and allow expedited discovery. The motion says the list includes the addresses and driver’s license numbers or partial Social Security numbers of more than 19 million Texans. The motion describes the backlog as roughly 500,000 voter registration applications. The department told the plaintiffs it opposes the motion as “unnecessary and baseless.”
 
 The same day Judge Sparkle L. Sooknanan ordered the department to file a notice by December 29, 2026 saying whether it is willing to delay sending the demand until January 8, 2027, so the court can schedule a status conference.
+
+## Update (2026-12-29, filing date): DOJ agrees to hold the Texas demand until January 6
+
+The Justice Department and Attorney General Todd Blanche told the court on December 29, 2026 that they will delay sending their request to Texas until January 6, 2027, so that a status conference can be scheduled early the following week. The judge's December 28 minute order had asked whether they would wait until January 8. The department said it is available for a conference on January 4–5 and during the morning of January 6. The notice does not withdraw the request.
