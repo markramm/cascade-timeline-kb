@@ -120,6 +120,33 @@ claims:
   id: u8
   outcome: verified
   checked: '2026-11-25'
+- type: date
+  value: October 29, 2026
+  span: 'FY 2027 Date of Death Name October 29, 2026'
+  url: https://www.ice.gov/detain/detainee-death-reporting
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: 'Updated: 12/09/2026'
+  span: 'are also posted in the FOIA Library at https://www.ice.gov/foia/library Updated: 12/09/2026'
+  url: https://www.ice.gov/detain/detainee-death-reporting
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: 'Updated: 09/23/2026'
+  span: 'are also posted in the FOIA Library at https://www.ice.gov/foia/library Updated: 09/23/2026'
+  url: http://web.archive.org/web/20261115135154/https://www.ice.gov/detain/detainee-death-reporting
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-29'
 updates:
 - date: '2026-09-11'
   date_kind: publication date (NBC News report)
@@ -136,9 +163,12 @@ updates:
   cluster: ice-arrest-surge
 - date: '2026-08-23'
   date_kind: date of death of the newest person ICE's page lists
-  heading: ICE's death page, which lists deaths by date, has no death after August 23, 2026
+  heading: An archived version of ICE's death page listed no death after August 23, 2026
   claims:
   - u6
+  - u9
+  - u10
+  - u11
   event_date_claim: u6
   verification: source-verified
   captured_by: capture-watch
@@ -171,9 +201,9 @@ The arrest count itself is contested. Austin Kocher's analysis of Deportation Da
 
 NBC News reported, citing DHS, that ICE officers and agents arrested a record-breaking 50,925 people in August alone. That followed 50,208 arrests in July, according to DHS. Officers made nearly 44,000 arrests in June. ICE in August averaged around 1,600 arrests per day. The July figure here differs from the one above.
 
-## Update (2026-08-23, date of death of the newest person ICE's page lists): ICE's death page, which lists deaths by date, has no death after August 23, 2026
+## Update (2026-08-23, date of death of the newest person ICE's page lists): An archived version of ICE's death page listed no death after August 23, 2026
 
-ICE's Detainee Death Reporting page lists no death after August 23, 2026. The page gives no total; the headline's count is a tracker count that the page does not state.
+An archived version of ICE's Detainee Death Reporting page, marked "Updated: 09/23/2026", listed no death after August 23, 2026. The version marked "Updated: 12/09/2026" lists later deaths, the newest dated October 29, 2026. The page gives no total; the headline's count is a tracker count that the page does not state.
 
 ## Update (2026-08-23, date of death of the newest person ICE's page lists): Correction note: the headline's death count is a tracker figure, not ICE's own list
 

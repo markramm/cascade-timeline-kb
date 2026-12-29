@@ -78,12 +78,42 @@ claims:
   id: u3
   outcome: verified
   checked: '2026-11-25'
+- type: date
+  value: October 29, 2026
+  span: 'FY 2027 Date of Death Name October 29, 2026'
+  url: https://www.ice.gov/detain/detainee-death-reporting
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: 'Updated: 12/09/2026'
+  span: 'are also posted in the FOIA Library at https://www.ice.gov/foia/library Updated: 12/09/2026'
+  url: https://www.ice.gov/detain/detainee-death-reporting
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: 'Updated: 09/23/2026'
+  span: 'are also posted in the FOIA Library at https://www.ice.gov/foia/library Updated: 09/23/2026'
+  url: http://web.archive.org/web/20261115135154/https://www.ice.gov/detain/detainee-death-reporting
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-29'
 updates:
 - date: '2026-08-23'
   date_kind: date of death of the newest person ICE's page lists
-  heading: ICE's death page, which lists deaths by date, has no death after August 23, 2026
+  heading: An archived version of ICE's death page listed no death after August 23, 2026
   claims:
   - u1
+  - u4
+  - u5
+  - u6
   event_date_claim: u1
   verification: source-verified
   captured_by: capture-watch
@@ -104,9 +134,9 @@ At least 24 people had died in ICE custody in 2026 as of mid-August, with counts
 
 That four separate outside institutions are maintaining parallel death counts is itself the structural finding. The official number is not a neutral tally — ICE stopped reporting deaths of people who die after release from custody (2026-08-12--chajon-raxon-third-delaney-hall-death-post-release-non-reporting-policy), a change formalized in the Venturella memo (2026-06-04--venturella-memo-eliminates-post-release-death-reporting-ice-accountability-erasure), and Mother Jones documented specific undercounted deaths at Stewart (2026-08-05--mother-jones-ice-death-undercount-stewart-detention-trejo-ricano). Reuters found the detention death rate had doubled amid overcrowding and medical failure (2026-06-17--reuters-ice-detention-death-rate-doubles-50-deaths-overcrowding-medical-failure); HRW documented 52 deaths and a UN demand for investigation (2026-06-25--hrw-documents-52-ice-custody-deaths-un-demands-investigation). The denominator keeps growing under the 96,600-bed warehouse expansion (2026-06-24--aclu-17-ice-custody-deaths-warehouse-expansion-96600-beds) while per-facility oversight thins. Deaths rise with capacity; the reported count is managed downward by redefinition. The two curves are diverging by design.
 
-## Update (2026-08-23, date of death of the newest person ICE's page lists): ICE's death page, which lists deaths by date, has no death after August 23, 2026
+## Update (2026-08-23, date of death of the newest person ICE's page lists): An archived version of ICE's death page listed no death after August 23, 2026
 
-ICE's Detainee Death Reporting page lists no death after August 23, 2026. The page gives no total; the headline's count is a tracker count that the page does not state.
+An archived version of ICE's Detainee Death Reporting page, marked "Updated: 09/23/2026", listed no death after August 23, 2026. The version marked "Updated: 12/09/2026" lists later deaths, the newest dated October 29, 2026. The page gives no total; the headline's count is a tracker count that the page does not state.
 
 ## Update (2026-08-23, date of death of the newest person ICE's page lists): Correction note: the headline's count is a tracker figure, and ICE's own list ran one lower
 
