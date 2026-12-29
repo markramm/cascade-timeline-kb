@@ -35,6 +35,16 @@ sources:
   publisher: Dallas Morning News
   date: '2026-12-24'
   tier: 2
+- title: Plaintiffs’ Emergency Motion for an Administrative Stay, to Enforce the Court’s Judgment, and for Expedited Discovery, Common Cause v. DOJ, No. 1:26-cv-01352 (D.D.C.), ECF 66
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.66.0_1.pdf
+  publisher: U.S. District Court for the District of Columbia (RECAP)
+  date: '2026-12-28'
+  tier: 1
+- title: 'Docket, Common Cause v. U.S. Department of Justice, No. 1:26-cv-01352 (D.D.C.): Minute Order of Dec. 28, 2026'
+  url: https://www.courtlistener.com/docket/73218916/common-cause-v-us-department-of-justice/?order_by=desc
+  publisher: CourtListener RECAP
+  date: '2026-12-28'
+  tier: 1
 claims:
 - type: date
   value: December 23, 2026
@@ -135,6 +145,105 @@ claims:
   id: c11
   outcome: verified
   checked: '2026-12-25'
+- type: date
+  value: 12/28/2026
+  span: 'MINUTE ORDER: In light of the Plaintiffs'' 66 Emergency Motion for an Administrative Stay to Enforce the Court''s Judgment and for Expedited Discovery, the Court ORDERS the Defendants to file a notice by December 29, 2026, advising the Court whether they are willing to delay sending their forthcoming demand to Texas until January 8, 2027, to allow the Court to schedule a status conference early next week to hear from the Parties and facilitate an efficient resolution of this dispute. If the Defendants agree to delay transmitting the request, the notice shall also indicate their availability for that status conference. Signed by Judge Sparkle L. Sooknanan on 12/28/2026. (lcsls1)'
+  url: https://www.courtlistener.com/docket/73218916/common-cause-v-us-department-of-justice/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: unreachable
+  checked: '2026-12-28'
+- type: date
+  value: December 29, 2026
+  span: 'MINUTE ORDER: In light of the Plaintiffs'' 66 Emergency Motion for an Administrative Stay to Enforce the Court''s Judgment and for Expedited Discovery, the Court ORDERS the Defendants to file a notice by December 29, 2026, advising the Court whether they are willing to delay sending their forthcoming demand to Texas until January 8, 2027, to allow the Court to schedule a status conference early next week to hear from the Parties and facilitate an efficient resolution of this dispute. If the Defendants agree to delay transmitting the request, the notice shall also indicate their availability for that status conference. Signed by Judge Sparkle L. Sooknanan on 12/28/2026. (lcsls1)'
+  url: https://www.courtlistener.com/docket/73218916/common-cause-v-us-department-of-justice/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: unreachable
+  checked: '2026-12-28'
+- type: date
+  value: January 8, 2027
+  span: 'MINUTE ORDER: In light of the Plaintiffs'' 66 Emergency Motion for an Administrative Stay to Enforce the Court''s Judgment and for Expedited Discovery, the Court ORDERS the Defendants to file a notice by December 29, 2026, advising the Court whether they are willing to delay sending their forthcoming demand to Texas until January 8, 2027, to allow the Court to schedule a status conference early next week to hear from the Parties and facilitate an efficient resolution of this dispute. If the Defendants agree to delay transmitting the request, the notice shall also indicate their availability for that status conference. Signed by Judge Sparkle L. Sooknanan on 12/28/2026. (lcsls1)'
+  url: https://www.courtlistener.com/docket/73218916/common-cause-v-us-department-of-justice/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: unreachable
+  checked: '2026-12-28'
+- type: figure
+  value: 19 million
+  span: addresses, and driver’s license numbers or partial Social Security numbers of more than 19 million
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.66.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-28'
+- type: figure
+  value: 500,000
+  span: about Texas’s delayed processing of roughly 500,000 voter registration applications ahead of the
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.66.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-28'
+- type: quote
+  value: unnecessary and baseless
+  span: “Defendants oppose this motion as unnecessary and baseless. The Department filed its Notice to
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.66.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-28'
+- type: date
+  value: October 9
+  span: Court should enforce its October 9 judgment by prohibiting DOJ CRT from collecting and
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.66.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-28'
+- type: posture
+  value: more than 19 million
+  span: addresses, and driver’s license numbers or partial Social Security numbers of more than 19 million
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.66.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-28'
+- type: date
+  value: December 28
+  span: December 28. See Minute Order (Dec. 23, 2026). This filing serves as that response. Defendants
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.291580/gov.uscourts.dcd.291580.66.0_1.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-28'
+updates:
+- date: '2026-12-28'
+  date_kind: filing and order date
+  heading: Common Cause asks the court to pause the Texas demand; the judge orders DOJ to say whether it will wait
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  event_date_claim: u1
+  verification: captured
+  captured_by: capture-watch
+  cluster: voter-roll-suits
 ---
 
 The Justice Department and Attorney General Todd Blanche filed a notice on December 23, 2026 in Common Cause v. DOJ, telling the court they plan to request Texas's unredacted voter roll used in the 2026 general election. The notice says the department intends to send the request around noon EST on December 30, 2026, under Title III of the Civil Rights Act of 1960. It also plans to request the 500,000 backlogged voter registration applications and the voting histories of those applicants.
@@ -154,3 +263,9 @@ The Texas Tribune and Votebeat reported that neither the Secretary of State's of
 - [[2026-10-09--sooknanan-vacates-doj-voter-list-maintenance-policy]]
 - [[2026-10-16--doj-moves-stay-pending-appeal-sooknanan-voter-list-maintenance-vacatur]]
 - [[2026-04-01--doj-voter-data-campaign-reaches-31-suits-30-states-dc]]
+
+## Update (2026-12-28, filing and order date): Common Cause asks the court to pause the Texas demand; the judge orders DOJ to say whether it will wait
+
+Common Cause and its co-plaintiffs filed an emergency motion on December 28, 2026 asking the court to pause the department’s demand for Texas’s complete unredacted voter list, enforce its October 9 judgment and allow expedited discovery. The motion says the list includes the addresses and driver’s license numbers or partial Social Security numbers of more than 19 million Texans. The motion describes the backlog as roughly 500,000 voter registration applications. The department told the plaintiffs it opposes the motion as “unnecessary and baseless.”
+
+The same day Judge Sparkle L. Sooknanan ordered the department to file a notice by December 29, 2026 saying whether it is willing to delay sending the demand until January 8, 2027, so the court can schedule a status conference.
