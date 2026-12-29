@@ -25,6 +25,11 @@ sources:
   publisher: ProPublica
   date: '2026-12-24'
   tier: 2
+- title: ICE arrests prompt Hill concerns and promise of probes
+  url: https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes
+  publisher: Roll Call
+  date: '2026-12-18'
+  tier: 2
 event_date_claim: c6
 captured_by: daily-capture
 verification: source-verified
@@ -108,6 +113,89 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-27'
+- type: date
+  value: Nov. 16
+  span: On Nov. 16, just days before Mullin was set to testify before the House Homeland Security Committee, DHS notified the committee of the 6,835 citizen arrests by ICE.
+  url: https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-29'
+- type: figure
+  value: 6,835
+  span: On Nov. 16, just days before Mullin was set to testify before the House Homeland Security Committee, DHS notified the committee of the 6,835 citizen arrests by ICE.
+  url: https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-29'
+- type: figure
+  value: 2,638
+  span: The agency had told lawmakers in June that it made 2,638 arrests of U.S. citizens specifically for obstructing, assaulting or impeding law enforcement between Jan. 20, 2025, and May 3, 2026.
+  url: https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: specifically for obstructing, assaulting or impeding law enforcement
+  span: The agency had told lawmakers in June that it made 2,638 arrests of U.S. citizens specifically for obstructing, assaulting or impeding law enforcement between Jan. 20, 2025, and May 3, 2026.
+  url: https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: Jan. 20, 2025
+  span: The agency had told lawmakers in June that it made 2,638 arrests of U.S. citizens specifically for obstructing, assaulting or impeding law enforcement between Jan. 20, 2025, and May 3, 2026.
+  url: https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: May 3, 2026
+  span: The agency had told lawmakers in June that it made 2,638 arrests of U.S. citizens specifically for obstructing, assaulting or impeding law enforcement between Jan. 20, 2025, and May 3, 2026.
+  url: https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: June
+  span: The agency had told lawmakers in June that it made 2,638 arrests of U.S. citizens specifically for obstructing, assaulting or impeding law enforcement between Jan. 20, 2025, and May 3, 2026.
+  url: https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-29'
+updates:
+- date: '2026-11-16'
+  date_kind: date DHS notified the committee
+  heading: DHS notified the House Homeland Security Committee of the 6,835 arrests
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 ProPublica reports that figures DHS recently shared with Congress, first reported by Roll Call, show immigration agents have arrested far more US citizens than previously known. Per ProPublica's account, ICE counted 2,638 citizens arrested for assaulting officers and 15 cases of citizens detained during civil immigration enforcement; DHS also disclosed at least 6,835 Americans arrested by ICE since the administration began, a tally that includes an unknown number of non-immigration cases. ProPublica cautions the figures are incomplete: they cover only ICE (not Border Patrol) and ICE did not say what it counted. ICE did not answer ProPublica's questions. Rep. Bennie Thompson, the incoming Homeland Security Committee chair, said oversight investigations will follow next year.
+
+## Update (2026-11-16, date DHS notified the committee): DHS notified the House Homeland Security Committee of the 6,835 arrests
+
+Roll Call [reported](https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes) that DHS notified the House Homeland Security Committee of the 6,835 arrests on Nov. 16. The 2,638 figure came earlier: the agency told lawmakers in June that it made that many arrests of U.S. citizens "specifically for obstructing, assaulting or impeding law enforcement" between Jan. 20, 2025, and May 3, 2026.
