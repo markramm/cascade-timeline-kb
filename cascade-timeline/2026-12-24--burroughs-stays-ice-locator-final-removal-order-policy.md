@@ -110,6 +110,9 @@ sources:
   publisher: The Boston Globe
   date: '2026-12-24'
   tier: 2
+coverage:
+  - url: https://theramm.transparencycascade.org/p/a-judge-ordered-ice-to-put-the-names
+    title: "A Judge Ordered ICE to Put the Names Back"
 related_events:
 - 2026-10-28--legal-groups-sue-dhs-boston-ice-locator-final-removal-orders
 - 2026-11-23--warren-van-hollen-lujan-18-senators-ask-dhs-inspector-general-probe-ice-locator-removal-final-order-detainees

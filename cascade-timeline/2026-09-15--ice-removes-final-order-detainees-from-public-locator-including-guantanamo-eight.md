@@ -157,6 +157,8 @@ coverage:
 - daily-capture-reports/feed/2026-09-15--ice-removes-thousands-detainee-locator-final-removal-orders.md
 - url: https://theramm.transparencycascade.org/p/a-lawsuit-says-ices-locator-changed
   title: A Lawsuit Says ICE's Locator Changed. Its Help Page Didn't Say So.
+- url: https://theramm.transparencycascade.org/p/a-judge-ordered-ice-to-put-the-names
+  title: "A Judge Ordered ICE to Put the Names Back"
 gate_note: Rebuilt 2026-12-23. AP and the government filing are the two sources; no written directive has been produced.
 corrections:
 - Said the motion to stay the change was still pending in late December 2026; it was granted on the 24th.
