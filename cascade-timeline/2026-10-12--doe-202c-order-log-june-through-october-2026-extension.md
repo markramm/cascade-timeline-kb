@@ -299,6 +299,265 @@ claims:
   url: https://www.energy.gov/ceser/2026-doe-202c-orders
   read: fetched
   source_kind: primary
+- type: date
+  value: December 18, 2026
+  span: On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-58
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: Order No. 202-26-58
+  span: On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-58
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: December 26, 2026 through March 24, 2027
+  span: This order is in effect beginning on December 26, 2026 through March 24, 2027.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: 202-26-57
+  span: On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-57, pursuant to section 202(c) of the Federal Power Act, to CenterPoint Energy
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: 202-26-56
+  span: On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order No. 202-26-56, pursuant to section 202(c) of the Federal Power Act, to Northern Indiana Public Service Company (NIPSCO)
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: December 19, 2026, through March 18, 2027
+  span: This order is in effect beginning on December 19, 2026, through March 18, 2027.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: 202-26-59
+  span: On December 18, 2026, the U.S. Department of Energy (DOE) issued emergency DOE Order 202-26-59, pursuant to section 202(c) of the Federal Power Act, to Northern States Power-Minnesota (NSP) and Midcontinent Independent System Operator (MISO).
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: February 12, 2027
+  span: This order is in effect beginning on November 15, 2026, through February 12, 2027.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: February 18, 2027
+  span: This order is in effect beginning on November 21, 2026, through February 18, 2027.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: February 28, 2027
+  span: This order is in effect beginning on December 1, 2026, through February 28, 2027.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u10
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: March 11, 2027
+  span: This order is in effect beginning on December 12, 2026, through March 11, 2027.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: December 31, 2026
+  span: The order is effective from November 18, 2026, through December 31, 2026.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: March 14, 2027
+  span: The order is effective from December 15, 2026, through March 14, 2027.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: 202-26-51
+  span: emergency DOE Order No. 202-26-51, pursuant to section 202(c) of the Federal Power Act, to the Midcontinent Independent System Operator (MISO), in coordination with Consumers Energy.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: 202-26-52
+  span: emergency DOE Order No. 202-26-52, pursuant to section 202(c) of the Federal Power Act, to PJM Interconnection, L.L.C. (PJM).
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: 202-26-53
+  span: emergency DOE Order No. 202-26-53, pursuant to section 202(c) of the Federal Power Act, to the Orlando Utilities Commission (OUC).
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: 202-26-54
+  span: emergency DOE Order No. 202-26-54, pursuant to section 202(c) of the Federal Power Act, to TransAlta Centralia Generation, LLC (TransAlta).
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: 202-26-25B
+  span: emergency DOE Order No. 202-26-25B, pursuant to section 202(c) of the Federal Power Act, for Unit 4 at the Wagner Generating Station.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: 202-26-55
+  span: emergency DOE Order No. 202-26-55, pursuant to section 202(c) of the Federal Power Act, for the Cumberland Fossil Plant (Cumberland) in Cumberland City, Tennessee
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: Unit 1 at the Craig Station
+  span: to take all measures necessary to ensure that Unit 1 at the Craig Station in Craig, Colorado is available to operate.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u20
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: Unit 2 at the F.B. Culley Generating Station
+  span: to take all measures necessary to ensure that Unit 2 at the F.B. Culley Generating Station in Warrick County, Indiana is available to operate
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: Units 17 and 18 at the R.M. Schahfer Generating Station
+  span: to take all measures necessary to ensure that Units 17 and 18 at the R.M. Schahfer Generating Station in Wheatfield, Indiana are available to operate
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: Unit 1 at Sherburne County Generating Station
+  span: The order directs NSP and MISO to ensure that Unit 1 at Sherburne County Generating Station (Sherco) in Sherburne County, Minnesota remains available to operate to meet the emergency.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u23
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: Unit 4 at the Wagner Generating Station
+  span: for Unit 4 at the Wagner Generating Station.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u24
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: application from TVA
+  span: The issuance follows an application from TVA submitted on November 30, 2026.
+  url: https://www.energy.gov/ceser/2026-doe-202c-orders
+  read: fetched
+  source_kind: primary
+  id: u25
+  outcome: verified
+  checked: '2026-12-29'
+updates:
+- date: '2026-12-18'
+  date_kind: order date
+  heading: DOE renews the Craig, Culley and Schahfer orders and adds Sherco in Minnesota
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  - u21
+  - u22
+  - u23
+  - u24
+  - u25
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: data-center-buildout
 ---
 
 ## Opening
@@ -333,3 +592,9 @@ The earlier-in-window orders for each line, the short-term orders other than the
 - [[2026-06-18--ferc-section-206-show-cause-orders-large-load-interconnection-rm26-4-000-still-open]]
 - [[datacenter-permitting-deregulation-2025]]
 - [[wright-chris]]
+
+## Update (2026-12-18, order date): DOE renews the Craig, Culley and Schahfer orders and adds Sherco in Minnesota
+
+On December 18, 2026, DOE issued these plant-retention orders. Order No. 202-26-58 keeps Craig Station Unit 1 in Colorado available from December 26, 2026 through March 24, 2027. Orders No. 202-26-57 (Culley Unit 2, Indiana) and No. 202-26-56 (Schahfer Units 17 and 18, Indiana) both run from December 19, 2026, through March 18, 2027. Order 202-26-59 is for a plant not in the list above, Sherco Unit 1 in Minnesota: see [[2026-12-18--doe-orders-xcel-sherco-unit-1-coal-plant-minnesota-to-stay-available-past-dec-31-retirement]].
+
+DOE's page also shows new orders since October for Campbell (No. 202-26-51, through February 12, 2027), Eddystone (No. 202-26-52, through February 18, 2027), Stanton (No. 202-26-53, through February 28, 2027), Centralia (No. 202-26-54, through March 11, 2027), and Wagner Unit 4 (No. 202-26-25B, through December 31, 2026). Order No. 202-26-55, issued on an application from TVA, covers the Cumberland Fossil Plant in Tennessee through March 14, 2027.
