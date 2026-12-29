@@ -41,6 +41,16 @@ sources:
   outlet: D.D.C. via RECAP
   date: '2025-03-18'
   tier: 1
+- title: Per Curiam Order, Talbott v. United States, No. 26-5444 (D.C. Cir. Dec. 27, 2026)
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43926/gov.uscourts.cadc.43926.1208921554.0.pdf
+  publisher: U.S. Court of Appeals for the D.C. Circuit via RECAP
+  date: '2026-12-27'
+  tier: 1
+- title: Memorandum Opinion and Order, Talbott Dkt. 209
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.276845/gov.uscourts.dcd.276845.209.0.pdf
+  publisher: D.D.C. via RECAP
+  date: '2026-12-26'
+  tier: 1
 capture_lanes:
 - Executive Power Expansion
 - Judicial Capture & Corruption
@@ -228,8 +238,107 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-23'
+- type: date
+  value: 12/27/2026
+  span: 'USCA Case #26-5444 Document #2210153 Filed: 12/27/2026 Page 1 of 11'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43926/gov.uscourts.cadc.43926.1208921554.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: motion for stay be denied
+  span: ORDERED that the motion for stay be denied.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43926/gov.uscourts.cadc.43926.1208921554.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: The government has not shown that this Court likely has jurisdiction over this appeal
+  span: The government has not shown that this Court likely has jurisdiction over this appeal.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43926/gov.uscourts.cadc.43926.1208921554.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: merely reiterated what its prior Order already said
+  span: the District Court’s December 17 directive merely reiterated what its prior Order already said
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43926/gov.uscourts.cadc.43926.1208921554.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: December 17
+  span: the District Court’s December 17 directive merely reiterated what its prior Order already said
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43926/gov.uscourts.cadc.43926.1208921554.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: concurring in the outcome
+  span: A statement of Circuit Judge Walker, concurring in the outcome of this order, is attached.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43926/gov.uscourts.cadc.43926.1208921554.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: The Court made no modification and issued no new ruling
+  span: The Court made no modification and issued no new ruling.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.276845/gov.uscourts.dcd.276845.209.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: DENIES the Motion to Stay Pending Appeal
+  span: the Court DENIES the Motion to Stay Pending Appeal, Dkt. 204.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.276845/gov.uscourts.dcd.276845.209.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: 12/26/26
+  span: Document 209 Filed 12/26/26
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.276845/gov.uscourts.dcd.276845.209.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-29'
 status: reported
 verification: source-verified
+updates:
+- date: '2026-12-27'
+  date_kind: order date
+  heading: D.C. Circuit denies the government's motion for a stay
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: none
 ---
 
 The Advocate reported that a federal judge on Thursday threatened contempt if the government forced transgender service members challenging the military ban "to return to duty as their sex assigned at birth". No written order or transcript of the hearing was read for this entry.
@@ -243,3 +352,9 @@ The Advocate reported that a federal judge on Thursday threatened contempt if th
 **Government's argument.** The government's stay motion says Executive Order 14168 and its military implementation were not enjoined. It says the D.C. Circuit limited reinstatement to plaintiffs "currently serving". It says the Department concluded the order "would create operational friction".
 
 **Later history.** The stay motion says a minute order described the plaintiffs' motion as "heard and taken under advisement". The government's notice of appeal, dated December 22, 2026, says the ruling "operates as a modification" of the injunction. The government also moved to stay it.
+
+## Update (2026-12-27, order date): D.C. Circuit denies the government's motion for a stay
+
+In an order filed 12/27/2026, a D.C. Circuit panel (Judges Millett, Wilkins and Walker) [denied the government's motion](https://storage.courtlistener.com/recap/gov.uscourts.cadc.43926/gov.uscourts.cadc.43926.1208921554.0.pdf) for a stay pending appeal. The unsigned order says "The government has not shown that this Court likely has jurisdiction over this appeal," because the district court's December 17 directive "merely reiterated what its prior Order already said." Judge Walker wrote separately, concurring in the outcome.
+
+Judge Reyes had [denied the same request](https://storage.courtlistener.com/recap/gov.uscourts.dcd.276845/gov.uscourts.dcd.276845.209.0.pdf) in the district court in an opinion filed 12/26/26, writing that "The Court made no modification and issued no new ruling."

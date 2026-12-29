@@ -333,6 +333,69 @@ claims:
   id: u14
   outcome: verified
   checked: '2026-12-02'
+- type: date
+  value: December 8, 2026
+  span: DONE AND ORDERED in Chambers at Miami, Florida, on December 8, 2026.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.59.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: GRANTED in part
+  span: is GRANTED in part as follows
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.59.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: was unable to locate several witnesses, and Defendants have refused to provide the location of these witnesses
+  span: Plaintiffs’ counsel was unable to locate several witnesses, and Defendants have refused to provide the location of these witnesses.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.59.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: largely lacks merit
+  span: Defendants’ argument in opposition largely lacks merit.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.59.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: overbroad
+  span: Defendants respond that the specific relief in Plaintiffs’ proposed order is overbroad.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.59.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: December 10, 2026
+  span: By 5:00 p.m. Eastern Time on December 10, 2026
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.59.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u20
+  outcome: verified
+  checked: '2026-12-29'
+- type: quote
+  value: within 48 hours
+  span: writing within 48 hours after learning that any Declarant has been transferred, released, or removed from the United States
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.59.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2026-12-29'
 tags:
 - ice-detention
 - overcrowding
@@ -388,6 +451,11 @@ sources:
   publisher: U.S. District Court, S.D. Fla. (via RECAP)
   date: '2026-11-30'
   tier: 1
+- title: Order on Plaintiffs' Expedited Motion to Facilitate Access to Detained Witnesses, Salmeron Dkt. 59
+  url: https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.59.0.pdf
+  publisher: S.D. Fla. via RECAP
+  date: '2026-12-08'
+  tier: 1
 corrections:
 - date: '2026-10-13'
   was: 'Title: "House Oversight Democrats Release Whistleblower Report: Miramar ICE Check-In Office Held 342 People, Capacity 50"; "the building, with its maximum capacity of 50 people, at one point held 342 people"'
@@ -440,6 +508,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: enforcement-funnel
+- date: '2026-12-08'
+  date_kind: order date
+  heading: Judge Bloom orders ICE to tell detainees' lawyers where Miramar witnesses are held
+  claims:
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  - u21
+  event_date_claim: u15
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: enforcement-funnel
 ---
 
 Reps. Robert Garcia, Bennie G. Thompson and Maxwell Frost, the Ranking Members of the House Oversight and Homeland Security committees and an Oversight subcommittee, wrote to the Acting ICE Director and the DHS Inspector General on September 21, 2026, citing confidential whistleblower disclosures about the Miramar, Florida ICE office. The letters say the whistleblowers are ICE employees. They say the facility, with "a rated capacity of 56 people," is "allegedly routinely detaining hundreds, including up to 342 people during one day in August." The 342 is what the employees alleged to the lawmakers, not a count. The letters say Democrats on the Oversight and Homeland Security committees "are investigating," and describe brutal conditions that put "staff, detainees, and the public at imminent risk of serious harm or death." The facility is intended as a check-in and processing center where people are held for less than 12 hours.
@@ -453,3 +536,7 @@ In Salmeron v. Secretary of the U.S. Department of Homeland Security in the Sout
 ## Update (2026-11-30, order date): Judge Bloom orders expedited discovery and a halt to overwriting Miramar hold-room camera footage
 
 In the detainees' proposed class action, Judge Beth Bloom on November 30, 2026 granted in part the detainee plaintiffs' motion for expedited discovery. Defendants must respond to the authorized requests within fourteen (14) days and give weekly updates to population data through the preliminary-injunction hearing; plaintiffs are limited to one inspection, on 7 days' notice. Defendants must also suspend routine overwriting of footage from cameras covering hold rooms. The court noted that the parties filed conflicting declarations on the preliminary-injunction motion.
+
+## Update (2026-12-08, order date): Judge Bloom orders ICE to tell detainees' lawyers where Miramar witnesses are held
+
+On December 8, 2026, Judge Beth Bloom [granted in part](https://storage.courtlistener.com/recap/gov.uscourts.flsd.725158/gov.uscourts.flsd.725158.59.0.pdf) the plaintiffs' motion for access to detained witnesses before the preliminary-injunction hearing. The order says plaintiffs' counsel "was unable to locate several witnesses, and Defendants have refused to provide the location of these witnesses." It says the defendants' argument in opposition "largely lacks merit," while accepting their point that the proposed relief was overbroad. Defendants had until December 10, 2026 to give each witness's location or date of release or removal, and must report later transfers, releases or removals "within 48 hours" of learning of them until the hearing concludes.

@@ -37,6 +37,11 @@ sources:
     title: "Ninth Circuit docket 25-7261 via CourtListener/RECAP (entries 1-26 read; last filing 2026-09-11)"
   - url: https://www.nacdl.org/brief/United-States-v-Blandon-Saavedra-(1)
     title: "NACDL case page (secondary; status pending, no argument date listed)"
+  - title: Government's Reply Brief, United States v. Blandon-Saavedra, No. 25-7261 (9th Cir.), Dkt. 35
+    url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a.35.0.pdf
+    publisher: U.S. Department of Justice via RECAP
+    date: '2026-12-14'
+    tier: 1
 claims:
   - {id: c1, type: quote, value: "GRANTS the Motion with respect to Count Two. Count Two of the Indictment is hereby DISMISSED WITH PREJUDICE.", qualifier: "Count One (ICE vehicle) survives", span: "the Court DENIES the Motion with respect to Count One and GRANTS the Motion with respect to Count Two. Count Two of the Indictment is hereby DISMISSED WITH PREJUDICE.", url: "https://storage.courtlistener.com/recap/gov.uscourts.cacd.989355/gov.uscourts.cacd.989355.64.0.pdf", read: fetched, source_kind: primary}
   - {id: c2, type: quote, value: "the Government was aware of the exculpatory value of the HSI Vehicle when it completed the repairs", qualifier: "court's bad-faith finding, Section IV.B.2", span: "Here, the Government was aware of the exculpatory value of the HSI Vehicle when it completed the repairs.", url: "https://storage.courtlistener.com/recap/gov.uscourts.cacd.989355/gov.uscourts.cacd.989355.64.0.pdf", read: fetched, source_kind: primary}
@@ -48,7 +53,56 @@ claims:
   - {id: c8, type: date, value: "September 16, 2025", qualifier: "final approval and payment tendered; indictment was September 24", span: "On September 16, 2025, the FCTW received final approval. Ex. 2 at 23-25. At 11:24 a.m., HSI tendered payment to the repair shop for the repairs to the HSI Vehicle.", url: "https://storage.courtlistener.com/recap/gov.uscourts.cacd.989355/gov.uscourts.cacd.989355.64.0.pdf", read: fetched, source_kind: primary}
   - {id: c9, type: quote, value: "never asked the agents to preserve", qualifier: "government counsel's concession at the Nov 10 hearing, as quoted by the court", span: "At the hearing, the Government counsel conceded she “never asked the agents to preserve” the HSI Vehicle or any other physical evidence relevant to this case.", url: "https://storage.courtlistener.com/recap/gov.uscourts.cacd.989355/gov.uscourts.cacd.989355.64.0.pdf", read: fetched, source_kind: primary}
   - {id: c10, type: date, value: "Optional reply brief due 10/16/2026", qualifier: "government appeal, 9th Cir. 25-7261; no argument date on docket", span: "Amended briefing schedule: Optional Reply Brief due 10/16/2026.", url: "https://www.courtlistener.com/docket/72238104/united-states-of-america-v-blandon-saavedra/", read: fetched, source_kind: primary}
+  - type: date
+    value: 12/14/2026
+    span: 'Case: 25-7261, 12/14/2026, DktEntry: 35.1'
+    url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a.35.0.pdf
+    read: fetched
+    source_kind: primary
+    id: u1
+    outcome: verified
+    checked: '2026-12-29'
+  - type: quote
+    value: The District Court Applied the Wrong Legal Standard
+    span: The District Court Applied the Wrong Legal Standard
+    url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a.35.0.pdf
+    read: fetched
+    source_kind: primary
+    id: u2
+    outcome: verified
+    checked: '2026-12-29'
+  - type: quote
+    value: acted with at most mere negligence
+    span: the record shows that HSI acted with at most mere negligence
+    url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a.35.0.pdf
+    read: fetched
+    source_kind: primary
+    id: u3
+    outcome: verified
+    checked: '2026-12-29'
+  - type: quote
+    value: reverse and remand for further proceedings
+    span: This Court should reverse and remand for further proceedings.
+    url: https://storage.courtlistener.com/recap/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a.35.0.pdf
+    read: fetched
+    source_kind: primary
+    id: u4
+    outcome: verified
+    checked: '2026-12-29'
 event_date_claim: c1
+updates:
+- date: '2026-12-14'
+  date_kind: filing date
+  heading: Government files its reply brief in the Ninth Circuit
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: none
 ---
 
 Order date: 2025-11-14 (Dkt. 64, ruling date). The task lead gave Nov 3, 2025; that is the date of the government's opposition brief (Dkt. 47), which is what the lead's URL points to. The order is Dkt. 64.
@@ -65,3 +119,7 @@ What the court found (all quotes from Dkt. 64; the defendant is named only as th
 Appeal: government noticed interlocutory appeal 2025-11-17 (Dkt. 68); Ninth Circuit No. 25-7261 opened 2025-11-18. Opening brief 2026-04-10; answering brief 2026-08-26; optional reply brief due 2026-10-16 (c10). No argument date on the docket as of the 2026-09-11 last entry. The district court denied the government's motion in limine as premature pending appeal (Dkt. 91, 2026-01-12) and vacated the Dec 2025 trial date (Dkt. 73), so Count One is not yet tried.
 
 Not established here: any motive on the part of the agents (the court expressly left bad faith as "at best/at worst"); whether the Ninth Circuit will accept the bad-faith finding (the question on appeal per NACDL, secondary).
+
+## Update (2026-12-14, filing date): Government files its reply brief in the Ninth Circuit
+
+The government [filed its reply brief](https://storage.courtlistener.com/recap/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a/gov.uscourts.ca9.d5815dbf-55b4-4705-ae90-040ca282af2a.35.0.pdf) on 12/14/2026. It argues that "The District Court Applied the Wrong Legal Standard" and that HSI "acted with at most mere negligence" in repairing the vehicle. It asks the court to "reverse and remand for further proceedings."
