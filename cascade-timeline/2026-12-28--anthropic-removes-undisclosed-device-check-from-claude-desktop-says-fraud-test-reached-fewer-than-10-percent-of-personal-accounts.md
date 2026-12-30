@@ -77,6 +77,16 @@ sources:
   publisher: International Business Times
   date: '2026-12-29'
   tier: 2
+- title: Claude Desktop privacy backlash tests Anthropic's safety pitch
+  url: https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html
+  publisher: CNBC
+  date: '2026-12-30'
+  tier: 2
+- title: Updates to our Privacy Policy
+  url: https://privacy.anthropic.com/en/articles/10301952-updates-to-our-privacy-policy
+  publisher: Anthropic
+  date: '2026-12-10'
+  tier: 1
 claims:
 - id: c1
   type: date
@@ -609,6 +619,42 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-29'
+- id: c59
+  type: attribution
+  value: did not say whether it had notified users in advance, whether they could opt out while continuing to use the app, or whether it had changed its review process after July
+  span: Anthropic's notice did not say whether it had notified users in advance, whether they could opt out while continuing to use the app, or whether it had changed its review process after July.
+  url: https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-29'
+- id: c60
+  type: attribution
+  value: suggested an independent audit to verify what the test collected
+  span: who suggested an independent audit to verify what the test collected.
+  url: https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-29'
+- id: c61
+  type: date
+  value: December 10
+  span: Summary of changes to our Privacy Policy, effective December 10, 2026
+  url: https://privacy.anthropic.com/en/articles/10301952-updates-to-our-privacy-policy
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-29'
+- id: c62
+  type: quote
+  value: added detail on how Claude can act on your behalf and how we help keep our services safe
+  span: We’ve added detail on how Claude can act on your behalf and how we help keep our services safe.
+  url: https://privacy.anthropic.com/en/articles/10301952-updates-to-our-privacy-policy
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-29'
 coverage: []
 ---
 
@@ -626,5 +672,7 @@ Anthropic removed a device check known as Umber Finch from Claude's desktop app 
 - *Is it spyware?* Symbolic Software calls the fields "spying capabilities" and its headline calls the program spyware. On whether it was spyware in the traditional sense, Objective-See's author wrote: "Based on what I could verify on macOS, I wouldn't." He called Anthropic's explanation quite plausible.
 
 **Reaction.** An Anthropic engineer apologized on X, writing: "That wasn't okay at all, whatever our reasons were." The Next Web reported that CrowdStrike chief executive George Kurtz wrote, "Trust. Earned in drips. Lost in buckets," that Symbolic Software director Nadim Kobeissi called Claude malware and urged people to uninstall it, and that, according to Axios, some developers and security leaders were ending their subscriptions. International Business Times reported that Axios could not identify a way for users to opt out. In July, Anthropic removed hidden tracking code from its coding tool, giving a similar reason.
+
+**Notice to users.** CNBC reported that Anthropic's notice did not say whether it had notified users in advance, whether they could opt out while continuing to use the app, or whether it had changed its review process after July. Anthropic's summary of privacy policy changes effective December 10, before the test began, says the company "added detail on how Claude can act on your behalf and how we help keep our services safe." CNBC reported that one security consultant suggested an independent audit to verify what the test collected.
 
 **Not established here:** which accounts were checked, what each one sent, what Anthropic kept, and whether the data has been deleted. The Next Web noted that Anthropic's page does not say if the test led to any bans and gives users no way to find out if their account was in it. Checks by LiteLoaderCC and Objective-See found the code gone from version 20.3155.2. That covers the app, not the data on Anthropic's servers.
