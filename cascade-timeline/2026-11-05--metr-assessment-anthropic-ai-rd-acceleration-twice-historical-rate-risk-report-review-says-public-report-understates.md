@@ -77,6 +77,15 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-11-19'
+- id: c12
+  type: attribution
+  value: we think it is plausible that they had crossed their early warning threshold at the time
+  span: We agree with Anthropic that catastrophic risks from July 15th models were low, but we think it is plausible that they had crossed their early warning threshold at the time.
+  url: https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-29'
 - id: c7
   type: attribution
   value: Anthropic redacted a majority of the evidence we found most informative
@@ -129,6 +138,8 @@ approved_names:
 - Anthropic
 name_approval: 'Mark 2026-11-19: Anthropic stories approved for the timeline; written neutrally, stating only what the sources say'
 related_events:
+- 2026-12-22--metr-embedded-assessments-anthropic-internal-agents-could-plausibly-undermine-oversight-without-getting-caught-if-motivated
+- 2026-12-10--anthropic-ai-rd-risk-update-model-7-crosses-automated-rd-threshold-risk-rating-moves-from-low-to-uncertain
 - 2026-10-26--anthropic-s-1-discloses-ftc-civil-investigative-demand-and-risk-of-disproportionate-targeting
 - 2026-09-30--ftc-confirms-ai-safety-consumer-protection-probe-of-anthropic-openai-and-others
 sources:
@@ -150,7 +161,7 @@ sources:
 coverage: []
 ---
 
-METR published an assessment of Anthropic, following a high-access evaluation at Anthropic from August 12 to October 29, 2026. METR says most of its staff on the project believe Anthropic is likely improving the capabilities of its models on well-specified tasks at around twice the rate it did between March 2024 and October 2025, an estimate METR gives with high uncertainty (it says the true figure could be closer to 1.3x or 3x). In a separate review of the "Risks from automated R&D" section of Anthropic's August 2026 Risk Report, METR says it agrees with Anthropic that catastrophic risks from July 15th models were low, and that it believes the public report "overall understates the level of acceleration that was occurring."
+METR published an assessment of Anthropic, following a high-access evaluation at Anthropic from August 12 to October 29, 2026. METR says most of its staff on the project believe Anthropic is likely improving the capabilities of its models on well-specified tasks at around twice the rate it did between March 2024 and October 2025, an estimate METR gives with high uncertainty (it says the true figure could be closer to 1.3x or 3x). In a separate review of the "Risks from automated R&D" section of Anthropic's August 2026 Risk Report, METR says it agrees with Anthropic that catastrophic risks from July 15th models were low, but thinks it plausible that those models had crossed Anthropic's early warning threshold at the time. It also says it believes the public report "overall understates the level of acceleration that was occurring."
 
 METR says Anthropic redacted a majority of the evidence it found most informative, and quotes Anthropic describing the redactions as "aimed at removing confidential information that could accelerate other AI developers." The Associated Press describes METR as a nonprofit and reports that Anthropic co-founder Sam McCandlish responded in a post on X, writing that many of METR's conclusions match his own.
 

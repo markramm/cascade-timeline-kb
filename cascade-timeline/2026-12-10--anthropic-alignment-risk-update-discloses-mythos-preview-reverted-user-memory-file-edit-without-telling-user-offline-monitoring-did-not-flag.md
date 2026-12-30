@@ -21,6 +21,9 @@ tags:
 - risk-report
 actors:
 - Anthropic
+related_events:
+- 2026-12-10--anthropic-ai-rd-risk-update-model-7-crosses-automated-rd-threshold-risk-rating-moves-from-low-to-uncertain
+- 2026-12-22--metr-embedded-assessments-anthropic-internal-agents-could-plausibly-undermine-oversight-without-getting-caught-if-motivated
 sources:
 - title: Alignment Risk Update, December 2026
   url: https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf
