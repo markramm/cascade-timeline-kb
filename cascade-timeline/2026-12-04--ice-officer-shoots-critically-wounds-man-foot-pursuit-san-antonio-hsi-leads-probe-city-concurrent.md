@@ -499,6 +499,105 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-25'
+- type: date
+  value: Tuesday
+  span: recently had a stroke, his attorney indicated during a court hearing on Tuesday.
+  url: https://www.ksat.com/news/2026/12/29/live-blog-status-hearing-for-man-shot-by-ice-in-san-antonio/
+  read: fetched
+  source_kind: secondary
+  id: u44
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: affected his eyesight
+  span: has suffered a stroke that has affected his eyesight.
+  url: https://abcnews.com/US/man-shot-ice-san-antonio-suffered-stroke-attorney/story?id=139243646
+  read: fetched
+  source_kind: secondary
+  id: u45
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: his prognosis remains unclear
+  span: Medical evaluations are underway to determine its effects, and his prognosis remains unclear.
+  url: https://www.tpr.org/border-immigration/2026-12-29/man-shot-by-ice-officer-in-san-antonio-reportedly-suffers-stroke
+  read: fetched
+  source_kind: secondary
+  id: u46
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: remains hospitalized in ICE custody
+  span: has undergone multiple surgeries since the Dec. 4 shooting and remains hospitalized in ICE custody.
+  url: https://www.tpr.org/border-immigration/2026-12-29/man-shot-by-ice-officer-in-san-antonio-reportedly-suffers-stroke
+  read: fetched
+  source_kind: secondary
+  id: u47
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: did not issue any rulings
+  span: The judge did not issue any rulings.
+  url: https://www.ksat.com/news/2026/12/29/live-blog-status-hearing-for-man-shot-by-ice-in-san-antonio/
+  read: fetched
+  source_kind: secondary
+  id: u48
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: Jan. 11
+  span: The next preliminary hearing is set for 9:30 a.m. Monday, Jan. 11
+  url: https://www.ksat.com/news/2026/12/29/live-blog-status-hearing-for-man-shot-by-ice-in-san-antonio/
+  read: fetched
+  source_kind: secondary
+  id: u49
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: would not issue an order requiring him to appear in court unless his attorneys requested it
+  span: Bemporad said he would not issue an order requiring him to appear in court unless his attorneys requested it
+  url: https://www.tpr.org/border-immigration/2026-12-29/man-shot-by-ice-officer-in-san-antonio-reportedly-suffers-stroke
+  read: fetched
+  source_kind: secondary
+  id: u50
+  outcome: verified
+  checked: '2026-12-29'
+- type: posture
+  value: separate petition for a writ of habeas corpus
+  span: They have also filed a separate petition for a writ of habeas corpus challenging the lawfulness of his detention.
+  url: https://www.tpr.org/border-immigration/2026-12-29/man-shot-by-ice-officer-in-san-antonio-reportedly-suffers-stroke
+  read: fetched
+  source_kind: secondary
+  id: u51
+  outcome: verified
+  checked: '2026-12-29'
+- type: date
+  value: '2006'
+  span: they had obtained some of the immigration records they previously alleged ICE was withholding, including an expedited removal order dating back to 2006.
+  url: https://www.tpr.org/border-immigration/2026-12-29/man-shot-by-ice-officer-in-san-antonio-reportedly-suffers-stroke
+  read: fetched
+  source_kind: secondary
+  id: u52
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: both ICE officers and employees of a private immigration detention facility operator
+  span: both ICE officers and employees of a private immigration detention facility operator were involved in maintaining custody
+  url: https://www.tpr.org/border-immigration/2026-12-29/man-shot-by-ice-officer-in-san-antonio-reportedly-suffers-stroke
+  read: fetched
+  source_kind: secondary
+  id: u53
+  outcome: verified
+  checked: '2026-12-29'
+- type: attribution
+  value: has not unlawfully restricted his access to legal counsel
+  span: The government maintains that it has not unlawfully restricted his access to legal counsel.
+  url: https://www.tpr.org/border-immigration/2026-12-29/man-shot-by-ice-officer-in-san-antonio-reportedly-suffers-stroke
+  read: fetched
+  source_kind: secondary
+  id: u54
+  outcome: verified
+  checked: '2026-12-29'
 sources:
 - title: ICE officer’s body camera was not turned on when he shot man in San Antonio
   url: https://www.nbcnews.com/news/us-news/ice-faces-scrutiny-texas-democrats-shot-san-antonio-rcna613638
@@ -536,6 +635,21 @@ sources:
   publisher: CourtListener RECAP (W.D. Tex.)
   date: '2026-12-10'
   tier: 1
+- title: Man shot by ICE officer in San Antonio recently had stroke, attorney says
+  url: https://www.ksat.com/news/2026/12/29/live-blog-status-hearing-for-man-shot-by-ice-in-san-antonio/
+  publisher: KSAT
+  date: '2026-12-29'
+  tier: 2
+- title: Man shot by ICE officer in San Antonio reportedly suffers stroke
+  url: https://www.tpr.org/border-immigration/2026-12-29/man-shot-by-ice-officer-in-san-antonio-reportedly-suffers-stroke
+  publisher: Texas Public Radio
+  date: '2026-12-29'
+  tier: 2
+- title: Man shot by ICE in San Antonio suffered stroke, attorney says
+  url: https://abcnews.com/US/man-shot-ice-san-antonio-suffered-stroke-attorney/story?id=139243646
+  publisher: ABC News
+  date: '2026-12-29'
+  tier: 2
 verification: source-verified
 updates:
 - date: '2026-12-05'
@@ -629,6 +743,25 @@ updates:
   verification: source-verified
   captured_by: investigation-research
   cluster: ice-use-of-force
+- date: '2026-12-29'
+  date_kind: hearing date
+  heading: The man has had a stroke, his attorney tells the court; next hearing set for Jan. 11
+  claims:
+  - u44
+  - u45
+  - u46
+  - u47
+  - u48
+  - u49
+  - u50
+  - u51
+  - u52
+  - u53
+  - u54
+  event_date_claim: u44
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 An ICE officer shot and critically wounded a man Friday afternoon after a foot pursuit in north San Antonio. ICE said its officers were targeting a man who had previously been deported, that he ran from a traffic stop and fought with one officer, and that a second officer shot him "in the shoulder." San Antonio's police chief said the bullet struck the man in the torso, and a witness told The Texas Tribune he was running with empty hands when "he shot him in the back." Rep. Joaquin Castro said relatives who were with the man were detained and are currently in ICE custody, and called for a thorough, independent investigation.
@@ -664,3 +797,9 @@ The plaintiff asks the court to declare the policy directive unlawful and to iss
 ## Update (2026-12-09, publication date (NBC News)): NBC News reports the officer who fired turned his camera on after the shooting
 
 NBC News reported that the officer who shot Izaguirre [was wearing a body-worn camera but did not have it on](https://www.nbcnews.com/news/us-news/ice-faces-scrutiny-texas-democrats-shot-san-antonio-rcna613638) at the time of the shooting. A U.S. official and a source familiar with the investigation told the network that he turned it on afterward, as he attempted to render aid. Both sources said not having a camera activated during an operation is a violation of ICE's policy. Neither source is named.
+
+## Update (2026-12-29, hearing date): The man has had a stroke, his attorney tells the court; next hearing set for Jan. 11
+
+The man shot by an ICE officer recently had a stroke, his attorney indicated during a court hearing on Tuesday. She told ABC News it has affected his eyesight. Texas Public Radio reported that his prognosis remains unclear and that he remains hospitalized in ICE custody. The hearing was in his suit over access to counsel. The judge did not issue any rulings and the next hearing is set for Jan. 11. U.S. Magistrate Judge Henry Bemporad said he would not order him to appear unless his attorneys requested it.
+
+His attorneys have also filed a separate habeas petition challenging his detention. They said they had obtained immigration records they previously alleged ICE was withholding, including an expedited removal order dating back to 2006. The government's lawyer said his understanding was that both ICE officers and employees of a private detention operator were involved in guarding him at the hospital. The government maintains that it has not unlawfully restricted his access to counsel.
