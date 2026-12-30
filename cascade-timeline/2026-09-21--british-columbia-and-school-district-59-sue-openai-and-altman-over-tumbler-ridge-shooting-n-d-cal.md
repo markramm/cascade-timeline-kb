@@ -28,6 +28,24 @@ sources:
   tier: 1
 verification: source-verified
 claims:
+- id: c13
+  type: attribution
+  value: a referral to the Royal Canadian Mounted Police
+  span: 'The human review team recommended 6 a referral to the Royal Canadian Mounted Police (“RCMP”).'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.479418/gov.uscourts.cand.479418.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-30'
+- id: c14
+  type: attribution
+  value: notified no one external to the Company
+  span: 'Instead, the Company deactivated 8 the account with the flagged communications, and notified no one external to the Company.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cand.479418/gov.uscourts.cand.479418.1.0.pdf
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-30'
 - id: c1
   type: date
   value: 09/21/26
@@ -165,7 +183,7 @@ The complaint alleges that "OpenAI’s automated monitoring identified the shoot
 
 The complaint alleges that a human review team found "there was a credible, specific risk of harm to others".
 
-The complaint alleges: "But OpenAI leadership rejected that recommendation."
+The complaint alleges that this team recommended a referral to the Royal Canadian Mounted Police, "But OpenAI leadership rejected that recommendation." It says the company deactivated the account and notified no one outside the company.
 
 The complaint quotes a letter from Altman: "I am deeply sorry that we did not alert law" and "enforcement to the account that was banned in June."
 
