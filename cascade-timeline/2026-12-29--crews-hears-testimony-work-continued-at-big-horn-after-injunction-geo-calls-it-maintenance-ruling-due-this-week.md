@@ -22,6 +22,24 @@ captured_by: investigation-research
 event_date_claim: c1
 verification: source-verified
 claims:
+- id: c19
+  type: attribution
+  value: needed to be replaced
+  span: 'He testified that the units were not working and needed to be replaced to keep the system working and prevent damage to the building, such as broken pipes.'
+  url: https://www.cpr.org/2026/12/29/hudson-ice-detention-center-work-continued-federal-court-testimony/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-30'
+- id: c20
+  type: attribution
+  value: open to the elements
+  span: 'Murtha also testified that the modular units had to be joined together because their sides were open to the elements and they might be damaged during the winter.'
+  url: https://www.cpr.org/2026/12/29/hudson-ice-detention-center-work-continued-federal-court-testimony/
+  read: fetched
+  source_kind: secondary
+  outcome: verified
+  checked: '2026-12-30'
 - id: c1
   type: date
   value: Dec. 29, 2026
@@ -204,7 +222,7 @@ On December 29, 2026, Judge S. Kato Crews held an evidentiary hearing in Denver 
 
 **What the ICE witness said.** According to Colorado Public Radio, ICE's acting assistant field office director, Monique Fabre, testified that GEO Group told her that construction workers connected modular buildings that will be used to house immigration judges, continued remodeling an area that would be used as an ICE office and worked on electrical and plumbing projects after the judge's Dec. 2 order. Colorado Public Radio reports that she said work in the office area stopped after ICE issued a stop-work order on Dec. 9. It also reports that she said furniture delivered after Dec. 9 was accepted but not assembled. Courthouse News quotes her describing the ICE area as unfinished: "The ICE area was left untouched."
 
-**What the GEO witness said.** According to Colorado Public Radio, GEO's construction overseer Ronald Murtha testified about the installation of five motor units for the heating and cooling system that serve two housing units on Dec. 22. Colorado Public Radio reports that he considered the work a form of maintenance to prevent degradation allowed under ICE's stop-work order and the one GEO later issued to its subcontractors. Courthouse News quotes him: "It appears that the sealing off of the building from the weather is complete." Courthouse News also quotes him: "The bulk of the permitted activities will be completed in the next three weeks." Courthouse News reports that 17 modular units had been connected by the hearing. The two outlets describe the installed equipment differently (heating and cooling motor units in one, hot water heaters in the other), and neither says which is exact.
+**What the GEO witness said.** According to Colorado Public Radio, GEO's construction overseer Ronald Murtha testified about the installation of five motor units for the heating and cooling system that serve two housing units on Dec. 22. Colorado Public Radio reports that he considered the work a form of maintenance to prevent degradation allowed under ICE's stop-work order and the one GEO later issued to its subcontractors. Courthouse News quotes him: "It appears that the sealing off of the building from the weather is complete." Courthouse News also quotes him: "The bulk of the permitted activities will be completed in the next three weeks." Courthouse News reports that 17 modular units had been connected by the hearing. It also reports that hot water heaters were installed. Colorado Public Radio reports his reasons: the motor units were not working and needed to be replaced to prevent damage to the building, and the modular units had to be joined because their sides were open to the elements.
 
 **The order's wording.** Courthouse News reports that the exceptions Murtha cited do not appear in the judge's order. Colorado Public Radio reports that the order did not mention "maintenance."
 
