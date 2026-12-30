@@ -138,6 +138,7 @@ approved_names:
 - Anthropic
 name_approval: 'Mark 2026-11-19: Anthropic stories approved for the timeline; written neutrally, stating only what the sources say'
 related_events:
+- 2026-10-20--metr-review-anthropic-august-risk-report-misalignment-section-agrees-risk-low-says-methods-might-not-detect-higher-risk
 - 2026-12-22--metr-embedded-assessments-anthropic-internal-agents-could-plausibly-undermine-oversight-without-getting-caught-if-motivated
 - 2026-12-10--anthropic-ai-rd-risk-update-model-7-crosses-automated-rd-threshold-risk-rating-moves-from-low-to-uncertain
 - 2026-10-26--anthropic-s-1-discloses-ftc-civil-investigative-demand-and-risk-of-disproportionate-targeting
