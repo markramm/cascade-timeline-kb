@@ -322,6 +322,69 @@ claims:
   id: u20
   outcome: verified
   checked: '2026-12-25'
+- type: date
+  value: Dec. 29, 2026
+  span: before a hearing on a new immigration prison planned for Hudson. Dec. 29, 2026.
+  url: https://www.cpr.org/2026/12/29/hudson-ice-detention-center-work-continued-federal-court-testimony/
+  read: fetched
+  source_kind: secondary
+  id: u21
+  outcome: verified
+  checked: '2026-12-30'
+- type: quote
+  value: Crews said he would issue a ruling later this week
+  span: Crews said he would issue a ruling later this week.
+  url: https://www.cpr.org/2026/12/29/hudson-ice-detention-center-work-continued-federal-court-testimony/
+  read: fetched
+  source_kind: secondary
+  id: u22
+  outcome: verified
+  checked: '2026-12-30'
+- type: date
+  value: 12/22/2026
+  span: By Judge S. Kato Crews on 12/22/2026.
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/
+  read: fetched
+  source_kind: primary
+  id: u23
+  outcome: verified
+  checked: '2026-12-30'
+- type: quote
+  value: CONSOLIDATED with Civil Action No. 1:26-cv-04629-SKC-KAS
+  span: Civil Action No. 1:26-cv-04832-SKC is CONSOLIDATED with Civil Action No. 1:26-cv-04629-SKC-KAS.
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/
+  read: fetched
+  source_kind: primary
+  id: u24
+  outcome: verified
+  checked: '2026-12-30'
+- type: quote
+  value: it shall be the lead case
+  span: Because the Court has taken action in Civil Action No. 1:26-cv-04832-SKC, it shall be the lead case, and all future filings shall be made in this action only.
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/
+  read: fetched
+  source_kind: primary
+  id: u25
+  outcome: verified
+  checked: '2026-12-30'
+- type: date
+  value: 12/28/2026
+  span: By Judge S. Kato Crews on 12/28/2026.
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/
+  read: fetched
+  source_kind: primary
+  id: u26
+  outcome: verified
+  checked: '2026-12-30'
+- type: quote
+  value: The Court seeks testimony concerning the facts involved with the timing of the issuance of the stop work order
+  span: The Court seeks testimony concerning the facts involved with the timing of the issuance of the stop work order.
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/
+  read: fetched
+  source_kind: primary
+  id: u27
+  outcome: verified
+  checked: '2026-12-30'
 sources:
   - title: "Order granting preliminary injunction, State of Colorado v. U.S. Department of Homeland Security, No. 1:26-cv-04832-SKC (D. Colo.), ECF 21"
     url: "https://storage.courtlistener.com/recap/gov.uscourts.cod.259696/gov.uscourts.cod.259696.21.0_1.pdf"
@@ -357,6 +420,11 @@ sources:
     url: https://www.denver7.com/news/local-news/state-of-colorado-asks-judge-to-probe-activity-at-planned-ice-facility-in-hudson
     publisher: Denver7 (KMGH)
     date: '2026-12-18'
+    tier: 2
+  - title: ICE employee testifies work continued at proposed detention center site after injunction to stop it
+    url: https://www.cpr.org/2026/12/29/hudson-ice-detention-center-work-continued-federal-court-testimony/
+    publisher: Colorado Public Radio
+    date: '2026-12-29'
     tier: 2
 updates:
 - date: '2026-10-30'
@@ -395,6 +463,29 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: detention-purchases
+- date: '2026-12-29'
+  date_kind: hearing date
+  heading: Judge Crews holds the evidentiary hearing on work at Big Horn since the injunction
+  claims:
+  - u21
+  - u22
+  event_date_claim: u21
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-purchases
+- date: '2026-12-22'
+  date_kind: order date
+  heading: Colorado's suit is consolidated with GreenLatinos v. Mullin, and the judge clarifies that GEO witnesses should testify
+  claims:
+  - u23
+  - u24
+  - u25
+  - u26
+  - u27
+  event_date_claim: u23
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-purchases
 ---
 
 On December 2, 2026, U.S. District Judge S. Kato Crews granted Colorado's motion for a preliminary injunction and ordered that the defendants be "enjoined from further renovating, constructing, retrofitting, or operating the Big Horn Facility until the completion of an EA or EIS". The court ruled on the papers ("No hearing is necessary") and found that "no bond is necessary". Colorado filed the suit on September 29, 2026, under NEPA, the Administrative Procedure Act and the Immigration and Nationality Act; the order rules on the NEPA claim. The defendants answering the complaint are Markwayne Mullin, U.S. Department of Homeland Security, U.S. Immigration and Customs Enforcement, David J. Venturella. GEO Group is not among them, but the order requires notice to persons working on the site, "including GEO Group," filed with the court within 7 days.
@@ -412,3 +503,11 @@ A parallel suit by environmental groups, GreenLatinos v. Mullin, was stayed on O
 CBS Colorado reported on December 21, 2026 that Judge Crews had set a hearing for December 29 ordering ICE and/or GEO Group to testify. The judge's order, as CBS Colorado quoted it, says the defendants must produce "one or more individuals with firsthand knowledge of all activities that have occurred at the facility since the preliminary injunction" to testify about them. The testimony must include the dates of those activities and "the nature and scope of facility maintenance, security tasks, new employee onboarding and training", along with any other tasks or functions. It must also cover "the timing associated with the issuance of the stop work order on December 9, 2026".
 
 What the government's declaration concedes, as reported: ICE Deputy Field Office Director George Valdez said GEO has been doing new employee onboarding and training at the site, in addition to facility maintenance and security. Valdez said his account is based on what he was told by the GEO employee responsible for the site. According to CBS Colorado, the declaration states that "Some are expected to eventually fill detention operations roles at the Big Horn Facility". What the government does not concede: CBS Colorado reported that DHS argued the training and onboarding did not violate the court's order. It quoted the DHS filing as stating that "DHS is not currently operating the Bighorn Facility as a detention facility". The stop-work order, as described by Denver television station KMGH, lets GEO continue security against unauthorized entry, maintenance needed to prevent decay of the structure, and routine grounds maintenance. Colorado says ICE did not issue that order until a week after the injunction. Colorado also says the training is a new use of the site that the government had not disclosed. CBS Colorado reported that an aerial image from its helicopter showed crews doing brickwork on the building on December 18.
+
+## Update (2026-12-29, hearing date): Judge Crews holds the evidentiary hearing on work at Big Horn since the injunction
+
+Judge Crews held the evidentiary hearing on December 29, 2026. Colorado Public Radio reports that Crews said he would issue a ruling later this week. The testimony and the dispute over whether the work was maintenance are in [[2026-12-29--crews-hears-testimony-work-continued-at-big-horn-after-injunction-geo-calls-it-maintenance-ruling-due-this-week]].
+
+## Update (2026-12-22, order date): Colorado's suit is consolidated with GreenLatinos v. Mullin, and the judge clarifies that GEO witnesses should testify
+
+On 12/22/2026, Judge Crews consolidated this case with GreenLatinos v. Mullin and made this case the lead. On 12/28/2026, the docket text of his order on the defendants' motion to clarify says the court seeks testimony on the timing of the stop-work order.
