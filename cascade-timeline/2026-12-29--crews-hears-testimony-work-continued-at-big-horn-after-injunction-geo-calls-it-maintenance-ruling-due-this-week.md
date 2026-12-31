@@ -205,6 +205,53 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-30'
+- type: date
+  value: Dec 30, 2026
+  span: 'Dec 30, 2026
+
+    BRIEF re: 12.29.2026 Evidentiary Hearing by Plaintiff State of Colorado, The. (Weiss, Sarah) (Entered: 12/30/2026)'
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-31'
+- type: quote
+  value: The Court takes the matter under advisement
+  span: Evidentiary Hearing held on 12/30/2026. The Court takes the matter under advisement.
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: 12/30/2026
+  span: 'COURTROOM MINUTES for proceedings held before Judge S. Kato Crews: Evidentiary Hearing held on 12/30/2026.'
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: Closing Statement by Defendants
+  span: BRIEF re 28 Order,,,,,, Closing Statement by Defendants Markwayne Mullin, U.S. Department of Homeland Security, U.S. Immigration and Customs Enforcement, David J. Venturella.
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: Written Closing Arguments from Show Cause Hearing
+  span: TRIAL BRIEF Written Closing Arguments from Show Cause Hearing by Defendant Colorado Immigrant Rights Coalition, Consol Plaintiff GreenLatinos.
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-31'
 sources:
 - title: ICE employee testifies work continued at proposed detention center site after injunction to stop it
   url: https://www.cpr.org/2026/12/29/hudson-ice-detention-center-work-continued-federal-court-testimony/
@@ -216,6 +263,25 @@ sources:
   publisher: Courthouse News Service
   date: '2026-12-29'
   tier: 2
+- title: Docket, Colorado v. DHS (D. Colo.), entries 36 and 39-41
+  url: https://www.courtlistener.com/docket/74866244/state-of-colorado-v-us-department-of-homeland-security/?order_by=desc
+  publisher: CourtListener RECAP
+  date: '2026-12-30'
+  tier: 1
+updates:
+- date: '2026-12-30'
+  date_kind: docket entry date
+  heading: Closing briefs filed; matter under advisement
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-expansion
 ---
 
 On December 29, 2026, Judge S. Kato Crews held an evidentiary hearing in Denver on activity at the Big Horn Facility in Hudson, Colorado since his injunction.
@@ -231,3 +297,7 @@ On December 29, 2026, Judge S. Kato Crews held an evidentiary hearing in Denver 
 **What happens next.** Courthouse News reports that Crews agreed to accept written closing briefs Wednesday. Colorado Public Radio reports that Crews said he would issue a ruling later this week. Courthouse News reports that he did not indicate how he would weigh the evidence.
 
 Context: the injunction is [[2026-12-02--judge-crews-enjoins-hudson-big-horn-ice-detention-facility-until-nepa-review-colorado-v-dhs]]; the contract is [[2026-07-09--geo-group-529m-hudson-colorado-big-horn-detention-contract]].
+
+## Update (2026-12-30, docket entry date): Closing briefs filed; matter under advisement
+
+Colorado, the immigrant-rights and environmental plaintiffs, and the federal defendants each filed written closing arguments on Dec 30, 2026. The docket's courtroom minutes, dated 12/30/2026, say "The Court takes the matter under advisement."
