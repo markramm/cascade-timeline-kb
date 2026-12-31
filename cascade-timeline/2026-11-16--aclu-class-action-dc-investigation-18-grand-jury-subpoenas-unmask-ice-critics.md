@@ -568,6 +568,42 @@ claims:
   id: u43
   outcome: verified
   checked: '2026-12-22'
+- type: date
+  value: December 17, 2026
+  span: Motion Hearing held on December 17, 2026 re 23 Motion for Temporary Restraining Order Motion to Certify Class filed by
+  url: https://www.courtlistener.com/docket/75179575/bluesky-poster-1-v-pirro/
+  read: fetched
+  source_kind: primary
+  id: u44
+  outcome: verified
+  checked: '2026-12-31'
+- type: quote
+  value: I’ve denied a number of them because I’ve found there was probable cause or close to it
+  span: “I’ve denied a number of them because I’ve found there was probable cause or close to it,” Boasberg said at the hearing.
+  url: https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media
+  read: fetched
+  source_kind: secondary
+  id: u45
+  outcome: verified
+  checked: '2026-12-31'
+- type: attribution
+  value: didn’t have the ability in this case
+  span: He also found he didn’t have the ability in this case to step in to block an entire grand jury investigation, as the ACLU had wanted.
+  url: https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media
+  read: fetched
+  source_kind: secondary
+  id: u46
+  outcome: verified
+  checked: '2026-12-31'
+- type: attribution
+  value: being appealed
+  span: At least one of those cases is being appealed. The appeals court hasn’t yet ruled, and nearly all of the case documents and the case name itself are still sealed.
+  url: https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media
+  read: fetched
+  source_kind: secondary
+  id: u47
+  outcome: verified
+  checked: '2026-12-31'
 captured_by: capture-watch
 cluster: enforcement-funnel
 lane: Democratic Erosion
@@ -635,6 +671,11 @@ sources:
   publisher: U.S. District Court, D.D.C. (via CourtListener RECAP)
   date: '2026-12-21'
   tier: 1
+- title: '''Investigation 18'': Federal law enforcement is trying to unmask anonymous online critics of Trump''s immigration efforts'
+  url: https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media
+  publisher: CNN
+  date: '2026-12-28'
+  tier: 2
 updates:
 - date: '2026-12-09'
   date_kind: filing date
@@ -727,6 +768,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: hsi-subpoenas
+- date: '2026-12-17'
+  date_kind: hearing date
+  heading: Boasberg says at the hearing he has denied a number of challenges to individual subpoenas
+  claims:
+  - u44
+  - u45
+  - u46
+  - u47
+  event_date_claim: u44
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-subpoenas
 ---
 
 Four pseudonymous social media users filed a class action in the U.S. District Court for the District of Columbia on Monday, November 16 (filing date), challenging grand jury subpoenas that the ACLU says belong to an investigation called "Investigation 18," which targets people who anonymously criticize the Trump administration's immigration enforcement online. The ACLU says the subpoenas for the four users went to Bluesky, X (formerly known as Twitter), and Meta, and that the plaintiffs' initial filings point to 35 subpoenas related to Investigation 18. The case was filed under seal. AP reports that Chief Judge James Boasberg ordered it unsealed on Wednesday, and the ACLU said in a November 27, 2026 release that the unsealed filings were placed on the public docket that day.
@@ -772,3 +825,7 @@ The brief is signed over Pirro's name by an assistant U.S. attorney in the offic
 ## Update (2026-12-21, filing date): Plaintiffs withdraw their preliminary-injunction motion and the January 6 hearing comes off the calendar
 
 In a joint status report dated December 21, 2026 (filing date), the plaintiffs withdrew their motion for a preliminary injunction, and both sides agreed that the hearing scheduled for January 6, 2027 "should be taken off the calendar." The report gives no reason for the withdrawal.
+
+## Update (2026-12-17, hearing date): Boasberg says at the hearing he has denied a number of challenges to individual subpoenas
+
+At the December 17, 2026 hearing, Chief Judge James Boasberg said of challenges to individual subpoenas, "I’ve denied a number of them because I’ve found there was probable cause or close to it," according to CNN. CNN reported that he also found he did not have the ability in this case to block an entire grand jury investigation. At least one of the individual cases is being appealed, and the appeals court has not ruled. Nearly all of the documents in that appeal are sealed.
