@@ -37,6 +37,11 @@ sources:
   publisher: UnidosUS
   date: '2026-09-10'
   tier: 2
+- title: Docket, LULAC v. DHS, No. 1:26-cv-03157 (D.D.C.), minute order of Dec. 28, 2026
+  url: https://www.courtlistener.com/docket/74770115/league-of-united-latin-american-citizens-v-us-department-of-homeland-security/?order_by=desc
+  publisher: CourtListener RECAP
+  date: '2026-12-28'
+  tier: 1
 related_events:
 - 2026-07-15--blanche-tells-klobuchar-he-will-follow-the-law-on-ice-agents-at-polling-places
 - 2026-08-22--howell-orders-ice-1000-pages-monthly-dnc-foia-polling-place-records
@@ -127,6 +132,65 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-23'
+- type: date
+  value: 12/28/2026
+  span: it is hereby ORDERED that the motion is GRANTED and Defendants in all three cases shall respond to the respective complaints on or before February 1, 2027. Signed by Judge Loren L. AliKhan on 12/28/2026.
+  url: https://www.courtlistener.com/docket/74770115/league-of-united-latin-american-citizens-v-us-department-of-homeland-security/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: February 1, 2027
+  span: it is hereby ORDERED that the motion is GRANTED and Defendants in all three cases shall respond to the respective complaints on or before February 1, 2027. Signed by Judge Loren L. AliKhan on 12/28/2026.
+  url: https://www.courtlistener.com/docket/74770115/league-of-united-latin-american-citizens-v-us-department-of-homeland-security/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: all three cases
+  span: it is hereby ORDERED that the motion is GRANTED and Defendants in all three cases shall respond to the respective complaints on or before February 1, 2027. Signed by Judge Loren L. AliKhan on 12/28/2026.
+  url: https://www.courtlistener.com/docket/74770115/league-of-united-latin-american-citizens-v-us-department-of-homeland-security/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: January 4, 2027
+  span: it is hereby ORDERED that the motion is GRANTED and Defendants in all three cases shall respond to the respective complaints on or before January 4, 2027. Signed by Judge Loren L. AliKhan on 12/08/2026.
+  url: https://www.courtlistener.com/docket/74770115/league-of-united-latin-american-citizens-v-us-department-of-homeland-security/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: Consent Motion for Extension of Time
+  span: 'MINUTE ORDER: Upon consideration of the Consent Motion for Extension of Time 42 and Errata 43 filed by Defendants in League of United Latin American Citizens v. U.S. Department of Homeland Security, 26-CV-3157'
+  url: https://www.courtlistener.com/docket/74770115/league-of-united-latin-american-citizens-v-us-department-of-homeland-security/?order_by=desc
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-31'
+updates:
+- date: '2026-12-28'
+  date_kind: order date
+  heading: Response deadline moves to February 1, 2027
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-at-polls
 ---
 
 The League of United Latin American Citizens, Common Cause, the Common Cause Education Fund, UnidosUS and the City and County of Denver sued DHS, Secretary Markwayne Mullin, ICE and its acting director, David Venturella, on September 10, 2026, in federal court in Washington. Democracy Forward Foundation is among the plaintiffs' counsel.
@@ -136,3 +200,7 @@ The complaint alleges that the defendants have a policy of authorizing armed ICE
 The complaint rests in part on Mullin's September 1, 2026 statement, which it quotes as beginning: "The only reason why we would be at polling places is if there is a threat". The statement also names serving a warrant.
 
 The case was later amended and consolidated with related suits. In December the defendants asked, with the plaintiffs' consent, for until January 4, 2027, to respond to the complaints.
+
+## Update (2026-12-28, order date): Response deadline moves to February 1, 2027
+
+Judge Loren L. AliKhan on 12/28/2026 granted the defendants' consent motion for more time and ordered them to respond to the complaints in all three polling-place cases on or before February 1, 2027. The minute order covers this case, NAACP v. DHS and DSCC v. ICE. It replaces the earlier deadline of January 4, 2027.
