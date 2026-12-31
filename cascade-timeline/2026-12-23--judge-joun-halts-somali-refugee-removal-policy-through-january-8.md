@@ -42,6 +42,11 @@ sources:
   publisher: CNN via KEYT
   date: '2026-12-23'
   tier: 2
+- title: Docket, African Communities Together v. Rubio, No. 1:26-cv-15627 (D. Mass.), entry 34
+  url: https://www.courtlistener.com/docket/75561991/african-communities-together-v-rubio/
+  publisher: CourtListener
+  date: '2026-12-31'
+  tier: 1
 verification: source-verified
 claims:
 - id: c1
@@ -170,6 +175,75 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-31'
+- type: date
+  value: December 31, 2026
+  span: 'Dec 31, 2026 Judge Myong J. Joun: ELECTRONIC ORDER entered re 33 Status Report.'
+  url: https://www.courtlistener.com/docket/75561991/african-communities-together-v-rubio/
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-31'
+- type: quote
+  value: declines to extend the administrative stay at this time
+  span: Having considered the parties' Joint Status Report [Doc. No. 33 ], the Court declines to extend the administrative stay at this time.
+  url: https://www.courtlistener.com/docket/75561991/african-communities-together-v-rubio/
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: January 4, 2027
+  span: by 5:00 p.m. on January 4, 2027.
+  url: https://www.courtlistener.com/docket/75561991/african-communities-together-v-rubio/
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: January 7, 2027
+  span: by 5:00 p.m. on January 7, 2027.
+  url: https://www.courtlistener.com/docket/75561991/african-communities-together-v-rubio/
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: motion to return this case to the Clerk for reassignment
+  span: Defendants shall file any motion to return this case to the Clerk for reassignment pursuant to Local Rule 40.1(g)(7)(A) by 5:00 p.m. on January 4, 2027.
+  url: https://www.courtlistener.com/docket/75561991/african-communities-together-v-rubio/
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: January 8
+  span: ADMINISTRATIVELY STAYED through and including January 8, 2027, unless otherwise ordered by the Court.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mad.310860/gov.uscourts.mad.310860.14.0_4.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-31'
+updates:
+- date: '2026-12-31'
+  date_kind: order date
+  heading: Joun declines to extend the stay for now
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: refugee-termination
 ---
 
 U.S. District Judge Myong J. Joun in Boston temporarily halted the Trump administration's policy of placing Somali refugees in removal proceedings on December 23, 2026. His order is an administrative stay, meant to give the court time to consider the case. It is not a ruling on whether the policy is lawful. Officials may not implement or enforce the policy, which dates from December 18, 2026, through January 8, 2027.
@@ -181,3 +255,9 @@ The government asked the judge on December 24, 2026 to lift the stay. In a joint
 ## Related entries
 
 - [[2026-12-18--rubio-determines-somali-refugees-without-green-cards-present-adverse-foreign-policy-consequences-opening-removal-of-about-4400]]
+
+## Update (2026-12-31, order date): Joun declines to extend the stay for now
+
+In an electronic order on December 31, 2026, Judge Joun wrote that the court "declines to extend the administrative stay at this time." The existing stay therefore still ends after January 8 unless he acts again.
+
+He set a schedule that finishes before then. The government must answer the plaintiffs' emergency motion for a longer stay by January 4, 2027. The plaintiffs must reply, and answer the government's motion to dissolve the current stay, by January 7, 2027. He also set January 4 as the deadline for any government motion to have the case reassigned.
