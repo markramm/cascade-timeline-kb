@@ -2,7 +2,7 @@
 type: timeline_event
 id: 2026-12-18--mcgovern-presents-proposed-house-rules-for-120th-congress-to-democratic-caucus-says-they-would-preserve-power-to-enforce-subpoenas
 date: '2026-12-18'
-title: Incoming Rules Chair McGovern Presents Proposed House Rules for the New Congress to the Democratic Caucus, Roll Call Reports, Saying They Would Preserve Congress' Power to Enforce Subpoenas
+title: McGovern Outlines House Rules for the New Congress, Including Affirming the House's Inherent Authority to Hold Officials in Contempt for Defying Subpoenas
 importance: 6
 status: confirmed
 lane: democratic-erosion
@@ -21,6 +21,11 @@ sources:
   publisher: Roll Call
   date: '2026-12-18'
   tier: 2
+- title: McGovern Unveils Rules Package to Restore Integrity & Accountability to Congress
+  url: https://democrats-rules.house.gov/media/press-releases/mcgovern-unveils-rules-package-restore-integrity-accountability-congress
+  publisher: House Rules Committee Democrats
+  date: '2026-12-18'
+  tier: 1
 event_date_claim: c1
 verification: source-verified
 claims:
@@ -64,8 +69,35 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-31'
+- id: c5
+  type: quote
+  value: affirming the inherent authority of the House to hold administration officials in contempt for defying congressional subpoenas
+  span: Preserve Congress’ power to enforce subpoenas, including affirming the inherent authority of the House to hold administration officials in contempt for defying congressional subpoenas.
+  url: https://democrats-rules.house.gov/media/press-releases/mcgovern-unveils-rules-package-restore-integrity-accountability-congress
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-31'
+- id: c6
+  type: quote
+  value: eliminating expedited consideration of rescissions packages
+  span: Protect Congress’ constitutional power of the purse by eliminating expedited consideration of rescissions packages for Trump’s DOGE-style budget cuts.
+  url: https://democrats-rules.house.gov/media/press-releases/mcgovern-unveils-rules-package-restore-integrity-accountability-congress
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-31'
+- id: c7
+  type: quote
+  value: key provisions
+  span: Today, Congressman Jim McGovern (D-MA), soon to be Chair of the House Rules Committee, unveiled key provisions of the House Democratic rules package for the 120th Congress.
+  url: https://democrats-rules.house.gov/media/press-releases/mcgovern-unveils-rules-package-restore-integrity-accountability-congress
+  read: fetched
+  source_kind: primary
+  outcome: verified
+  checked: '2026-12-31'
 ---
 
-Roll Call reported on Dec. 18, 2026 that Jim McGovern, the incoming House Rules chair, presented proposed House rules changes to the Democratic caucus. Roll Call wrote that McGovern also said the new House rules would "preserve Congress' power to enforce subpoenas."
+Jim McGovern, who is due to chair the House Rules Committee in the new Congress, presented proposed House rules to the Democratic caucus, Roll Call reported on December 18, 2026. Rules Committee Democrats published a release on what it called "key provisions" of the package. One would "preserve Congress' power to enforce subpoenas," which the release says includes "affirming the inherent authority of the House to hold administration officials in contempt for defying congressional subpoenas." Another would protect Congress's spending power by "eliminating expedited consideration of rescissions packages."
 
-Roll Call wrote that the full House will vote to approve the new rules on the first day of the new Congress, Jan. 3. Roll Call reported "more specific details expected to be released days before the new Congress begins." The vote had not happened as of this entry.
+This is a summary, not the text of the rules. Roll Call reported that "more specific details" were expected days before the new Congress begins, and that the full House will vote on the first day of the new Congress, Jan. 3.
