@@ -47,6 +47,11 @@ sources:
     publisher: U.S. Immigration and Customs Enforcement
     date: '2026-09-23'
     tier: 1
+  - title: ICE Reports 33rd Death in Custody, Making 2026 Deadliest Year On Record
+    url: https://truthout.org/articles/ice-reports-33rd-death-in-custody-making-2026-deadliest-year-on-record/
+    publisher: Truthout
+    date: '2026-12-30'
+    tier: 2
 approved_names:
   - Edwin Lopez-Cornejo
 verification: captured
@@ -105,6 +110,84 @@ claims:
   id: u6
   outcome: verified
   checked: '2026-12-29'
+- type: date
+  value: December 30, 2026
+  span: 'Truthout
+
+    Published
+
+    December 30, 2026
+
+    Protesters hold signs featuring stories of people who died'
+  url: https://truthout.org/articles/ice-reports-33rd-death-in-custody-making-2026-deadliest-year-on-record/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: 33rd death
+  span: ICE announced the 33rd death in its custody last week, making 2026 the deadliest year in immigration detention on record.
+  url: https://truthout.org/articles/ice-reports-33rd-death-in-custody-making-2026-deadliest-year-on-record/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: at least 33
+  span: This brings the number of deaths in ICE custody in 2026 up to at least 33 — the highest on record.
+  url: https://truthout.org/articles/ice-reports-33rd-death-in-custody-making-2026-deadliest-year-on-record/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: 32 people
+  span: Last year, in 2025, 32 people died in ICE custody
+  url: https://truthout.org/articles/ice-reports-33rd-death-in-custody-making-2026-deadliest-year-on-record/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: 32 deaths
+  span: In 2004, its first full year of operations, ICE recorded 32 deaths in its custody
+  url: https://truthout.org/articles/ice-reports-33rd-death-in-custody-making-2026-deadliest-year-on-record/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: Three immigrants
+  span: Three immigrants died in ICE custody in the span of a few days in December.
+  url: https://truthout.org/articles/ice-reports-33rd-death-in-custody-making-2026-deadliest-year-on-record/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2026-12-31'
+- type: attribution
+  value: likely incomplete
+  span: But even these numbers are likely incomplete; in June of this year, ICE ended its policy of reporting and investigating deaths of immigrants who die within 30 days of release from custody.
+  url: https://truthout.org/articles/ice-reports-33rd-death-in-custody-making-2026-deadliest-year-on-record/
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: 30 days
+  span: ICE ended its policy of reporting and investigating deaths of immigrants who die within 30 days of release from custody.
+  url: https://truthout.org/articles/ice-reports-33rd-death-in-custody-making-2026-deadliest-year-on-record/
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2026-12-31'
 updates:
 - date: '2026-08-23'
   date_kind: date of death of the newest person ICE's page lists
@@ -128,6 +211,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-custody-deaths
+- date: '2026-12-30'
+  date_kind: publication date
+  heading: Truthout puts 2026 deaths in ICE custody at 33 or more, above its 2025 count
+  claims:
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  - u13
+  - u14
+  event_date_claim: u7
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-custody-deaths
 ---
 
 At least 24 people had died in ICE custody in 2026 as of mid-August, with counts including post-release deaths reaching 26 through the first seven months — a pace roughly 25 percent above 2025, which itself recorded 33 deaths, the highest total in more than two decades. Edwin Lopez-Cornejo, a 41-year-old Salvadoran citizen, died August 1, 2026 at University Hospital in Newark after detention at Delaney Hall. The surge tracks the detention population, which exceeded 60,000 by early April 2026. Independent trackers have proliferated in response to the gap in official reporting: NIPNLG's named-deaths list, the San Francisco Chronicle's database, and UCLA Law's Behind Bars Data Project, which compiled the first full dataset on deaths in ICE custody.
@@ -141,3 +240,9 @@ An archived version of ICE's Detainee Death Reporting page, marked "Updated: 09/
 ## Update (2026-08-23, date of death of the newest person ICE's page lists): Correction note: the headline's count is a tracker figure, and ICE's own list ran one lower
 
 ICE's Detainee Death Reporting page lists a death dated August 1, 2026 as the newest of its 2026 entries before one dated August 23, 2026. At the date of this entry, ICE's own list therefore held one fewer death than the headline's "at least" tracker count, which includes counts that reach past ICE's list. Basis for any count here is calendar 2026, by date of death, as ICE lists it.
+
+## Update (2026-12-30, publication date): Truthout puts 2026 deaths in ICE custody at 33 or more, above its 2025 count
+
+Truthout reported on December 30, 2026 that ICE had announced the 33rd death in its custody the week before. It puts deaths in ICE custody in 2026 at at least 33, the highest on record, against 32 in 2025 and 32 in 2004. Three immigrants died in ICE custody within days of each other in December.
+
+The report also says the numbers are likely incomplete, because in June ICE ended its policy of reporting deaths within 30 days of release from custody. The count is Truthout's; it was not checked against ICE's own page for this update.
