@@ -127,6 +127,42 @@ claims:
   id: u5
   outcome: verified
   checked: '2026-11-25'
+- type: date
+  value: November 27, 2026
+  span: On November 27, 2026, The GEO Group, Inc. (the “Company”) entered into a master confirmation
+  url: https://www.sec.gov/Archives/edgar/data/923796/000119312526480809/d199035d8k.htm
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: $500 million
+  span: the Company will repurchase an aggregate of $500 million of the Company’s common stock
+  url: https://www.sec.gov/Archives/edgar/data/923796/000119312526480809/d199035d8k.htm
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: November 30, 2026
+  span: the Company will make a payment of $500 million to the Counterparty on November 30, 2026
+  url: https://www.sec.gov/Archives/edgar/data/923796/000119312526480809/d199035d8k.htm
+  read: fetched
+  source_kind: primary
+  id: u8
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: intends to use the net proceeds from the sale
+  span: The Company intends to use the net proceeds from the sale of the Northwest Facility, along with cashflow from operations, to enter into a $500 million accelerated share repurchase agreement
+  url: https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/d167150d8k.htm
+  read: fetched
+  source_kind: primary
+  id: u9
+  outcome: verified
+  checked: '2026-12-31'
 tags:
 - ice-detention
 - private-prison
@@ -159,6 +195,16 @@ sources:
   publisher: USAspending.gov (FPDS data)
   date: '2026-11-25'
   tier: 1
+- title: The GEO Group, Inc., Form 8-K, accelerated share repurchase agreement (accession 0001193125-26-480809)
+  url: https://www.sec.gov/Archives/edgar/data/923796/000119312526480809/d199035d8k.htm
+  publisher: SEC EDGAR
+  date: '2026-11-30'
+  tier: 1
+- title: The GEO Group, Inc., Form 8-K, sale of the Northwest ICE Processing Center (accession 0001193125-26-468605)
+  url: https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/d167150d8k.htm
+  publisher: SEC EDGAR
+  date: '2026-11-19'
+  tier: 1
 related_events:
 - 2026-10-05--geo-group-completes-950m-sale-of-three-adelanto-ice-facilities-to-dhs-keeps-operating-them
 - 2026-07-02--dhs-buys-corecivic-otay-mesa-california-city-1-5b-oversight-shield
@@ -181,6 +227,18 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-custody-deaths
+- date: '2026-11-27'
+  date_kind: agreement date
+  heading: GEO signs a $500 million stock buyback agreement
+  claims:
+  - u6
+  - u7
+  - u8
+  - u9
+  event_date_claim: u6
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-expansion
 ---
 
 The GEO Group sold the Northwest ICE Processing Center in Tacoma, Washington, to the U.S. government for $453 million. GEO said it expects approximately $340 million in net proceeds and plans to use money from the sale, with operating cash flow, to buy back $500 million of its own stock. GEO keeps running the facility under a new 10-year support-services contract through Oct. 27, 2036, and is negotiating to sell up to three more of its facilities to ICE before the end of 2026, as long as both sides agree on a price and GEO continues managing them.
@@ -192,3 +250,7 @@ The October sale of GEO's three Adelanto facilities is at [[2026-10-05--geo-grou
 ## Update (2026-11-18, release date): GEO release and USAspending record
 
 GEO's own release calls the Northwest ICE Processing Center a 1,635-bed facility. GEO's release says there is "no definitive agreement in place" for any additional transactions. GEO says its negotiations could result in the sale of "up to three additional GEO-owned facilities" before the end of 2026. USAspending lists a total obligation of $24,256,301 on the Tacoma task order.
+
+## Update (2026-11-27, agreement date): GEO signs a $500 million stock buyback agreement
+
+GEO reported to the SEC that on November 27, 2026 it entered into an agreement with a financial institution, which the filing does not name, to repurchase $500 million of its own common stock. The payment was due on November 30, 2026. The company's earlier current report on the Tacoma sale said it intended to use the net proceeds, along with cash from operations, for that repurchase.
