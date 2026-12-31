@@ -117,6 +117,69 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-03'
+- type: date
+  value: December 28, 2026
+  span: Published December 28, 2026 at 3:18 PM CST
+  url: https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: Monday
+  span: U.S. Immigration and Customs Enforcement denied allegations Monday that it had begun detaining people at a warehouse on San Antonio’s East Side that it plans to convert into an immigration detention facility.
+  url: https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: circulated Sunday by local activist groups
+  span: Video footage circulated Sunday by local activist groups showed vehicles in the warehouse’s parking lot and ICE officers entering the building.
+  url: https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-31'
+- type: quote
+  value: a brief stop Dec. 27 at the warehouse solely to use its facilities
+  span: In a statement on Monday, ICE said its officers had made “a brief stop Dec. 27 at the warehouse solely to use its facilities.”
+  url: https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-31'
+- type: quote
+  value: At no time did ICE bring detainees into the warehouse nor use the warehouse to hold detainees
+  span: “At no time did ICE bring detainees into the warehouse nor use the warehouse to hold detainees,” the agency said.
+  url: https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: did not specify what facilities
+  span: The agency did not specify what facilities its officers were using.
+  url: https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: have not established whether work to convert the warehouse
+  span: court filings have not established whether work to convert the warehouse into a detention facility would be suspended during the assessment.
+  url: https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-31'
 event_date_claim: c1
 tags:
   - san-antonio
@@ -136,8 +199,33 @@ sources:
     publisher: Texas Public Radio
     date: '2026-12-01'
     tier: 2
+  - title: Video raises questions about activity at planned East Side ICE detention facility
+    url: https://www.tpr.org/border-immigration/2026-12-28/video-raises-questions-about-activity-at-planned-east-side-ice-detention-facility
+    publisher: Texas Public Radio
+    date: '2026-12-28'
+    tier: 2
+updates:
+- date: '2026-12-28'
+  date_kind: statement date
+  heading: Video of ICE officers at the warehouse, and ICE's denial
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  event_date_claim: u2
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: detention-expansion
 ---
 
 On Monday, Nov. 30, U.S. Magistrate Judge Henry Bemporad stayed San Antonio's lawsuit over the planned East Side immigration detention facility, after attorneys for the city and the federal government reported a tentative agreement to suspend litigation while federal officials prepare an environmental assessment. The proposed agreement calls for suspending court deadlines until the environmental assessment is completed, and Bemporad directed both sides to file another joint status report by Jan. 15, 2027. Texas Public Radio reports that the pause does not determine whether the facility can proceed, and that Monday's filings do not establish whether construction or conversion work will be suspended during the assessment.
 
 The city filed the suit on Oct. 13, alleging DHS and ICE failed to conduct an environmental review required under the National Environmental Policy Act, after City officials sent a total of five letters to DHS and ICE seeking details about the proposed facility ([[2026-10-13--city-of-san-antonio-sues-dhs-ice-nepa-east-side-warehouse-detention-conversion]]). The project is a nearly 640,000-square-foot warehouse capable of holding up to 1,500 people, and ICE awarded a $17.3 million contract to GardaWorld Federal Services to renovate it ([[2026-08-27--ice-awards-gardaworld-17-3m-san-antonio-warehouse-conversion-via-wexmac-titus-after-retreat]]). For an earlier NEPA-based pause of a warehouse conversion, see [[2026-04-15--hurson-maryland-nepa-precedent-bexar-tx-warehouse-pause]].
+
+## Update (2026-12-28, statement date): Video of ICE officers at the warehouse, and ICE's denial
+
+On Monday, December 28, 2026, ICE denied that it had begun detaining people at the East Side warehouse. Video circulated by local activist groups had shown vehicles in the parking lot and ICE officers entering the building. ICE said its officers made "a brief stop Dec. 27 at the warehouse solely to use its facilities" and that "At no time did ICE bring detainees into the warehouse nor use the warehouse to hold detainees." Texas Public Radio reported that the agency did not specify what facilities its officers were using. It also reported that court filings have not established whether conversion work would be suspended during the environmental assessment.
