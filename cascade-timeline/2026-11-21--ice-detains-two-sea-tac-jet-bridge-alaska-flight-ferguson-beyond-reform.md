@@ -392,6 +392,73 @@ claims:
   id: u27
   outcome: verified
   checked: '2026-12-17'
+- type: date
+  value: Wednesday
+  span: On Wednesday, U.S. District Judge Tiffany M. Cartwright granted her father’s habeas petition, saying the federal government violated his rights when detaining him.
+  url: https://apnews.com/article/man-arrested-seattle-airport-ice-release-ee3d103fb800959d4c41881254849b1c
+  read: fetched
+  source_kind: secondary
+  id: u28
+  outcome: unreachable
+  checked: '2026-12-31'
+- type: posture
+  value: GRANTED
+  span: The Petition for writ of habeas corpus (Dkt. 1) is GRANTED.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.372413/gov.uscourts.wawd.372413.12.0_2.pdf
+  read: fetched
+  source_kind: primary
+  id: u29
+  outcome: verified
+  checked: '2026-12-31'
+- type: attribution
+  value: notice and a hearing before
+  span: The Due Process Clause of the Constitution required the government to provide notice and a hearing before
+  url: https://apnews.com/article/man-arrested-seattle-airport-ice-release-ee3d103fb800959d4c41881254849b1c
+  read: fetched
+  source_kind: secondary
+  id: u30
+  outcome: unreachable
+  checked: '2026-12-31'
+- type: quote
+  value: arbitrary detention is what the Due Process clause was meant to guard against
+  span: arbitrary detention is what the Due Process clause was meant to guard against.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.372413/gov.uscourts.wawd.372413.12.0_2.pdf
+  read: fetched
+  source_kind: primary
+  id: u31
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: $15,000
+  span: was released from custody last week after an immigration judge granted him $15,000 bond.
+  url: https://apnews.com/article/man-arrested-seattle-airport-ice-release-ee3d103fb800959d4c41881254849b1c
+  read: fetched
+  source_kind: secondary
+  id: u32
+  outcome: unreachable
+  checked: '2026-12-31'
+- type: posture
+  value: written notice and a hearing before a neutral decisionmaker
+  span: 'written notice and a hearing before a neutral decisionmaker, at which the
+
+    government bears the burden of proving by clear and convincing evidence'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.372413/gov.uscourts.wawd.372413.12.0_2.pdf
+  read: fetched
+  source_kind: primary
+  id: u33
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: circumstances urgently requiring arrest
+  span: 'Absent circumstances urgently requiring arrest or an administratively final order
+
+    of removal, Respondents are PROHIBITED from re-detaining'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.372413/gov.uscourts.wawd.372413.12.0_2.pdf
+  read: fetched
+  source_kind: primary
+  id: u34
+  outcome: verified
+  checked: '2026-12-31'
 tags:
 - detention
 - ice-enforcement
@@ -452,6 +519,16 @@ sources:
   url: https://www.kuow.org/immigration/2026-12-16/father-arrested-by-ice-at-sea-tac-to-be-released-daughter-remains-in-custody
   publisher: KUOW
   date: '2026-12-16'
+  tier: 2
+- title: Order Granting Writ of Habeas Corpus, Doc. 12, W.D. Wash. No. 2:26-cv-04739
+  url: https://storage.courtlistener.com/recap/gov.uscourts.wawd.372413/gov.uscourts.wawd.372413.12.0_2.pdf
+  publisher: CourtListener RECAP
+  date: '2026-12-23'
+  tier: 1
+- title: Judge rules man arrested by ICE at Seattle airport was detained unfairly
+  url: https://apnews.com/article/man-arrested-seattle-airport-ice-release-ee3d103fb800959d4c41881254849b1c
+  publisher: AP
+  date: '2026-12-24'
   tier: 2
 coverage:
   - url: https://theramm.transparencycascade.org/p/the-mask-law-washington-already-has
@@ -525,6 +602,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: ice-use-of-force
+- date: '2026-12-23'
+  date_kind: order date
+  heading: Judge Cartwright grants the father's habeas petition
+  claims:
+  - u28
+  - u29
+  - u30
+  - u31
+  - u32
+  - u33
+  - u34
+  event_date_claim: u28
+  verification: captured
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 
@@ -555,3 +647,9 @@ The Port of Seattle Commission voted December 8 for an independent investigation
 ## Update (2026-12-16, bond hearing date): Immigration judge grants the father bond; the daughter stays detained
 
 An immigration judge on Wednesday granted bond for a father arrested by Immigration and Customs Enforcement at Seattle-Tacoma International Airport last month, paving the way for his release from detention at the Northwest ICE Processing Center in Tacoma. But the judge said his daughter, arrested at the same time, must remain detained. DHS alleges both the father and daughter overstayed their visas. Both father and daughter have pending habeas corpus petitions in federal court, which also ask for release from federal custody.
+
+## Update (2026-12-23, order date): Judge Cartwright grants the father's habeas petition
+
+U.S. District Judge Tiffany M. Cartwright granted the father's habeas petition on Wednesday. She held that due process required the government to provide notice and a hearing before it detained him. She wrote that such "arbitrary detention is what the Due Process clause was meant to guard against."
+
+He had already been released on $15,000 bond. The order bars the government from detaining him again while his removal case is pending without written notice and a hearing before a neutral decisionmaker. At that hearing the government must prove danger or flight risk by clear and convincing evidence. The bar has exceptions for circumstances urgently requiring arrest and for a final removal order. A different judge had ordered his daughter's release in a separate case ([[2026-12-21--judge-evanson-orders-release-of-woman-ice-arrested-on-sea-tac-jet-bridge]]).
