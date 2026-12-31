@@ -31,6 +31,11 @@ sources:
   publisher: U.S. Government Publishing Office
   date: '2026-12-20'
   tier: 1
+- title: FBI failed to track some searches of Americans’ data under contentious surveillance program, court says
+  url: https://www.nextgov.com/cybersecurity/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417967/
+  publisher: Nextgov/FCW
+  date: '2026-12-22'
+  tier: 2
 verification: source-verified
 claims:
 - id: c1
@@ -150,6 +155,71 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-31'
+- type: date
+  value: Monday
+  span: The March 17 opinion from the powerful Foreign Intelligence Surveillance Court, released Monday by the Office of the Director of National Intelligence, revealed that certain filtering tools used by FBI personnel allowed them to conduct additional searches of intelligence databases without triggering concurrent safeguards meant to protect Americans’ privacy.
+  url: https://www.nextgov.com/cybersecurity/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417967/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: March 17
+  span: The March 17 opinion from the powerful Foreign Intelligence Surveillance Court, released Monday by the Office of the Director of National Intelligence
+  url: https://www.nextgov.com/cybersecurity/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417967/
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: December 22, 2026
+  span: 'David DiMolfetta
+
+    |
+
+    December 22, 2026
+
+    A newly declassified court opinion revealed that FBI filtering tools'
+  url: https://www.nextgov.com/cybersecurity/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417967/
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: is redacted
+  span: The number of affected searches, including those involving U.S. persons, is redacted.
+  url: https://www.nextgov.com/cybersecurity/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417967/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-31'
+- type: quote
+  value: has been significantly incomplete
+  span: Government reporting “on the agencies’ querying practices has been significantly incomplete,” the court said in the opinion.
+  url: https://www.nextgov.com/cybersecurity/2026/12/fbi-failed-track-some-searches-americans-data-under-contentious-surveillance-program-court-says/417967/
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-31'
+updates:
+- date: '2026-12-21'
+  date_kind: release date
+  heading: The March 17 opinion was already out, in redacted form, before the bill was signed
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: wide-pass
 ---
 
 President Donald Trump signed S. 1353 on December 30, 2026. Its second section moves the repeal date of Title VII of the Foreign Intelligence Surveillance Act, which contains Section 702, to June 17, 2027. The bill's title still describes its original subject, the Second Division Memorial in Washington.
@@ -163,3 +233,9 @@ The bill also says each Section 702 certification in effect on the new repeal da
 - [[2026-12-16--house-passes-six-month-fisa-section-702-extension-to-june-17-2027-333-88]]
 - [[2026-06-12--section-702-fisa-lapses-after-reauthorization-fails]]
 - [[2026-04-30--congress-passes-fisa-702-45-day-extension-short-term]]
+
+## Update (2026-12-21, release date): The March 17 opinion was already out, in redacted form, before the bill was signed
+
+The Office of the Director of National Intelligence released the March 17 opinion on Monday, Nextgov/FCW reported on December 22, 2026. Parts of it are redacted, including the number of affected searches. Whether this release satisfies the bill is not known, and the extension still waits on the Director's written certification.
+
+The opinion revealed that filtering tools let FBI personnel run additional searches without triggering safeguards meant to protect Americans' privacy. The court said reporting on the agencies' querying practices "has been significantly incomplete."
