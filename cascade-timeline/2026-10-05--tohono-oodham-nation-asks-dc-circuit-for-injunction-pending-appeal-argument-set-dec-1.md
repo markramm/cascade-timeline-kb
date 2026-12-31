@@ -242,6 +242,88 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-23'
+- type: date
+  value: December 26, 2026
+  span: 'Filed On: December 26, 2026 Tohono O''odham Nation, a federally recognized Indian tribe,'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208921530.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u11
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: administrative injunction be entered
+  span: ORDERED that an administrative injunction be entered against the government’s traversing, or its temporary or permanent occupation of, Nation lands outside the Roosevelt Reservation or rights of way granted by the Nation to the federal government
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208921530.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u12
+  outcome: verified
+  checked: '2026-12-31'
+- type: attribution
+  value: dissents
+  span: Circuit Judge Katsas dissents from the entry of an administrative injunction.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208921530.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u13
+  outcome: verified
+  checked: '2026-12-31'
+- type: quote
+  value: does not reflect any determination on the merits of the motion
+  span: consider the emergency motion for an injunction pending appeal, and it does not reflect any determination on the merits of the motion.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208921530.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u14
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: December 23, 2026
+  span: right-of-way that Interior issued to Appellees on December 23, 2026, following the
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208922836.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u15
+  outcome: verified
+  checked: '2026-12-31'
+- type: attribution
+  value: not from the tribe but from the Bureau of Indian Affairs
+  span: attorneys for Homeland Security told the court the agency had obtained a right of way — not from the tribe but from the Bureau of Indian Affairs
+  url: https://www.kjzz.org/tribal-natural-resources/2026-12-28/border-wall-construction-plans-paused-as-court-blocks-feds-access-to-tohono-oodham-land
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: $12,397,517
+  qualifier: will pay
+  span: the attorney said Homeland Security will pay $12,397,517 to the Department of Interior
+  url: https://www.kjzz.org/tribal-natural-resources/2026-12-28/border-wall-construction-plans-paused-as-court-blocks-feds-access-to-tohono-oodham-land
+  read: fetched
+  source_kind: secondary
+  id: u17
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: limited remand to the district court
+  span: respectfully ask this Court for a limited remand to the district court or, in the alternative, a limited abeyance of the appeal.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208922836.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: 21-day
+  span: the government would agree to a 21-day extension of this Court’s administrative injunction.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208922836.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2026-12-31'
 tags:
 - border-wall
 - tohono-oodham
@@ -251,6 +333,21 @@ sources:
   url: https://www.kold.com/2026/12/10/appeals-court-denies-tohono-oodham-nation-request-emergency-injunction-border-wall/
   publisher: KOLD 13 News (Tucson)
   date: '2026-12-10'
+  tier: 2
+- title: Per curiam order, Tohono O'odham Nation v. Mullin, No. 26-5306 (D.C. Cir.), Doc. 2210145
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208921530.0.pdf
+  publisher: CourtListener RECAP
+  date: '2026-12-26'
+  tier: 1
+- title: Motion to remand or hold appeal in abeyance, Tohono O'odham Nation v. Mullin, No. 26-5306 (D.C. Cir.), Doc. 2210803
+  url: https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208922836.0.pdf
+  publisher: CourtListener RECAP
+  date: '2026-12-30'
+  tier: 1
+- title: Border-wall construction plans paused as court blocks feds' access to Tohono O'odham land
+  url: https://www.kjzz.org/tribal-natural-resources/2026-12-28/border-wall-construction-plans-paused-as-court-blocks-feds-access-to-tohono-oodham-land
+  publisher: KJZZ / Capitol Media Services
+  date: '2026-12-28'
   tier: 2
 updates:
 - date: '2026-12-09'
@@ -298,6 +395,23 @@ updates:
   - v9
   event_date_claim: v6
   verification: source-verified
+- date: '2026-12-26'
+  date_kind: order date
+  heading: Appeals court temporarily bars the government from Nation lands outside the Roosevelt Reservation
+  claims:
+  - u11
+  - u12
+  - u13
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  event_date_claim: u11
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: hsi-observer-surveillance
 ---
 
 The Tohono O'odham Nation appealed Judge Leon's denial of its preliminary injunction to the D.C. Circuit. The docket carries the appeal as No. 26-5306.
@@ -333,3 +447,9 @@ Judge Millett attached a concurring statement to the order filed on December 9, 
 ## Update (2026-12-04, order date): After argument, the court asks whether the waiver reaches the law that lets the government be sued
 
 According to the government's supplemental brief, oral argument was held on December 1, 2026. The panel then asked both sides whether the Administrative Procedure Act's waiver of sovereign immunity is a “legal requirement[]” that the Secretary of Homeland Security may waive under the border-wall statute. The briefs were due December 18, 2026. In its brief, the government argues that the Secretary waived “the entirety of” the Administrative Procedure Act. The Nation's supplemental brief has not been read for this entry.
+
+## Update (2026-12-26, order date): Appeals court temporarily bars the government from Nation lands outside the Roosevelt Reservation
+
+On December 26, 2026 the D.C. Circuit entered an administrative injunction against the government's traversing or occupying Tohono O'odham Nation lands outside the Roosevelt Reservation or outside rights of way granted by the Nation. Judge Gregory Katsas dissented. The order gives the court time to consider the Nation's new emergency motion, and it says it "does not reflect any determination on the merits of the motion."
+
+The motion followed a right of way that the Interior Department issued to Homeland Security on December 23, 2026, after the department waived the legal requirements that ordinarily must be met. KJZZ reported that the right of way came not from the tribe but from the Bureau of Indian Affairs, and that Homeland Security will pay $12,397,517 to the Interior Department. The government has since asked the appeals court to send the case back to the district court or pause the appeal, and said it would agree to a 21-day extension of the injunction.
