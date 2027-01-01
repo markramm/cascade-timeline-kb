@@ -22,6 +22,11 @@ sources:
   publisher: S.D. Miss. (RECAP)
   date: '2026-12-21'
   tier: 1
+- title: Plaintiffs' Motion for Leave to File a Supplemental and Amended Complaint, No. 3:22-cv-734, ECF 383
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mssd.117094/gov.uscourts.mssd.117094.383.0.pdf
+  publisher: S.D. Miss. (RECAP)
+  date: '2026-12-31'
+  tier: 1
 claims:
 - id: c1
   type: date
@@ -45,6 +50,45 @@ claims:
   url: https://storage.courtlistener.com/recap/gov.uscourts.mssd.117094/gov.uscourts.mssd.117094.382.0.pdf
   read: fetched
   source_kind: primary
+- type: date
+  value: December 31, 2026
+  span: 'Date: December 31, 2026 Respectfully submitted, /s/ Ari J. Savitzky'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mssd.117094/gov.uscourts.mssd.117094.383.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-31'
+- type: quote
+  value: continue and do not abate Plaintiffs' vote dilution injuries
+  span: The passage of new House and Senate maps does not moot the case because the new plans continue and do not abate Plaintiffs’ vote dilution injuries including and in particular in the DeSoto County area, the Hattiesburg area, and the Chickasaw and Monroe County area.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mssd.117094/gov.uscourts.mssd.117094.383.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: seek to file the Supplemental and Amended Complaint
+  span: Plaintiffs seek to file the Supplemental and Amended Complaint to add allegations relating to the new state legislative districts recently enacted by the Mississippi Legislature
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mssd.117094/gov.uscourts.mssd.117094.383.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-31'
+updates:
+- date: '2026-12-31'
+  date_kind: filing date
+  heading: Plaintiffs ask to add the new Mississippi maps to the case
+  claims:
+  - u1
+  - u2
+  - u3
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: mississippi-legislative-redistricting
 ---
 
 A federal court stayed the Mississippi legislative redistricting case after the state passed new maps.
@@ -54,3 +98,9 @@ The order says the new maps alter the 2022 maps in 109 House districts and 29 Se
 The plaintiffs must seek leave to amend by December 31, 2026.
 
 Their memorandum must also address why the case should not be dismissed as moot.
+
+## Update (2026-12-31, filing date): Plaintiffs ask to add the new Mississippi maps to the case
+
+The plaintiffs met the deadline. On December 31, 2026 they sought leave to file a supplemental and amended complaint adding allegations about the new House and Senate districts.
+
+Their motion says the new plans "continue and do not abate Plaintiffs' vote dilution injuries" in the DeSoto County area, the Hattiesburg area, and the Chickasaw and Monroe County area. They also want discovery reopened on an expedited schedule. The court had not ruled on the motion when this was added.
