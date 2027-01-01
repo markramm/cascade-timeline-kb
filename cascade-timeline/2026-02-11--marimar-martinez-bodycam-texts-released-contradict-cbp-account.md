@@ -46,6 +46,11 @@ sources:
   publisher: ABC7 Chicago
   date: '2026-02-13'
   tier: 2
+- title: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Protester
+  url: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+  publisher: ProPublica
+  date: '2026-12-19'
+  tier: 2
 verification: source-verified
 claims:
 - id: c1
@@ -210,6 +215,69 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-24'
+- type: date
+  value: December 19, 2026
+  span: December 19, 2026, 5:00 am
+  url: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: Exum stands by what he told investigators on the scene
+  span: Exum stands by what he told investigators on the scene — that he shot Martinez because he feared for his life.
+  url: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: forced him to consider the possibility
+  span: And learning that his last two bullets hit Martinez’ vehicle from the side and behind — and not through her windshield, as he first told investigators — has forced him to consider the possibility that the events played out differently than he thought.
+  url: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: two investigators
+  span: In February, Exum said, he met with two investigators from the Office of Professional Responsibility, which is part of CBP and conducts internal investigations into agents’ use of force.
+  url: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-31'
+- type: quote
+  value: Nobody has told me anything about anything
+  span: Frustrated by the lack of closure, Exum said he asked his supervisors every week until he retired whether they knew what was happening with the FBI or OPR investigations. “Nobody has told me anything about anything,” he said.
+  url: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: The Justice Department said there is a pending investigation
+  span: The Justice Department said there is a pending investigation into the shooting but declined additional comment.
+  url: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: hasn’t heard from the investigators since
+  span: Exum said he hasn’t heard from the investigators since.
+  url: https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2026-12-31'
 event_date_claim: c9
 corrections:
 - date: '2026-12-24'
@@ -222,6 +290,22 @@ corrections:
   now: Removed; title and body state what the video and texts show and the government's answer.
   why: No source read supports the sweeping sentence or the quoted phrase.
   applied_to_substack: false
+updates:
+- date: '2026-12-19'
+  date_kind: publication date
+  heading: Exum says investigators met him in February and he has not heard from them since
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-dhs-use-of-force
 ---
 
 On Feb. 11, 2026, body camera footage, text messages and emails from the Oct. 4, 2025 shooting of Marimar Martinez in Chicago became public after Judge Georgia Alexakis allowed their release. The assault charges against Martinez had already been dismissed.
@@ -233,3 +317,9 @@ On Feb. 11, 2026, body camera footage, text messages and emails from the Oct. 4,
 **The other side.** CNN reported that Exum said in court, "I take pride in my shooting skills," and defended the shooting on the ground that his life was at risk. A DHS spokesperson again said Martinez had "attacked law enforcement." CBP said Exum had been placed on administrative leave.
 
 **Surveillance before the shooting.** ABC7 Chicago reported that a CBP report shows the agency's intelligence team tagged Martinez as a threat five days before the shooting, over a reshared post. It is unknown whether agent Exum knew of the report.
+
+## Update (2026-12-19, publication date): Exum says investigators met him in February and he has not heard from them since
+
+On December 19, 2026, ProPublica published interviews with Charles Exum, who has retired. Exum stands by what he told investigators on the scene, that he shot Martinez because he feared for his life. ProPublica reported that learning his last two bullets hit the vehicle from the side and behind has forced him to consider the possibility that events played out differently than he thought.
+
+Exum said he met in February with two investigators from the Office of Professional Responsibility, a part of CBP. "Nobody has told me anything about anything," he said. The Justice Department said there is a pending investigation into the shooting.
