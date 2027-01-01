@@ -35,6 +35,16 @@ sources:
   publisher: Michigan Legislature
   date: '2026-12-17'
   tier: 1
+- title: Senate Bill 1199 of 2026 (Public Act 192 of 2026)
+  url: https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1199
+  publisher: Michigan Legislature
+  date: '2026-12-29'
+  tier: 1
+- title: Michigan law requires disclosure of paid political influencer posts
+  url: https://www.wgvunews.org/news/2026-12-31/michigan-law-requires-disclosure-of-paid-political-influencer-posts
+  publisher: WGVU News
+  date: '2026-12-31'
+  tier: 2
 verification: source-verified
 claims:
 - id: n1
@@ -161,6 +171,33 @@ claims:
   id: u3
   outcome: verified
   checked: '2026-12-22'
+- type: date
+  value: 12/29/2026
+  span: APPROVED BY GOVERNOR 12/29/2026 2:22 PM
+  url: https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1199
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: PA 0192'26
+  span: FILED WITH SECRETARY OF STATE 12/29/2026 7:06 PM 12/23/2026 SJ 91 Pg. 0 ASSIGNED PA 0192'26
+  url: https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1199
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-31'
+- type: attribution
+  value: must reveal any independent actor
+  span: Under the new law, a political committees must reveal any independent actor that is paid by an agency which received funding from a political campaign.
+  url: https://www.wgvunews.org/news/2026-12-31/michigan-law-requires-disclosure-of-paid-political-influencer-posts
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2026-12-31'
 summary: The Michigan Senate voted 30-3 on Dec. 9 to pass SB 1199, which would require people paid to post about candidates or ballot questions on social media to disclose the paying committee, and committees to report those payments. It goes to the Republican-led House in the lame-duck session.
 updates:
 - date: '2026-12-17'
@@ -171,6 +208,17 @@ updates:
   - u2
   - u3
   event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: paid-political-influencers
+- date: '2026-12-29'
+  date_kind: date signed
+  heading: Whitmer signs the paid-influencer disclosure bill
+  claims:
+  - u4
+  - u5
+  - u6
+  event_date_claim: u4
   verification: source-verified
   captured_by: capture-watch
   cluster: paid-political-influencers
@@ -185,3 +233,7 @@ Related events: [[2026-11-07--wapo-loomer-paid-60000-undisclosed-political-posts
 ## Update (2026-12-17, House vote date): Michigan House passes the paid-influencer disclosure bill
 
 The Michigan House passed the bill with 91 members voting yes and 4 voting no, and gave it immediate effect, according to the Legislature's bill history.
+
+## Update (2026-12-29, date signed): Whitmer signs the paid-influencer disclosure bill
+
+Gov. Gretchen Whitmer approved the bill on 12/29/2026. It is now PA 0192'26. WGVU reported that under the new law political committees must reveal any independent actor paid by an agency that received funding from a political campaign.
