@@ -28,6 +28,11 @@ sources:
   publisher: S.D.N.Y. via CourtListener RECAP
   date: '2026-12-17'
   tier: 1
+- title: Blume McGee v. U.S. Department of Justice, No. 1:26-cv-04437 (D.D.C.), Order, ECF 17
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.17.0.pdf
+  publisher: U.S. District Court, District of Columbia
+  date: '2026-12-31'
+  tier: 1
 related_events:
 - 2026-12-17--senate-votes-98-1-to-override-trump-veto-of-epstein-files-transparency-act-ii-making-it-law
 - 2026-12-17--house-votes-415-5-to-override-trump-veto-of-epstein-files-transparency-act-ii-sending-it-to-senate
@@ -150,7 +155,86 @@ claims:
   source_kind: primary
   outcome: verified
   checked: '2026-12-18'
+- type: date
+  value: December 31, 2026
+  span: 'SO ORDERED. Signed: Emmet G. Sullivan United States District Judge December 31, 2026'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.17.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: January 20, 2027
+  span: ORDERED that Defendants’ response to Plaintiff’s Complaint is due by January 20, 2027.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.17.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: Plaintiff’s Motion to Expedite, ECF No. 10, is GRANTED
+  span: ORDERED that Plaintiff’s Motion to Expedite, ECF No. 10, is GRANTED; and it is further
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.17.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: 30 days
+  span: to respond to the Complaint within 30 days of service of the Complaint rather than 60 days after service of the Complaint
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.17.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u4
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: 60 days
+  span: to respond to the Complaint within 30 days of service of the Complaint rather than 60 days after service of the Complaint
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.17.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-31'
+- type: quote
+  value: shall advance on the docket and expedite the disposition
+  span: mandates that “[t]he court shall advance on the docket and expedite the disposition of a civil action filed under this subsection to the greatest extent practicable.”
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.17.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-31'
+- type: attribution
+  value: raises novel statutory and constitutional issues
+  span: because it “raises novel statutory and constitutional issues regarding the interpretation of a new federal statute.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.299925/gov.uscourts.dcd.299925.17.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-31'
 verification: source-verified
+updates:
+- date: '2026-12-31'
+  date_kind: order date
+  heading: Judge orders Justice Department to answer the Washington suit by January 20
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: epstein-files
 ---
 
 On December 17, 2026 (filing date), the day the Epstein Files Transparency Act II became law, survivors of Jeffrey Epstein's abuse filed two federal complaints against Attorney General Todd Blanche. In Blume McGee v. U.S. Department of Justice (D.D.C., No. 1:26-cv-04437), one survivor brings her action to enforce her rights and the rights of other Epstein survivors under the new law, which the complaint says established a private right of action for Epstein victims to sue the Attorney General over unlawful withholding, redaction and failure to produce records. The complaint says the purpose of the lawsuit is to ensure disclosure of documents that have not previously been disclosed, and it says the survivors number approximately 1,200. Blanche is sued in his official capacity.
@@ -158,3 +242,7 @@ On December 17, 2026 (filing date), the day the Epstein Files Transparency Act I
 In Bensky v. Blanche (S.D.N.Y., No. 1:26-cv-11140), a group of survivors filed an individual and civil class-action complaint against Blanche in his official capacity. It seeks damages and other relief under the transparency act as amended by the second act. The complaint says the action arises from the Department of Justice's failure to properly redact the personally identifying and other sensitive information of the victims, resulting in "the exposure and revictimization of hundreds of women." Both documents are complaints: the allegations are the plaintiffs' own.
 
 The two suits use the private right of action that the veto override created. They split the grievance in two: the Washington suit goes after what the Justice Department has not released, and the New York suit goes after what it released without protecting the people named in it. Related events: [[2026-12-16--trump-vetoes-epstein-files-transparency-act-ii-minutes-before-it-would-have-become-law]], [[2026-12-17--house-votes-415-5-to-override-trump-veto-of-epstein-files-transparency-act-ii-sending-it-to-senate]], [[2026-12-17--senate-votes-98-1-to-override-trump-veto-of-epstein-files-transparency-act-ii-making-it-law]].
+
+## Update (2026-12-31, order date): Judge orders Justice Department to answer the Washington suit by January 20
+
+In the Washington case, Judge Emmet G. Sullivan granted the survivor's motion to expedite on December 31, 2026 and ordered the Justice Department and Blanche to respond to the complaint by January 20, 2027. The plaintiff had asked for a deadline 30 days after service, in place of the usual 60 days. The judge relied on the new law's text, which says a court "shall advance on the docket and expedite the disposition" of these suits. The department had argued that the case raises novel statutory and constitutional issues. The order concerns only the deadline.
