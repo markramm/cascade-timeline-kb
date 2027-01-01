@@ -36,6 +36,16 @@ sources:
   publisher: KPRC Click2Houston
   date: '2026-12-31'
   tier: 2
+- title: LULAC v. Howden, No. D-1-GN-26-012336, Temporary Restraining Order
+  url: https://www.democracydocket.com/wp-content/uploads/2026/12/2026-12-31-Temporary-restraining-order.pdf
+  publisher: Travis County District Court via Democracy Docket
+  date: '2026-12-31'
+  tier: 1
+- title: Judge temporarily bars Texas from handing voter data to Trump's DOJ
+  url: https://www.democracydocket.com/news-alerts/judge-temporarily-bars-texas-from-handing-voter-data-to-trumps-doj/
+  publisher: Democracy Docket
+  date: '2026-12-31'
+  tier: 2
 verification: source-verified
 claims:
 - id: c1
@@ -147,6 +157,95 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-31'
+- type: date
+  value: December 31, 2026
+  span: SIGNED on December 31, 2026 at 4:40 p.m.
+  url: https://www.democracydocket.com/wp-content/uploads/2026/12/2026-12-31-Temporary-restraining-order.pdf
+  read: fetched
+  source_kind: primary
+  id: u1
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: dates of birth
+  span: Department of Public Safety, and dates of birth.
+  url: https://www.democracydocket.com/wp-content/uploads/2026/12/2026-12-31-Temporary-restraining-order.pdf
+  read: fetched
+  source_kind: primary
+  id: u2
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: Texas driver’s license numbers
+  span: Social Security numbers, Texas driver’s license numbers, identification numbers issued by the
+  url: https://www.democracydocket.com/wp-content/uploads/2026/12/2026-12-31-Temporary-restraining-order.pdf
+  read: fetched
+  source_kind: primary
+  id: u3
+  outcome: verified
+  checked: '2026-12-31'
+- type: posture
+  value: temporarily blocked Texas
+  span: A judge on Thursday temporarily blocked Texas from turning over sensitive voter information to the Department of Justice (DOJ) in response to a lawsuit* filed by two pro-voting groups.
+  url: https://www.democracydocket.com/news-alerts/judge-temporarily-bars-texas-from-handing-voter-data-to-trumps-doj/
+  read: fetched
+  source_kind: secondary
+  id: u4
+  outcome: verified
+  checked: '2026-12-31'
+- type: attribution
+  value: likely to prevail
+  span: Plaintiffs are likely to prevail on the merits of their claims upon final hearing because Defendants are prohibited from releasing the Requested Records without redaction to DOJ
+  url: https://www.democracydocket.com/wp-content/uploads/2026/12/2026-12-31-Temporary-restraining-order.pdf
+  read: fetched
+  source_kind: primary
+  id: u5
+  outcome: verified
+  checked: '2026-12-31'
+- type: date
+  value: January 14, 2027
+  span: temporary injunction on January 14, 2027, at 9:00 a.m. located at 1700 Guadalupe Street in Austin, Texas.
+  url: https://www.democracydocket.com/wp-content/uploads/2026/12/2026-12-31-Temporary-restraining-order.pdf
+  read: fetched
+  source_kind: primary
+  id: u6
+  outcome: verified
+  checked: '2026-12-31'
+- type: figure
+  value: fourteenth
+  span: Order from the date of entry until and to the fourteenth (14th) day after entry or under further order of this Court.
+  url: https://www.democracydocket.com/wp-content/uploads/2026/12/2026-12-31-Temporary-restraining-order.pdf
+  read: fetched
+  source_kind: primary
+  id: u7
+  outcome: verified
+  checked: '2026-12-31'
+- type: attribution
+  value: Judge Maria Cantú Hexsel wrote
+  span: Texas is likely barred by the state election code and public information act from releasing that information, Judge Maria Cantú Hexsel wrote.
+  url: https://www.democracydocket.com/news-alerts/judge-temporarily-bars-texas-from-handing-voter-data-to-trumps-doj/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2026-12-31'
+updates:
+- date: '2026-12-31'
+  date_kind: order date
+  heading: Travis County judge temporarily bars Texas from giving DOJ voters' ID numbers and birth dates
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: voter-roll-suits
 ---
 
 The League of United Latin American Citizens and the Texas Alliance for Retired Americans filed a lawsuit in state court on December 29, 2026, asking for a temporary restraining order to stop Texas officials from giving the state's voter data to the U.S. Department of Justice. The case is LULAC v. Howden. The groups argue that Texas law prohibits state officials from disclosing the Social Security and driver's license numbers in the unredacted roll, which covers approximately 19 million registered voters.
@@ -166,3 +265,9 @@ The petition itself was not read. The Elias Law Group represents the plaintiffs,
 - [[2026-12-23--doj-says-it-will-demand-texas-unredacted-voter-roll-to-investigate-dps-registration-backlog]]
 - [[2026-10-09--sooknanan-vacates-doj-voter-list-maintenance-policy]]
 - [[2026-10-09--lwv-texas-move-texas-sue-howden-dps-stringer-ii-breach-593000-late-voter-registrations]]
+
+## Update (2026-12-31, order date): Travis County judge temporarily bars Texas from giving DOJ voters' ID numbers and birth dates
+
+A Travis County district judge granted a temporary restraining order on December 31, 2026. It enjoins the Secretary of State, the state elections director and the head of the Department of Public Safety from giving the Justice Department these identifiers in the requested records: Social Security numbers, Texas driver's license numbers, identification numbers issued by the Department of Public Safety, and dates of birth. The order bars those identifiers, not the rest of the roll. It lasts until the fourteenth day after entry or a further order.
+
+Judge Maria Cantú Hexsel found the plaintiffs likely to prevail, because state law prohibits releasing the records to DOJ without redaction. A hearing on a temporary injunction is set for January 14, 2027.
