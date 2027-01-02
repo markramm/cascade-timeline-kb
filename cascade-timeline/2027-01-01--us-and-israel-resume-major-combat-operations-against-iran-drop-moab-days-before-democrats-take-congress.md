@@ -279,6 +279,116 @@ claims:
   id: u12
   outcome: verified
   checked: '2027-01-02'
+- type: date
+  value: Saturday
+  span: Iran has yet to confirm the claims, but Trump said on his Truth Social platform on Saturday
+  url: https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel
+  read: fetched
+  source_kind: secondary
+  id: u13
+  outcome: verified
+  checked: '2027-01-02'
+- type: attribution
+  value: said he was killed in strike
+  span: Iran has yet to confirm the death of Iran’s supreme leader after US President Donald Trump said he was killed in strike.
+  url: https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel
+  read: fetched
+  source_kind: secondary
+  id: u14
+  outcome: verified
+  checked: '2027-01-02'
+- type: attribution
+  value: Israeli Prime Minister Gadi Eisenkot
+  span: according to to US President Donald Trump and Israeli Prime Minister Gadi Eisenkot.
+  url: https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel
+  read: fetched
+  source_kind: secondary
+  id: u15
+  outcome: verified
+  checked: '2027-01-02'
+- type: attribution
+  value: Eisenkot said the same
+  span: Eisenkot said the same in a separate statement.
+  url: https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel
+  read: fetched
+  source_kind: secondary
+  id: u16
+  outcome: verified
+  checked: '2027-01-02'
+- type: quote
+  value: confident that he is fine
+  span: '"I have not personally contacted the supreme leader, but I''m confident that he is fine, and you will see soon," Araghchi said in the interview.'
+  url: https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+  read: fetched
+  source_kind: secondary
+  id: u17
+  outcome: verified
+  checked: '2027-01-02'
+- type: figure
+  value: 161 people
+  span: Iranian officials have said that at least 161 people have been killed and 765 wounded in the US-Israeli attacks on 28 provinces across the country.
+  url: https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress
+  read: fetched
+  source_kind: secondary
+  qualifier: at least
+  id: u18
+  outcome: verified
+  checked: '2027-01-02'
+- type: figure
+  value: 765 wounded
+  span: Iranian officials have said that at least 161 people have been killed and 765 wounded in the US-Israeli attacks on 28 provinces across the country.
+  url: https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress
+  read: fetched
+  source_kind: secondary
+  id: u19
+  outcome: verified
+  checked: '2027-01-02'
+- type: figure
+  value: 28 provinces
+  span: Iranian officials have said that at least 161 people have been killed and 765 wounded in the US-Israeli attacks on 28 provinces across the country.
+  url: https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress
+  read: fetched
+  source_kind: secondary
+  id: u20
+  outcome: verified
+  checked: '2027-01-02'
+- type: figure
+  value: 42 people
+  span: Attacks across Iraq have killed at least 42 people as the renewed US-Israeli war on Iran threatens to draw neighbouring countries into the conflict.
+  url: https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes
+  read: fetched
+  source_kind: secondary
+  qualifier: at least
+  id: u21
+  outcome: verified
+  checked: '2027-01-02'
+- type: figure
+  value: 165 people
+  span: Iraq’s military announced the death toll on Saturday, saying a further 165 people had been wounded.
+  url: https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes
+  read: fetched
+  source_kind: secondary
+  id: u22
+  outcome: verified
+  checked: '2027-01-02'
+- type: attribution
+  value: repeated attacks on the US Embassy in Baghdad
+  span: The military also confirmed repeated attacks on the US Embassy in Baghdad.
+  url: https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes
+  read: fetched
+  source_kind: secondary
+  id: u23
+  outcome: verified
+  checked: '2027-01-02'
+- type: attribution
+  value: US and Israeli strikes had hit several locations in Iraq
+  span: Al Jazeera Arabic reported that US and Israeli strikes had hit several locations in Iraq, including the city of Karbala
+  url: https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes
+  read: fetched
+  source_kind: secondary
+  id: u24
+  outcome: verified
+  checked: '2027-01-02'
 event_date_claim: c1
 captured_by: capture-watch
 cluster: iran-war
@@ -322,6 +432,21 @@ sources:
   publisher: CBS News
   date: '2027-01-02'
   tier: 2
+- title: 'Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel'
+  url: https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel
+  publisher: Al Jazeera
+  date: '2027-01-02'
+  tier: 2
+- title: Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes
+  url: https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes
+  publisher: Al Jazeera
+  date: '2027-01-02'
+  tier: 2
+- title: Republicans slow to back new Iran strikes as Democrats set to lead Congress
+  url: https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress
+  publisher: Al Jazeera
+  date: '2027-01-02'
+  tier: 2
 related_events:
 - '[[2026-12-22--reed-announces-senate-armed-services-iran-war-hearings-calls-hegseth-jan-12]]'
 - '[[2026-12-28--us-strikes-havana-military-facility-and-naval-shipyard-trump-says-cuba-attack-drones-destroyed]]'
@@ -349,6 +474,25 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: iran-war
+- date: '2027-01-02'
+  date_kind: statement date
+  heading: Trump and Israel's prime minister say Iran's supreme leader is dead; Iran has not confirmed it
+  claims:
+  - u13
+  - u14
+  - u15
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  - u21
+  - u22
+  - u23
+  - u24
+  event_date_claim: u13
+  verification: source-verified
+  captured_by: capture-watch
 ---
 
 The United States and Israel launched large-scale airstrikes across Iran on Jan. 1, resuming major combat operations that had been paused since April. U.S. Central Command called it a "resumption" of Operation Epic Fury. An Israeli military spokesman said the targets were military commanders, missile launch sites and the nuclear program. Central Command said U.S. forces dropped a GBU-43 Massive Ordnance Air Blast bomb, the MOAB, on an Iranian island; Air & Space Forces Magazine reports it is only the second time the weapon has been used in combat. Iran launched missiles at Israel in retaliation, the Israeli military said.
@@ -364,3 +508,9 @@ President Trump held a news conference at Mar-a-Lago on Saturday and said the Un
 The White House released redacted intelligence documents overnight. CBS News reported that the one dated Dec. 1, 2026, does not allege any specific future Iranian plot against the United States. The one dated Sept. 11, 2026, says Tehran is pursuing "a range of lethal plots against the US President, his family, and prominent US officials." Rep. Jim Himes, who is set to chair the House Intelligence Committee, said he has not seen "anything to suggest an imminent threat to justify this action."
 
 Iran's health ministry said on Saturday that nearly 100 people had been killed and 389 wounded.
+
+## Update (2027-01-02, statement date): Trump and Israel's prime minister say Iran's supreme leader is dead; Iran has not confirmed it
+
+President Trump said on Truth Social on Saturday that Iran's supreme leader had been killed in a strike. Israeli Prime Minister Gadi Eisenkot said the same in a separate statement. Iran has yet to confirm the death, Al Jazeera reported. Foreign Minister Abbas Araghchi told CNN he had not personally contacted the supreme leader but was "confident that he is fine."
+
+Iranian officials said at least 161 people had been killed and 765 wounded in attacks on 28 provinces. Iraq's military said attacks across that country killed at least 42 people and wounded a further 165, and confirmed repeated attacks on the U.S. Embassy in Baghdad. Al Jazeera Arabic reported that U.S. and Israeli strikes had hit several locations in Iraq.
