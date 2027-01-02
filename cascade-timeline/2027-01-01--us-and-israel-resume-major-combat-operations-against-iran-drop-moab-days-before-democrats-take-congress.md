@@ -165,6 +165,120 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2027-01-02'
+- type: date
+  value: Saturday
+  span: President Trump is holding a news conference Saturday morning following escalated attacks against Iran in coordination with Israel.
+  url: https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2027-01-02'
+- type: quote
+  value: massive and devastating strikes
+  span: '"Last night, on my orders, the United States military began massive and devastating strikes on the Islamic Republic of Iran'
+  url: https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference
+  read: fetched
+  source_kind: secondary
+  speaker: Donald Trump
+  id: u2
+  outcome: verified
+  checked: '2027-01-02'
+- type: attribution
+  value: at Mar-a-Lago
+  span: he said during the press conference at Mar-a-Lago in Florida, where the president is staying for the holidays.
+  url: https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference
+  read: fetched
+  source_kind: secondary
+  id: u3
+  outcome: verified
+  checked: '2027-01-02'
+- type: quote
+  value: an absolute duty to act
+  span: He added that he had "an absolute duty to act."
+  url: https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference
+  read: fetched
+  source_kind: secondary
+  speaker: Donald Trump
+  id: u4
+  outcome: verified
+  checked: '2027-01-02'
+- type: quote
+  value: vast lethal plotting and assassination campaign
+  span: Mr. Trump accused Iran of orchestrating a "vast lethal plotting and assassination campaign" against U.S. officials.
+  url: https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/
+  read: fetched
+  source_kind: secondary
+  speaker: Donald Trump
+  id: u5
+  outcome: verified
+  checked: '2027-01-02'
+- type: date
+  value: Dec. 1, 2026
+  span: Late Friday night, the White House made a National Counterterrorism Center document, dated Dec. 1, 2026, public shortly after the U.S. and Israel resumed large-scale strikes against Iran
+  url: https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2027-01-02'
+- type: attribution
+  value: doesn't allege any specific future Iranian plot
+  span: The redacted document doesn't allege any specific future Iranian plot against the United States.
+  url: https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2027-01-02'
+- type: date
+  value: Sept. 11, 2026
+  span: A second trove of documents, dated Sept. 11, 2026, was released by the White House early Saturday morning.
+  url: https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2027-01-02'
+- type: quote
+  value: a range of lethal plots against the US President, his family, and prominent US officials
+  span: '"Tehran is pursuing a range of lethal plots against the US President, his family, and prominent US officials as part of its efforts'
+  url: https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/
+  read: fetched
+  source_kind: secondary
+  speaker: U.S. intelligence document
+  via: CBS News
+  id: u9
+  outcome: verified
+  checked: '2027-01-02'
+- type: quote
+  value: anything to suggest an imminent threat to justify this action
+  span: Rep. Jim Himes of Connecticut, who is set to chair the House Intelligence Committee, said he has not seen "anything to suggest an imminent threat to justify this action."
+  url: https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/
+  read: fetched
+  source_kind: secondary
+  speaker: Jim Himes
+  id: u10
+  outcome: verified
+  checked: '2027-01-02'
+- type: figure
+  value: nearly 100
+  span: Nearly 100 people have been killed and 389 others wounded in Iran by the U.S. and Israeli strikes, the country's health ministry said Saturday.
+  url: https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2027-01-02'
+- type: figure
+  value: '389'
+  span: Nearly 100 people have been killed and 389 others wounded in Iran by the U.S. and Israeli strikes, the country's health ministry said Saturday.
+  url: https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2027-01-02'
 event_date_claim: c1
 captured_by: capture-watch
 cluster: iran-war
@@ -193,12 +307,48 @@ sources:
   publisher: USA TODAY via Yahoo News
   date: '2027-01-01'
   tier: 2
+- title: Trump holds news conference on renewed attacks on Iran
+  url: https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference
+  publisher: NPR
+  date: '2027-01-02'
+  tier: 2
+- title: Amid new Iran strikes, White House releases reports alleging Iran "expanding its efforts to target US officials"
+  url: https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/
+  publisher: CBS News
+  date: '2027-01-02'
+  tier: 2
+- title: 'Live updates: U.S. airstrikes on Iran'
+  url: https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+  publisher: CBS News
+  date: '2027-01-02'
+  tier: 2
 related_events:
 - '[[2026-12-22--reed-announces-senate-armed-services-iran-war-hearings-calls-hegseth-jan-12]]'
 - '[[2026-12-28--us-strikes-havana-military-facility-and-naval-shipyard-trump-says-cuba-attack-drones-destroyed]]'
 - '[[2026-11-22--trump-tells-fox-inclined-resume-iran-strikes-after-new-year-fourth-bahrain-attack]]'
 - '[[2026-12-10--house-passes-fourth-iran-war-powers-resolution-213-208-four-republicans-join-democrats]]'
 coverage: []
+updates:
+- date: '2027-01-02'
+  date_kind: news conference date
+  heading: Trump defends the strikes as the White House releases redacted intelligence on Iranian plots
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: iran-war
 ---
 
 The United States and Israel launched large-scale airstrikes across Iran on Jan. 1, resuming major combat operations that had been paused since April. U.S. Central Command called it a "resumption" of Operation Epic Fury. An Israeli military spokesman said the targets were military commanders, missile launch sites and the nuclear program. Central Command said U.S. forces dropped a GBU-43 Massive Ordnance Air Blast bomb, the MOAB, on an Iranian island; Air & Space Forces Magazine reports it is only the second time the weapon has been used in combat. Iran launched missiles at Israel in retaliation, the Israeli military said.
@@ -206,3 +356,11 @@ The United States and Israel launched large-scale airstrikes across Iran on Jan.
 President Trump said Iran was developing chemical weapons, including "plans to disperse aerosolized fentanyl over large population centers," and pointed to newly declassified intelligence; USA TODAY reported that the nature of that intelligence was not immediately clear. Defense Secretary Pete Hegseth cited "recent intelligence" without explaining the basis further. Trump had met Cabinet-level officials about a new wave of attacks on Dec. 30, and told reporters on New Year's Eve that there was "nothing imminent" planned for Iran.
 
 A senior administration official said all members of the Gang of 8 were notified before the strikes. Sen. Jack Reed, the incoming chairman of the Senate Armed Services Committee, said the administration "declined to make a case to the American people, to consult Congress, or to present evidence of a threat." Democrats take control of both chambers on Jan. 3, and incoming House Speaker Hakeem Jeffries pledged "binding legislation" to end the war. The strikes came days after the Dec. 28 attack on a Cuban military facility and shipyard in Havana, and Trump told NBC News he was considering new strikes on Cuba.
+
+## Update (2027-01-02, news conference date): Trump defends the strikes as the White House releases redacted intelligence on Iranian plots
+
+President Trump held a news conference at Mar-a-Lago on Saturday and said the United States had begun "massive and devastating strikes" on his orders. He has said he had "an absolute duty to act," citing what he called a "vast lethal plotting and assassination campaign" against U.S. officials.
+
+The White House released redacted intelligence documents overnight. CBS News reported that the one dated Dec. 1, 2026, does not allege any specific future Iranian plot against the United States. The one dated Sept. 11, 2026, says Tehran is pursuing "a range of lethal plots against the US President, his family, and prominent US officials." Rep. Jim Himes, who is set to chair the House Intelligence Committee, said he has not seen "anything to suggest an imminent threat to justify this action."
+
+Iran's health ministry said on Saturday that nearly 100 people had been killed and 389 wounded.
