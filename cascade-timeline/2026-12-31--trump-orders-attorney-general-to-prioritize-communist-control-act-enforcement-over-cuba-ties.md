@@ -30,6 +30,16 @@ sources:
   publisher: Fox News
   date: '2026-12-31'
   tier: 2
+- title: 'Exclusive: DOJ plans anti-communist Cuba ''hunt'' centered in South Florida'
+  url: https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe
+  publisher: Axios
+  date: '2027-01-01'
+  tier: 2
+- title: Justice Department Plans Anti-Communist Cuba 'Hunt'
+  url: https://politicalwire.com/2027/01/01/justice-department-plans-anti-communist-cuba-hunt/
+  publisher: Political Wire
+  date: '2027-01-01'
+  tier: 3
 verification: source-verified
 claims:
 - id: c1
@@ -131,6 +141,69 @@ claims:
   source_kind: secondary
   outcome: verified
   checked: '2026-12-31'
+- type: date
+  value: January 1, 2027
+  span: January 1, 2027 · 3:19 pm ET
+  url: https://politicalwire.com/2027/01/01/justice-department-plans-anti-communist-cuba-hunt/
+  read: fetched
+  source_kind: secondary
+  id: u1
+  outcome: verified
+  checked: '2027-01-02'
+- type: attribution
+  value: opening a large South Florida-based criminal investigation
+  span: The Trump administration is opening a large South Florida-based criminal investigation into suspected leakers and pro-Cuba communist activists, senior administration officials tell Axios.
+  url: https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe
+  read: fetched
+  source_kind: secondary
+  id: u2
+  outcome: verified
+  checked: '2027-01-02'
+- type: quote
+  value: This will be our own House Un-American Activities Committee
+  span: '"This will be our own House Un-American Activities Committee," a senior administration official told Axios'
+  url: https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe
+  read: fetched
+  source_kind: secondary
+  speaker: unnamed senior administration official
+  via: Axios
+  id: u3
+  outcome: verified
+  checked: '2027-01-02'
+- type: quote
+  value: There will be lots of subpoenas
+  span: '"There will be lots of subpoenas," that official said.'
+  url: https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe
+  read: fetched
+  source_kind: secondary
+  speaker: unnamed second U.S. official
+  via: Axios
+  id: u4
+  outcome: verified
+  checked: '2027-01-02'
+- type: attribution
+  value: Democratic Socialists of America
+  span: Among those likely to be targeted are the Democratic Socialists of America , Communist Party USA and suspected leakers who told CNN that classified intelligence estimates call into question Trump's claims about the threat of Cuba's drone program.
+  url: https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe
+  read: fetched
+  source_kind: secondary
+  id: u5
+  outcome: verified
+  checked: '2027-01-02'
+updates:
+- date: '2027-01-01'
+  date_kind: report date
+  heading: Unnamed officials tell Axios a South Florida criminal investigation is opening
+  claims:
+  - u1
+  - u2
+  - u3
+  - u4
+  - u5
+  event_date_claim: u1
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: emergency-powers
 ---
 
 In a memorandum dated December 31, 2026, President Trump directed the Attorney General to determine whether people and organizations "involved with the Communist Cuban regime" may be liable under the Communist Control Act, and to prioritize enforcing the Act against them, as appropriate and consistent with applicable law, including all constitutional guarantees. The memorandum says Cuba's campaign against the United States has included "violent left-wing terrorism on U.S. soil." It describes the Act as reaching any person who knowingly and willfully becomes or remains a member of the Communist Party, or of another organization whose purpose is to overthrow the government by force or violence.
@@ -145,3 +218,9 @@ The Act was signed in 1954.
 - [[2026-12-28--us-strikes-havana-military-facility-and-naval-shipyard-trump-says-cuba-attack-drones-destroyed]]
 - [[2025-09-25--nspm-7-countering-domestic-terrorism-and-organized-political-violence-signed]]
 - [[2025-12-04--klippenstein-publishes-bondi-dec-4-memo-implementing-nspm-7-fbi-told-to-list-groups-engaged-in-acts-that-may-constitute-domestic-terrorism]]
+
+## Update (2027-01-01, report date): Unnamed officials tell Axios a South Florida criminal investigation is opening
+
+Senior administration officials told Axios that the administration is opening a large South Florida-based criminal investigation into suspected leakers and pro-Cuba communist activists. Axios did not name the officials. One said: "This will be our own House Un-American Activities Committee." Another said: "There will be lots of subpoenas."
+
+Those likely to be targeted, Axios reported, include the Democratic Socialists of America, the Communist Party USA and people suspected of telling CNN that classified estimates call into question Trump's claims about Cuba's drones. This rests on a single outlet.
