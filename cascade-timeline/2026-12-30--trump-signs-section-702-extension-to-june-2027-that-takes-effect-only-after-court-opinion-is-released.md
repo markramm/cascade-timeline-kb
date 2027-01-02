@@ -36,6 +36,11 @@ sources:
   publisher: Nextgov/FCW
   date: '2026-12-22'
   tier: 2
+- title: FISA Court of Review Splits on Section 702 Query Definition
+  url: https://www.recordinglaw.com/news/fiscr-section-702-queries-fbi-administrative-searches/
+  publisher: Recording Law
+  date: '2026-12-24'
+  tier: 2
 verification: source-verified
 claims:
 - id: c1
@@ -206,6 +211,69 @@ claims:
   id: u5
   outcome: verified
   checked: '2026-12-31'
+- type: date
+  value: December 16, 2026
+  span: issued a per curiam opinion on December 16, 2026 in In re DNI/AG 702(h) Certifications 2026-A, 2026-B, 2026-C, and 2026-D, and Predecessor Certifications, Docket No. FISCR 26-01.
+  url: https://www.recordinglaw.com/news/fiscr-section-702-queries-fbi-administrative-searches/
+  read: fetched
+  source_kind: secondary
+  id: u6
+  outcome: verified
+  checked: '2027-01-02'
+- type: date
+  value: December 21, 2026
+  span: ODNI released the redacted opinion on December 21, 2026.
+  url: https://www.recordinglaw.com/news/fiscr-section-702-queries-fbi-administrative-searches/
+  read: fetched
+  source_kind: secondary
+  id: u7
+  outcome: verified
+  checked: '2027-01-02'
+- type: posture
+  value: can be Section 702 queries
+  span: decided on December 16, 2026 that the intelligence community's post-query filtering tools can be Section 702 queries, while reversing the lower court's conclusion that FBI administrative searches generally are.
+  url: https://www.recordinglaw.com/news/fiscr-section-702-queries-fbi-administrative-searches/
+  read: fetched
+  source_kind: secondary
+  id: u8
+  outcome: verified
+  checked: '2027-01-02'
+- type: posture
+  value: AFFIRM in part and REVERSE in part
+  span: we AFFIRM in part and REVERSE in part the order of the FISC. We affirm the FISC's analysis and conclusion that the non-statutory category of 'PQFAs' qualifies as a query.
+  url: https://www.recordinglaw.com/news/fiscr-section-702-queries-fbi-administrative-searches/
+  read: fetched
+  source_kind: secondary
+  id: u9
+  outcome: verified
+  checked: '2027-01-02'
+- type: posture
+  value: remanded
+  span: Because the FISC never evaluated the bureau's proffered terms under the new test, the FISC-R declined to resolve the question in the first instance and remanded.
+  url: https://www.recordinglaw.com/news/fiscr-section-702-queries-fbi-administrative-searches/
+  read: fetched
+  source_kind: secondary
+  id: u10
+  outcome: verified
+  checked: '2027-01-02'
+- type: posture
+  value: a record must be kept
+  span: If an action is a query, the agency's FISC-approved querying procedures govern it, a record must be kept of each United States-person query term used
+  url: https://www.recordinglaw.com/news/fiscr-section-702-queries-fbi-administrative-searches/
+  read: fetched
+  source_kind: secondary
+  id: u11
+  outcome: verified
+  checked: '2027-01-02'
+- type: date
+  value: March 17, 2026
+  span: heard argument on March 4, 2026, and issued a Memorandum Opinion and Order on March 17, 2026
+  url: https://www.recordinglaw.com/news/fiscr-section-702-queries-fbi-administrative-searches/
+  read: fetched
+  source_kind: secondary
+  id: u12
+  outcome: verified
+  checked: '2027-01-02'
 updates:
 - date: '2026-12-21'
   date_kind: release date
@@ -220,6 +288,21 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: wide-pass
+- date: '2026-12-16'
+  date_kind: opinion date
+  heading: The FISA Court of Review partly affirms and partly reverses the March 17 opinion
+  claims:
+  - u6
+  - u7
+  - u8
+  - u9
+  - u10
+  - u11
+  - u12
+  event_date_claim: u6
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: encryption-lawful-access
 ---
 
 President Donald Trump signed S. 1353 on December 30, 2026. Its second section moves the repeal date of Title VII of the Foreign Intelligence Surveillance Act, which contains Section 702, to June 17, 2027. The bill's title still describes its original subject, the Second Division Memorial in Washington.
@@ -239,3 +322,9 @@ The bill also says each Section 702 certification in effect on the new repeal da
 The Office of the Director of National Intelligence released the March 17 opinion on Monday, Nextgov/FCW reported on December 22, 2026. Parts of it are redacted, including the number of affected searches. Whether this release satisfies the bill is not known, and the extension still waits on the Director's written certification.
 
 The opinion revealed that filtering tools let FBI personnel run additional searches without triggering safeguards meant to protect Americans' privacy. The court said reporting on the agencies' querying practices "has been significantly incomplete."
+
+## Update (2026-12-16, opinion date): The FISA Court of Review partly affirms and partly reverses the March 17 opinion
+
+The Foreign Intelligence Surveillance Court of Review issued its opinion on December 16, 2026, Recording Law reports, and ODNI released a redacted version on December 21, 2026. It held that the intelligence community's post-query filtering tools can be Section 702 queries. It reversed the lower court's conclusion that FBI administrative searches generally are, and remanded that question. When an action is a query, a record must be kept of each United States-person query term used.
+
+The opinion itself was not read here; this rests on Recording Law's account.
