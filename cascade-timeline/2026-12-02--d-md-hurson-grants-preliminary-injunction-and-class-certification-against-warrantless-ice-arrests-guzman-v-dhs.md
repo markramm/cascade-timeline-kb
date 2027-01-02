@@ -228,11 +228,104 @@ claims:
   id: u15
   outcome: verified
   checked: '2026-12-18'
+- type: date
+  value: 12/17/26
+  span: 'Document 71
+
+    Filed 12/17/26
+
+    Page 1 of 4
+
+    IN THE UNITED STATES DISTRICT COURT
+
+    FOR THE DISTRICT OF MARYLAND'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u16
+  outcome: verified
+  checked: '2027-01-02'
+- type: posture
+  value: GRANTED in part and DENIED in part
+  span: will be GRANTED in part and DENIED in part.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u17
+  outcome: verified
+  checked: '2027-01-02'
+- type: figure
+  value: three days to five
+  span: 'Instead, the Court will modify the Pl on this point from three days to five
+
+    days (with "days" defined to mean calendar days).'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u18
+  outcome: verified
+  checked: '2027-01-02'
+- type: figure
+  value: seven days
+  span: Defendants must produce. all documents required by the PI order within seven days
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u19
+  outcome: verified
+  checked: '2027-01-02'
+- type: figure
+  value: 14-day
+  span: The 14-day reporting requirement and seven-day meetand-confer requirement, will continue to be counted by calendar days.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u20
+  outcome: verified
+  checked: '2027-01-02'
+- type: posture
+  value: denies Defendants' request
+  span: 'Court finds it is pr~mature to revisit this requirement, and accordingly denies Defendants'' request
+
+    for monthly reporting'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u21
+  outcome: verified
+  checked: '2027-01-02'
+- type: posture
+  value: declines
+  span: 'In accordance with the Federal Rules of Civil Procedure, the Court declines
+
+    I
+
+    to define those "d:ays" to mean business days.'
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u22
+  outcome: verified
+  checked: '2027-01-02'
+- type: posture
+  value: is DENIED
+  span: (4) The reque{t for monthly r~porting is DENIED.
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.71.0.pdf
+  read: fetched
+  source_kind: primary
+  id: u23
+  outcome: verified
+  checked: '2027-01-02'
 sources:
 - title: Memorandum Opinion, Guzman v. DHS, No. 1:26-cv-03579-BAH, ECF 66 (D. Md. Dec. 4, 2026)
   url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.66.0.pdf
   publisher: U.S. District Court for the District of Maryland (via CourtListener RECAP)
   date: '2026-12-04'
+  tier: 1
+- title: Guzman v. DHS, No. 26-3579 (D. Md.), Order, ECF 71
+  url: https://storage.courtlistener.com/recap/gov.uscourts.mdd.613124/gov.uscourts.mdd.613124.71.0.pdf
+  publisher: U.S. District Court for the District of Maryland via RECAP
+  date: '2026-12-17'
   tier: 1
 updates:
 - date: '2026-12-04'
@@ -266,6 +359,22 @@ updates:
   verification: source-verified
   captured_by: capture-watch
   cluster: enforcement-funnel
+- date: '2026-12-17'
+  date_kind: order date
+  heading: Hurson gives the government more time to produce arrest records and refuses monthly reporting
+  claims:
+  - u16
+  - u17
+  - u18
+  - u19
+  - u20
+  - u21
+  - u22
+  - u23
+  event_date_claim: u16
+  verification: source-verified
+  captured_by: capture-watch
+  cluster: ice-use-of-force
 ---
 
 Judge Brendan A. Hurson of the U.S. District Court for the District of Maryland ruled in Guzman v. DHS on 12/02/26. The order says it rests on "For the reasons stated on the open record today". The case is Guzman v. DHS.
@@ -309,3 +418,9 @@ The same opinion sets out the court's holdings on the rest of the motions. It st
 On the remaining injunction factors, the court wrote that plaintiffs "have established irreparable harm to CASA, the Individual Plaintiffs, CASA's members, and putative class members."
 
 On class certification, the opinion holds that "Plaintiffs satisfy the numerosity requirement." It states: "The Court finds that both adequacy prongs are met here." It also holds that the proposed class meets Rule 23(b)(2).
+
+## Update (2026-12-17, order date): Hurson gives the government more time to produce arrest records and refuses monthly reporting
+
+In an order filed 12/17/26, Judge Hurson granted in part and denied in part the government's motion to clarify and modify the injunction. The limits on warrantless arrests were not at issue; the order changes only the reporting terms. The government now has five days, not three, to produce records on a specific arrest that plaintiffs' counsel asks about, and seven days after each 14-day reporting period to produce its regular documents.
+
+The deadlines still run in calendar days, not business days. The request for monthly reporting is DENIED.
